@@ -1,0 +1,152 @@
+// Сборка приложения: заставка, игра, окна, клавиатура.
+
+import { Game } from '../engine/game'
+import { browserStore, loadSettings } from '../engine/store'
+import type { BookDef, ChapterDef, StoryData } from '../engine/types'
+import { h } from './dom'
+import * as ovl from './overlays'
+import { PlayScreen, type PlayHost } from './play'
+import { TitleScreen } from './title'
+
+export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
+  ovl.applySettings(loadSettings())
+  let data: StoryData
+  try {
+    const res = await fetch(book.storyUrl)
+    if (!res.ok) throw new Error(String(res.status))
+    data = (await res.json()) as StoryData
+  } catch (e) {
+    root.innerHTML = ''
+    root.append(h('div', { class: 'boot-error' }, 'Не удалось загрузить книгу. Обновите страницу.'))
+    console.error(e)
+    return
+  }
+
+  const ov = new ovl.Overlays()
+  let screen: 'title' | 'play' = 'title'
+
+  const openNotebook = () => ovl.notebook(ov, book, game)
+  const openAbout = () => ovl.about(ov, book)
+
+  const host: PlayHost = {
+    openMenu: () => openMenu(),
+    openNotebook,
+    chapterCard: (ch, onBegin) => ovl.chapterCard(ov, ch, onBegin),
+    chapterSummary: (ch, s) =>
+      ovl.chapterSummary(ov, book, game, ch, s, {
+        next: () => {
+          ov.closeAll()
+          game.nextChapter()
+        },
+        toTitle: () => {
+          ov.closeAll()
+          show('title')
+        },
+        notebook: openNotebook,
+      }),
+  }
+
+  const play = new PlayScreen(book, host)
+  const game = new Game(book, data, browserStore, play)
+  play.bind(game)
+
+  /** Убедиться, что прогресс поднят из хранилища. */
+  const ensureLoaded = (): boolean => game.phase !== 'idle' || game.resume()
+
+  const progress = (): { done: string[]; current: string | null } => {
+    if (game.phase !== 'idle') return { done: game.done, current: game.chapter?.id ?? null }
+    const info = game.saveInfo()
+    return { done: info?.done ?? [], current: info?.chapter.id ?? null }
+  }
+
+  const openChapters = () =>
+    ovl.chapters(ov, book, progress(), (ch: ChapterDef) => {
+      const start = () => {
+        ov.closeAll()
+        ensureLoaded()
+        show('play')
+        game.startChapter(ch.id, true)
+      }
+      const cur = progress().current
+      if (cur && cur !== ch.id) {
+        ovl.confirm(ov, `Глава ${ch.num}`, 'Открыть эту главу с начала? Место, на котором вы остановились в текущей главе, не сохранится.', 'Открыть', start)
+      } else if (cur === ch.id && screen === 'play') {
+        ovl.confirm(ov, `Глава ${ch.num}`, 'Начать главу сначала?', 'Сначала', start)
+      } else start()
+    })
+
+  const title = new TitleScreen(book, {
+    resume: () => {
+      if (!ensureLoaded()) {
+        game.newGame()
+        show('play')
+        return
+      }
+      show('play')
+      game.present()
+    },
+    newGame: () => {
+      const go = () => {
+        show('play')
+        game.newGame()
+      }
+      if (game.hasSave()) {
+        ovl.confirm(ov, 'Начать заново?', 'Прогресс и записная книжка будут стёрты. Книга начнётся с первой главы.', 'Начать заново', go)
+      } else go()
+    },
+    chapters: openChapters,
+    about: openAbout,
+  })
+
+  function openMenu(): void {
+    ovl.menu(
+      ov,
+      book,
+      {
+        resume: () => ov.close(),
+        chapters: openChapters,
+        notebook: openNotebook,
+        about: openAbout,
+        toTitle: () => {
+          ov.closeAll()
+          show('title')
+        },
+      },
+      () => {
+        // прогресс загружен из кода
+        ov.closeAll()
+        if (game.resume()) {
+          show('play')
+          game.present()
+        }
+      },
+    )
+  }
+
+  function show(next: 'title' | 'play'): void {
+    screen = next
+    title.el.classList.toggle('active', next === 'title')
+    play.el.classList.toggle('active', next === 'play')
+    if (next === 'title') {
+      const info = game.saveInfo()
+      title.refresh({
+        hasSave: !!info,
+        where: info ? `Глава ${info.chapter.num}${info.phase === 'end' ? ' · прочитана' : ''}` : '',
+      })
+    }
+  }
+
+  root.innerHTML = ''
+  root.append(title.el, play.el, ov.el)
+  show('title')
+
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (!ov.escape() && screen === 'play') openMenu()
+      return
+    }
+    if (ov.open || screen !== 'play') return
+    if (e.ctrlKey || e.metaKey || e.altKey) return
+    if (play.key(e)) e.preventDefault()
+  })
+}

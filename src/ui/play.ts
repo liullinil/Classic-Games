@@ -1,0 +1,338 @@
+// Игровой экран: сцена слева (или сверху на телефоне) и «страница» с текстом и выборами.
+
+import type { Game } from '../engine/game'
+import type {
+  BookDef,
+  ChapterDef,
+  ChapterSummary,
+  GameListener,
+  LogEntry,
+  NoteData,
+  UIChoice,
+  ViewState,
+} from '../engine/types'
+import { h, typo } from './dom'
+import { Stage } from './stage'
+
+const ICON_BOOK =
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M6 3h13v18H6z"/><path d="M9.5 3v18M3.5 7.5h4M3.5 12h4M3.5 16.5h4M13 8h3M13 12h3"/></svg>'
+const ICON_MENU =
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg>'
+
+export interface PlayHost {
+  openMenu(): void
+  openNotebook(): void
+  chapterCard(ch: ChapterDef, onBegin: () => void): void
+  chapterSummary(ch: ChapterDef, summary: ChapterSummary): void
+}
+
+export class PlayScreen implements GameListener {
+  readonly el: HTMLElement
+  readonly stage: Stage
+
+  private game!: Game
+  private readonly logEl: HTMLElement
+  private readonly linesEl: HTMLElement
+  private readonly actsEl: HTMLElement
+  private readonly chapNum: HTMLElement
+  private readonly chapTitle: HTMLElement
+  private readonly noteBtn: HTMLButtonElement
+  private fresh: HTMLElement[] = []
+  private current: UIChoice[] = []
+  private waitingTap = false
+
+  constructor(
+    private readonly book: BookDef,
+    private readonly host: PlayHost,
+  ) {
+    this.stage = new Stage(book)
+    this.stage.onTap = () => this.advance()
+    this.stage.onHot = (index) => this.pick(index)
+
+    this.chapNum = h('span', { class: 'chap-num' })
+    this.chapTitle = h('span', { class: 'chap-title' })
+    this.noteBtn = h(
+      'button',
+      { class: 'icon-btn', type: 'button', title: 'Записная книжка (N)', 'aria-label': 'Записная книжка', onclick: () => host.openNotebook() },
+      h('span', { html: ICON_BOOK }),
+    )
+    const menuBtn = h(
+      'button',
+      { class: 'icon-btn', type: 'button', title: 'Меню (Esc)', 'aria-label': 'Меню', onclick: () => host.openMenu() },
+      h('span', { html: ICON_MENU }),
+    )
+    this.linesEl = h('div', { class: 'lines' })
+    this.actsEl = h('div', { class: 'acts' })
+    this.logEl = h('div', { class: 'log', tabindex: '-1' }, this.linesEl, this.actsEl)
+    this.logEl.addEventListener('click', (e) => {
+      if ((e.target as Element).closest('button, a')) return
+      if (window.getSelection()?.toString()) return
+      this.advance()
+    })
+
+    const page = h(
+      'section',
+      { class: 'page', 'aria-label': 'Текст' },
+      h('header', { class: 'page-head' }, h('div', { class: 'chap' }, this.chapNum, this.chapTitle), this.noteBtn, menuBtn),
+      this.logEl,
+    )
+    this.el = h('div', { class: 'screen play' }, this.stage.el, page)
+  }
+
+  bind(game: Game): void {
+    this.game = game
+  }
+
+  // ───────────── действия игрока ─────────────
+
+  private beginAction(): void {
+    for (const el of this.fresh) el.classList.add('old')
+    this.fresh = []
+  }
+
+  private advance(): void {
+    if (!this.waitingTap) return
+    this.waitingTap = false
+    this.actsEl.innerHTML = ''
+    this.beginAction()
+    this.game.next()
+  }
+
+  private pick(index: number): void {
+    const c = this.current.find((x) => x.index === index)
+    if (!c) return
+    this.current = []
+    this.beginAction()
+    this.stage.setHotspots([])
+    this.actsEl.innerHTML = ''
+    if (c.kind === 'hot') this.stage.focus(c.hot)
+    this.game.choose(index)
+  }
+
+  /** Клавиатура: пробел/Enter — дальше, цифры — варианты. */
+  key(e: KeyboardEvent): boolean {
+    const onButton = document.activeElement instanceof HTMLButtonElement
+    if (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowRight') {
+      if (onButton && e.key !== 'ArrowRight') return false
+      if (this.waitingTap) {
+        this.advance()
+        return true
+      }
+      const numbered = this.numbered()
+      if (numbered.length === 1 && numbered[0].kind === 'next') {
+        this.pick(numbered[0].index)
+        return true
+      }
+      return false
+    }
+    if (/^[1-9]$/.test(e.key)) {
+      const c = this.numbered()[Number(e.key) - 1]
+      if (c) {
+        this.pick(c.index)
+        return true
+      }
+    }
+    if (e.key === 'n' || e.key === 'N' || e.key === 'т' || e.key === 'Т') {
+      this.host.openNotebook()
+      return true
+    }
+    return false
+  }
+
+  private numbered(): UIChoice[] {
+    return this.current.filter((c) => c.kind !== 'hot')
+  }
+
+  // ───────────── GameListener ─────────────
+
+  restore(view: ViewState, log: LogEntry[]): void {
+    this.stage.apply(view, { instant: true, sceneChanged: true })
+    this.stage.setHotspots([])
+    this.linesEl.innerHTML = ''
+    this.actsEl.innerHTML = ''
+    this.fresh = []
+    this.current = []
+    this.waitingTap = false
+    log.forEach((entry, i) => {
+      const el = this.render(entry)
+      if (i < log.length - 1) el.classList.add('old')
+      else this.fresh.push(el)
+      this.linesEl.append(el)
+    })
+    const last = log[log.length - 1]
+    this.stage.setSpeaker(last?.k === 's' ? (last.who ?? null) : null)
+    this.setHead(this.game?.chapter ?? null)
+    requestAnimationFrame(() => (this.logEl.scrollTop = this.logEl.scrollHeight))
+  }
+
+  line(entry: LogEntry): void {
+    const el = this.render(entry)
+    el.classList.add('in')
+    this.linesEl.append(el)
+    this.fresh.push(el)
+    if (entry.k === 's') {
+      this.stage.setSpeaker(entry.who ?? null)
+      this.stage.focus(entry.who)
+    } else if (entry.k === 'n' || entry.k === 'sign' || entry.k === 'verse') {
+      this.stage.setSpeaker(null)
+    }
+    this.scrollToFresh()
+  }
+
+  view(view: ViewState, sceneChanged: boolean): void {
+    this.stage.apply(view, { sceneChanged })
+    if (sceneChanged) this.stage.setSpeaker(null)
+  }
+
+  fx(name: string): void {
+    this.stage.fx(name)
+  }
+
+  choices(list: UIChoice[]): void {
+    this.waitingTap = false
+    this.current = list
+    this.actsEl.innerHTML = ''
+    const opts = list.filter((c) => c.kind === 'opt')
+    const hots = list.filter((c) => c.kind === 'hot')
+    const nexts = list.filter((c) => c.kind === 'next')
+    let n = 0
+    for (const c of opts) this.actsEl.append(this.optButton(c, ++n))
+    if (hots.length) {
+      const row = h('div', { class: 'chips' })
+      for (const c of hots) {
+        row.append(
+          h(
+            'button',
+            {
+              class: 'chip',
+              type: 'button',
+              onclick: () => this.pick(c.index),
+              onpointerenter: () => this.stage.highlightHot(c.hot, true),
+              onpointerleave: () => this.stage.highlightHot(c.hot, false),
+              onfocus: () => this.stage.highlightHot(c.hot, true),
+              onblur: () => this.stage.highlightHot(c.hot, false),
+            },
+            typo(c.text),
+          ),
+        )
+      }
+      this.actsEl.append(h('div', { class: 'acts-label' }, 'Осмотреть'), row)
+    }
+    for (const c of nexts) {
+      this.actsEl.append(
+        h(
+          'button',
+          { class: 'next', type: 'button', onclick: () => this.pick(c.index) },
+          h('span', { class: 'n' }, String(++n)),
+          h('span', { class: 'next-t' }, typo(c.text)),
+          h('span', { class: 'arrow', 'aria-hidden': 'true' }, '→'),
+        ),
+      )
+    }
+    this.stage.setHotspots(list)
+    if (hots.length) this.stage.release()
+    this.scrollToFresh()
+  }
+
+  waiting(): void {
+    this.waitingTap = true
+    this.current = []
+    this.actsEl.innerHTML = ''
+    this.actsEl.append(
+      h(
+        'button',
+        { class: 'cont', type: 'button', 'aria-label': 'Дальше', onclick: () => this.advance() },
+        h('span', null, 'дальше'),
+        h('i', { 'aria-hidden': 'true' }),
+      ),
+    )
+  }
+
+  note(note: NoteData, isNew: boolean): void {
+    if (!isNew) return
+    const cat = this.book.noteCategories.find((c) => c.id === note.cat)?.name ?? 'Записная книжка'
+    this.stage.toast('note', `В книжку · ${cat}`, note.title)
+    this.noteBtn.classList.remove('ping')
+    void this.noteBtn.offsetWidth
+    this.noteBtn.classList.add('ping')
+  }
+
+  meter(id: string, _value: number, delta: number): void {
+    if (this.game.phase !== 'play' || delta <= 0) return
+    const m = this.book.meters.find((x) => x.id === id)
+    if (!m || (m.hidden && !this.game.unlocked.includes(id))) return
+    this.stage.toast('meter', m.name, `+${delta}`)
+  }
+
+  unlock(id: string): void {
+    const m = this.book.meters.find((x) => x.id === id)
+    if (m) this.stage.toast('unlock', m.name, m.hint)
+  }
+
+  chapterStart(ch: ChapterDef): void {
+    this.setHead(ch)
+    this.host.chapterCard(ch, () => this.game.begin())
+  }
+
+  chapterEnd(ch: ChapterDef, summary: ChapterSummary): void {
+    this.waitingTap = false
+    this.actsEl.innerHTML = ''
+    this.stage.setSpeaker(null)
+    this.host.chapterSummary(ch, summary)
+  }
+
+  // ───────────── отрисовка ─────────────
+
+  private setHead(ch: ChapterDef | null): void {
+    this.chapNum.textContent = ch ? `Глава ${ch.num}` : ''
+    this.chapTitle.textContent = ch ? ch.title : ''
+  }
+
+  private optButton(c: UIChoice, n: number): HTMLElement {
+    const voice = c.meter ? this.book.meters.find((m) => m.id === c.meter)?.name : null
+    return h(
+      'button',
+      { class: 'opt' + (c.think ? ' think' : ''), type: 'button', onclick: () => this.pick(c.index) },
+      h('span', { class: 'n' }, String(n)),
+      h('span', { class: 'opt-t' }, voice ? h('span', { class: 'voice' }, voice) : null, typo(c.text)),
+    )
+  }
+
+  private render(e: LogEntry): HTMLElement {
+    const g = e.g ? ' g' : ''
+    switch (e.k) {
+      case 'scene':
+        return h('div', { class: 'ln ln-scene' }, h('span', null, e.t))
+      case 'look':
+        return h('div', { class: 'ln ln-look' }, typo(e.t))
+      case 'pick': {
+        const el = h('div', { class: 'ln ln-pick' + (e.think ? ' think' : '') }, h('span', { class: 'pick-t' }, typo(e.t)))
+        if (e.canon !== undefined) {
+          el.append(h('span', { class: 'stamp ' + (e.canon ? 'ok' : 'no') }, e.canon ? 'как в романе' : 'иначе, чем в романе'))
+        }
+        return el
+      }
+      case 'sign':
+        return h('div', { class: 'ln ln-sign' }, h('div', { class: 'sign-in' }, e.t.split(' / ').map((l) => h('div', null, l))))
+      case 'verse':
+        return h('div', { class: 'ln ln-verse' }, e.t.split(' / ').map((l) => h('div', null, typo(l))))
+      case 's': {
+        const name = (e.who && this.book.speakers[e.who]?.name) || ''
+        return h('div', { class: 'ln ln-s' + g }, name ? h('span', { class: 'who' }, name) : null, h('p', null, typo(e.t)))
+      }
+      default:
+        return h('p', { class: 'ln ln-n' + g }, typo(e.t))
+    }
+  }
+
+  /** Прокрутка: начало нового куска текста должно остаться на виду. */
+  private scrollToFresh(): void {
+    requestAnimationFrame(() => {
+      const log = this.logEl
+      const bottom = Math.max(0, log.scrollHeight - log.clientHeight)
+      const first = this.fresh[0]
+      const top = first ? Math.min(Math.max(0, first.offsetTop - 14), bottom) : bottom
+      log.scrollTo({ top, behavior: 'smooth' })
+    })
+  }
+}

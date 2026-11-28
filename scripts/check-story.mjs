@@ -1,0 +1,248 @@
+// Проверка сценария: автоматические прохождения + сверка текста с оригиналом книги.
+//
+//   node scripts/check-story.mjs            — обычная проверка (входит в сборку)
+//   RUNS=1000 node scripts/check-story.mjs  — больше случайных прохождений
+//   node scripts/check-story.mjs --missing  — показать, какие места главы не вошли в игру
+//
+// Что проверяется:
+//   1. Ни одно прохождение не зависает, не обрывается и не даёт ошибок ink.
+//   2. Сцены, виды камеры, предметы и персонажи из сценария существуют.
+//   3. Прогресс сохраняется и поднимается посреди главы.
+//   4. ВСЯКАЯ строка без пометки #g дословно есть в тексте романа (books/<книга>/source).
+
+import { readFileSync, existsSync } from 'node:fs'
+import { join } from 'node:path'
+import { createServer } from 'vite'
+import { ROOT, listBooks } from './ink-compile.mjs'
+
+const RUNS = Number(process.env.RUNS ?? 300)
+const SHOW_MISSING = process.argv.includes('--missing')
+const MAX_STEPS = 6000
+
+const norm = (s) => s.replace(/ /g, ' ').replace(/\s+/g, ' ').trim()
+const stripDots = (s) => s.replace(/^[…\s]+/, '').replace(/[…\s]+$/, '')
+
+function prng(seed) {
+  let s = seed >>> 0
+  return () => {
+    s = (s + 0x6d2b79f5) | 0
+    let t = Math.imul(s ^ (s >>> 15), 1 | s)
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
+  }
+}
+
+function loadSource(bookId, n) {
+  const file = join(ROOT, 'books', bookId, 'source', `ch${String(n).padStart(2, '0')}.txt`)
+  if (!existsSync(file)) return null
+  const body = readFileSync(file, 'utf8')
+    .split('\n')
+    .filter((l) => !l.startsWith('# '))
+    .join('\n')
+  return norm(body)
+}
+
+async function checkBook(vite, bookId) {
+  const { Game } = await vite.ssrLoadModule('/src/engine/game.ts')
+  const { book } = await vite.ssrLoadModule(`/books/${bookId}/book.ts`)
+  const data = JSON.parse(readFileSync(join(ROOT, 'books', bookId, 'story.generated.json'), 'utf8'))
+  const errors = new Set()
+  let ok = true
+  const fail = (msg) => {
+    if (!errors.has(msg)) {
+      errors.add(msg)
+      console.log(`  ✗ ${msg}`)
+    }
+    ok = false
+  }
+
+  console.log(`\n«${book.title}»`)
+  const wholeBook = []
+  for (let n = 1; n <= 99; n++) {
+    const src = loadSource(bookId, n)
+    if (src === null) break
+    wholeBook.push(src)
+  }
+  const all = wholeBook.join(' ')
+
+  for (const ch of book.chapters) {
+    const chNum = book.chapters.indexOf(ch) + 1
+    const source = wholeBook[chNum - 1] ?? ''
+    /** текст → { g, k } по всем прохождениям */
+    const seen = new Map()
+    let decisionsMax = 0
+    let notesMax = 0
+
+    for (let run = 0; run < RUNS; run++) {
+      const rnd = prng(run * 7919 + chNum * 104729 + 17)
+      let saved = null
+      const store = { read: () => saved, write: (_id, d) => (saved = JSON.parse(JSON.stringify(d))), clear: () => (saved = null) }
+      let pending = null
+      let waiting = false
+      let ended = false
+      let scene = null
+      const makeListener = () => ({
+        restore(view) {
+          scene = view.scene
+        },
+        line(e) {
+          if (['n', 's', 'sign', 'verse'].includes(e.k)) {
+            const prev = seen.get(e.t)
+            if (prev && prev.g !== !!e.g) fail(`строка то с #g, то без: «${e.t.slice(0, 70)}»`)
+            seen.set(e.t, { g: !!e.g, k: e.k })
+          }
+        },
+        view(view) {
+          scene = view.scene
+        },
+        fx() {},
+        choices(list) {
+          pending = list
+          waiting = false
+          const def = scene ? book.scenes[scene] : null
+          for (const c of list) {
+            if (c.kind === 'hot' && !def?.hotspots[c.hot]) fail(`в сцене «${scene}» нет предмета «${c.hot}» (выбор «${c.text}»)`)
+            if (c.meter && !book.meters.some((m) => m.id === c.meter)) fail(`неизвестный голос «${c.meter}»`)
+          }
+        },
+        waiting() {
+          waiting = true
+          pending = null
+        },
+        note() {},
+        meter() {},
+        unlock() {},
+        chapterStart() {},
+        chapterEnd() {
+          ended = true
+        },
+      })
+
+      let game = new Game(book, data, store, makeListener())
+      game.newGame()
+      if (ch !== book.chapters[0]) game.startChapter(ch.id, true)
+      game.begin()
+
+      // Стратегии: 0 — строго по роману; 1 — сначала всё «не по роману» и все предметы; прочие — случайно.
+      const pick = (list) => {
+        const rest = list.filter((c) => c.kind !== 'next')
+        if (run === 0) {
+          // «канонический» вариант движок не раскрывает интерфейсу, поэтому берём первый: в сценарии он всегда первый
+          return (rest.find((c) => c.kind === 'hot') ?? list.find((c) => c.kind === 'opt') ?? list[0]).index
+        }
+        if (run === 1) return (rest[rest.length - 1] ?? list[0]).index
+        const leave = list.find((c) => c.kind === 'next')
+        if (leave && rest.length && rnd() < 0.3) return leave.index
+        const pool = rest.length ? rest : list
+        return pool[Math.floor(rnd() * pool.length)].index
+      }
+
+      const reloadAt = run % 5 === 2 ? 5 + Math.floor(rnd() * 120) : -1
+      let steps = 0
+      while (!ended && steps++ < MAX_STEPS) {
+        if (steps === reloadAt) {
+          // сохранение → новая игра из хранилища
+          // в сохранение попадает только хвост журнала (90 записей)
+          const before = { log: Math.min(game.log.length, 90), scene: game.view.scene, choices: pending?.length ?? -1 }
+          pending = null
+          waiting = false
+          game = new Game(book, data, store, makeListener())
+          if (!game.resume()) {
+            fail(`глава ${ch.num}: сохранение не поднялось`)
+            break
+          }
+          game.present()
+          const after = { log: game.log.length, scene: game.view.scene, choices: pending?.length ?? -1 }
+          if (JSON.stringify(before) !== JSON.stringify(after)) {
+            fail(`глава ${ch.num}: после загрузки состояние другое (${JSON.stringify(before)} → ${JSON.stringify(after)})`)
+          }
+        }
+        if (pending) {
+          const index = pick(pending)
+          pending = null
+          game.choose(index)
+        } else if (waiting) {
+          waiting = false
+          game.next()
+        } else {
+          fail(`глава ${ch.num}: движок ничего не ждёт (прохождение ${run}, шаг ${steps})`)
+          break
+        }
+      }
+      if (!ended && steps >= MAX_STEPS) fail(`глава ${ch.num}: прохождение ${run} не закончилось за ${MAX_STEPS} шагов`)
+      for (const p of game.problems) fail(`глава ${ch.num}: ${p}`)
+      decisionsMax = Math.max(decisionsMax, game.decisions.filter((d) => d.ch === ch.id).length)
+      notesMax = Math.max(notesMax, Object.values(game.notes).filter((n) => n.ch === ch.id).length)
+      if (run === 0) {
+        const wrong = game.decisions.filter((d) => d.ch === ch.id && !d.ok)
+        for (const d of wrong) fail(`глава ${ch.num}: вариант «как в романе» должен стоять первым: «${d.canon}»`)
+      }
+    }
+
+    // ── сверка с оригиналом ──
+    const covered = new Uint8Array(source.length)
+    let bookChars = 0
+    let gameChars = 0
+    for (const [t, info] of seen) {
+      if (info.g) {
+        gameChars += t.length
+        continue
+      }
+      bookChars += t.length
+      const parts = info.k === 'sign' || info.k === 'verse' ? t.split(' / ') : [t]
+      for (const part of parts) {
+        const q = norm(stripDots(part))
+        if (!q) continue
+        let at = source.indexOf(q)
+        if (at < 0) {
+          if (all.includes(q)) continue // цитата из другой главы — допустимо
+          fail(`глава ${ch.num}: НЕ ИЗ РОМАНА и без #g: «${part.slice(0, 110)}${part.length > 110 ? '…' : ''}»`)
+          continue
+        }
+        while (at >= 0) {
+          covered.fill(1, at, at + q.length)
+          at = source.indexOf(q, at + 1)
+        }
+      }
+    }
+    let coveredN = 0
+    for (const c of covered) coveredN += c
+    const pct = (a, b) => (b ? ((a / b) * 100).toFixed(1) : '0.0')
+    console.log(
+      `  Глава ${ch.num}: строк ${seen.size}, решений ${decisionsMax}, заметок ${notesMax} · ` +
+        `из романа — ${pct(bookChars, bookChars + gameChars)}% текста игры · ` +
+        `в игру вошло ${pct(coveredN, source.length)}% текста главы`,
+    )
+    if (SHOW_MISSING) {
+      let i = 0
+      while (i < source.length) {
+        if (covered[i]) {
+          i++
+          continue
+        }
+        let j = i
+        while (j < source.length && !covered[j]) j++
+        const frag = source.slice(i, j).trim()
+        if (frag.replace(/[\s.,:;—–«»!?…-]/g, '').length > 2) console.log(`      не вошло: «${frag}»`)
+        i = j
+      }
+    }
+  }
+  return ok
+}
+
+const vite = await createServer({
+  root: ROOT,
+  logLevel: 'error',
+  appType: 'custom',
+  server: { middlewareMode: true, hmr: false, watch: null, ws: false },
+  optimizeDeps: { noDiscovery: true, include: [] },
+})
+let ok = true
+try {
+  for (const bookId of listBooks()) ok = (await checkBook(vite, bookId)) && ok
+} finally {
+  await vite.close()
+}
+console.log(ok ? '\nСценарий в порядке.' : '\nВ сценарии есть ошибки.')
+process.exit(ok ? 0 : 1)

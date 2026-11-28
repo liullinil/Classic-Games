@@ -1,0 +1,167 @@
+// Общие типы движка «живой книги».
+
+/** Прямоугольник вида камеры в координатах сцены: x, y, ширина, высота. */
+export type Rect = [number, number, number, number]
+
+export interface SceneDef {
+  id: string
+  /** Подпись места, которая появляется в тексте при смене сцены. */
+  title: string
+  size: [number, number]
+  /** Внутренняя SVG-разметка сцены. */
+  svg: string
+  /** Виды камеры. Обязателен вид `wide`. Вид с именем персонажа или предмета включается сам. */
+  views: Record<string, Rect>
+  /** Точки, в которых рисуются метки предметов для осмотра. */
+  hotspots: Record<string, [number, number]>
+}
+
+export interface SpeakerDef {
+  name: string
+  /** SVG-портрет (внутренняя разметка, поле 200×200). */
+  portrait?: string
+}
+
+export interface ChapterDef {
+  id: string
+  /** Узел сценария ink, с которого начинается глава. */
+  knot: string
+  num: string
+  title: string
+  part: string
+}
+
+export interface MeterDef {
+  id: string
+  name: string
+  hint: string
+  /** Скрыт, пока сценарий не откроет его тегом `unlock`. */
+  hidden?: boolean
+}
+
+export interface BookDef {
+  id: string
+  title: string
+  /** Заглавие на афише, по строкам. */
+  titleLines: string[]
+  authors: string
+  /** Авторы в родительном падеже: «роман … ». */
+  authorsGen: string
+  year: string
+  tagline: string
+  /** Что уже вышло: подпись на афише. */
+  scope: string
+  /** Иллюстрация афиши: SVG-разметка, поле 600×760. */
+  cover: string
+  storyUrl: string
+  chapters: ChapterDef[]
+  /** Главы, которые ещё не вышли (для оглавления). */
+  upcoming: { num: string; title: string }[]
+  scenes: Record<string, SceneDef>
+  speakers: Record<string, SpeakerDef>
+  meters: MeterDef[]
+  noteCategories: { id: string; name: string }[]
+}
+
+/** Скомпилированный сценарий (см. scripts/ink-compile.mjs). */
+export interface StoryData {
+  ink: Record<string, unknown>
+  /** Узел главы → ключи заметок, которые в ней можно собрать. */
+  notes: Record<string, string[]>
+  hash: string
+}
+
+export interface ViewState {
+  scene: string | null
+  /** Вариант освещения сцены: morning, evening, night… */
+  time: string | null
+  cam: string
+  flags: Record<string, string>
+  /** Подпись «дата · час» в углу сцены. */
+  clock: string | null
+}
+
+export interface LogEntry {
+  /** n — повествование, s — реплика, sign — вывеска, verse — стихи,
+   *  pick — выбор игрока, look — осмотр предмета, scene — смена места. */
+  k: 'n' | 's' | 'sign' | 'verse' | 'pick' | 'look' | 'scene'
+  t: string
+  who?: string
+  /** Текст дописан для игры (не цитата из книги). */
+  g?: boolean
+  /** Для выбора: совпал ли он с романом. */
+  canon?: boolean
+  think?: boolean
+}
+
+export interface UIChoice {
+  index: number
+  text: string
+  kind: 'opt' | 'hot' | 'next'
+  hot?: string
+  meter?: string
+  think?: boolean
+}
+
+export interface NoteData {
+  cat: string
+  title: string
+  text: string[]
+  ch: string
+}
+
+export interface DecisionRec {
+  ch: string
+  pick: string
+  canon: string
+  ok: boolean
+}
+
+export interface ChapterSummary {
+  decisions: DecisionRec[]
+  notesFound: number
+  notesTotal: number
+  hasNext: boolean
+}
+
+export type Vars = Record<string, number | string | boolean>
+
+export interface SaveData {
+  v: 1
+  book: string
+  hash: string
+  chapter: string | null
+  phase: 'card' | 'play' | 'end'
+  ink: string
+  view: ViewState
+  log: LogEntry[]
+  noting: string | null
+  notes: Record<string, NoteData>
+  decisions: DecisionRec[]
+  done: string[]
+  chapterVars: Record<string, Vars>
+  unlocked: string[]
+  at: number
+}
+
+export interface SaveStore {
+  read(bookId: string): SaveData | null
+  write(bookId: string, data: SaveData): void
+  clear(bookId: string): void
+}
+
+/** То, что движок сообщает интерфейсу. */
+export interface GameListener {
+  /** Полная перерисовка (после загрузки сохранения или начала главы). */
+  restore(view: ViewState, log: LogEntry[]): void
+  line(entry: LogEntry): void
+  view(view: ViewState, sceneChanged: boolean): void
+  fx(name: string): void
+  choices(list: UIChoice[]): void
+  waiting(): void
+  note(note: NoteData, isNew: boolean): void
+  meter(id: string, value: number, delta: number): void
+  unlock(id: string): void
+  chapterStart(ch: ChapterDef): void
+  chapterEnd(ch: ChapterDef, summary: ChapterSummary): void
+}
