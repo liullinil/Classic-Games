@@ -1,110 +1,270 @@
-// Действующие лица в объёме: одна внешность на все сцены.
+// Действующие лица в объёме: одна внешность на все сцены — по описаниям романа.
 
-import { puppet, type Pose, type Puppet, type PuppetParts } from '../../../src/stage3d/figure'
+import { doll, type Doll, type DollLook, type Pose } from '../../../src/stage3d/doll'
 import type { Kit, Opt } from '../../../src/stage3d/kit'
 
 /**
- * Ипполит Матвеевич: рост 185, сухощав, седое каре, усы параллельно линии стола,
- * пенсне с золотой дужкой, лунный жилет, люстриновый пиджачок.
+ * Ипполит Матвеевич: «рост доходил до ста восьмидесяти пяти сантиметров», «сухощавые ноги»,
+ * «пятьдесят два года»; «старомодное пенсне с золотой дужкой», «зверски пошевелил усами»,
+ * «шероховатый подбородок», «коротко остриженные алюминиевые волосы» («каре волос»),
+ * «лунный жилет, усыпанный мелкой серебряной звездой», «переливчатый люстриновый пиджачок»,
+ * «довоенные штучные брюки», завязанные «у щиколоток тесемками», «короткие мягкие сапоги
+ * с узкими квадратными носами», «запятнанная касторовая шляпа».
  */
-export function ippolit(k: Kit, x: number, z: number, pose: Pose = {}, look: Partial<Puppet> & { hat2?: boolean } = {}, o: Opt = {}): PuppetParts {
-  const { hat2, ...rest } = look
-  return puppet(
-    k,
-    {
-      h: 1.85,
-      build: 0.92,
-      coat: '#5f5a7c',
-      coatLen: 0.3,
-      front: '#cdd7e0',
-      legs: '#45424c',
-      boots: '#2e231c',
-      skin: '#dcbb9c',
-      hair: '#b9bfbf',
-      hairStyle: 'bob',
-      mustache: '#9da3a3',
-      mustacheW: 1.5,
-      glasses: 'pince',
-      hat: hat2 ? 'bowler' : 'none',
-      hatC: '#4a3f36',
-      ...rest,
-      pose,
-    },
-    x,
-    z,
-    o,
-  )
+export const IPPOLIT: DollLook = {
+  id: 'ipp',
+  h: 1.85,
+  build: 0.93,
+  thin: 0.8,
+  skin: '#d8b293',
+  face: { long: 1.12, jaw: 0.86, chin: 1.08, cheeks: -0.7, brow: 0.7, nose: { len: 1.4, tip: 0.95, width: 0.88 }, age: 0.8, ears: 0.15 },
+  hair: { color: '#b9bec0', style: 'crop' },
+  brows: '#9ea3a3',
+  stache: { color: '#a9aeae', style: 'walrus', size: 1.18 },
+  stubble: '#77736d',
+  eyes: { iris: '#5b6a73' },
+  pince: '#d7a03a',
+  outfit: {
+    top: 'jacket',
+    coat: '#5d587a',
+    shiny: true,
+    vest: '#cdd8e2',
+    vestStars: true,
+    shirt: '#efe8d8',
+    tie: '#2a2522',
+    legs: '#5a5760',
+    stripes: true,
+    tied: true,
+    boots: '#2f241d',
+    bootH: 0.13,
+    squareToe: true,
+  },
+}
+export const IPPOLIT_HAT: DollLook = { ...IPPOLIT, id: 'ipp-hat', hat: { type: 'felt', color: '#5b4c3e', band: '#2c241e', stains: true } }
+
+/**
+ * Гробовых дел мастер Безенчук: «тщедушная фигура», «комплекция мелкая»; «от долговременного
+ * употребления внутрь горячительных напитков глаза мастера были ярко-желтыми, как у кота,
+ * и горели неугасимым огнем»; картуз.
+ */
+export const BEZENCHUK: DollLook = {
+  id: 'bez',
+  h: 1.57,
+  build: 0.84,
+  thin: 0.7,
+  skin: '#d2a386',
+  face: { long: 0.96, jaw: 0.86, chin: 0.82, cheeks: -0.8, brow: 0.5, nose: { len: 0.85, tip: 1.65, width: 1.25, color: '#c4573f' }, age: 0.6, bags: 1, ears: 0.85 },
+  hair: { color: '#5c4931', style: 'thin' },
+  brows: '#4a3a28',
+  stubble: '#4a4038',
+  eyes: { iris: '#f4c31a', glow: '#ffb000' },
+  outfit: { top: 'jacket', coat: '#4c5359', kosovorotka: true, shirt: '#a8362a', legs: '#3a332b', boots: '#1d1915', bootH: 0.3 },
+  hat: { type: 'cap', color: '#2b2521', band: '#1a1613' },
+}
+export const BEZENCHUK_TULUP: DollLook = {
+  ...BEZENCHUK,
+  id: 'bez-tulup',
+  build: 0.9,
+  outfit: { top: 'tulup', coat: '#8a6a45', len: 0.62, fur: '#e3d7bd', sash: '#3d2b21', legs: '#3a332b', boots: '#1d1915', bootH: 0.3 },
 }
 
-/** Гробовых дел мастер Безенчук: комплекция мелкая, глаза жёлтые, как у кота, нос красный. */
-export function bezenchuk(k: Kit, x: number, z: number, pose: Pose = {}, look: { tulup?: boolean; bare?: boolean } = {}, o: Opt = {}): PuppetParts {
-  return puppet(
-    k,
-    {
-      h: 1.56,
-      build: look.tulup ? 1.08 : 0.9,
-      coat: look.tulup ? '#a37c4c' : '#566069',
-      coatLen: look.tulup ? 0.72 : 0.22,
-      front: look.tulup ? '#e6d9bb' : '#7a3328',
-      legs: '#2e2925',
-      skin: '#d3a98a',
-      hat: look.bare ? 'none' : 'cap',
-      hatC: '#231e1b',
-      hair: look.bare ? '#2a2420' : undefined,
-      eyes: '#ffd21f',
-      nose: '#c2523d',
-      pose,
-    },
-    x,
-    z,
-    o,
-  )
+/** Трое владельцев похоронного бюро «Нимфа»: поддёвки, сапоги, картузы. */
+const NYMPH: Omit<DollLook, 'id' | 'h'> = {
+  skin: '#d6b090',
+  hair: { color: '#3b2b1f', style: 'bowl' },
+  brows: '#3b2b1f',
+  eyes: { iris: '#4a3b2e' },
+  outfit: { top: 'poddevka', coat: '#283130', len: 0.74, legs: '#222729', boots: '#141210', bootH: 0.32 },
+  hat: { type: 'cap', color: '#1d1a17', band: '#121010' },
 }
+export const NYMPHS: DollLook[] = [
+  { ...NYMPH, id: 'nym1', h: 1.7, face: { cheeks: 0.5, jaw: 1.1, nose: { tip: 1.25 }, age: 0.4 }, stache: { color: '#3b2b1f', style: 'brush', size: 1.1 } },
+  { ...NYMPH, id: 'nym2', h: 1.63, belly: 0.65, face: { cheeks: 1, double: 0.7, jaw: 1.15, nose: { tip: 1.4 }, age: 0.5 }, beard: { color: '#3b2b1f', style: 'full', size: 0.9 } },
+  { ...NYMPH, id: 'nym3', h: 1.83, thin: 0.45, face: { long: 1.12, jaw: 0.95, cheeks: -0.4, nose: { len: 1.2 }, age: 0.45, ears: 0.5 }, stache: { color: '#3b2b1f', style: 'walrus', size: 0.8 } },
+]
 
-/** Один из трёх владельцев «Нимфы». */
-export function nymph(k: Kit, x: number, z: number, pose: Pose = {}, o: Opt = {}): PuppetParts {
-  return puppet(
-    k,
-    { h: 1.7, coat: '#27302d', coatLen: 0.82, legs: '#1c2220', hat: 'cap', hatC: '#161412', mustache: '#3a2a1e', mustacheW: 1.1, skin: '#d9b697', pose },
-    x,
-    z,
-    o,
-  )
-}
-
-/** Клавдия Ивановна: маленькая, в теле, усы — кисточки для бритья. */
-export function klavdia(k: Kit, x: number, z: number, pose: Pose = {}, look: Partial<Puppet> = {}, o: Opt = {}): PuppetParts {
-  return puppet(
-    k,
-    {
-      h: 1.5,
-      build: 1.15,
-      belly: 0.7,
-      coat: '#5b3f55',
-      coatLen: 1,
-      front: '#8a5a3c',
-      legs: '#3a2a36',
-      skin: '#dcb596',
-      hat: 'bonnet',
-      hatC: '#f1ebdc',
-      mustache: '#8f8478',
-      mustacheW: 0.9,
-      ...look,
-      pose,
-    },
-    x,
-    z,
-    o,
-  )
+/**
+ * Клавдия Ивановна, тёща: «голос у нее был такой силы и густоты…»; «под носом у нее выросли усы,
+ * и каждый ус был похож на кисточку для бритья»; «чепец интенсивно абрикосового цвета».
+ */
+export const KLAVDIA: DollLook = {
+  id: 'klav',
+  h: 1.52,
+  female: true,
+  build: 1.06,
+  belly: 0.85,
+  skin: '#dbb396',
+  face: { cheeks: 0.9, double: 1, jaw: 1.12, chin: 0.9, age: 0.9, nose: { tip: 1.25 }, lips: '#b06a5c' },
+  hair: { color: '#a29d93', style: 'bun' },
+  brows: '#8d877b',
+  stache: { color: '#8f8478', style: 'tufts', size: 1.15 },
+  eyes: { iris: '#4a3e34' },
+  outfit: { top: 'dress', coat: '#4a3646', shawl: '#6e5b4b', legs: '#3a2a36', boots: '#1c1915', bootH: 0 },
+  hat: { type: 'bonnet', color: '#f0a35b' },
 }
 
 /** Мадам Кузнецова, агрономша. */
-export function kuznetsova(k: Kit, x: number, z: number, pose: Pose = {}, o: Opt = {}): PuppetParts {
-  return puppet(
-    k,
-    { h: 1.62, build: 1.02, belly: 0.25, coat: '#8a5a52', coatLen: 1, front: '#e9e1cd', legs: '#3a2a26', skin: '#e2c0a2', hat: 'kerchief', hatC: '#3d5a6c', pose },
-    x,
-    z,
-    o,
-  )
+export const KUZNETSOVA: DollLook = {
+  id: 'kuz',
+  h: 1.62,
+  female: true,
+  belly: 0.35,
+  skin: '#e0bea0',
+  face: { cheeks: 0.5, age: 0.35 },
+  brows: '#5a4634',
+  eyes: { iris: '#3e4a52' },
+  outfit: { top: 'dress', coat: '#7d5650', apron: '#e9e1cd', legs: '#3a2a26', boots: '#2a211b', bootH: 0 },
+  hat: { type: 'kerchief', color: '#3d5a6c' },
+}
+
+/** Агроном Кузнецов: «вместе с мужем, бородатым агрономом». */
+export const AGRONOM: DollLook = {
+  id: 'agro',
+  h: 1.76,
+  belly: 0.3,
+  skin: '#d9b392',
+  face: { cheeks: 0.3, age: 0.45, brow: 0.5 },
+  hair: { color: '#5a4632', style: 'crop' },
+  brows: '#4a3a28',
+  beard: { color: '#5a4632', style: 'spade', size: 1.1 },
+  stache: { color: '#5a4632', style: 'brush', size: 1.2 },
+  eyes: { iris: '#4a5a52' },
+  outfit: { top: 'jacket', coat: '#6b6450', vest: '#4a4438', shirt: '#e6dfcc', legs: '#4f4a40', boots: '#2a211b', bootH: 0.3 },
+}
+
+/**
+ * Отец Федор: «пышущий жаром священник церкви Фрола и Лавра»; выбегает, «придерживая
+ * правой рукой рясу».
+ */
+export const FYODOR: DollLook = {
+  id: 'fyodor',
+  h: 1.74,
+  build: 0.95,
+  skin: '#dca88a',
+  face: { long: 1.05, cheeks: 0.2, age: 0.4, brow: 0.4, nose: { len: 1.1, color: '#cf8a74' }, lips: '#b8675a' },
+  hair: { color: '#6b5034', style: 'long' },
+  brows: '#5a4228',
+  beard: { color: '#6b5034', style: 'spade', size: 1.25 },
+  stache: { color: '#6b5034', style: 'walrus', size: 0.85 },
+  eyes: { iris: '#5a4a3a' },
+  outfit: { top: 'poddevka', coat: '#24201f', len: 0.97, legs: '#24201f', boots: '#141210', bootH: 0.3 },
+  hat: { type: 'felt', color: '#1c1917', band: '#100e0d' },
+}
+
+/** Палаточник Прусис, «бывший пролетарий умственного труда». */
+export const PRUSIS: DollLook = {
+  id: 'prusis',
+  h: 1.68,
+  thin: 0.5,
+  skin: '#d6b090',
+  face: { long: 1.08, cheeks: -0.4, age: 0.5, nose: { len: 1.15 } },
+  hair: { color: '#4a3c30', style: 'thin' },
+  brows: '#3a2e24',
+  stache: { color: '#4a3c30', style: 'brush', size: 0.8 },
+  eyes: { iris: '#4a4a44' },
+  pince: '#2a2420',
+  outfit: { top: 'jacket', coat: '#5b5a52', shirt: '#e6dfcc', tie: '#3a2a26', legs: '#45433e', boots: '#2a211b', bootH: 0 },
+  hat: { type: 'cap', color: '#3b3732' },
+}
+
+/** Новобрачные и свидетель в загсе. */
+export const GROOM: DollLook = {
+  id: 'groom',
+  h: 1.73,
+  skin: '#dcb593',
+  face: { age: 0.05, cheeks: 0.2, jaw: 1.05 },
+  hair: { color: '#6a4a2c', style: 'crop' },
+  brows: '#5a3e24',
+  eyes: { iris: '#4a5a6a' },
+  outfit: { top: 'jacket', coat: '#3f4652', kosovorotka: true, shirt: '#e8e1cf', legs: '#3a3f48', boots: '#1d1915', bootH: 0.3 },
+  hat: { type: 'cap', color: '#2c3038' },
+}
+export const BRIDE: DollLook = {
+  id: 'bride',
+  h: 1.6,
+  female: true,
+  skin: '#e2c0a2',
+  face: { age: 0, cheeks: 0.4, chin: 0.9, lips: '#c06a5c' },
+  hair: { color: '#7a5634', style: 'bun' },
+  brows: '#6a4a2c',
+  eyes: { iris: '#4a5a6a' },
+  outfit: { top: 'dress', coat: '#8a7a6a', shawl: '#c8321f', legs: '#3a2a26', boots: '#2a211b', bootH: 0 },
+  hat: { type: 'kerchief', color: '#efe8d8' },
+}
+export const WITNESS: DollLook = {
+  id: 'witness',
+  h: 1.7,
+  belly: 0.2,
+  skin: '#d4ab8a',
+  face: { age: 0.5, cheeks: 0.2, nose: { tip: 1.3 } },
+  hair: { color: '#4a3a2a', style: 'bowl' },
+  brows: '#3a2a1e',
+  stubble: '#4a4038',
+  stache: { color: '#4a3a2a', style: 'brush' },
+  eyes: { iris: '#4a3b2e' },
+  outfit: { top: 'jacket', coat: '#5a4e40', kosovorotka: true, shirt: '#8a8f7a', legs: '#3a332b', boots: '#1d1915', bootH: 0.32 },
+  hat: { type: 'cap', color: '#2b2521' },
+}
+
+/** Горожанин и горожанка — для толпы на площади. */
+export const TOWNSMAN: DollLook = {
+  id: 'townsman',
+  h: 1.71,
+  skin: '#d4ae8e',
+  face: { age: 0.35, cheeks: 0.1 },
+  hair: { color: '#3b2b1f', style: 'bowl' },
+  brows: '#3b2b1f',
+  stache: { color: '#3b2b1f', style: 'brush', size: 0.9 },
+  eyes: { iris: '#4a3b2e' },
+  outfit: { top: 'jacket', coat: '#4a4a46', kosovorotka: true, shirt: '#d8d2c0', legs: '#35332f', boots: '#1d1915', bootH: 0.3 },
+  hat: { type: 'cap', color: '#26231f' },
+}
+export const TOWNSWOMAN: DollLook = {
+  id: 'townswoman',
+  h: 1.58,
+  female: true,
+  belly: 0.3,
+  skin: '#dcb898',
+  face: { age: 0.4, cheeks: 0.5 },
+  brows: '#4a3a28',
+  eyes: { iris: '#4a3e34' },
+  outfit: { top: 'dress', coat: '#5a4a4a', shawl: '#8a7a5a', legs: '#3a2a26', boots: '#2a211b', bootH: 0 },
+  hat: { type: 'kerchief', color: '#6a6a5a' },
+}
+
+/** Пожарный обоза. */
+export const FIREMAN: DollLook = {
+  id: 'fire',
+  h: 1.74,
+  skin: '#cfae92',
+  face: { jaw: 1.05, age: 0.3 },
+  brows: '#3a2a1e',
+  stache: { color: '#3a2a1e', style: 'walrus', size: 0.9 },
+  eyes: { iris: '#4a3b2e' },
+  outfit: { top: 'jacket', coat: '#4f5a64', buttons: '#c7a23c', legs: '#cfc6a8', boots: '#141210', bootH: 0.32 },
+  hat: { type: 'helmet', color: '#c7a23c' },
+}
+
+export function ippolit(k: Kit, x: number, z: number, pose: Pose = {}, look: { hat?: boolean } = {}, o: Opt = {}): Doll {
+  return doll(k, look.hat ? IPPOLIT_HAT : IPPOLIT, x, z, pose, o)
+}
+
+export function bezenchuk(k: Kit, x: number, z: number, pose: Pose = {}, look: { tulup?: boolean } = {}, o: Opt = {}): Doll {
+  return doll(k, look.tulup ? BEZENCHUK_TULUP : BEZENCHUK, x, z, pose, o)
+}
+
+export function nymph(k: Kit, i: number, x: number, z: number, pose: Pose = {}, o: Opt = {}): Doll {
+  return doll(k, NYMPHS[i % 3], x, z, pose, o)
+}
+
+export function klavdia(k: Kit, x: number, z: number, pose: Pose = {}, o: Opt = {}): Doll {
+  return doll(k, KLAVDIA, x, z, pose, o)
+}
+
+export function kuznetsova(k: Kit, x: number, z: number, pose: Pose = {}, o: Opt = {}): Doll {
+  return doll(k, KUZNETSOVA, x, z, pose, o)
+}
+
+export function fireman(k: Kit, x: number, z: number, pose: Pose = {}, o: Opt = {}): Doll {
+  return doll(k, FIREMAN, x, z, pose, o)
 }

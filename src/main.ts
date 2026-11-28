@@ -26,13 +26,17 @@ async function fontsReady(): Promise<void> {
 }
 
 void fontsReady().then(() => {
-  if (query.has('lab')) {
+  if (query.has('dolls')) {
+    void import('./ui/dolls').then((m) => m.dollsPage(root, query))
+  } else if (query.has('lab')) {
     // Лаборатория стилей: одна сцена в разных манерах
     void import('./ui/lab').then((m) => m.lab(root, book, query))
-  } else if (import.meta.env.DEV && (query.has('scene') || query.has('portraits') || query.has('cover'))) {
+  } else if (import.meta.env.DEV && (query.has('scene') || query.has('s3d') || query.has('portraits') || query.has('cover'))) {
     // Режим художника: ?scene=street&time=morning&cam=bezdoor&f=bez:door&hot=1   (&flat=1 — плоская версия)
     void import('./ui/preview').then((m) => m.preview(root, book, query))
   } else {
     void boot(root, book)
+    // куклы лепятся в фоне, пока на экране заставка
+    window.setTimeout(() => void import('./ui/stage').then((s) => s.warmup(book)), 400)
   }
 })

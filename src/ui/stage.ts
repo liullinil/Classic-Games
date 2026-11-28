@@ -20,6 +20,15 @@ function webgl2(): boolean {
   }
 }
 
+/** Заранее подгрузить объёмный движок и вылепить всех кукол книги — пока игрок читает заставку. */
+export function warmup(book: BookDef): void {
+  if (!book.scenes3d || !webgl2()) return
+  void Promise.all([import('../stage3d/doll'), book.scenes3d()]).then(([dl, scenes]) => {
+    const looks = Object.values(scenes).flatMap((sc) => sc.cast ?? [])
+    return dl.prepareLooks(looks)
+  })
+}
+
 export class Stage {
   readonly el: HTMLElement
   onTap: (() => void) | null = null
@@ -38,7 +47,14 @@ export class Stage {
   private style: Style3D | null = null
   private webgl: boolean
   /** Объёмный движок и сцены подгружаются только когда понадобятся. */
-  private three: { Diorama: typeof Diorama; scenes: Record<string, Scene3D> } | null = null
+  private three: {
+    Diorama: typeof Diorama
+    scenes: Record<string, Scene3D>
+    prepare: (looks: NonNullable<Scene3D['cast']>) => Promise<void>
+    ready: (looks: NonNullable<Scene3D['cast']>) => boolean
+  } | null = null
+  /** Сцена, чьи куклы сейчас лепятся. */
+  private preparing: Scene3D | null = null
   private loading3d = false
   private lastView: ViewState | null = null
   private cam: Cam = { x: 0, y: 0, s: 1 }
@@ -68,6 +84,7 @@ export class Stage {
       h('div', { class: 'stage-grain' }),
       h('div', { class: 'stage-ui' }, this.clockEl, this.speakerEl, this.toastsEl),
     )
+    if (this.webgl) this.el.classList.add('photo')
     new ResizeObserver(() => this.layout(true)).observe(this.el)
     this.bindPointer()
   }
@@ -76,7 +93,23 @@ export class Stage {
   apply(view: ViewState, opts: { instant?: boolean; sceneChanged?: boolean } = {}): void {
     this.lastView = view
     if (this.webgl && !this.three) this.load3d()
-    const def3 = this.three && view.scene ? (this.three.scenes[view.scene] ?? null) : null
+    let def3 = this.three && view.scene ? (this.three.scenes[view.scene] ?? null) : null
+    // куклы ещё лепятся — сцену покажем, как только они будут готовы
+    if (def3?.cast && this.three && !this.three.ready(def3.cast)) {
+      if (this.preparing !== def3) {
+        this.preparing = def3
+        const wanted = def3
+        void this.three.prepare(def3.cast).then(() => {
+          if (this.preparing === wanted) this.preparing = null
+          if (this.lastView?.scene === wanted.id) this.apply(this.lastView, { instant: true, sceneChanged: this.def3 !== wanted })
+        })
+      }
+      if (this.def3) {
+        this.camName = view.cam || 'wide'
+        return
+      }
+      def3 = null
+    }
     this.camName = view.cam || 'wide'
     this.tempName = null
     this.clockEl.hidden = !view.clock
@@ -121,9 +154,9 @@ export class Stage {
   private load3d(): void {
     if (this.loading3d || !this.book.scenes3d) return
     this.loading3d = true
-    Promise.all([import('../stage3d/diorama'), this.book.scenes3d()])
-      .then(([m, scenes]) => {
-        this.three = { Diorama: m.Diorama, scenes }
+    Promise.all([import('../stage3d/diorama'), import('../stage3d/doll'), this.book.scenes3d()])
+      .then(([m, dl, scenes]) => {
+        this.three = { Diorama: m.Diorama, scenes, prepare: dl.prepareLooks, ready: dl.looksReady }
         if (this.lastView) this.apply(this.lastView, { instant: true, sceneChanged: true })
       })
       .catch((e) => {

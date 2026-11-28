@@ -3,6 +3,7 @@
 // рисованная заливка с контуром, пиксели, гравюра, плакат, театр теней.
 
 import * as THREE from 'three'
+import type { DollLook } from './doll-parts'
 import { Kit, type Flags, type V3 } from './kit'
 import { softDisc } from './textures'
 
@@ -49,6 +50,8 @@ export interface Scene3D {
   fov?: number
   /** Область, где нужны тени: центр и половина размера. */
   shadow?: { center: V3; size: number }
+  /** Куклы сцены — их лепят заранее, в фоновых потоках. */
+  cast?: DollLook[]
 }
 
 /** Манера изображения. */
@@ -256,7 +259,7 @@ export class Diorama {
     this.renderer = new THREE.WebGLRenderer({ canvas: this.canvas, antialias: false, alpha: false, powerPreference: 'high-performance' })
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, window.innerWidth < 800 ? 1.75 : 2))
     this.renderer.shadowMap.enabled = true
-    this.renderer.shadowMap.type = THREE.PCFSoftShadowMap
+    this.renderer.shadowMap.type = THREE.PCFShadowMap
     this.rt = this.makeTarget(4, 4)
 
     this.skyCanvas.width = 4

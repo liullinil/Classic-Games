@@ -2,13 +2,26 @@
 //   ?scene=street&time=morning&cam=bez&f=bez:door,nym:gate&hot=1&who=bez
 //   ?portraits=1
 //   ?cover=1
+//   ?s3d=bedroom&time=morning&cam=kl&f=kl:1&hot=1 — объёмная сцена прямо из файла books/<книга>/art3d/<id>.ts (до регистрации)
 
 import type { BookDef, UIChoice } from '../engine/types'
+import type { Scene3D } from '../stage3d/diorama'
 import { h, portraitSvg } from './dom'
 import { Stage } from './stage'
 
-export function preview(root: HTMLElement, book: BookDef, q: URLSearchParams): void {
+const files3d = import.meta.glob('../../books/*/art3d/*.ts')
+
+export async function preview(root: HTMLElement, book: BookDef, q: URLSearchParams): Promise<void> {
   root.innerHTML = ''
+  if (q.has('s3d')) {
+    const id = q.get('s3d')!
+    const key = Object.keys(files3d).find((k) => k.endsWith('/' + id + '.ts'))
+    if (!key) throw new Error('нет файла сцены ' + id)
+    const mod = (await files3d[key]()) as Record<string, unknown>
+    const def = Object.values(mod).find((v) => !!v && typeof v === 'object' && 'build' in (v as object) && 'views' in (v as object)) as Scene3D
+    book = { ...book, scenes3d: () => Promise.resolve({ [def.id]: def }) }
+    q.set('scene', def.id)
+  }
   if (q.has('portraits')) {
     const grid = h('div', { style: 'position:absolute;inset:0;overflow:auto;padding:24px;display:flex;flex-wrap:wrap;gap:22px;align-content:flex-start' })
     for (const [id, sp] of Object.entries(book.speakers)) {

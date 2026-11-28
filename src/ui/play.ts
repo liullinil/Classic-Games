@@ -46,7 +46,7 @@ export class PlayScreen implements GameListener {
     private readonly host: PlayHost,
   ) {
     // До выбора стиля игра идёт в бумажной манере; объёмные сцены — в «лаборатории стилей» (?lab).
-    this.stage = new Stage(book, { flat: true })
+    this.stage = new Stage(book)
     // Касание картинки: «дальше», а если ждать нечего — вернуть камеру к общему виду.
     this.stage.onTap = () => {
       if (this.waitingTap) this.advance()

@@ -5,10 +5,11 @@
 
 import * as THREE from 'three'
 import type { Scene3D, TimePreset } from '../../../src/stage3d/diorama'
-import { ARMS, puppet } from '../../../src/stage3d/figure'
+import { beast } from '../../../src/stage3d/beast'
+import { ARMS } from '../../../src/stage3d/doll'
 import { coffin, fence, pole, roof, tree, wall, weeds, windowUnit, wire, type Kit } from '../../../src/stage3d/kit'
 import { canvasTex, mud, planks, plaster, roofTin, signTex } from '../../../src/stage3d/textures'
-import { bezenchuk, ippolit, nymph } from './cast'
+import { BEZENCHUK, BEZENCHUK_TULUP, FIREMAN, IPPOLIT_HAT, NYMPHS, bezenchuk, fireman, ippolit, nymph } from './cast'
 
 const INK = '#1c1915'
 const PAPER = '#efe6d0'
@@ -197,8 +198,10 @@ function bezShop(k: Kit): THREE.Group {
   k.box(0.1, 2.05, 1.1, k.mat('#4a3324', { rough: 1 }), 4.86, 0.12, -0.65, { parent: g })
   coffin(k, 1.8, k.mat('#3b2a1d', { rough: 0.9 }), 4.1, 0.12, -1.7, { parent: g, trim: k.mat('#6b4d31', { rough: 0.9 }) })
   k.box(1.6, 0.12, 0.45, k.mat('#8a7350', { rough: 1 }), 4.3, 0, 0.24, { parent: g })
-  k.litPane(1.1, 1.0, 6.65, 1.65, -0.2, ['dusk', 'moon'], { parent: g })
+  k.litPane(1.1, 1.0, 6.65, 1.65, -0.2, ['dusk', 'moon', 'night'], { parent: g })
   k.lamp(-3.3, 1.6, 0.9, '#ffb060', 5, 7, ['dusk', 'moon'])
+  // глубокой ночью у мастера ещё теплится окно — свет ложится на мостки
+  k.lamp(-3.6, 1.7, 1.6, '#ffb060', 9, 11, ['night'])
   k.bake(g)
   // вывеска — висит криво, ночью её треплет ветер
   const sign = board(
@@ -400,97 +403,157 @@ function lot(k: Kit): THREE.Group {
     0.62,
     { rz: 8, rx: -13, frame: '#5e2c16' },
   )
-  // палевый телёнок нежно лижет вывеску
-  const c = k.group(26.5, 0, 0.95)
-  const pale = k.mat('#dcc68a', { rough: 1 })
-  const paleD = k.mat('#c9b071', { rough: 1 })
-  k.ball(0.3, pale, 0, 0.66, 0, { parent: c, scale: [1.75, 1, 0.9] })
-  for (const [lx, lz] of [[-0.36, -0.14], [-0.3, 0.16], [0.36, -0.14], [0.42, 0.16]]) {
-    k.cyl(0.055, 0.045, 0.5, lx < 0 ? pale : paleD, lx, 0.02, lz, { parent: c })
-    k.box(0.1, 0.05, 0.12, k.mat('#2a2119'), lx, 0, lz, { parent: c })
-  }
-  k.tube([[0.5, 0.74, 0], [0.62, 0.6, 0], [0.6, 0.34, 0]], 0.018, paleD, { parent: c })
-  const head = k.group(-0.46, 0.78, 0, { parent: c })
-  k.cyl(0.13, 0.16, 0.36, pale, 0, -0.08, 0, { parent: head, rz: 62 })
-  k.ball(0.16, pale, -0.32, 0.08, 0, { parent: head, scale: [1.35, 0.95, 0.9] })
-  k.ball(0.09, k.mat('#efe0b4', { rough: 1 }), -0.5, 0.04, 0, { parent: head, scale: [1.1, 0.9, 0.9] })
-  k.ball(0.022, k.mat(INK), -0.36, 0.14, 0.13, { parent: head, cast: false })
-  k.box(0.1, 0.02, 0.07, paleD, -0.22, 0.2, 0.13, { parent: head, rz: -30 })
-  const tongue = k.box(0.14, 0.02, 0.05, k.mat('#d9837a', { rough: 0.6 }), -0.6, 0.0, 0, { parent: head })
-  k.anim((t) => {
-    head.rotation.z = Math.sin(t * 4.2) * 0.07
-    tongue.position.x = -0.6 - Math.max(0, Math.sin(t * 4.2)) * 0.05
-  })
-  return c
+  // «палевый теленок … нежно лизал поржавевшую вывеску»
+  const calf = beast(k, { kind: 'calf', coat: '#d8c288', muzzle: '#efe2bf' }, 26.5, 0.95)
+  calf.lick = 0.7
+  return calf.root
 }
 
 // ───────────── люди ─────────────
 
+const smooth = (a: number, b: number, x: number) => {
+  const t = Math.min(1, Math.max(0, (x - a) / (b - a)))
+  return t * t * (3 - 2 * t)
+}
+
 function people(k: Kit): void {
-  // утро и вечер: трое у врат «Нимфы»
-  const gateTrio = k.group()
-  const trio = [-15.6, -14.5, -13.4].map((x) => nymph(k, x, 1.05, { armL: ARMS.front, armR: ARMS.front }, { parent: gateTrio }))
-  k.when((f) => f.nym === 'gate', gateTrio)
-  k.fx('bow', 3.2, (p) => {
-    trio.forEach((n, i) => {
-      const q = Math.max(0, Math.min(1, p * 1.15 - i * 0.05))
-      n.torso.rotation.x = Math.sin(q * Math.PI * 2 - Math.PI / 2) * 0.5 * 0.42 + 0.21
-      if (p >= 1) n.torso.rotation.x = 0
+  // ── «нимфы»: у врат (утро, вечер), на корточках у чугунного горшочка, навытяжку (сумерки) ──
+  const nym = [0, 1, 2].map((i) => nymph(k, i, -15.6 + i * 1.1, 1.05, { armL: ARMS.front, armR: ARMS.front }))
+  const pot = k.group(5.6, 0, 1.55)
+  k.cyl(0.2, 0.14, 0.22, k.mat('#17120f', { rough: 0.7, metal: 0.4 }), 0, 0, 0, { parent: pot })
+  k.cyl(0.18, 0.18, 0.02, k.mat('#8a7a55', { rough: 1 }), 0, 0.2, 0, { parent: pot })
+  const steel = k.mat('#b9b2a0', { rough: 0.35, metal: 0.7 })
+  const spoons = nym.map((d) => {
+    const sp = k.group(0, -0.105, 0.035, { parent: d.armR.c })
+    k.box(0.01, 0.14, 0.005, steel, 0, -0.07, 0, { parent: sp, rx: -62 })
+    k.ball(0.022, steel, 0, -0.075, 0.12, { parent: sp, scale: [1, 0.35, 1.4] })
+    return sp
+  })
+  const SQUAT: [number, number, number][] = [
+    [4.85, 1.3, 68],
+    [5.6, 0.82, 0],
+    [6.35, 1.3, -68],
+  ]
+  let nymSt = '-'
+  k.flagHooks.push((f) => {
+    const st = f.nym ?? ''
+    if (st === nymSt) return
+    nymSt = st
+    pot.visible = st === 'squat'
+    nym.forEach((d, i) => {
+      d.root.visible = st === 'gate' || st === 'squat' || st === 'line'
+      spoons[i].visible = st === 'squat'
+      if (st === 'gate') d.place(-15.6 + i * 1.1, 1.05).set({ turn: 10 - i * 10, bow: 0, head: [0, 3], armL: ARMS.front, armR: ARMS.front, legL: [0, 3, 0], legR: [0, 3, 0] })
+      else if (st === 'squat') {
+        const [x, z, turn] = SQUAT[i]
+        d.place(x, z).set({ turn, squat: true, armL: ARMS.lap, armR: ARMS.reach, head: [0, 14] })
+      } else if (st === 'line') {
+        // «при виде Ипполита Матвеевича гробовщики вытянулись, как солдаты»
+        d.place(4.6 + i, 1.2).set({ turn: 0, bow: -3, head: [0, -4], armL: [0, 3, 4, 0], armR: [0, 3, 4, 0], legL: [0, 2, 0], legR: [0, 2, 0] })
+      }
     })
   })
-  // сумерки: на корточках у чугунного горшочка
-  const squat = k.group()
-  nymph(k, 4.7, 1.25, { sit: true, turn: 60, bow: 24, armR: ARMS.reach, armL: ARMS.lap }, { parent: squat })
-  nymph(k, 5.6, 0.75, { sit: true, turn: 0, bow: 24, armR: ARMS.reach, armL: ARMS.lap }, { parent: squat })
-  nymph(k, 6.5, 1.25, { sit: true, turn: -60, bow: 24, armL: ARMS.reach, armR: ARMS.lap }, { parent: squat })
-  k.cyl(0.2, 0.14, 0.22, k.mat('#17120f', { rough: 0.7, metal: 0.4 }), 5.6, 0.14, 1.5, { parent: squat })
-  k.cyl(0.17, 0.17, 0.02, k.mat('#8a7a55', { rough: 1 }), 5.6, 0.34, 1.5, { parent: squat })
-  k.when((f) => f.nym === 'squat', squat)
-  const line = k.group()
-  for (const x of [4.6, 5.6, 6.6]) nymph(k, x, 1.2, {}, { parent: line })
-  k.when((f) => f.nym === 'line', line)
-
-  // Безенчук
-  const atDoor = bezenchuk(k, -4.82, 0.72, { lean: 7, armL: ARMS.crossed, armR: ARMS.crossedB, head: [-8, 4] })
-  k.when((f) => f.bez === 'door', atDoor.root)
-  const follow = bezenchuk(k, -11.6, 2.4, { turn: -62, armR: ARMS.wave })
-  k.when((f) => f.bez === 'follow', follow.root)
+  // «облизывая ложки, ели из чугунного горшочка гречневую кашу»
   k.anim((t) => {
-    follow.armR.rotation.x = -2.75 + Math.sin(t * 5) * 0.25
+    if (nymSt !== 'squat') return
+    nym.forEach((d, i) => {
+      const q = (t * 0.4 + i * 0.37) % 1
+      const up = smooth(0.2, 0.42, q) * (1 - smooth(0.78, 0.95, q))
+      d.v.armR0 = 52 - up * 6
+      d.v.armR1 = -6 - up * 10
+      d.v.armR2 = 52 + up * 82
+      d.v.headX = 18 - up * 16
+      if (q > 0.45 && q < 0.5) d.say(0.6)
+    })
   })
-  const atGate = bezenchuk(k, 1.85, 0.8, { lean: -8, armR: ARMS.chest, head: [14, 0] })
-  k.ball(0.07, k.mat('#c8a058', { rough: 1 }), 0.02, 1.02, 0.36, { parent: atGate.root, scale: [1.5, 0.8, 1] }) // хлеб
-  k.ball(0.04, k.mat('#efe9cf', { rough: 0.6 }), -0.24, 0.72, 0.1, { parent: atGate.root }) // лук
-  k.when((f) => f.bez === 'gate' || f.nym === 'line', atGate.root)
+  // «враз поклонились»
+  k.fx('bow', 3.4, (p) => {
+    if (nymSt !== 'gate') return
+    nym.forEach((d, i) => {
+      const q = Math.min(1, Math.max(0, p * 1.2 - i * 0.07))
+      const b = Math.pow(Math.sin(Math.PI * q), 0.7)
+      d.v.bow = 42 * b
+      d.v.headX = 3 + 12 * b
+      d.v.armL2 = 58 - 26 * b
+      d.v.armR2 = 58 - 26 * b
+    })
+  })
 
-  // при луне: картуз прижат к груди
-  const moon = bezenchuk(k, -3.2, 5.6, { armR: ARMS.chest, head: [0, -8] }, { bare: true })
-  k.cyl(0.11, 0.11, 0.07, k.mat('#231e1b', { rough: 1 }), 0, 1.06, 0.2, { parent: moon.root, rx: 80 })
-  k.when((f) => f.bez === 'moon' || f.bez === 'away', moon.root)
-  let awayT = -1
+  // ── Безенчук ──
+  const bez = bezenchuk(k, -4.82, 0.72)
+  const bread = k.ball(0.06, k.mat('#c8a058', { rough: 1 }), 0, -0.11, 0.05, { parent: bez.armR.c, scale: [1.4, 0.8, 1] })
+  const onion = k.ball(0.035, k.mat('#efe9cf', { rough: 0.6 }), 0, -0.1, 0.04, { parent: bez.armL.c })
+  let bezSt = '-'
+  let stagger = false
+  const stateOf = (f: Record<string, string>) =>
+    ['door', 'follow', 'moon', 'away'].includes(f.bez) ? f.bez : f.bez === 'gate' || f.nym === 'line' ? 'gate' : ''
   k.flagHooks.push((f) => {
-    awayT = f.bez === 'away' ? 0 : -1
-    if (f.bez !== 'away') {
-      moon.root.position.set(-3.2, 0, 5.6)
-      moon.root.rotation.set(0, 0, 0)
+    const st = stateOf(f)
+    if (st === bezSt) return
+    const was = bezSt
+    bezSt = st
+    bez.root.visible = st !== ''
+    bread.visible = onion.visible = st === 'gate'
+    bez.sway = 0.55
+    stagger = false
+    if (st !== 'moon' && st !== 'away') bez.hat(false)
+    if (st === 'door') {
+      // «прислонясь к дверному косяку и скрестив руки»
+      bez.place(-4.82, 0.72).set({ turn: 14, lean: 6, bow: 0, armL: ARMS.crossed, armR: ARMS.crossedB, head: [-12, 4] })
+    } else if (st === 'follow') {
+      bez.place(-11.6, 2.4).set({ turn: -62, lean: 0, armL: ARMS.down, armR: ARMS.wave, head: [24, -4] })
+    } else if (st === 'gate') {
+      // «прислонясь к еловым воротам, закусывал хлебом и луком»
+      bez.place(1.85, 0.8).set({ turn: 16, lean: -7, armR: ARMS.chest, armL: [24, -10, 74, 0], head: [14, 0] })
+    } else if (st === 'moon') {
+      // «прижимая к груди картуз»
+      bez.place(-3.2, 5.6).set({ turn: 0, lean: 0, armR: ARMS.chest, armL: ARMS.down, head: [0, -8] })
+      bez.hat(true, 'R')
+    } else if (st === 'away') {
+      // «балансируя картузом, но все же шатаясь, отправился восвояси»
+      if (was !== 'moon') {
+        bez.place(-3.2, 5.6)
+        bez.hat(true, 'R')
+      }
+      bez.sway = 2.2
+      stagger = true
+      void bez.pose({ armR: [30, 62, 24, 0], armL: [10, 34, 20, 0], head: [0, 2] }, 0.6).then(() => (stagger ? bez.walkTo(9, 4.2, 0.85) : undefined))
     }
   })
-  k.anim((_t, dt) => {
-    if (awayT < 0) return
-    awayT += dt
-    // «балансируя картузом, но все же шатаясь, отправился восвояси»
-    moon.root.rotation.y = Math.min(1.5, awayT * 1.2)
-    moon.root.position.x = -3.2 + Math.max(0, awayT - 0.8) * 1.1
-    moon.root.position.z = 5.6 - Math.max(0, awayT - 0.8) * 0.5
-    moon.root.rotation.z = Math.sin(awayT * 3.4) * 0.12
-    moon.root.visible = awayT < 9
+  k.anim((t) => {
+    if (bezSt === 'follow') {
+      bez.v.armR0 = 150 + Math.sin(t * 5) * 14
+      if (Math.sin(t * 0.9) > 0.6) bez.say(0.8)
+    } else if (bezSt === 'gate') {
+      const q = (t * 0.33) % 1
+      const up = smooth(0.1, 0.3, q) * (1 - smooth(0.55, 0.75, q))
+      bez.v.armR0 = 22 + up * 18
+      bez.v.armR2 = 124 + up * 18
+      if (q > 0.3 && q < 0.33) bez.say(1.4)
+    } else if (bezSt === 'away') {
+      bez.v.armR1 = 62 + Math.sin(t * 2.3) * 16
+      bez.v.armL1 = 34 - Math.sin(t * 2.3) * 12
+    }
   })
 
-  // глубокая ночь: спутники идут по улице
-  const walkers = k.group()
-  bezenchuk(k, -8.2, 5.8, { turn: 78, armR: ARMS.chest }, { tulup: true }, { parent: walkers })
-  ippolit(k, -6.9, 6.2, { turn: 82, head: [-30, 0] }, { hat2: true }, { parent: walkers })
-  k.when((f) => f.bez === 'walk', walkers)
+  // ── глубокая ночь: спутники идут по улице ──
+  const walkB = bezenchuk(k, -14, 5.9, { turn: 90, armR: ARMS.chest }, { tulup: true })
+  const walkI = ippolit(k, -15.2, 6.3, { turn: 90, head: [-24, 0] }, { hat: true })
+  let walking = false
+  k.flagHooks.push((f) => {
+    const on = f.bez === 'walk'
+    walkB.root.visible = walkI.root.visible = on
+    if (on === walking) return
+    walking = on
+    if (!on) return
+    walkB.place(-14, 5.9, 90)
+    walkI.place(-15.2, 6.3, 90)
+    void walkB.walkTo(-5.6, 5.9, 0.8).then(() => walkB.pose({ turn: 70, armR: [40, -10, 90, 0] }, 0.6))
+    void walkI.walkTo(-6.9, 6.3, 0.8).then(() => walkI.pose({ turn: 100, head: [-30, 2] }, 0.6))
+  })
+  k.anim((t) => {
+    if (walking && Math.sin(t * 0.7) > 0.2) walkB.say(0.5)
+  })
 }
 
 /** Пожарный обоз на тощих лошадях. */
@@ -511,22 +574,16 @@ function fireWagon(k: Kit): void {
     for (const a of [0, 60, 120]) k.box(0.95, 0.05, 0.04, wood, wx, 0.525, wz, { parent: g, rz: a })
   }
   for (const fx of [-1.5, -0.2, 1.5]) {
-    puppet(k, { h: 1.7, coat: '#56606a', coatLen: 0.3, legs: '#cfc6a8', hat: 'helmet', hatC: brass, skin: '#cbb096', mustache: '#3a2a1e', pose: { sit: true, armL: ARMS.lap, armR: ARMS.lap } }, fx, 0.55, { parent: g }).root.position.y = 0.62
+    const f = fireman(k, fx, 0.4, { sit: true, turn: 90, armL: ARMS.lap, armR: ARMS.lap }, { parent: g })
+    f.root.position.y = 0.6
   }
-  // лошади
-  const horse = (hx: number, col: string) => {
-    const m = k.mat(col, { rough: 1 })
-    const h = k.group(hx, 0, 0, { parent: g })
-    k.ball(0.36, m, 0, 1.32, 0, { parent: h, scale: [2.3, 0.9, 0.72] })
-    const legs = [[-0.6, -0.14], [-0.5, 0.14], [0.56, -0.14], [0.66, 0.14]].map(([lx, lz]) => k.cyl(0.06, 0.045, 1.1, m, lx, 0, lz, { parent: h }))
-    k.cyl(0.14, 0.2, 0.8, m, 0.86, 1.36, 0, { parent: h, rz: -38 })
-    k.ball(0.17, m, 1.5, 2.02, 0, { parent: h, scale: [1.7, 0.85, 0.75] })
-    k.tube([[-0.82, 1.4, 0], [-1.04, 1.1, 0], [-1.0, 0.6, 0]], 0.03, m, { parent: h })
-    for (const rx of [-0.3, -0.1, 0.1]) k.box(0.02, 0.36, 0.5, k.mat('#77665a', { rough: 1 }), rx, 1.14, 0, { parent: h, cast: false }) // рёбра
-    k.anim((t) => legs.forEach((l, i) => (l.rotation.z = Math.sin(t * 9 + i * 1.7) * 0.3)))
-  }
-  horse(3.6, '#3a2c22')
-  horse(5.6, '#2e231b')
+  void brass
+  // тощие лошади
+  const horses = [3.6, 5.6].map((hx, i) => {
+    const hb = beast(k, { kind: 'horse', coat: i ? '#2e231b' : '#3a2c22', ribs: 1, mane: '#16110d' }, hx, 0, { parent: g })
+    hb.root.rotation.y = Math.PI
+    return hb
+  })
   k.box(3.2, 0.06, 0.06, wood, 3.2, 1.05, 0.4, { parent: g })
   // фонарь
   k.ball(0.09, k.glow('#ffd98a'), 1.9, 1.9, 0.6, { parent: g })
@@ -542,6 +599,7 @@ function fireWagon(k: Kit): void {
   })
   k.anim((_t, dt) => {
     if (run && g.position.x < 60) g.position.x += dt * 7.5
+    for (const hb of horses) hb.walk = run ? 1 : 0
   })
 }
 
@@ -596,11 +654,12 @@ const times: Record<string, TimePreset> = {
     vignette: 0.62,
   },
   night: {
-    sky: ['#04080b', '#0a1218', '#121d25'],
-    sun: { dir: [0.2, 0.8, 0.5], color: '#8fa3b8', power: 0.5 },
-    hemi: { sky: '#1c2a36', ground: '#07090a', power: 0.5 },
-    fog: { color: '#0b1318', density: 0.019 },
-    exposure: 1.25,
+    // «Луна давно сгинула. Было по-зимнему холодно» — светает едва-едва
+    sky: ['#05090c', '#0d161d', '#22323e'],
+    sun: { dir: [0.5, 0.45, 0.75], color: '#a9bdd0', power: 1.6 },
+    hemi: { sky: '#3a5266', ground: '#0c1014', power: 1.15 },
+    fog: { color: '#0e1820', density: 0.016 },
+    exposure: 1.5,
     sat: 0.25,
     stars: 0.8,
     lit: true,
@@ -615,6 +674,7 @@ export const street3d: Scene3D = {
   title: 'Улица имени товарища Губернского',
   fov: 30,
   shadow: { center: [0, 0, 0], size: 36 },
+  cast: [BEZENCHUK, BEZENCHUK_TULUP, IPPOLIT_HAT, ...NYMPHS, FIREMAN],
   defaultTime: 'morning',
   times,
   build(k) {

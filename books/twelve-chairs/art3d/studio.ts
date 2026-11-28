@@ -1,0 +1,67 @@
+// Ателье: все куклы романа в ряд на фоне бумажного задника — чтобы рассмотреть их вблизи.
+
+import type { Scene3D, View3D } from '../../../src/stage3d/diorama'
+import { ARMS } from '../../../src/stage3d/doll'
+import { BEZENCHUK, IPPOLIT, KLAVDIA, KUZNETSOVA, NYMPHS } from './cast'
+import { doll } from '../../../src/stage3d/doll'
+import { planks } from '../../../src/stage3d/textures'
+
+const ROW = [
+  { id: 'ipp', look: { ...IPPOLIT, id: 'ipp-hat', hat: { type: 'felt' as const, color: '#5b4c3e', band: '#2c241e', stains: true } }, x: -3.3 },
+  { id: 'ippbare', look: IPPOLIT, x: -2.2 },
+  { id: 'bez', look: BEZENCHUK, x: -1.1 },
+  { id: 'nym1', look: NYMPHS[0], x: 0 },
+  { id: 'nym2', look: NYMPHS[1], x: 1.1 },
+  { id: 'nym3', look: NYMPHS[2], x: 2.2 },
+  { id: 'klav', look: KLAVDIA, x: 3.3 },
+  { id: 'kuz', look: KUZNETSOVA, x: 4.4 },
+]
+
+const views: Record<string, View3D> = { all: { at: [0.55, 0.95, 0], w: 9.6, h: 2.4, pitch: 3 } }
+for (const r of ROW) {
+  const top = r.look.h
+  views[r.id] = { at: [r.x, top * 0.52, 0], w: 1.0, h: top * 1.12, pitch: 3 }
+  views[r.id + '-face'] = { at: [r.x, top - 0.11 * (top / 1.75), 0.05], w: 0.42, h: 0.34, pitch: 2 }
+  views[r.id + '-half'] = { at: [r.x, top * 0.74, 0], w: 0.9, h: top * 0.6, pitch: 3 }
+}
+
+export const studio3d: Scene3D = {
+  id: 'studio',
+  title: 'Ателье',
+  fov: 12,
+  shadow: { center: [0.5, 0, 0], size: 7 },
+  defaultTime: 'morning',
+  times: {
+    morning: {
+      sky: ['#cfc6ae', '#ddd3bb', '#e8dfc7'],
+      sun: { dir: [0.45, 0.75, 0.6], color: '#fff2d8', power: 3.1 },
+      hemi: { sky: '#e4e2da', ground: '#6f6150', power: 1.25 },
+      fog: { color: '#ddd3bb', density: 0.001 },
+      exposure: 1.2,
+      sat: 0.46,
+      vignette: 0.32,
+    },
+    color: {
+      sky: ['#cfc6ae', '#ddd3bb', '#e8dfc7'],
+      sun: { dir: [0.45, 0.75, 0.6], color: '#fff2d8', power: 3.1 },
+      hemi: { sky: '#e4e2da', ground: '#6f6150', power: 1.25 },
+      fog: { color: '#ddd3bb', density: 0.001 },
+      exposure: 1.2,
+      sat: 1,
+      vignette: 0.2,
+    },
+  },
+  build(k) {
+    // пол и бумажный задник
+    k.plane(16, 8, k.texN(planks('#9a7f5a', { dir: 'h', n: 10, worn: 0.6 }), 8, 4, { rough: 0.9 }), 0.5, 0, 1, { rx: -90, receive: true })
+    k.plane(16, 6, k.mat('#d9cfb6', { rough: 1 }), 0.5, 3, -1.6, { receive: true })
+    const params = new URLSearchParams(location.search)
+    const live = params.has('live')
+    for (const r of ROW) {
+      const d = doll(k, r.look, r.x, 0, { armL: ARMS.down, armR: ARMS.down })
+      if (live && r.id === 'bez') d.sway = 0.8
+    }
+  },
+  views,
+  hotspots: {},
+}

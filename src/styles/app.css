@@ -144,6 +144,13 @@ button:disabled {
   display: block;
   transition: filter 0.9s ease;
 }
+/* пока у сцены нет объёмной декорации — плоская иллюстрация тонируется под фотографию */
+.stage.photo .scene > svg {
+  filter: sepia(0.62) saturate(0.62) contrast(1.06) brightness(0.96);
+}
+.stage.photo .scene[data-f-blur='1'] > svg {
+  filter: sepia(0.62) saturate(0.5) blur(9px);
+}
 /* без пенсне мир расплывается */
 .scene[data-f-blur='1'] > svg {
   filter: blur(9px) saturate(0.8);
