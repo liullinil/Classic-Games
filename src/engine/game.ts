@@ -29,7 +29,17 @@ interface LineStyle {
   kind?: LogEntry['k']
   who?: string
   g?: boolean
-  quote?: string
+  quotes?: string[]
+}
+
+/** FNV-1a: маленький устойчивый хеш строки. */
+function hash(s: string): number {
+  let h = 0x811c9dc5
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i)
+    h = Math.imul(h, 0x01000193)
+  }
+  return h >>> 0
 }
 
 const emptyView = (): ViewState => ({ scene: null, time: null, cam: 'wide', flags: {}, clock: null })
@@ -307,8 +317,13 @@ export class Game {
     this.next()
   }
 
+  /** Номер варианта «как в романе» среди предложенных (для автоматической проверки сценария). */
+  canonIndex(): number | null {
+    return this.pending?.find((c) => c.canon)?.index ?? null
+  }
+
   private presentChoices(): void {
-    const list: InternalChoice[] = this.story.currentChoices.map((c) => {
+    let list: InternalChoice[] = this.story.currentChoices.map((c) => {
       const tags = (c.tags ?? []).map((t) => t.trim())
       const find = (p: string) => tags.find((t) => t.startsWith(p))?.slice(p.length).trim()
       const hot = find('hot:')
@@ -322,6 +337,15 @@ export class Game {
         canon: tags.includes('canon'),
       }
     })
+    // В сценарии книжный вариант всегда стоит первым; игроку варианты показываются вперемешку
+    // (порядок постоянный для данного решения, чтобы не прыгал при перезагрузке).
+    const canonOpt = list.find((c) => c.canon)
+    if (canonOpt) {
+      const key = (c: InternalChoice) => hash(`${canonOpt.text}|${c.text}`)
+      const opts = list.filter((c) => c.kind === 'opt').sort((a, b) => key(a) - key(b))
+      let i = 0
+      list = list.map((c) => (c.kind === 'opt' ? opts[i++] : c))
+    }
     this.noting = null
     this.pending = list
     this.ui.choices(list.map(({ canon: _canon, ...rest }) => rest))
@@ -333,6 +357,8 @@ export class Game {
     const style: LineStyle = {}
     let viewChanged = false
     let sceneChanged = false
+    // эффекты запускаются после смены сцены, даже если тег fx стоит раньше тега scene
+    const effects: string[] = []
     for (const raw of tags) {
       const tag = raw.trim()
       const colon = tag.indexOf(':')
@@ -380,7 +406,7 @@ export class Game {
           break
         }
         case 'fx':
-          this.ui.fx(val)
+          effects.push(val)
           break
         case 'note':
           this.startNote(val)
@@ -389,7 +415,7 @@ export class Game {
           this.noting = null
           break
         case 'quote':
-          style.quote = val
+          ;(style.quotes ??= []).push(val)
           break
         case 'unlock':
           if (!this.unlocked.includes(val)) {
@@ -412,6 +438,7 @@ export class Game {
       }
     }
     if (viewChanged) this.ui.view(this.view, sceneChanged)
+    for (const name of effects) this.ui.fx(name)
     return style
   }
 
@@ -452,13 +479,11 @@ export class Game {
         const note = this.notes[this.noting]
         if (note && !note.text.includes(entry.t)) note.text.push(entry.t)
       }
-      if (style.quote) {
-        const key = `фразы/${style.quote}`
-        const isNew = !this.notes[key]
-        if (isNew) {
-          this.notes[key] = { cat: 'фразы', title: style.quote, text: [entry.t], ch: this.chapter?.id ?? '' }
-          this.ui.note(this.notes[key], true)
-        }
+      for (const quote of style.quotes ?? []) {
+        const key = `фразы/${quote}`
+        if (this.notes[key]) continue
+        this.notes[key] = { cat: 'фразы', title: quote, text: [entry.t], ch: this.chapter?.id ?? '' }
+        this.ui.note(this.notes[key], true)
       }
     }
     this.pushRaw(entry)

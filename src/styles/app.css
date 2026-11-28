@@ -1522,7 +1522,7 @@ button:disabled {
   position: absolute;
   inset: 0;
   background: var(--ink);
-  clip-path: polygon(0 0, 24% 0, 0 30%);
+  clip-path: polygon(0 0, 13% 0, 0 17%);
 }
 .t-art {
   position: relative;
@@ -1702,7 +1702,7 @@ button:disabled {
     transform: none;
   }
   .t-wedge {
-    clip-path: polygon(0 0, 34% 0, 0 12%);
+    clip-path: polygon(0 0, 30% 0, 0 9%);
   }
   .t-art {
     grid-column: 1;

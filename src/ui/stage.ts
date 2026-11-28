@@ -202,6 +202,8 @@ export class Stage {
 
   toast(kind: 'note' | 'meter' | 'unlock', title: string, text: string): void {
     const el = h('div', { class: `toast toast-${kind}` }, h('b', null, title), h('span', null, text))
+    // на экране не больше двух уведомлений сразу
+    while (this.toastsEl.children.length >= 2) this.toastsEl.firstElementChild?.remove()
     this.toastsEl.append(el)
     window.setTimeout(() => el.classList.add('bye'), kind === 'unlock' ? 5200 : 3400)
     window.setTimeout(() => el.remove(), kind === 'unlock' ? 5900 : 4100)

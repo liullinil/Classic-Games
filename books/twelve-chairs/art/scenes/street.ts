@@ -4,7 +4,7 @@
 
 import { man } from '../../../../src/art/figure'
 import { C, Pen, g, text, type Pt } from '../../../../src/art/kit'
-import { bezEyes, bezenchuk } from '../people'
+import { bezEyes, bezenchuk, ippolit } from '../people'
 import type { SceneDef } from '../../../../src/engine/types'
 
 const W = 2800
@@ -17,7 +17,8 @@ const css = `
 .sc-street[data-time="evening"]{--sky:#b7cfd0;--glow:#f0d3bb;--far:#8ea5a3;--shade:#45627e;--shade-o:.4;--puddle:#b7cfd0;--lit:.55;--sun:0}
 .sc-street[data-time="dusk"]{--sky:#284552;--glow:#dc6c3c;--far:#1b313b;--shade:#172a44;--shade-o:.76;--puddle:#b9603a;--lit:1;--sun:0;--stars:.4}
 .sc-street[data-time="moon"]{--sky:#113039;--glow:#1f5450;--far:#0c2229;--shade:#0b2f3a;--shade-o:.8;--puddle:#9fd3b6;--lit:1;--sun:0;--moon:1;--stars:1}
-.sc-street[data-time="night"]{--sky:#0b151b;--glow:#111f27;--far:#070f13;--shade:#08131c;--shade-o:.86;--puddle:#39505a;--lit:.8;--sun:0;--stars:.7}
+.sc-street[data-time="night"]{--sky:#0b151b;--glow:#111f27;--far:#070f13;--shade:#08131c;--shade-o:.84;--puddle:#39505a;--lit:.85;--sun:0;--stars:.7}
+.sc-street[data-time="night"] .early,.sc-street[data-time="moon"] .early{display:none}
 .sc-street .sky{fill:var(--sky);transition:fill 1.2s}
 .sc-street .far{fill:var(--far);stroke:var(--far);transition:fill 1.2s,stroke 1.2s}
 .sc-street .shade{fill:var(--shade);opacity:var(--shade-o);mix-blend-mode:multiply;transition:opacity 1.2s,fill 1.2s}
@@ -41,7 +42,8 @@ const css = `
 @keyframes st-eyes{0%,100%{opacity:.75}50%{opacity:1}}
 .sc-street .who{display:none}
 .sc-street[data-f-bez="door"] .bez-door,.sc-street[data-f-bez="follow"] .bez-follow,.sc-street[data-f-bez="gate"] .bez-gate,
-.sc-street[data-f-bez="moon"] .bez-moon,.sc-street[data-f-bez="walk"] .bez-walk,
+.sc-street[data-f-bez="moon"] .bez-moon,.sc-street[data-f-bez="away"] .bez-moon,.sc-street[data-f-bez="walk"] .bez-walk,
+.sc-street[data-f-nym="line"] .nym-line,.sc-street[data-f-nym="line"] .bez-gate,
 .sc-street[data-f-nym="gate"] .nym-gate,.sc-street[data-f-nym="squat"] .nym-squat,.sc-street[data-f-fire="1"] .fire{display:inline}
 .sc-street .nym-top{transform-box:fill-box;transform-origin:50% 100%}
 .sc-street.fx-bow .nym-top{animation:st-bow 1.5s ease-in-out 2}
@@ -51,8 +53,11 @@ const css = `
 .sc-street .swing{transform-box:fill-box;transform-origin:50% 0}
 .sc-street[data-time="night"] .swing{animation:st-swing 1.1s ease-in-out infinite alternate}
 @keyframes st-swing{from{transform:rotate(-3.5deg)}to{transform:rotate(4deg)}}
-.sc-street .fire{animation:st-fire 9s linear both}
-@keyframes st-fire{from{transform:translateX(-900px)}to{transform:translateX(2400px)}}
+.sc-street .fire{animation:st-fire 11s linear both}
+@keyframes st-fire{from{transform:translateX(-400px)}to{transform:translateX(2500px)}}
+.sc-street[data-f-bez="away"] .bez-moon{animation:st-away 5s ease-in both}
+@keyframes st-away{0%{transform:translate(0,0)}20%{transform:translate(50px,-6px) rotate(4deg)}40%{transform:translate(120px,-10px) rotate(-5deg)}60%{transform:translate(200px,-16px) rotate(5deg);opacity:1}100%{transform:translate(420px,-30px) rotate(-3deg);opacity:0}}
+.sc-street .bez-moon{transform-box:fill-box;transform-origin:50% 100%}
 .sc-street .hoof{animation:st-hoof .5s ease-in-out infinite alternate}
 @keyframes st-hoof{from{transform:translateY(0)}to{transform:translateY(-7px)}}
 `
@@ -132,8 +137,8 @@ function sky(): string {
     // дальние крыши
     pen.poly(
       [
-        [0, 660], [0, 560], [70, 520], [150, 560], [150, 590], [640, 590], [690, 540], [760, 590], [1500, 600], [1500, 548],
-        [1560, 520], [1620, 548], [1960, 560], [2430, 580], [2470, 600], [2800, 612], [2800, 740], [0, 740],
+        [0, 660], [0, 560], [70, 520], [150, 560], [150, 590], [640, 590], [690, 540], [760, 590], [1470, 640], [1580, 640],
+        [1600, 548], [1680, 520], [1760, 548], [1960, 560], [2430, 580], [2470, 600], [2800, 612], [2800, 740], [0, 740],
       ],
       { cls: 'far', fill: '', j: 3, attr: 'stroke-width="0"' },
     ),
@@ -281,12 +286,12 @@ function bezHouse(): string {
     // вывеска, криво
     g(
       [
-        pen.rect(924, 438, 340, 64, { fill: '#dccdaa' }),
-        pen.rect(924, 438, 340, 64, { fill: 'none', stroke: '#8a7350', sw: 2 }),
-        text(1094, 462, 'ГРОБОВЫХ ДЕЛ МАСТЕР', { size: 15, fill: C.ink2, ls: 0.22, weight: 500 }),
-        text(1094, 491, 'БЕЗЕНЧУК', { size: 27, fill: C.ink, ls: 0.24, weight: 700 }),
+        pen.rect(914, 404, 340, 64, { fill: '#dccdaa' }),
+        pen.rect(914, 404, 340, 64, { fill: 'none', stroke: '#8a7350', sw: 2 }),
+        text(1084, 428, 'ГРОБОВЫХ ДЕЛ МАСТЕР', { size: 15, fill: C.ink2, ls: 0.22, weight: 500 }),
+        text(1084, 457, 'БЕЗЕНЧУК', { size: 27, fill: C.ink, ls: 0.24, weight: 700 }),
       ],
-      'class="swing" transform="rotate(-2.4 1094 468)"',
+      'class="swing" transform="rotate(-2.4 1084 434)"',
     ),
     // еловые ворота
     pen.rect(1300, 474, 24, 248, { fill: '#5d4a34' }),
@@ -490,56 +495,192 @@ function puddles(): string {
 
 // ───────────── люди ─────────────
 
+const NYM = { coat: '#2e3a37', coatD: '#1f2826', skin: '#e3bf9c', must: '#3a2a1e' }
+
 function people(): string {
   const bez = bezenchuk.bind(null, pen)
-  const nymph = (x: number, n: number) =>
+  const nymph = (x: number, n: number, arms: 'front' | 'down' = 'front') =>
     man(pen, {
       x,
       y: 744,
       h: 248,
-      coat: '#2e3a37',
-      coatD: '#1f2826',
-      legs: '#1f2826',
+      coat: NYM.coat,
+      coatD: NYM.coatD,
+      legs: NYM.coatD,
       skirt: 0.62,
       hat: 'cap',
       hatC: '#1c1915',
-      arms: 'front',
-      mustache: '#3a2a1e',
-      skin: '#e3bf9c',
+      arms,
+      mustache: NYM.must,
+      skin: NYM.skin,
       cls: `n${n}`,
       topCls: 'nym-top',
     })
+  // на корточках, с ложкой
+  const squat = (x: number, f: number) =>
+    g([
+      pen.blob(x, 712, 30, 27, { fill: NYM.coat, j: 1.5 }),
+      pen.poly([[x - 24 * f, 744], [x + 8 * f, 744], [x + 16 * f, 716], [x - 16 * f, 710]], { fill: NYM.coatD, j: 1.2 }),
+      pen.blob(x + 6 * f, 676, 13, 14, { fill: NYM.skin, j: 0.8 }),
+      pen.poly([[x - 9 * f, 670], [x + 19 * f, 670], [x + 27 * f, 666], [x + 15 * f, 658], [x - 6 * f, 658]], { fill: C.ink, j: 0.8 }),
+      pen.poly([[x + 6 * f, 684], [x + 17 * f, 684], [x + 16 * f, 680], [x + 7 * f, 680]], { fill: NYM.must, j: 0.4 }),
+      pen.line([[x + 14 * f, 690], [x + 36 * f, 712]], { stroke: C.silver, sw: 3.4 }),
+      pen.blob(x + 38 * f, 714, 5, 3.4, { fill: C.silver, j: 0.3 }),
+    ])
+  const pot = g([
+    pen.blob(1700, 730, 24, 17, { fill: '#17120f', j: 1 }),
+    pen.blob(1700, 718, 22, 6, { fill: '#8a7a55', j: 0.6 }),
+    pen.line([[1676, 720], [1724, 720]], { stroke: '#3a332b', sw: 3 }),
+  ])
   return [
     g([nymph(650, 1), nymph(712, 2), nymph(774, 3)], 'class="who nym-gate"'),
+    g([squat(1700, 1), pot, squat(1640, 1), squat(1762, -1)], 'class="who nym-squat"'),
+    g([nymph(1636, 1, 'down'), nymph(1698, 2, 'down'), nymph(1760, 3, 'down')], 'class="who nym-line"'),
     bez({ x: 1120, y: 742, lean: 5, arms: 'cross', cls: 'who bez-door' }),
     bez({ x: 852, y: 742, arms: 'wave', look: 'left', cls: 'who bez-follow' }),
+    // у еловых ворот, с хлебом и луком
+    bez({
+      x: 1508,
+      y: 744,
+      lean: -7,
+      arms: 'chest',
+      cls: 'who bez-gate',
+      extra: (u) =>
+        `<ellipse cx="${3 * u}" cy="${-65.5 * u}" rx="${5.2 * u}" ry="${3.3 * u}" fill="#caa25c"/>` +
+        `<circle cx="${-15 * u}" cy="${-44.5 * u}" r="${2.7 * u}" fill="#efe9cf"/>` +
+        `<path d="M${-15 * u},${-47 * u} l${-1.5 * u},${-5 * u}" stroke="#7fa066" stroke-width="${0.9 * u}" fill="none"/>`,
+    }),
   ].join('')
+}
+
+/** Фигуры, освещённые луной или фонарём, — поверх ночного затемнения. */
+function nightPeople(): string {
+  const capAtChest = (u: number) =>
+    `<ellipse cx="${3 * u}" cy="${-64 * u}" rx="${7.4 * u}" ry="${4.6 * u}" fill="#142022"/>` +
+    `<path d="M${-4 * u},${-61 * u} l${15 * u},${1.5 * u} l${-1 * u},${2.4 * u} l${-13 * u},${-1 * u}z" fill="#0c1516"/>`
+  const moonBez = bezenchuk(pen, {
+    x: 1230,
+    y: 846,
+    h: 262,
+    coat: '#3f6468',
+    coatD: '#2a474b',
+    legs: '#1c3235',
+    boots: '#0f1c1e',
+    skin: '#aacdb6',
+    hat: 'none',
+    hair: '#1b2a2a',
+    arms: 'chest',
+    extra: capAtChest,
+  })
+  const walkers = g(
+    [
+      bezenchuk(pen, { x: 1016, y: 842, h: 250, tulup: true, coat: '#6d573a', coatD: '#4b3b26', legs: '#231d17', boots: '#120f0c', skin: '#9a8c78', look: 'right' }),
+      ippolit(pen, {
+        x: 1136,
+        y: 846,
+        h: 322,
+        hat2: true,
+        look: 'right',
+        coat: '#3a3650',
+        coatD: '#282538',
+        legs: '#1c1a24',
+        boots: '#100f14',
+        skin: '#9a8c78',
+      }),
+    ],
+    'class="who bez-walk"',
+  )
+  return g(moonBez, 'class="who bez-moon"') + walkers
+}
+
+/** Пожарный обоз на тощих лошадях. Земля — y = 0, обоз едет слева направо. */
+function fireWagon(): string {
+  const horse = (x: number, k: number) => {
+    const c = k ? '#33271f' : '#40322a'
+    const leg = (lx: number, n: number) =>
+      g(pen.poly([[lx, -62], [lx + 9, -62], [lx + 7, 0], [lx + 1, 0]], { fill: c, j: 1 }), `class="hoof" style="animation-delay:${-n * 0.13}s"`)
+    return g([
+      leg(x - 40, 0),
+      leg(x - 24, 2),
+      leg(x + 30, 1),
+      leg(x + 44, 3),
+      pen.blob(x, -84, 58, 21, { fill: c, j: 2 }),
+      pen.poly([[x + 38, -98], [x + 58, -82], [x + 86, -138], [x + 70, -144]], { fill: c, j: 1.5 }),
+      pen.poly([[x + 64, -150], [x + 86, -146], [x + 112, -120], [x + 104, -110], [x + 78, -128]], { fill: c, j: 1.2 }),
+      pen.poly([[x + 70, -150], [x + 78, -166], [x + 82, -148]], { fill: c, j: 0.8 }),
+      // рёбра: лошади тощие
+      ...[-18, -4, 10].map((dx) => pen.line([[x + dx, -98], [x + dx - 4, -72]], { stroke: '#77665a', sw: 2 })),
+      pen.curve([[x - 56, -90], [x - 78, -70], [x - 72, -34]], { stroke: c, sw: 6 }),
+    ])
+  }
+  const wheel = (x: number) =>
+    g([
+      `<circle cx="${x}" cy="-36" r="36" fill="none" stroke="#8a6c48" stroke-width="8"/>`,
+      ...[0, 45, 90, 135].map((a) => `<line x1="${x - 34}" y1="-36" x2="${x + 34}" y2="-36" stroke="#8a6c48" stroke-width="3.4" transform="rotate(${a} ${x} -36)"/>`),
+      `<circle cx="${x}" cy="-36" r="8" fill="#3a2a1c"/>`,
+    ])
+  const fireman = (x: number) =>
+    man(pen, { x, y: -98, h: 150, sit: true, look: 'right', coat: '#55606a', coatD: '#3b444c', legs: '#cfc6a8', boots: '#17120f', hat: 'helmet', hatC: '#c7a23c', skin: '#b9a48a', arms: 'front' })
+  return g(
+    [
+      horse(470, 0),
+      horse(560, 1),
+      pen.line([[330, -84], [560, -92]], { stroke: '#17120f', sw: 4 }),
+      // бочка и насос
+      pen.rect(120, -196, 150, 86, { fill: '#5d2b22', j: 2 }),
+      pen.rect(140, -196, 12, 86, { fill: '#2b1410' }),
+      pen.rect(232, -196, 12, 86, { fill: '#2b1410' }),
+      pen.rect(176, -236, 18, 44, { fill: '#17120f' }),
+      pen.line([[150, -232], [220, -244]], { stroke: '#17120f', sw: 6 }),
+      // площадка
+      pen.rect(20, -112, 330, 20, { fill: '#7a2f22', j: 1.6 }),
+      wheel(86),
+      wheel(280),
+      fireman(300),
+      fireman(254),
+      fireman(60),
+      // фонарь
+      `<circle cx="340" cy="-150" r="60" fill="#f3c964" opacity=".12"/>`,
+      `<circle cx="340" cy="-150" r="10" fill="#f6d67c"/>`,
+      pen.line([[340, -140], [340, -112]], { stroke: '#17120f', sw: 4 }),
+    ],
+    'class="who fire"',
+  )
 }
 
 /** То, что светится в сумерках и ночью (рисуется поверх затемнения). */
 function lights(): string {
-  const lamp = (x: number, y: number, w: number, h: number) => pen.rect(x, y, w, h, { fill: '#f3c964', j: 1.2 })
+  const lamp = (x: number, y: number, w: number, h: number) =>
+    g([
+      pen.rect(x, y, w, h, { fill: '#f3c964', j: 1.2 }),
+      pen.line([[x + w / 2, y], [x + w / 2, y + h]], { stroke: '#7a5a1e', sw: 4 }),
+      pen.line([[x, y + h * 0.42], [x + w, y + h * 0.42]], { stroke: '#7a5a1e', sw: 3 }),
+    ])
   return g(
     [
       lamp(2026, 300, 62, 104),
-      lamp(2230, 300, 62, 104),
-      lamp(2026, 520, 72, 124),
-      lamp(1590, 548, 160, 136),
-      lamp(1180, 548, 96, 70),
+      g([lamp(2230, 300, 62, 104), lamp(2026, 520, 72, 124), lamp(1590, 548, 160, 136), lamp(1180, 548, 96, 70)], 'class="early"'),
       `<circle cx="2057" cy="352" r="130" fill="#f3c964" opacity=".08"/>`,
-      `<circle cx="1670" cy="616" r="170" fill="#f3c964" opacity=".07"/>`,
+      `<circle class="early" cx="1670" cy="616" r="170" fill="#f3c964" opacity=".07"/>`,
     ],
     'class="lit"',
   )
 }
 
 function eyes(): string {
-  return g([g(bezEyes(1120, 742, 226, 5), 'class="who bez-door eyes"')], 'class="lit"')
+  return g(
+    [
+      g(bezEyes(1120, 742, 226, 5), 'class="who bez-door eyes"'),
+      g(bezEyes(1508, 744, 226, -7), 'class="who bez-gate eyes"'),
+      g(bezEyes(1230, 846, 262), 'class="who bez-moon eyes"'),
+    ],
+    'class="lit"',
+  )
 }
 
 const svg = [
   `<defs><linearGradient id="st-glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--glow);stop-opacity:0"/>` +
-    `<stop offset="1" style="stop-color:var(--glow);stop-opacity:1"/></linearGradient></defs>`,
+    `<stop offset=".55" style="stop-color:var(--glow);stop-opacity:.9"/><stop offset="1" style="stop-color:var(--glow);stop-opacity:1"/></linearGradient></defs>`,
   `<style>${css}</style>`,
   sky(),
   tree(840, 724, 250),
@@ -555,7 +696,9 @@ const svg = [
   `<rect class="shade" width="${W}" height="${H}"/>`,
   puddles(),
   lights(),
+  nightPeople(),
   eyes(),
+  g(fireWagon(), 'transform="translate(0 940)"'),
   // трава и сор на переднем плане
   ...[80, 420, 760, 1120, 1600, 2050, 2500, 2740].map((x, i) =>
     g(
@@ -573,13 +716,21 @@ export const street: SceneDef = {
     wide: [720, 0, 1400, H],
     town: [0, 0, W, H],
     porch: [560, 120, 1040, 800],
+    opening: [860, 150, 1140, 760],
     nymph: [40, 220, 800, 620],
-    nym: [520, 330, 420, 480],
+    nymphs: [520, 330, 420, 480],
     bezshop: [860, 250, 660, 600],
-    bez: [900, 400, 440, 400],
+    bezdoor: [900, 400, 440, 400],
+    follow: [560, 360, 520, 460],
     barber: [1500, 260, 520, 560],
     hotel: [1960, 120, 520, 720],
     lot: [2380, 360, 420, 440],
+    // глава II
+    bezgate: [1290, 380, 440, 420],
+    pot: [1520, 480, 360, 320],
+    supper: [1280, 340, 640, 520],
+    moonbez: [880, 60, 700, 860],
+    walk: [760, 440, 680, 520],
   },
   hotspots: {
     nymph: [210, 590],

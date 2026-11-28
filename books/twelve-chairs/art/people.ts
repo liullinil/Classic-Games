@@ -28,6 +28,8 @@ export interface IppOpts extends Partial<Man> {
   hat2?: boolean
   /** Без пенсне. */
   noPince?: boolean
+  /** Без жилета и галстука: ночная рубашка, сорочка. */
+  plain?: boolean
 }
 
 /**
@@ -36,7 +38,7 @@ export interface IppOpts extends Partial<Man> {
  */
 export function ippolit(pen: Pen, o: IppOpts): string {
   const jacket = o.jacket ?? true
-  const { hat2, noPince, jacket: _j, ...rest } = o
+  const { hat2, noPince, plain, jacket: _j, ...rest } = o
   return man(pen, {
     h: 300,
     coat: jacket ? IPP.jacket : IPP.vest,
@@ -55,17 +57,19 @@ export function ippolit(pen: Pen, o: IppOpts): string {
       const hx = dir * 1.2 * w
       const s: string[] = []
       // жилет в вырезе пиджака и звёздочки
-      if (jacket) {
+      if (jacket && !plain) {
         s.push(
           `<path d="M${-5 * w},${-81 * u} L${5 * w},${-81 * u} L${1.5 * w},${-56 * u} L${-1.5 * w},${-56 * u}Z" fill="${IPP.vest}"/>`,
         )
       }
-      for (const [sx, sy] of jacket ? [[-1.2, -74], [1, -68], [-0.4, -62]] : [[-6, -74], [5, -70], [-2, -64], [7, -58], [-7, -56], [1, -52]]) {
-        s.push(`<circle cx="${sx * w}" cy="${sy * u}" r="${0.75 * u}" fill="#ffffff"/>`)
+      if (!plain) {
+        for (const [sx, sy] of jacket ? [[-1.2, -74], [1, -68], [-0.4, -62]] : [[-6, -74], [5, -70], [-2, -64], [7, -58], [-7, -56], [1, -52]]) {
+          s.push(`<circle cx="${sx * w}" cy="${sy * u}" r="${0.75 * u}" fill="#ffffff"/>`)
+        }
+        // крахмальный воротничок и галстук
+        s.push(`<path d="M${-4.4 * w},${-84 * u} L${4.4 * w},${-84 * u} L${3 * w},${-80 * u} L${-3 * w},${-80 * u}Z" fill="#f6f2e6"/>`)
+        s.push(`<path d="M${-1.3 * w},${-80.5 * u} L${1.3 * w},${-80.5 * u} L${0.8 * w},${-73 * u} L${-0.8 * w},${-73 * u}Z" fill="${C.ink2}"/>`)
       }
-      // крахмальный воротничок и галстук
-      s.push(`<path d="M${-4.4 * w},${-84 * u} L${4.4 * w},${-84 * u} L${3 * w},${-80 * u} L${-3 * w},${-80 * u}Z" fill="#f6f2e6"/>`)
-      s.push(`<path d="M${-1.3 * w},${-80.5 * u} L${1.3 * w},${-80.5 * u} L${0.8 * w},${-73 * u} L${-0.8 * w},${-73 * u}Z" fill="${C.ink2}"/>`)
       // усы — параллельно линии стола
       const mx = hx + dir * 3 * w
       s.push(

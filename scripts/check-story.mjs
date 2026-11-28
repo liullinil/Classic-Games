@@ -72,6 +72,8 @@ async function checkBook(vite, bookId) {
     const seen = new Map()
     let decisionsMax = 0
     let notesMax = 0
+    /** прохождение «по роману»: сколько знаков из книги и сколько дописано */
+    const byBook = { book: 0, game: 0 }
 
     for (let run = 0; run < RUNS; run++) {
       const rnd = prng(run * 7919 + chNum * 104729 + 17)
@@ -87,6 +89,7 @@ async function checkBook(vite, bookId) {
         },
         line(e) {
           if (['n', 's', 'sign', 'verse'].includes(e.k)) {
+            if (run === 0) byBook[e.g ? 'game' : 'book'] += e.t.length
             const prev = seen.get(e.t)
             if (prev && prev.g !== !!e.g) fail(`строка то с #g, то без: «${e.t.slice(0, 70)}»`)
             seen.set(e.t, { g: !!e.g, k: e.k })
@@ -126,11 +129,12 @@ async function checkBook(vite, bookId) {
       // Стратегии: 0 — строго по роману; 1 — сначала всё «не по роману» и все предметы; прочие — случайно.
       const pick = (list) => {
         const rest = list.filter((c) => c.kind !== 'next')
+        const canon = game.canonIndex()
         if (run === 0) {
-          // «канонический» вариант движок не раскрывает интерфейсу, поэтому берём первый: в сценарии он всегда первый
+          if (canon !== null) return canon
           return (rest.find((c) => c.kind === 'hot') ?? list.find((c) => c.kind === 'opt') ?? list[0]).index
         }
-        if (run === 1) return (rest[rest.length - 1] ?? list[0]).index
+        if (run === 1) return (rest.filter((c) => c.index !== canon).pop() ?? rest[rest.length - 1] ?? list[0]).index
         const leave = list.find((c) => c.kind === 'next')
         if (leave && rest.length && rnd() < 0.3) return leave.index
         const pool = rest.length ? rest : list
@@ -175,7 +179,7 @@ async function checkBook(vite, bookId) {
       notesMax = Math.max(notesMax, Object.values(game.notes).filter((n) => n.ch === ch.id).length)
       if (run === 0) {
         const wrong = game.decisions.filter((d) => d.ch === ch.id && !d.ok)
-        for (const d of wrong) fail(`глава ${ch.num}: вариант «как в романе» должен стоять первым: «${d.canon}»`)
+        for (const d of wrong) fail(`глава ${ch.num}: прохождение «по роману» разошлось с романом: «${d.canon}»`)
       }
     }
 
@@ -210,8 +214,9 @@ async function checkBook(vite, bookId) {
     const pct = (a, b) => (b ? ((a / b) * 100).toFixed(1) : '0.0')
     console.log(
       `  Глава ${ch.num}: строк ${seen.size}, решений ${decisionsMax}, заметок ${notesMax} · ` +
-        `из романа — ${pct(bookChars, bookChars + gameChars)}% текста игры · ` +
-        `в игру вошло ${pct(coveredN, source.length)}% текста главы`,
+        `в игру вошло ${pct(coveredN, source.length)}% текста главы · ` +
+        `из романа: ${pct(byBook.book, byBook.book + byBook.game)}% текста при чтении «по книге», ` +
+        `${pct(bookChars, bookChars + gameChars)}% — со всеми развилками`,
     )
     if (SHOW_MISSING) {
       let i = 0

@@ -46,7 +46,11 @@ export class PlayScreen implements GameListener {
     private readonly host: PlayHost,
   ) {
     this.stage = new Stage(book)
-    this.stage.onTap = () => this.advance()
+    // Касание картинки: «дальше», а если ждать нечего — вернуть камеру к общему виду.
+    this.stage.onTap = () => {
+      if (this.waitingTap) this.advance()
+      else this.stage.release()
+    }
     this.stage.onHot = (index) => this.pick(index)
 
     this.chapNum = h('span', { class: 'chap-num' })
@@ -230,7 +234,6 @@ export class PlayScreen implements GameListener {
       )
     }
     this.stage.setHotspots(list)
-    if (hots.length) this.stage.release()
     this.scrollToFresh()
   }
 
