@@ -142,6 +142,11 @@ button:disabled {
 }
 .scene > svg {
   display: block;
+  transition: filter 0.9s ease;
+}
+/* без пенсне мир расплывается */
+.scene[data-f-blur='1'] > svg {
+  filter: blur(9px) saturate(0.8);
 }
 .scene .hots {
   position: absolute;
@@ -217,7 +222,6 @@ button:disabled {
   background: none;
   pointer-events: auto;
   transform: scale(var(--inv, 1));
-  animation: hot-in 0.5s 0.25s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
 }
 .hot i {
   position: absolute;
