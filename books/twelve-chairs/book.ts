@@ -29,6 +29,7 @@ export const book: BookDef = {
     { num: 'V', title: 'Великий комбинатор' },
   ],
   scenes,
+  scenes3d: () => import('./art3d/index').then((m) => m.scenes3d),
   speakers,
   meters: [
     {

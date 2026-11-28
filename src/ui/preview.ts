@@ -36,7 +36,7 @@ export function preview(root: HTMLElement, book: BookDef, q: URLSearchParams): v
     )
     return
   }
-  const stage = new Stage(book)
+  const stage = new Stage(book, { flat: q.has('flat') })
   stage.el.style.cssText = 'position:absolute;inset:0'
   root.append(stage.el)
   const id = q.get('scene') ?? ''

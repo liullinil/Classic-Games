@@ -58,6 +58,8 @@ export interface BookDef {
   /** Главы, которые ещё не вышли (для оглавления). */
   upcoming: { num: string; title: string }[]
   scenes: Record<string, SceneDef>
+  /** Объёмные версии сцен (если устройство умеет WebGL); иначе берётся плоская из scenes. */
+  scenes3d?: () => Promise<Record<string, import('../stage3d/diorama').Scene3D>>
   speakers: Record<string, SpeakerDef>
   meters: MeterDef[]
   noteCategories: { id: string; name: string }[]

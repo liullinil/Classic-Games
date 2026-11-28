@@ -1,6 +1,9 @@
-// Сцена: иллюстрация (SVG), камера с наездами, метки предметов, эффекты.
+// Сцена: иллюстрация, камера с наездами, метки предметов, эффекты.
+// Два способа показа: объёмная декорация (WebGL) и — запасной — плоская иллюстрация (SVG).
 
 import type { BookDef, SceneDef, UIChoice, ViewState } from '../engine/types'
+import type { Diorama, Scene3D, Style3D } from '../stage3d/diorama'
+import type { V3 } from '../stage3d/kit'
 import { clamp, h, portraitSvg } from './dom'
 
 interface Cam {
@@ -9,25 +12,50 @@ interface Cam {
   s: number
 }
 
+function webgl2(): boolean {
+  try {
+    return !!document.createElement('canvas').getContext('webgl2')
+  } catch {
+    return false
+  }
+}
+
 export class Stage {
   readonly el: HTMLElement
   onTap: (() => void) | null = null
   onHot: ((index: number) => void) | null = null
 
   private readonly holder: HTMLElement
+  private readonly hots3d: HTMLElement
+  private readonly fade: HTMLElement
   private readonly clockEl: HTMLElement
   private readonly speakerEl: HTMLElement
   private readonly toastsEl: HTMLElement
   private sceneEl: HTMLElement | null = null
   private def: SceneDef | null = null
+  private def3: Scene3D | null = null
+  private dio: Diorama | null = null
+  private style: Style3D | null = null
+  private webgl: boolean
+  /** Объёмный движок и сцены подгружаются только когда понадобятся. */
+  private three: { Diorama: typeof Diorama; scenes: Record<string, Scene3D> } | null = null
+  private loading3d = false
+  private lastView: ViewState | null = null
   private cam: Cam = { x: 0, y: 0, s: 1 }
   private camName = 'wide'
   private tempName: string | null = null
   private speaker: string | null = null
   private hotEls = new Map<string, HTMLButtonElement>()
+  private hot3d: { el: HTMLButtonElement; pos: V3 }[] = []
 
-  constructor(private readonly book: BookDef) {
+  constructor(
+    private readonly book: BookDef,
+    opts: { flat?: boolean } = {},
+  ) {
+    this.webgl = !opts.flat && !!book.scenes3d && webgl2()
     this.holder = h('div', { class: 'stage-holder' })
+    this.hots3d = h('div', { class: 'hots hots3d' })
+    this.fade = h('div', { class: 'stage-fade' })
     this.clockEl = h('div', { class: 'clock', hidden: true })
     this.speakerEl = h('div', { class: 'speaker', hidden: true })
     this.toastsEl = h('div', { class: 'toasts', 'aria-live': 'polite' })
@@ -35,6 +63,8 @@ export class Stage {
       'div',
       { class: 'stage' },
       this.holder,
+      this.hots3d,
+      this.fade,
       h('div', { class: 'stage-grain' }),
       h('div', { class: 'stage-ui' }, this.clockEl, this.speakerEl, this.toastsEl),
     )
@@ -44,8 +74,39 @@ export class Stage {
 
   /** Привести сцену в соответствие с состоянием движка. */
   apply(view: ViewState, opts: { instant?: boolean; sceneChanged?: boolean } = {}): void {
+    this.lastView = view
+    if (this.webgl && !this.three) this.load3d()
+    const def3 = this.three && view.scene ? (this.three.scenes[view.scene] ?? null) : null
+    this.camName = view.cam || 'wide'
+    this.tempName = null
+    this.clockEl.hidden = !view.clock
+    this.clockEl.textContent = view.clock ?? ''
+    this.holder.classList.toggle('blurred', view.flags.blur === '1')
+
+    if (def3) {
+      // объёмная сцена
+      if (this.sceneEl) this.swapScene(null, true)
+      this.dio ??= this.makeDiorama()
+      let instant = !!opts.instant
+      if (this.def3 !== def3 || opts.sceneChanged) {
+        if (!opts.instant) this.flash()
+        this.dio.load(def3)
+        this.def3 = def3
+        this.clearHots()
+        instant = true
+      }
+      this.dio.canvas.hidden = false
+      this.dio.setFlags(view.flags)
+      this.dio.setTime(view.time, instant)
+      this.dio.setView(this.camName, instant)
+      return
+    }
+
+    // плоская иллюстрация
+    this.def3 = null
+    if (this.dio) this.dio.canvas.hidden = true
     const def = view.scene ? (this.book.scenes[view.scene] ?? null) : null
-    if (def !== this.def || opts.sceneChanged) this.swapScene(def, !!opts.instant)
+    if (def !== this.def || opts.sceneChanged || (def && !this.sceneEl)) this.swapScene(def, !!opts.instant)
     const el = this.sceneEl
     if (el) {
       el.dataset.time = view.time ?? ''
@@ -53,11 +114,42 @@ export class Stage {
       // data-f-<флаг>="<значение>" — на эти атрибуты опирается CSS сцен.
       for (const [k, v] of Object.entries(view.flags)) el.setAttribute(`data-f-${k}`, v)
     }
-    this.camName = view.cam || 'wide'
-    this.tempName = null
     this.layout(!!opts.instant)
-    this.clockEl.hidden = !view.clock
-    this.clockEl.textContent = view.clock ?? ''
+  }
+
+  /** Подгрузить объёмный движок; пока он грузится, показывается плоская иллюстрация. */
+  private load3d(): void {
+    if (this.loading3d || !this.book.scenes3d) return
+    this.loading3d = true
+    Promise.all([import('../stage3d/diorama'), this.book.scenes3d()])
+      .then(([m, scenes]) => {
+        this.three = { Diorama: m.Diorama, scenes }
+        if (this.lastView) this.apply(this.lastView, { instant: true, sceneChanged: true })
+      })
+      .catch((e) => {
+        console.warn('[3d] объёмные сцены не загрузились', e)
+        this.webgl = false
+      })
+  }
+
+  private makeDiorama(): Diorama {
+    const dio = new this.three!.Diorama(this.holder)
+    dio.onFrame = () => this.placeHots()
+    if (this.style) dio.setStyle(this.style)
+    return dio
+  }
+
+  /** Манера изображения объёмной сцены. */
+  setStyle(style: Style3D): void {
+    this.style = style
+    this.dio?.setStyle(style)
+  }
+
+  /** Смена объёмной сцены: кадр на миг заливается бумагой. */
+  private flash(): void {
+    this.fade.classList.remove('go')
+    void this.fade.offsetWidth
+    this.fade.classList.add('go')
   }
 
   private swapScene(def: SceneDef | null, instant: boolean): void {
@@ -80,7 +172,7 @@ export class Stage {
     this.sceneEl = el
   }
 
-  // ───────────── камера ─────────────
+  // ───────────── камера плоской сцены ─────────────
 
   private target(name: string): Cam | null {
     const def = this.def
@@ -120,13 +212,24 @@ export class Stage {
   }
 
   private layout(instant: boolean): void {
+    if (this.def3) {
+      this.dio?.resize()
+      return
+    }
     const c = this.target(this.tempName ?? this.camName)
     if (c) this.setCam(c, instant)
   }
 
   /** Временный наезд (на говорящего или на осматриваемый предмет). */
   focus(name: string | undefined | null): void {
-    if (!name || !this.def?.views[name] || this.tempName === name) return
+    if (!name || this.tempName === name) return
+    if (this.def3) {
+      if (!this.dio?.hasView(name)) return
+      this.tempName = name
+      this.dio.setView(name, false)
+      return
+    }
+    if (!this.def?.views[name]) return
     this.tempName = name
     this.layout(false)
   }
@@ -135,34 +238,63 @@ export class Stage {
   release(): void {
     if (this.tempName === null) return
     this.tempName = null
-    this.layout(false)
+    if (this.def3) this.dio?.setView(this.camName, false)
+    else this.layout(false)
   }
 
   // ───────────── метки предметов ─────────────
 
-  setHotspots(list: UIChoice[]): void {
-    const box = this.sceneEl?.querySelector('.hots')
+  private clearHots(): void {
+    this.hot3d = []
+    this.hots3d.innerHTML = ''
     this.hotEls.clear()
+  }
+
+  private hotButton(c: UIChoice): HTMLButtonElement {
+    return h(
+      'button',
+      { class: 'hot', type: 'button', 'aria-label': `Осмотреть: ${c.text}`, onclick: () => this.onHot?.(c.index) },
+      h('i'),
+      h('span', { class: 'lbl' }, c.text),
+    )
+  }
+
+  setHotspots(list: UIChoice[]): void {
+    this.clearHots()
+    if (this.def3) {
+      for (const c of list) {
+        const pos = c.kind === 'hot' && c.hot ? this.def3.hotspots[c.hot] : undefined
+        if (!pos || !c.hot) continue
+        const b = this.hotButton(c)
+        this.hots3d.append(b)
+        this.hot3d.push({ el: b, pos })
+        this.hotEls.set(c.hot, b)
+      }
+      this.placeHots()
+      return
+    }
+    const box = this.sceneEl?.querySelector('.hots')
     if (!box) return
     box.innerHTML = ''
     for (const c of list) {
       if (c.kind !== 'hot' || !c.hot) continue
       const pos = this.def?.hotspots[c.hot]
       if (!pos) continue
-      const b = h(
-        'button',
-        {
-          class: 'hot',
-          type: 'button',
-          style: `left:${pos[0]}px;top:${pos[1]}px`,
-          'aria-label': `Осмотреть: ${c.text}`,
-          onclick: () => this.onHot?.(c.index),
-        },
-        h('i'),
-        h('span', { class: 'lbl' }, c.text),
-      )
+      const b = this.hotButton(c)
+      b.style.left = `${pos[0]}px`
+      b.style.top = `${pos[1]}px`
       box.append(b)
       this.hotEls.set(c.hot, b)
+    }
+  }
+
+  /** Объёмная сцена: метки следуют за предметами на каждом кадре. */
+  private placeHots(): void {
+    if (!this.dio) return
+    for (const hot of this.hot3d) {
+      const p = this.dio.project(hot.pos)
+      hot.el.style.transform = `translate(${p.x.toFixed(1)}px, ${p.y.toFixed(1)}px)`
+      hot.el.classList.toggle('off', !p.ok)
     }
   }
 
@@ -173,6 +305,7 @@ export class Stage {
   // ───────────── эффекты, говорящий, уведомления ─────────────
 
   fx(name: string): void {
+    if (this.def3) this.dio?.fx(name)
     const targets = [this.el, this.sceneEl].filter(Boolean) as HTMLElement[]
     for (const t of targets) {
       const cls = `fx-${name}`
@@ -213,14 +346,24 @@ export class Stage {
 
   private bindPointer(): void {
     let start: { x: number; y: number; cam: Cam; id: number } | null = null
+    let prev = { x: 0, y: 0 }
     let moved = false
     this.el.addEventListener('pointerdown', (e) => {
       if ((e.target as Element).closest('.hot, .stage-ui button')) return
       start = { x: e.clientX, y: e.clientY, cam: this.cam, id: e.pointerId }
+      prev = { x: e.clientX, y: e.clientY }
       moved = false
     })
     this.el.addEventListener('pointermove', (e) => {
-      if (!start || e.pointerId !== start.id) return
+      if (!start) {
+        // лёгкий параллакс вслед за указателем
+        if (this.def3 && e.pointerType === 'mouse') {
+          const r = this.el.getBoundingClientRect()
+          this.dio?.parallax(((e.clientX - r.left) / r.width) * 2 - 1, ((e.clientY - r.top) / r.height) * 2 - 1)
+        }
+        return
+      }
+      if (e.pointerId !== start.id) return
       const dx = e.clientX - start.x
       const dy = e.clientY - start.y
       if (!moved && Math.hypot(dx, dy) < 9) return
@@ -229,7 +372,9 @@ export class Stage {
         this.el.setPointerCapture(e.pointerId)
         this.el.classList.add('dragging')
       }
-      this.setCam(this.clampCam({ x: start.cam.x + dx, y: start.cam.y + dy, s: start.cam.s }), true)
+      if (this.def3) this.dio?.nudge(e.clientX - prev.x, e.clientY - prev.y)
+      else this.setCam(this.clampCam({ x: start.cam.x + dx, y: start.cam.y + dy, s: start.cam.s }), true)
+      prev = { x: e.clientX, y: e.clientY }
     })
     const end = (e: PointerEvent) => {
       if (!start || e.pointerId !== start.id) return
@@ -240,5 +385,6 @@ export class Stage {
     }
     this.el.addEventListener('pointerup', end)
     this.el.addEventListener('pointercancel', end)
+    this.el.addEventListener('pointerleave', () => this.dio?.parallax(0, 0))
   }
 }

@@ -3,6 +3,7 @@
 // У «стоящих» тел (box, cyl) координата y — это НИЗ тела.
 
 import * as THREE from 'three'
+import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js'
 import { prng, softDisc, type Rnd } from './textures'
 
 export type Flags = Record<string, string>
@@ -36,6 +37,22 @@ export interface MatOpt {
 
 const deg = (d: number) => (d * Math.PI) / 180
 
+const avgCache = new WeakMap<object, string>()
+/** Средний цвет фактуры — для «бумажной» манеры, где фактуры заменяются гладкой краской. */
+function avgColor(map: THREE.Texture): string {
+  const img = map.image as HTMLCanvasElement
+  const hit = avgCache.get(img)
+  if (hit) return hit
+  const c = document.createElement('canvas')
+  c.width = c.height = 1
+  const ctx = c.getContext('2d')!
+  ctx.drawImage(img, 0, 0, 1, 1)
+  const d = ctx.getImageData(0, 0, 1, 1).data
+  const hex = '#' + [d[0], d[1], d[2]].map((v) => v.toString(16).padStart(2, '0')).join('')
+  avgCache.set(img, hex)
+  return hex
+}
+
 export class Kit {
   readonly root = new THREE.Group()
   /** Что показывать при каких флагах сценария. */
@@ -51,11 +68,14 @@ export class Kit {
   /** Материалы, которые красятся в цвет неба (лужи, стёкла). */
   readonly skyMats: THREE.MeshBasicMaterial[] = []
   readonly rnd: Rnd
+  /** «Бумажная» декорация: гладкая краска вместо фактур. */
+  readonly flat: boolean
 
   private mats = new Map<string, THREE.MeshStandardMaterial>()
 
-  constructor(seed = 1) {
+  constructor(seed = 1, opts: { flat?: boolean } = {}) {
     this.rnd = prng(seed)
+    this.flat = !!opts.flat
   }
 
   // ───────────── материалы ─────────────
@@ -82,6 +102,7 @@ export class Kit {
 
   /** Материал с фактурой; tile — сколько метров занимает один повтор рисунка. */
   tex(map: THREE.Texture, tile: [number, number] | null = null, o: MatOpt = {}): THREE.MeshStandardMaterial {
+    if (this.flat) return this.mat(avgColor(map), { rough: 1 })
     let t = map
     if (tile) {
       t = map.clone()
@@ -89,6 +110,16 @@ export class Kit {
       t.repeat.set(1 / tile[0], 1 / tile[1])
       t.needsUpdate = true
     }
+    return this.mat('#ffffff', { ...o, map: t })
+  }
+
+  /** Материал с фактурой для тел с развёрткой 0…1 (брус, плоскость): nx, ny — число повторов. */
+  texN(map: THREE.Texture, nx: number, ny: number, o: MatOpt = {}): THREE.MeshStandardMaterial {
+    if (this.flat) return this.mat(avgColor(map), { rough: 1 })
+    const t = map.clone()
+    t.wrapS = t.wrapT = THREE.RepeatWrapping
+    t.repeat.set(nx, ny)
+    t.needsUpdate = true
     return this.mat('#ffffff', { ...o, map: t })
   }
 
@@ -176,6 +207,46 @@ export class Kit {
   lathe(profile: [number, number][], m: THREE.Material, x: number, y: number, z: number, o: Opt = {}): THREE.Mesh {
     const g = new THREE.LatheGeometry(profile.map(([r, h]) => new THREE.Vector2(r, h)), 18)
     return this.place(new THREE.Mesh(g, m), x, y, z, o)
+  }
+
+  /**
+   * Слить все неподвижные тела группы в одну сетку на материал — чтобы тысяча досок
+   * рисовалась одним вызовом. Применять только к группам, которые не анимируются по частям.
+   */
+  bake(grp: THREE.Object3D): void {
+    grp.updateMatrixWorld(true)
+    const inv = new THREE.Matrix4().copy(grp.matrixWorld).invert()
+    const byMat = new Map<THREE.Material, { geoms: THREE.BufferGeometry[]; cast: boolean; receive: boolean }>()
+    const dead: THREE.Mesh[] = []
+    grp.traverse((o) => {
+      if (!(o instanceof THREE.Mesh) || Array.isArray(o.material)) return
+      const mat = o.material as THREE.Material
+      if (mat.transparent || !(mat instanceof THREE.MeshStandardMaterial)) return
+      const g = o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone()
+      g.applyMatrix4(new THREE.Matrix4().multiplyMatrices(inv, o.matrixWorld))
+      for (const name of Object.keys(g.attributes)) if (!['position', 'normal', 'uv'].includes(name)) g.deleteAttribute(name)
+      const slot = byMat.get(mat) ?? { geoms: [], cast: false, receive: false }
+      slot.geoms.push(g)
+      slot.cast ||= o.castShadow
+      slot.receive ||= o.receiveShadow
+      byMat.set(mat, slot)
+      dead.push(o)
+    })
+    for (const m of dead) {
+      // потомков-не-сетки (свет, спрайты) сохраняем
+      for (const child of [...m.children]) if (!(child instanceof THREE.Mesh) && !(child instanceof THREE.Group)) grp.attach(child)
+      m.geometry.dispose()
+    }
+    for (const m of dead) m.removeFromParent()
+    for (const [mat, slot] of byMat) {
+      const merged = mergeGeometries(slot.geoms, false)
+      for (const g of slot.geoms) g.dispose()
+      if (!merged) continue
+      const mesh = new THREE.Mesh(merged, mat)
+      mesh.castShadow = slot.cast
+      mesh.receiveShadow = slot.receive
+      grp.add(mesh)
+    }
   }
 
   // ───────────── поведение ─────────────
@@ -329,6 +400,7 @@ export function fence(k: Kit, x0: number, x1: number, z: number, h: number, m: T
   }
   k.box(x1 - x0, 0.09, 0.05, m, (x0 + x1) / 2, h * 0.28, -0.04, { parent: grp })
   k.box(x1 - x0, 0.09, 0.05, m, (x0 + x1) / 2, h * 0.74, -0.04, { parent: grp })
+  k.bake(grp)
   return grp
 }
 
@@ -357,6 +429,7 @@ export function tree(k: Kit, x: number, z: number, h: number, color = '#3a2e25',
     return mesh
   }
   branch(grp, h * 0.42, h * 0.028, 4)
+  k.bake(grp)
   return grp
 }
 
@@ -416,6 +489,7 @@ export function coffin(k: Kit, h: number, m: THREE.Material, x: number, y: numbe
 /** Комья травы и бурьян по переднему краю. */
 export function weeds(k: Kit, x0: number, x1: number, z: number, n: number, color = '#4a4630', h = 0.5): void {
   const m = k.mat(color, { rough: 1, side: THREE.DoubleSide })
+  const grp = k.group()
   for (let i = 0; i < n; i++) {
     const x = x0 + k.rnd() * (x1 - x0)
     const hh = h * (0.4 + k.rnd())
@@ -426,6 +500,7 @@ export function weeds(k: Kit, x0: number, x1: number, z: number, n: number, colo
     mesh.rotation.z = (k.rnd() - 0.5) * 0.7
     mesh.rotation.x = (k.rnd() - 0.5) * 0.5
     mesh.castShadow = true
-    k.root.add(mesh)
+    grp.add(mesh)
   }
+  k.bake(grp)
 }

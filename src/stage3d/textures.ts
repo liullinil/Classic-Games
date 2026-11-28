@@ -137,13 +137,11 @@ export function planks(color: string, opts: { dir?: 'h' | 'v'; n?: number; worn?
     stains(ctx, w, h, rnd, Math.round(10 * worn), 0.3)
     speckle(ctx, w, h, rnd, 2600, 0.14)
     // низ темнее: сырость
-    if (dir !== 'v' || true) {
-      const g = ctx.createLinearGradient(0, h * 0.7, 0, h)
-      g.addColorStop(0, 'rgba(0,0,0,0)')
-      g.addColorStop(1, `rgba(16,10,5,${0.3 * worn})`)
-      ctx.fillStyle = g
-      ctx.fillRect(0, 0, w, h)
-    }
+    const g = ctx.createLinearGradient(0, h * 0.7, 0, h)
+    g.addColorStop(0, 'rgba(0,0,0,0)')
+    g.addColorStop(1, `rgba(16,10,5,${0.3 * worn})`)
+    ctx.fillStyle = g
+    ctx.fillRect(0, 0, w, h)
   })
 }
 
@@ -217,9 +215,9 @@ export function roofTin(color: string): THREE.CanvasTexture {
 /** Земля: весенняя грязь с колеями. */
 export function mud(): THREE.CanvasTexture {
   return canvasTex('mud', 1024, 1024, (ctx, w, h, rnd) => {
-    ctx.fillStyle = '#5f4d3a'
+    ctx.fillStyle = '#7d6a54'
     ctx.fillRect(0, 0, w, h)
-    stains(ctx, w, h, rnd, 60, 0.3, 0.35)
+    stains(ctx, w, h, rnd, 60, 0.22, 0.45)
     for (let i = 0; i < 26; i++) {
       const y = rnd() * h
       ctx.strokeStyle = `rgba(${rnd() < 0.55 ? '26,18,10' : '150,126,96'},${0.16 + rnd() * 0.22})`
