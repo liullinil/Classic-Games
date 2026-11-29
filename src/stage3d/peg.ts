@@ -109,8 +109,8 @@ export function pegTorsoPart(L: DollLook, D: Dims): Part {
     c.cyl([0, r(0.02), 0], R + r(0.006), r(0.034), r(0.006), { col: O.belt, pat: PAT.leather, scale: [1, 1, zs], k: r(0.006) })
     c.box([0, r(0.02), zf + r(0.008)], [r(0.034), r(0.03), r(0.012)], r(0.003), { col: '#b89a5a', pat: PAT.metal, k: r(0.003) })
   }
-  // меховой воротник — на любой одежде, кроме платья (у платья — шаль)
-  if (O.fur && O.top !== 'dress') c.torus([0, top + r(0.03), 0], R * 0.62, r(0.04), { col: O.fur, pat: PAT.fur, scale: [1.15, 1, 1], k: r(0.02) })
+  // меховой воротник — на любой одежде (у платья с шалью — шаль вместо него)
+  if (O.fur && !(O.top === 'dress' && O.shawl)) c.torus([0, top + r(0.03), 0], R * 0.62, r(0.04), { col: O.fur, pat: PAT.fur, scale: [1.15, 1, 1], k: r(0.02) })
   // шарф, несколько раз обёрнутый вокруг шеи, и конец, свисающий на грудь
   if (O.scarf) {
     const S = { col: O.scarf, pat: PAT.cloth, k: r(0.012) }

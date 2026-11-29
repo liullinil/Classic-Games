@@ -371,8 +371,14 @@ export class Stage {
   }
 
   /** Глава началась (или поднята из сохранения): заранее готовим её сцены и портреты говорящих. */
-  setChapter(info: { scenes: string[]; speakers: string[] }): void {
+  setChapter(info: { id?: string; scenes: string[]; speakers: string[] }): void {
     void prefetch3d(this.book, info.scenes)
+    if (info.id !== this.faceChapter) {
+      // в новой главе герой может выглядеть иначе: портреты подбираются заново (уже снятые — из кэша по кукле)
+      this.faceChapter = info.id
+      for (const id of Object.keys(faces)) delete faces[id]
+      this.faceQueue.clear()
+    }
     this.wantFaces(info.speakers)
   }
 
@@ -387,6 +393,9 @@ export class Stage {
   /** Портреты-фотокарточки с лиц кукол: снимаются по требованию — для говорящих текущей главы. */
   private faceQueue = new Set<string>()
   private facesBusy = false
+  private faceChapter: string | undefined
+  /** Снятые портреты по кукле: одна и та же внешность в разных главах снимается один раз. */
+  private faceShots = new WeakMap<object, string>()
 
   private wantFaces(ids: string[]): void {
     if (!this.book.faces3d || !this.webgl) return
@@ -398,11 +407,22 @@ export class Stage {
     if (this.facesBusy || !this.book.faces3d || !this.faceQueue.size || this.preparing) return
     this.facesBusy = true
     try {
-      const [{ renderFaces }, looks] = await Promise.all([import('../stage3d/portrait'), this.book.faces3d()])
+      const chapter = this.faceChapter
+      const [{ renderFaces }, looks] = await Promise.all([import('../stage3d/portrait'), this.book.faces3d(chapter)])
       const ids = [...this.faceQueue].filter((id) => looks[id] && !faces[id])
       this.faceQueue.clear()
+      const fresh = ids.filter((id) => {
+        const shot = this.faceShots.get(looks[id])
+        if (shot) faces[id] = shot
+        return !shot
+      })
+      if (fresh.length) {
+        const shots = await renderFaces(Object.fromEntries(fresh.map((id) => [id, looks[id]])))
+        for (const id of fresh) if (shots[id]) this.faceShots.set(looks[id], shots[id])
+        // пока снимали, глава могла смениться — тогда портреты пригодятся только из кэша
+        if (chapter === this.faceChapter) for (const id of fresh) if (shots[id]) faces[id] = shots[id]
+      }
       if (ids.length) {
-        Object.assign(faces, await renderFaces(Object.fromEntries(ids.map((id) => [id, looks[id]]))))
         if (this.speaker && ids.includes(this.speaker)) {
           const id = this.speaker
           this.speaker = null

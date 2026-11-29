@@ -106,9 +106,9 @@ export class Game {
   }
 
   /** Сцены (в порядке появления) и говорящие главы — по скомпилированному сценарию. */
-  chapterInfo(ch: ChapterDef | null = this.chapter): { scenes: string[]; speakers: string[] } {
+  chapterInfo(ch: ChapterDef | null = this.chapter): { id?: string; scenes: string[]; speakers: string[] } {
     if (!ch) return { scenes: [], speakers: [] }
-    return { scenes: this.data.scenes?.[ch.knot] ?? [], speakers: this.data.speakers?.[ch.knot] ?? [] }
+    return { id: ch.id, scenes: this.data.scenes?.[ch.knot] ?? [], speakers: this.data.speakers?.[ch.knot] ?? [] }
   }
 
   meterValue(id: string): number {
