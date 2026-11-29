@@ -403,6 +403,13 @@ export class Doll {
 
   private readonly D: Dims
   private readonly skirts: { g: THREE.Group; side: 1 | -1 }[] = []
+  /** Основание куклы-кегли (ног у неё нет): сидя оно уходит вперёд, как ноги, или подол ложится на сиденье. */
+  private pegBase: THREE.Object3D | null = null
+  /** Долгополая одежда (платье, ряса): сидя подол ложится на сиденье. */
+  private pegLong = false
+  /** Угол основания, выставленный куклой сама; другой — значит, сцена усаживает её своим способом. */
+  private pegAngle = 0
+  private pegManual = false
   private readonly eyes: THREE.Mesh[] = []
   private readonly lids: THREE.Mesh[] = []
   private stache: THREE.Object3D | null = null
@@ -468,7 +475,11 @@ export class Doll {
     this.root.name = 'doll:' + look.id
     this.root.rotation.order = 'YXZ'
     this.pelvis = grp(this.root, 0, D.hipY, 0)
-    mesh(geo('pelvis'), this.pelvis)
+    const pelvisMesh = mesh(geo('pelvis'), this.pelvis)
+    if (getManner() === 'peg') {
+      this.pegBase = pelvisMesh
+      this.pegLong = (look.outfit.len ?? 0) > 0.3 || look.outfit.top === 'dress'
+    }
     // ноги
     const leg = (g: 1 | -1): Limb => {
       const a = grp(this.pelvis, g * D.hipX, 0, 0, 'XZY')
@@ -840,6 +851,31 @@ export class Doll {
     // таз: на стуле — на высоте сиденья; стоя — так, чтобы опорная ступня касалась земли
     const pelvisY = v.seat > 0.05 ? v.seat + 0.085 * D.s : D.ankle + reach
     this.pelvis.position.set(Math.sin(t * 0.31 + this.seed) * 0.006 * life * (1 - wa), pelvisY, 0)
+    if (this.pegBase && !this.pegManual) {
+      // кегля сидит (seat — высота опоры: стул, подоконник, край стола, земля). Иначе основание во весь рост
+      // уходит сквозь сиденье и пол. Брюки — основание уходит вперёд и вниз, как ноги сидящего (на высоком —
+      // свешиваются, на земле — вытянуты); долгополая одежда — подол ложится на сиденье.
+      const b = this.pegBase
+      if (Math.abs(b.rotation.x - this.pegAngle) > 1e-6) this.pegManual = true
+      else {
+        let ang = 0
+        let sy = 1
+        let py = 0
+        if (v.seat > 0.05) {
+          if (this.pegLong) {
+            const top = 0.07 * D.s
+            sy = Math.min(1, (top + 0.085 * D.s) / (top + D.hipY))
+            py = top * (1 - sy)
+          } else {
+            ang = Math.acos(Math.min(0.9, Math.max(0.17, pelvisY / D.hipY)))
+            sy = 0.88
+          }
+        }
+        b.rotation.x = this.pegAngle = -ang
+        b.scale.y = sy
+        b.position.y = py
+      }
+    }
     this.pelvis.rotation.y = wa * Math.sin(ph) * 5 * D2R
     this.pelvis.rotation.z = (Math.sin(t * 0.31 + this.seed) * 0.6 * life * (1 - wa) + wa * Math.cos(ph) * (this.waddle ? 7 : 2.5)) * D2R
 
