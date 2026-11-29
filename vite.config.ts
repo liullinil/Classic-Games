@@ -1,6 +1,13 @@
+import { fileURLToPath } from 'node:url'
 import { defineConfig, type Plugin } from 'vite'
 // @ts-expect-error — обычный .mjs-скрипт без типов
 import { compileAll, compileBook, listBooks } from './scripts/ink-compile.mjs'
+
+/** Корень проекта (папка этого конфига) — как глоб: прямые косые, спецсимволы экранированы. */
+const ROOT = fileURLToPath(new URL('.', import.meta.url))
+  .replace(/\\/g, '/')
+  .replace(/\/$/, '')
+  .replace(/[()[\]{}*?!+@]/g, '\\$&')
 
 /** Компилирует сценарии ink при сборке и пересобирает их при правке в режиме разработки. */
 function inkStories(): Plugin {
@@ -29,7 +36,8 @@ function inkStories(): Plugin {
 export default defineConfig({
   base: './',
   plugins: [inkStories()],
-  // рабочие деревья помощников (.claude/worktrees) живут внутри проекта — их правки здесь не нужны
-  server: { port: 5173, strictPort: true, watch: { ignored: ['**/.claude/**'] } },
+  // рабочие деревья помощников (.claude/worktrees) живут внутри проекта — их правки здесь не нужны.
+  // Путь от корня этого конфига: в самом рабочем дереве (оно тоже под .claude) свои файлы отслеживаются.
+  server: { port: 5173, strictPort: true, watch: { ignored: [`${ROOT}/.claude/**`] } },
   build: { target: 'es2020', assetsInlineLimit: 0 },
 })

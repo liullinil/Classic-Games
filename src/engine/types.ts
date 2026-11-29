@@ -73,7 +73,8 @@ export interface BookDef {
   /** Объёмные версии сцен (если устройство умеет WebGL); иначе берётся плоская из scenes. */
   scenes3d?: Scenes3DSource
   /** Внешность говорящих — для портретов-фотокарточек с лиц кукол. */
-  faces3d?: () => Promise<Record<string, import('../stage3d/doll-parts').DollLook>>
+  /** Лица говорящих к главе (id главы): герой на портрете выглядит так, как в этой главе. */
+  faces3d?: (chapter?: string) => Promise<Record<string, import('../stage3d/doll-parts').DollLook>>
   speakers: Record<string, SpeakerDef>
   meters: MeterDef[]
   noteCategories: { id: string; name: string }[]

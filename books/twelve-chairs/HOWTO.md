@@ -35,7 +35,7 @@
 | `art3d/<сцена>.ts` | новая объёмная сцена; **имя файла = id сцены**, экспорт `export const <сцена>3d: Scene3D` — подхватывается сама |
 | `art/scenes/<сцена>.ts` | плоская заглушка с теми же видами и предметами: `export const x = stub('x', 'Подпись', [виды], [предметы])` |
 | `art/speakers/chNN.ts` | новые говорящие: `export const speakers: Record<string, SpeakerDef> = { ostap: { name: 'Остап Бендер' } }` |
-| `art3d/faces/chNN.ts` | их лица для портретов: `export const faces: Record<string, DollLook> = { ostap: OSTAP }` |
+| `art3d/faces/chNN.ts` | их лица для портретов: `export const faces: Record<string, DollLook> = { ostap: OSTAP }`. Лицо действует с этой главы и дальше, пока следующая глава не задаст своё, — поэтому задавай всех говорящих главы так, как они выглядят именно в ней (Ипполит Матвеевич: крашеный `IPPOLIT_DYED`, бритый `IPPOLIT_BALD`, с газончиком `IPPOLIT_LAWN`…) |
 | `art3d/cast/chNN.ts` | внешность второстепенных героев главы (главные — в `art3d/cast.ts`, бери оттуда) |
 
 Не трогай: `book.ts`, `main.ink`, `art3d/cast.ts`, `src/**`, `scripts/**`, чужие главы и сцены, которые

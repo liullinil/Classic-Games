@@ -115,7 +115,7 @@ export const book: BookDef = {
   upcoming: DRAFTS.map(({ num, title, desc }) => ({ num, title, desc })),
   scenes,
   scenes3d,
-  faces3d: () => import('./art3d/index').then((m) => m.faces3d),
+  faces3d: (chapter) => import('./art3d/index').then((m) => m.facesFor(chapter)),
   speakers,
   meters: [
     {
