@@ -51,7 +51,7 @@ export interface BeardSpec {
 }
 
 export interface HatSpec {
-  type: 'felt' | 'cap' | 'bowler' | 'bonnet' | 'kerchief' | 'helmet'
+  type: 'felt' | 'cap' | 'bowler' | 'bonnet' | 'kerchief' | 'helmet' | 'skufia'
   color: string
   band?: string
   /** «Запятнанная» шляпа. */
@@ -89,6 +89,8 @@ export interface OutfitSpec {
   /** Меховой воротник, кушак. */
   fur?: string
   sash?: string
+  /** Наперсный крест (цвет металла). */
+  cross?: string
 }
 
 export interface DollLook {
@@ -382,16 +384,17 @@ export function torsoPart(L: DollLook, D: Dims): Part {
   c.k = r(0.03)
   const bulk = O.top === 'tulup' ? 1.12 : 1
   const zf = (0.104 + b * 0.07) * bulk
-  // живот, грудь, плечи
-  c.ell([0, r(0.06), r(0.004 + b * 0.03)], [w * 0.152 * bulk + r(b * 0.04), r(0.19), r(zf)], { op: 'add', pat })
-  c.ell([0, r(0.27), r(-0.004)], [w * 0.168 * bulk, r(0.17), r(0.112 * bulk)], { pat })
-  if (fem) {
-    c.sym((g) => c.sphere(v(g * 0.068, 0.255, 0.07 + b * 0.02), r(0.07 + b * 0.012), { pat, k: r(0.04) }))
+  // живот, грудь, плечи; d — насколько «надуть» (для шали поверх)
+  const upper = (cl: Clay, d: number, P: { pat: number }) => {
+    cl.ell([0, r(0.27), r(-0.004)], [w * 0.168 * bulk + d, r(0.17) + d, r(0.112 * bulk) + d], { ...P, op: d ? 'add' : 'smooth' })
+    if (fem) cl.sym((g) => cl.sphere(v(g * 0.068, 0.255, 0.07 + b * 0.02), r(0.07 + b * 0.012) + d, { ...P, k: r(0.04) }))
+    cl.sym((g) => {
+      cl.cone(v(g * 0.035, 0.458, -0.022), v(g * 0.15, 0.412, -0.014), r(0.046 * bulk) + d, r(0.048 * bulk) + d, { ...P, k: r(0.045) })
+      cl.ell(v(g * 0.162, 0.39, -0.01), [w * 0.046 * bulk + d, r(0.047 * bulk) + d, r(0.048 * bulk) + d], { ...P, k: r(0.05) })
+    })
   }
-  c.sym((g) => {
-    c.cone(v(g * 0.035, 0.458, -0.022), v(g * 0.15, 0.412, -0.014), r(0.046 * bulk), r(0.048 * bulk), { pat, k: r(0.045) })
-    c.ell(v(g * 0.162, 0.39, -0.01), [w * 0.046 * bulk, r(0.047 * bulk), r(0.048 * bulk)], { pat, k: r(0.05) })
-  })
+  c.ell([0, r(0.06), r(0.004 + b * 0.03)], [w * 0.152 * bulk + r(b * 0.04), r(0.19), r(zf)], { op: 'add', pat })
+  upper(c, 0, { pat })
   // низ: полы пиджака или пояс долгополой одежды
   const longCoat = (O.len ?? 0) > 0.3 || O.top === 'dress'
   const hemY = longCoat ? -0.08 : -0.15
@@ -446,6 +449,12 @@ export function torsoPart(L: DollLook, D: Dims): Part {
       c.sphere(v(x, y, 0.1 + Math.sin(t * Math.PI) * 0.01), r(0.0062), { col: btn, pat: PAT.metal, k: r(0.002) })
     }
     c.bump(v(0, -0.04, -0.1), r(0.13), (x) => Math.sin((x / w) * 140) * 0.0022 * s)
+    if (O.cross) {
+      const M = { col: O.cross, pat: PAT.metal, k: r(0.003) }
+      c.box(v(0, 0.255, 0.112 + b * 0.04), v(0.013, 0.085, 0.009), r(0.003), M)
+      c.box(v(0, 0.272, 0.113 + b * 0.04), v(0.052, 0.012, 0.009), r(0.003), M)
+      c.torus(v(0, 0.395, 0.03), r(0.07), r(0.0022), { rot: [-58, 0, 0], scale: [1.1, 1, 1.15], ...M })
+    }
     if (O.sash) c.cyl(v(0, -0.03, 0.0), w * 0.158 + r(b * 0.04), r(0.04), r(0.01), { col: O.sash, pat: PAT.cloth, scale: [1, 1, (zf / 0.158) * 1.03], k: r(0.008) })
   } else {
     // платье: лиф, высокий ворот, брошь, шаль
@@ -453,8 +462,18 @@ export function torsoPart(L: DollLook, D: Dims): Part {
     c.sphere(v(0, 0.43, 0.06), r(0.009), { col: '#d7a03a', pat: PAT.metal, k: r(0.002) })
     for (const y of [0.36, 0.3, 0.24, 0.18]) c.sphere(v(0, y, 0.115 + b * 0.04 - (0.36 - y) * 0.02), r(0.0055), { col: shade(O.coat, 0.6), pat: PAT.metal, k: r(0.002) })
     if (O.shawl) {
-      c.torus(v(0, 0.39, -0.01), r(0.13), r(0.045), { rot: [-18, 0, 0], scale: [1.35, 1, 1.05], col: O.shawl, pat: PAT.cloth, k: r(0.02) })
-      c.sym((g) => c.cone(v(g * 0.07, 0.36, 0.11), v(g * 0.04, 0.16, 0.13 + b * 0.04), r(0.03), r(0.014), { col: O.shawl, pat: PAT.cloth, k: r(0.012) }))
+      const sh = new Clay(O.shawl)
+      sh.k = r(0.02)
+      const SP = { pat: PAT.cloth }
+      // тот же верх корпуса, только на палец толще — шаль лежит на плечах и груди
+      upper(sh, r(0.011), SP)
+      // спереди — вырез углом, снизу — край
+      sh.frustum(v(0, 0.34, 0.12), r(0.004), w * 0.085, r(0.26), 0, { op: 'scut', k: r(0.008) })
+      sh.box(v(0, 0.06, 0), v(0.6, 0.32, 0.5), 0, { op: 'scut', k: r(0.02) })
+      // концы шали
+      sh.sym((g) => sh.box(v(g * 0.058, 0.215, 0.1 + b * 0.06 + (fem ? 0.03 : 0)), v(0.06, 0.2, 0.026), r(0.01), { rot: [-6, g * 12, g * 7], ...SP }))
+      sh.bump(v(0, 0.3, 0), r(0.25), (x, y) => Math.sin((x / w) * 70 + (y / s) * 30) * 0.0015 * s)
+      c.group(sh, { op: 'smooth', k: r(0.006) })
     }
   }
   if (O.apron) c.box(v(0, -0.02, zf + 0.004), v(0.22, 0.3, 0.012), r(0.004), { col: O.apron, pat: PAT.cloth, k: r(0.006) })
@@ -684,21 +703,31 @@ export function hatPart(H: HatSpec, D: Dims): Part {
       break
     case 'bonnet':
       // чепец: мягкий, на затылке, с оборкой вокруг лица и завязками
-      c.ell(v(0, 0.0, -0.035), v(0.09, 0.095, 0.1), { op: 'add', ...P })
-      c.ell(v(0, -0.04, 0.07), v(0.075, 0.11, 0.07), { op: 'cut' })
-      c.torus(v(0, -0.02, 0.025), r(0.085), r(0.012), { rot: [62, 0, 0], ...P, k: r(0.01) })
-      c.bump(v(0, -0.02, 0.03), r(0.11), (x, y) => Math.sin(Math.atan2(y + 0.02 * s, x) * 26) * 0.0035 * s)
-      c.sym((g) => c.cone(v(g * 0.06, -0.06, 0.02), v(g * 0.02, -0.14, 0.05), r(0.007), r(0.005), { ...P, k: r(0.006) }))
-      lo = v(-0.13, -0.17, -0.16)
-      hi = v(0.13, 0.12, 0.14)
+      c.ell(v(0, 0.07, -0.03), v(0.09, 0.105, 0.105), { op: 'add', ...P })
+      c.ell(v(0, 0.0, 0.075), v(0.078, 0.112, 0.072), { op: 'cut' })
+      c.box(v(0, -0.07, 0), v(0.3, 0.1, 0.3), 0, { op: 'scut', k: r(0.01) })
+      c.torus(v(0, 0.04, 0.03), r(0.083), r(0.013), { rot: [66, 0, 0], ...P, k: r(0.01) })
+      c.bump(v(0, 0.04, 0.03), r(0.11), (x, y) => Math.sin(Math.atan2(y - 0.04 * s, x) * 26) * 0.0035 * s)
+      c.sym((g) => c.cone(v(g * 0.066, -0.01, 0.0), v(g * 0.03, -0.1, 0.05), r(0.008), r(0.005), { ...P, k: r(0.006) }))
+      lo = v(-0.13, -0.13, -0.16)
+      hi = v(0.13, 0.2, 0.14)
       break
     case 'kerchief':
-      c.ell(v(0, -0.005, -0.012), v(0.088, 0.1, 0.106), { op: 'add', ...P })
-      c.ell(v(0, -0.04, 0.072), v(0.072, 0.105, 0.066), { op: 'cut' })
-      c.ell(v(0, -0.15, 0.03), v(0.03, 0.022, 0.02), { ...P, k: r(0.01) })
-      c.cone(v(0, -0.06, -0.1), v(0, -0.15, -0.115), r(0.03), r(0.006), { ...P, k: r(0.01) })
-      lo = v(-0.13, -0.18, -0.16)
-      hi = v(0.13, 0.12, 0.14)
+      // платок: голова и шея, лицо открыто, узел под подбородком
+      c.ell(v(0, 0.068, -0.016), v(0.088, 0.104, 0.108), { op: 'add', ...P })
+      c.cone(v(0, 0.0, -0.03), v(0, -0.07, -0.025), r(0.075), r(0.06), { ...P, k: r(0.03) })
+      c.ell(v(0, 0.0, 0.075), v(0.072, 0.115, 0.068), { op: 'cut' })
+      c.ell(v(0, -0.105, 0.045), v(0.026, 0.02, 0.02), { ...P, k: r(0.01) })
+      c.sym((g) => c.cone(v(g * 0.01, -0.11, 0.05), v(g * 0.03, -0.16, 0.06), r(0.012), r(0.005), { ...P, k: r(0.006) }))
+      lo = v(-0.13, -0.19, -0.16)
+      hi = v(0.13, 0.2, 0.14)
+      break
+    case 'skufia':
+      c.cyl(v(0, 0.03, -0.006), r(0.084), r(0.065), r(0.018), { op: 'add', scale: [1, 1, 1.1], pat: PAT.cloth })
+      c.ell(v(0, 0.062, -0.006), v(0.08, 0.026, 0.088), { pat: PAT.cloth, k: r(0.012) })
+      c.bump(v(0, 0.04, 0), r(0.12), (x, y, z) => Math.sin(Math.atan2(z, x) * 8) * 0.0015 * s * Math.max(0, (y / s - 0.03) / 0.06))
+      lo = v(-0.12, -0.03, -0.13)
+      hi = v(0.12, 0.11, 0.13)
       break
     case 'helmet':
       // пожарная каска: медь, гребень

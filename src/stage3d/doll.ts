@@ -467,7 +467,7 @@ export class Doll {
     if (look.pince) this.pinceNez(look.pince)
     if (look.hat) {
       const soft = look.hat.type === 'bonnet' || look.hat.type === 'kerchief'
-      const hg = grp(this.head, 0, (soft ? 0.035 : look.hat.type === 'cap' ? 0.086 : 0.098) * D.s, -0.004 * D.s)
+      const hg = grp(this.head, 0, (soft ? 0 : look.hat.type === 'cap' ? 0.086 : look.hat.type === 'skufia' ? 0.095 : 0.098) * D.s, -0.004 * D.s)
       hg.rotation.x = soft ? 0 : -4 * D2R
       mesh(geo('hat'), hg)
       this.hatObj = hg

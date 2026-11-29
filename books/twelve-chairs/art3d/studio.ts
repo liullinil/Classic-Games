@@ -2,7 +2,7 @@
 
 import type { Scene3D, View3D } from '../../../src/stage3d/diorama'
 import { ARMS } from '../../../src/stage3d/doll'
-import { BEZENCHUK, IPPOLIT, KLAVDIA, KUZNETSOVA, NYMPHS } from './cast'
+import { AGRONOM, BARBER, BEZENCHUK, BRIDE, FYODOR, GROOM, IPPOLIT, KLAVDIA, KUZNETSOVA, NYMPHS, PRUSIS, TOWNSWOMAN } from './cast'
 import { doll } from '../../../src/stage3d/doll'
 import { planks } from '../../../src/stage3d/textures'
 
@@ -15,9 +15,16 @@ const ROW = [
   { id: 'nym3', look: NYMPHS[2], x: 2.2 },
   { id: 'klav', look: KLAVDIA, x: 3.3 },
   { id: 'kuz', look: KUZNETSOVA, x: 4.4 },
+  { id: 'fyodor', look: FYODOR, x: 5.5 },
+  { id: 'prusis', look: PRUSIS, x: 6.6 },
+  { id: 'groom', look: GROOM, x: 7.7 },
+  { id: 'bride', look: BRIDE, x: 8.8 },
+  { id: 'agro', look: AGRONOM, x: 9.9 },
+  { id: 'barber', look: BARBER, x: 11 },
+  { id: 'woman', look: TOWNSWOMAN, x: 12.1 },
 ]
 
-const views: Record<string, View3D> = { all: { at: [0.55, 0.95, 0], w: 9.6, h: 2.4, pitch: 3 } }
+const views: Record<string, View3D> = { all: { at: [0.55, 0.95, 0], w: 9.6, h: 2.4, pitch: 3 }, all2: { at: [8.8, 0.95, 0], w: 8.6, h: 2.4, pitch: 3 } }
 for (const r of ROW) {
   const top = r.look.h
   views[r.id] = { at: [r.x, top * 0.52, 0], w: 1.0, h: top * 1.12, pitch: 3 }
@@ -29,7 +36,7 @@ export const studio3d: Scene3D = {
   id: 'studio',
   title: 'Ателье',
   fov: 12,
-  shadow: { center: [0.5, 0, 0], size: 7 },
+  shadow: { center: [4.5, 0, 0], size: 12 },
   defaultTime: 'morning',
   times: {
     morning: {
@@ -53,8 +60,8 @@ export const studio3d: Scene3D = {
   },
   build(k) {
     // пол и бумажный задник
-    k.plane(16, 8, k.texN(planks('#9a7f5a', { dir: 'h', n: 10, worn: 0.6 }), 8, 4, { rough: 0.9 }), 0.5, 0, 1, { rx: -90, receive: true })
-    k.plane(16, 6, k.mat('#d9cfb6', { rough: 1 }), 0.5, 3, -1.6, { receive: true })
+    k.plane(32, 8, k.texN(planks('#9a7f5a', { dir: 'h', n: 10, worn: 0.6 }), 8, 4, { rough: 0.9 }), 0.5, 0, 1, { rx: -90, receive: true })
+    k.plane(32, 6, k.mat('#d9cfb6', { rough: 1 }), 4.5, 3, -1.6, { receive: true })
     const params = new URLSearchParams(location.search)
     const live = params.has('live')
     for (const r of ROW) {

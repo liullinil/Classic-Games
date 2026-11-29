@@ -147,8 +147,8 @@ export const FYODOR: DollLook = {
   beard: { color: '#6b5034', style: 'spade', size: 1.25 },
   stache: { color: '#6b5034', style: 'walrus', size: 0.85 },
   eyes: { iris: '#5a4a3a' },
-  outfit: { top: 'poddevka', coat: '#24201f', len: 0.97, legs: '#24201f', boots: '#141210', bootH: 0.3 },
-  hat: { type: 'felt', color: '#1c1917', band: '#100e0d' },
+  outfit: { top: 'poddevka', coat: '#24201f', len: 0.97, legs: '#24201f', boots: '#141210', bootH: 0.3, cross: '#c9c3b0' },
+  hat: { type: 'skufia', color: '#1c1917' },
 }
 
 /** Палаточник Прусис, «бывший пролетарий умственного труда». */
