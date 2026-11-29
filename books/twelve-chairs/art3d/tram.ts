@@ -15,7 +15,7 @@ import { wall, type Kit } from '../../../src/stage3d/kit'
 import { canvasTex, plaster, softDisc, speckle } from '../../../src/stage3d/textures'
 import { POLESOV, TOWNSMAN, TOWNSWOMAN } from './cast'
 import { CITIZEN, CITIZENESS, DRIVER, GAVRILIN_CONDUCTOR, GIRL, MOSIN, TREUKHOV, WORKER, WORKER_B } from './cast/ch13'
-import { INK, RED, crowdMass, flag, texN, texT } from './parts/parade'
+import { INK, RED, crowdMass, flag } from './parts/parade'
 import { rod } from './parts/shapes'
 import { TRAM, tramCar, type TramCar } from './parts/tramcar'
 
@@ -100,7 +100,7 @@ function segment(k: Kit, i: number): THREE.Group {
   for (let j = 0; j < 2; j++) {
     const w = 14 + ((i + j) % 3) * 3
     const x0 = j * 20 + 1
-    const pm = texT(k, plaster(cols[(i + j) % 4], { worn: 0.6, key: `tr-${(i + j) % 4}` }), [4, 4], { rough: 1 })
+    const pm = k.tex(plaster(cols[(i + j) % 4], { worn: 0.6, key: `tr-${(i + j) % 4}` }), [4, 4], { rough: 1 })
     const floors = 2 + ((i + j) % 2)
     const holes: [number, number, number, number][] = []
     for (let f = 0; f < floors; f++) for (let wi = 0; wi < Math.floor(w / 3); wi++) holes.push([1.2 + wi * 3, 1.0 + f * 3.2, 1.1, 1.6])
@@ -139,7 +139,7 @@ function segment(k: Kit, i: number): THREE.Group {
 /** Железнодорожный мост поперёк улицы: каменные устои позади, чугунные колонны спереди, ферма, паровоз с дымом. */
 function bridge(k: Kit): THREE.Group {
   const g = k.group(-LOOP, 0, 0)
-  const stone = texT(k, plaster('#6a6258', { worn: 0.8, key: 'tr-stone' }), [3, 3], { rough: 1 })
+  const stone = k.tex(plaster('#6a6258', { worn: 0.8, key: 'tr-stone' }), [3, 3], { rough: 1 })
   const iron = k.mat('#3a3834', { rough: 0.6, metal: 0.4 })
   k.box(5, 6.2, 3, stone, 0, 0, -8, { parent: g })
   for (const dx of [-1.6, 1.6]) k.cyl(0.2, 0.26, 5.6, iron, dx, 0, 9.4, { parent: g, seg: 10 })
@@ -284,9 +284,9 @@ const def: Scene3D = {
   times,
   build(k) {
     // мостовая с рельсами: фактура течёт назад — вагоны едут
-    const road = texN(k, cobbleTex(), 240 / 3.2, 26 / 3.2, { rough: 0.9 })
+    const road = k.texN(cobbleTex(), 240 / 3.2, 26 / 3.2, { rough: 0.9 })
     k.plane(240, 26, road, 0, 0, 0, { rx: -90, receive: true })
-    const walkM = texN(k, cobbleTex(), 240 / 2, 3, { rough: 0.95 })
+    const walkM = k.texN(cobbleTex(), 240 / 2, 3, { rough: 0.95 })
     for (const z of [-6.6, 6.8]) k.box(240, 0.16, 3.4, walkM, 0, 0, z, { cast: false })
     const rail = k.mat('#8a867c', { rough: 0.3, metal: 0.8 })
     for (const dz of [-TRAM.gauge, TRAM.gauge]) k.box(240, 0.06, 0.07, rail, 0, 0.01, dz, { cast: false })

@@ -5,7 +5,7 @@
 import * as THREE from 'three'
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js'
 import type { Kit, V3 } from '../../../../src/stage3d/kit'
-import { canvasTex, ensureDrawn, signTex, softDisc, speckle, stains } from '../../../../src/stage3d/textures'
+import { canvasTex, signTex, softDisc, speckle, stains } from '../../../../src/stage3d/textures'
 import { rod, taper } from './shapes'
 
 export const RED = '#c8321f'
@@ -13,21 +13,7 @@ export const INK = '#1c1915'
 export const PAPER = '#efe6d0'
 const D2R = Math.PI / 180
 
-// ───────────── фактуры с повтором ─────────────
-// k.tex/k.texN снимают копию с холста фактуры; если холст ещё не нарисован (его рисуют «потом», между кадрами),
-// копия уходит в видеокарту пустой и остаётся чёрной до пересборки сцены. Поэтому холст рисуется сразу.
-
-/** k.tex, но холст фактуры нарисован заранее. */
-export function texT(k: Kit, map: THREE.Texture, tile: [number, number] | null, o: Parameters<Kit['tex']>[2] = {}): THREE.MeshStandardMaterial {
-  ensureDrawn(map)
-  return k.tex(map, tile, o)
-}
-
-/** k.texN, но холст фактуры нарисован заранее. */
-export function texN(k: Kit, map: THREE.Texture, nx: number, ny: number, o: Parameters<Kit['texN']>[3] = {}): THREE.MeshStandardMaterial {
-  ensureDrawn(map)
-  return k.texN(map, nx, ny, o)
-}
+// ───────────── брус с развёрткой в метрах ─────────────
 
 /**
  * Брус с развёрткой в метрах (как у стен-выдавок): фактура с повтором tile ложится одинаково на брус любой
@@ -185,7 +171,7 @@ export function needlesTex(): THREE.CanvasTexture {
  */
 export function pineArch(k: Kit, cx: number, y0: number, z: number, span: number, rise: number, o: { parent?: THREE.Object3D; r?: number; bow?: boolean } = {}): THREE.Group {
   const g = k.group(0, 0, 0, { parent: o.parent })
-  const m = texT(k, needlesTex(), [0.6, 0.6], { rough: 1 })
+  const m = k.tex(needlesTex(), [0.6, 0.6], { rough: 1 })
   const pts: V3[] = []
   const n = 14
   for (let i = 0; i <= n; i++) {
@@ -219,7 +205,7 @@ export function pineSwag(k: Kit, a: V3, b: V3, sag: number, o: { parent?: THREE.
     const t = i / 10
     pts.push([a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t - Math.sin(t * Math.PI) * sag, a[2] + (b[2] - a[2]) * t])
   }
-  return taper(k, pts, o.r ?? 0.08, texT(k, needlesTex(), [0.5, 0.5], { rough: 1 }), { parent: o.parent, seg: 30, sides: 7, cast: false })
+  return taper(k, pts, o.r ?? 0.08, k.tex(needlesTex(), [0.5, 0.5], { rough: 1 }), { parent: o.parent, seg: 30, sides: 7, cast: false })
 }
 
 /** Большой красный бант (на груди у Альхена, в замке хвойной дуги, на ленточке). s — ширина. */

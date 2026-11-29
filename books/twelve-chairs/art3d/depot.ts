@@ -61,7 +61,7 @@ import {
   WORKER,
   WORKER_B,
 } from './cast/ch13'
-import { RED, bow, cineCamera, texN, texT, wbox, crowdMass, drum, flag, fordTT, helicon, jupiter, notebook, pineArch, pineSwag, reflexCamera, slogan, stick, tourer, trumpet } from './parts/parade'
+import { RED, bow, cineCamera, wbox, crowdMass, drum, flag, fordTT, helicon, jupiter, notebook, pineArch, pineSwag, reflexCamera, slogan, stick, tourer, trumpet } from './parts/parade'
 import { rod, taper } from './parts/shapes'
 import { TRAM, tramCar, track, type TramCar } from './parts/tramcar'
 
@@ -283,10 +283,10 @@ function ellipse(cx: number, cz: number, rx: number, rz: number, t: number): [nu
 // ───────────── земля и даль ─────────────
 
 function ground(k: Kit): void {
-  const yard = texT(k, earthTex('yard'), [5, 5], { rough: 1 })
+  const yard = k.tex(earthTex('yard'), [5, 5], { rough: 1 })
   slab(k, -110, 110, -90, 60, [[PIT.x0, PIT.x1, PIT.z0, PIT.z1]], 0.3, yard, 0)
   // дно котлована
-  k.plane(PIT.x1 - PIT.x0, PIT.z1 - PIT.z0, texN(k, earthTex('dug'), (PIT.x1 - PIT.x0) / 4, (PIT.z1 - PIT.z0) / 4, { rough: 1 }), (PIT.x0 + PIT.x1) / 2, -PIT.d, (PIT.z0 + PIT.z1) / 2, { rx: -90, receive: true })
+  k.plane(PIT.x1 - PIT.x0, PIT.z1 - PIT.z0, k.texN(earthTex('dug'), (PIT.x1 - PIT.x0) / 4, (PIT.z1 - PIT.z0) / 4, { rough: 1 }), (PIT.x0 + PIT.x1) / 2, -PIT.d, (PIT.z0 + PIT.z1) / 2, { rx: -90, receive: true })
 }
 
 /** Гусище за депо: железнодорожная насыпь с мостом, паровоз с дымом, бараки, город на горе. */
@@ -387,7 +387,7 @@ function pit(k: Kit): PitParts {
   const D = z1 - z0
   // земляные стенки (1920)
   const earth = k.group()
-  const em = texT(k, earthTex('dug'), [3, 3], { rough: 1 })
+  const em = k.tex(earthTex('dug'), [3, 3], { rough: 1 })
   wbox(k, W, d, 0.06, em, cx, -d, z1 - 0.03, { parent: earth, cast: false })
   wbox(k, W, d, 0.06, em, cx, -d, z0 + 0.03, { parent: earth, cast: false })
   wbox(k, 0.06, d, D, em, x0 + 0.03, -d, cz, { parent: earth, cast: false })
@@ -411,7 +411,7 @@ function pit(k: Kit): PitParts {
   k.bake(earth)
   // кирпичные стенки фундамента — чуть выше земли
   const brick = k.group()
-  const bm = texT(k, brickTex(), [1.6, 0.8], { rough: 0.95 })
+  const bm = k.tex(brickTex(), [1.6, 0.8], { rough: 0.95 })
   const t = 0.5
   const top = 0.35
   wbox(k, W, d + top, t, bm, cx, -d, z1 - t / 2, { parent: brick })
@@ -423,10 +423,10 @@ function pit(k: Kit): PitParts {
   k.bake(brick)
   // снег: на земле вокруг и на дне, шапки на стенках
   const snow = k.group()
-  const sm = texT(k, snowTex(), [3, 3], { rough: 1 })
+  const sm = k.tex(snowTex(), [3, 3], { rough: 1 })
   const snowSlab = slab(k, -70, 70, -60, 40, [[x0, x1, z0, z1]], 0.03, sm, 0.04)
   snow.add(snowSlab)
-  k.plane(W - 1, D - 1, texN(k, snowTex(), (W - 1) / 3, (D - 1) / 3, { rough: 1 }), cx, -d + 0.03, cz, { parent: snow, rx: -90 })
+  k.plane(W - 1, D - 1, k.texN(snowTex(), (W - 1) / 3, (D - 1) / 3, { rough: 1 }), cx, -d + 0.03, cz, { parent: snow, rx: -90 })
   for (const [sx, sz, sw, sd] of [[cx, z1 - t / 2, W, t], [cx, z0 + t / 2, W, t], [x0 + t / 2, cz, t, D], [x1 - t / 2, cz, t, D]] as const) wbox(k, sw + 0.04, 0.06, sd + 0.04, sm, sx, top, sz, { parent: snow, cast: false })
   // цветы: летом фундамент зарастает
   const flowers = k.group()
@@ -526,7 +526,7 @@ interface DepotParts {
 }
 
 function building(k: Kit): DepotParts {
-  const bm = texT(k, brickTex(), [1.6, 0.8], { rough: 0.95 })
+  const bm = k.tex(brickTex(), [1.6, 0.8], { rough: 0.95 })
   const trim = k.mat('#b8ae9c', { rough: 0.9 })
   const walls = k.group()
   // фасад с пятью воротами: простенки и надворотные перемычки
@@ -591,11 +591,11 @@ function building(k: Kit): DepotParts {
   k.plane(1.6, 0.3, k.mat('#ffffff', { map: sign, rough: 0.8 }), OFF.x0 + ow, OFF.h - 0.3, 0.04, { parent: officeFront })
   // пол депо (закрывает котлован)
   const floor = k.group()
-  wbox(k, X1 - X0 - 1, 0.06, -ZB - 1, texT(k, concreteTex(), [4, 4], { rough: 0.9 }), 0, -0.04, ZB / 2, { parent: floor, cast: false })
+  wbox(k, X1 - X0 - 1, 0.06, -ZB - 1, k.tex(concreteTex(), [4, 4], { rough: 0.9 }), 0, -0.04, ZB / 2, { parent: floor, cast: false })
   k.box(OFF.x1 - OFF.x0, 0.06, -OFF.z0, k.mat('#6a5a46', { rough: 0.9 }), (OFF.x0 + OFF.x1) / 2, -0.03, OFF.z0 / 2, { parent: floor, cast: false })
   // крыши пролётов (коньки — вдоль Z), стропильные фермы внутри
   const roofs = k.group()
-  const tin = texN(k, roofTin('#5a5c58'), 6, 2, { rough: 0.7, metal: 0.25 })
+  const tin = k.texN(roofTin('#5a5c58'), 6, 2, { rough: 0.7, metal: 0.25 })
   for (const bx of BAYS) {
     const rg = k.group(bx, WALL_H, 0.4, { parent: roofs, ry: 90 })
     roof(k, -ZB + 0.8, BAY - 0.2, GABLE, tin, 0, 0, 0, { parent: rg, over: 0.15 })
@@ -672,7 +672,7 @@ function site(k: Kit): { g: THREE.Group; paper: THREE.Group; table: V3; ladder: 
   }
   for (const y of [2.2, 4.4, 6.6]) {
     for (const z of [0.7, 1.9]) rod(k, [X0 - 0.2, y, z], [1.4, y, z], 0.04, wood, g)
-    wbox(k, 19.6, 0.05, 1.3, texT(k, planks('#9a8058', { dir: 'h', n: 6, worn: 0.8, key: 'dp-scaf' }), [2, 1.3], { rough: 1 }), -8.4, y, 1.3, { parent: g })
+    wbox(k, 19.6, 0.05, 1.3, k.tex(planks('#9a8058', { dir: 'h', n: 6, worn: 0.8, key: 'dp-scaf' }), [2, 1.3], { rough: 1 }), -8.4, y, 1.3, { parent: g })
   }
   // стропила над средним пролётом — Маховик лезет к ним по лестнице
   const ladder: V3[] = [
@@ -698,7 +698,7 @@ function site(k: Kit): { g: THREE.Group; paper: THREE.Group; table: V3; ladder: 
   for (const [bx, bz] of [[-7.5, 5], [-6.7, 5.5], [-7.2, 6.2]] as const) k.cyl(0.32, 0.32, 0.9, k.mat('#8a8478', { rough: 0.9 }), bx, 0, bz, { parent: g, seg: 12 })
   // прорабская будка со столом — газета
   const hut = k.group(-12.5, 0, 6.5, { parent: g })
-  wbox(k, 3.2, 2.5, 2.4, texT(k, planks('#7a6446', { dir: 'v', n: 10, worn: 1, key: 'dp-hut' }), [2, 2.5], { rough: 1 }), 0, 0, -1.6, { parent: hut })
+  wbox(k, 3.2, 2.5, 2.4, k.tex(planks('#7a6446', { dir: 'v', n: 10, worn: 1, key: 'dp-hut' }), [2, 2.5], { rough: 1 }), 0, 0, -1.6, { parent: hut })
   k.box(3.6, 0.1, 2.9, dark, 0, 2.5, -1.6, { parent: hut, rx: 6 })
   const table: V3 = [-11.2, 0, 7.4]
   k.box(1.4, 0.06, 0.8, wood, table[0], 0.78, table[2], { parent: g })

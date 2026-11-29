@@ -15,7 +15,7 @@ import { ARMS, doll, type Pose } from '../../../src/stage3d/doll'
 import { wall, windowUnit, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { canvasTex, planks, plaster, signTex, speckle } from '../../../src/stage3d/textures'
 import { GAVRILIN, TREUKHOV } from './cast/ch13'
-import { INK, RED, texT, wbox } from './parts/parade'
+import { INK, RED, wbox } from './parts/parade'
 import { rod, soft } from './parts/shapes'
 
 const H = 3.1
@@ -147,9 +147,9 @@ interface Rig {
 
 function build(k: Kit): Rig {
   const g = k.group()
-  const pm = texT(k, plaster('#b8b098', { worn: 0.6, key: 'kh-office' }), [3, 3], { rough: 1 })
-  const cm = texT(k, plaster('#a8a490', { worn: 0.9, key: 'kh-corr' }), [3, 3], { rough: 1 })
-  const fl = texT(k, planks('#7a6248', { dir: 'h', n: 8, worn: 0.7, key: 'kh-floor' }), [1.8, 1.8], { rough: 0.85 })
+  const pm = k.tex(plaster('#b8b098', { worn: 0.6, key: 'kh-office' }), [3, 3], { rough: 1 })
+  const cm = k.tex(plaster('#a8a490', { worn: 0.9, key: 'kh-corr' }), [3, 3], { rough: 1 })
+  const fl = k.tex(planks('#7a6248', { dir: 'h', n: 8, worn: 0.7, key: 'kh-floor' }), [1.8, 1.8], { rough: 0.85 })
   wbox(k, X1 - X0, 0.1, ZF - ZB, fl, (X0 + X1) / 2, -0.1, (ZB + ZF) / 2, { parent: g })
   k.box(X1 - X0 + 0.4, 0.16, ZF - ZB + 0.2, k.mat('#d4ccb8', { rough: 1 }), (X0 + X1) / 2, H, (ZB + ZF) / 2, { parent: g })
   // кабинет: задняя стена с окном; коридор — две двери отделов

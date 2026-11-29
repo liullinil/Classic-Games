@@ -15,7 +15,7 @@ import { wall, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { canvasTex, planks, plaster, signTex, softDisc, speckle } from '../../../src/stage3d/textures'
 import { TOWNSMAN, TOWNSWOMAN } from './cast'
 import { CITIZEN, CITIZENESS, GAVRILIN, IZVOZCHIK, MOSIN, TREUKHOV_HOME, TREUKHOVA, WORKER } from './cast/ch13'
-import { INK, RED, texT } from './parts/parade'
+import { INK, RED } from './parts/parade'
 import { drape } from './parts/shapes'
 
 const H = 3.6
@@ -74,7 +74,7 @@ interface Hall {
 
 function hall(k: Kit): Hall {
   const g = k.group()
-  const wallM = texT(k, plaster('#c8bea4', { worn: 0.6, key: 'cl-wall' }), [3, 3], { rough: 1 })
+  const wallM = k.tex(plaster('#c8bea4', { worn: 0.6, key: 'cl-wall' }), [3, 3], { rough: 1 })
   const floorTex = planks('#8a6c48', { dir: 'h', n: 10, worn: 0.7, key: 'cl-floor' })
   const fm = k.mat('#ffffff', { map: floorTex, rough: 0.85 })
   floorTex.wrapS = floorTex.wrapT = THREE.RepeatWrapping

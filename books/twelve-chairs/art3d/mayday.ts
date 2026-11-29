@@ -47,7 +47,7 @@ import {
   WORKER,
   WORKER_B,
 } from './cast/ch13'
-import { RED, bow, crowdMass, drum, flag, flute, helicon, lorry, paperFlag, slogan, stick, texN, texT, tourer, trumpet, wbox } from './parts/parade'
+import { RED, bow, crowdMass, drum, flag, flute, helicon, lorry, paperFlag, slogan, stick, tourer, trumpet, wbox } from './parts/parade'
 import { rod } from './parts/shapes'
 
 const D2R = Math.PI / 180
@@ -192,7 +192,7 @@ function house(k: Kit, x0: number, w: number, floors: number, color: string, o: 
   const g = k.group(x0, 0, z)
   const fh = 3.3
   const H = floors * fh + 0.6
-  const pm = texT(k, plaster(color, { worn: 0.6, key: `md-${color}` }), [4, 4], { rough: 0.95 })
+  const pm = k.tex(plaster(color, { worn: 0.6, key: `md-${color}` }), [4, 4], { rough: 0.95 })
   const holes: [number, number, number, number][] = []
   const winW = 1.1
   const winH = 1.7
@@ -223,7 +223,7 @@ function house(k: Kit, x0: number, w: number, floors: number, color: string, o: 
   k.box(w + 0.4, 0.4, 0.6, trim, w / 2, H - 0.1, 0.1, { parent: g })
   k.box(w + 0.05, 0.6, 0.12, k.mat('#6a645a', { rough: 1 }), w / 2, 0, 0.06, { parent: g })
   // кровля
-  const tin = texN(k, roofTin('#56584f'), Math.max(1, w / 6), 1.5, { rough: 0.7, metal: 0.25 })
+  const tin = k.texN(roofTin('#56584f'), Math.max(1, w / 6), 1.5, { rough: 0.7, metal: 0.25 })
   roof(k, w, 9, 2.0, tin, 0, H + 0.2, 0.2, { parent: g, over: 0.3 })
   k.box(w, 2.2, 9, k.mat('#4a4640', { rough: 1 }), w / 2, H - 0.2, -4.6, { parent: g })
   if (o.bal) {
@@ -246,18 +246,18 @@ function house(k: Kit, x0: number, w: number, floors: number, color: string, o: 
 /** Улица: дома по заднему краю, тупик, мостовая, тротуары, тумбы, фонари, провода, деревья. */
 function street(k: Kit): { lamps: THREE.Mesh[] } {
   // мостовая и тротуары
-  const cob = texN(k, cobbleTex(), 120 / 3.2, 40 / 3.2, { rough: 0.9 })
+  const cob = k.texN(cobbleTex(), 120 / 3.2, 40 / 3.2, { rough: 0.9 })
   k.plane(120, 40, cob, 0, 0, 4, { rx: -90, receive: true })
   const fs = flagstoneTex()
-  wbox(k, 120, 0.16, FZ - SZ < 0 ? SZ - FZ : 2.4, texT(k, fs, [1.6, 1.6], { rough: 0.95 }), 0, 0, (FZ + SZ) / 2, { cast: false })
-  wbox(k, 120, 0.16, 5.6, texT(k, fs, [1.6, 1.6], { rough: 0.95 }), 0, 0, CZ + 2.8, { cast: false })
+  wbox(k, 120, 0.16, FZ - SZ < 0 ? SZ - FZ : 2.4, k.tex(fs, [1.6, 1.6], { rough: 0.95 }), 0, 0, (FZ + SZ) / 2, { cast: false })
+  wbox(k, 120, 0.16, 5.6, k.tex(fs, [1.6, 1.6], { rough: 0.95 }), 0, 0, CZ + 2.8, { cast: false })
   const curb = k.mat('#7a7468', { rough: 0.9 })
   k.box(120, 0.2, 0.18, curb, 0, 0, SZ + 0.05, { cast: false })
   k.box(120, 0.2, 0.18, curb, 0, 0, CZ + 0.05, { cast: false })
   // тупик: мостовая уходит между домами, в конце — стена с аркой в проходной двор
   const laneG = k.group()
-  k.plane(LANE.x1 - LANE.x0, -LANE.z1 + FZ, texN(k, cobbleTex(), 1.2, 3.4, { rough: 0.9 }), (LANE.x0 + LANE.x1) / 2, 0.012, (FZ + LANE.z1) / 2, { rx: -90, parent: laneG })
-  const pm = texT(k, plaster('#9a9082', { worn: 0.9, key: 'md-lane' }), [4, 4], { rough: 1 })
+  k.plane(LANE.x1 - LANE.x0, -LANE.z1 + FZ, k.texN(cobbleTex(), 1.2, 3.4, { rough: 0.9 }), (LANE.x0 + LANE.x1) / 2, 0.012, (FZ + LANE.z1) / 2, { rx: -90, parent: laneG })
+  const pm = k.tex(plaster('#9a9082', { worn: 0.9, key: 'md-lane' }), [4, 4], { rough: 1 })
   wall(k, -LANE.z1 + FZ, 6.4, pm, LANE.x0, 0, FZ, [], { parent: laneG, thick: 0.3, ry: 90 })
   wall(k, -LANE.z1 + FZ, 6.4, pm, LANE.x1 + 0.3, 0, FZ, [], { parent: laneG, thick: 0.3, ry: 90 })
   wall(k, LANE.x1 - LANE.x0, 5.2, pm, LANE.x0, 0, LANE.z1, [[1.0, 0, 2.0, 2.8]], { parent: laneG, thick: 0.4 })
@@ -297,7 +297,7 @@ function street(k: Kit): { lamps: THREE.Mesh[] } {
   // ворота-арка с распахнутыми створками
   const gx = GATE.x
   const arch = k.group(gx, 0, FZ + 0.05)
-  const leaf = texT(k, plaster('#5a4630', { worn: 1, key: 'md-leaf' }), [2, 2], { rough: 1 })
+  const leaf = k.tex(plaster('#5a4630', { worn: 1, key: 'md-leaf' }), [2, 2], { rough: 1 })
   for (const s of [-1, 1]) k.box(0.08, GATE.h - 0.1, GATE.w / 2, leaf, s * (GATE.w / 2 + 0.05), 0, GATE.w / 4 + 0.1, { parent: arch, ry: s * 8 })
   k.bake(arch)
   // тумбы с афишами, фонарные столбы

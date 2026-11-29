@@ -7,7 +7,6 @@
 import * as THREE from 'three'
 import type { Kit, V3 } from '../../../../src/stage3d/kit'
 import { canvasTex, signTex, speckle, stains } from '../../../../src/stage3d/textures'
-import { texT } from './parade'
 import { rod } from './shapes'
 
 /** Размеры вагона. */
@@ -69,7 +68,7 @@ function mats(k: Kit): TramMats {
   let m = cache.get(k)
   if (!m) {
     m = {
-      green: texT(k, panelTex(), [1.2, 0.95], { rough: 0.45, metal: 0.05 }),
+      green: k.tex(panelTex(), [1.2, 0.95], { rough: 0.45, metal: 0.05 }),
       cream: k.mat(CREAM, { rough: 0.5 }),
       roof: k.mat('#5c5b55', { rough: 0.8 }),
       iron: k.mat('#1e1c1a', { rough: 0.6, metal: 0.4 }),

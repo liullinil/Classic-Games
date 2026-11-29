@@ -15,7 +15,7 @@ import { ARMS, doll, type Pose } from '../../../src/stage3d/doll'
 import { wall, windowUnit, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { canvasTex, planks, plaster, softDisc, speckle, wallpaper } from '../../../src/stage3d/textures'
 import { TREUKHOV_HOME, TREUKHOVA } from './cast/ch13'
-import { INK, texT, wbox } from './parts/parade'
+import { INK, wbox } from './parts/parade'
 import { rod, soft, taper } from './parts/shapes'
 
 const D2R = Math.PI / 180
@@ -153,11 +153,11 @@ function letterTex(): THREE.CanvasTexture {
 
 function shell(k: Kit): { sky: THREE.MeshBasicMaterial } {
   const g = k.group()
-  const wp = texT(k, wallpaper('#cfc6ae', '#bdb294', '#8a7a5a'), [0.8, 0.8], { rough: 1 })
-  const kp = texT(k, plaster('#b8b0a0', { worn: 0.7, key: 'tk-kitchen' }), [3, 3], { rough: 1 })
+  const wp = k.tex(wallpaper('#cfc6ae', '#bdb294', '#8a7a5a'), [0.8, 0.8], { rough: 1 })
+  const kp = k.tex(plaster('#b8b0a0', { worn: 0.7, key: 'tk-kitchen' }), [3, 3], { rough: 1 })
   // пол, потолок
-  wbox(k, XP - X0, 0.1, ZF - ZB, texT(k, planks('#8a6e4c', { dir: 'h', n: 8, worn: 0.6, key: 'tk-floor' }), [1.6, 1.6], { rough: 0.85 }), (X0 + XP) / 2, -0.1, (ZB + ZF) / 2, { parent: g })
-  wbox(k, X1 - XP, 0.1, ZF - ZB, texT(k, planks('#7a6a56', { dir: 'h', n: 6, worn: 0.9, key: 'tk-kfloor' }), [1.6, 1.6], { rough: 0.9 }), (XP + X1) / 2, -0.1, (ZB + ZF) / 2, { parent: g })
+  wbox(k, XP - X0, 0.1, ZF - ZB, k.tex(planks('#8a6e4c', { dir: 'h', n: 8, worn: 0.6, key: 'tk-floor' }), [1.6, 1.6], { rough: 0.85 }), (X0 + XP) / 2, -0.1, (ZB + ZF) / 2, { parent: g })
+  wbox(k, X1 - XP, 0.1, ZF - ZB, k.tex(planks('#7a6a56', { dir: 'h', n: 6, worn: 0.9, key: 'tk-kfloor' }), [1.6, 1.6], { rough: 0.9 }), (XP + X1) / 2, -0.1, (ZB + ZF) / 2, { parent: g })
   k.box(X1 - X0 + 0.4, 0.14, ZF - ZB + 0.2, k.mat('#d8d0bc', { rough: 1 }), 0, H, (ZB + ZF) / 2, { parent: g })
   // задняя стена комнаты с окном, кухни — с окошком
   wall(k, XP - X0, H, wp, X0, 0, ZB, [[1.4, 0.95, 1.1, 1.3]], { parent: g, thick: 0.18 })
