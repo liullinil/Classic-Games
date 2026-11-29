@@ -705,6 +705,7 @@ const OSTAP_AT: Record<string, Spot> = {
   sit: at(CHAIR_X[5], CHAIR_Z + 0.02, 0, { ...SIT, armR: [40, -14, 60, -20] }),
   lots: at(LOTS.x + 0.4, LOTS.z + 0.85, 175, { bow: 10, head: [0, 14, 0], armL: ARMS.back, armR: ARMS.back }),
   door: at(X.r1 - 0.45, (GDOOR.z0 + GDOOR.z1) / 2 + 0.25, 90, { bow: 6, armL: ARMS.back, armR: [40, 10, 60, -10] }),
+  boots: at(CHAIR_X[5] + 0.15, CHAIR_Z + 0.85, -20, { armL: ARMS.back, armR: [30, -10, 70, -30], head: [-30, 8, 0] }),
   row: at(seat(4, true, 1)[0], seat(4, true, 1)[1], 180, { ...BENCH_SIT }),
   back: at(seat(4, true, 1)[0], seat(4, true, 1)[1] - 0.05, 0, { ...BENCH_SIT, armL: ARMS.crossed, armR: ARMS.crossedB }),
 }
@@ -877,7 +878,7 @@ const views: Record<string, View3D> = {
   chairs: { at: [(CHAIR_X[0] + CHAIR_X[9]) / 2, 0.85, CHAIR_Z + 0.4], w: 6.6, h: 2.6, pitch: 7 },
   counter: { at: [COUNTER.x - 0.4, 1.25, -2.2], w: 3.4, h: 2.6, yaw: -26, pitch: 4 },
   lots: { at: [LOTS.x, 1.0, LOTS.z + 0.2], w: 2.4, h: 1.6, pitch: 18 },
-  boots: { at: [(CHAIR_X[4] + CHAIR_X[5]) / 2, 0.45, CHAIR_Z + 0.5], w: 2.0, h: 1.3, pitch: 10 },
+  boots: { at: [CHAIR_X[5] - 0.1, 0.55, CHAIR_Z + 0.7], w: 2.2, h: 1.5, pitch: 12 },
   door: { at: [X.r1 - 0.8, 1.4, (GDOOR.z0 + GDOOR.z1) / 2], w: 3.4, h: 2.8, yaw: -40, pitch: 3 },
   sosed: { at: [(X.r0 + X.r1) / 2 + 1.2, 1.8, -3.6], w: 7.0, h: 4.2, pitch: 4 },
   // зал
@@ -938,7 +939,7 @@ export const auction3d: Scene3D = {
   hotspots: {
     chairs: [CHAIR_X[5], 0.95, CHAIR_Z + 0.1],
     lots: [LOTS.x - 0.3, 1.15, LOTS.z],
-    boots: [CHAIR_X[5], 0.12, CHAIR_Z + 0.55],
+    boots: [CHAIR_X[5] + 0.15, 0.1, CHAIR_Z + 0.95],
     podium: [PODIUM.x, DAIS.h + 0.8, PODIUM.z + 0.26],
     gavel: [PODIUM.x + 0.25, DAIS.h + 1.12, PODIUM.z + 0.05],
     reflector: [SHOW.x + 1.3, 2.4, SHOW.z - 0.4],

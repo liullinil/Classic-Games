@@ -111,7 +111,7 @@ const HWIN = { xs: [-2.0, 1.6, 5.2, 8.8], w: 1.5, lo: [0.9, 4.1], hi: [5.6, 7.6]
 /** Вестибюль: малахитовая колонна, лестница (низ справа, верх слева, площадка посередине), касса. */
 const COLUMN = { x: -13.0, z: -1.6, r: 0.3 }
 const STAIR = { xb: -7.6, xl: -12.7, xr: -14.3, xt: -19.4, z0: ZB, z1: -5.0, rise: 0.1583, tread: 0.34 }
-const KASSA = { x: -7.3, z: -0.2 }
+const KASSA = { x: -16.7, z: -5.62 }
 
 /** Ампирная комната А: шкафы, окно, стол, кресла по углам, табличка (на правой стене). */
 const EMP = { x0: X.empA0, x1: X.empA1, xm: (X.empA0 + X.empA1) / 2 }
@@ -781,6 +781,7 @@ function shell(k: Kit, M: Mats): void {
   k.box(X.alex1 - X.alex0, YT - ROT_TOP, ZF - ZB, core, (X.alex0 + X.alex1) / 2, ROT_TOP, (ZF + ZB) / 2, { parent: g })
   k.box(X.alex1 - X.alex0, ROT_TOP - YR, 0.3, core, (X.alex0 + X.alex1) / 2, YR, ROT.z - ROT.r - 0.6, { parent: g })
   k.bake(g)
+  attic(k)
 
   // ── срез: один лист с проёмами комнат — швы стен и перекрытий не мерцают ──
   const holes: P2[][] = [
@@ -795,6 +796,7 @@ function shell(k: Kit, M: Mats): void {
     rect(X.gal0, YU, X.gal1 - X.gal0, YR - YU),
     rotHole(),
     rect(X.off0, YU, X.off1 - X.off0, YR - YU),
+    rect(X.empA0, YE + 0.3, X.empB1 - X.empA0, YT - YE - 0.6),
   ]
   k.extrude(rect(X.out0, YS, X.out1 - X.out0, YT - YS), 0.05, M.cut, 0, 0, ZF + 0.05, { holes, cast: false })
 
@@ -843,6 +845,34 @@ function shell(k: Kit, M: Mats): void {
   for (const x of [-33, -30.4, -27.8])
     for (const y of [1.0, 4.6]) k.box(1.0, 1.7, 0.08, k.mat('#3e4446', { rough: 0.3 }), x, y, -13.17, { parent: ground, cast: false })
   k.bake(ground)
+}
+
+/** Чердак над низкими ампирными комнатами: стропила, стойки, старая рухлядь, полукруглое слуховое окно. */
+function attic(k: Kit): void {
+  const g = k.group()
+  const y0 = YE + 0.3
+  const y1 = YT - 0.3
+  const z0 = ZE - T + 0.04
+  const boards = tm(k, rep(planks('#4a3828', { n: 10, worn: 0.8, key: 'mus-attic2' }), 0.6), { rough: 1 })
+  const beam = k.mat('#3a2a1c', { rough: 0.9 })
+  slab(k, X.empA0, X.empB1, z0, ZF, y0 + 0.02, 0.02, boards, g)
+  slab(k, X.empA0, X.empB1, z0, ZF, y1 - 0.02, 0.02, boards, g, true)
+  wallX(k, X.empA0, X.empB1, z0 + 0.02, 0.02, y0, y1, boards, [lunette(-14.0, y0 + 0.5, 0.45)], g, false)
+  // стропильные балки под кровлей, стойки
+  for (let x = X.empA0 + 0.5; x < X.empB1; x += 1.2) k.box(0.12, 0.16, ZF - z0 - 0.1, beam, x, y1 - 0.18, (z0 + ZF) / 2, { parent: g, cast: false })
+  for (const x of [-18.2, -14.0, -9.8]) k.box(0.16, y1 - y0, 0.16, beam, x, y0, -1.8, { parent: g })
+  k.box(X.empB1 - X.empA0 - 0.1, 0.18, 0.16, beam, (X.empA0 + X.empB1) / 2, y1 - 0.36, -1.8, { parent: g })
+  // рухлядь: рамы у стойки, свёрнутый ковёр, сундук, зачехлённое кресло
+  const dust = k.mat('#c8bea8', { rough: 1 })
+  for (let i = 0; i < 3; i++) k.box(0.9 - i * 0.15, 0.7 - i * 0.1, 0.05, k.mat('#7a5a32', { rough: 0.7 }), -17.4 + i * 0.08, y0 + 0.02, -3.9 + i * 0.1, { parent: g, rx: -12 })
+  k.cyl(0.18, 0.18, 2.2, k.mat('#6a3a2a', { rough: 1 }), -11.6, y0 + 0.2, -3.6, { parent: g, rz: 90, seg: 12 })
+  k.box(0.9, 0.5, 0.5, k.mat('#4a3424', { rough: 0.7 }), -15.6, y0 + 0.02, -4.1, { parent: g })
+  soft(k, 0.8, 0.9, 0.75, 0.16, dust, -9.4, y0 + 0.02, -3.6, g)
+  k.bake(g)
+  // свет из слухового окна
+  const glow = new THREE.Mesh(new THREE.CircleGeometry(0.43, 18, 0, Math.PI), k.glow('#f4e8c8'))
+  glow.position.set(-14.0, y0 + 0.5, z0 - 0.01)
+  k.root.add(glow)
 }
 
 // ───────────── подъезд и улица ─────────────
