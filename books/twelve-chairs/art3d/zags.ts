@@ -11,6 +11,12 @@
 //   car     — через площадь ползёт автомобиль Гос. № 1 в фиолетовом дыму;
 //   bezwalk — по деревянным мосткам осторожно идёт Безенчук;
 //   birds   — с колокольни сыплются галки;  bezdoor — в дверях канцелярии Безенчук.
+// Глава IV:
+//   reg     — Ипполит Матвеевич «зарегистрировал собственноручно кончину Клавдии Ивановны Петуховой»: пишет
+//             в толстую книгу (вместе с cushion); на раскрытой странице — запись о смерти тёщи;
+//   vac     — «испросил себе узаконенный двухнедельный отпуск, получил сорок один рубль отпускных»:
+//             стоит у стола сослуживцев, старший отсчитывает ему деньги;
+//   bye     — «распрощавшись с сослуживцами»: со шляпой в руке у двери, сослуживцы встали из-за стола.
 // Флаги в сценарии только прибавляются, поэтому поздние события «гасят» ранние: как только день
 // пошёл дальше (car, bezwalk, birds, вечер), молодые ушли, а Ипполит Матвеевич снова сидит.
 // Эффекты: stamp — «долго и нежно дышал на квадратные штампы и, привстав, оттискивал их»;
@@ -195,6 +201,55 @@ function pageTex(): THREE.CanvasTexture {
       }
       ctx.stroke()
     }
+    stains(ctx, w, h, rnd, 4, 0.1, 0.3)
+  })
+}
+
+/**
+ * Запись в книге регистрации смертей — «старушечьим почерком» фиолетовыми чернилами: «кончину Клавдии Ивановны
+ * Петуховой, пятидесяти девяти лет, домашней хозяйки, беспартийной, жительство имевшей в уездном городе N
+ * и родом происходившей из дворян Старгородской губернии».
+ */
+function deathPageTex(): THREE.CanvasTexture {
+  return canvasTex('zags-death', 256, 336, (ctx, w, h, rnd) => {
+    ctx.fillStyle = '#eee6cf'
+    ctx.fillRect(0, 0, w, h)
+    ctx.strokeStyle = 'rgba(70,60,120,0.35)'
+    ctx.lineWidth = 1
+    for (let y = 30; y < h; y += 18) {
+      ctx.beginPath()
+      ctx.moveTo(8, y)
+      ctx.lineTo(w - 8, y)
+      ctx.stroke()
+    }
+    ctx.strokeStyle = 'rgba(150,40,30,0.5)'
+    ctx.beginPath()
+    ctx.moveTo(36, 0)
+    ctx.lineTo(36, h)
+    ctx.stroke()
+    ctx.fillStyle = 'rgba(40,30,20,0.85)'
+    ctx.font = `700 13px 'Old Standard TT', Georgia, serif`
+    ctx.fillText('О СМЕРТИ', 92, 20)
+    const ink = 'rgba(64,30,110,0.9)'
+    ctx.fillStyle = ink
+    ctx.font = `italic 600 13px 'Old Standard TT', Georgia, serif`
+    const lines = ['Петухова', 'Клавдия Ивановна', '59 лет, дом. хоз.,', 'беспартийная,', 'жит. г. N,', 'из дворян', 'Старгородской губ.']
+    lines.forEach((s, i) => {
+      ctx.save()
+      ctx.translate(44, 44 + i * 18)
+      ctx.rotate((rnd() - 0.5) * 0.03)
+      ctx.fillText(s, 0, 0)
+      ctx.restore()
+    })
+    ctx.fillText('№ 31', 6, 44)
+    // подпись делопроизводителя с росчерком
+    ctx.strokeStyle = ink
+    ctx.lineWidth = 1.4
+    ctx.beginPath()
+    ctx.moveTo(120, 190)
+    ctx.bezierCurveTo(140, 170, 150, 205, 170, 186)
+    ctx.bezierCurveTo(190, 168, 200, 200, 236, 182)
+    ctx.stroke()
     stains(ctx, w, h, rnd, 4, 0.1, 0.3)
   })
 }
@@ -985,6 +1040,8 @@ interface DeskParts {
   passports: THREE.Group
   stampMark: THREE.Mesh
   inkPen: THREE.Group
+  /** Запись о смерти Клавдии Ивановны — на правой странице раскрытой книги (глава IV). */
+  deathEntry: THREE.Mesh
 }
 
 /** Контур столешницы: левый передний угол «уничтожен крысами» — выгрызен зубчатой дугой. */
@@ -1096,6 +1153,8 @@ function desk(k: Kit): DeskParts {
     k.plane(0.25, 0.33, pages, s * 0.135, 0.044, 0, { parent: book, rx: -90, ry: s * -3, cast: false })
   }
   k.bake(book)
+  const deathEntry = k.plane(0.256, 0.336, k.mat('#ffffff', { map: deathPageTex(), rough: 0.95 }), 0.135, 0.049, 0, { parent: book, rx: -90, ry: -3, cast: false })
+  deathEntry.visible = false
   // скоросшиватель № 2 — закрытый и раскрытый
   const label = canvasTex('zags-no2', 96, 64, (ctx, cw, chh) => {
     ctx.fillStyle = '#ece4cc'
@@ -1165,7 +1224,7 @@ function desk(k: Kit): DeskParts {
   seam.rotation.x = Math.PI / 2
   seam.position.y = 0.026
   cushion.add(seam)
-  return { legs, chair, cushion, book, folderShut, folderOpen, stamp, stampHome: stamp.position.clone(), passports, stampMark, inkPen }
+  return { legs, chair, cushion, book, folderShut, folderOpen, stamp, stampHome: stamp.position.clone(), passports, stampMark, inkPen, deathEntry }
 }
 
 // ───────────── стол сослуживцев ─────────────
@@ -1459,7 +1518,7 @@ const CLERK_C: DollLook = {
 }
 const CLERKS = [CLERK_A, CLERK_B, CLERK_C]
 
-type IppSt = 'arrive' | 'sit' | 'speech' | 'leave'
+type IppSt = 'arrive' | 'sit' | 'speech' | 'leave' | 'vac' | 'bye'
 interface ZState {
   ipp: IppSt
   couple: boolean
@@ -1468,19 +1527,22 @@ interface ZState {
   walk: boolean
   birds: boolean
   door: boolean
-  clerks: 'desk' | 'window' | 'gone'
+  clerks: 'desk' | 'window' | 'gone' | 'pay' | 'bye'
   hours: number
   evening: boolean
+  reg: boolean
 }
 
 function derive(f: Flags, time: string): ZState {
   const evening = time === 'evening'
   const door = !!f.bezdoor
   const day = !!(f.car || f.bezwalk || f.birds) || door || evening
-  const ipp: IppSt = door ? 'leave' : !f.cushion ? 'arrive' : f.sun && !day ? 'speech' : 'sit'
+  const bye = !!f.bye && !door
+  const vac = !!f.vac && !bye && !door
+  const ipp: IppSt = door ? 'leave' : bye ? 'bye' : vac ? 'vac' : !f.cushion ? 'arrive' : f.sun && !day ? 'speech' : 'sit'
   const car = !!f.car && !f.bezwalk && !evening
   // утром — «пять минут десятого», к концу служебного дня — пять
-  const hours = door ? 17.12 : evening ? 17.0 : f.bezwalk ? 14.3 : f.car ? 12.66 : f.sun ? 9.62 : f.couple ? 9.4 : f.cushion ? 9.17 : 9.083
+  const hours = door ? 17.12 : evening ? 17.0 : bye ? 11.75 : vac ? 11.3 : f.bezwalk ? 14.3 : f.car ? 12.66 : f.sun ? 9.62 : f.couple ? 9.4 : f.reg ? 9.33 : f.cushion ? 9.17 : 9.083
   return {
     ipp,
     couple: !!f.couple && !day,
@@ -1489,9 +1551,10 @@ function derive(f: Flags, time: string): ZState {
     walk: !!f.bezwalk && !evening,
     birds: !!f.birds,
     door,
-    clerks: evening ? 'gone' : car ? 'window' : 'desk',
+    clerks: evening ? 'gone' : bye ? 'bye' : vac ? 'pay' : car ? 'window' : 'desk',
     hours,
     evening,
+    reg: !!f.reg && ipp === 'sit',
   }
 }
 
@@ -1509,6 +1572,10 @@ const IPP_POSE: Record<string, Pose> = {
   // «поднялся во весь свой прекрасный рост, по привычке выкатив грудь»
   speech: { turn: -20, lean: 0, bow: -7, twist: 0, head: [-16, -7, 0], armL: [4, 7, 10, 0], armR: [8, 5, 14, 0], ...STAND },
   leave: { turn: -58, lean: 0, bow: 0, twist: 0, head: [-12, 2, 0], armL: [14, 8, 34, 10], armR: ARMS.down, ...STAND },
+  // у стола сослуживцев: протянул руку за отпускными
+  vac: { turn: 76, lean: 0, bow: 10, twist: 0, head: [0, 14, 0], armL: ARMS.down, armR: [58, -6, 34, 0], ...STAND },
+  // у двери, шляпа в руке: раскланивается с сослуживцами
+  bye: { turn: 92, lean: 0, bow: 14, twist: 0, head: [0, 8, 0], armL: [30, 10, 50, 0], armR: [40, -8, 70, -20], ...STAND },
 }
 
 function sitPose(p: Pose): Pose {
@@ -1560,6 +1627,8 @@ function people(k: Kit, P: Parts): void {
   })
   const ippCue = new Cue()
   let ippSt: IppSt | '' = ''
+  const VAC_AT: [number, number] = [2.52, -1.22]
+  const BYE_AT: [number, number] = [-2.45, -2.5]
   let writing = false
   let stampBusy = false
 
@@ -1585,14 +1654,16 @@ function people(k: Kit, P: Parts): void {
       h.rotation.copy(wt.hatHome.rot)
     }
   }
+  let regOn = false
   const showProps = (st: IppSt, couple: boolean) => {
     comb.visible = false
     D.cushion.visible = st === 'sit' || st === 'speech'
-    writing = st === 'sit' && couple
+    writing = st === 'sit' && (couple || regOn)
     pen.visible = writing
     D.inkPen.visible = !writing
-    D.book.visible = couple || st === 'speech'
-    D.folderOpen.visible = st === 'sit' && !couple
+    D.book.visible = couple || st === 'speech' || regOn
+    D.deathEntry.visible = regOn && !couple
+    D.folderOpen.visible = st === 'sit' && !couple && !regOn
     D.folderShut.visible = !D.folderOpen.visible
     D.passports.visible = couple
   }
@@ -1602,8 +1673,31 @@ function people(k: Kit, P: Parts): void {
     ippSt = st
     const id = ippCue.next()
     showProps(st, couple)
-    hatTo(st === 'leave')
+    hatTo(st === 'leave' || st === 'bye')
     const seated = was === 'sit'
+    // глава IV: к столу сослуживцев за отпускными и к двери — прощаться
+    if (st === 'vac' || st === 'bye') {
+      const to = st === 'vac' ? VAC_AT : BYE_AT
+      if (instant || !was) {
+        ipp.place(to[0], to[1]).set(IPP_POSE[st])
+        void chairZ(SEAT_Z - 0.12, 0)
+        return
+      }
+      if (seated) {
+        ipp.set({ sit: false })
+        void chairZ(SEAT_Z - 0.12, 0.8)
+        void rootZ(STAND_Z, 0.8)
+        await ipp.pose(IPP_POSE.arrive, 0.9)
+        if (!ippCue.live(id)) return
+      }
+      const path: [number, number][] = st === 'vac' ? [[1.6, -1.75], VAC_AT] : [[1.6, -2.6], [0.45, -2.62], BYE_AT]
+      for (const [x, z] of path) {
+        await ipp.walkTo(x, z, 0.9)
+        if (!ippCue.live(id)) return
+      }
+      await ipp.pose(IPP_POSE[st], 0.6)
+      return
+    }
     if (instant || !was) {
       if (st === 'sit') {
         ipp.place(IPX, SEAT_Z).set(sitPose(couple ? IPP_POSE.write : IPP_POSE.read))
@@ -1675,6 +1769,24 @@ function people(k: Kit, P: Parts): void {
           await ipp.wait(1.5)
           if (ippCue.live(id) && !stampBusy) await ipp.pose({ head: IPP_POSE.read.head }, 1.2)
         }
+      } else if (st === 'vac') {
+        // «испросил себе узаконенный двухнедельный отпуск»
+        await ipp.wait(1.2)
+        if (!ippCue.live(id)) return
+        ipp.say(1.4)
+        await ipp.pose({ bow: 16, head: [0, 18, 0] }, 0.6)
+        await ipp.wait(1.8)
+        if (!ippCue.live(id)) return
+        await ipp.pose({ bow: 8, head: [0, 10, 0] }, 0.6)
+        await ipp.wait(2.5)
+      } else if (st === 'bye') {
+        // «распрощавшись с сослуживцами» — раскланивается
+        await ipp.wait(0.8)
+        if (!ippCue.live(id)) return
+        ipp.say(1.2)
+        await ipp.pose({ bow: 30, head: [0, 20, 0] }, 0.5)
+        await ipp.pose({ bow: 10, head: [0, 6, 0] }, 0.6)
+        await ipp.wait(2.6)
       } else if (st === 'leave') {
         await ipp.wait(2.5)
         if (!ippCue.live(id)) return
@@ -1856,6 +1968,14 @@ function people(k: Kit, P: Parts): void {
     oversleeves(k, d, L)
     return d
   })
+  // «сорок один рубль отпускных»: пачка кредиток в руке у сослуживца и на столе
+  const cash = k.group(0, -0.11, 0.03, { parent: clerks[2].armR.c })
+  const note = k.mat('#a8b08a', { rough: 1, side: THREE.DoubleSide })
+  for (let i = 0; i < 4; i++) k.box(0.1, 0.004, 0.16, note, 0.005 * i, -0.02 - i * 0.004, 0.01 * i, { parent: cash, rz: 80, cast: false })
+  cash.visible = false
+  const deskCash = k.group(3.08, 0.785, -1.28)
+  for (let i = 0; i < 3; i++) k.box(0.15, 0.004, 0.09, note, 0.02 * i, i * 0.004, 0.01 * i, { parent: deskCash, ry: 10 + i * 7, cast: false })
+  k.when((f) => !!f.vac && !f.bye, deskCash)
   const seated = [true, true, true]
   const clerkCue = new Cue()
   let clerkSt: ZState['clerks'] | '' = ''
@@ -1865,12 +1985,29 @@ function people(k: Kit, P: Parts): void {
     seated[i] = true
   }
   const clerksTo = (st: ZState['clerks'], instant: boolean) => {
+    cash.visible = st === 'pay'
     const was = clerkSt
     clerkSt = st
     const id = clerkCue.next()
     clerks.forEach((d, i) => {
       d.root.visible = st !== 'gone'
       if (st === 'gone') return
+      if (st === 'pay' || st === 'bye') {
+        // отпускные — отсчитывает ближний к Ипполиту Матвеевичу; на прощание встают все трое
+        const standing = st === 'bye' || i === 2
+        cash.visible = st === 'pay'
+        if (!standing) {
+          sitDown(i)
+          return
+        }
+        seated[i] = false
+        const pose: Pose = { turn: -96, bow: st === 'bye' ? 6 : 10, head: [st === 'bye' ? -10 : 0, st === 'bye' ? 0 : 8, 0], armL: ARMS.down, armR: st === 'pay' ? [64, -6, 30, 0] : ARMS.down, ...STAND }
+        d.set({ sit: false })
+        d.place(SEATS[i][0] + 0.12, SEATS[i][1])
+        if (instant) d.set(pose)
+        else void d.pose(pose, 0.7)
+        return
+      }
       if (st === 'desk') {
         if (instant || was !== 'window') sitDown(i)
         else
@@ -1948,8 +2085,26 @@ function people(k: Kit, P: Parts): void {
       }
     })()
   }
-  // перья скрипят, счёты щёлкают
+  // перья скрипят, счёты щёлкают; на прощание машут, отпускные — отсчитывают
   k.anim((t) => {
+    if (clerkSt === 'bye') {
+      clerks.forEach((d, i) => {
+        if (seated[i] || i === 1) return
+        d.v.armR0 = 132 + Math.sin(t * 6 + i) * 18
+        d.v.armR1 = 20
+        d.v.armR2 = 30
+        if (Math.sin(t * 1.3 + i) > 0.4) d.say(0.4)
+      })
+      clerks[1].v.bow = 6 + Math.max(0, Math.sin(t * 2)) * 12
+      return
+    }
+    if (clerkSt === 'pay') {
+      const d = clerks[2]
+      d.v.armR0 = 64 + Math.sin(t * 3.2) * 6
+      d.v.armL0 = 30 + Math.max(0, Math.sin(t * 3.2)) * 26
+      d.v.armL2 = 60
+      if (Math.sin(t * 1.4) > 0.2) d.say(0.4)
+    }
     if (clerkSt !== 'desk') return
     clerks.forEach((d, i) => {
       if (!seated[i]) return
@@ -2019,7 +2174,8 @@ function people(k: Kit, P: Parts): void {
     const prev = st
     st = next
     const instant = built < 0
-    if (!prev || prev.ipp !== next.ipp || prev.couple !== next.couple) {
+    regOn = next.reg
+    if (!prev || prev.ipp !== next.ipp || prev.couple !== next.couple || prev.reg !== next.reg) {
       void ippTo(next.ipp, next.couple, instant)
       void ippLife(ippCue.n)
     }
@@ -2248,6 +2404,12 @@ export const zags3d: Scene3D = {
     door: { at: [-3.15, 1.3, BZ], w: 2.3, h: 2.75, yaw: -4 },
     bez: { at: [-3.25, 1.2, -3.5], w: 1.3, h: 2.0 },
     witness: { at: [-3.3, 1.65, BZ], w: 1.25, h: 0.95 },
+    // глава IV
+    reg: { at: [IPX, 1.05, -1.42], w: 1.7, h: 1.6, pitch: 24 },
+    entry: { at: [0.47, 0.8, -1.24], w: 0.5, h: 0.46, pitch: 68 },
+    vac: { at: [3.05, 1.2, -1.45], w: 2.8, h: 2.5, yaw: 12 },
+    bye: { at: [-2.2, 1.3, -2.6], w: 2.6, h: 2.5, yaw: 18 },
+    clerks: { at: [3.85, 1.25, -1.75], w: 2.6, h: 2.4, yaw: -22 },
   },
   hotspots: {
     desk: [-0.5, 0.83, -0.62],

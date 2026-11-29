@@ -12,13 +12,22 @@
 //   legs=1 — брюки и сапоги надеты, на нём сорочка;  top=1 — жилет и пиджачок, он у зеркала (виден в зеркале);
 //   kl=1 — входит Клавдия Ивановна, он идёт ей навстречу.
 // Эффекты: focus — надетое пенсне блеснуло;  lamp — от пушечного голоса тёщи дрожит чугунная лампа.
+// Глава IV (флаг ipp — куклы главы I прячутся):
+//   ipp = dye   — в сорочке у умывальника «с омерзением стал поливать голову и усы «Титаником»» (волосы мокрые, чёрные;
+//                 в зеркале — то же);  stink=1 — «по квартире распространилось зловоние» (зеленоватый чад);
+//   ipp = comb  — после обеда у зеркала с трудом расчёсывает слипшиеся усы: «черный цвет оказался с несколько
+//                 зеленоватым отливом»;
+//   ipp = list  — сидит на кровати: из «тещиной шкатулки» вынул «список драгоценностей»;
+//   ipp = money — пересчитывает «все наличные деньги»;
+//   ipp = lock  — в пальто и шляпе, в дверях: «запер квартиру, спрятал ключи в задний карман».
 
 import * as THREE from 'three'
 import type { Scene3D, TimePreset } from '../../../src/stage3d/diorama'
 import { ARMS, doll, type Doll, type DollLook, type Pose } from '../../../src/stage3d/doll'
 import { tree, type Flags, type Kit } from '../../../src/stage3d/kit'
 import { canvasTex, mud, planks, plaster, roofTin, speckle, stains, wallpaper } from '../../../src/stage3d/textures'
-import { IPPOLIT, KLAVDIA } from './cast'
+import { IPPOLIT, IPPOLIT_DYED_COAT, KLAVDIA } from './cast'
+import { IPP_DYED_TINT, IPP_SHIRT_WET } from './cast/ch04'
 
 const INK = '#1c1915'
 const RED = '#c8321f'
@@ -555,7 +564,12 @@ function yard(k: Kit): void {
     for (let x = 0; x < w; x += 7) ctx.fillRect(x, 214 + rnd() * 4, 5, 42)
     ctx.fillRect(0, 222, w, 3)
   })
-  k.plane(26, 14, k.glow('#ffffff', 1, far), -3, 5.6, -10)
+  const light = k.glow('#ffffff', 1, far)
+  k.plane(26, 14, light, -3, 5.6, -10)
+  // вечером даль гаснет, ночью за окном темно (глава IV: бессонная ночь Ипполита Матвеевича)
+  k.timed.push((time) => {
+    light.color.set(time === 'night' ? '#1c2630' : time === 'evening' ? '#9a9080' : '#ffffff')
+  })
   const t = tree(k, -2.6, -4.6, 7.4, '#2e2620', 5)
   t.position.y = -0.55
   const t2 = tree(k, 2.4, -7.5, 8.2, '#3a3029', 9)
@@ -1678,6 +1692,18 @@ function people(k: Kit, P: Props): void {
   }
 
   k.flagHooks.push((f) => {
+    // глава IV: в комнате хозяйничает chapterFour — куклы главы I прячутся
+    if (f.ipp) {
+      for (const x of [night, shirt, full, kl]) x.root.visible = false
+      st = ''
+      klOn = null
+      seq++
+      P.chairLegs.visible = P.chairTop.visible = false
+      P.blanketOn.visible = false
+      P.blanketOff.visible = true
+      P.tablePince.visible = false
+      return
+    }
     const s = stOf(f)
     const kOn = !!f.kl
     if (s === st && kOn === klOn) return
@@ -1769,6 +1795,199 @@ function people(k: Kit, P: Props): void {
   })
 }
 
+// ───────────── глава IV: «Титаник», шкатулка, ключи ─────────────
+
+/** Мокрая чёлка: капли «Титаника» срываются в таз. */
+function chapterFour(k: Kit): void {
+  let clock = 0
+  k.anim((t) => (clock = t))
+  // зеркальные пары: кукла и её отражение в «зазеркалье» — повторяет каждое движение
+  const mg = k.group(MIR.x, 0, ZM)
+  mg.scale.set(1, 1, -1)
+  const pairs: { d: Doll; r: Doll; src: THREE.Object3D[]; dst: THREE.Object3D[] }[] = []
+  const mirrored = (look: DollLook, x: number, z: number, pose: Pose) => {
+    const d = doll(k, look, x, z, pose)
+    const r = doll(k, look, 0, 0, pose, { parent: mg })
+    const src: THREE.Object3D[] = []
+    const dst: THREE.Object3D[] = []
+    d.root.traverse((o) => src.push(o))
+    r.root.traverse((o) => dst.push(o))
+    pairs.push({ d, r, src, dst })
+    k.talker('ipp', d)
+    return { d, r }
+  }
+  k.anim(() => {
+    for (const p of pairs) {
+      const n = Math.min(p.src.length, p.dst.length)
+      for (let i = 1; i < n; i++) {
+        p.dst[i].position.copy(p.src[i].position)
+        p.dst[i].quaternion.copy(p.src[i].quaternion)
+        p.dst[i].scale.copy(p.src[i].scale)
+        p.dst[i].visible = p.src[i].visible
+      }
+      const rr = p.d.root
+      p.r.root.position.set(rr.position.x - MIR.x, rr.position.y, rr.position.z - ZM)
+      p.r.root.quaternion.copy(rr.quaternion)
+      p.r.root.visible = rr.visible
+    }
+  })
+  const sW = IPP_SHIRT_WET.h / 1.75
+  const DYE_AT: P2 = [WASH.x + 0.02, WASH.z + 0.62]
+  const COMB_AT: P2 = [MIRROR_AT[0] - 0.05, MIRROR_AT[1] + 0.05]
+  const dyer = mirrored(IPP_SHIRT_WET, DYE_AT[0], DYE_AT[1], { turn: 180, lean: 0, bow: 40, twist: 0, legL: [0, 3, 0, 0], legR: [0, 3, 0, 0], head: [0, 20, 0], armL: [40, 14, 30, 0], armR: [150, -20, 110, -30] })
+  const comber = mirrored(IPP_DYED_TINT, COMB_AT[0], COMB_AT[1], AT_MIRROR)
+  // флакон «Титаника» в руке; гребёнка
+  const flask = k.group(0, -0.1 * sW, 0.04 * sW, { parent: dyer.d.armR.c, rz: 150 })
+  const glassD = k.mat('#1a1614', { rough: 0.1, metal: 0.3 })
+  k.box(0.055, 0.12, 0.055, glassD, 0, 0, 0, { parent: flask })
+  k.cyl(0.012, 0.018, 0.03, glassD, 0, 0.12, 0, { parent: flask })
+  k.box(0.045, 0.06, 0.002, k.mat('#e8dcc0', { rough: 0.7 }), 0, 0.03, 0.029, { parent: flask, cast: false })
+  const flaskR = flask.clone()
+  dyer.r.armR.c.add(flaskR)
+  const comb = k.group(-0.01, -0.1, 0.035, { parent: comber.d.armR.c, rx: 70 })
+  k.box(0.012, 0.09, 0.028, k.mat('#2a2420', { rough: 0.5 }), 0, -0.045, 0, { parent: comb, cast: false })
+  const combR = comb.clone()
+  comber.r.armR.c.add(combR)
+  // капли — в таз
+  const drops = Array.from({ length: 8 }, () => k.ball(0.008, k.mat('#141614', { rough: 0.1, metal: 0.2 }), 0, 0, 0, { cast: false }))
+  // зловоние: зеленоватый чад над тазом, расползается по комнате
+  const fumes = Array.from({ length: 14 }, () => k.puff('#a8b888', 0.6, WASH.x, WASH.h, WASH.z, 0))
+  // сидит на кровати: шкатулка, список, деньги
+  const SIT: Pose = { turn: 64, lean: 0, sit: true, seat: BED.top - 0.03, bow: 10, twist: 0, legL: [74, 9, 66, 0], legR: [70, 3, 62, 0], head: [-10, 24, 0], armL: [44, -10, 70, -30], armR: [44, -10, 70, -30] }
+  const sitter = doll(k, IPP_DYED_TINT, SIT_AT[0], SIT_AT[1], SIT)
+  k.talker('ipp', sitter)
+  const sS = IPP_DYED_TINT.h / 1.75
+  const list = k.plane(0.16, 0.22, k.mat('#ffffff', { map: listTex(), rough: 1, side: THREE.DoubleSide }), 0, -0.12 * sS, 0.05 * sS, { parent: sitter.armR.c, rx: -60, cast: false })
+  const money = k.group(0, -0.1 * sS, 0.05 * sS, { parent: sitter.armL.c })
+  for (let i = 0; i < 5; i++) k.box(0.16, 0.003, 0.09, k.mat(i % 2 ? '#a8b08a' : '#b89a6a', { rough: 1, side: THREE.DoubleSide }), 0.005 * i, -i * 0.003, 0.006 * i, { parent: money, rz: 70, cast: false })
+  const loose = k.group(SIT_AT[0] + 0.25, BED.top + 0.02, SIT_AT[1] - 0.15)
+  for (let i = 0; i < 4; i++) k.box(0.15, 0.004, 0.08, k.mat(i % 2 ? '#a8b08a' : '#b89a6a', { rough: 1 }), (i % 2) * 0.08, i * 0.004, Math.floor(i / 2) * 0.06, { parent: loose, ry: 20 + i * 25, cast: false })
+  // «тещина шкатулка»: ларчик с перламутровой крышкой — на постели рядом
+  const casket = k.group(SIT_AT[0] + 0.05, BED.top + 0.01, SIT_AT[1] - 0.42, { ry: 20 })
+  const wood = k.mat('#5a3420', { rough: 0.35 })
+  k.box(0.26, 0.1, 0.18, wood, 0, 0, 0, { parent: casket })
+  k.box(0.27, 0.012, 0.19, k.mat('#c9a24a', { rough: 0.3, metal: 0.8 }), 0, 0.1, 0, { parent: casket })
+  const lid = k.group(0, 0.11, -0.09, { parent: casket })
+  k.box(0.26, 0.03, 0.18, wood, 0, 0, 0.09, { parent: lid })
+  k.box(0.16, 0.004, 0.1, k.mat('#e8e2d4', { rough: 0.2, metal: 0.3 }), 0, 0.03, 0.09, { parent: lid, cast: false })
+  lid.rotation.x = -1.9
+  // в пальто, в дверях: ключи — в задний карман
+  const leaver = doll(k, IPPOLIT_DYED_COAT, DOORWAY[0] - 0.05, DOORWAY[1] + 0.35, { turn: 10, lean: 0, bow: 2, legL: [0, 3, 0, 0], legR: [0, 3, 0, 0], head: [-10, 4, 0], armL: ARMS.down, armR: [40, -6, 50, -10] })
+  k.talker('ipp', leaver)
+  const keys = k.group(0, -0.1, 0.03, { parent: leaver.armR.c })
+  const iron = k.mat('#7a7468', { rough: 0.3, metal: 0.8 })
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(0.02, 0.003, 5, 12), iron)
+  keys.add(ring)
+  for (const a of [-0.4, 0.3]) k.box(0.008, 0.07, 0.002, iron, 0, -0.04, 0, { parent: k.group(0, -0.015, 0, { parent: keys, rz: a * 57 }), cast: false })
+
+  let st = '-'
+  let stink = false
+  let t0 = 0
+  const all = [dyer.d, comber.d, sitter, leaver]
+  k.flagHooks.push((f) => {
+    const s = ['dye', 'comb', 'list', 'money', 'lock'].includes(f.ipp) ? f.ipp : ''
+    stink = f.stink === '1'
+    if (s === st) return
+    st = s
+    t0 = clock
+    for (const d of all) d.root.visible = false
+    dyer.d.root.visible = s === 'dye'
+    comber.d.root.visible = s === 'comb'
+    sitter.root.visible = s === 'list' || s === 'money'
+    leaver.root.visible = s === 'lock'
+    list.visible = s === 'list'
+    money.visible = s === 'money'
+    loose.visible = s === 'money'
+    casket.visible = s === 'list' || s === 'money'
+    if (s === 'money') sitter.set({ ...SIT, head: [0, 30, 0], armL: [50, 10, 66, -20], armR: [54, -16, 76, -36] })
+    else if (s === 'list') sitter.set({ ...SIT })
+  })
+  k.anim((t) => {
+    // поливает: рука с флаконом ходит над макушкой, другой рукой — за край таза
+    if (st === 'dye') {
+      const d = dyer.d
+      const q = Math.sin(t * 2.2)
+      d.v.armR0 = 150 + q * 10
+      d.v.armR2 = 110 + q * 12
+      d.v.headY = Math.sin(t * 0.9) * 10
+      // «с омерзением» — передёргивает плечами
+      d.v.twist = Math.pow(Math.max(0, Math.sin(t * 0.7)), 8) * 12
+      flask.rotation.z = 2.6 + q * 0.3
+      flaskR.rotation.z = flask.rotation.z
+      drops.forEach((b, i) => {
+        const p = (t * 1.6 + i / drops.length) % 1
+        b.visible = true
+        b.position.set(DYE_AT[0] - 0.02 + Math.sin(i * 2.1) * 0.05, 1.5 - p * (1.5 - WASH.h - 0.04), DYE_AT[1] - 0.24 + Math.cos(i * 1.7) * 0.03)
+      })
+    } else for (const b of drops) b.visible = false
+    if (st === 'comb') {
+      // «расчесать их можно было только с большим трудом»: гребёнка застревает и рвётся вбок
+      const d = comber.d
+      const q = (t * 0.9) % 1
+      const pull = q < 0.7 ? smoothstep(q / 0.7) : 1 - (q - 0.7) / 0.3
+      d.v.armR0 = 104 - pull * 6
+      d.v.armR1 = -30 - pull * 24
+      d.v.armR2 = 138
+      d.v.headZ = pull * 9
+      d.v.headY = -pull * 10
+      if (q > 0.65 && q < 0.72) d.say(0.3)
+    }
+    if (st === 'money') {
+      const q = Math.sin(t * 4)
+      sitter.v.armR2 = 76 + q * 14
+      sitter.v.armR0 = 54 + Math.abs(q) * 8
+    }
+    if (st === 'list') sitter.v.headX = 24 + Math.sin(t * 0.6) * 4
+    if (st === 'lock') {
+      // прячет ключи в задний карман
+      const q = (t - t0) % 5
+      const back = q > 1.6 && q < 3.6 ? 1 : 0
+      leaver.v.armR0 = 40 - back * 66
+      leaver.v.armR1 = -6 + back * 20
+      leaver.v.armR2 = 50 - back * 10
+      keys.visible = q < 2.4 || q > 4.4
+    }
+    // зловоние
+    const on = stink && (st === 'dye' || st === 'comb')
+    fumes.forEach((p, i) => {
+      const q = (t * 0.12 + i / fumes.length) % 1
+      p.visible = on
+      if (!on) return
+      const a = i * 2.39
+      p.position.set(WASH.x - 0.1 + Math.cos(a) * q * 2.4, WASH.h + 0.3 + q * 1.4, WASH.z + 0.4 + Math.sin(a) * q * 1.2 + q * 1.4)
+      p.scale.setScalar(0.4 + q * 1.6)
+      p.material.opacity = 0.5 * Math.sin(q * Math.PI)
+    })
+  })
+}
+
+function smoothstep(x: number): number {
+  const t = Math.min(1, Math.max(0, x))
+  return t * t * (3 - 2 * t)
+}
+
+/** «Список драгоценностей», найденный накануне в тёщиной шкатулке. */
+function listTex(): THREE.CanvasTexture {
+  return canvasTex('bd-list', 128, 176, (ctx, w, h, rnd) => {
+    ctx.fillStyle = '#ece4cc'
+    ctx.fillRect(0, 0, w, h)
+    ctx.strokeStyle = 'rgba(40,30,60,0.8)'
+    ctx.lineWidth = 1.2
+    for (let y = 22; y < h - 10; y += 13) {
+      let x = 10 + rnd() * 4
+      ctx.beginPath()
+      ctx.moveTo(x, y)
+      const end = w - 12 - rnd() * 30
+      while (x < end) {
+        x += 3 + rnd() * 3
+        ctx.lineTo(x, y - 2 - rnd() * 4)
+      }
+      ctx.stroke()
+    }
+    stains(ctx, w, h, rnd, 4, 0.14, 0.3)
+  })
+}
+
 // ───────────── свет и время суток ─────────────
 
 const times: Record<string, TimePreset> = {
@@ -1812,7 +2031,7 @@ export const bedroom3d: Scene3D = {
   title: 'Домик Ипполита Матвеевича',
   fov: 36,
   shadow: { center: [0, 1.4, -0.6], size: 6.5 },
-  cast: [IPP_NIGHT, IPP_SHIRT, IPPOLIT, KLAVDIA],
+  cast: [IPP_NIGHT, IPP_SHIRT, IPPOLIT, KLAVDIA, IPP_SHIRT_WET, IPP_DYED_TINT, IPPOLIT_DYED_COAT],
   defaultTime: 'morning',
   times,
   build(k) {
@@ -1832,6 +2051,7 @@ export const bedroom3d: Scene3D = {
     rug(k)
     const lamp = lampSet(k)
     people(k, { blanketOn: blankets.on, blanketOff: blankets.off, tablePince: stand.pince, chairLegs: chair.legs, chairTop: chair.top, brushStand: brush, lamp })
+    chapterFour(k)
 
     // свет из окна, отражённый постелью и полом, и мягкий свет со стороны зрителя
     k.lamp(-1.75, 1.25, -0.95, '#ffe6c0', 3.2, 6, ['morning'])
@@ -1870,11 +2090,20 @@ export const bedroom3d: Scene3D = {
     kl: { at: [1.98, 1.0, -1.25], w: 1.45, h: 1.8, yaw: -18, pitch: 2 },
     talk: { at: [1.55, 1.18, -1.3], w: 2.7, h: 2.3, pitch: 3 },
     lamp: { at: [0.3, 2.15, -0.82], w: 1.5, h: 1.05, pitch: -7 },
+    // глава IV
+    sleepless: { at: [SIT_AT[0] + 0.25, 1.0, SIT_AT[1]], w: 1.9, h: 1.7, yaw: 30 },
+    dye: { at: [WASH.x + 0.1, 1.35, WASH.z + 0.6], w: 1.6, h: 1.5, yaw: 52 },
+    dyed: { at: [MIRROR_AT[0], 1.7, MIRROR_AT[1] + 0.05], w: 0.75, h: 0.7, yaw: 68, pitch: 2 },
+    stink: { at: [0.5, 1.4, -1.0], w: 4.4, h: 3.2 },
+    casket: { at: [SIT_AT[0] + 0.2, 0.85, SIT_AT[1] - 0.2], w: 1.7, h: 1.5, yaw: 26, pitch: 14 },
+    money: { at: [SIT_AT[0] + 0.25, 0.85, SIT_AT[1]], w: 1.5, h: 1.3, yaw: 30, pitch: 12 },
+    lock: { at: [DOORWAY[0], 1.25, DOORWAY[1] + 0.3], w: 1.9, h: 2.2, yaw: -14 },
   },
   hotspots: {
     pincenez: [TABLE.x - 0.05, TABLE.h + 0.03, TABLE.z + 0.11],
     trousers: [-0.39, 0.5, -1.0],
     vest: [-0.52, 0.8, -1.33],
     mirror: [MIR.x, MIR.y, ZM],
+    casket: [SIT_AT[0] + 0.05, BED.top + 0.1, SIT_AT[1] - 0.42],
   },
 }

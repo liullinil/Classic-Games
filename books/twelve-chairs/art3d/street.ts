@@ -2,6 +2,7 @@
 // Слева «Нимфа» с её вратами, правее — заведение Безенчука с еловыми воротами, цирульня
 // «Пьер и Константин», гостиница с парикмахерской и пустырь с палевым телёнком.
 // Фасады стоят в плоскости z = 0, зритель смотрит с крыльца Ипполита Матвеевича.
+// Глава IV: левее «Нимфы» — аптека; флаг ipp=pharmacy — Ипполит Матвеевич идёт по мосткам и сворачивает к её двери.
 
 import * as THREE from 'three'
 import type { Scene3D, TimePreset } from '../../../src/stage3d/diorama'
@@ -598,6 +599,78 @@ function fyodorLeaves(k: Kit): void {
   })
 }
 
+/**
+ * Глава IV: «По дороге он завернул в аптеку». Аптека — каменный дом левее «Нимфы»: витрина с аптечными шарами
+ * (красным и зелёным), вывеска, дверь с колокольчиком; Ипполит Матвеевич идёт по мосткам и сворачивает к двери.
+ */
+function pharmacyFront(k: Kit): void {
+  const g = k.group(-39.4, 0, 0)
+  const wm = k.tex(plaster('#b8ae98', { worn: 0.6, key: 'st-pharm' }), [4, 4.4], { rough: 0.95 })
+  wall(k, 10.6, 4.4, wm, 0, 0, 0, [[1.0, 0.9, 3.0, 2.2], [5.2, 0.14, 1.2, 2.4], [7.6, 0.9, 2.2, 2.2]], { parent: g })
+  const side = k.mat('#9a907a', { rough: 1 })
+  k.box(0.3, 4.4, 7, side, 0.15, 0, -3.5, { parent: g })
+  k.box(0.3, 4.4, 7, side, 10.45, 0, -3.5, { parent: g })
+  k.box(10.2, 4.2, 0.1, k.mat('#2a2622', { rough: 1 }), 5.3, 0, -1.8, { parent: g })
+  k.box(11, 0.3, 0.5, k.mat('#8a8070', { rough: 1 }), 5.3, 4.4, 0.05, { parent: g })
+  k.box(10.8, 0.5, 0.1, k.mat('#7a705e', { rough: 1 }), 5.3, 0, 0.04, { parent: g })
+  roof(k, 10.6, 7, 1.6, k.texN(roofTin('#4a4844'), 5, 2, { rough: 0.7, metal: 0.2 }), 0, 4.4, 0, { parent: g })
+  gableEnd(k, 7, 1.6, side, 0.25, 4.4, 0, g)
+  gableEnd(k, 7, 1.6, side, 10.6, 4.4, 0, g)
+  const fr = k.mat('#e4dccb', { rough: 0.9 })
+  windowUnit(k, 3.0, 2.2, 1.0, 0.9, 0, { parent: g, frame: fr, cols: 3, rows: 2 })
+  windowUnit(k, 2.2, 2.2, 7.6, 0.9, 0, { parent: g, frame: fr, cols: 2, rows: 2 })
+  // шары с цветной водой в витрине
+  for (const [x, c] of [
+    [1.9, '#c42a1e'],
+    [3.1, '#2e8a5a'],
+  ] as [number, string][]) {
+    k.cyl(0.03, 0.04, 0.3, k.mat('#c9a24a', { rough: 0.3, metal: 0.8 }), x, 0.92, -0.35, { parent: g })
+    k.ball(0.26, k.mat(c, { rough: 0.05, transparent: true, opacity: 0.85 }), x, 1.48, -0.35, { parent: g })
+  }
+  // дверь и ступень
+  k.box(1.2, 2.4, 0.07, k.mat('#3e5a46', { rough: 0.7 }), 5.8, 0.14, -0.12, { parent: g })
+  k.plane(0.8, 0.9, k.mat('#37505c', { rough: 0.2 }), 5.8, 1.8, -0.07, { parent: g })
+  k.box(1.8, 0.14, 0.6, k.mat('#b9b4a4', { rough: 1 }), 5.8, 0, 0.32, { parent: g })
+  board(k, signTex('pharmacy', 6.2, 0.9, [{ text: 'АПТЕКА', size: 0.56, color: PAPER, ls: 0.42 }], { bg: '#2a3a30', border: OCHRE, worn: 0.4 }), 6.2, 0.9, 5.3, 3.72, 0.06, { parent: g })
+  // белый крест на вывеске-флажке
+  const flag = k.group(10.4, 3.0, 0.4, { parent: g })
+  k.box(0.04, 0.6, 0.04, k.mat('#2a2622', { metal: 0.5 }), 0, -0.3, 0, { parent: flag })
+  k.box(0.7, 0.7, 0.04, k.mat('#efe6d0', { rough: 0.8 }), 0.4, -0.35, 0.03, { parent: flag })
+  k.box(0.42, 0.12, 0.02, k.mat(RED, { rough: 0.6 }), 0.4, -0.06, 0.06, { parent: flag })
+  k.box(0.12, 0.42, 0.02, k.mat(RED, { rough: 0.6 }), 0.4, -0.21, 0.06, { parent: flag })
+  k.bake(g)
+  // мостки перед аптекой
+  const walk = k.texN(planks('#a98c62', { dir: 'v', n: 12, worn: 0.8 }), 5, 1, { rough: 0.95 })
+  k.box(12.2, 0.14, 1.7, walk, -34.1, 0, 0.95)
+}
+
+/** Глава IV: Ипполит Матвеевич в шляпе идёт со службы по мосткам — и заворачивает в аптеку. */
+function ippToPharmacy(k: Kit): void {
+  const d = ippolit(k, -19, 0.95, { turn: -90, armL: ARMS.down, armR: ARMS.down }, { hat: true })
+  k.talker('ipp', d)
+  d.root.position.y = 0.14
+  d.root.visible = false
+  let on = false
+  let seq = 0
+  k.flagHooks.push((f) => {
+    const st = f.ipp === 'pharmacy'
+    d.root.visible = st
+    if (st === on) return
+    on = st
+    if (!st) return
+    const my = ++seq
+    d.place(-19, 0.95, -90).set({ bow: 3, head: [0, 2, 0], armL: ARMS.down, armR: ARMS.down })
+    void d
+      .walkTo(-33.0, 0.95, 1.0)
+      .then(() => (on && my === seq ? d.pose({ turn: 180, head: [0, -4, 0] }, 0.6) : undefined))
+      .then(() => (on && my === seq ? d.walkTo(-33.6, 0.3, 0.6) : undefined))
+  })
+  k.anim((t) => {
+    if (!on) return
+    d.v.headY = Math.sin(t * 0.5) * 14
+  })
+}
+
 /** Пожарный обоз на тощих лошадях. */
 function fireWagon(k: Kit): void {
   const g = k.group(-46, 0, 7.2)
@@ -734,6 +807,8 @@ export const street3d: Scene3D = {
     people(k)
     fireWagon(k)
     fyodorLeaves(k)
+    pharmacyFront(k)
+    ippToPharmacy(k)
     // передний план: забор и деревья у самого крыльца
     fence(k, -36, -24.5, 9.2, 1.5, k.mat('#2b241d', { rough: 1 }), { jitter: 0.25, gap: 0.07 })
     fence(k, 18.5, 34, 9.4, 1.4, k.mat('#2b241d', { rough: 1 }), { jitter: 0.25, gap: 0.07 })
@@ -779,11 +854,15 @@ export const street3d: Scene3D = {
     walk: { at: [-7.4, 1.7, 6], w: 7.2, h: 4.3 },
     // глава III
     fyodor: { at: [-6.4, 1.8, 7.3], w: 9.4, h: 4.9, yaw: -4 },
+    // глава IV
+    pharmacy: { at: [-33.0, 2.4, 0.4], w: 11, h: 8 },
+    ippwalk: { at: [-25.0, 1.7, 0.9], w: 9, h: 6.6 },
   },
   hotspots: {
     nymph: [-19.2, 2.0, 0.2],
     bezshop: [-8.65, 1.7, 0.15],
     barber: [5.0, 1.9, 0.2],
     lot: [24.5, 1.6, 0.9],
+    pharmacy: [-33.6, 3.0, 0.2],
   },
 }
