@@ -366,3 +366,198 @@ export function kuznetsova(k: Kit, x: number, z: number, pose: Pose = {}, o: Opt
 export function fireman(k: Kit, x: number, z: number, pose: Pose = {}, o: Opt = {}): Doll {
   return doll(k, FIREMAN, x, z, pose, o)
 }
+
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+//  Главные герои следующих глав — одна внешность на все сцены (по паспортам глав и тексту романа).
+//  Второстепенные герои главы — в cast/chNN.ts.
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+
+// ───────────── Ипполит Матвеевич: перемены внешности ─────────────
+
+/** В дорогу (гл. IV–V): «пальто с осыпавшимся бархатным воротником», «пятнистая касторовая шляпа». */
+export const IPPOLIT_COAT: DollLook = {
+  ...IPPOLIT,
+  id: 'ipp-coat',
+  outfit: { ...IPPOLIT.outfit, top: 'coat', coat: '#4a4540', len: 0.52, fur: '#2b2522', buttons: '#2a2420' },
+  hat: { type: 'felt', color: '#5b4c3e', band: '#2c241e', stains: true },
+}
+const DYE = '#15120f'
+/** Крашеный «Титаником» (гл. IV–VI): «черноусый и черноволосый. Глаза его сияли под пенсне довоенным блеском». */
+export const IPPOLIT_DYED: DollLook = { ...IPPOLIT, id: 'ipp-dyed', hair: { color: DYE, style: 'crop' }, brows: DYE, stache: { color: DYE, style: 'walrus', size: 1.18 } }
+export const IPPOLIT_DYED_COAT: DollLook = { ...IPPOLIT_COAT, id: 'ipp-dyed-coat', hair: IPPOLIT_DYED.hair, brows: DYE, stache: IPPOLIT_DYED.stache }
+/** Утро гл. VII: «зеленый, как молодая травка, левый ус… Правый ус был того же омерзительного цвета». */
+const GRASS = '#5fae3a'
+export const IPPOLIT_GREEN: DollLook = { ...IPPOLIT, id: 'ipp-green', hair: { color: GRASS, style: 'crop' }, brows: GRASS, stache: { color: GRASS, style: 'walrus', size: 1.18 } }
+/** После «Наяды» (гл. VII): «в краски солнечного спектра», «ультрафиолетовые волосы». */
+const SPECTRUM = '#7b4fb8'
+export const IPPOLIT_SPECTRUM: DollLook = { ...IPPOLIT, id: 'ipp-spectrum', hair: { color: SPECTRUM, style: 'crop' }, brows: SPECTRUM, stache: { color: SPECTRUM, style: 'walrus', size: 1.18 } }
+/** Обритый Остапом (гл. VII и дальше): голова и лицо бритые, без усов, пенсне остаётся. */
+export const IPPOLIT_BALD: DollLook = { ...IPPOLIT, id: 'ipp-bald', hair: undefined, brows: undefined, stache: undefined, stubble: undefined }
+export const IPPOLIT_BALD_COAT: DollLook = { ...IPPOLIT_COAT, id: 'ipp-bald-coat', hair: undefined, brows: undefined, stache: undefined, stubble: undefined }
+
+// ───────────── Остап Бендер ─────────────
+
+/**
+ * «Молодой человек лет двадцати восьми»: «вошел в зеленом в талию костюме. Его могучая шея была несколько раз
+ * обернута старым шерстяным шарфом, ноги были в лаковых штиблетах с замшевым верхом апельсинного цвета.
+ * Носков под штиблетами не было. В руке молодой человек держал астролябию»; «высоким лбом, обрамленным
+ * иссиня-черными кудрями» (гл. XXX). Под пиджаком (гл. VI) —
+ * «рубашка «ковбой» в черную и красную клетку». Пальто у него нет; головного убора роман не называет.
+ */
+export const OSTAP: DollLook = {
+  id: 'ostap',
+  h: 1.84,
+  build: 1.1,
+  thin: 0.25,
+  skin: '#d9ad8c',
+  face: { long: 1.04, jaw: 1.1, chin: 1.05, nose: { len: 1.2, width: 0.95 } },
+  hair: { color: '#12141c', style: 'curls' },
+  brows: '#12141c',
+  eyes: { iris: '#4a3b2e' },
+  outfit: { top: 'jacket', coat: '#4d6a3a', shirt: '#9a2e26', legs: '#4d6a3a', boots: '#d27a2a', bootH: 0, scarf: '#8a7656' },
+}
+/** С гл. VI: от Воробьянинова — «гарусный, ярко-голубой» жилет («принимая от Воробьянинова теплый еще жилет»). */
+export const OSTAP_VEST: DollLook = { ...OSTAP, id: 'ostap-vest', outfit: { ...OSTAP.outfit, vest: '#3b7bd4' } }
+/**
+ * С вечера гл. XII: «новые малиновые башмаки… шахматные носки в зеленую и черную клетку, кремовая кепка
+ * и полушелковый шарф румынского оттенка».
+ */
+export const OSTAP_DANDY: DollLook = {
+  ...OSTAP_VEST,
+  id: 'ostap-dandy',
+  outfit: { ...OSTAP_VEST.outfit, boots: '#a8243a', scarf: '#d4a23a' },
+  hat: { type: 'kepka', color: '#e6d6b0' },
+}
+
+// ───────────── Отец Федор в штатском ─────────────
+
+/**
+ * В дорогу (гл. IV, IX, XI): у брата-булочника — «пальто с барашковым воротником и коричневый утиный картуз»;
+ * «в коротеньком, чуть ниже колен пальто и с плетеной корзинкой»; «открытые взорам всех мирян полосатые брюки»;
+ * «небольшая черная бородка». Сапоги «с подковами».
+ */
+export const FYODOR_COAT: DollLook = {
+  ...FYODOR_TRIM,
+  id: 'fyodor-coat',
+  outfit: { top: 'coat', coat: '#4b4036', len: 0.5, fur: '#2a2420', legs: '#4a4646', stripes: true, boots: '#141210', bootH: 0.22 },
+  hat: { type: 'cap', color: '#6b4a30', band: '#4a3220' },
+}
+/** С гл. XII: «в синей косоворотке, подпоясанной потертым черным шнурком с пышной кисточкой». */
+export const FYODOR_SHIRT: DollLook = {
+  ...FYODOR_TRIM,
+  id: 'fyodor-shirt',
+  outfit: { top: 'shirt', coat: '#33507e', kosovorotka: true, belt: '#141210', legs: '#4a4646', stripes: true, boots: '#141210', bootH: 0.22 },
+}
+
+// ───────────── Старгород ─────────────
+
+/**
+ * Дворник Тихон: «старик дворник», «согнутого в колесо дворника», «зубы росли не подряд, а через один»,
+ * «ударяясь картузом»; «новыми валенками Тихона» (гл. XI). «Тяжелого во сне, как комод».
+ */
+export const TIKHON: DollLook = {
+  id: 'tikhon',
+  h: 1.66,
+  build: 1.0,
+  belly: 0.2,
+  skin: '#cf9f80',
+  face: { age: 0.95 },
+  hair: { color: '#9a958c', style: 'thin' },
+  beard: { color: '#9a958c', style: 'wild', size: 0.9 },
+  stache: { color: '#8a857c', style: 'walrus', size: 0.8 },
+  outfit: { top: 'jacket', coat: '#4a4236', kosovorotka: true, shirt: '#7a6a58', legs: '#3d362e', boots: '#5d5852', bootH: 0.34 },
+  hat: { type: 'cap', color: '#2d2723', band: '#1b1714' },
+}
+
+/**
+ * Завхоз 2-го дома Старсобеса Александр Яковлевич (Альхен): «застенчивый ворюга», «хорошо бритые щечки всегда
+ * горели румянцем»; «в серой толстовке из того же туальденора и в туальденоровых брюках»; «мышиная толстовочка».
+ */
+export const ALKHEN: DollLook = {
+  id: 'alkhen',
+  h: 1.76,
+  build: 1.0,
+  belly: 0.3,
+  skin: '#e2a88e',
+  pegTint: 0.32,
+  hair: { color: '#6b5a48', style: 'crop' },
+  outfit: { top: 'shirt', coat: '#8a8780', belt: '#5a5650', legs: '#8a8780', boots: '#2a2420', bootH: 0 },
+}
+/** На Первое мая (гл. XIII): «с большим красным бантом на груди». Бант — в сцене, на груди куклы. */
+export const ALKHEN_BOW = ALKHEN
+
+/** Старухи 2-го дома Старсобеса: «седеньких старушек в платьях из наидешевейшего туальденора мышиного цвета». */
+export const STARUKHI: DollLook[] = [0, 1, 2, 3, 4].map((i) => ({
+  id: `starukha-${i}`,
+  h: 1.5 + (i % 3) * 0.03,
+  female: true,
+  belly: 0.15 + (i % 2) * 0.15,
+  skin: '#d9b9a0',
+  face: { age: 1 },
+  hair: { color: ['#c9c6c0', '#b8b4ac', '#d4d1ca'][i % 3], style: 'bun' as const },
+  outfit: { top: 'dress' as const, coat: '#8a8680', legs: '#8a8680', boots: '#3a3430', bootH: 0 },
+  hat: i % 2 ? { type: 'kerchief' as const, color: '#7f7b74' } : undefined,
+}))
+
+/**
+ * Елена Станиславовна Боур, гадалка: «пасть пятидесятилетней женщины»; «тяжело передвигаясь на плоских ступнях.
+ * Ее полуразвалившийся бюст вяло прыгал в перекрашенной кофточке. На голове рос веничек седеющих волос»;
+ * «по-кухарочьи вытерла руки о передник». Когда-то — «к поцелуям зовущая, вся такая воздушная».
+ */
+export const BOUR: DollLook = {
+  id: 'bour',
+  h: 1.6,
+  female: true,
+  belly: 0.45,
+  skin: '#d8b498',
+  face: { age: 0.7 },
+  hair: { color: '#a8a39a', style: 'bun' },
+  outfit: { top: 'dress', coat: '#6b4a5a', apron: '#cfc6b0', legs: '#4a3a3a', boots: '#2a2420', bootH: 0 },
+}
+
+/**
+ * Виктор Михайлович Полесов, слесарь-интеллигент: «лицо оперного дьявола, которого тщательно мазали сажей,
+ * перед тем как выпустить на сцену. Его черное лицо блестело на солнце. Белки глаз были желтоваты».
+ * «Кипучий лентяй». Набирает воду «в бидон из-под бензина».
+ */
+export const POLESOV: DollLook = {
+  id: 'polesov',
+  h: 1.72,
+  thin: 0.5,
+  skin: '#2c2622',
+  pegTint: 0.82,
+  hair: { color: '#1a1512', style: 'crop' },
+  outfit: { top: 'shirt', coat: '#3e3a36', belt: '#1e1a17', legs: '#33302c', boots: '#1d1915', bootH: 0.12 },
+  hat: { type: 'kepka', color: '#2e2a26' },
+}
+
+/**
+ * Вдова Грицацуева: «в пушистой шали»; торгует бакалеей; гл. XIV: «арбузные груди, нос — обухом, расписные щеки
+ * и мощный затылок». «Знойная женщина — мечта поэта».
+ */
+export const GRITSA: DollLook = {
+  id: 'gritsa',
+  h: 1.7,
+  female: true,
+  build: 1.14,
+  belly: 0.7,
+  skin: '#e6b896',
+  pegTint: 0.3,
+  hair: { color: '#6a3e22', style: 'bun' },
+  outfit: { top: 'dress', coat: '#7a3a2a', shawl: '#d8a24a', legs: '#5a2a20', boots: '#2a2018', bootH: 0 },
+}
+
+/**
+ * Варфоломей Коробейников, заведующий архивом: «маленького старичка — чистюлю с необыкновенно гибкой спиной»;
+ * «бывшего чиновника канцелярии градоначальства». Спина «пришла в движение и утвердительно выгнулась».
+ */
+export const KOROB: DollLook = {
+  id: 'korob',
+  h: 1.52,
+  thin: 0.75,
+  skin: '#dcc0a6',
+  face: { age: 1 },
+  hair: { color: '#cfcac0', style: 'thin' },
+  stache: { color: '#cfcac0', style: 'brush', size: 0.7 },
+  outfit: { top: 'jacket', coat: '#3a3a3e', shirt: '#efe8d8', tie: '#1c1915', legs: '#3a3a3e', boots: '#1d1915', bootH: 0 },
+}

@@ -66,7 +66,7 @@ export function pegTorsoPart(L: DollLook, D: Dims): Part {
   c.ell([0, top, 0], [R * 0.98, r(0.075), R * zs * 0.98], { pat, k: r(0.03) })
   if (O.top === 'dress' && L.female) c.sym((g) => c.sphere(v(g * 0.06, 0.25, 0.07), r(0.06) + r(b * 0.012), { pat, k: r(0.05) }))
   const zf = R * zs
-  if (O.top === 'jacket' || O.top === 'tulup') {
+  if (O.top === 'jacket' || O.top === 'coat' || O.top === 'tulup') {
     const inner = O.vest ?? O.shirt ?? shade(O.coat, 0.7)
     c.frustum([0, r(0.33), zf], r(0.004), w * 0.07, r(0.24), 0, { op: 'paint', col: inner, pat: O.vestStars ? PAT.stars : PAT.cloth })
     if (O.vest && O.shirt) c.frustum([0, r(0.42), zf - r(0.004)], r(0.004), w * 0.034, r(0.07), 0, { op: 'paint', col: O.shirt, pat: PAT.cloth })
@@ -75,9 +75,18 @@ export function pegTorsoPart(L: DollLook, D: Dims): Part {
     if (O.top === 'jacket') {
       const btn = O.buttons ?? shade(O.coat, 0.55)
       for (const y of [0.15, 0.07]) c.sphere([0, r(y), zf + r(0.003)], r(0.009), { col: btn, pat: PAT.leather, k: r(0.004) })
-    } else if (O.fur) {
-      c.torus([0, top + r(0.03), 0], R * 0.62, r(0.04), { col: O.fur, pat: PAT.fur, scale: [1.15, 1, 1], k: r(0.02) })
+    } else if (O.top === 'coat') {
+      // пальто: двубортное, две строчки пуговиц
+      const btn = O.buttons ?? shade(O.coat, 0.5)
+      for (const y of [0.2, 0.1, 0.0]) for (const x of [-0.035, 0.035]) c.sphere([w * x, r(y), zf + r(0.003)], r(0.009), { col: btn, pat: PAT.leather, k: r(0.004) })
     }
+  } else if (O.top === 'shirt') {
+    // рубаха навыпуск (толстовка, гимнастёрка): стойка ворота и планка застёжки
+    const col = O.shirt ?? shade(O.coat, 0.85)
+    c.torus([0, top + r(0.012), 0], R * 0.46, r(0.016), { col, pat: PAT.cloth, scale: [1.1, 1, 1], k: r(0.01) })
+    const px = O.kosovorotka ? w * 0.03 : 0
+    c.box([px, r(0.36), zf], [r(0.018), r(0.14), r(0.06)], r(0.004), { op: 'paint', col: shade(O.coat, 0.78), pat: PAT.cloth })
+    for (const y of [0.4, 0.34, 0.28]) c.sphere([px, r(y), zf + r(0.002)], r(0.0065), { col: O.buttons ?? shade(O.coat, 0.55), pat: PAT.leather, k: r(0.003) })
   } else if (O.top === 'poddevka') {
     const btn = O.buttons ?? shade(O.coat, 0.5)
     for (const t of [0, 0.33, 0.66, 1]) c.sphere([w * (0.02 + t * 0.05), r(0.4 - t * 0.3), zf - r(0.004) * t], r(0.007), { col: btn, pat: PAT.metal, k: r(0.003) })
@@ -96,8 +105,21 @@ export function pegTorsoPart(L: DollLook, D: Dims): Part {
   }
   if (O.apron) c.box([0, r(0.0), zf], [w * 0.2, r(0.26), r(0.06)], r(0.01), { op: 'paint', col: O.apron, pat: PAT.cloth })
   if (O.sash) c.cyl([0, r(0.0), 0], R + r(0.008), r(0.05), r(0.012), { col: O.sash, pat: PAT.cloth, scale: [1, 1, zs], k: r(0.008) })
+  if (O.belt) {
+    c.cyl([0, r(0.02), 0], R + r(0.006), r(0.034), r(0.006), { col: O.belt, pat: PAT.leather, scale: [1, 1, zs], k: r(0.006) })
+    c.box([0, r(0.02), zf + r(0.008)], [r(0.034), r(0.03), r(0.012)], r(0.003), { col: '#b89a5a', pat: PAT.metal, k: r(0.003) })
+  }
+  // меховой воротник — на любой одежде, кроме платья (у платья — шаль)
+  if (O.fur && O.top !== 'dress') c.torus([0, top + r(0.03), 0], R * 0.62, r(0.04), { col: O.fur, pat: PAT.fur, scale: [1.15, 1, 1], k: r(0.02) })
+  // шарф, несколько раз обёрнутый вокруг шеи, и конец, свисающий на грудь
+  if (O.scarf) {
+    const S = { col: O.scarf, pat: PAT.cloth, k: r(0.012) }
+    for (const [dy, rr] of [[0.05, 0.64], [0.088, 0.58], [0.122, 0.54]] as const) c.torus([0, top + r(dy), r(0.004)], R * rr, r(0.034), { ...S, scale: [1.08, 1, 1] })
+    c.box([w * 0.05, top - r(0.06), zf + r(0.014)], [r(0.062), r(0.2), r(0.026)], r(0.01), { ...S, rot: [-10, 0, 7] })
+    c.box([w * 0.05, top - r(0.155), zf + r(0.03)], [r(0.064), r(0.03), r(0.028)], r(0.006), { op: 'paint', col: shade(O.scarf, 0.7), pat: PAT.cloth })
+  }
   const E = R + r(0.08)
-  return { clay: c, lo: [-E, bot - r(0.03), -E], hi: [E, top + r(0.12), E], step: r(0.008) }
+  return { clay: c, lo: [-E, bot - r(0.03), -E], hi: [E, top + r(O.scarf ? 0.18 : 0.12), E], step: r(0.008) }
 }
 
 /** Голова-шар без черт лица; причёска, борода — гладкими формами, как резьба по дереву. */
@@ -107,7 +129,7 @@ export function pegHeadPart(L: DollLook, D: Dims): Part {
   const v = (x: number, y: number, z: number): P3 => [x * s, y * s, z * s]
   const R = PEG_HEAD.r
   const cy = PEG_HEAD.y
-  const wood = mix(L.skin, PEG_WOOD, 0.8)
+  const wood = mix(L.skin, PEG_WOOD, 1 - (L.pegTint ?? 0.2))
   const c = new Clay(wood)
   c.k = r(0.01)
   const SK = { pat: PAT.skin }
@@ -142,6 +164,24 @@ export function pegHeadPart(L: DollLook, D: Dims): Part {
         h.box(v(0, cy - 0.09, 0), v(0.4, 0.12, 0.4), 0, { op: 'scut', k: r(0.014) })
         h.sphere(v(0, cy + 0.05, -R - 0.02), r(0.04), P)
         break
+      case 'curls': {
+        // кудри: шапка волос, по ней — завитки-шарики (лоб открыт)
+        cap(0.016, 1.02)
+        h.ell(v(0, cy - 0.032, 0.088), v(0.13, 0.12, 0.08), { op: 'scut', k: r(0.014) })
+        h.box(v(0, cy - 0.085, 0), v(0.4, 0.12, 0.4), 0, { op: 'scut', k: r(0.014) })
+        for (let i = 0; i < 26; i++) {
+          // точки по верхней полусфере, кроме лба
+          const a = i * 2.39996
+          const t = (i + 0.5) / 26
+          const el = Math.asin(0.15 + t * 0.85)
+          const x = Math.cos(a) * Math.cos(el)
+          const z = Math.sin(a) * Math.cos(el)
+          const y = Math.sin(el)
+          if (z > 0.55 && y < 0.75) continue
+          h.sphere(v(x * R * 1.04, cy + 0.016 + y * R * 1.02, -0.006 + z * R * 1.03), r(0.026), { ...P, k: r(0.01) })
+        }
+        break
+      }
       case 'long':
         cap(0.01, 1.0)
         h.ell(v(0, cy - 0.06, -0.03), v(R * 1.08, R * 1.1, R * 0.95), { ...P, k: r(0.03) })

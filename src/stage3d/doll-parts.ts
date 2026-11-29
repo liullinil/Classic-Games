@@ -34,8 +34,9 @@ export interface FaceSpec {
 
 export interface HairSpec {
   color: string
-  /** crop — коротко остриженные с плоским верхом («каре»); thin — венчик вокруг лысины; bowl — «под горшок»; bun — пучок. */
-  style: 'crop' | 'thin' | 'bowl' | 'bun' | 'long'
+  /** crop — коротко остриженные с плоским верхом («каре»); thin — венчик вокруг лысины; bowl — «под горшок»; bun — пучок;
+   *  curls — кудри (у Остапа «иссиня-черные кудри»). */
+  style: 'crop' | 'thin' | 'bowl' | 'bun' | 'long' | 'curls'
 }
 
 export interface StacheSpec {
@@ -53,8 +54,9 @@ export interface BeardSpec {
 }
 
 export interface HatSpec {
-  /** wide — широкополая шляпа священника. */
-  type: 'felt' | 'cap' | 'bowler' | 'bonnet' | 'kerchief' | 'helmet' | 'skufia' | 'wide'
+  /** wide — широкополая шляпа священника; cap — картуз/фуражка; kepka — мягкая кепка; boater — канотье;
+   *  panama — панама; cloche — дамская шляпка-колокол; papakha — папаха. */
+  type: 'felt' | 'cap' | 'bowler' | 'bonnet' | 'kerchief' | 'helmet' | 'skufia' | 'wide' | 'kepka' | 'boater' | 'panama' | 'cloche' | 'papakha'
   color: string
   band?: string
   /** «Запятнанная» шляпа. */
@@ -62,8 +64,9 @@ export interface HatSpec {
 }
 
 export interface OutfitSpec {
-  /** jacket — пиджак; poddevka — долгополая поддёвка; tulup — тулуп; dress — платье. */
-  top: 'jacket' | 'poddevka' | 'tulup' | 'dress'
+  /** jacket — пиджак; coat — пальто (с len — долгое); shirt — рубаха навыпуск, толстовка, гимнастёрка;
+   *  poddevka — долгополая поддёвка; tulup — тулуп; dress — платье. */
+  top: 'jacket' | 'coat' | 'shirt' | 'poddevka' | 'tulup' | 'dress'
   coat: string
   /** Пола: 0 — по бёдра, 1 — до пят. */
   len?: number
@@ -94,6 +97,10 @@ export interface OutfitSpec {
   sash?: string
   /** Наперсный крест (цвет металла). */
   cross?: string
+  /** Шарф, несколько раз обёрнутый вокруг шеи (цвет). */
+  scarf?: string
+  /** Ремень или поясок по талии (цвет). */
+  belt?: string
 }
 
 export interface DollLook {
@@ -119,6 +126,8 @@ export interface DollLook {
   eyes?: { iris?: string; glow?: string }
   /** Цвет оправы пенсне. */
   pince?: string
+  /** Точёная куколка: насколько цвет кожи проступает на деревянной голове (0…1, обычно 0,2). */
+  pegTint?: number
   outfit: OutfitSpec
   hat?: HatSpec
 }
@@ -375,6 +384,7 @@ function hairClay(H: HairSpec, s: number): Clay {
   h.k = r(0.01)
   const P = { pat: PAT.hair }
   switch (H.style) {
+    case 'curls':
     case 'crop':
       // «коротко остриженные» — сверху густо и плоско («каре»), по бокам коротко
       h.ell(v(0, 0.083, -0.03), v(0.0785, 0.094, 0.1015), P)
@@ -485,7 +495,7 @@ export function torsoPart(L: DollLook, D: Dims): Part {
   // ворот сзади
   c.torus(v(0, 0.452, -0.022), r(0.058), r(0.017 * bulk), { rot: [-16, 0, 0], scale: [1.12, 1, 1], pat, k: r(0.012) })
 
-  if (O.top === 'jacket' || O.top === 'tulup') {
+  if (O.top === 'jacket' || O.top === 'coat' || O.top === 'tulup') {
     // вырез: жилет, рубаха, галстук
     const vTop = 0.445
     const vBot = O.top === 'tulup' ? 0.3 : 0.17
@@ -512,7 +522,7 @@ export function torsoPart(L: DollLook, D: Dims): Part {
       c.box(v(g * 0.083, 0.43, 0.082), v(0.032, 0.042, 0.017), r(0.006), { rot: [-20, g * 26, g * 24], pat, k: r(0.005) })
     })
     }
-    if (O.top === 'jacket') {
+    if (O.top === 'jacket' || O.top === 'coat') {
       // пуговицы, карманы, разрез пол
       const btn = O.buttons ?? shade(O.coat, 0.55)
       for (const y of [0.14, 0.055]) c.sphere([w * 0.012, r(y), r(zf + 0.004 - (0.14 - y) * 0.02 + 0.002)], r(0.0078), { col: btn, pat: PAT.leather, k: r(0.002) })
@@ -524,7 +534,7 @@ export function torsoPart(L: DollLook, D: Dims): Part {
       if (O.fur) c.torus(v(0, 0.425, 0.0), r(0.085), r(0.04), { rot: [-22, 0, 0], scale: [1.25, 1, 1.05], col: O.fur, pat: PAT.fur, k: r(0.015) })
       if (O.sash) c.cyl(v(0, -0.02, 0.0), w * 0.17 + r(b * 0.04), r(0.05), r(0.012), { col: O.sash, pat: PAT.cloth, scale: [1, 1, (zf / 0.17) * 1.04], k: r(0.008) })
     }
-  } else if (O.top === 'poddevka') {
+  } else if (O.top === 'poddevka' || O.top === 'shirt') {
     // поддёвка: глухая, со стойкой, застёжка набок, сборки на талии
     c.cyl(v(0, 0.462, -0.006), r(0.058), r(0.03), r(0.01), { pat, k: r(0.008) })
     const btn = O.buttons ?? shade(O.coat, 0.5)
@@ -834,6 +844,55 @@ export function hatPart(H: HatSpec, D: Dims): Part {
       lo = v(-0.12, -0.03, -0.13)
       hi = v(0.12, 0.11, 0.13)
       break
+    case 'kepka': {
+      // кепка: мягкая плоская тулья, напущенная вперёд на короткий козырёк, пуговка на макушке
+      c.cyl(v(0, 0.014, -0.006), r(0.09), r(0.028), r(0.006), { op: 'add', scale: [1, 1, 1.12], ...P })
+      c.ell(v(0, 0.045, 0.014), v(0.114, 0.03, 0.134), { k: r(0.014), ...P })
+      c.sphere(v(0, 0.073, 0.002), r(0.008), { ...P, k: r(0.003) })
+      {
+        const visor = new Clay(shade(H.color, 0.8))
+        visor.cyl(v(0, 0.012, 0.07), r(0.074), r(0.0075), r(0.003), { op: 'add', pat: PAT.cloth, rot: [18, 0, 0], scale: [1, 1, 0.8] })
+        visor.box(v(0, 0.0, 0.0), v(0.3, 0.1, 0.12), 0, { op: 'cut' })
+        c.group(visor, { op: 'smooth', k: r(0.004) })
+      }
+      lo = v(-0.14, -0.04, -0.15)
+      hi = v(0.14, 0.1, 0.19)
+      break
+    }
+    case 'boater':
+      // канотье: плоская соломенная тулья-цилиндр, ровные поля, тёмная лента
+      c.cyl(v(0, 0.042, -0.004), r(0.088), r(0.076), r(0.005), { op: 'add', scale: [1, 1, 1.08], ...P })
+      c.cyl(v(0, 0.004, -0.004), r(0.168), r(0.008), r(0.003), { scale: [1, 1, 1.08], ...P, k: r(0.006) })
+      c.cyl(v(0, 0.022, -0.004), r(0.0895), r(0.024), 0, { op: 'paint', col: band, pat: PAT.cloth, scale: [1, 1, 1.08] })
+      lo = v(-0.19, -0.04, -0.2)
+      hi = v(0.19, 0.11, 0.2)
+      break
+    case 'panama':
+      // панама: мягкая тулья с заломом, опущенные поля
+      c.frustum(v(0, 0.05, -0.004), r(0.086), r(0.07), r(0.096), r(0.022), { op: 'add', scale: [1, 1, 1.08], ...P })
+      c.ell(v(0, 0.112, 0.0), v(0.04, 0.02, 0.064), { op: 'scut', k: r(0.012) })
+      c.cyl(v(0, 0.004, -0.004), r(0.158), r(0.008), r(0.0035), { scale: [1, 1, 1.08], ...P, k: r(0.008) })
+      c.bump(v(0, 0.0, 0), r(0.17), (x, _y, z) => -Math.max(0, Math.hypot(x, z) - 0.1 * s) * 0.3)
+      c.cyl(v(0, 0.018, -0.004), r(0.088), r(0.02), 0, { op: 'paint', col: band, pat: PAT.cloth, scale: [1, 1, 1.08] })
+      lo = v(-0.18, -0.06, -0.19)
+      hi = v(0.18, 0.13, 0.19)
+      break
+    case 'cloche':
+      // дамская шляпка-колокол: глубокая, до бровей, узкие отвёрнутые поля, лента
+      c.ell(v(0, 0.0, -0.008), v(0.095, 0.1, 0.104), { op: 'add', ...P })
+      c.box(v(0, -0.09, 0), v(0.3, 0.12, 0.3), 0, { op: 'cut' })
+      c.torus(v(0, -0.028, -0.008), r(0.098), r(0.011), { scale: [1, 1, 1.06], ...P, k: r(0.01) })
+      c.cyl(v(0, 0.012, -0.008), r(0.097), r(0.018), 0, { op: 'paint', col: band, pat: PAT.cloth, scale: [1, 1, 1.07] })
+      lo = v(-0.13, -0.06, -0.14)
+      hi = v(0.13, 0.12, 0.14)
+      break
+    case 'papakha':
+      // папаха: высокая, из курчавого меха
+      c.cyl(v(0, 0.07, -0.004), r(0.094), r(0.14), r(0.022), { op: 'add', scale: [1, 1, 1.06], pat: PAT.fur })
+      c.bump(v(0, 0.07, 0), r(0.13), (x, y, z) => (Math.sin(x * 900) * Math.sin(y * 850) * Math.sin(z * 950) + 1) * 0.0018 * s)
+      lo = v(-0.13, -0.04, -0.13)
+      hi = v(0.13, 0.17, 0.13)
+      break
     case 'helmet':
       // пожарная каска: медь, гребень
       c.sphere(v(0, 0.03, -0.004), r(0.096), { op: 'add', scale: [1, 0.95, 1.1], pat: PAT.metal })
@@ -889,7 +948,7 @@ export function partSpecs(L: DollLook): PartSpec[] {
       { kind: 'fore', key: K('fore', body, O.coat, O.shiny, O.top, O.fur) },
       { kind: 'hand', g: 1, key: K('hand', L.h, L.skin) },
       { kind: 'hand', g: -1, key: K('hand', L.h, L.skin) },
-      { kind: 'head', key: K('head', L.h, L.skin, L.face?.cheeks, L.hair, L.beard) },
+      { kind: 'head', key: K('head', L.h, L.skin, L.face?.cheeks, L.hair, L.beard, L.pegTint) },
     ]
     if (L.stache) pegs.push({ kind: 'stache', key: K('stache', L.h, L.stache) })
     if (L.hat) pegs.push({ kind: 'hat', key: K('hat', L.h, L.hat) })

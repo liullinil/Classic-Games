@@ -600,7 +600,8 @@ export class Doll {
     if (look.pince) this.pinceNez(look.pince, man === 'peg' ? { x: 0.034, y: 0.042, z: 0.117 } : undefined)
     if (look.hat) {
       const soft = look.hat.type === 'bonnet' || look.hat.type === 'kerchief'
-      const pegY = soft ? -0.012 : look.hat.type === 'cap' ? 0.074 : 0.088
+      const ty = look.hat.type
+      const pegY = soft ? -0.012 : ty === 'cap' || ty === 'kepka' ? 0.074 : ty === 'cloche' ? 0.058 : 0.088
       const hg = grp(this.head, 0, (man === 'peg' ? pegY : soft ? 0 : look.hat.type === 'cap' ? 0.086 : look.hat.type === 'skufia' ? 0.095 : 0.098) * D.s, -0.004 * D.s)
       if (man === 'peg') hg.scale.setScalar(1.22)
       hg.rotation.x = soft ? 0 : -4 * D2R
