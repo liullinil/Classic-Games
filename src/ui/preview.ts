@@ -19,7 +19,7 @@ export async function preview(root: HTMLElement, book: BookDef, q: URLSearchPara
     if (!key) throw new Error('нет файла сцены ' + id)
     const mod = (await files3d[key]()) as Record<string, unknown>
     const def = Object.values(mod).find((v) => !!v && typeof v === 'object' && 'build' in (v as object) && 'views' in (v as object)) as Scene3D
-    book = { ...book, scenes3d: () => Promise.resolve({ [def.id]: def }) }
+    book = { ...book, scenes3d: { has: (x) => x === def.id, load: () => Promise.resolve(def) } }
     q.set('scene', def.id)
   }
   if (q.has('portraits')) {

@@ -1,15 +1,11 @@
-// Все сцены книги.
+// Все плоские сцены книги — по файлу на сцену в art/scenes/ (подхватываются сами).
+// Плоская сцена — запасной вариант для устройств без WebGL; она же держит договор со сценарием:
+// имена видов камеры и предметов для осмотра (их сверяет scripts/check-story.mjs).
 
 import type { SceneDef } from '../../../src/engine/types'
-import { bedroom } from './scenes/bedroom'
-import { deathbed } from './scenes/deathbed'
-import { garden } from './scenes/garden'
-import { hall } from './scenes/hall'
-import { memory } from './scenes/memory'
-import { square } from './scenes/square'
-import { street } from './scenes/street'
-import { vostrikov } from './scenes/vostrikov'
-import { yard } from './scenes/yard'
-import { zags } from './scenes/zags'
 
-export const scenes: Record<string, SceneDef> = { street, bedroom, zags, hall, deathbed, square, garden, memory, yard, vostrikov }
+const files = import.meta.glob<Record<string, unknown>>(['./scenes/*.ts', '!./scenes/_stub.ts'], { eager: true })
+const isScene = (v: unknown): v is SceneDef => !!v && typeof v === 'object' && 'svg' in v && 'views' in v
+
+export const scenes: Record<string, SceneDef> = {}
+for (const mod of Object.values(files)) for (const v of Object.values(mod)) if (isScene(v)) scenes[v.id] = v

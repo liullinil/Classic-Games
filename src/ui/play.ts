@@ -171,6 +171,7 @@ export class PlayScreen implements GameListener {
   // ───────────── GameListener ─────────────
 
   restore(view: ViewState, log: LogEntry[]): void {
+    if (this.game) this.stage.setChapter(this.game.chapterInfo())
     this.stage.apply(view, { instant: true, sceneChanged: true })
     this.stage.setHotspots([])
     this.linesEl.innerHTML = ''
@@ -296,6 +297,7 @@ export class PlayScreen implements GameListener {
 
   chapterStart(ch: ChapterDef): void {
     this.setHead(ch)
+    this.stage.setChapter(this.game.chapterInfo(ch))
     this.host.chapterCard(ch, () => this.game.begin())
   }
 

@@ -37,7 +37,5 @@ void fontsReady().then(() => {
     void import('./ui/preview').then((m) => m.preview(root, book, query))
   } else {
     void boot(root, book)
-    // куклы лепятся в фоне, пока на экране заставка
-    window.setTimeout(() => void import('./ui/stage').then((s) => s.warmup(book)), 400)
   }
 })

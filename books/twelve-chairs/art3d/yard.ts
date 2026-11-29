@@ -33,7 +33,7 @@ import { PAT } from '../../../src/stage3d/doll-parts'
 import { fence, roof, tree, wall, windowUnit, wire, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { Clay, polygonize, type P3 } from '../../../src/stage3d/sculpt'
 import { canvasTex, mud, planks, plaster, prng, roofTin, shade, signTex, softDisc, speckle, stains } from '../../../src/stage3d/textures'
-import { marbleTex, rod, taper } from './bedroom'
+import { marbleTex, rod, taper } from './parts/shapes'
 import { COOP_WORKERS, FYODOR, FYODOR_STREET, MATUSHKA } from './cast'
 
 type P2 = [number, number]

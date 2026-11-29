@@ -17,11 +17,17 @@ export function listBooks() {
   return readdirSync(BOOKS).filter((d) => existsSync(join(BOOKS, d, 'story', 'main.ink')))
 }
 
-/** Собирает из скомпилированного дерева ink все теги заметок по главам (узлам верхнего уровня). */
-function collectNotes(json) {
+/**
+ * Обходит скомпилированное дерево ink по главам (узлам верхнего уровня) и собирает:
+ * ключи заметок, сцены в порядке появления, говорящих и отпечаток содержимого каждой главы.
+ */
+function collectByKnot(json) {
   const root = json.root
   const named = root[root.length - 1] ?? {}
-  const byKnot = {}
+  const notes = {}
+  const scenes = {}
+  const speakers = {}
+  const hashes = {}
   const walk = (node, acc) => {
     if (Array.isArray(node)) {
       for (const n of node) walk(n, acc)
@@ -29,16 +35,23 @@ function collectNotes(json) {
       for (const v of Object.values(node)) walk(v, acc)
     } else if (typeof node === 'string') {
       const m = /^\^\s*(note|quote):\s*(.+?)\s*$/.exec(node)
-      if (m) acc.add(m[1] === 'quote' ? `фразы/${m[2]}` : m[2])
+      if (m) acc.notes.add(m[1] === 'quote' ? `фразы/${m[2]}` : m[2])
+      const sc = /^\^\s*scene:\s*([\w-]+)/.exec(node)
+      if (sc) acc.scenes.add(sc[1])
+      const sp = /^\^@([\w-]+):/.exec(node)
+      if (sp) acc.speakers.add(sp[1])
     }
   }
   for (const [knot, content] of Object.entries(named)) {
     if (knot === 'global decl') continue
-    const acc = new Set()
+    const acc = { notes: new Set(), scenes: new Set(), speakers: new Set() }
     walk(content, acc)
-    if (acc.size) byKnot[knot] = [...acc]
+    if (acc.notes.size) notes[knot] = [...acc.notes]
+    if (acc.scenes.size) scenes[knot] = [...acc.scenes]
+    if (acc.speakers.size) speakers[knot] = [...acc.speakers]
+    hashes[knot] = createHash('sha1').update(JSON.stringify(content)).digest('hex').slice(0, 12)
   }
-  return byKnot
+  return { notes, scenes, speakers, hashes }
 }
 
 export function compileBook(bookId) {
@@ -64,7 +77,7 @@ export function compileBook(bookId) {
     const inkJson = story.ToJson()
     const ink = JSON.parse(inkJson)
     const hash = createHash('sha1').update(inkJson).digest('hex').slice(0, 12)
-    writeFileSync(outFile, JSON.stringify({ ink, notes: collectNotes(ink), hash }), 'utf8')
+    writeFileSync(outFile, JSON.stringify({ ink, ...collectByKnot(ink), hash }), 'utf8')
   }
   return { bookId, ok: errors.length === 0, errors, warnings, outFile }
 }

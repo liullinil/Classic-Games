@@ -35,7 +35,7 @@ import type { Scene3D, TimePreset } from '../../../src/stage3d/diorama'
 import { ARMS, doll, dollMaterial, type Arm, type Doll, type DollLook, type Pose } from '../../../src/stage3d/doll'
 import { wall, type Flags, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { canvasTex, cloth, mud, planks, plaster, prng, softDisc, speckle, stains, wallpaper } from '../../../src/stage3d/textures'
-import { drape, oval, rect, soft, taper } from './bedroom'
+import { drape, oval, rect, soft, taper } from './parts/shapes'
 import { BENDIN, DINERS, FYODOR_HOME, FYODOR_SKEW, FYODOR_STREET, FYODOR_TRIM, FYODOR_WILD, KOZLOV, MATUSHKA, MATUSHKA_OUT, TOWNSWOMAN } from './cast'
 
 const D2R = Math.PI / 180

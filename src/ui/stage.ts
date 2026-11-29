@@ -25,14 +25,60 @@ function webgl2(): boolean {
   return hasWebgl2
 }
 
-/** Заранее подгрузить объёмный движок и вылепить всех кукол книги — пока игрок читает заставку. */
-export function warmup(book: BookDef): void {
+// ───────────── объёмные сцены: подгрузка по одной ─────────────
+
+/** Загруженные объёмные сцены (общие для всех экранов). */
+const loaded3d = new Map<string, Scene3D>()
+const loading3d = new Map<string, Promise<Scene3D | null>>()
+/** Сцены, которые не загрузились: они остаются плоскими. */
+const failed3d = new Set<string>()
+
+/** Подгрузить объёмную сцену; если не вышло — null (сцена покажется плоской). */
+function fetch3d(book: BookDef, id: string): Promise<Scene3D | null> {
+  const got = loaded3d.get(id)
+  if (got) return Promise.resolve(got)
+  let p = loading3d.get(id)
+  if (!p) {
+    p = book
+      .scenes3d!.load(id)
+      .then((def) => {
+        loaded3d.set(id, def)
+        return def
+      })
+      .catch((e) => {
+        console.warn('[3d] сцена не загрузилась', id, e)
+        failed3d.add(id)
+        return null
+      })
+    loading3d.set(id, p)
+  }
+  return p
+}
+
+let prefetchRun = 0
+/**
+ * Заранее, по одной, подгрузить декорации и вылепить кукол сцен — пока игрок читает.
+ * Новый вызов отменяет недоделанный прежний (глава сменилась).
+ */
+async function prefetch3d(book: BookDef, ids: string[]): Promise<void> {
+  if (!book.scenes3d || !webgl2() || !ids.length) return
+  const run = ++prefetchRun
+  const dl = await import('../stage3d/doll')
+  for (const id of ids) {
+    if (run !== prefetchRun) return
+    if (!book.scenes3d.has(id) || failed3d.has(id)) continue
+    const def = await fetch3d(book, id)
+    if (!def || run !== prefetchRun) continue
+    const cast = def.cast ?? []
+    const beasts = def.beasts ?? []
+    if (cast.length + beasts.length && !dl.looksReady(cast, beasts)) await dl.prepareLooks(cast, { beasts })
+  }
+}
+
+/** Заранее подгрузить объёмный движок и первые сцены главы — пока на экране заставка. */
+export function warmup(book: BookDef, ids: string[]): void {
   if (!book.scenes3d || !webgl2()) return
-  void Promise.all([import('../stage3d/doll'), book.scenes3d()]).then(([dl, scenes]) => {
-    const looks = Object.values(scenes).flatMap((sc) => sc.cast ?? [])
-    const beasts = Object.values(scenes).flatMap((sc) => sc.beasts ?? [])
-    return dl.prepareLooks(looks, { beasts })
-  })
+  void Promise.all([import('../stage3d/diorama'), import('../stage3d/doll')]).then(() => prefetch3d(book, ids))
 }
 
 const frames = (n = 1) =>
@@ -68,7 +114,6 @@ export class Stage {
   /** Объёмный движок и сцены подгружаются только когда понадобятся. */
   private three: {
     Diorama: typeof Diorama
-    scenes: Record<string, Scene3D>
     prepare: (looks: NonNullable<Scene3D['cast']>, o?: { urgent?: boolean; onProgress?: (done: number, total: number) => void; beasts?: Scene3D['beasts'] }) => Promise<void>
     ready: (looks: NonNullable<Scene3D['cast']>, beasts?: Scene3D['beasts']) => boolean
   } | null = null
@@ -131,8 +176,11 @@ export class Stage {
   /** Привести сцену в соответствие с состоянием движка. */
   apply(view: ViewState, opts: { instant?: boolean; sceneChanged?: boolean } = {}): void {
     this.lastView = view
-    if (this.webgl && !this.three) this.load3d()
-    const def3 = this.three && view.scene ? (this.three.scenes[view.scene] ?? null) : null
+    const id = view.scene
+    const want3d = this.webgl && !!id && !!this.book.scenes3d?.has(id) && !failed3d.has(id)
+    if (want3d && !this.three) this.load3d()
+    const def3 = want3d && this.three ? (loaded3d.get(id!) ?? null) : null
+    if (want3d && !loaded3d.has(id!)) this.fetchScene(id!, !!opts.instant)
     this.camName = view.cam || 'wide'
     this.tempName = null
     this.clockEl.hidden = !view.clock
@@ -153,13 +201,17 @@ export class Stage {
       return
     }
 
-    // плоская иллюстрация
-    if (this.preparing) this.cancelPrepare()
-    // объёмный движок ещё грузится — пока видна плоская картинка, но играть дальше рано
-    if (this.webgl && !this.three && view.scene) {
+    if (want3d) {
+      // объёмная сцена ещё грузится по сети: играть дальше рано — поверх кадра полоса
+      if (this.preparing) this.cancelPrepare()
       this.setBusy(true)
       this.showLoad('Загружаем декорации', null)
+      // прежняя объёмная сцена остаётся на экране; если её нет — пока видна плоская картинка
+      if (this.def3) return
+    } else if (this.preparing) {
+      this.cancelPrepare()
     }
+    // плоская иллюстрация
     this.def3 = null
     if (this.dio) this.dio.canvas.hidden = true
     const def = view.scene ? (this.book.scenes[view.scene] ?? null) : null
@@ -291,17 +343,37 @@ export class Stage {
   private load3d(): void {
     if (this.loading3d || !this.book.scenes3d) return
     this.loading3d = true
-    Promise.all([import('../stage3d/diorama'), import('../stage3d/doll'), this.book.scenes3d()])
-      .then(([m, dl, scenes]) => {
-        this.three = { Diorama: m.Diorama, scenes, prepare: dl.prepareLooks, ready: dl.looksReady }
+    Promise.all([import('../stage3d/diorama'), import('../stage3d/doll')])
+      .then(([m, dl]) => {
+        this.three = { Diorama: m.Diorama, prepare: dl.prepareLooks, ready: dl.looksReady }
         if (this.lastView) this.apply(this.lastView, { instant: true, sceneChanged: true })
       })
       .catch((e) => {
-        console.warn('[3d] объёмные сцены не загрузились', e)
+        console.warn('[3d] объёмный движок не загрузился', e)
         this.webgl = false
         this.hideLoad()
         this.setBusy(false)
+        if (this.lastView) this.apply(this.lastView, { instant: true, sceneChanged: true })
       })
+  }
+
+  /** Подгрузить декорацию сцены; когда придёт — показать, если игрок всё ещё в ней. */
+  private fetching = new Set<string>()
+
+  private fetchScene(id: string, instant: boolean): void {
+    if (this.fetching.has(id)) return
+    this.fetching.add(id)
+    void fetch3d(this.book, id).then(() => {
+      this.fetching.delete(id)
+      const v = this.lastView
+      if (v && v.scene === id) this.apply(v, { instant, sceneChanged: true })
+    })
+  }
+
+  /** Глава началась (или поднята из сохранения): заранее готовим её сцены и портреты говорящих. */
+  setChapter(info: { scenes: string[]; speakers: string[] }): void {
+    void prefetch3d(this.book, info.scenes)
+    this.wantFaces(info.speakers)
   }
 
   private makeDiorama(): Diorama {
@@ -312,22 +384,36 @@ export class Stage {
     return dio
   }
 
-  /** Снять портреты-фотокарточки с лиц кукол — один раз за сеанс. */
-  private facesStarted = false
+  /** Портреты-фотокарточки с лиц кукол: снимаются по требованию — для говорящих текущей главы. */
+  private faceQueue = new Set<string>()
+  private facesBusy = false
+
+  private wantFaces(ids: string[]): void {
+    if (!this.book.faces3d || !this.webgl) return
+    for (const id of ids) if (!faces[id]) this.faceQueue.add(id)
+    if (!this.preparing) window.setTimeout(() => void this.shootFaces(), 600)
+  }
 
   private async shootFaces(): Promise<void> {
-    if (!this.book.faces3d || Object.keys(faces).length || this.facesStarted) return
-    this.facesStarted = true
+    if (this.facesBusy || !this.book.faces3d || !this.faceQueue.size || this.preparing) return
+    this.facesBusy = true
     try {
       const [{ renderFaces }, looks] = await Promise.all([import('../stage3d/portrait'), this.book.faces3d()])
-      Object.assign(faces, await renderFaces(looks))
-      if (this.speaker) {
-        const id = this.speaker
-        this.speaker = null
-        this.setSpeaker(id)
+      const ids = [...this.faceQueue].filter((id) => looks[id] && !faces[id])
+      this.faceQueue.clear()
+      if (ids.length) {
+        Object.assign(faces, await renderFaces(Object.fromEntries(ids.map((id) => [id, looks[id]]))))
+        if (this.speaker && ids.includes(this.speaker)) {
+          const id = this.speaker
+          this.speaker = null
+          this.setSpeaker(id)
+        }
       }
     } catch (e) {
       console.warn('[3d] портреты не сняты', e)
+    } finally {
+      this.facesBusy = false
+      if (this.faceQueue.size) window.setTimeout(() => void this.shootFaces(), 300)
     }
   }
 
@@ -525,6 +611,7 @@ export class Stage {
     }
     this.speakerEl.hidden = false
     this.speakerEl.innerHTML = ''
+    if (!faces[id!]) this.wantFaces([id!])
     if (sp.portrait || faces[id!]) this.speakerEl.append(h('div', { class: 'pic', html: portraitHtml(id!, sp.portrait) }))
     this.speakerEl.append(h('div', { class: 'name' }, sp.name))
     this.speakerEl.classList.remove('pop')

@@ -33,6 +33,14 @@ export interface ChapterDef {
   desc?: string
 }
 
+/** Объёмные сцены: каждая — отдельный кусок сборки и подгружается, только когда понадобится. */
+export interface Scenes3DSource {
+  /** Есть ли у сцены объёмная версия. */
+  has(id: string): boolean
+  /** Подгрузить объёмную сцену (повторный вызов отдаёт уже загруженную). */
+  load(id: string): Promise<import('../stage3d/diorama').Scene3D>
+}
+
 export interface MeterDef {
   id: string
   name: string
@@ -57,11 +65,13 @@ export interface BookDef {
   cover: string
   storyUrl: string
   chapters: ChapterDef[]
+  /** Главы в работе: при разработке открываются по ?chapter=, проверяются по CHAPTERS=ch4,ch5. */
+  drafts?: ChapterDef[]
   /** Главы, которые ещё не вышли (для оглавления). */
   upcoming: { num: string; title: string; desc?: string }[]
   scenes: Record<string, SceneDef>
   /** Объёмные версии сцен (если устройство умеет WebGL); иначе берётся плоская из scenes. */
-  scenes3d?: () => Promise<Record<string, import('../stage3d/diorama').Scene3D>>
+  scenes3d?: Scenes3DSource
   /** Внешность говорящих — для портретов-фотокарточек с лиц кукол. */
   faces3d?: () => Promise<Record<string, import('../stage3d/doll-parts').DollLook>>
   speakers: Record<string, SpeakerDef>
@@ -74,6 +84,12 @@ export interface StoryData {
   ink: Record<string, unknown>
   /** Узел главы → ключи заметок, которые в ней можно собрать. */
   notes: Record<string, string[]>
+  /** Узел главы → сцены в порядке появления (по ним заранее лепятся куклы и грузятся декорации). */
+  scenes?: Record<string, string[]>
+  /** Узел главы → говорящие (для портретов-фотокарточек). */
+  speakers?: Record<string, string[]>
+  /** Узел главы → отпечаток его содержимого: сохранение внутри главы переживает выход новых глав. */
+  hashes?: Record<string, string>
   hash: string
 }
 

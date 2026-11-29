@@ -98,6 +98,19 @@ export class Game {
     return chapter ? { chapter, phase: d.phase, at: d.at, done: d.done ?? [] } : null
   }
 
+  /** Отпечаток главы: пока её сценарий не менялся, сохранение внутри неё поднимается как есть
+   *  (выход новых глав его не сбивает). */
+  private chapterHash(ch: ChapterDef): string {
+    const h = this.data.hashes?.[ch.knot]
+    return h ? `k:${h}` : this.data.hash
+  }
+
+  /** Сцены (в порядке появления) и говорящие главы — по скомпилированному сценарию. */
+  chapterInfo(ch: ChapterDef | null = this.chapter): { scenes: string[]; speakers: string[] } {
+    if (!ch) return { scenes: [], speakers: [] }
+    return { scenes: this.data.scenes?.[ch.knot] ?? [], speakers: this.data.speakers?.[ch.knot] ?? [] }
+  }
+
   meterValue(id: string): number {
     return this.meterCache[id] ?? 0
   }
@@ -112,7 +125,7 @@ export class Game {
     const data: SaveData = {
       v: 1,
       book: this.book.id,
-      hash: this.data.hash,
+      hash: this.chapterHash(this.chapter),
       chapter: this.chapter.id,
       phase: this.phase,
       ink: this.story.state.toJson(),
@@ -156,7 +169,7 @@ export class Game {
     this.chapter = ch
 
     let loaded = false
-    if (d.hash === this.data.hash) {
+    if (d.hash === this.chapterHash(ch)) {
       try {
         this.story.state.LoadJson(d.ink)
         loaded = true

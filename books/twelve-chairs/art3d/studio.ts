@@ -3,7 +3,8 @@
 import type { Scene3D, View3D } from '../../../src/stage3d/diorama'
 import { ARMS } from '../../../src/stage3d/doll'
 import { AGRONOM, BARBER, BENDIN, BEZENCHUK, BRIDE, COOP_WORKERS, DINERS, FYODOR, FYODOR_HOME, FYODOR_SKEW, FYODOR_STREET, FYODOR_TRIM, FYODOR_WILD, GROOM, IPPOLIT, KLAVDIA, KOZLOV, KUZNETSOVA, MATUSHKA, MATUSHKA_OUT, NYMPHS, PRUSIS, TOWNSWOMAN } from './cast'
-import { doll } from '../../../src/stage3d/doll'
+import { doll, type DollLook } from '../../../src/stage3d/doll'
+import * as CAST from './cast'
 import { planks } from '../../../src/stage3d/textures'
 
 const ALL = [
@@ -39,13 +40,33 @@ const ALL = [
   { id: 'coop2', look: COOP_WORKERS[1], x: 27.5 },
 ]
 
+// ?dolls&src=main — все внешности из cast.ts; ?dolls&src=ch05 — из cast/ch05.ts (герои главы), в ряд.
+// Виды: all (весь ряд), <id внешности>, <id>-face, <id>-half.
+const castFiles = import.meta.glob<Record<string, unknown>>('./cast/*.ts', { eager: true })
+const isLook = (v: unknown): v is DollLook => !!v && typeof v === 'object' && 'outfit' in v && 'h' in v && 'id' in v
+function looksOf(mod: Record<string, unknown>): DollLook[] {
+  const out: DollLook[] = []
+  for (const v of Object.values(mod)) {
+    if (isLook(v)) out.push(v)
+    else if (Array.isArray(v)) for (const x of v) if (isLook(x)) out.push(x)
+  }
+  return out.filter((l, i) => out.findIndex((o) => o.id === l.id) === i)
+}
+const src = new URLSearchParams(location.search).get('src')
+const srcLooks = src ? looksOf(src === 'main' ? (CAST as Record<string, unknown>) : (castFiles[`./cast/${src}.ts`] ?? {})) : null
+
 // ?dolls&cast=ipp,bez,klav,nym1 — только эти герои, плотной группой (для сравнения манер)
 const pick = new URLSearchParams(location.search).get('cast')?.split(',') ?? null
-const ROW = pick ? pick.map((id, i) => ({ ...ALL.find((r) => r.id === id)!, x: (i - (pick.length - 1) / 2) * 0.72 })) : ALL
+const ROW = srcLooks
+  ? srcLooks.map((look, i) => ({ id: look.id, look, x: i * 1.1 }))
+  : pick
+    ? pick.map((id, i) => ({ ...ALL.find((r) => r.id === id)!, x: (i - (pick.length - 1) / 2) * 0.72 }))
+    : ALL
 
 const views: Record<string, View3D> = {
   group: { at: [0, 0.92, 0], w: 3.1, h: 2.05, pitch: 3 },
   faces: { at: [0, 1.53, 0.05], w: 3.0, h: 0.8, pitch: 2 }, all: { at: [0.55, 0.95, 0], w: 9.6, h: 2.4, pitch: 3 }, all2: { at: [8.8, 0.95, 0], w: 8.6, h: 2.4, pitch: 3 }, all3: { at: [20.35, 0.95, 0], w: 15.8, h: 2.6, pitch: 3 } }
+if (srcLooks) views.all = { at: [((ROW.length - 1) * 1.1) / 2, 0.95, 0], w: Math.max(3, ROW.length * 1.1 + 0.6), h: 2.4, pitch: 3 }
 for (const r of ROW) {
   const top = r.look.h
   views[r.id] = { at: [r.x, top * 0.52, 0], w: 1.0, h: top * 1.12, pitch: 3 }

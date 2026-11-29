@@ -3,6 +3,7 @@
 //   node scripts/check-story.mjs            — обычная проверка (входит в сборку)
 //   RUNS=1000 node scripts/check-story.mjs  — больше случайных прохождений
 //   node scripts/check-story.mjs --missing  — показать, какие места главы не вошли в игру
+//   CHAPTERS=ch5,ch6 node scripts/check-story.mjs — проверить только эти главы (в том числе ещё не вышедшие)
 //
 // Что проверяется:
 //   1. Ни одно прохождение не зависает, не обрывается и не даёт ошибок ink.
@@ -65,8 +66,16 @@ async function checkBook(vite, bookId) {
   }
   const all = wholeBook.join(' ')
 
+  const only = process.env.CHAPTERS ? process.env.CHAPTERS.split(',').map((x) => x.trim()).filter(Boolean) : null
+  if (only) {
+    // главы в работе проверяются наравне с вышедшими
+    for (const d of book.drafts ?? []) if (only.includes(d.id) && !book.chapters.includes(d)) book.chapters.push(d)
+    const unknown = only.filter((id) => !book.chapters.some((c) => c.id === id))
+    if (unknown.length) fail(`нет таких глав: ${unknown.join(', ')}`)
+  }
   for (const ch of book.chapters) {
-    const chNum = book.chapters.indexOf(ch) + 1
+    if (only && !only.includes(ch.id)) continue
+    const chNum = Number(ch.id.replace(/\D/g, '')) || book.chapters.indexOf(ch) + 1
     const source = wholeBook[chNum - 1] ?? ''
     /** текст → { g, k } по всем прохождениям */
     const seen = new Map()

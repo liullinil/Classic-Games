@@ -15,7 +15,8 @@ import * as THREE from 'three'
 import type { Scene3D, TimePreset } from '../../../src/stage3d/diorama'
 import { type Flags, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { canvasTex, chintz, plaster, signTex, softDisc, speckle, stains } from '../../../src/stage3d/textures'
-import { drape, glintSprite, marbleTex, oval, rect, rod, soft, taper, type P2 } from './bedroom'
+import { drape, glintSprite, marbleTex, oval, rect, rod, soft, taper, type P2 } from './parts/shapes'
+import { gambs, type ChairMats } from './parts/gambs'
 
 const D2R = Math.PI / 180
 
@@ -362,113 +363,7 @@ function fringeTex(): THREE.CanvasTexture {
   })
 }
 
-// ───────────── гамбсовский стул ─────────────
-
-interface ChairMats {
-  wood: THREE.Material
-  dark: THREE.Material
-  cloth: THREE.Material
-  brass: THREE.Material
-}
-
-/**
- * Гамбсовский стул эпохи Александра Второго: «ореховый стул с гнутыми ножками, обитый светлым английским
- * ситцем в цветочках». Передние ножки-кабриоли с коленом и копытцем, задние — саблей, спинка-медальон
- * с резным навершием, сиденье с выпуклым передом, обивка на медных гвоздиках. Лицом к +Z.
- * Возвращает подушку сиденья (у того самого стула она станет прозрачной).
- */
-function gambs(k: Kit, g: THREE.Object3D, M: ChairMats): THREE.Mesh {
-  // кабриоли: колено вперёд и наружу, тонкая щиколотка, копытце
-  for (const s of [-1, 1]) {
-    taper(
-      k,
-      [
-        [s * 0.215, 0.43, 0.205],
-        [s * 0.236, 0.37, 0.238],
-        [s * 0.232, 0.28, 0.236],
-        [s * 0.205, 0.16, 0.214],
-        [s * 0.198, 0.06, 0.22],
-        [s * 0.21, 0.012, 0.25],
-      ],
-      (t) => (t < 0.18 ? 0.024 + t * 0.04 : t < 0.8 ? 0.031 - (t - 0.18) * 0.03 : 0.0124 + (t - 0.8) * 0.03),
-      M.wood,
-      { parent: g, seg: 30, sides: 8 },
-    )
-    k.ball(0.022, M.wood, s * 0.21, 0.016, 0.255, { parent: g, scale: [1, 0.6, 1.25], seg: 10 })
-    // задние ножки — саблей назад
-    taper(
-      k,
-      [
-        [s * 0.19, 0.43, -0.175],
-        [s * 0.197, 0.26, -0.205],
-        [s * 0.205, 0.0, -0.27],
-      ],
-      (t) => 0.02 - t * 0.006,
-      M.dark,
-      { parent: g, seg: 14, sides: 7 },
-    )
-  }
-  // царга: выпуклый перед, скошенные бока
-  const seat: P2[] = []
-  for (let i = 0; i <= 12; i++) {
-    const t = i / 12
-    const x = -0.235 + t * 0.47
-    seat.push([x, -0.235 - 0.02 * Math.sin(Math.PI * t)])
-  }
-  seat.push([0.205, 0.19], [-0.205, 0.19])
-  k.extrude(seat, 0.075, M.wood, 0, 0.43, 0, { parent: g, rx: -90 })
-  // резная накладка-картуш посреди передней царги
-  k.ball(0.022, M.dark, 0, 0.395, 0.256, { parent: g, scale: [1.5, 0.75, 0.35], seg: 10 })
-  // мягкое сиденье, обитое ситцем
-  const cushion = soft(k, 0.46, 0.07, 0.43, 0.03, M.cloth, 0, 0.428, 0.01, g)
-  // медные гвоздики по краю обивки
-  for (let i = 0; i <= 14; i++) {
-    const t = i / 14
-    const x = -0.225 + t * 0.45
-    k.ball(0.0055, M.brass, x, 0.432, 0.248 + 0.02 * Math.sin(Math.PI * t), { parent: g, seg: 5 })
-  }
-  for (const s of [-1, 1])
-    for (let i = 1; i < 8; i++) {
-      const t = i / 8
-      k.ball(0.0055, M.brass, s * (0.232 - t * 0.026), 0.432, 0.23 - t * 0.41, { parent: g, seg: 5 })
-    }
-  // спинка-медальон: рама и обитая ситцем подушка, чуть откинута назад
-  const back = k.group(0, 0.47, -0.19, { parent: g, rx: -8 })
-  const frame: V3[] = [
-    [-0.185, 0.02, 0],
-    [-0.208, 0.14, 0],
-    [-0.214, 0.3, 0],
-    [-0.19, 0.42, 0],
-    [-0.11, 0.49, 0],
-    [0, 0.512, 0],
-    [0.11, 0.49, 0],
-    [0.19, 0.42, 0],
-    [0.214, 0.3, 0],
-    [0.208, 0.14, 0],
-    [0.185, 0.02, 0],
-  ]
-  taper(k, frame, 0.017, M.wood, { parent: back, seg: 80, sides: 8 })
-  rod(k, [-0.19, 0.02, 0], [0.19, 0.02, 0], 0.016, M.wood, back, 8)
-  const pad: P2[] = []
-  for (let i = 0; i <= 20; i++) {
-    const a = Math.PI * (i / 20)
-    pad.push([-Math.cos(a) * 0.168, 0.3 + Math.sin(a) * 0.17])
-  }
-  pad.push([0.17, 0.05], [-0.17, 0.05])
-  k.extrude(pad, 0.016, M.cloth, 0, 0, 0.012, { parent: back, bevel: 0.012 })
-  k.extrude(pad, 0.01, M.dark, 0, 0, -0.012, { parent: back })
-  // резное навершие: раковина-рокайль с завитками
-  k.ball(0.034, M.wood, 0, 0.53, 0.004, { parent: back, scale: [1.5, 0.9, 0.55], seg: 12 })
-  k.ball(0.016, M.dark, 0, 0.565, 0.006, { parent: back, scale: [1.2, 1, 0.6], seg: 8 })
-  for (const s of [-1, 1]) {
-    const curl = new THREE.Mesh(new THREE.TorusGeometry(0.016, 0.006, 6, 12, Math.PI * 1.5), M.wood)
-    curl.position.set(s * 0.064, 0.51, 0.004)
-    curl.rotation.z = s > 0 ? 0 : Math.PI
-    curl.castShadow = true
-    back.add(curl)
-  }
-  return cushion
-}
+// гамбсовский стул — parts/gambs.ts
 
 // ───────────── зал ─────────────
 
@@ -1231,7 +1126,7 @@ function heroChair(k: Kit): Hero {
     brass: k.mat('#c9a24a', { rough: 0.301, metal: 0.85 }),
   }
   const group = k.group(HERO.x, 0, HERO.z, { ry: HERO.turn })
-  const cushion = gambs(k, group, M)
+  const { cushion } = gambs(k, group, M)
   cushion.removeFromParent()
   k.bake(group)
   cushion.material = cloth

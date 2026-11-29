@@ -6,6 +6,7 @@ import type { BookDef, ChapterDef, StoryData } from '../engine/types'
 import { h } from './dom'
 import * as ovl from './overlays'
 import { PlayScreen, type PlayHost } from './play'
+import { warmup } from './stage'
 import { TitleScreen } from './title'
 
 export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
@@ -50,6 +51,8 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
   const play = new PlayScreen(book, host)
   const game = new Game(book, data, browserStore, play)
   play.bind(game)
+  // (разработка) для проверочных сценариев scripts/qa: __game.canonIndex(), __game.chapter…
+  if (import.meta.env.DEV) (window as unknown as { __game: Game }).__game = game
 
   /** Убедиться, что прогресс поднят из хранилища. */
   const ensureLoaded = (): boolean => game.phase !== 'idle' || game.resume()
@@ -150,8 +153,17 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
   root.append(title.el, play.el, ov.el)
   show('title')
 
-  // (разработка) ?chapter=ch3 — сразу открыть главу, не проходя предыдущие
+  // (разработка) ?chapter=ch5 — открыть и главу в работе
   const devChapter = import.meta.env.DEV ? new URLSearchParams(location.search).get('chapter') : null
+  const draft = devChapter ? book.drafts?.find((c) => c.id === devChapter) : null
+  if (draft && !book.chapters.includes(draft)) book.chapters.push(draft)
+
+  // декорации и куклы первых сцен готовятся в фоне, пока на экране заставка
+  const first = devChapter ?? game.saveInfo()?.chapter.knot ?? book.chapters[0]?.knot
+  const firstScenes = (first && data.scenes?.[first]) || []
+  window.setTimeout(() => warmup(book, firstScenes.slice(0, 2)), 400)
+
+  // (разработка) ?chapter=ch3 — сразу открыть главу, не проходя предыдущие
   if (devChapter && book.chapters.some((c) => c.id === devChapter)) {
     show('play')
     game.startChapter(devChapter, true)

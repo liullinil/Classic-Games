@@ -311,6 +311,9 @@ const mat = [
   pen.blob(100, 126, 6, 3, { fill: '#a8493a', j: 0.4 }),
 ].join('')
 
+/** Говорящие следующих глав — по файлу на главу в art/speakers/ (подхватываются сами). */
+const more = import.meta.glob<{ speakers?: Record<string, SpeakerDef> }>('./speakers/*.ts', { eager: true })
+
 export const speakers: Record<string, SpeakerDef> = {
   ipp: { name: 'Ипполит Матвеевич', portrait: ipp },
   kl: { name: 'Клавдия Ивановна', portrait: kl },
@@ -325,3 +328,5 @@ export const speakers: Record<string, SpeakerDef> = {
   fyodor: { name: 'Отец Федор', portrait: fyodor },
   mat: { name: 'Матушка', portrait: mat },
 }
+
+for (const mod of Object.values(more)) Object.assign(speakers, mod.speakers ?? {})
