@@ -119,8 +119,12 @@ function wheelSide(k: Kit, M: TramMats, parent: THREE.Object3D, x: number, z: nu
   flange.rotation.x = Math.PI / 2
   flange.position.z = z > 0 ? -0.05 : 0.05
   w.add(flange)
-  // спицы-рёбра, чтобы было видно, что колесо крутится
-  for (let i = 0; i < 3; i++) k.box(0.05, TRAM.wheelR * 1.7, 0.012, M.cream, 0, 0, z > 0 ? 0.05 : -0.05, { parent: w, rz: i * 60, cast: false })
+  // спицы-рёбра, чтобы было видно, что колесо крутится: три поперечника через ось, внутри обода
+  const rib = TRAM.wheelR * 1.7
+  for (let i = 0; i < 3; i++) {
+    const r = k.group(0, 0, z > 0 ? 0.05 : -0.05, { parent: w, rz: i * 60 })
+    k.box(0.05, rib, 0.012, M.cream, 0, -rib / 2, 0, { parent: r, cast: false })
+  }
   return w
 }
 

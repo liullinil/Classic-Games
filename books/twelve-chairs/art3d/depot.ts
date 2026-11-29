@@ -1367,10 +1367,16 @@ function people(k: Kit, W: World): void {
   let filmSt = ''
   const filmCue = new Cue()
   // «форд» встаёт у ворот кабиной к x ≈ −9,6, z ≈ 10,9: группа выходит на ближнюю к зрителю сторону
+  // Реплика режиссёра наезжает на его вид, поэтому, пока он командует съёмкой, его вид — то, что
+  // снимает Коля: «Вертящееся колесо! Крупно!», идущая Люда, строитель на фоне трамвая, «рамка».
   const DIR: Record<string, View3D> = {
     out: { at: [-9.3, 1.15, 12.4], w: 3.4, h: 2.2, pitch: 4 },
     rush: { at: [-7.0, 1.2, 8.4], w: 6.4, h: 3.4, pitch: 4 },
     lights: { at: [-5.8, 1.3, 7.2], w: 3.6, h: 2.2, pitch: 4 },
+    wheel: { at: [-0.85, 0.3, 4.6], w: 1.5, h: 1.0, yaw: -90, pitch: 4 },
+    walk: { at: [-4.6, 1.1, 5.4], w: 5.2, h: 2.7, pitch: 4 },
+    shoot: { at: [-2.6, 1.25, 6.0], w: 3.0, h: 2.0, pitch: 3 },
+    frame: { at: [-2.5, 1.3, 5.9], w: 3.0, h: 2.0, pitch: 3 },
     '': { at: [-5.6, 1.3, 7.0], w: 3.0, h: 2.0, pitch: 4 },
   }
   const KOL: Record<string, View3D> = {
@@ -1992,7 +1998,7 @@ const def: Scene3D = {
       for (const p of Object.values(def.hotspots)) k.ball(0.06, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
   },
   views: {
-    wide: { at: [0, 4.2, 5], w: 46, h: 17, pitch: 6 },
+    wide: { at: [-1, 2.0, 8], w: 30, h: 12, pitch: 12 },
     // 1920 и годы запустения
     pits: { at: [-1.5, -0.4, -7.5], w: 17, h: 8, pitch: 22 },
     field: { at: [-2, 1.2, -4], w: 30, h: 12, pitch: 14 },
@@ -2022,7 +2028,7 @@ const def: Scene3D = {
     drum: { at: [-2.5, 0.4, 3.6], w: 1.8, h: 1.2, pitch: 30 },
     cars: { at: [0, 2.3, -4], w: 13, h: 5.2, pitch: 6 },
     korr: { at: [-4.2, 1.35, -12.6], w: 4, h: 2.4, yaw: 90, pitch: 12 },
-    crowd: { at: [1, 1.0, 13.6], w: 12, h: 4.4, yaw: 180, pitch: 20 },
+    crowd: { at: [0.5, 1.2, 14.2], w: 7.6, h: 3.6, yaw: 180, pitch: 12 },
     press: { at: [1.4, 1.45, 3.4], w: 2.8, h: 1.8, pitch: 6 },
     gavrilin: { at: [TRIB.x, TRIB.h + 1.0, TRIB.z + 0.5], w: 2.4, h: 1.7, pitch: 4 },
     maslo: { at: [TRIB.x, TRIB.h + 1.0, TRIB.z + 0.6], w: 2.6, h: 1.8, pitch: 4 },
@@ -2037,7 +2043,7 @@ const def: Scene3D = {
     director: { at: [-5.6, 1.3, 7.0], w: 3.0, h: 2.0, pitch: 4 },
     kolya: { at: [-7.4, 1.3, 7.5], w: 3.0, h: 2.0, pitch: 4 },
     jupiter: { at: [-7.6, 1.7, 7.4], w: 4.6, h: 3.0, pitch: 4 },
-    wheel: { at: [-0.85, 0.45, 4.6], w: 2.4, h: 1.5, yaw: -90, pitch: 8 },
+    wheel: { at: [-0.85, 0.3, 4.6], w: 1.5, h: 1.0, yaw: -90, pitch: 4 },
     lyuda: { at: [-4.6, 1.1, 5.4], w: 5.2, h: 2.7, pitch: 4 },
     frame: { at: [-2.5, 1.3, 5.9], w: 3.0, h: 2.0, pitch: 3 },
   },

@@ -947,7 +947,7 @@ const def: Scene3D = {
       for (const p of Object.values(def.hotspots)) k.ball(0.06, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
   },
   views: {
-    wide: { at: [0, 4.2, 0], w: 44, h: 16, pitch: 6 },
+    wide: { at: [0, 1.6, 2.0], w: 26, h: 10, pitch: 12 },
     run: { at: [-15.4, 1.2, 3.8], w: 12, h: 5, pitch: 6 },
     tribune: { at: [-16.8, 2.0, -3.4], w: 9, h: 5, pitch: 5 },
     band: { at: [-8.8, 1.3, -4.6], w: 5.4, h: 3.0, pitch: 6 },

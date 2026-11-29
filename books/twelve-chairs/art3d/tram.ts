@@ -346,7 +346,7 @@ const def: Scene3D = {
       for (const p of Object.values(def.hotspots)) k.ball(0.03, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
   },
   views: {
-    wide: { at: [-1, 2.4, 0], w: 34, h: 11, pitch: 8 },
+    wide: { at: [0, 1.8, 0], w: 26, h: 10, pitch: 8 },
     first: { at: [CARS[0][1] + TRAM.L / 2 - 1.0, 2.0, 0.4], w: 3.6, h: 2.5, yaw: 18, pitch: 4 },
     bridge: { at: [2, 3.6, 0], w: 22, h: 9, pitch: 6 },
     band: { at: [CARS[1][1], 2.6, 0.6], w: 7.6, h: 3.6, pitch: 6 },
