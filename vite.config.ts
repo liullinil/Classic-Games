@@ -29,6 +29,7 @@ function inkStories(): Plugin {
 export default defineConfig({
   base: './',
   plugins: [inkStories()],
-  server: { port: 5173, strictPort: true },
+  // рабочие деревья помощников (.claude/worktrees) живут внутри проекта — их правки здесь не нужны
+  server: { port: 5173, strictPort: true, watch: { ignored: ['**/.claude/**'] } },
   build: { target: 'es2020', assetsInlineLimit: 0 },
 })
