@@ -367,6 +367,11 @@ export class Stage {
     }
   }
 
+  /** Герой произносит реплику: его кукла в объёмной сцене шевелит губами. */
+  say(id: string | undefined, text: string): void {
+    if (id && this.def3) this.dio?.say(id, Math.min(6, 0.8 + text.length * 0.055))
+  }
+
   setSpeaker(id: string | null): void {
     if (id === this.speaker) return
     this.speaker = id

@@ -178,6 +178,7 @@ export class PlayScreen implements GameListener {
     if (entry.k === 's') {
       this.stage.setSpeaker(entry.who ?? null)
       this.stage.focus(entry.who)
+      this.stage.say(entry.who, entry.t)
     } else if (entry.k === 'n' || entry.k === 'sign' || entry.k === 'verse') {
       this.stage.setSpeaker(null)
     }

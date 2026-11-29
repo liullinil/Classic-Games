@@ -475,6 +475,11 @@ export class Diorama {
     return !!this.def?.views[name]
   }
 
+  /** Герой id произносит реплику: его кукла говорит sec секунд. */
+  say(id: string, sec: number): void {
+    for (const t of this.kit?.talkers.get(id) ?? []) t.say(sec)
+  }
+
   fx(name: string): void {
     for (const e of this.kit?.effects.get(name) ?? []) this.running.push({ start: performance.now() / 1000, dur: e.dur, run: e.run })
   }

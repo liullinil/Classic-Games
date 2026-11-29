@@ -65,6 +65,8 @@ export class Kit {
   readonly timed: ((time: string, lit: boolean) => void)[] = []
   /** Реакция на флаги (помимо показа/скрытия). */
   readonly flagHooks: ((f: Flags) => void)[] = []
+  /** Кто в сцене говорит репликами романа: номер говорящего → куклы (шевелят губами и усами). */
+  readonly talkers = new Map<string, { say(sec: number): void }[]>()
   /** Материалы, которые красятся в цвет неба (лужи, стёкла). */
   readonly skyMats: THREE.MeshBasicMaterial[] = []
   readonly rnd: Rnd
@@ -255,6 +257,13 @@ export class Kit {
   when(test: (f: Flags) => boolean, obj: THREE.Object3D): THREE.Object3D {
     this.conds.push({ test, obj })
     return obj
+  }
+
+  /** Отметить куклу как говорящую за героя id (в сцене может быть несколько — например, три «нимфа»). */
+  talker(id: string, who: { say(sec: number): void }): void {
+    const list = this.talkers.get(id) ?? []
+    list.push(who)
+    this.talkers.set(id, list)
   }
 
   anim(fn: (t: number, dt: number) => void): void {

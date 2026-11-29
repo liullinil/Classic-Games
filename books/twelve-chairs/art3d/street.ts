@@ -480,7 +480,9 @@ function people(k: Kit): void {
   })
 
   // ── Безенчук ──
+  for (const d of nym) k.talker('nym', d)
   const bez = bezenchuk(k, -4.82, 0.72)
+  k.talker('bez', bez)
   const bread = k.ball(0.06, k.mat('#c8a058', { rough: 1 }), 0, -0.11, 0.05, { parent: bez.armR.c, scale: [1.4, 0.8, 1] })
   const onion = k.ball(0.035, k.mat('#efe9cf', { rough: 0.6 }), 0, -0.1, 0.04, { parent: bez.armL.c })
   let bezSt = '-'
@@ -539,6 +541,8 @@ function people(k: Kit): void {
   // ── глубокая ночь: спутники идут по улице ──
   const walkB = bezenchuk(k, -11.6, 5.9, { turn: 90, armR: ARMS.chest }, { tulup: true })
   const walkI = ippolit(k, -12.8, 6.3, { turn: 90, head: [-24, 0] }, { hat: true })
+  k.talker('bez', walkB)
+  k.talker('ipp', walkI)
   let walking = false
   k.flagHooks.push((f) => {
     const on = f.bez === 'walk'
