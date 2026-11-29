@@ -723,8 +723,8 @@ function people(k: Kit): void {
           pol.place(5.6, -1.0, 100).set({ ...STAND, armL: ARMS.down, armR: [40, -6, 30, 0], bow: 8, head: [0, 6, 0] })
           break
         case 'lead':
-          pol.place(6.8, -3.2, 180).set({ ...STAND, armL: ARMS.down, armR: [60, 10, 20, 0] })
-          void pol.walkTo(7.4, -12, 0.7).then(() => (live() ? pol.walkTo(7.6, LANE.z1 + 0.3, 0.7) : undefined))
+          pol.place(7.4, -10.6, 180).set({ ...STAND, armL: ARMS.down, armR: [60, 10, 20, 0], head: [30, 0, 0] })
+          void pol.walkTo(7.6, LANE.z1 + 0.3, 0.6)
           break
       }
     }
@@ -753,10 +753,10 @@ function people(k: Kit): void {
           ipp.place(6.9, -0.1, -110).set({ ...STAND, armL: ARMS.front, armR: ARMS.front, bow: 6 })
           break
         case 'go':
-          ostap.place(6.6, -0.95, 180)
-          ipp.place(6.9, -0.1, 180)
-          void ostap.wait(1.4).then(() => (live() ? ostap.walkTo(7.2, -12.6, 0.75) : undefined)).then(() => (live() ? ostap.walkTo(7.4, LANE.z1 + 0.6, 0.75) : undefined))
-          void ipp.wait(2.2).then(() => (live() ? ipp.walkTo(8.0, -12.8, 0.72) : undefined)).then(() => (live() ? ipp.walkTo(8.0, LANE.z1 + 0.9, 0.72) : undefined))
+          ostap.place(7.0, -9.2, 180).set({ ...STAND, armL: ARMS.down, armR: ARMS.down })
+          ipp.place(8.2, -8.6, 180).set({ ...STAND, armL: ARMS.back, armR: ARMS.back })
+          void ostap.wait(0.6).then(() => (live() ? ostap.walkTo(7.2, LANE.z1 + 0.7, 0.6) : undefined))
+          void ipp.wait(1.0).then(() => (live() ? ipp.walkTo(8.0, LANE.z1 + 1.0, 0.58) : undefined))
           break
       }
     }

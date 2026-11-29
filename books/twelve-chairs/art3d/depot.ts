@@ -874,7 +874,7 @@ function people(k: Kit, W: World): void {
     run: { at: [0, 0.2, -3.5], w: 14, h: 6, pitch: 20 },
     scold: { at: [-3.4, 0.7, -1.4], w: 5, h: 3, pitch: 12 },
     pit: { at: [0, -0.7, -6.0], w: 6.5, h: 3.6, pitch: 34 },
-    ears: { at: [4, 1.0, 4], w: 12, h: 6, pitch: 10 },
+    ears: { at: [4.6, 1.0, 3.4], w: 6.4, h: 3.4, pitch: 8 },
     site: { at: [-9.6, 1.1, 6.5], w: 4.6, h: 2.8, pitch: 6 },
     reject: { at: [12.5, 1.0, 6.2], w: 5.6, h: 3.2, pitch: 8 },
     quarrel: { at: [-3.4, 1.1, 9.4], w: 4.6, h: 2.8, pitch: 6 },
@@ -983,7 +983,7 @@ function people(k: Kit, W: World): void {
       }
       case 'ears':
         d.set({ armL: EARS, armR: EARS, bow: 12 })
-        void d.walkTo(16, 9, 2.4)
+        void d.walkTo(6.4, 4.6, 2.0)
         break
       case 'site':
         d.set({ armL: READ, armR: [40, 6, 20, 0], head: [-14, 6, 0] })
@@ -1356,13 +1356,26 @@ function people(k: Kit, W: World): void {
   const lyuda2 = doll(k, { ...LYUDA, id: 'lyuda-b', hat: { type: 'cloche', color: '#6a5a50' }, outfit: { ...LYUDA.outfit, coat: '#8a7a6a' } }, 0, 0, STAND)
   k.talker('director', director)
   for (const d of [director, kolya, lyuda, lyuda2]) d.root.visible = false
+  // «Второй мужчина тащил киноаппарат» — аппарат в охапке, пока не встал на треногу
+  const carried = k.group(0, 0.02, 0.3, { parent: kolya.torso, ry: 90 })
+  {
+    const camM = k.mat('#2a241e', { rough: 0.5, metal: 0.2 })
+    k.box(0.22, 0.3, 0.42, camM, 0, 0, 0, { parent: carried })
+    for (const dz of [-0.08, 0.1]) k.cyl(0.12, 0.12, 0.05, camM, 0, 0.4, dz, { parent: carried, rz: 90, seg: 16 })
+    k.cyl(0.05, 0.06, 0.16, k.mat('#141210', { rough: 0.3, metal: 0.5 }), 0, 0.15, 0.28, { parent: carried, rx: 90, seg: 12 })
+  }
   let filmSt = ''
   const filmCue = new Cue()
+  // «форд» встаёт у ворот кабиной к x ≈ −9,6, z ≈ 10,9: группа выходит на ближнюю к зрителю сторону
   const DIR: Record<string, View3D> = {
-    out: { at: [-10.0, 1.3, 9.8], w: 3.4, h: 2.2, pitch: 4 },
+    out: { at: [-9.3, 1.15, 12.4], w: 3.4, h: 2.2, pitch: 4 },
     rush: { at: [-7.0, 1.2, 8.4], w: 6.4, h: 3.4, pitch: 4 },
     lights: { at: [-5.8, 1.3, 7.2], w: 3.6, h: 2.2, pitch: 4 },
     '': { at: [-5.6, 1.3, 7.0], w: 3.0, h: 2.0, pitch: 4 },
+  }
+  const KOL: Record<string, View3D> = {
+    out: { at: [-11.8, 1.1, 12.0], w: 3.0, h: 2.0, pitch: 4 },
+    '': { at: [-7.4, 1.3, 7.5], w: 3.0, h: 2.0, pitch: 4 },
   }
 
   // ═════ флаги → люди ═════
@@ -1455,31 +1468,43 @@ function people(k: Kit, W: World): void {
     const crew = fs !== '' && fs !== 'gone'
     director.root.visible = kolya.root.visible = crew && fs !== ''
     lyuda.root.visible = lyuda2.root.visible = crew && fs !== 'out'
+    // юпитера «поползли из грузовичка» вместе с ассистентами — у ворот они с «rush»
     for (const j of W.jup) {
-      j.g.visible = crew
+      j.g.visible = crew && fs !== 'out'
       j.set(crew && fs !== 'out' && fs !== 'rush')
     }
     W.cine.g.visible = crew && fs !== 'out' && fs !== 'rush'
+    carried.visible = fs === 'out' || fs === 'rush'
     W.ford.root.visible = f.ford === 'arrive'
     follow(def.views.director, DIR, fs)
+    follow(def.views.kolya, KOL, fs)
     if (fs !== filmSt) {
       filmSt = fs
       const id = filmCue.next()
       const live = () => filmCue.live(id)
+      // в депо — в обход капота «форда», не сквозь кузов
+      const route = async (d: Doll, pts: [number, number][], v: number): Promise<void> => {
+        for (const [x, z] of pts) {
+          if (!live()) return
+          await d.walkTo(x, z, v)
+        }
+      }
       switch (fs) {
         case 'out':
-          director.place(-10.0, 9.6, 80).set({ ...STAND, armL: ARMS.down, armR: [90, -10, 20, 0] })
-          kolya.place(-11.0, 10.2, 70).set({ ...STAND, armL: [50, -20, 60, -30], armR: [50, -20, 60, -30], bow: 10 })
-          lyuda.place(-11.4, 10.8, 60).set({ ...STAND })
-          lyuda2.place(-11.8, 9.8, 60).set({ ...STAND })
+          // «Первым из машины ловко выпрыгнул мужчина…» — у дверцы кабины
+          director.place(-9.7, 11.95, 35).set({ ...STAND, armL: ARMS.down, armR: [90, -10, 20, 0] })
+          void director.wait(0.3).then(() => (live() ? director.walkTo(-9.2, 12.55, 1.2) : undefined))
+          kolya.place(-12.0, 11.9, 60).set({ ...STAND, armL: [50, -20, 60, -30], armR: [50, -20, 60, -30], bow: 10 })
+          lyuda.place(-12.9, 11.9, 60).set({ ...STAND })
+          lyuda2.place(-13.3, 12.6, 60).set({ ...STAND })
           break
         case 'rush':
-          void director.walkTo(-5.6, 6.8, 1.6)
-          void kolya.walkTo(-7.7, 7.5, 1.4)
-          lyuda.place(-11.4, 10.8)
-          void lyuda.walkTo(-6.6, 9.8, 1.3)
-          lyuda2.place(-11.8, 9.8)
-          void lyuda2.walkTo(-7.3, 10.2, 1.2)
+          void route(director, [[-7.3, 12.4], [-5.6, 6.8]], 1.6)
+          void route(kolya, [[-7.5, 12.8], [-7.7, 7.5]], 1.4)
+          lyuda.place(-12.9, 11.9)
+          void route(lyuda, [[-7.2, 13.3], [-6.6, 9.8]], 1.3)
+          lyuda2.place(-13.3, 12.6)
+          void route(lyuda2, [[-7.6, 13.8], [-7.3, 10.2]], 1.2)
           break
         case 'lights':
         case 'wheel':
@@ -1801,7 +1826,7 @@ const def: Scene3D = {
     })
     // «при полном блеске электрических ламп»: два фонаря на столбах перед депо и гирлянда лампочек по карнизу
     const poleM = k.mat('#2a2826', { rough: 0.6, metal: 0.4 })
-    for (const [px, pz] of [[-8.6, 11.4], [12.8, 11.8]] as const) {
+    for (const [px, pz] of [[-14.6, 12.2], [12.8, 11.8]] as const) {
       k.cyl(0.07, 0.1, 6.2, poleM, px, 0, pz, { parent: fac, seg: 8 })
       k.box(1.1, 0.06, 0.06, poleM, px + (px < 0 ? 0.5 : -0.5), 6.0, pz, { parent: fac })
       k.cyl(0.05, 0.32, 0.22, poleM, px + (px < 0 ? 1.0 : -1.0), 5.8, pz, { parent: fac, seg: 12, cast: false })
@@ -1812,7 +1837,7 @@ const def: Scene3D = {
       const b = k.ball(0.06, lampOff, X0 + 0.4 + i * ((X1 - X0 - 0.8) / 36), WALL_H - 0.08, 0.48, { parent: fac, cast: false, seg: 6 })
       facadeLamps.push(b)
     }
-    k.lamp(-7.6, 5.6, 11.2, '#ffe0a8', 40, 26, LIT)
+    k.lamp(-13.6, 5.6, 12.0, '#ffe0a8', 40, 26, LIT)
     k.lamp(11.8, 5.6, 11.6, '#ffe0a8', 34, 24, LIT)
     const hallLamp = k.lamp(0, WALL_H - 0.8, -11, '#ffe2b0', 30, 26)
     k.timed.push((time, lit) => {
