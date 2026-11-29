@@ -40,19 +40,21 @@ export interface HairSpec {
 
 export interface StacheSpec {
   color: string
-  /** walrus — большие, свисающие; brush — щёточкой; tufts — два пучка «кисточками». */
-  style: 'walrus' | 'brush' | 'tufts'
+  /** walrus — большие, свисающие; brush — щёточкой; tufts — два пучка «кисточками»; long — «нелепо длинные». */
+  style: 'walrus' | 'brush' | 'tufts' | 'long'
   size?: number
 }
 
 export interface BeardSpec {
   color: string
-  style: 'full' | 'spade'
+  /** full — окладистая; spade — лопатой; skew — «скошенная на один бок»; wild — «небольшая дикая бородка». */
+  style: 'full' | 'spade' | 'skew' | 'wild'
   size?: number
 }
 
 export interface HatSpec {
-  type: 'felt' | 'cap' | 'bowler' | 'bonnet' | 'kerchief' | 'helmet' | 'skufia'
+  /** wide — широкополая шляпа священника. */
+  type: 'felt' | 'cap' | 'bowler' | 'bonnet' | 'kerchief' | 'helmet' | 'skufia' | 'wide'
   color: string
   band?: string
   /** «Запятнанная» шляпа. */
@@ -767,6 +769,17 @@ export function hatPart(H: HatSpec, D: Dims): Part {
         ]
         for (const [x, y, z, rr] of spots) c.sphere(v(x, y, z), r(rr), { op: 'paint', col: shade(H.color, 0.72), pat: PAT.cloth })
       }
+      break
+    }
+    case 'wide': {
+      // широкополая шляпа священника: низкая круглая тулья, широкие плоские поля
+      c.ell(v(0, 0.046, -0.004), v(0.086, 0.074, 0.094), { op: 'add', ...P })
+      c.box(v(0, -0.05, 0), v(0.3, 0.1, 0.3), 0, { op: 'cut' })
+      c.cyl(v(0, 0.004, -0.004), r(0.19), r(0.009), r(0.0035), { ...P, k: r(0.012) })
+      c.bump(v(0, 0.0, 0), r(0.2), (x, _y, z) => (Math.hypot(x, z) > 0.15 * s ? -(Math.hypot(x, z) - 0.15 * s) * 0.18 : 0))
+      c.cyl(v(0, 0.016, -0.004), r(0.089), r(0.022), 0, { op: 'paint', col: band, pat: PAT.cloth })
+      lo = v(-0.21, -0.04, -0.21)
+      hi = v(0.21, 0.14, 0.21)
       break
     }
     case 'cap': {

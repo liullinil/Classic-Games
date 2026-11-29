@@ -29,6 +29,8 @@ export interface ChapterDef {
   num: string
   title: string
   part: string
+  /** Коротко — о чём глава (для оглавления). */
+  desc?: string
 }
 
 export interface MeterDef {
@@ -56,7 +58,7 @@ export interface BookDef {
   storyUrl: string
   chapters: ChapterDef[]
   /** Главы, которые ещё не вышли (для оглавления). */
-  upcoming: { num: string; title: string }[]
+  upcoming: { num: string; title: string; desc?: string }[]
   scenes: Record<string, SceneDef>
   /** Объёмные версии сцен (если устройство умеет WebGL); иначе берётся плоская из scenes. */
   scenes3d?: () => Promise<Record<string, import('../stage3d/diorama').Scene3D>>

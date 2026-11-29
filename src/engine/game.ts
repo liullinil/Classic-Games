@@ -102,6 +102,11 @@ export class Game {
     return this.meterCache[id] ?? 0
   }
 
+  /** Сохранить сейчас же (кнопка «Сохранить»; обычно игра сохраняется сама на каждом шаге). */
+  saveNow(): void {
+    this.save()
+  }
+
   private save(): void {
     if (!this.chapter || this.phase === 'idle') return
     const data: SaveData = {

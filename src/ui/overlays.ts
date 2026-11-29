@@ -279,23 +279,22 @@ export function chapters(
 ): void {
   const items: HTMLElement[] = []
   let part = ''
-  book.chapters.forEach((ch, i) => {
+  book.chapters.forEach((ch) => {
     if (ch.part !== part) {
       part = ch.part
       items.push(h('li', { class: 'toc-part' }, part))
     }
     const done = info.done.includes(ch.id)
-    const reachable = done || ch.id === info.current || i === 0 || info.done.includes(book.chapters[i - 1].id)
     items.push(
       h(
         'li',
         null,
         h(
           'button',
-          { class: 'toc-item' + (ch.id === info.current ? ' cur' : ''), type: 'button', disabled: !reachable, onclick: () => onPick(ch) },
+          { class: 'toc-item' + (ch.id === info.current ? ' cur' : ''), type: 'button', onclick: () => onPick(ch) },
           h('span', { class: 'toc-num' }, ch.num),
-          h('span', { class: 'toc-title' }, typo(ch.title)),
-          h('span', { class: 'toc-state' }, done ? 'прочитана' : ch.id === info.current ? 'читается' : reachable ? 'открыта' : 'закрыта'),
+          h('span', { class: 'toc-main' }, h('span', { class: 'toc-title' }, typo(ch.title)), ch.desc ? h('span', { class: 'toc-desc' }, typo(ch.desc)) : null),
+          h('span', { class: 'toc-state' }, done ? 'прочитана' : ch.id === info.current ? 'читается' : 'читать'),
         ),
       ),
     )
@@ -309,19 +308,21 @@ export function chapters(
           'button',
           { class: 'toc-item soon', type: 'button', disabled: true },
           h('span', { class: 'toc-num' }, u.num),
-          h('span', { class: 'toc-title' }, typo(u.title)),
+          h('span', { class: 'toc-main' }, h('span', { class: 'toc-title' }, typo(u.title)), u.desc ? h('span', { class: 'toc-desc' }, typo(u.desc)) : null),
           h('span', { class: 'toc-state' }, 'скоро'),
         ),
       ),
     )
   }
-  ov.show(sheet('toc', closeBtn(ov), h('div', { class: 'kicker' }, book.title), h('h2', null, 'Оглавление'), h('ul', { class: 'toc-list' }, items)))
+  ov.show(sheet('toc', closeBtn(ov), h('div', { class: 'kicker' }, book.title), h('h2', null, 'Выбрать главу'), h('ul', { class: 'toc-list' }, items)))
 }
 
 // ───────────── меню и настройки ─────────────
 
 export interface MenuActions {
   resume(): void
+  save(): void
+  load(): void
   chapters(): void
   notebook(): void
   about(): void
@@ -332,7 +333,7 @@ export function applySettings(s: Settings): void {
   document.documentElement.dataset.text = s.textSize
 }
 
-export function menu(ov: Overlays, book: BookDef, act: MenuActions, onImported: () => void): void {
+export function menu(ov: Overlays, book: BookDef, act: MenuActions): void {
   const settings = loadSettings()
   const sizes: [Settings['textSize'], string][] = [
     ['s', 'А'],
@@ -363,62 +364,6 @@ export function menu(ov: Overlays, book: BookDef, act: MenuActions, onImported: 
   }
   drawSizes()
 
-  const area = h('textarea', { class: 'code', rows: '3', placeholder: 'Вставьте сюда код сохранения…', spellcheck: 'false' })
-  const status = h('div', { class: 'code-status', 'aria-live': 'polite' })
-  const transfer = h(
-    'details',
-    { class: 'transfer' },
-    h('summary', null, 'Перенести прогресс на другое устройство'),
-    h('p', null, 'Скопируйте код здесь — и вставьте его в этом же меню на телефоне или компьютере.'),
-    h(
-      'div',
-      { class: 'transfer-row' },
-      h(
-        'button',
-        {
-          class: 'btn btn-line',
-          type: 'button',
-          onclick: async () => {
-            const code = exportSave(book.id)
-            if (!code) {
-              status.textContent = 'Сохранения пока нет.'
-              return
-            }
-            area.value = code
-            try {
-              await navigator.clipboard.writeText(code)
-              status.textContent = 'Код скопирован.'
-            } catch {
-              area.select()
-              status.textContent = 'Код в поле ниже — скопируйте его.'
-            }
-          },
-        },
-        'Скопировать код',
-      ),
-      h(
-        'button',
-        {
-          class: 'btn btn-line',
-          type: 'button',
-          onclick: () => {
-            if (!area.value.trim()) {
-              status.textContent = 'Сначала вставьте код.'
-              return
-            }
-            if (importSave(book.id, area.value)) {
-              status.textContent = 'Прогресс загружен.'
-              onImported()
-            } else status.textContent = 'Код не подошёл.'
-          },
-        },
-        'Загрузить из кода',
-      ),
-    ),
-    area,
-    status,
-  )
-
   const item = (label: string, fn: () => void, cls = '') =>
     h('button', { class: `menu-item ${cls}`, type: 'button', onclick: fn }, label)
 
@@ -432,15 +377,97 @@ export function menu(ov: Overlays, book: BookDef, act: MenuActions, onImported: 
         'nav',
         { class: 'menu-list' },
         item('Продолжить чтение', act.resume, 'main'),
-        item('Оглавление', act.chapters),
+        item('Сохранить', act.save),
+        item('Загрузить', act.load),
+        item('Выбрать главу', act.chapters),
         item('Записная книжка', act.notebook),
         item('Об игре', act.about),
         item('На заставку', act.toTitle),
       ),
       h('div', { class: 'set-row' }, h('span', null, 'Размер текста'), sizeRow),
-      transfer,
     ),
     { cls: 'ovl-menu' },
+  )
+}
+
+// ───────────── сохранить и загрузить ─────────────
+
+/** Прогресс сохранён: показать ключ для другого браузера. */
+export function saveDialog(ov: Overlays, book: BookDef): void {
+  const area = h('textarea', { class: 'code', rows: '4', readonly: true, spellcheck: 'false', 'aria-label': 'Ключ сохранения' })
+  area.value = '…'
+  const status = h('div', { class: 'code-status', 'aria-live': 'polite' })
+  let key = ''
+  const copy = async () => {
+    if (!key) return
+    try {
+      await navigator.clipboard.writeText(key)
+      status.textContent = 'Ключ скопирован.'
+    } catch {
+      area.focus()
+      area.select()
+      status.textContent = 'Выделите ключ и скопируйте его.'
+    }
+  }
+  area.addEventListener('focus', () => area.select())
+  void exportSave(book.id).then((k) => {
+    key = k ?? ''
+    area.value = key || 'Сохранения пока нет — сначала начните читать.'
+  })
+  ov.show(
+    sheet(
+      'save',
+      closeBtn(ov),
+      h('div', { class: 'kicker' }, 'Сохранение'),
+      h('h2', null, 'Прогресс сохранён'),
+      h('p', null, 'Прогресс сохранён в этом браузере: вернуться к нему можно кнопкой «Продолжить».'),
+      h('p', null, 'Чтобы открыть его в другом браузере или на другом устройстве, нажмите там на заставке «Загрузить» и вставьте этот ключ:'),
+      area,
+      h(
+        'div',
+        { class: 'sheet-actions' },
+        h('button', { class: 'btn btn-red', type: 'button', autofocus: true, onclick: () => void copy() }, 'Скопировать ключ'),
+        h('button', { class: 'btn', type: 'button', onclick: () => ov.close() }, 'Готово'),
+      ),
+      status,
+    ),
+    { cls: 'ovl-save' },
+  )
+}
+
+/** Вставить ключ сохранения из другого браузера. */
+export function loadDialog(ov: Overlays, book: BookDef, hasSave: boolean, onLoaded: () => void): void {
+  const area = h('textarea', { class: 'code', rows: '4', placeholder: 'Вставьте сюда ключ сохранения…', spellcheck: 'false', autofocus: true, 'aria-label': 'Ключ сохранения' })
+  const status = h('div', { class: 'code-status', 'aria-live': 'polite' })
+  const go = async () => {
+    if (!area.value.trim()) {
+      status.textContent = 'Сначала вставьте ключ.'
+      return
+    }
+    status.textContent = 'Загружаем…'
+    if (await importSave(book.id, area.value)) {
+      status.textContent = 'Прогресс загружен.'
+      onLoaded()
+    } else status.textContent = 'Ключ не подошёл: проверьте, что он скопирован целиком.'
+  }
+  ov.show(
+    sheet(
+      'load',
+      closeBtn(ov),
+      h('div', { class: 'kicker' }, 'Загрузка'),
+      h('h2', null, 'Загрузить прогресс'),
+      h('p', null, 'Вставьте ключ, который показала кнопка «Сохранить» в другом браузере.'),
+      hasSave ? h('p', { class: 'fine' }, 'Прогресс, сохранённый в этом браузере, будет заменён.') : null,
+      area,
+      h(
+        'div',
+        { class: 'sheet-actions' },
+        h('button', { class: 'btn btn-red', type: 'button', onclick: () => void go() }, 'Загрузить'),
+        h('button', { class: 'btn', type: 'button', onclick: () => ov.close() }, 'Отмена'),
+      ),
+      status,
+    ),
+    { cls: 'ovl-load' },
   )
 }
 
@@ -475,7 +502,13 @@ export function about(ov: Overlays, book: BookDef): void {
           'Каждая строка сценария автоматически сверяется с этим текстом при сборке игры.',
       ),
       h('h3', null, 'Управление'),
-      h('p', null, 'Пробел или касание — дальше. Цифры — варианты ответа. N — записная книжка, Esc — меню. Картинку можно двигать.'),
+      h('p', null, 'Пробел или касание — дальше. Цифры — варианты ответа. N — записная книжка, S — сохранить, Esc — меню. Картинку можно двигать.'),
+      h('h3', null, 'Сохранение'),
+      h(
+        'p',
+        null,
+        'Игра сохраняется сама на каждом шаге — в этом браузере. Кнопка «Сохранить» показывает ключ: вставьте его через «Загрузить» в другом браузере или на телефоне, и чтение продолжится с того же места. Любую вышедшую главу можно открыть через «Выбрать главу».',
+      ),
       h(
         'p',
         { class: 'fine' },

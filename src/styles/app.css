@@ -353,6 +353,96 @@ button:disabled {
   }
 }
 
+/* сцена готовится: честная полоса прогресса поверх прошлого кадра */
+.stage-load {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  display: grid;
+  place-items: end center;
+  padding: 0 16px 9%;
+  background: rgba(24, 18, 12, 0.5);
+  -webkit-backdrop-filter: blur(3px) saturate(0.5);
+  backdrop-filter: blur(3px) saturate(0.5);
+  cursor: progress;
+  animation: load-in 0.25s ease-out;
+}
+@keyframes load-in {
+  from {
+    opacity: 0;
+  }
+}
+.load-box {
+  width: min(420px, 100%);
+  padding: 13px 18px 12px 18px;
+  background: var(--ink);
+  color: var(--paper);
+  border-left: 6px solid var(--red);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+.load-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font: 600 13px/1 var(--font-ui);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.load-pct {
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  font-variant-numeric: tabular-nums;
+}
+.load-bar {
+  position: relative;
+  height: 6px;
+  margin: 11px 0 9px;
+  overflow: hidden;
+  background: rgba(239, 230, 208, 0.18);
+}
+.load-bar i {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0;
+  background: var(--red);
+  transition: width 0.25s ease-out;
+}
+/* сколько ждать — неизвестно (грузится по сети): бегущая полоска без цифр */
+.stage-load.unknown .load-bar i {
+  width: 34%;
+  transition: none;
+  animation: load-run 1.3s ease-in-out infinite;
+}
+@keyframes load-run {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(300%);
+  }
+}
+.load-cap {
+  font: 500 12px/1.3 var(--font-ui);
+  letter-spacing: 0.08em;
+  color: rgba(239, 230, 208, 0.78);
+}
+/* пока сцена готовится, выборы ждут */
+.play.stage-busy .acts button,
+.play.stage-busy .log {
+  cursor: progress;
+}
+.play.stage-busy .acts button {
+  opacity: 0.45;
+}
+.play.stage-busy .acts::before {
+  content: 'Сцена готовится…';
+  font: 600 11px/1 var(--font-ui);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
 /* дата и час */
 .clock {
   position: absolute;
@@ -1374,8 +1464,23 @@ button:disabled {
 .toc-num {
   font: 700 18px/1 var(--font-ui);
 }
+.toc-main {
+  display: grid;
+  gap: 4px;
+}
 .toc-title {
   font: 400 18px/1.25 var(--font-text);
+}
+.toc-desc {
+  font: italic 400 14.5px/1.35 var(--font-text);
+  color: var(--ink-soft);
+}
+.toc-item:not(:disabled):hover .toc-desc,
+.toc-item:not(:disabled):focus-visible .toc-desc {
+  color: var(--paper-3);
+}
+.toc-item.soon .toc-desc {
+  font-size: 13.5px;
 }
 .toc-state {
   font: 500 10.5px/1 var(--font-ui);
@@ -1397,6 +1502,27 @@ button:disabled {
 }
 .toc-item:disabled {
   opacity: 0.45;
+}
+
+/* сохранить и загрузить */
+.save,
+.load {
+  width: min(560px, 100%);
+}
+.save .code,
+.load .code {
+  margin: 6px 0 12px;
+  font-size: 12px;
+  word-break: break-all;
+}
+.save .sheet-actions,
+.load .sheet-actions {
+  margin-top: 4px;
+}
+.save .code-status,
+.load .code-status {
+  margin-top: 10px;
+  min-height: 1.2em;
 }
 
 /* меню */

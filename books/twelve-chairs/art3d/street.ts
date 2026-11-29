@@ -5,11 +5,18 @@
 
 import * as THREE from 'three'
 import type { Scene3D, TimePreset } from '../../../src/stage3d/diorama'
-import { beast } from '../../../src/stage3d/beast'
-import { ARMS } from '../../../src/stage3d/doll'
+import { beast, type BeastLook } from '../../../src/stage3d/beast'
+import { ARMS, doll } from '../../../src/stage3d/doll'
 import { coffin, fence, pole, roof, tree, wall, weeds, windowUnit, wire, type Kit } from '../../../src/stage3d/kit'
 import { canvasTex, mud, planks, plaster, roofTin, signTex } from '../../../src/stage3d/textures'
-import { BEZENCHUK, BEZENCHUK_TULUP, FIREMAN, IPPOLIT_HAT, NYMPHS, bezenchuk, fireman, ippolit, nymph } from './cast'
+import { BEZENCHUK, BEZENCHUK_TULUP, FIREMAN, FYODOR_STREET, IPPOLIT_HAT, NYMPHS, bezenchuk, fireman, ippolit, nymph } from './cast'
+
+/** «Палевый теленок» у вывески и тощие лошади пожарного обоза — лепятся заранее, в фоновых потоках. */
+const CALF: BeastLook = { kind: 'calf', coat: '#d8c288', muzzle: '#efe2bf' }
+const HORSES: BeastLook[] = [
+  { kind: 'horse', coat: '#3a2c22', ribs: 1, mane: '#16110d' },
+  { kind: 'horse', coat: '#2e231b', ribs: 1, mane: '#16110d' },
+]
 
 const INK = '#1c1915'
 const PAPER = '#efe6d0'
@@ -404,7 +411,7 @@ function lot(k: Kit): THREE.Group {
     { rz: 8, rx: -13, frame: '#5e2c16' },
   )
   // «палевый теленок … нежно лизал поржавевшую вывеску»
-  const calf = beast(k, { kind: 'calf', coat: '#d8c288', muzzle: '#efe2bf' }, 26.5, 0.95)
+  const calf = beast(k, CALF, 26.5, 0.95)
   calf.lick = 0.7
   return calf.root
 }
@@ -560,6 +567,37 @@ function people(k: Kit): void {
   })
 }
 
+/**
+ * Глава III: «Исповедав умирающую Клавдию Ивановну, … отец Федор Востриков, вышел из дома Воробьянинова
+ * в полном ажиотаже и всю дорогу до своей квартиры прошел, рассеянно глядя по сторонам и смущенно улыбаясь».
+ * Дом Воробьянинова — за спиной зрителя: батюшка выходит с крыльца и уходит по улице влево.
+ */
+function fyodorLeaves(k: Kit): void {
+  const f = doll(k, FYODOR_STREET, -1.4, 9.2, { turn: 200, armL: ARMS.down, armR: ARMS.down })
+  k.talker('fyodor', f)
+  let on = false
+  k.flagHooks.push((fl) => {
+    const st = fl.fyodor === 'leave'
+    f.root.visible = st
+    if (st === on) return
+    on = st
+    if (!st) return
+    f.place(-1.4, 9.2, 200)
+    // сперва — пару шагов с крыльца, потом по улице, не разбирая луж
+    void f
+      .walkTo(-2.6, 7.6, 0.5)
+      .then(() => (on ? f.walkTo(-8.5, 6.6, 0.55) : undefined))
+      .then(() => (on ? f.walkTo(-10.2, 6.2, 0.55) : undefined))
+  })
+  k.anim((t) => {
+    if (!on) return
+    // поглядывает то вправо, то влево, то на небо — и улыбается в бороду
+    f.v.headY = Math.sin(t * 0.62) * 42 + Math.sin(t * 1.7) * 6
+    f.v.headX = -6 + Math.sin(t * 0.9 + 1) * 5
+    f.v.armR2 = 30 + Math.sin(t * 1.1) * 10
+  })
+}
+
 /** Пожарный обоз на тощих лошадях. */
 function fireWagon(k: Kit): void {
   const g = k.group(-46, 0, 7.2)
@@ -584,7 +622,7 @@ function fireWagon(k: Kit): void {
   void brass
   // тощие лошади
   const horses = [3.6, 5.6].map((hx, i) => {
-    const hb = beast(k, { kind: 'horse', coat: i ? '#2e231b' : '#3a2c22', ribs: 1, mane: '#16110d' }, hx, 0, { parent: g })
+    const hb = beast(k, HORSES[i], hx, 0, { parent: g })
     hb.root.rotation.y = Math.PI
     return hb
   })
@@ -678,7 +716,8 @@ export const street3d: Scene3D = {
   title: 'Улица имени товарища Губернского',
   fov: 30,
   shadow: { center: [0, 0, 0], size: 36 },
-  cast: [BEZENCHUK, BEZENCHUK_TULUP, IPPOLIT_HAT, ...NYMPHS, FIREMAN],
+  cast: [BEZENCHUK, BEZENCHUK_TULUP, IPPOLIT_HAT, ...NYMPHS, FIREMAN, FYODOR_STREET],
+  beasts: [CALF, ...HORSES],
   defaultTime: 'morning',
   times,
   build(k) {
@@ -694,6 +733,7 @@ export const street3d: Scene3D = {
     lot(k)
     people(k)
     fireWagon(k)
+    fyodorLeaves(k)
     // передний план: забор и деревья у самого крыльца
     fence(k, -36, -24.5, 9.2, 1.5, k.mat('#2b241d', { rough: 1 }), { jitter: 0.25, gap: 0.07 })
     fence(k, 18.5, 34, 9.4, 1.4, k.mat('#2b241d', { rough: 1 }), { jitter: 0.25, gap: 0.07 })
@@ -737,6 +777,8 @@ export const street3d: Scene3D = {
     supper: { at: [3.4, 1.8, 1], w: 9.6, h: 4.9 },
     moonbez: { at: [-3.2, 2.9, 3], w: 11, h: 7.4, pitch: 1 },
     walk: { at: [-7.4, 1.7, 6], w: 7.2, h: 4.3 },
+    // глава III
+    fyodor: { at: [-6.4, 1.8, 7.3], w: 9.4, h: 4.9, yaw: -4 },
   },
   hotspots: {
     nymph: [-19.2, 2.0, 0.2],

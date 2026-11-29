@@ -305,19 +305,19 @@ function house(k: Kit): void {
   roomSide(HZB - 0.05, PASS.z0, 0, HCH)
   roomSide(PASS.z1, HFZ, 0, HCH)
   roomSide(PASS.z0, PASS.z1, PASS.h, HCH)
-  // косяки проёма
+  // косяки проёма — чуть выступают в проём, иначе их грани совпадают с гранями стены и мерцают
   const jamb = k.mat('#5d4630', { rough: 0.75 })
-  k.box(0.2, PASS.h + 0.08, 0.08, jamb, HX0 - 0.08, 0, PASS.z0 - 0.04, { parent: g })
-  k.box(0.2, PASS.h + 0.08, 0.08, jamb, HX0 - 0.08, 0, PASS.z1 + 0.04, { parent: g })
-  k.box(0.2, 0.08, PASS.z1 - PASS.z0 + 0.16, jamb, HX0 - 0.08, PASS.h, (PASS.z0 + PASS.z1) / 2, { parent: g })
+  k.box(0.2, PASS.h + 0.08, 0.08, jamb, HX0 - 0.08, 0, PASS.z0 - 0.034, { parent: g })
+  k.box(0.2, PASS.h + 0.08, 0.08, jamb, HX0 - 0.08, 0, PASS.z1 + 0.034, { parent: g })
+  k.box(0.2, 0.08, PASS.z1 - PASS.z0 + 0.16, jamb, HX0 - 0.08, PASS.h - 0.006, (PASS.z0 + PASS.z1) / 2, { parent: g })
   k.box(0.22, 0.03, PASS.z1 - PASS.z0, jamb, HX0 - 0.08, 0, (PASS.z0 + PASS.z1) / 2, { parent: g })
   // сени: задняя стена и левая — с наружной дверью
   k.box(HX0 - 0.16 - EX0, HCH, WT, boardsV, (EX0 + HX0 - 0.16) / 2, 0, EZB - WT / 2, { parent: g })
   wall(k, HFZ - EZB, HCH, boardsV, EX0, 0, HFZ, [[HFZ - ODOOR.z1, 0.004, ODOOR.z1 - ODOOR.z0, ODOOR.h]], { parent: g, thick: WT, ry: 90 })
   const ojamb = k.mat('#4f3a28', { rough: 0.8 })
-  k.box(0.08, ODOOR.h + 0.08, 0.08, ojamb, EX0 + 0.03, 0, ODOOR.z0 - 0.04, { parent: g })
-  k.box(0.08, ODOOR.h + 0.08, 0.08, ojamb, EX0 + 0.03, 0, ODOOR.z1 + 0.04, { parent: g })
-  k.box(0.08, 0.08, ODOOR.z1 - ODOOR.z0 + 0.16, ojamb, EX0 + 0.03, ODOOR.h, (ODOOR.z0 + ODOOR.z1) / 2, { parent: g })
+  k.box(0.08, ODOOR.h + 0.08, 0.08, ojamb, EX0 + 0.03, 0, ODOOR.z0 - 0.034, { parent: g })
+  k.box(0.08, ODOOR.h + 0.08, 0.08, ojamb, EX0 + 0.03, 0, ODOOR.z1 + 0.034, { parent: g })
+  k.box(0.08, 0.08, ODOOR.z1 - ODOOR.z0 + 0.16, ojamb, EX0 + 0.03, ODOOR.h - 0.006, (ODOOR.z0 + ODOOR.z1) / 2, { parent: g })
   // потолок: белёные доски и матица
   k.box(HX1 - EX0 + WT * 2, 0.16, depth + 0.3, k.texN(planks('#e4ddcc', { dir: 'v', n: 6, worn: 0.3, key: 'hall-ceil' }), 3.5, 1.6, { rough: 1 }), (EX0 + HX1) / 2, HCH, (HFZ + HZB) / 2 - 0.1, { parent: g })
   k.box(HX1 - EX0, 0.17, 0.2, k.mat('#6a5038', { rough: 0.85 }), (EX0 + HX1) / 2, HCH - 0.17, -1.35, { parent: g })

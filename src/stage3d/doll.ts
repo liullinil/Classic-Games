@@ -6,6 +6,7 @@
 // Кукла стоит на земле в точке (x, z) лицом к зрителю (+Z). Левая сторона куклы — +X.
 
 import * as THREE from 'three'
+import { BEAST_PARTS, beastKey, buildBeastPart, type BeastLook, type BeastPart } from './beast-parts'
 import type { Kit, Opt } from './kit'
 import { polygonize, type MeshData } from './sculpt'
 import { PAT, allSpecs, buildPart, coarseSpec, dims, eyeAt, getManner, isSimple, partSpecs, shade, type DollLook, type Dims, type Manner, type PartKind, type PartSpec } from './doll-parts'
@@ -55,11 +56,22 @@ function partGeometry(look: DollLook, spec: PartSpec): THREE.BufferGeometry {
 }
 
 // ── фоновая лепка ──
+// Части лепятся в фоновых потоках. Задания ждут в общей очереди, свободный поток берёт следующее —
+// поэтому куклы сцены, которую игрок ждёт прямо сейчас, можно поставить в начало очереди.
+
+interface Job {
+  id: number
+  key: string
+  /** Что отправить потоку: часть куклы или часть животного. */
+  msg: { id: number; look: DollLook; spec: PartSpec } | { id: number; key: string; beast: BeastLook; part: BeastPart }
+}
 
 let pool: Worker[] | null = null
 let jobId = 0
 const waiting = new Map<number, (m: MeshData & { key: string; palette: string[] }) => void>()
 const inFlight = new Map<string, Promise<void>>()
+const queue: Job[] = []
+const idle: Worker[] = []
 
 function workers(): Worker[] {
   if (pool) return pool
@@ -72,8 +84,11 @@ function workers(): Worker[] {
         const done = waiting.get(e.data.id)
         waiting.delete(e.data.id)
         done?.(e.data)
+        idle.push(w)
+        pump()
       }
       pool.push(w)
+      idle.push(w)
     }
   } catch {
     pool = []
@@ -81,44 +96,87 @@ function workers(): Worker[] {
   return pool
 }
 
-let rr = 0
+function pump(): void {
+  while (idle.length && queue.length) {
+    const job = queue.shift()!
+    idle.pop()!.postMessage(job.msg)
+  }
+}
+
 /**
  * Заранее вылепить все части кукол в фоновых потоках — пока на экране заставка или прошлая сцена.
  * Потом doll() возьмёт готовые сетки из кэша мгновенно.
+ * urgent — эти куклы нужны сейчас: их части встают в начало очереди (и уже ждущие тоже);
+ * onProgress(готово, всего) — сколько частей этих кукол уже вылеплено.
  */
-export function prepareLooks(looks: DollLook[]): Promise<void> {
+export function prepareLooks(
+  looks: DollLook[],
+  o: { urgent?: boolean; onProgress?: (done: number, total: number) => void; beasts?: BeastLook[] } = {},
+): Promise<void> {
   const ws = workers()
   const jobs: Promise<void>[] = []
-  for (const look of looks) {
-    for (const spec of allSpecs(look)) {
-      if (geoCache.has(spec.key)) continue
-      let p = inFlight.get(spec.key)
-      if (!p) {
-        if (!ws.length) {
-          p = Promise.resolve().then(() => void partGeometry(look, spec))
-        } else {
-          const w = ws[rr++ % ws.length]
-          const id = ++jobId
-          p = new Promise<void>((resolve) => {
-            waiting.set(id, (m) => {
-              geoCache.set(m.key, toGeometry(m, m.palette))
-              inFlight.delete(m.key)
-              resolve()
-            })
-            w.postMessage({ id, look, spec })
+  const keys = new Set<string>()
+  const urgent: Job[] = []
+  const want = (key: string, msg: (id: number) => Job['msg'], local: () => void) => {
+    if (geoCache.has(key) || keys.has(key)) return
+    keys.add(key)
+    let p = inFlight.get(key)
+    if (!p) {
+      if (!ws.length) {
+        p = Promise.resolve().then(local)
+      } else {
+        const id = ++jobId
+        p = new Promise<void>((resolve) => {
+          waiting.set(id, (m) => {
+            geoCache.set(m.key, toGeometry(m, m.palette))
+            inFlight.delete(m.key)
+            resolve()
           })
-        }
-        inFlight.set(spec.key, p)
+        })
+        const job: Job = { id, key, msg: msg(id) }
+        if (o.urgent) urgent.push(job)
+        else queue.push(job)
       }
-      jobs.push(p)
+      inFlight.set(key, p)
+    } else if (o.urgent) {
+      // уже ждёт в очереди — передвинуть вперёд
+      const at = queue.findIndex((j) => j.key === key)
+      if (at >= 0) urgent.push(...queue.splice(at, 1))
     }
+    jobs.push(p)
   }
+  for (const look of looks) for (const spec of allSpecs(look)) want(spec.key, (id) => ({ id, look, spec }), () => void partGeometry(look, spec))
+  for (const beast of o.beasts ?? [])
+    for (const part of BEAST_PARTS) {
+      const key = beastKey(beast, part)
+      want(key, (id) => ({ id, key, beast, part }), () => void beastGeometry(beast, part))
+    }
+  if (urgent.length) queue.unshift(...urgent)
+  pump()
+  const total = jobs.length
+  let done = 0
+  o.onProgress?.(0, total)
+  for (const p of jobs) void p.then(() => o.onProgress?.(++done, total))
   return Promise.all(jobs).then(() => undefined)
 }
 
-/** Все ли части этих кукол уже вылеплены. */
-export function looksReady(looks: DollLook[]): boolean {
-  return looks.every((l) => allSpecs(l).every((s) => geoCache.has(s.key)))
+/** Все ли части этих кукол (и животных) уже вылеплены. */
+export function looksReady(looks: DollLook[], beasts: BeastLook[] = []): boolean {
+  return looks.every((l) => allSpecs(l).every((s) => geoCache.has(s.key))) && beasts.every((b) => BEAST_PARTS.every((p) => geoCache.has(beastKey(b, p))))
+}
+
+/** Сетка части животного: из кэша, а если её ещё нет — вылепить сразу (в этом потоке). */
+export function beastGeometry(look: BeastLook, part: BeastPart): THREE.BufferGeometry {
+  const key = beastKey(look, part)
+  let g = geoCache.get(key)
+  if (!g) {
+    const p = buildBeastPart(look, part)
+    const m = polygonize(p.clay, p.lo, p.hi, p.step)
+    if (p.pivot) for (let i = 0; i < m.pos.length; i += 3) for (let a = 0; a < 3; a++) m.pos[i + a] -= p.pivot[a]
+    g = toGeometry(m, p.clay.palette)
+    geoCache.set(key, g)
+  }
+  return g
 }
 
 const dollMats = new Map<Manner, THREE.MeshStandardMaterial>()

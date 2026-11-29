@@ -4,7 +4,7 @@
 
 import * as THREE from 'three'
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js'
-import { prng, softDisc, type Rnd } from './textures'
+import { ensureDrawn, prng, softDisc, type Rnd } from './textures'
 
 export type Flags = Record<string, string>
 export type V3 = [number, number, number]
@@ -40,6 +40,7 @@ const deg = (d: number) => (d * Math.PI) / 180
 const avgCache = new WeakMap<object, string>()
 /** Средний цвет фактуры — для «бумажной» манеры, где фактуры заменяются гладкой краской. */
 function avgColor(map: THREE.Texture): string {
+  ensureDrawn(map)
   const img = map.image as HTMLCanvasElement
   const hit = avgCache.get(img)
   if (hit) return hit
@@ -157,9 +158,18 @@ export class Kit {
     return this.place(new THREE.Group(), x, y, z, o)
   }
 
-  /** Брус. y — низ. */
+  /** Счётчик брусьев: у каждого свой «усад» (см. box). */
+  private boxN = 0
+
+  /**
+   * Брус. y — низ.
+   * Брусья, сложенные встык, часто выходят гранями в одну плоскость (угол стены, косяк в проёме,
+   * обои на стене), и такие грани мерцают. Поэтому каждый брус чуть ужат — всякий раз на свою
+   * величину, доли миллиметра: совпавшие грани расходятся, а глазу разницы не видно.
+   */
   box(w: number, h: number, d: number, m: THREE.Material, x: number, y: number, z: number, o: Opt = {}): THREE.Mesh {
-    const g = new THREE.BoxGeometry(w, h, d)
+    const e = 0.0003 + ((this.boxN++ * 0.6180339887) % 1) * 0.0006
+    const g = new THREE.BoxGeometry(Math.max(w * 0.5, w - e), Math.max(h * 0.5, h - e), Math.max(d * 0.5, d - e))
     g.translate(0, h / 2, 0)
     return this.place(new THREE.Mesh(g, m), x, y, z, o)
   }

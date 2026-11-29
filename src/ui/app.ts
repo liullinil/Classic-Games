@@ -31,6 +31,7 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
   const host: PlayHost = {
     openMenu: () => openMenu(),
     openNotebook,
+    openSave: () => openSave(),
     chapterCard: (ch, onBegin) => ovl.chapterCard(ov, ch, onBegin),
     chapterSummary: (ch, s) =>
       ovl.chapterSummary(ov, book, game, ch, s, {
@@ -58,6 +59,20 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
     const info = game.saveInfo()
     return { done: info?.done ?? [], current: info?.chapter.id ?? null }
   }
+
+  /** Ключ из другого браузера принят: открыть игру там, где остановились. */
+  const afterLoad = () => {
+    ov.closeAll()
+    if (game.resume()) {
+      show('play')
+      game.present()
+    } else show('title')
+  }
+  const openSave = () => {
+    game.saveNow()
+    ovl.saveDialog(ov, book)
+  }
+  const openLoad = () => ovl.loadDialog(ov, book, game.hasSave(), afterLoad)
 
   const openChapters = () =>
     ovl.chapters(ov, book, progress(), (ch: ChapterDef) => {
@@ -94,6 +109,7 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
         ovl.confirm(ov, 'Начать заново?', 'Прогресс и записная книжка будут стёрты. Книга начнётся с первой главы.', 'Начать заново', go)
       } else go()
     },
+    load: openLoad,
     chapters: openChapters,
     about: openAbout,
   })
@@ -104,6 +120,8 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
       book,
       {
         resume: () => ov.close(),
+        save: openSave,
+        load: openLoad,
         chapters: openChapters,
         notebook: openNotebook,
         about: openAbout,
@@ -111,14 +129,6 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
           ov.closeAll()
           show('title')
         },
-      },
-      () => {
-        // прогресс загружен из кода
-        ov.closeAll()
-        if (game.resume()) {
-          show('play')
-          game.present()
-        }
       },
     )
   }
@@ -139,6 +149,13 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
   root.innerHTML = ''
   root.append(title.el, play.el, ov.el)
   show('title')
+
+  // (разработка) ?chapter=ch3 — сразу открыть главу, не проходя предыдущие
+  const devChapter = import.meta.env.DEV ? new URLSearchParams(location.search).get('chapter') : null
+  if (devChapter && book.chapters.some((c) => c.id === devChapter)) {
+    show('play')
+    game.startChapter(devChapter, true)
+  }
 
   window.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {

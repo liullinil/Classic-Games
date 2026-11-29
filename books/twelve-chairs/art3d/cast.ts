@@ -151,6 +151,90 @@ export const FYODOR: DollLook = {
   hat: { type: 'skufia', color: '#1c1917' },
 }
 
+/**
+ * Отец Федор по дороге домой — «сняв шляпу и теплую, на ватине, рясу»: широкополая шляпа,
+ * ряса на ватине (толще обычной).
+ */
+export const FYODOR_STREET: DollLook = {
+  ...FYODOR,
+  id: 'fyodor-street',
+  build: 1.04,
+  belly: 0.15,
+  outfit: { ...FYODOR.outfit, coat: '#26211f' },
+  hat: { type: 'wide', color: '#1a1716', band: '#0f0d0c' },
+}
+/** Дома: без шляпы, в рясе; «благообразная борода», «локоны». */
+export const FYODOR_HOME: DollLook = { ...FYODOR, id: 'fyodor-home', hat: undefined }
+/** «Борода его оказалась скошенной на один бок, неприличной и даже подозрительной». */
+export const FYODOR_SKEW: DollLook = { ...FYODOR_HOME, id: 'fyodor-skew', beard: { color: '#6b5034', style: 'skew', size: 1.25 } }
+/** «…бойкая черноглазая физиономия с небольшой дикой бородкой и нелепо длинными усами»; «остригся». */
+export const FYODOR_WILD: DollLook = {
+  ...FYODOR_HOME,
+  id: 'fyodor-wild',
+  hair: { color: '#6b5034', style: 'bowl' },
+  beard: { color: '#6b5034', style: 'wild', size: 1 },
+  stache: { color: '#6b5034', style: 'long', size: 1 },
+}
+/** «Стали подстригать усы, доводя их до пропорциональных размеров». */
+export const FYODOR_TRIM: DollLook = { ...FYODOR_WILD, id: 'fyodor-trim', stache: { color: '#6b5034', style: 'brush', size: 1 } }
+
+/** Матушка Катерина Александровна, попадья: «накрывала к ужину»; уходя, «накинув платок». */
+export const MATUSHKA: DollLook = {
+  id: 'mat',
+  h: 1.58,
+  female: true,
+  belly: 0.4,
+  skin: '#dcb898',
+  face: { age: 0.35, cheeks: 0.6 },
+  hair: { color: '#5a4430', style: 'bun' },
+  brows: '#4a3a28',
+  eyes: { iris: '#4a3e34' },
+  outfit: { top: 'dress', coat: '#55463c', apron: '#ddd3bd', legs: '#3a2a26', boots: '#2a211b', bootH: 0 },
+}
+export const MATUSHKA_OUT: DollLook = { ...MATUSHKA, id: 'mat-out', hat: { type: 'kerchief', color: '#7a6450' } }
+
+/** Делопроизводитель военкомата Бендин — нахлебник домашних обедов: гимнастерка, ремень, сапоги. */
+export const BENDIN: DollLook = {
+  id: 'bendin',
+  h: 1.72,
+  thin: 0.4,
+  skin: '#d6b090',
+  face: { age: 0.25 },
+  hair: { color: '#4a3a2a', style: 'crop' },
+  brows: '#3a2a1e',
+  eyes: { iris: '#4a4a44' },
+  outfit: { top: 'jacket', coat: '#6e6a4c', kosovorotka: true, shirt: '#6e6a4c', buttons: '#3a3628', sash: '#3a2a1c', legs: '#4f4c3a', boots: '#1d1915', bootH: 0.34 },
+}
+/**
+ * Заведующий подотделом благоустройства Козлов, «тщанием которого недавно был снесен единственный
+ * в городе памятник старины — Триумфальная арка»: толстовка с ремешком, усы щёточкой.
+ */
+export const KOZLOV: DollLook = {
+  id: 'kozlov',
+  h: 1.68,
+  belly: 0.7,
+  build: 1.05,
+  skin: '#d9b294',
+  face: { age: 0.45, cheeks: 0.7 },
+  hair: { color: '#5a4632', style: 'thin' },
+  brows: '#4a3a28',
+  stache: { color: '#5a4632', style: 'brush', size: 1.1 },
+  eyes: { iris: '#4a3b2e' },
+  outfit: { top: 'jacket', coat: '#7d776a', kosovorotka: true, shirt: '#7d776a', sash: '#2a2420', legs: '#45433e', boots: '#2a211b', bootH: 0 },
+}
+/** Прочие обедающие у Востриковых. */
+export const DINERS: DollLook[] = [
+  { id: 'diner1', h: 1.71, skin: '#d4ae8e', face: { age: 0.35, cheeks: 0.1 }, hair: { color: '#3b2b1f', style: 'bowl' }, brows: '#3b2b1f', stache: { color: '#3b2b1f', style: 'brush', size: 0.9 }, eyes: { iris: '#4a3b2e' }, outfit: { top: 'jacket', coat: '#4a4a46', kosovorotka: true, shirt: '#d8d2c0', legs: '#35332f', boots: '#1d1915', bootH: 0.3 } },
+  { id: 'diner2', h: 1.66, belly: 0.4, skin: '#d8b496', face: { age: 0.4 }, hair: { color: '#2a2018', style: 'crop' }, brows: '#2a2018', eyes: { iris: '#4a3b2e' }, outfit: { top: 'jacket', coat: '#3f3e3a', shirt: '#e6dfcc', tie: '#2a2420', legs: '#3a3936', boots: '#1d1915', bootH: 0 } },
+  { id: 'diner3', h: 1.6, female: true, belly: 0.3, skin: '#dcb898', face: { age: 0.3 }, hair: { color: '#3a2a1e', style: 'bun' }, brows: '#3a2a1e', eyes: { iris: '#4a3e34' }, outfit: { top: 'dress', coat: '#6a5a50', shawl: '#9a8a6a', legs: '#3a2a26', boots: '#2a211b', bootH: 0 } },
+]
+
+/** Работники прилавка кооператива «Плуг и молот»: «пыхтя от усилий, выкатили на задний двор … бочку». */
+export const COOP_WORKERS: DollLook[] = [
+  { id: 'coop1', h: 1.74, belly: 0.5, skin: '#d4ae8e', face: { age: 0.3 }, hair: { color: '#3b2b1f', style: 'bowl' }, brows: '#3b2b1f', stache: { color: '#3b2b1f', style: 'walrus', size: 0.9 }, eyes: { iris: '#4a3b2e' }, outfit: { top: 'jacket', coat: '#4a4a46', kosovorotka: true, shirt: '#d8d2c0', apron: '#e2dccb', legs: '#35332f', boots: '#1d1915', bootH: 0.3 }, hat: { type: 'cap', color: '#26231f' } },
+  { id: 'coop2', h: 1.66, thin: 0.5, skin: '#d6b090', face: { age: 0.15 }, hair: { color: '#6a4a2c', style: 'crop' }, brows: '#5a3e24', eyes: { iris: '#4a5a6a' }, outfit: { top: 'jacket', coat: '#5a5448', kosovorotka: true, shirt: '#a8362a', apron: '#e2dccb', legs: '#3a332b', boots: '#1d1915', bootH: 0.3 } },
+]
+
 /** Палаточник Прусис, «бывший пролетарий умственного труда». */
 export const PRUSIS: DollLook = {
   id: 'prusis',

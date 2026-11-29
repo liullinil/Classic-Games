@@ -16,12 +16,15 @@ import { Stage } from './stage'
 
 const ICON_BOOK =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M6 3h13v18H6z"/><path d="M9.5 3v18M3.5 7.5h4M3.5 12h4M3.5 16.5h4M13 8h3M13 12h3"/></svg>'
+const ICON_SAVE =
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter"><path d="M6.5 3h11v18l-5.5-4.6L6.5 21z"/></svg>'
 const ICON_MENU =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg>'
 
 export interface PlayHost {
   openMenu(): void
   openNotebook(): void
+  openSave(): void
   chapterCard(ch: ChapterDef, onBegin: () => void): void
   chapterSummary(ch: ChapterDef, summary: ChapterSummary): void
 }
@@ -40,6 +43,8 @@ export class PlayScreen implements GameListener {
   private fresh: HTMLElement[] = []
   private current: UIChoice[] = []
   private waitingTap = false
+  /** Сцена готовится: касания и клавиши не засчитываются (иначе нажатие «вслепую» уводит дальше). */
+  private busy = false
 
   constructor(
     private readonly book: BookDef,
@@ -53,6 +58,10 @@ export class PlayScreen implements GameListener {
       else this.stage.release()
     }
     this.stage.onHot = (index) => this.pick(index)
+    this.stage.onBusy = (busy) => {
+      this.busy = busy
+      this.el.classList.toggle('stage-busy', busy)
+    }
 
     this.chapNum = h('span', { class: 'chap-num' })
     this.chapTitle = h('span', { class: 'chap-title' })
@@ -60,6 +69,11 @@ export class PlayScreen implements GameListener {
       'button',
       { class: 'icon-btn', type: 'button', title: 'Записная книжка (N)', 'aria-label': 'Записная книжка', onclick: () => host.openNotebook() },
       h('span', { html: ICON_BOOK }),
+    )
+    const saveBtn = h(
+      'button',
+      { class: 'icon-btn', type: 'button', title: 'Сохранить (S)', 'aria-label': 'Сохранить', onclick: () => host.openSave() },
+      h('span', { html: ICON_SAVE }),
     )
     const menuBtn = h(
       'button',
@@ -78,7 +92,7 @@ export class PlayScreen implements GameListener {
     const page = h(
       'section',
       { class: 'page', 'aria-label': 'Текст' },
-      h('header', { class: 'page-head' }, h('div', { class: 'chap' }, this.chapNum, this.chapTitle), this.noteBtn, menuBtn),
+      h('header', { class: 'page-head' }, h('div', { class: 'chap' }, this.chapNum, this.chapTitle), this.noteBtn, saveBtn, menuBtn),
       this.logEl,
     )
     this.el = h('div', { class: 'screen play' }, this.stage.el, page)
@@ -96,7 +110,7 @@ export class PlayScreen implements GameListener {
   }
 
   private advance(): void {
-    if (!this.waitingTap) return
+    if (!this.waitingTap || this.busy) return
     this.waitingTap = false
     this.actsEl.innerHTML = ''
     this.beginAction()
@@ -104,6 +118,7 @@ export class PlayScreen implements GameListener {
   }
 
   private pick(index: number): void {
+    if (this.busy) return
     const c = this.current.find((x) => x.index === index)
     if (!c) return
     this.current = []
@@ -116,6 +131,7 @@ export class PlayScreen implements GameListener {
 
   /** Клавиатура: пробел/Enter — дальше, цифры — варианты. */
   key(e: KeyboardEvent): boolean {
+    if (this.busy) return e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowRight' || /^[1-9]$/.test(e.key)
     const onButton = document.activeElement instanceof HTMLButtonElement
     if (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowRight') {
       if (onButton && e.key !== 'ArrowRight') return false
@@ -139,6 +155,10 @@ export class PlayScreen implements GameListener {
     }
     if (e.key === 'n' || e.key === 'N' || e.key === 'т' || e.key === 'Т') {
       this.host.openNotebook()
+      return true
+    }
+    if (e.key === 's' || e.key === 'S' || e.key === 'ы' || e.key === 'Ы') {
+      this.host.openSave()
       return true
     }
     return false

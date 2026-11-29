@@ -27,15 +27,24 @@ export function prng(seed: number): Rnd {
   }
 }
 
+/**
+ * Холсты, которые ещё не нарисованы. Рисовать фактуру (доски, штукатурку, грязь) — долго, поэтому сцена
+ * строится без них, а холсты рисуются потом, порциями между кадрами, пока сцена готовится к показу
+ * (см. Diorama.warm). Кто прочтёт холст раньше — сперва вызывает ensureDrawn.
+ */
+const pending = new Map<THREE.Texture, () => void>()
+
 export function canvasTex(key: string, w: number, h: number, draw: Draw, repeat?: [number, number]): THREE.CanvasTexture {
   const hit = cache.get(key)
   if (hit) return hit
   const c = document.createElement('canvas')
   c.width = w
   c.height = h
-  const ctx = c.getContext('2d')!
-  draw(ctx, w, h, prng(hashStr(key)))
   const tex = new THREE.CanvasTexture(c)
+  pending.set(tex, () => {
+    draw(c.getContext('2d')!, w, h, prng(hashStr(key)))
+    tex.needsUpdate = true
+  })
   tex.colorSpace = THREE.SRGBColorSpace
   tex.anisotropy = 4
   if (repeat) {
@@ -46,7 +55,26 @@ export function canvasTex(key: string, w: number, h: number, draw: Draw, repeat?
   return tex
 }
 
+/** Нарисовать холст фактуры сейчас же, если он ещё не нарисован. */
+export function ensureDrawn(tex: THREE.Texture): void {
+  const run = pending.get(tex)
+  if (!run) return
+  pending.delete(tex)
+  run()
+}
+
+/** Сколько холстов ещё ждут рисования. */
+export function pendingDraws(): number {
+  return pending.size
+}
+
+/** Нарисовать все ждущие холсты сразу. */
+export function drawPending(): void {
+  for (const tex of [...pending.keys()]) ensureDrawn(tex)
+}
+
 export function disposeTextures(): void {
+  pending.clear()
   for (const t of cache.values()) t.dispose()
   cache.clear()
 }

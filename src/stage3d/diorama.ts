@@ -3,9 +3,10 @@
 // рисованная заливка с контуром, пиксели, гравюра, плакат, театр теней.
 
 import * as THREE from 'three'
+import type { BeastLook } from './beast-parts'
 import type { DollLook } from './doll-parts'
 import { Kit, type Flags, type V3 } from './kit'
-import { softDisc } from './textures'
+import { drawPending, ensureDrawn, pendingDraws, softDisc } from './textures'
 
 export interface View3D {
   /** Куда смотрит камера. */
@@ -52,6 +53,8 @@ export interface Scene3D {
   shadow?: { center: V3; size: number }
   /** Куклы сцены — их лепят заранее, в фоновых потоках. */
   cast?: DollLook[]
+  /** Животные сцены — тоже лепятся заранее, в фоновых потоках. */
+  beasts?: BeastLook[]
 }
 
 /** Манера изображения. */
@@ -243,6 +246,8 @@ export class Diorama {
   private warp = 0
   private pendingWarp = 0
   private lastDraw = 0
+  /** Сцена готовится к показу: кадры не рисуются (иначе первый кадр соберёт шейдеры и подвесит страницу). */
+  private holding = false
   private w = 1
   private h = 1
   private dist = 10
@@ -408,6 +413,75 @@ export class Diorama {
     this.pendingWarp = import.meta.env.DEV ? Number(new URLSearchParams(location.search).get('warp')) || 0 : 0
   }
 
+/** Не рисовать кадры, пока сцена готовится (см. warm). */
+  hold(on: boolean): void {
+    this.holding = on
+  }
+
+  /**
+   * Подготовить собранную сцену к первому кадру, не подвешивая страницу надолго: фактуры уходят
+   * в видеокарту по одной, шейдеры собираются по одному материалу (где браузер умеет — параллельно).
+   * Между порциями страница получает кадр — полоса прогресса движется честно.
+   * onProgress(готово, всего).
+   */
+  async warm(onProgress: (done: number, total: number) => void, alive: () => boolean = () => true): Promise<void> {
+    const r = this.renderer
+    const frame = () => new Promise<void>((res) => requestAnimationFrame(() => res()))
+    const texKeys = ['map', 'normalMap', 'bumpMap', 'roughnessMap', 'metalnessMap', 'alphaMap', 'emissiveMap', 'aoMap'] as const
+    const textures = new Set<THREE.Texture>()
+    /** Материал → предмет, на котором он стоит (от предмета зависит вариант шейдера). */
+    const reps = new Map<string, THREE.Object3D>()
+    const seen = (o: THREE.Object3D) => {
+      const m = (o as THREE.Mesh).material
+      if (!m) return
+      const kind = (o as THREE.InstancedMesh).isInstancedMesh ? 'i' : (o as THREE.Points).isPoints ? 'p' : (o as THREE.Line).isLine ? 'l' : (o as THREE.Sprite).isSprite ? 's' : 'm'
+      for (const mat of Array.isArray(m) ? m : [m]) {
+        for (const key of texKeys) {
+          const t = (mat as unknown as Record<string, THREE.Texture | null>)[key]
+          if (t && t.isTexture) textures.add(t)
+        }
+        const id = mat.uuid + kind
+        if (!reps.has(id)) reps.set(id, o)
+      }
+    }
+    this.scene.traverse(seen)
+    this.postScene.traverse(seen)
+    const texList = [...textures]
+    const objs = [...reps.values()]
+    const total = texList.length + objs.length
+    let done = 0
+    let t0 = performance.now()
+    const tick = async () => {
+      onProgress(++done, total)
+      if (performance.now() - t0 > 20) {
+        await frame()
+        t0 = performance.now()
+      }
+    }
+    onProgress(0, total)
+    for (const t of texList) {
+      if (!alive()) return
+      ensureDrawn(t)
+      r.initTexture(t)
+      await tick()
+    }
+    // шейдеры: освещение берётся из всей сцены, вариант — по предмету
+    for (const o of objs) {
+      if (!alive()) return
+      const post = o.parent === this.postScene
+      const mats = r.compile(o, post ? this.postCam : this.camera, post ? this.postScene : this.scene)
+      // дождаться готовности программы — без остановки страницы, если браузер собирает параллельно
+      const parallel = r.extensions.get('KHR_parallel_shader_compile') !== null
+      for (const m of mats) {
+        const prog = (r.properties.get(m) as { currentProgram?: { isReady(): boolean } }).currentProgram
+        if (!prog) continue
+        if (parallel) while (!prog.isReady()) await new Promise((res) => setTimeout(res, 8))
+        else prog.isReady()
+      }
+      await tick()
+    }
+  }
+
   /** Сменить манеру изображения. */
   setStyle(style: Style3D): void {
     const rebuild = !!style.flat !== !!this.style.flat
@@ -505,6 +579,7 @@ export class Diorama {
   /** Снять кадр сейчас же, вне общего цикла (портреты, превью). */
   renderNow(): void {
     if (!this.kit || !this.cTo || !this.pTo) return
+    if (pendingDraws()) drawPending()
     this.resize()
     this.applyPreset(this.pTo)
     this.pDirty = false
@@ -624,13 +699,21 @@ export class Diorama {
     at.y += this.pan.y
     this.camera.position.set(at.x + Math.sin(yaw) * Math.cos(pitch) * d, at.y + Math.sin(pitch) * d, at.z + Math.cos(yaw) * Math.cos(pitch) * d)
     this.camera.lookAt(at)
+    // ближняя плоскость — по расстоянию до кадра: чем она дальше, тем точнее глубина и тем меньше
+    // мерцают близко лежащие поверхности (лужа на земле, вывеска на стене)
+    const near = Math.min(12, Math.max(0.3, d * 0.25))
+    if (Math.abs(near - this.camera.near) > 0.01) {
+      this.camera.near = near
+      this.camera.updateProjectionMatrix()
+      this.post.uniforms.uNear.value = near
+    }
   }
 
   private tick = (ms: number): void => {
     this.raf = requestAnimationFrame(this.tick)
     const now = ms / 1000
     const dt = Math.min(0.1, now - this.last || 0.016)
-    if (!this.kit || !this.cTo || !this.pTo) {
+    if (!this.kit || !this.cTo || !this.pTo || this.holding) {
       this.last = now
       return
     }
@@ -639,6 +722,7 @@ export class Diorama {
     if (!busy && now - this.lastDraw < 1 / 31) return
     this.last = now
     this.lastDraw = now
+    if (pendingDraws()) drawPending()
     this.resize()
     if (this.cMix < 1) this.cMix = Math.min(1, this.cMix + dt / 1.5)
     if (this.pMix < 1) {

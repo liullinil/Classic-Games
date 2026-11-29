@@ -2,7 +2,7 @@
 
 import type { Scene3D, View3D } from '../../../src/stage3d/diorama'
 import { ARMS } from '../../../src/stage3d/doll'
-import { AGRONOM, BARBER, BEZENCHUK, BRIDE, FYODOR, GROOM, IPPOLIT, KLAVDIA, KUZNETSOVA, NYMPHS, PRUSIS, TOWNSWOMAN } from './cast'
+import { AGRONOM, BARBER, BENDIN, BEZENCHUK, BRIDE, COOP_WORKERS, DINERS, FYODOR, FYODOR_HOME, FYODOR_SKEW, FYODOR_STREET, FYODOR_TRIM, FYODOR_WILD, GROOM, IPPOLIT, KLAVDIA, KOZLOV, KUZNETSOVA, MATUSHKA, MATUSHKA_OUT, NYMPHS, PRUSIS, TOWNSWOMAN } from './cast'
 import { doll } from '../../../src/stage3d/doll'
 import { planks } from '../../../src/stage3d/textures'
 
@@ -22,6 +22,21 @@ const ALL = [
   { id: 'agro', look: AGRONOM, x: 9.9 },
   { id: 'barber', look: BARBER, x: 11 },
   { id: 'woman', look: TOWNSWOMAN, x: 12.1 },
+  // глава III
+  { id: 'fstreet', look: FYODOR_STREET, x: 13.2 },
+  { id: 'fhome', look: FYODOR_HOME, x: 14.3 },
+  { id: 'fskew', look: FYODOR_SKEW, x: 15.4 },
+  { id: 'fwild', look: FYODOR_WILD, x: 16.5 },
+  { id: 'ftrim', look: FYODOR_TRIM, x: 17.6 },
+  { id: 'mat', look: MATUSHKA, x: 18.7 },
+  { id: 'matout', look: MATUSHKA_OUT, x: 19.8 },
+  { id: 'bendin', look: BENDIN, x: 20.9 },
+  { id: 'kozlov', look: KOZLOV, x: 22 },
+  { id: 'diner1', look: DINERS[0], x: 23.1 },
+  { id: 'diner2', look: DINERS[1], x: 24.2 },
+  { id: 'diner3', look: DINERS[2], x: 25.3 },
+  { id: 'coop1', look: COOP_WORKERS[0], x: 26.4 },
+  { id: 'coop2', look: COOP_WORKERS[1], x: 27.5 },
 ]
 
 // ?dolls&cast=ipp,bez,klav,nym1 — только эти герои, плотной группой (для сравнения манер)
@@ -30,7 +45,7 @@ const ROW = pick ? pick.map((id, i) => ({ ...ALL.find((r) => r.id === id)!, x: (
 
 const views: Record<string, View3D> = {
   group: { at: [0, 0.92, 0], w: 3.1, h: 2.05, pitch: 3 },
-  faces: { at: [0, 1.53, 0.05], w: 3.0, h: 0.8, pitch: 2 }, all: { at: [0.55, 0.95, 0], w: 9.6, h: 2.4, pitch: 3 }, all2: { at: [8.8, 0.95, 0], w: 8.6, h: 2.4, pitch: 3 } }
+  faces: { at: [0, 1.53, 0.05], w: 3.0, h: 0.8, pitch: 2 }, all: { at: [0.55, 0.95, 0], w: 9.6, h: 2.4, pitch: 3 }, all2: { at: [8.8, 0.95, 0], w: 8.6, h: 2.4, pitch: 3 }, all3: { at: [20.35, 0.95, 0], w: 15.8, h: 2.6, pitch: 3 } }
 for (const r of ROW) {
   const top = r.look.h
   views[r.id] = { at: [r.x, top * 0.52, 0], w: 1.0, h: top * 1.12, pitch: 3 }

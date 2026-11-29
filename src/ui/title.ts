@@ -6,6 +6,7 @@ import { h } from './dom'
 export interface TitleActions {
   resume(): void
   newGame(): void
+  load(): void
   chapters(): void
   about(): void
 }
@@ -51,13 +52,11 @@ export class TitleScreen {
     this.menu.innerHTML = ''
     const btn = (label: string, fn: () => void, cls = '', note = '') =>
       h('button', { class: `t-btn ${cls}`, type: 'button', onclick: fn }, h('span', null, label), note ? h('small', null, note) : null)
-    if (info.hasSave) {
-      this.menu.append(btn('Продолжить', this.act.resume, 'primary', info.where))
-      this.menu.append(btn('Оглавление', this.act.chapters))
-      this.menu.append(btn('Начать заново', this.act.newGame))
-    } else {
-      this.menu.append(btn('Читать', this.act.newGame, 'primary', `Глава ${this.book.chapters[0].num}`))
-    }
+    if (info.hasSave) this.menu.append(btn('Продолжить', this.act.resume, 'primary', info.where))
+    else this.menu.append(btn('Читать', this.act.newGame, 'primary', `Глава ${this.book.chapters[0].num}`))
+    this.menu.append(btn('Загрузить', this.act.load))
+    this.menu.append(btn('Выбрать главу', this.act.chapters))
+    if (info.hasSave) this.menu.append(btn('Начать заново', this.act.newGame))
     this.menu.append(btn('Об игре', this.act.about))
   }
 }

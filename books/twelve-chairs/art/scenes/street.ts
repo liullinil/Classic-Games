@@ -731,6 +731,8 @@ export const street: SceneDef = {
     supper: [1280, 340, 640, 520],
     moonbez: [880, 60, 700, 860],
     walk: [760, 440, 680, 520],
+    // глава III
+    fyodor: [700, 380, 760, 560],
   },
   hotspots: {
     nymph: [210, 590],

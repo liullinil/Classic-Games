@@ -153,10 +153,30 @@ export function pegHeadPart(L: DollLook, D: Dims): Part {
   }
   if (L.beard) {
     const bs = L.beard.size ?? 1
+    const st = L.beard.style
     const b = new Clay(L.beard.color)
     b.k = r(0.02)
-    b.ell(v(0, cy - 0.06, 0.055), v(0.075, 0.06 * bs, 0.06), { op: 'add', pat: PAT.hair })
-    if (L.beard.style === 'spade') b.ell(v(0, cy - 0.105 * bs, 0.06), v(0.042, 0.05 * bs, 0.04), { pat: PAT.hair })
+    const H = { pat: PAT.hair }
+    // борода спускается на грудь: верх — у подбородка, низ лежит поверх груди (иначе её прячет корпус)
+    if (st === 'wild') {
+      // «небольшая дикая бородка»: короткая, клочьями
+      b.ell(v(0, cy - 0.08, 0.074), v(0.068, 0.05 * bs, 0.056), { op: 'add', ...H })
+      const tufts: [number, number, number, number][] = [
+        [-0.036, -0.114, 0.09, 0.022],
+        [0.01, -0.126, 0.096, 0.024],
+        [0.044, -0.108, 0.088, 0.02],
+        [-0.06, -0.09, 0.07, 0.018],
+        [0.064, -0.082, 0.068, 0.017],
+        [-0.014, -0.14, 0.09, 0.016],
+      ]
+      for (const [x, y, z, rr] of tufts) b.sphere(v(x, cy + y * bs, z), r(rr * bs), { ...H, k: r(0.008) })
+    } else {
+      b.ell(v(0, cy - 0.066, 0.07), v(0.078, 0.062 * bs, 0.062), { op: 'add', ...H })
+      if (st === 'spade' || st === 'skew') b.ell(v(0, cy - 0.125 * bs, 0.1), v(0.054, 0.064 * bs, 0.035), H)
+      else b.ell(v(0, cy - 0.105 * bs, 0.092), v(0.068, 0.046 * bs, 0.037), H)
+      // «скошенной на один бок»: срез наискось — справа выстрижено почти до усов, слева осталось длинным
+      if (st === 'skew') b.box(v(0.118, cy - 0.271, 0.08), v(0.3, 0.3, 0.3), 0, { op: 'scut', k: r(0.01), rot: [0, 0, 45] })
+    }
     b.box(v(0, cy + 0.02, 0.05), v(0.4, 0.1, 0.4), 0, { op: 'scut', k: r(0.02) })
     c.group(b, { op: 'smooth', k: r(0.008) })
   }
@@ -180,10 +200,17 @@ export function pegStachePart(L: DollLook, D: Dims): Part {
     })
   } else if (st.style === 'tufts') {
     c.sym((g) => c.sphere(v(g * 0.018 * z, -0.024, 0.104), r(0.012 * z), { ...P, op: 'add' }))
+  } else if (st.style === 'long') {
+    // «нелепо длинные усы»: торчат далеко за щёки
+    c.sym((g) => {
+      c.cone(v(g * 0.006, -0.024, 0.108), v(g * 0.075 * z, -0.03, 0.09), r(0.011), r(0.007), { ...P, op: 'add' })
+      c.cone(v(g * 0.075 * z, -0.03, 0.09), v(g * 0.15 * z, -0.04, 0.05), r(0.007), r(0.0035), P)
+    })
   } else {
     c.ell(v(0, -0.024, 0.106), v(0.026 * z, 0.009, 0.012), { ...P, op: 'add' })
   }
-  return { clay: c, lo: v(-0.07, -0.07, 0.07), hi: v(0.07, 0.0, 0.13), step: r(0.0032), pivot: v(0, -0.022, 0.104) }
+  const X = st.style === 'long' ? 0.17 * z : 0.07
+  return { clay: c, lo: v(-X, -0.07, st.style === 'long' ? 0.03 : 0.07), hi: v(X, 0.0, 0.13), step: r(0.0032), pivot: v(0, -0.022, 0.104) }
 }
 
 /** Ручка: плечо или предплечье — гладкий валик в цвет одежды. */

@@ -17,6 +17,8 @@
 VAR pred = 0
 VAR delo = 0
 VAR dym = 0
+// «стяжатель» — голос отца Федора (глава III)
+VAR styazh = 0
 // «бонжур» или «гут морген» — с чем проснулся Ипполит Матвеевич
 VAR mood = "bonjour"
 // какой гроб заказан в первый раз: "pine" — сосновый, "glaze" — пытался заказать глазетовый
@@ -24,5 +26,6 @@ VAR coffin = "pine"
 
 INCLUDE ch01.ink
 INCLUDE ch02.ink
+INCLUDE ch03.ink
 
 -> ch1

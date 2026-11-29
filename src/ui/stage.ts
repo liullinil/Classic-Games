@@ -12,12 +12,17 @@ interface Cam {
   s: number
 }
 
+let hasWebgl2: boolean | null = null
 function webgl2(): boolean {
+  if (hasWebgl2 !== null) return hasWebgl2
   try {
-    return !!document.createElement('canvas').getContext('webgl2')
+    const gl = document.createElement('canvas').getContext('webgl2')
+    hasWebgl2 = !!gl
+    gl?.getExtension('WEBGL_lose_context')?.loseContext()
   } catch {
-    return false
+    hasWebgl2 = false
   }
+  return hasWebgl2
 }
 
 /** Заранее подгрузить объёмный движок и вылепить всех кукол книги — пока игрок читает заставку. */
@@ -25,14 +30,24 @@ export function warmup(book: BookDef): void {
   if (!book.scenes3d || !webgl2()) return
   void Promise.all([import('../stage3d/doll'), book.scenes3d()]).then(([dl, scenes]) => {
     const looks = Object.values(scenes).flatMap((sc) => sc.cast ?? [])
-    return dl.prepareLooks(looks)
+    const beasts = Object.values(scenes).flatMap((sc) => sc.beasts ?? [])
+    return dl.prepareLooks(looks, { beasts })
   })
 }
+
+const frames = (n = 1) =>
+  new Promise<void>((res) => {
+    const step = () => (--n <= 0 ? res() : requestAnimationFrame(step))
+    requestAnimationFrame(step)
+  })
 
 export class Stage {
   readonly el: HTMLElement
   onTap: (() => void) | null = null
   onHot: ((index: number) => void) | null = null
+  /** Сцена готовится (лепка кукол, постройка, проявка): на это время ввод игрока не принимается. */
+  busy = false
+  onBusy: ((busy: boolean) => void) | null = null
 
   private readonly holder: HTMLElement
   private readonly hots3d: HTMLElement
@@ -40,6 +55,10 @@ export class Stage {
   private readonly clockEl: HTMLElement
   private readonly speakerEl: HTMLElement
   private readonly toastsEl: HTMLElement
+  private readonly loadEl: HTMLElement
+  private readonly loadCap: HTMLElement
+  private readonly loadPct: HTMLElement
+  private readonly loadBar: HTMLElement
   private sceneEl: HTMLElement | null = null
   private def: SceneDef | null = null
   private def3: Scene3D | null = null
@@ -50,11 +69,16 @@ export class Stage {
   private three: {
     Diorama: typeof Diorama
     scenes: Record<string, Scene3D>
-    prepare: (looks: NonNullable<Scene3D['cast']>) => Promise<void>
-    ready: (looks: NonNullable<Scene3D['cast']>) => boolean
+    prepare: (looks: NonNullable<Scene3D['cast']>, o?: { urgent?: boolean; onProgress?: (done: number, total: number) => void; beasts?: Scene3D['beasts'] }) => Promise<void>
+    ready: (looks: NonNullable<Scene3D['cast']>, beasts?: Scene3D['beasts']) => boolean
   } | null = null
-  /** Сцена, чьи куклы сейчас лепятся. */
+  /** Сцена, которая сейчас готовится к показу. */
   private preparing: Scene3D | null = null
+  /** Номер подготовки: устаревшая (сцену успели сменить) молча прекращается. */
+  private prepToken = 0
+  private busyTimer = 0
+  /** Метки предметов последнего выбора — чтобы поставить их, когда сцена будет готова. */
+  private lastHots: UIChoice[] = []
   private loading3d = false
   private lastView: ViewState | null = null
   private cam: Cam = { x: 0, y: 0, s: 1 }
@@ -75,6 +99,20 @@ export class Stage {
     this.clockEl = h('div', { class: 'clock', hidden: true })
     this.speakerEl = h('div', { class: 'speaker', hidden: true })
     this.toastsEl = h('div', { class: 'toasts', 'aria-live': 'polite' })
+    this.loadCap = h('div', { class: 'load-cap' })
+    this.loadPct = h('div', { class: 'load-pct' })
+    this.loadBar = h('i')
+    this.loadEl = h(
+      'div',
+      { class: 'stage-load', hidden: true, role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-label': 'Сцена готовится' },
+      h(
+        'div',
+        { class: 'load-box' },
+        h('div', { class: 'load-head' }, h('div', { class: 'load-title' }, 'Готовим сцену'), this.loadPct),
+        h('div', { class: 'load-bar' }, this.loadBar),
+        this.loadCap,
+      ),
+    )
     this.el = h(
       'div',
       { class: 'stage' },
@@ -83,6 +121,7 @@ export class Stage {
       this.fade,
       h('div', { class: 'stage-grain' }),
       h('div', { class: 'stage-ui' }, this.clockEl, this.speakerEl, this.toastsEl),
+      this.loadEl,
     )
     if (this.webgl) this.el.classList.add('photo')
     new ResizeObserver(() => this.layout(true)).observe(this.el)
@@ -93,23 +132,7 @@ export class Stage {
   apply(view: ViewState, opts: { instant?: boolean; sceneChanged?: boolean } = {}): void {
     this.lastView = view
     if (this.webgl && !this.three) this.load3d()
-    let def3 = this.three && view.scene ? (this.three.scenes[view.scene] ?? null) : null
-    // куклы ещё лепятся — сцену покажем, как только они будут готовы
-    if (def3?.cast && this.three && !this.three.ready(def3.cast)) {
-      if (this.preparing !== def3) {
-        this.preparing = def3
-        const wanted = def3
-        void this.three.prepare(def3.cast).then(() => {
-          if (this.preparing === wanted) this.preparing = null
-          if (this.lastView?.scene === wanted.id) this.apply(this.lastView, { instant: true, sceneChanged: this.def3 !== wanted })
-        })
-      }
-      if (this.def3) {
-        this.camName = view.cam || 'wide'
-        return
-      }
-      def3 = null
-    }
+    const def3 = this.three && view.scene ? (this.three.scenes[view.scene] ?? null) : null
     this.camName = view.cam || 'wide'
     this.tempName = null
     this.clockEl.hidden = !view.clock
@@ -117,25 +140,26 @@ export class Stage {
     this.holder.classList.toggle('blurred', view.flags.blur === '1')
 
     if (def3) {
-      // объёмная сцена
-      if (this.sceneEl) this.swapScene(null, true)
-      this.dio ??= this.makeDiorama()
-      let instant = !!opts.instant
+      // объёмная сцена: новую сперва готовим (с полосой прогресса), потом показываем
       if (this.def3 !== def3 || opts.sceneChanged) {
-        if (!opts.instant) this.flash()
-        this.dio.load(def3)
-        this.def3 = def3
-        this.clearHots()
-        instant = true
+        if (this.preparing !== def3 || opts.sceneChanged) void this.prepare3d(def3, !!opts.instant)
+        return
       }
+      if (this.preparing || !this.dio) return
       this.dio.canvas.hidden = false
       this.dio.setFlags(view.flags)
-      this.dio.setTime(view.time, instant)
-      this.dio.setView(this.camName, instant)
+      this.dio.setTime(view.time, !!opts.instant)
+      this.dio.setView(this.camName, !!opts.instant)
       return
     }
 
     // плоская иллюстрация
+    if (this.preparing) this.cancelPrepare()
+    // объёмный движок ещё грузится — пока видна плоская картинка, но играть дальше рано
+    if (this.webgl && !this.three && view.scene) {
+      this.setBusy(true)
+      this.showLoad('Загружаем декорации', null)
+    }
     this.def3 = null
     if (this.dio) this.dio.canvas.hidden = true
     const def = view.scene ? (this.book.scenes[view.scene] ?? null) : null
@@ -150,6 +174,119 @@ export class Stage {
     this.layout(!!opts.instant)
   }
 
+  /**
+   * Приготовить объёмную сцену к показу. Всё тяжёлое идёт по шагам, и каждый шаг честно виден на полосе:
+   * куклы лепятся в фоновых потоках (готово / всего частей), декорации строятся (один шаг — страница
+   * на это время замирает), фактуры и шейдеры уходят в видеокарту порциями между кадрами.
+   * Пока сцена готовится, ввод игрока не принимается — касания «вслепую» не засчитываются.
+   */
+  private async prepare3d(def3: Scene3D, instant: boolean): Promise<void> {
+    const three = this.three!
+    const token = ++this.prepToken
+    const alive = () => token === this.prepToken
+    this.preparing = def3
+    this.setBusy(true)
+    const cast = def3.cast ?? []
+    const beasts = def3.beasts ?? []
+    const needDolls = cast.length + beasts.length > 0 && !three.ready(cast, beasts)
+    const T: Record<string, number> = { start: performance.now() }
+    // доли шагов: лепка — самая долгая; постройка и проявка — поровну
+    const W = needDolls ? { dolls: 0.6, build: 0.25, warm: 0.15 } : { dolls: 0, build: 0.6, warm: 0.4 }
+    if (needDolls) {
+      this.showLoad('Лепим кукол', 0)
+      await three.prepare(cast, {
+        beasts,
+        urgent: true,
+        onProgress: (d, n) => {
+          if (alive()) this.showLoad(`Лепим кукол · ${d} из ${n}`, (W.dolls * d) / Math.max(1, n))
+        },
+      })
+      if (!alive()) return
+    }
+    T.dolls = performance.now()
+    this.showLoad('Строим декорации', W.dolls)
+    // дать полосе прорисоваться: постройка займёт поток целиком
+    await frames(2)
+    if (!alive()) return
+    T.paint = performance.now()
+    if (this.sceneEl) this.swapScene(null, true)
+    this.dio ??= this.makeDiorama()
+    this.dio.hold(true)
+    this.dio.load(def3)
+    this.def3 = def3
+    this.clearHots()
+    const v = this.lastView
+    this.dio.canvas.hidden = false
+    this.dio.setFlags(v?.flags ?? {})
+    this.dio.setTime(v?.time ?? null, true)
+    this.dio.setView(this.camName, true)
+    T.build = performance.now()
+    this.showLoad('Проявляем снимок', W.dolls + W.build)
+    await frames(1)
+    if (!alive()) return
+    await this.dio.warm((d, n) => {
+      if (alive()) this.showLoad(`Проявляем снимок · ${d} из ${n}`, W.dolls + W.build + (W.warm * d) / Math.max(1, n))
+    }, alive)
+    if (!alive()) return
+    T.warm = performance.now()
+    // первый кадр: тени собирают свои шейдеры — последний шаг, тоже на полосе
+    this.showLoad('Печатаем кадр', 0.98)
+    await frames(1)
+    if (!alive()) return
+    this.dio.hold(false)
+    this.dio.renderNow()
+    T.first = performance.now()
+    if (import.meta.env.DEV) {
+      const ms = (a: string, b: string) => Math.round(T[b] - T[a])
+      const rec = { scene: def3.id, dolls: ms('start', 'dolls'), paint: ms('dolls', 'paint'), build: ms('paint', 'build'), warm: ms('build', 'warm'), first: ms('warm', 'first') }
+      ;((window as unknown as { __prep: unknown[] }).__prep ??= []).push(rec)
+      console.info('[сцена]', JSON.stringify(rec))
+    }
+    this.preparing = null
+    this.setHotspots(this.lastHots)
+    this.hideLoad()
+    if (!instant) this.flash()
+    // портреты-фотокарточки говорящих снимаются, когда сцена уже показана
+    window.setTimeout(() => void this.shootFaces(), 600)
+    // касания, накопившиеся, пока страница стояла, придут сейчас — их не засчитываем
+    window.clearTimeout(this.busyTimer)
+    this.busyTimer = window.setTimeout(() => {
+      if (alive()) this.setBusy(false)
+    }, 320)
+  }
+
+  private cancelPrepare(): void {
+    this.prepToken++
+    this.preparing = null
+    this.dio?.hold(false)
+    this.hideLoad()
+    this.setBusy(false)
+  }
+
+  private setBusy(on: boolean): void {
+    if (on) window.clearTimeout(this.busyTimer)
+    if (this.busy === on) return
+    this.busy = on
+    this.el.classList.toggle('preparing', on)
+    this.onBusy?.(on)
+  }
+
+  /** Полоса подготовки: доля 0…1 или null — пока неизвестно сколько (грузится по сети). */
+  private showLoad(caption: string, part: number | null): void {
+    this.loadEl.hidden = false
+    this.loadEl.classList.toggle('unknown', part === null)
+    this.loadCap.textContent = caption
+    const pct = part === null ? '' : String(Math.round(Math.min(1, Math.max(0, part)) * 100))
+    this.loadPct.textContent = pct ? pct + ' %' : ''
+    this.loadBar.style.width = part === null ? '' : pct + '%'
+    if (pct) this.loadEl.setAttribute('aria-valuenow', pct)
+    else this.loadEl.removeAttribute('aria-valuenow')
+  }
+
+  private hideLoad(): void {
+    this.loadEl.hidden = true
+  }
+
   /** Подгрузить объёмный движок; пока он грузится, показывается плоская иллюстрация. */
   private load3d(): void {
     if (this.loading3d || !this.book.scenes3d) return
@@ -157,12 +294,13 @@ export class Stage {
     Promise.all([import('../stage3d/diorama'), import('../stage3d/doll'), this.book.scenes3d()])
       .then(([m, dl, scenes]) => {
         this.three = { Diorama: m.Diorama, scenes, prepare: dl.prepareLooks, ready: dl.looksReady }
-        void this.shootFaces()
         if (this.lastView) this.apply(this.lastView, { instant: true, sceneChanged: true })
       })
       .catch((e) => {
         console.warn('[3d] объёмные сцены не загрузились', e)
         this.webgl = false
+        this.hideLoad()
+        this.setBusy(false)
       })
   }
 
@@ -175,8 +313,11 @@ export class Stage {
   }
 
   /** Снять портреты-фотокарточки с лиц кукол — один раз за сеанс. */
+  private facesStarted = false
+
   private async shootFaces(): Promise<void> {
-    if (!this.book.faces3d || Object.keys(faces).length) return
+    if (!this.book.faces3d || Object.keys(faces).length || this.facesStarted) return
+    this.facesStarted = true
     try {
       const [{ renderFaces }, looks] = await Promise.all([import('../stage3d/portrait'), this.book.faces3d()])
       Object.assign(faces, await renderFaces(looks))
@@ -311,7 +452,9 @@ export class Stage {
   }
 
   setHotspots(list: UIChoice[]): void {
+    this.lastHots = list
     this.clearHots()
+    if (this.preparing) return
     if (this.def3) {
       for (const c of list) {
         const pos = c.kind === 'hot' && c.hot ? this.def3.hotspots[c.hot] : undefined
@@ -437,7 +580,7 @@ export class Stage {
       const wasTap = !moved
       start = null
       this.el.classList.remove('dragging')
-      if (wasTap && e.type === 'pointerup') this.onTap?.()
+      if (wasTap && e.type === 'pointerup' && !this.busy) this.onTap?.()
     }
     this.el.addEventListener('pointerup', end)
     this.el.addEventListener('pointercancel', end)

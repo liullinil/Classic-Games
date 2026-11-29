@@ -52,10 +52,17 @@ export async function renderFaces(looks: Record<string, DollLook>, size = 256): 
       views,
       hotspots: {},
     }
+    const frame = () => new Promise<void>((res) => requestAnimationFrame(() => res()))
+    dio.hold(true)
     dio.load(scene)
     dio.setTime('studio', true)
+    dio.setView(ids[0], true)
+    // шейдеры — порциями, снимки — по одному за кадр: игра в это время не замирает
+    await frame()
+    await dio.warm(() => undefined)
     const out: Record<string, string> = {}
     for (const id of ids) {
+      await frame()
       dio.setView(id, true)
       dio.renderNow()
       out[id] = dio.canvas.toDataURL('image/jpeg', 0.86)
