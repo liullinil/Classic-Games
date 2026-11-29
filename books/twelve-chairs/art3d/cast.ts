@@ -393,6 +393,8 @@ const SPECTRUM = '#7b4fb8'
 export const IPPOLIT_SPECTRUM: DollLook = { ...IPPOLIT, id: 'ipp-spectrum', hair: { color: SPECTRUM, style: 'crop' }, brows: SPECTRUM, stache: { color: SPECTRUM, style: 'walrus', size: 1.18 } }
 /** Обритый Остапом (гл. VII и дальше): голова и лицо бритые, без усов, пенсне остаётся. */
 export const IPPOLIT_BALD: DollLook = { ...IPPOLIT, id: 'ipp-bald', hair: undefined, brows: undefined, stache: undefined, stubble: undefined }
+/** В Москве (гл. XVI и дальше): бритоголовый, в пиджачке и лунном жилете, «касторовая шляпа». */
+export const IPPOLIT_BALD_HAT: DollLook = { ...IPPOLIT_BALD, id: 'ipp-bald-hat', hat: { type: 'felt', color: '#5b4c3e', band: '#2c241e', stains: true } }
 export const IPPOLIT_BALD_COAT: DollLook = { ...IPPOLIT_COAT, id: 'ipp-bald-coat', hair: undefined, brows: undefined, stache: undefined, stubble: undefined }
 
 // ───────────── Остап Бендер ─────────────
@@ -566,6 +568,7 @@ export const KOROB: DollLook = {
 
 /** Гл. XXIII: «у которого на голове уже пророс серебряный газончик»; баронские сапоги, лунный жилет. */
 export const IPPOLIT_LAWN: DollLook = { ...IPPOLIT, id: 'ipp-lawn', hair: { color: '#c9ccc9', style: 'crop' }, brows: '#b9bcb9', stache: undefined, stubble: undefined }
+export const IPPOLIT_LAWN_HAT: DollLook = { ...IPPOLIT_LAWN, id: 'ipp-lawn-hat', hat: IPPOLIT_BALD_HAT.hat }
 /** Гл. XXXIII: «Отросшие слегка усы». */
 export const IPPOLIT_REGROWN: DollLook = { ...IPPOLIT_LAWN, id: 'ipp-regrown', stache: { color: '#c3c6c3', style: 'brush', size: 0.85 } }
 /** Гл. XXXV–XXXVI: «рваный люстриновый пиджак» — нищий у Провала. */
