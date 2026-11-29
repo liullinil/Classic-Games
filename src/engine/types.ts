@@ -102,6 +102,8 @@ export interface ViewState {
   flags: Record<string, string>
   /** Подпись «дата · час» в углу сцены. */
   clock: string | null
+  /** Этот шаг — монтажный стык (`# cam: вид cut`): камера встаёт сразу, без перелёта. */
+  cut?: boolean
 }
 
 export interface LogEntry {

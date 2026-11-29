@@ -199,7 +199,7 @@ export class Stage {
       }
       if (this.preparing || !this.dio) return
       this.dio.canvas.hidden = false
-      const cut = !!opts.section
+      const cut = !!opts.section || !!view.cut
       if (cut && !opts.instant) this.flash()
       this.dio.setFlags(view.flags)
       this.dio.setTime(view.time, !!opts.instant || cut)

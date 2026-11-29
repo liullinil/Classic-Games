@@ -375,6 +375,8 @@ export class Game {
     const style: LineStyle = {}
     let viewChanged = false
     let sceneChanged = false
+    // монтажный стык действует один шаг
+    if (this.view.cut) this.view = { ...this.view, cut: undefined }
     // эффекты запускаются после смены сцены, даже если тег fx стоит раньше тега scene
     const effects: string[] = []
     for (const raw of tags) {
@@ -406,11 +408,14 @@ export class Game {
           this.view = { ...this.view, clock: val || null }
           viewChanged = true
           break
-        case 'cam':
-          this.view = { ...this.view, cam: val || 'wide' }
+        case 'cam': {
+          // cam: <вид> [cut] — cut: монтажный стык вместо перелёта камеры (дальние места, сквозь стены)
+          const [name, mode] = val.split(/\s+/)
+          this.view = { ...this.view, cam: name || 'wide', cut: mode === 'cut' || undefined }
           viewChanged = true
-          this.checkView(val)
+          this.checkView(name ?? '')
           break
+        }
         case 'set': {
           const flags = { ...this.view.flags }
           for (const pair of val.split(/[,\s]+/).filter(Boolean)) {
