@@ -6,7 +6,7 @@ import { AGRONOM, BARBER, BEZENCHUK, BRIDE, FYODOR, GROOM, IPPOLIT, KLAVDIA, KUZ
 import { doll } from '../../../src/stage3d/doll'
 import { planks } from '../../../src/stage3d/textures'
 
-const ROW = [
+const ALL = [
   { id: 'ipp', look: { ...IPPOLIT, id: 'ipp-hat', hat: { type: 'felt' as const, color: '#5b4c3e', band: '#2c241e', stains: true } }, x: -3.3 },
   { id: 'ippbare', look: IPPOLIT, x: -2.2 },
   { id: 'bez', look: BEZENCHUK, x: -1.1 },
@@ -24,7 +24,13 @@ const ROW = [
   { id: 'woman', look: TOWNSWOMAN, x: 12.1 },
 ]
 
-const views: Record<string, View3D> = { all: { at: [0.55, 0.95, 0], w: 9.6, h: 2.4, pitch: 3 }, all2: { at: [8.8, 0.95, 0], w: 8.6, h: 2.4, pitch: 3 } }
+// ?dolls&cast=ipp,bez,klav,nym1 — только эти герои, плотной группой (для сравнения манер)
+const pick = new URLSearchParams(location.search).get('cast')?.split(',') ?? null
+const ROW = pick ? pick.map((id, i) => ({ ...ALL.find((r) => r.id === id)!, x: (i - (pick.length - 1) / 2) * 0.72 })) : ALL
+
+const views: Record<string, View3D> = {
+  group: { at: [0, 0.92, 0], w: 3.1, h: 2.05, pitch: 3 },
+  faces: { at: [0, 1.53, 0.05], w: 3.0, h: 0.8, pitch: 2 }, all: { at: [0.55, 0.95, 0], w: 9.6, h: 2.4, pitch: 3 }, all2: { at: [8.8, 0.95, 0], w: 8.6, h: 2.4, pitch: 3 } }
 for (const r of ROW) {
   const top = r.look.h
   views[r.id] = { at: [r.x, top * 0.52, 0], w: 1.0, h: top * 1.12, pitch: 3 }

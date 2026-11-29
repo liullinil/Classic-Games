@@ -3,6 +3,7 @@
 //
 // Кукла стоит лицом к +Z; её левая сторона — +X. Единицы — метры.
 
+import { pegArmPart, pegBasePart, pegHandPart, pegHeadPart, pegStachePart, pegTorsoPart } from './peg'
 import { Clay, type P3 } from './sculpt'
 
 // ───────────── внешность ─────────────
@@ -139,26 +140,51 @@ export interface Dims {
   headY: number
 }
 
-export function dims(L: DollLook): Dims {
+export function dims(L: DollLook, man: Manner = 'detailed'): Dims {
   const s = L.h / 1.75
-  const w = s * (L.build ?? 1) * (L.female ? 0.9 : 1)
+  const toy = man !== 'detailed'
+  const legK = toy ? 0.84 : 1
+  const w = s * (L.build ?? 1) * (L.female ? 0.9 : 1) * (toy ? 1.07 : 1)
+  const thigh = 0.43 * s * legK
+  const shin = 0.405 * s * legK
+  const ankle = 0.07 * s
   return {
     s,
     w,
-    limb: s * (1 - 0.2 * (L.thin ?? 0)) * (1 + 0.15 * (L.belly ?? 0)),
-    hipY: 0.905 * s,
+    limb: s * (1 - 0.2 * (L.thin ?? 0) * (toy ? 0.5 : 1)) * (1 + 0.15 * (L.belly ?? 0)) * (toy ? 1.14 : 1),
+    hipY: ankle + thigh + shin,
     hipX: 0.088 * w * (L.female ? 1.12 : 1),
-    thigh: 0.43 * s,
-    shin: 0.405 * s,
-    ankle: 0.07 * s,
+    thigh,
+    shin,
+    ankle,
     waist: 0.1 * s,
     shY: 0.43 * s,
     shX: 0.178 * w,
-    upper: 0.295 * s,
-    fore: 0.26 * s,
+    upper: 0.295 * s * (toy ? 0.9 : 1),
+    fore: 0.26 * s * (toy ? 0.9 : 1),
     headY: 0.585 * s,
   }
 }
+
+/**
+ * Манера кукол: detailed — подробная лепка; film — «кукольный фильм» (крупная голова и глаза, мягкие черты);
+ * wood — деревянная игрушка (гладко, глаза-точки); puppet — расписная марионетка (нарисованные глаза,
+ * брови, румянец); plaster — гипсовые фигурки (одноцветно); minimal — лицо без черт: его додумывает игрок,
+ * героев различают силуэт, головные уборы и одна-две приметы; peg — деревянные куколки-кегли (peg.ts).
+ */
+export type Manner = 'detailed' | 'film' | 'wood' | 'puppet' | 'plaster' | 'minimal' | 'peg'
+let manner: Manner = ((globalThis as { __dollManner?: Manner }).__dollManner as Manner) || 'peg'
+export function setManner(m: Manner): void {
+  manner = m
+}
+export function getManner(): Manner {
+  return manner
+}
+/** Манера той части, которая лепится сейчас (задаётся в buildPart). */
+let M: Manner = 'detailed'
+/** Условные манеры: без мелкой лепки лица, кисти — «варежкой». */
+export const isSimple = (m: Manner) => m === 'wood' || m === 'puppet' || m === 'plaster' || m === 'minimal' || m === 'peg'
+const simple = () => isSimple(M)
 
 /** Узоры, которые понимает материал куклы (номер — атрибут вершины). */
 export const PAT = { cloth: 1, stars: 2, stripes: 3, shiny: 4, skin: 5, metal: 6, hair: 7, leather: 8, fur: 9 }
@@ -201,6 +227,8 @@ export function headPart(L: DollLook, D: Dims): Part {
   const c = new Clay(skin)
   c.k = r(0.012)
   const SK = PAT.skin
+  if (simple()) return simpleHead(L, D, c)
+  const film = M === 'film'
   // череп и лицевая масса
   c.ell(v(0, 0.066, -0.014), v(0.074, 0.089, 0.097), { op: 'add', pat: SK })
   c.ell(v(0, 0.035, 0.03), v(0.066, 0.086 * fl, 0.062), { k: r(0.034), pat: SK })
@@ -218,10 +246,11 @@ export function headPart(L: DollLook, D: Dims): Part {
   // надбровье и глазницы
   const brow = F.brow ?? 0.3
   c.capsule(v(-0.04, 0.05, 0.081), v(0.04, 0.05, 0.081), r(0.011 + brow * 0.004), { k: r(0.016), pat: SK })
-  c.sym((g) => c.sphere(v(g * 0.031, 0.028, 0.094), r(0.019), { op: 'scut', k: r(0.011) }))
+  if (film) c.sym((g) => c.sphere(v(g * 0.034, 0.028, 0.1), r(0.024), { op: 'scut', k: r(0.012) }))
+  else c.sym((g) => c.sphere(v(g * 0.031, 0.028, 0.094), r(0.019), { op: 'scut', k: r(0.011) }))
   // веки снизу, мешки под глазами
-  const bags = F.bags ?? 0
-  c.sym((g) => c.ell(v(g * 0.031, 0.0185 - bags * 0.004, 0.0825), v(0.0135, 0.0045 + bags * 0.0024, 0.0062 + bags * 0.0012), { k: r(0.004), pat: SK }))
+  const bags = film ? 0 : (F.bags ?? 0)
+  c.sym((g) => c.ell(v(g * (film ? 0.034 : 0.031), (film ? 0.012 : 0.0185) - bags * 0.004, film ? 0.086 : 0.0825), v(0.0135, 0.0045 + bags * 0.0024, 0.0062 + bags * 0.0012), { k: r(0.004), pat: SK }))
   // нос: спинка, кончик, крылья, ноздри
   const N = F.nose ?? {}
   const nl = N.len ?? 1
@@ -240,13 +269,15 @@ export function headPart(L: DollLook, D: Dims): Part {
   c.capsule(v(-0.019, -0.0405, 0.104), v(0.019, -0.0405, 0.104), r(0.0017), { op: 'scut', k: r(0.0025) })
   // щетина — до губ, чтобы губы легли поверх
   if (L.stubble) {
-    c.ell(v(0, -0.052, 0.05), v(0.062 * jw, 0.042, 0.062), { op: 'paint', col: mix(skin, L.stubble, 0.42), pat: SK })
-    c.ell(v(0, -0.027, 0.1), v(0.026, 0.008, 0.02), { op: 'paint', col: mix(skin, L.stubble, 0.42), pat: SK })
+    const stub = mix(skin, L.stubble, film ? 0.18 : 0.42)
+    c.ell(v(0, -0.052, 0.05), v(0.062 * jw, 0.042, 0.062), { op: 'paint', col: stub, pat: SK })
+    c.ell(v(0, -0.027, 0.1), v(0.026, 0.008, 0.02), { op: 'paint', col: stub, pat: SK })
   }
+  if (film) c.sym((g) => c.ell(v(g * 0.045, -0.006, 0.07), v(0.024, 0.017, 0.03), { op: 'paint', col: mix(skin, '#d97a6a', 0.32), pat: SK }))
   c.ell(v(0, -0.0355, 0.1), v(0.019, 0.0052, 0.01), { op: 'paint', col: lips, pat: SK })
   c.ell(v(0, -0.0458, 0.097), v(0.0162, 0.0058, 0.01), { op: 'paint', col: lips, pat: SK })
   // морщины
-  const age = F.age ?? 0
+  const age = film ? 0 : (F.age ?? 0)
   if (age > 0.2) {
     c.sym((g) => c.capsule(v(g * 0.017, -0.006, 0.106), v(g * 0.03, -0.04, 0.094), r(0.0019), { op: 'scut', k: r(0.003) }))
     c.bump(v(0, 0.085, 0.08), r(0.04), (x, y) => {
@@ -259,7 +290,8 @@ export function headPart(L: DollLook, D: Dims): Part {
   // уши
   const ears = F.ears ?? 0
   c.sym((g) => {
-    c.ell(v(g * 0.077, 0.02, -0.012), v(0.0115, 0.031, 0.0185), { rot: [0, g * (10 + ears * 26), 0], k: r(0.006), pat: SK })
+    const es = film ? 0.82 : 1
+    c.ell(v(g * 0.077, 0.02, -0.012), v(0.0115 * es, 0.031 * es, 0.0185 * es), { rot: [0, g * (10 + ears * 26), 0], k: r(0.006), pat: SK })
     c.sphere(v(g * 0.078, -0.006, -0.008), r(0.0072), { k: r(0.004), pat: SK })
     c.ell(v(g * (0.084 + ears * 0.006), 0.019, -0.006), v(0.0062, 0.019, 0.011), { op: 'scut', k: r(0.003), rot: [0, g * (10 + ears * 26), 0] })
   })
@@ -283,6 +315,55 @@ export function headPart(L: DollLook, D: Dims): Part {
     c.group(b, { op: 'smooth', k: r(0.006) })
   }
   return { clay: c, lo: v(-0.108, -0.175, -0.125), hi: v(0.108, 0.19, 0.145), step: r(0.0047) }
+}
+
+/** Условная голова: гладкая, без мелкой лепки; глаза и брови кукле дорисовывает doll.ts. */
+function simpleHead(L: DollLook, D: Dims, c: Clay): Part {
+  const s = D.s
+  const F = L.face ?? {}
+  const fl = F.long ?? 1
+  const jw = F.jaw ?? 1
+  const v = (x: number, y: number, z: number): P3 => [x * s, y * s, z * s]
+  const r = (n: number) => n * s
+  const SK = PAT.skin
+  c.k = r(0.02)
+  c.ell(v(0, 0.048, 0.004), v(0.079, 0.1, 0.09), { op: 'add', pat: SK })
+  c.ell(v(0, -0.02 * fl, 0.022), v(0.062 * jw, 0.066 * fl, 0.07), { k: r(0.045), pat: SK })
+  if (F.double) c.ell(v(0, -0.075 * fl, 0.04), v(0.05, 0.03 * F.double, 0.045), { k: r(0.03), pat: SK })
+  const ch = F.cheeks ?? 0
+  if (ch > 0) c.sym((g) => c.ell(v(g * 0.045, -0.02, 0.05), v(0.03, 0.032, 0.03).map((n) => n * (0.7 + ch * 0.4)) as P3, { k: r(0.03), pat: SK }))
+  // нос: у марионетки — характерный, у игрушки и гипса — пуговкой
+  const N = F.nose ?? {}
+  const nl = N.len ?? 1
+  const tip = N.tip ?? 1
+  const nw = N.width ?? 1
+  const noseCol = M === 'plaster' ? L.skin : (N.color ?? L.skin)
+  if (M === 'minimal') {
+    // лицо без черт — игрок додумает его сам
+  } else if (M === 'puppet') {
+    c.cone(v(0, 0.034, 0.083), v(0, -0.004 - 0.006 * nl, 0.096 + 0.024 * nl), r(0.0095 * nw), r(0.0135 * tip), { k: r(0.012), pat: SK, col: noseCol })
+  } else {
+    c.sphere(v(0, 0.004 - 0.004 * (nl - 1), 0.094 + 0.008 * (nl - 1)), r(0.0115 * Math.sqrt(tip) * (0.9 + 0.1 * nl)), { k: r(0.012), pat: SK, col: noseCol })
+  }
+  if (M === 'plaster') {
+    // глаза — неглубокие выемки, как у скульптуры
+    c.sym((g) => c.ell(v(g * 0.03, 0.03, 0.09), v(0.013, 0.006, 0.006), { op: 'scut', k: r(0.005) }))
+  }
+  if (M !== 'minimal') c.sym((g) => c.ell(v(g * 0.079, 0.022, -0.004), v(0.011, 0.023, 0.016), { k: r(0.01), pat: SK }))
+  c.cone(v(0, 0.0, -0.016), v(0, -0.165, -0.022), r(0.047 * (L.female ? 0.86 : 1)), r(0.055), { k: r(0.03), pat: SK })
+  if (L.hair) c.group(hairClay(L.hair, s), { op: 'smooth', k: r(0.006) })
+  if (L.beard) {
+    const b = new Clay(L.beard.color)
+    const bs = L.beard.size ?? 1
+    b.k = r(0.02)
+    b.ell(v(0, -0.055, 0.045), v(0.066 * jw, 0.055 * bs, 0.064), { pat: PAT.hair })
+    b.ell(v(0, -0.1 * bs, 0.06), v(0.042, 0.048 * bs, 0.038), { pat: PAT.hair })
+    if (L.beard.style === 'spade') b.ell(v(0, -0.135 * bs, 0.064), v(0.032, 0.042 * bs, 0.028), { pat: PAT.hair })
+    b.ell(v(0, -0.025, 0.1), v(0.03, 0.03, 0.03), { op: 'cut' })
+    b.box(v(0, 0.045, 0.03), v(0.3, 0.1, 0.3), 0, { op: 'cut' })
+    c.group(b, { op: 'smooth', k: r(0.008) })
+  }
+  return { clay: c, lo: v(-0.108, -0.2, -0.125), hi: v(0.108, 0.19, 0.145), step: r(0.0052) }
 }
 
 function hairClay(H: HairSpec, s: number): Clay {
@@ -320,7 +401,7 @@ function hairClay(H: HairSpec, s: number): Clay {
       break
   }
   // пряди
-  h.bump(v(0, 0.08, -0.01), r(0.13), (x, y, z) => Math.sin((x / s) * 1300 + Math.sin((z / s) * 400) * 2.2) * Math.cos((y / s) * 260) * 0.0006 * s)
+  if (!simple()) h.bump(v(0, 0.08, -0.01), r(0.13), (x, y, z) => Math.sin((x / s) * 1300 + Math.sin((z / s) * 400) * 2.2) * Math.cos((y / s) * 260) * 0.0006 * s)
   return h
 }
 
@@ -366,7 +447,7 @@ export function stachePart(L: DollLook, D: Dims): Part {
     c.ell(v(0, -0.029, 0.106), v(0.024 * z, 0.0065, 0.0085), P)
     c.sym((g) => c.sphere(v(g * 0.018 * z, -0.031, 0.1035), r(0.0068), P))
   }
-  c.bump(v(0, -0.035, 0.1), r(0.07), (x, y) => Math.sin((x / s) * 1700 + (y / s) * 400) * 0.0005 * s)
+  if (!simple()) c.bump(v(0, -0.035, 0.1), r(0.07), (x, y) => Math.sin((x / s) * 1700 + (y / s) * 400) * 0.0005 * s)
   return { clay: c, lo: v(-0.065, -0.07, 0.07), hi: v(0.065, -0.012, 0.125), step: r(0.0028), pivot: v(0, -0.027, 0.104) }
 }
 
@@ -422,17 +503,19 @@ export function torsoPart(L: DollLook, D: Dims): Part {
       for (const y of [0.205, 0.245, 0.285]) c.sphere(v(0, y, 0.108 + (y - 0.2) * 0.04), r(0.0042), { col: '#d9d4c4', pat: PAT.metal, k: r(0.002) })
     }
     // лацканы
+    if (!simple()) {
     const ang = (Math.atan2(0.062, 0.26) * 180) / Math.PI
     c.sym((g) => {
       c.box(v(g * 0.058, 0.305, 0.099), v(0.036, 0.26, 0.017), r(0.006), { rot: [-6, g * 16, -g * ang], pat, k: r(0.005) })
       c.box(v(g * 0.083, 0.43, 0.082), v(0.032, 0.042, 0.017), r(0.006), { rot: [-20, g * 26, g * 24], pat, k: r(0.005) })
     })
+    }
     if (O.top === 'jacket') {
       // пуговицы, карманы, разрез пол
       const btn = O.buttons ?? shade(O.coat, 0.55)
       for (const y of [0.14, 0.055]) c.sphere([w * 0.012, r(y), r(zf + 0.004 - (0.14 - y) * 0.02 + 0.002)], r(0.0078), { col: btn, pat: PAT.leather, k: r(0.002) })
-      c.sym((g) => c.box(v(g * 0.098, -0.035, zf - 0.018), v(0.105, 0.034, 0.018), r(0.006), { rot: [0, g * 24, 0], pat, k: r(0.004) }))
-      c.box(v(0.09, 0.3, 0.098), v(0.07, 0.018, 0.01), r(0.003), { rot: [0, 22, 0], pat, k: r(0.004) })
+      if (!simple()) c.sym((g) => c.box(v(g * 0.098, -0.035, zf - 0.018), v(0.105, 0.034, 0.018), r(0.006), { rot: [0, g * 24, 0], pat, k: r(0.004) }))
+      if (!simple()) c.box(v(0.09, 0.3, 0.098), v(0.07, 0.018, 0.01), r(0.003), { rot: [0, 22, 0], pat, k: r(0.004) })
       c.box(v(0, -0.15, zf + 0.004), v(0.042, 0.12, 0.05), r(0.01), { op: 'scut', k: r(0.012), rot: [0, 0, 45] })
     } else {
       // тулуп: меховой воротник и кушак
@@ -478,7 +561,7 @@ export function torsoPart(L: DollLook, D: Dims): Part {
   }
   if (O.apron) c.box(v(0, -0.02, zf + 0.004), v(0.22, 0.3, 0.012), r(0.004), { col: O.apron, pat: PAT.cloth, k: r(0.006) })
   // складки у талии
-  c.bump(v(0, 0.02, 0), r(0.17), (x, y) => Math.sin((x / w) * 60 + (y / s) * 24) * 0.0012 * s * Math.max(0, 1 - Math.abs(y / s - 0.02) / 0.12))
+  if (!simple()) c.bump(v(0, 0.02, 0), r(0.17), (x, y) => Math.sin((x / w) * 60 + (y / s) * 24) * 0.0012 * s * Math.max(0, 1 - Math.abs(y / s - 0.02) / 0.12))
   return { clay: c, lo: [-w * 0.27 - r(b * 0.08), r(-0.2), r(-0.16)], hi: [w * 0.27 + r(b * 0.08), r(0.52), r(0.19 + b * 0.1)], step: r(0.011) }
 }
 
@@ -490,7 +573,9 @@ export function pelvisPart(L: DollLook, D: Dims): Part {
   const c = new Clay(L.outfit.legs)
   c.k = r(0.03)
   const pat = L.outfit.stripes ? PAT.stripes : PAT.cloth
-  c.ell([0, r(0.035), r(-0.012)], [w * 0.15 * (L.female ? 1.12 : 1) + r(b * 0.03), r(0.115), r(0.108 + b * 0.04)], { op: 'add', pat })
+  // у условных кукол таз уже — не выглядывает из-под пиджака
+  const pw = simple() ? 0.136 : 0.15
+  c.ell([0, r(0.035), r(-0.012)], [w * pw * (L.female ? 1.12 : 1) + r(b * 0.03), r(0.115), r(0.104 + b * 0.04)], { op: 'add', pat })
   c.sym((g) => c.sphere([g * D.hipX, r(-0.01), 0], r(0.078), { pat }))
   return { clay: c, lo: [-w * 0.24, r(-0.12), r(-0.16)], hi: [w * 0.24, r(0.17), r(0.17)], step: r(0.011) }
 }
@@ -530,7 +615,7 @@ export function upperArmPart(L: DollLook, D: Dims): Part {
   const pat = L.outfit.shiny ? PAT.shiny : PAT.cloth
   c.cone([0, r(0.004), r(-0.002)], [0, -D.upper, r(0.004)], 0.048 * k, 0.042 * k, { op: 'add', pat })
   // заломы у локтя
-  c.bump([0, -D.upper + r(0.02), r(0.03)], r(0.07), (x, y, z) => {
+  if (!simple()) c.bump([0, -D.upper + r(0.02), r(0.03)], r(0.07), (x, y, z) => {
     const f = Math.max(0, 1 - Math.hypot(x, y + D.upper - r(0.02), z - r(0.03)) / r(0.07))
     return f * (Math.sin((y / s) * 110 + (x / s) * 70) + 0.6 * Math.sin((y / s) * 70 - (x / s) * 90)) * 0.0013 * s
   })
@@ -561,6 +646,13 @@ export function handPart(L: DollLook, D: Dims, g: 1 | -1): Part {
   const c = new Clay(L.skin)
   c.k = r(0.006)
   const SK = { pat: PAT.skin }
+  if (simple()) {
+    c.k = r(0.014)
+    c.capsule(v(0, 0.012, 0.002), v(0, -0.02, 0.003), r(0.022), { op: 'add', ...SK })
+    c.ell(v(-0.002, -0.06, 0.004), v(0.016, 0.05, 0.037), SK)
+    c.cone(v(-0.004, -0.03, 0.03), v(-0.014, -0.068, 0.046), r(0.012), r(0.0095), SK)
+    return { clay: c, lo: [r(-0.05), r(-0.14), r(-0.05)], hi: [r(0.05), r(0.04), r(0.075)], step: r(0.005) }
+  }
   c.capsule(v(0, 0.012, 0.002), v(0, -0.018, 0.003), r(0.0215), { op: 'add', ...SK })
   c.box(v(0, -0.046, 0.004), v(0.025, 0.07, 0.072), r(0.011), { k: r(0.012), ...SK })
   // пальцы: указательный — впереди, мизинец — сзади
@@ -610,7 +702,7 @@ export function shinPart(L: DollLook, D: Dims): Part {
   c.k = r(0.02)
   const ankleR = O.tied ? 0.037 : 0.046
   c.cone([0, r(0.03), 0], [0, -D.shin + r(0.045), r(-0.006)], 0.056 * k, ankleR * k, { op: 'add', pat })
-  if (O.tied) {
+  if (O.tied && !simple()) {
     // брюки, подвязанные у щиколоток тесёмками, — сборки над сапогом
     c.bump([0, -D.shin + r(0.09), 0], r(0.075), (x, y, z) => Math.sin(Math.atan2(z, x) * 9 + (y / s) * 60) * 0.0028 * s * Math.max(0, 1 - Math.abs(y + D.shin - r(0.09)) / r(0.06)))
   }
@@ -751,6 +843,8 @@ export interface PartSpec {
   g?: 1 | -1
   /** Во сколько раз крупнее сетка (облегчённая копия для общих планов). */
   coarse?: number
+  /** Манера кукол. */
+  manner?: Manner
 }
 
 /** Облегчённая копия части — для дальних планов. */
@@ -764,7 +858,7 @@ export function allSpecs(L: DollLook): PartSpec[] {
   return [...specs.map(coarseSpec), ...specs]
 }
 
-const K = (part: string, ...xs: unknown[]) => part + ':' + JSON.stringify(xs)
+const K = (part: string, ...xs: unknown[]) => manner + '|' + part + ':' + JSON.stringify(xs)
 
 export function hasSkirt(L: DollLook): boolean {
   return (L.outfit.len ?? 0) > 0.3 || L.outfit.top === 'dress'
@@ -774,6 +868,21 @@ export function hasSkirt(L: DollLook): boolean {
 export function partSpecs(L: DollLook): PartSpec[] {
   const O = L.outfit
   const body = [L.h, L.build, L.thin, L.belly, L.female]
+  if (manner === 'peg') {
+    const pegs: PartSpec[] = [
+      { kind: 'pelvis', key: K('pelvis', body, O) },
+      { kind: 'torso', key: K('torso', body, O) },
+      { kind: 'upper', key: K('upper', body, O.coat, O.shiny, O.top) },
+      { kind: 'fore', key: K('fore', body, O.coat, O.shiny, O.top, O.fur) },
+      { kind: 'hand', g: 1, key: K('hand', L.h, L.skin) },
+      { kind: 'hand', g: -1, key: K('hand', L.h, L.skin) },
+      { kind: 'head', key: K('head', L.h, L.skin, L.face?.cheeks, L.hair, L.beard) },
+    ]
+    if (L.stache) pegs.push({ kind: 'stache', key: K('stache', L.h, L.stache) })
+    if (L.hat) pegs.push({ kind: 'hat', key: K('hat', L.h, L.hat) })
+    for (const o of pegs) o.manner = manner
+    return pegs
+  }
   // под платьем ноги не видны — их не лепим (кроме обуви)
   const legs = O.top !== 'dress'
   const out: PartSpec[] = [
@@ -792,21 +901,43 @@ export function partSpecs(L: DollLook): PartSpec[] {
     { kind: 'hand', g: -1, key: K('hand', -1, L.h, L.female, L.skin) },
     { kind: 'head', key: K('head', L.h, L.female, L.skin, L.face, L.hair, L.beard, L.stubble) },
   ]
-  if (L.brows) out.push({ kind: 'brows', key: K('brows', L.h, L.brows, L.face?.brow) })
+  if (L.brows && !isSimple(manner)) out.push({ kind: 'brows', key: K('brows', L.h, L.brows, L.face?.brow) })
   if (hasSkirt(L)) for (const g of [1, -1] as const) out.push({ kind: 'skirt', g, key: K('skirt', g, body, O) })
   if (L.stache) out.push({ kind: 'stache', key: K('stache', L.h, L.stache) })
   if (L.hat) out.push({ kind: 'hat', key: K('hat', L.h, L.hat) })
+  for (const o of out) o.manner = manner
   return out
 }
 
 export function buildPart(L: DollLook, spec: PartSpec): Part {
+  M = spec.manner ?? 'detailed'
   const part = sculptPart(L, spec)
   if (spec.coarse) part.step *= spec.coarse
   return part
 }
 
 function sculptPart(L: DollLook, spec: PartSpec): Part {
-  const D = dims(L)
+  const D = dims(L, M)
+  if (M === 'peg') {
+    switch (spec.kind) {
+      case 'pelvis':
+        return pegBasePart(L, D)
+      case 'torso':
+        return pegTorsoPart(L, D)
+      case 'upper':
+        return pegArmPart(L, D, 'upper')
+      case 'fore':
+        return pegArmPart(L, D, 'fore')
+      case 'hand':
+        return pegHandPart(L, D)
+      case 'head':
+        return pegHeadPart(L, D)
+      case 'stache':
+        return pegStachePart(L, D)
+      default:
+        break
+    }
+  }
   switch (spec.kind) {
     case 'pelvis':
       return pelvisPart(L, D)

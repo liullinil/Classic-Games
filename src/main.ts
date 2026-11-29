@@ -13,6 +13,7 @@ installDefs()
 
 const root = document.getElementById('app')!
 const query = new URLSearchParams(location.search)
+if (query.get('manner')) (globalThis as { __dollManner?: string }).__dollManner = query.get('manner')!
 
 /** Вывески в объёмных сценах рисуются теми же шрифтами — дождаться их загрузки (но не дольше трёх секунд). */
 async function fontsReady(): Promise<void> {

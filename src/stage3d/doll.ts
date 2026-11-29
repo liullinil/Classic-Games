@@ -8,7 +8,7 @@
 import * as THREE from 'three'
 import type { Kit, Opt } from './kit'
 import { polygonize, type MeshData } from './sculpt'
-import { PAT, allSpecs, buildPart, coarseSpec, dims, eyeAt, partSpecs, shade, type DollLook, type Dims, type PartKind, type PartSpec } from './doll-parts'
+import { PAT, allSpecs, buildPart, coarseSpec, dims, eyeAt, getManner, isSimple, partSpecs, shade, type DollLook, type Dims, type Manner, type PartKind, type PartSpec } from './doll-parts'
 
 export type { DollLook } from './doll-parts'
 
@@ -121,11 +121,17 @@ export function looksReady(looks: DollLook[]): boolean {
   return looks.every((l) => allSpecs(l).every((s) => geoCache.has(s.key)))
 }
 
-let dollMat: THREE.MeshStandardMaterial | null = null
-/** Общий материал всех кукол: цвет — из вершин, узор и блеск — по номеру узора. */
-export function dollMaterial(): THREE.MeshStandardMaterial {
-  if (dollMat) return dollMat
-  const m = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.9, metalness: 0 })
+const dollMats = new Map<Manner, THREE.MeshStandardMaterial>()
+/**
+ * Общий материал всех кукол: цвет — из вершин, узор и блеск — по номеру узора.
+ * Манера меняет «вещество»: лак по дереву, матовая краска, гипс.
+ */
+export function dollMaterial(manner: Manner = getManner()): THREE.MeshStandardMaterial {
+  const hit = dollMats.get(manner)
+  if (hit) return hit
+  const wood = manner === 'wood' || manner === 'puppet' || manner === 'peg'
+  const plaster = manner === 'plaster'
+  const m = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: manner === 'wood' ? 0.42 : manner === 'peg' ? 0.46 : manner === 'puppet' ? 0.58 : manner === 'minimal' ? 0.82 : 0.9, metalness: 0 })
   m.onBeforeCompile = (sh) => {
     sh.vertexShader = sh.vertexShader
       .replace('#include <common>', '#include <common>\nattribute float pat;\nvarying float vPat;\nvarying vec3 vObj;')
@@ -154,13 +160,14 @@ export function dollMaterial(): THREE.MeshStandardMaterial {
         }
         if (dPat == 5.0) diffuseColor.rgb *= 1.0 + 0.025 * sin(dO.x * 620.0) * sin(dO.y * 570.0) * sin(dO.z * 650.0);
         if (dPat == 7.0) diffuseColor.rgb *= 0.88 + 0.2 * (0.5 + 0.5 * sin(dO.x * 2600.0 + sin(dO.y * 700.0) * 3.0));
-        if (dPat == 9.0) diffuseColor.rgb *= 0.85 + 0.25 * fract(sin(dot(floor(dO * 900.0), vec3(12.9898, 78.233, 37.719))) * 43758.5453);`,
+        if (dPat == 9.0) diffuseColor.rgb *= 0.85 + 0.25 * fract(sin(dot(floor(dO * 900.0), vec3(12.9898, 78.233, 37.719))) * 43758.5453);
+        ${wood ? 'if (dPat != 6.0) diffuseColor.rgb *= 0.93 + 0.07 * sin(dO.y * 260.0 + sin(dO.x * 70.0 + dO.z * 50.0) * 2.5);' : ''}
+        ${plaster ? 'if (dPat != 6.0) diffuseColor.rgb = mix(vec3(0.86, 0.83, 0.76), diffuseColor.rgb, 0.1);' : ''}`,
       )
       .replace(
         '#include <roughnessmap_fragment>',
         `#include <roughnessmap_fragment>
-        if (dPat == 4.0) roughnessFactor *= 0.45;
-        if (dPat == 5.0) roughnessFactor *= 0.68;
+        ${wood || plaster ? '' : 'if (dPat == 4.0) roughnessFactor *= 0.45;\n        if (dPat == 5.0) roughnessFactor *= ' + (manner === 'film' ? '0.6' : '0.68') + ';'}
         if (dPat == 6.0) roughnessFactor *= 0.38;
         if (dPat == 8.0) roughnessFactor *= 0.5;`,
       )
@@ -171,15 +178,18 @@ export function dollMaterial(): THREE.MeshStandardMaterial {
         if (dPat == 4.0) metalnessFactor = 0.12;`,
       )
   }
-  m.customProgramCacheKey = () => 'doll-v1'
-  dollMat = m
+  m.customProgramCacheKey = () => 'doll-v2-' + manner
+  dollMats.set(manner, m)
   return m
 }
 
+/** Насколько крупнее голова у куклы в этой манере. */
+const HEAD_SCALE: Record<Manner, number> = { detailed: 1, film: 1.3, wood: 1.26, puppet: 1.28, plaster: 1.26, minimal: 1.24, peg: 1 }
+
 const eyeMats = new Map<string, THREE.MeshStandardMaterial>()
 /** Глазное яблоко: белок, радужка, зрачок, блик. Радужка смотрит в +Z. */
-function eyeMaterial(iris: string, glow?: string): THREE.MeshStandardMaterial {
-  const key = iris + (glow ?? '')
+function eyeMaterial(iris: string, glow?: string, big = false): THREE.MeshStandardMaterial {
+  const key = iris + (glow ?? '') + (big ? ':big' : '')
   const hit = eyeMats.get(key)
   if (hit) return hit
   const draw = (emissive: boolean) => {
@@ -191,23 +201,24 @@ function eyeMaterial(iris: string, glow?: string): THREE.MeshStandardMaterial {
     x.fillRect(0, 0, 256, 128)
     const cx = 64
     const cy = 64
-    const g = x.createRadialGradient(cx, cy, 2, cx, cy, 21)
+    const ir = big ? 29 : 21
+    const g = x.createRadialGradient(cx, cy, 2, cx, cy, ir)
     g.addColorStop(0, iris)
     g.addColorStop(0.75, iris)
     g.addColorStop(1, emissive ? '#000000' : shade(iris, 0.45))
     x.fillStyle = g
     x.beginPath()
-    x.arc(cx, cy, 21, 0, Math.PI * 2)
+    x.arc(cx, cy, ir, 0, Math.PI * 2)
     x.fill()
     x.fillStyle = '#0d0b09'
     x.beginPath()
-    if (glow) x.ellipse(cx, cy, 3.2, 12, 0, 0, Math.PI * 2)
-    else x.arc(cx, cy, 8.5, 0, Math.PI * 2)
+    if (glow) x.ellipse(cx, cy, big ? 4.5 : 3.2, big ? 16 : 12, 0, 0, Math.PI * 2)
+    else x.arc(cx, cy, big ? 13 : 8.5, 0, Math.PI * 2)
     x.fill()
     if (!emissive) {
       x.fillStyle = 'rgba(255,255,255,0.85)'
       x.beginPath()
-      x.arc(cx - 6, cy - 6, 3.4, 0, Math.PI * 2)
+      x.arc(cx - (big ? 9 : 6), cy - (big ? 9 : 6), big ? 5 : 3.4, 0, Math.PI * 2)
       x.fill()
     }
     const t = new THREE.CanvasTexture(cv)
@@ -338,6 +349,11 @@ export class Doll {
   private readonly lids: THREE.Mesh[] = []
   private stache: THREE.Object3D | null = null
   private brows: THREE.Object3D | null = null
+  /** Условные глаза (бусинки, нарисованные) — моргают сплющиванием. */
+  private readonly dots: THREE.Object3D[] = []
+  private lidRest = -12
+  /** Куколка-кегля переваливается с боку на бок. */
+  private waddle = false
   private mouth: THREE.Mesh | null = null
   private hatObj: THREE.Object3D | null = null
   private hatHome = new THREE.Matrix4()
@@ -355,7 +371,7 @@ export class Doll {
   private timers: { at: number; done: () => void }[] = []
 
   constructor(k: Kit, look: DollLook, x: number, z: number, pose: Pose = {}, o: Opt = {}) {
-    const D = dims(look)
+    const D = dims(look, getManner())
     this.D = D
     this.h = look.h
     this.seed = (x * 7.13 + z * 3.7 + look.h * 11) % 6.28
@@ -437,37 +453,98 @@ export class Doll {
       mesh(geo('brows'), bg)
       this.brows = bg
     }
+    const man = getManner()
+    const simpleM = isSimple(man)
+    this.head.scale.setScalar(HEAD_SCALE[man])
+    this.waddle = man === 'peg'
     const E = eyeAt(D.s)
-    const eyeGeo = new THREE.SphereGeometry(E.r, 20, 14) // радужка нарисована там, где u = 0,25, — это +Z
-    const lidGeo = tinted(new THREE.SphereGeometry(E.r * 1.13, 18, 9, 0, Math.PI * 2, 0, Math.PI * 0.5), look.skin, PAT.skin)
-    const eyeM = eyeMaterial(look.eyes?.iris ?? '#5a4a3a', look.eyes?.glow)
-    for (const g of [1, -1]) {
-      const e = new THREE.Mesh(eyeGeo, eyeM)
-      e.position.set(g * E.x, E.y, E.z)
-      e.rotation.order = 'YXZ'
-      this.head.add(e)
-      this.eyes.push(e)
-      const lid = new THREE.Mesh(lidGeo, mat)
-      lid.position.copy(e.position)
-      lid.castShadow = false
-      this.head.add(lid)
-      this.lids.push(lid)
+    if (!simpleM) {
+      // настоящие глаза с веками; у «кукольного фильма» — крупнее
+      const big = man === 'film' ? 1.4 : 1
+      const ex = man === 'film' ? 0.034 * D.s : E.x
+      const ez = man === 'film' ? 0.072 * D.s : E.z
+      const eyeGeo = new THREE.SphereGeometry(E.r * big, 20, 14) // радужка нарисована там, где u = 0,25, — это +Z
+      const lidGeo = tinted(new THREE.SphereGeometry(E.r * big * 1.13, 18, 9, 0, Math.PI * 2, 0, Math.PI * 0.5), look.skin, PAT.skin)
+      const eyeM = eyeMaterial(look.eyes?.iris ?? '#5a4a3a', look.eyes?.glow, man === 'film')
+      for (const g of [1, -1]) {
+        const e = new THREE.Mesh(eyeGeo, eyeM)
+        e.position.set(g * ex, E.y, ez)
+        e.rotation.order = 'YXZ'
+        this.head.add(e)
+        this.eyes.push(e)
+        const lid = new THREE.Mesh(lidGeo, mat)
+        lid.position.copy(e.position)
+        lid.castShadow = false
+        this.head.add(lid)
+        this.lids.push(lid)
+      }
+      if (man === 'film') this.lidRest = -22
+    } else if (man === 'wood' || ((man === 'minimal' || man === 'peg') && look.eyes?.glow)) {
+      // глаза-бусинки; у Безенчука — «ярко-желтые, как у кота» (в минимальной манере — только у него)
+      const glow = look.eyes?.glow
+      const dotM = glow
+        ? new THREE.MeshBasicMaterial({ color: new THREE.Color(glow) })
+        : new THREE.MeshStandardMaterial({ color: 0x15110e, roughness: 0.2, metalness: 0.1 })
+      const dotG = new THREE.SphereGeometry((glow ? (man === 'minimal' ? 0.0098 : 0.0074) : 0.0058) * D.s, 12, 8)
+      for (const g of [1, -1]) {
+        const dot = new THREE.Mesh(dotG, dotM)
+        if (man === 'peg') dot.position.set(g * 0.032 * D.s, 0.044 * D.s, 0.1115 * D.s)
+        else dot.position.set(g * 0.03 * D.s, 0.03 * D.s, 0.0865 * D.s)
+        dot.scale.z = 0.6
+        this.head.add(dot)
+        this.dots.push(dot)
+      }
+    } else if (man === 'puppet') {
+      // нарисованное лицо: белки, зрачки, брови, румянец
+      const flat = (color: string | number, opacity = 1) => new THREE.MeshBasicMaterial({ color: new THREE.Color(color), transparent: opacity < 1, opacity, depthWrite: opacity >= 1 })
+      const glow = look.eyes?.glow
+      for (const g of [1, -1]) {
+        const eye = new THREE.Group()
+        eye.position.set(g * 0.03 * D.s, 0.031 * D.s, 0.0868 * D.s)
+        eye.rotation.y = g * 0.32
+        this.head.add(eye)
+        const white = new THREE.Mesh(new THREE.CircleGeometry(0.0105 * D.s, 20), flat('#f1ead8'))
+        white.scale.set(1.3, 0.95, 1)
+        eye.add(white)
+        const pupil = new THREE.Mesh(new THREE.CircleGeometry(0.0048 * D.s, 16), flat(glow ?? '#17120e'))
+        pupil.position.set(-g * 0.0016 * D.s, -0.0005 * D.s, 0.0006 * D.s)
+        if (glow) pupil.scale.set(0.55, 1.25, 1)
+        eye.add(pupil)
+        this.dots.push(eye)
+        const brow = new THREE.Mesh(new THREE.PlaneGeometry(0.026 * D.s, 0.0042 * D.s), flat(look.brows ?? '#3a2e25'))
+        brow.position.set(g * 0.031 * D.s, 0.05 * D.s, 0.0852 * D.s)
+        brow.rotation.set(-0.25, g * 0.3, g * -0.18)
+        this.head.add(brow)
+        const cheek = new THREE.Mesh(new THREE.CircleGeometry(0.014 * D.s, 20), flat('#d9826e', 0.45))
+        cheek.position.set(g * 0.047 * D.s, -0.008 * D.s, 0.079 * D.s)
+        cheek.rotation.y = g * 0.62
+        this.head.add(cheek)
+      }
+      if (!look.stache && !look.beard) {
+        const lip = new THREE.Mesh(new THREE.PlaneGeometry(0.02 * D.s, 0.0035 * D.s), flat('#8a3a2e'))
+        lip.position.set(0, -0.036 * D.s, 0.0905 * D.s)
+        this.head.add(lip)
+      }
     }
     // рот (виден при разговоре)
     const mouth = new THREE.Mesh(new THREE.CircleGeometry(0.0125 * D.s, 14), new THREE.MeshBasicMaterial({ color: 0x2a0f0b }))
-    mouth.position.set(0, -0.0405 * D.s, 0.1068 * D.s)
+    mouth.position.set(0, -0.0405 * D.s, (simpleM ? 0.0915 : 0.1068) * D.s)
     mouth.scale.set(1, 0.05, 1)
     this.head.add(mouth)
     this.mouth = mouth
+    // без лица нет и рта: в разговоре играют голова и усы
+    if (man === 'minimal' || man === 'peg') mouth.visible = false
     if (look.stache) {
-      const sg = grp(this.head, 0, -0.027 * D.s, 0.104 * D.s)
+      const sg = man === 'peg' ? grp(this.head, 0, -0.022 * D.s, 0.104 * D.s) : grp(this.head, 0, -0.027 * D.s, (simpleM ? 0.092 : 0.104) * D.s)
       mesh(geo('stache'), sg)
       this.stache = sg
     }
-    if (look.pince) this.pinceNez(look.pince)
+    if (look.pince) this.pinceNez(look.pince, man === 'peg' ? { x: 0.034, y: 0.042, z: 0.117 } : undefined)
     if (look.hat) {
       const soft = look.hat.type === 'bonnet' || look.hat.type === 'kerchief'
-      const hg = grp(this.head, 0, (soft ? 0 : look.hat.type === 'cap' ? 0.086 : look.hat.type === 'skufia' ? 0.095 : 0.098) * D.s, -0.004 * D.s)
+      const pegY = soft ? -0.012 : look.hat.type === 'cap' ? 0.074 : 0.088
+      const hg = grp(this.head, 0, (man === 'peg' ? pegY : soft ? 0 : look.hat.type === 'cap' ? 0.086 : look.hat.type === 'skufia' ? 0.095 : 0.098) * D.s, -0.004 * D.s)
+      if (man === 'peg') hg.scale.setScalar(1.22)
       hg.rotation.x = soft ? 0 : -4 * D2R
       mesh(geo('hat'), hg)
       this.hatObj = hg
@@ -480,9 +557,9 @@ export class Doll {
     this.update(0, 0)
   }
 
-  private pinceNez(color: string): void {
-    const E = eyeAt(this.D.s)
+  private pinceNez(color: string, at?: { x: number; y: number; z: number }): void {
     const s = this.D.s
+    const E = at ? { x: at.x * s, y: at.y * s, z: at.z * s - 0.022 * s, r: 0 } : eyeAt(s)
     const gold = new THREE.MeshStandardMaterial({ color: new THREE.Color(color), metalness: 0.85, roughness: 0.3 })
     const glass = new THREE.MeshStandardMaterial({ color: 0xdfeef0, metalness: 0.3, roughness: 0.05, transparent: true, opacity: 0.32 })
     const g = new THREE.Group()
@@ -705,7 +782,7 @@ export class Doll {
     const pelvisY = v.seat > 0.05 ? v.seat + 0.085 * D.s : D.ankle + reach
     this.pelvis.position.set(Math.sin(t * 0.31 + this.seed) * 0.006 * life * (1 - wa), pelvisY, 0)
     this.pelvis.rotation.y = wa * Math.sin(ph) * 5 * D2R
-    this.pelvis.rotation.z = (Math.sin(t * 0.31 + this.seed) * 0.6 * life * (1 - wa) + wa * Math.cos(ph) * 2.5) * D2R
+    this.pelvis.rotation.z = (Math.sin(t * 0.31 + this.seed) * 0.6 * life * (1 - wa) + wa * Math.cos(ph) * (this.waddle ? 7 : 2.5)) * D2R
 
     // полы — за ногами
     for (const sk of this.skirts) {
@@ -762,7 +839,8 @@ export class Doll {
       this.blinkAt = t + 2 + ((this.seed * 7 + t * 3.3) % 4)
     }
     const closed = Math.max(v.lids, t < this.blinkUntil ? 1 : 0)
-    for (const lid of this.lids) lid.rotation.x = (-12 + closed * 104 - v.gazeY * 0.4) * D2R
+    for (const lid of this.lids) lid.rotation.x = (this.lidRest + closed * (92 - this.lidRest) - v.gazeY * 0.4) * D2R
+    for (const dot of this.dots) dot.scale.y = closed > 0.5 ? 0.12 : 1
     // речь: рот, усы
     if (this.mouth) this.mouth.scale.y = 0.05 + talk * (0.35 + 0.45 * Math.abs(Math.sin(t * 13.3)))
     if (this.stache) this.stache.rotation.x = talk * Math.sin(t * 14) * 0.08
