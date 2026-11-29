@@ -1,11 +1,12 @@
 // Лица говорящих главы XVIII — для портретов-фотокарточек.
-// ipp — общий портрет из art3d/index.ts (провинциальный, с усами): портреты пока одни на всю книгу.
+// Ипполит Матвеевич в Москве — бритый, в пенсне (на портрете без шляпы).
 
 import type { DollLook } from '../../../../src/stage3d/doll-parts'
-import { LIZA_CAP, OSTAP_DANDY } from '../cast'
+import { IPPOLIT_BALD, LIZA_CAP, OSTAP_DANDY } from '../cast'
 import { BORODACH, PRODAVEC } from '../cast/ch18'
 
 export const faces: Record<string, DollLook> = {
+  ipp: IPPOLIT_BALD,
   liza: LIZA_CAP,
   ostap: OSTAP_DANDY,
   bor: BORODACH,

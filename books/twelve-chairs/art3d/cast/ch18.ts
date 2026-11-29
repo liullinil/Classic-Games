@@ -2,13 +2,12 @@
 // Главные — в art3d/cast.ts: Лиза LIZA_CAP, Остап OSTAP_DANDY, Ипполит Матвеевич IPPOLIT_BALD.
 
 import type { DollLook } from '../../../../src/stage3d/doll-parts'
-import { IPPOLIT_BALD, IPPOLIT_HAT } from '../cast'
 
 /**
- * Ипполит Матвеевич в Москве: бритый наголо («бритоголовый представительный старик»), в касторовой шляпе.
- * В музее шляпа — в руке: голова видна сверху, из коридора.
+ * Ипполит Матвеевич в Москве: бритый наголо («бритоголовый представительный старик»), в касторовой шляпе —
+ * общая внешность из art3d/cast.ts. В музее шляпа — в руке: голова видна сверху, из коридора.
  */
-export const IPPOLIT_BALD_HAT: DollLook = { ...IPPOLIT_BALD, id: 'ipp-bald-hat', hat: IPPOLIT_HAT.hat }
+export { IPPOLIT_BALD_HAT } from '../cast'
 
 /** «…человека в подержанной бороде, который, упершись тягостным взглядом в малахитовую колонну, цедил сквозь усы». */
 export const BORODACH: DollLook = {
