@@ -3966,6 +3966,61 @@ function sprayRig(k: Kit): { root: THREE.Group; tick: (t: number) => void } {
   }
 }
 
+/**
+ * «# fx: cut» — затемнение на перелёт камеры между местами (переулок ↔ двор ↔ мастерская): камера летит
+ * полторы секунды напрямик, сквозь стены, — кадр гаснет за четверть секунды, держит темноту, пока камера
+ * в пути (следим за ней самой, а не за часами: на медленном устройстве перелёт дольше), и проявляется,
+ * когда она встала на новом месте. Чёрная пластина стоит прямо перед камерой (ставится в onBeforeRender).
+ */
+function cutFx(k: Kit): void {
+  const mat = new THREE.MeshBasicMaterial({ color: 0x0b0907, transparent: true, opacity: 0, depthTest: false, depthWrite: false, fog: false, toneMapped: false })
+  const quad = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), mat)
+  quad.frustumCulled = false
+  quad.renderOrder = 9999
+  quad.visible = false
+  const fwd = new THREE.Vector3()
+  const prev = new THREE.Vector3()
+  const now = () => performance.now() / 1000
+  let phase: 'idle' | 'out' | 'in' = 'idle'
+  let t0 = 0
+  let last = 0
+  let still = 0
+  quad.onBeforeRender = (_r, _s, camera) => {
+    const c = camera as THREE.PerspectiveCamera
+    const t = now()
+    const dt = Math.min(0.1, Math.max(0, t - last))
+    last = t
+    const moved = c.position.distanceTo(prev)
+    prev.copy(c.position)
+    if (phase === 'out') {
+      mat.opacity = Math.min(1, mat.opacity + dt / 0.25)
+      still = moved < 0.02 ? still + 1 : 0
+      if ((t - t0 > 0.5 && still >= 2 && mat.opacity >= 1) || t - t0 > 8) phase = 'in'
+    } else if (phase === 'in') {
+      mat.opacity = Math.max(0, mat.opacity - dt / 0.35)
+      if (mat.opacity <= 0) {
+        phase = 'idle'
+        quad.visible = false
+      }
+    }
+    c.getWorldDirection(fwd)
+    const d = c.near * 1.5
+    quad.position.copy(c.position).addScaledVector(fwd, d)
+    quad.quaternion.copy(c.quaternion)
+    const hh = 2.4 * d * Math.tan((c.fov * D2R) / 2)
+    quad.scale.set(hh * c.aspect, hh, 1)
+    quad.updateMatrixWorld()
+  }
+  k.root.add(quad)
+  k.fx('cut', 0.05, () => {
+    if (phase === 'out') return
+    phase = 'out'
+    t0 = last = now()
+    still = 0
+    quad.visible = true
+  })
+}
+
 // ───────────── время суток ─────────────
 
 const times: Record<string, TimePreset> = {
@@ -4123,6 +4178,7 @@ export const polesov3d: Scene3D = {
     // подсветка мастерской изнутри (окошко и щель двери)
     point(k, [WX - 0.8, 2.6, WZ + 0.2], '#fff0d8', 2.8, 10, 0.9)
     point(k, [WS.x1 - 0.6, 1.4, WS.zf - 0.9], '#fff2d8', 1.2, 4, 1.5)
+    cutFx(k)
     // (разработка) ?hotdbg — красные бусины на местах меток
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(polesov3d.hotspots)) k.ball(0.05, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
