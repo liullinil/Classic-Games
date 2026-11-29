@@ -74,8 +74,32 @@ export async function ensureChrome() {
 }
 
 /** Новая вкладка заданного размера. */
+/**
+ * Вкладки, брошенные убитыми скриптами (в адресе qa=<pid>, а процесса уже нет), — закрыть:
+ * объёмная сцена в забытой вкладке продолжает грузить общую видеокарту.
+ */
+async function closeOrphans() {
+  try {
+    const list = await (await fetch(`http://127.0.0.1:${CDP}/json/list`)).json()
+    for (const t of list) {
+      const m = t.type === 'page' && /[?&]qa=(\d+)/.exec(t.url)
+      if (!m) continue
+      let alive = true
+      try {
+        process.kill(Number(m[1]), 0)
+      } catch (e) {
+        alive = e.code === 'EPERM'
+      }
+      if (!alive) await fetch(`http://127.0.0.1:${CDP}/json/close/${t.id}`).catch(() => {})
+    }
+  } catch {
+    // Chrome ещё не готов — не страшно
+  }
+}
+
 export async function openPage({ width = 1200, height = 675, scale = 1, mobile = false } = {}) {
   await ensureChrome()
+  await closeOrphans()
   const t = await (await fetch(`http://127.0.0.1:${CDP}/json/new?about:blank`, { method: 'PUT' })).json()
   const errors = []
   const ws = new WebSocket(t.webSocketDebuggerUrl)
@@ -107,7 +131,9 @@ export async function openPage({ width = 1200, height = 675, scale = 1, mobile =
     errors,
     send,
     async go(query) {
-      await send('Page.navigate', { url: `${APP}/?${String(query).replace(/^\?/, '')}` })
+      // qa=<pid>: по нему следующий скрипт узнает вкладку, брошенную этим, если его убьют
+      const q = String(query).replace(/^\?/, '')
+      await send('Page.navigate', { url: `${APP}/?${q}${q ? '&' : ''}qa=${process.pid}` })
     },
     async ev(expr) {
       const r = await send('Runtime.evaluate', { expression: expr, awaitPromise: true, returnByValue: true })
