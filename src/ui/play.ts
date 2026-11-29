@@ -207,7 +207,8 @@ export class PlayScreen implements GameListener {
   }
 
   view(view: ViewState, sceneChanged: boolean): void {
-    this.stage.apply(view, { sceneChanged })
+    // новый раздел (`# scene:`): другая декорация готовится, та же — монтажным стыком, без пересборки
+    this.stage.apply(view, { section: sceneChanged })
     if (sceneChanged) this.stage.setSpeaker(null)
   }
 

@@ -22,6 +22,25 @@ export async function preview(root: HTMLElement, book: BookDef, q: URLSearchPara
     book = { ...book, scenes3d: { has: (x) => x === def.id, load: () => Promise.resolve(def) } }
     q.set('scene', def.id)
   }
+  if (q.has('faces')) {
+    // Фотокарточки говорящих главы, снятые с кукол: ?faces=ch4 (без главы — последние лица книги)
+    const looks = (await book.faces3d?.(q.get('faces') || undefined)) ?? {}
+    const { renderFaces } = await import('../stage3d/portrait')
+    const shots = await renderFaces(looks)
+    const grid = h('div', { class: 'faces-grid', style: 'position:absolute;inset:0;overflow:auto;padding:24px;display:flex;flex-wrap:wrap;gap:22px;align-content:flex-start' })
+    for (const [id, url] of Object.entries(shots)) {
+      grid.append(
+        h(
+          'figure',
+          { style: 'margin:0;width:180px' },
+          h('img', { src: url, style: 'width:180px;height:180px;border:3px solid #1c1915;box-shadow:6px 6px 0 #c8321f;display:block' }),
+          h('figcaption', { style: 'font:600 12px Oswald Variable,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-top:10px' }, `${book.speakers[id]?.name ?? ''} · ${id}`),
+        ),
+      )
+    }
+    root.append(grid)
+    return
+  }
   if (q.has('portraits')) {
     const grid = h('div', { style: 'position:absolute;inset:0;overflow:auto;padding:24px;display:flex;flex-wrap:wrap;gap:22px;align-content:flex-start' })
     for (const [id, sp] of Object.entries(book.speakers)) {

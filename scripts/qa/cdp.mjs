@@ -1,7 +1,7 @@
 // Общие помощники для снимков и проверок «безголовым» Chrome (DevTools Protocol).
 //
 // Куда смотреть:  APP=http://localhost:5173 (dev-сервер; у каждого рабочего дерева — свой порт)
-// Chrome:         CDP_PORT=9352 (поднимется сам, если не запущен)
+// Chrome:         CDP_PORT=9354 — с видеокартой (поднимется сам); QA_GL=swiftshader — программный, 9352
 // Куда класть:    QA_OUT=<корень>/.qa
 //
 // Сцена в режиме разработки готова, когда в window.__prep появилась запись подготовки и полосы не видно.
@@ -14,7 +14,13 @@ import { fileURLToPath } from 'node:url'
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..')
 export const APP = (process.env.APP ?? 'http://localhost:5173').replace(/\/$/, '')
-export const CDP = Number(process.env.CDP_PORT ?? 9352)
+/**
+ * Общий Chrome для снимков. По умолчанию — с настоящей видеокартой (ANGLE/D3D11, порт 9354): так сцены
+ * рисуются как у игрока и в разы быстрее, когда проверок несколько. QA_GL=swiftshader — программная
+ * отрисовка (порт 9352), если видеокарты нет.
+ */
+export const SOFT = process.env.QA_GL === 'swiftshader'
+export const CDP = Number(process.env.CDP_PORT ?? (SOFT ? 9352 : 9354))
 export const OUT = process.env.QA_OUT ?? join(ROOT, '.qa')
 const CHROME = process.env.CHROME ?? 'C:/Program Files/Google/Chrome/Application/chrome.exe'
 
@@ -59,9 +65,12 @@ export async function ensureChrome() {
       `--user-data-dir=${dir}`,
       '--no-first-run',
       '--hide-scrollbars',
-      '--enable-unsafe-swiftshader',
-      '--use-angle=swiftshader',
+      ...(SOFT ? ['--enable-unsafe-swiftshader', '--use-angle=swiftshader'] : ['--use-angle=d3d11', '--enable-gpu', '--enable-gpu-rasterization']),
       '--ignore-gpu-blocklist',
+      // несколько прогонов сразу: фоновые вкладки рисуют полным ходом, а не через раз
+      '--disable-renderer-backgrounding',
+      '--disable-background-timer-throttling',
+      '--disable-backgrounding-occluded-windows',
       'about:blank',
     ],
     { detached: true, stdio: 'ignore' },
@@ -74,8 +83,32 @@ export async function ensureChrome() {
 }
 
 /** Новая вкладка заданного размера. */
+/**
+ * Вкладки, брошенные убитыми скриптами (в адресе qa=<pid>, а процесса уже нет), — закрыть:
+ * объёмная сцена в забытой вкладке продолжает грузить общую видеокарту.
+ */
+async function closeOrphans() {
+  try {
+    const list = await (await fetch(`http://127.0.0.1:${CDP}/json/list`)).json()
+    for (const t of list) {
+      const m = t.type === 'page' && /[?&]qa=(\d+)/.exec(t.url)
+      if (!m) continue
+      let alive = true
+      try {
+        process.kill(Number(m[1]), 0)
+      } catch (e) {
+        alive = e.code === 'EPERM'
+      }
+      if (!alive) await fetch(`http://127.0.0.1:${CDP}/json/close/${t.id}`).catch(() => {})
+    }
+  } catch {
+    // Chrome ещё не готов — не страшно
+  }
+}
+
 export async function openPage({ width = 1200, height = 675, scale = 1, mobile = false } = {}) {
   await ensureChrome()
+  await closeOrphans()
   const t = await (await fetch(`http://127.0.0.1:${CDP}/json/new?about:blank`, { method: 'PUT' })).json()
   const errors = []
   const ws = new WebSocket(t.webSocketDebuggerUrl)
@@ -107,7 +140,9 @@ export async function openPage({ width = 1200, height = 675, scale = 1, mobile =
     errors,
     send,
     async go(query) {
-      await send('Page.navigate', { url: `${APP}/?${String(query).replace(/^\?/, '')}` })
+      // qa=<pid>: по нему следующий скрипт узнает вкладку, брошенную этим, если его убьют
+      const q = String(query).replace(/^\?/, '')
+      await send('Page.navigate', { url: `${APP}/?${q}${q ? '&' : ''}qa=${process.pid}` })
     },
     async ev(expr) {
       const r = await send('Runtime.evaluate', { expression: expr, awaitPromise: true, returnByValue: true })
@@ -133,7 +168,8 @@ export async function openPage({ width = 1200, height = 675, scale = 1, mobile =
       return file
     },
     async close() {
-      await send('Page.close').catch(() => {})
+      // Page.close иногда не отвечает — не ждать его дольше трёх секунд
+      await Promise.race([send('Page.close').catch(() => {}), sleep(3000)])
       await sleep(150)
       ws.close()
     },

@@ -174,7 +174,11 @@ export class Stage {
   }
 
   /** Привести сцену в соответствие с состоянием движка. */
-  apply(view: ViewState, opts: { instant?: boolean; sceneChanged?: boolean } = {}): void {
+  /**
+   * Показать состояние сцены. sceneChanged — собрать декорацию заново; section — новый раздел (`# scene:`):
+   * другая декорация готовится, а та же самая не пересобирается — флаги сброшены, камера встаёт монтажным стыком.
+   */
+  apply(view: ViewState, opts: { instant?: boolean; sceneChanged?: boolean; section?: boolean } = {}): void {
     this.lastView = view
     const id = view.scene
     const want3d = this.webgl && !!id && !!this.book.scenes3d?.has(id) && !failed3d.has(id)
@@ -195,9 +199,11 @@ export class Stage {
       }
       if (this.preparing || !this.dio) return
       this.dio.canvas.hidden = false
+      const cut = !!opts.section || !!view.cut
+      if (cut && !opts.instant) this.flash()
       this.dio.setFlags(view.flags)
-      this.dio.setTime(view.time, !!opts.instant)
-      this.dio.setView(this.camName, !!opts.instant)
+      this.dio.setTime(view.time, !!opts.instant || cut)
+      this.dio.setView(this.camName, !!opts.instant || cut)
       return
     }
 
@@ -215,7 +221,7 @@ export class Stage {
     this.def3 = null
     if (this.dio) this.dio.canvas.hidden = true
     const def = view.scene ? (this.book.scenes[view.scene] ?? null) : null
-    if (def !== this.def || opts.sceneChanged || (def && !this.sceneEl)) this.swapScene(def, !!opts.instant)
+    if (def !== this.def || opts.sceneChanged || opts.section || (def && !this.sceneEl)) this.swapScene(def, !!opts.instant)
     const el = this.sceneEl
     if (el) {
       el.dataset.time = view.time ?? ''

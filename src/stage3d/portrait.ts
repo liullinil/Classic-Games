@@ -1,6 +1,7 @@
 // Портреты-фотокарточки: каждая кукла снимается крупно в маленьком ателье — та же «печать»
 // тонированной фотографии, что и у сцен. Получаются картинки для медальона говорящего.
 
+import * as THREE from 'three'
 import { Diorama, type Scene3D, type View3D } from './diorama'
 import { doll, prepareLooks } from './doll'
 import type { DollLook } from './doll-parts'
@@ -43,10 +44,22 @@ export async function renderFaces(looks: Record<string, DollLook>, size = 256): 
       build(k) {
         // задник ателье, чуть светлее за головой
         k.plane(ids.length * step + 4, 4, k.mat('#cbbf9f', { rough: 1 }), (ids.length - 1) * step * 0.5, 1.6, -1.2, { receive: true })
+        const box = new THREE.Box3()
+        const c = new THREE.Vector3()
+        const size = new THREE.Vector3()
         ids.forEach((id, i) => {
           const d = doll(k, looks[id], i * step, 0, { head: [8, 2, 0] })
           d.life = 0
           d.gaze(-10, 2, 0.01)
+          // кадр — по самой голове с убором, волосами и бородой: у кукол разного роста и сложения
+          // (и у кеглей, и у мягких) она на разной высоте
+          d.root.updateMatrixWorld(true)
+          box.setFromObject(d.head)
+          if (box.isEmpty()) return
+          box.getCenter(c)
+          box.getSize(size)
+          const w = Math.max(size.y * 1.5, size.x * 1.7)
+          views[id] = { at: [c.x, c.y - size.y * 0.05, c.z], w, h: w, pitch: 4, yaw: 14 }
         })
       },
       views,

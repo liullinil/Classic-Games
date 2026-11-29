@@ -733,11 +733,15 @@ export const street: SceneDef = {
     walk: [760, 440, 680, 520],
     // глава III
     fyodor: [700, 380, 760, 560],
+    // глава IV
+    pharmacy: [0, 200, 700, 700],
+    ippwalk: [40, 300, 820, 640],
   },
   hotspots: {
     nymph: [210, 590],
     bezshop: [968, 592],
     barber: [1664, 620],
     lot: [2540, 620],
+    pharmacy: [120, 560],
   },
 }

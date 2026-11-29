@@ -378,11 +378,14 @@ export function fireman(k: Kit, x: number, z: number, pose: Pose = {}, o: Opt = 
 export const IPPOLIT_COAT: DollLook = {
   ...IPPOLIT,
   id: 'ipp-coat',
-  outfit: { ...IPPOLIT.outfit, top: 'coat', coat: '#4a4540', len: 0.52, fur: '#2b2522', buttons: '#2a2420' },
+  outfit: { ...IPPOLIT.outfit, top: 'coat', coat: '#4a4540', len: 0.3, fur: '#2b2522', buttons: '#2a2420' },
   hat: { type: 'felt', color: '#5b4c3e', band: '#2c241e', stains: true },
 }
-const DYE = '#15120f'
-/** Крашеный «Титаником» (гл. IV–VI): «черноусый и черноволосый. Глаза его сияли под пенсне довоенным блеском». */
+const DYE = '#16201a'
+/**
+ * Крашеный «Титаником» (гл. IV–VI): «черноусый и черноволосый. Глаза его сияли под пенсне довоенным блеском»;
+ * «Радикальный черный цвет оказался с несколько зеленоватым отливом».
+ */
 export const IPPOLIT_DYED: DollLook = { ...IPPOLIT, id: 'ipp-dyed', hair: { color: DYE, style: 'crop' }, brows: DYE, stache: { color: DYE, style: 'walrus', size: 1.18 } }
 export const IPPOLIT_DYED_COAT: DollLook = { ...IPPOLIT_COAT, id: 'ipp-dyed-coat', hair: IPPOLIT_DYED.hair, brows: DYE, stache: IPPOLIT_DYED.stache }
 /** Утро гл. VII: «зеленый, как молодая травка, левый ус… Правый ус был того же омерзительного цвета». */
@@ -441,7 +444,7 @@ export const OSTAP_DANDY: DollLook = {
 export const FYODOR_COAT: DollLook = {
   ...FYODOR_TRIM,
   id: 'fyodor-coat',
-  outfit: { top: 'coat', coat: '#4b4036', len: 0.5, fur: '#2a2420', legs: '#4a4646', stripes: true, boots: '#141210', bootH: 0.22 },
+  outfit: { top: 'coat', coat: '#4b4036', len: 0.3, fur: '#2a2420', legs: '#4a4646', stripes: true, boots: '#141210', bootH: 0.22 },
   hat: { type: 'cap', color: '#6b4a30', band: '#4a3220' },
 }
 /** С гл. XII: «в синей косоворотке, подпоясанной потертым черным шнурком с пышной кисточкой». */
