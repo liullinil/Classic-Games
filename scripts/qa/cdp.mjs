@@ -25,6 +25,8 @@ export const OUT = process.env.QA_OUT ?? join(ROOT, '.qa')
 const CHROME = process.env.CHROME ?? 'C:/Program Files/Google/Chrome/Application/chrome.exe'
 
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
+/** Обещание с пределом ожидания: по истечении — ошибка «timeout». */
+export const withTimeout = (p, ms) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), ms).unref())])
 
 /** Разбор аргументов: позиционные + --ключ значение / --флаг. */
 export function args(argv = process.argv.slice(2)) {
@@ -203,7 +205,8 @@ export async function makeSheets(files, prefix, { cols = 4, per = 16, thumbW = 4
         src: `data:image/${f.endsWith('.png') ? 'png' : 'jpeg'};base64,${readFileSync(f).toString('base64')}`,
         cap: caption(f, s * per + i),
       }))
-      const url = await page.ev(`(async () => {
+      // под нагрузкой склейка иногда не отвечает — не держать скрипт дольше полутора минут на лист
+      const url = await withTimeout(page.ev(`(async () => {
         const items = ${JSON.stringify(items)}
         const imgs = await Promise.all(items.map((it) => new Promise((res) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = it.src })))
         const cols = Math.min(${cols}, items.length)
@@ -233,7 +236,7 @@ export async function makeSheets(files, prefix, { cols = 4, per = 16, thumbW = 4
           if (words.length > Math.floor(tw / 8)) g.fillText(words.slice(Math.floor(tw / 8), Math.floor(tw / 4)), x + 2, y + th + 31)
         })
         return c.toDataURL('image/jpeg', 0.8)
-      })()`)
+      })()`), 90000)
       const file = `${prefix}-${s + 1}.jpg`
       saveDataUrl(file, url)
       out.push(file)

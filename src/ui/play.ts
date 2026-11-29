@@ -198,15 +198,23 @@ export class PlayScreen implements GameListener {
     this.fresh.push(el)
     if (entry.k === 's') {
       this.stage.setSpeaker(entry.who ?? null)
-      this.stage.focus(entry.who)
+      // «Снимайте колесо!» с `# cam: wheel` в той же строке — в кадре колесо, а не тот, кто кричит
+      if (!this.camByScript) this.stage.focus(entry.who)
       this.stage.say(entry.who, entry.t)
     } else if (entry.k === 'n' || entry.k === 'sign' || entry.k === 'verse') {
       this.stage.setSpeaker(null)
     }
+    this.camByScript = false
     this.scrollToFresh()
   }
 
+  /** Камера, поставленная сценарием; если строка сама её сменила (`# cam:`), реплика не наезжает на говорящего. */
+  private lastCam: string | undefined
+  private camByScript = false
+
   view(view: ViewState, sceneChanged: boolean): void {
+    this.camByScript = !sceneChanged && view.cam !== this.lastCam
+    this.lastCam = view.cam
     // новый раздел (`# scene:`): другая декорация готовится, та же — монтажным стыком, без пересборки
     this.stage.apply(view, { section: sceneChanged })
     if (sceneChanged) this.stage.setSpeaker(null)
