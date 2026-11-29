@@ -1244,7 +1244,8 @@ function people(k: Kit, views: Record<string, View3D>, P: Props): void {
         d.place(DOOR.x + 0.08, ZB + 0.3, 180).set({ ...STAND, bow: 6, armR: [70, -6, 40, 0], armL: [60, -10, 50, 0], head: [0, 8, 0] })
         break
       case 'talk':
-        d.place(-0.55, -0.6, turnTo(-0.55, -0.6, -0.1, -0.15)).set({ ...STAND, armR: [40, -20, 90, -30], armL: [-8, 26, 96, 30], head: [0, 0, 0] })
+        // запер дверь и встал у ступенек — между гостем и дверью; гость «среди комнаты»
+        d.place(-0.75, -1.05, turnTo(-0.75, -1.05, 0.1, -0.45)).set({ ...STAND, armR: [40, -20, 90, -30], armL: [-8, 26, 96, 30], head: [0, 0, 0] })
         break
       case 'boots':
         // «надел на голые ноги апельсинные штиблеты»: сидит на скамейке, нагнулся
@@ -1314,10 +1315,11 @@ function people(k: Kit, views: Record<string, View3D>, P: Props): void {
         ipp.root.position.y = DOOR.y
         break
       case 'in':
-        ipp.place(-0.25, -0.62, turnTo(-0.25, -0.62, -0.6, 0.2)).set({ ...STAND, armL: ARMS.down, armR: [20, -10, 60, -20], head: [0, 0, 0] })
+        ipp.place(0.1, -0.45, turnTo(0.1, -0.45, -0.75, -1.05)).set({ ...STAND, armL: ARMS.down, armR: [20, -10, 60, -20], head: [0, 0, 0] })
         break
       case 'go':
-        ipp.place(-0.55, -0.85, turnTo(-0.55, -0.85, DOOR.x, ZB)).set({ ...STAND, bow: 4, armL: ARMS.down, armR: ARMS.down, head: [0, -6, 0] })
+        // «я пойду» — шаг к двери, а у двери стоит Остап
+        ipp.place(-0.15, -0.75, turnTo(-0.15, -0.75, DOOR.x, ZB)).set({ ...STAND, bow: 4, armL: ARMS.down, armR: ARMS.down, head: [0, -6, 0] })
         break
       case 'sit':
         // «расстегнул пальто… и сел на лавку, недружелюбно глядя на Бендера»
@@ -1367,6 +1369,13 @@ function people(k: Kit, views: Record<string, View3D>, P: Props): void {
       Object.assign(views.ostap, views.bench)
     }
     if (os === 'pace' || os === 'talk' || os === 'stand') ostap.v.armR0 = 40 + Math.max(0, Math.sin(t * 1.7)) * 34
+    if (os === 'talk' && ipp.root.visible) {
+      // говорит — и поворачивается к гостю, куда бы тот ни шагнул (к двери — тоже)
+      let d = turnTo(ostap.root.position.x, ostap.root.position.z, ipp.root.position.x, ipp.root.position.z) - (ostap.v.turn ?? 0)
+      while (d > 180) d -= 360
+      while (d < -180) d += 360
+      ostap.v.turn = (ostap.v.turn ?? 0) + d * Math.min(1, dt * 2.5)
+    }
     // говорящий стоит спиной к зрителю (к двери, к гостю) — кадр «через плечо» на дверь
     if (os === 'up' || os === 'push' || os === 'aside' || os === 'lock') Object.assign(views.ostap, views.door)
     if (ts === 'door' || ts === 'back' || ts === 'push') Object.assign(views.tikhon, views.door)
