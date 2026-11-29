@@ -561,3 +561,215 @@ export const KOROB: DollLook = {
   stache: { color: '#cfcac0', style: 'brush', size: 0.7 },
   outfit: { top: 'jacket', coat: '#3a3a3e', shirt: '#efe8d8', tie: '#1c1915', legs: '#3a3a3e', boots: '#1d1915', bootH: 0 },
 }
+
+// ───────────── Ипполит Матвеевич: Москва и дальше ─────────────
+
+/** Гл. XXIII: «у которого на голове уже пророс серебряный газончик»; баронские сапоги, лунный жилет. */
+export const IPPOLIT_LAWN: DollLook = { ...IPPOLIT, id: 'ipp-lawn', hair: { color: '#c9ccc9', style: 'crop' }, brows: '#b9bcb9', stache: undefined, stubble: undefined }
+/** Гл. XXXIII: «Отросшие слегка усы». */
+export const IPPOLIT_REGROWN: DollLook = { ...IPPOLIT_LAWN, id: 'ipp-regrown', stache: { color: '#c3c6c3', style: 'brush', size: 0.85 } }
+/** Гл. XXXV–XXXVI: «рваный люстриновый пиджак» — нищий у Провала. */
+export const IPPOLIT_RAGGED: DollLook = {
+  ...IPPOLIT_REGROWN,
+  id: 'ipp-ragged',
+  outfit: { ...IPPOLIT.outfit, coat: '#4f4a62', shiny: false, vest: '#a8b2ba', vestStars: true, tie: undefined, boots: '#3a2e24' },
+}
+/** Гл. XXXIX: «белый пикейный костюм и морская фуражка с золотым клеймом неизвестного яхт-клуба». */
+export const IPPOLIT_WHITE: DollLook = {
+  ...IPPOLIT_REGROWN,
+  id: 'ipp-white',
+  outfit: { top: 'jacket', coat: '#efebe0', shirt: '#f6f2e6', tie: '#2a2522', legs: '#efebe0', boots: '#2f241d', bootH: 0.13, squareToe: true },
+  hat: { type: 'cap', color: '#1d2230', band: '#d7a03a' },
+}
+/**
+ * Гл. XL: «в лунном жилете»; «отросший ус торчал уже не параллельно земной поверхности, а почти перпендикулярно,
+ * как у пожилого кота»; «тряс седыми космами».
+ */
+export const IPPOLIT_FINAL: DollLook = {
+  ...IPPOLIT,
+  id: 'ipp-final',
+  hair: { color: '#c9ccc9', style: 'long' },
+  brows: '#b9bcb9',
+  stache: { color: '#c3c6c3', style: 'tufts', size: 1.1 },
+}
+
+// ───────────── Отец Федор: дальше ─────────────
+
+/** Гл. XXVII: утиный картуз унесло в Дон — теперь «английский кепи», пальто — на руке. */
+export const FYODOR_KEPI: DollLook = { ...FYODOR_SHIRT, id: 'fyodor-kepi', hat: { type: 'kepka', color: '#6a6458' } }
+
+// ───────────── Остап: третья часть ─────────────
+
+/** Гл. XXXIX: «Купил дивный серый в яблоках костюм»; «Бендер учтиво снял шляпу». */
+export const OSTAP_GREY: DollLook = {
+  ...OSTAP_DANDY,
+  id: 'ostap-grey',
+  outfit: { ...OSTAP_DANDY.outfit, coat: '#8f9196', legs: '#8f9196', vest: undefined, shirt: '#efe8d8', tie: '#7a2a24', scarf: undefined },
+  hat: { type: 'felt', color: '#b8b2a4', band: '#3a342c' },
+}
+
+// ───────────── Москва ─────────────
+
+/**
+ * Лиза Калачова: «Лиза поспешно с затылка на лоб натягивала голубую вязаную шапочку»; «смахнула с кофточки крошки»;
+ * вегетарианка, «воспитываемой на морковке». Ей двадцать лет.
+ */
+export const LIZA: DollLook = {
+  id: 'liza',
+  h: 1.6,
+  female: true,
+  thin: 0.4,
+  skin: '#e8c4a6',
+  hair: { color: '#7a5634', style: 'crop' },
+  outfit: { top: 'dress', coat: '#c9b48e', legs: '#c9b48e', boots: '#2a2018', bootH: 0 },
+}
+export const LIZA_CAP: DollLook = { ...LIZA, id: 'liza-cap', hat: { type: 'cloche', color: '#5b86c4', band: '#4a72ae' } }
+
+/** Коля Калачов, копировщик чертёжного бюро «Техносила»: в романе не описан — молодой, в толстовке. */
+export const KOLYA: DollLook = {
+  id: 'kolya',
+  h: 1.74,
+  thin: 0.55,
+  skin: '#e2bc9c',
+  hair: { color: '#9a7a50', style: 'crop' },
+  outfit: { top: 'shirt', coat: '#b8b4aa', belt: '#3a2e24', legs: '#3c3c44', boots: '#2a2420', bootH: 0 },
+}
+
+/**
+ * Эллочка Щукина: «лоб приятной высоты и выпуклости, большие влажные глаза, милейший в Московской губернии носик»;
+ * «потеряла прекрасную черную косу и перекрасила волосы в рыжий цвет». Дома: «халатик, переделанный из толстовки
+ * Эрнеста Павловича и отороченный загадочным мехом» — «Это мексиканский тушкан» (мех, «крашенный зеленой акварелью»);
+ * «маленькая», «подбородок с маленьким, нарисованным тушью пятнышком».
+ */
+export const ELLOCHKA: DollLook = {
+  id: 'ellochka',
+  h: 1.56,
+  female: true,
+  thin: 0.35,
+  skin: '#ecc8aa',
+  hair: { color: '#c0582a', style: 'crop' },
+  outfit: { top: 'dress', coat: '#8f969c', fur: '#5f7a48', legs: '#8f969c', boots: '#3a2a22', bootH: 0 },
+}
+/** На выход: «очень миленькую крепдешиновую кофточку», шляпка. */
+export const ELLOCHKA_OUT: DollLook = { ...ELLOCHKA, id: 'ellochka-out', outfit: { ...ELLOCHKA.outfit, coat: '#c86a74', fur: '#6b5240' }, hat: { type: 'cloche', color: '#2a2630', band: '#c8321f' } }
+
+/** Инженер Эрнест Павлович Щукин: «взрослый усатый человек с высшим образованием»; ходит в толстовке. */
+export const ERNEST: DollLook = {
+  id: 'ernest',
+  h: 1.78,
+  build: 1.0,
+  skin: '#e0b898',
+  hair: { color: '#5a4a3a', style: 'crop' },
+  stache: { color: '#4a3a2c', style: 'brush', size: 1.05 },
+  outfit: { top: 'shirt', coat: '#7d7a72', belt: '#2a2420', legs: '#3c3a38', boots: '#1d1915', bootH: 0 },
+}
+/** «…абсолютно голый и покрытый мыльной пеной» (гл. XXIII, XXV): тело в цвет кожи; пену добавляет сцена. */
+export const ERNEST_NAKED: DollLook = {
+  ...ERNEST,
+  id: 'ernest-naked',
+  outfit: { top: 'shirt', coat: '#e0b898', legs: '#e0b898', boots: '#d8ae8e', bootH: 0 },
+}
+
+/**
+ * Авессалом Владимирович Изнуренков, остряк: «мужчина в костюме лодзинских коричневых цветов. Он размахивал пухлыми
+ * руками, наклонялся, прыгал и отскакивал, словно играл в теннис»; «полными ножками», «выбритым подбородочком»,
+ * «волосатыми руками».
+ */
+export const IZNUR: DollLook = {
+  id: 'iznur',
+  h: 1.66,
+  build: 1.06,
+  belly: 0.55,
+  skin: '#e2b494',
+  hair: { color: '#3a2c22', style: 'thin' },
+  outfit: { top: 'jacket', coat: '#7a5638', shirt: '#e8dfcc', tie: '#a8742a', legs: '#6a4a30', stripes: true, boots: '#2a2018', bootH: 0 },
+}
+/** Гл. XXIII: «Он был в пальто, из-под которого виднелись лиловые кальсоны. В руке он держал брюки». */
+export const IZNUR_COAT: DollLook = { ...IZNUR, id: 'iznur-coat', outfit: { top: 'coat', coat: '#3e3a36', len: 0.25, legs: '#9a78ae', boots: '#2a2018', bootH: 0 } }
+
+/** Репортёр «Станка» Персицкий: «— Я сам в желтых ботинках»; в третьей части — «цейсовский бинокль», шляпа. */
+export const PERSICK: DollLook = {
+  id: 'persick',
+  h: 1.76,
+  thin: 0.5,
+  skin: '#dfb594',
+  hair: { color: '#3a2a1e', style: 'crop' },
+  outfit: { top: 'jacket', coat: '#6c6a66', shirt: '#e8e2d2', tie: '#3a4a6a', legs: '#5a5856', boots: '#d2a03a', bootH: 0 },
+  hat: { type: 'kepka', color: '#6e6a62' },
+}
+
+/** Никифор Ляпис-Трубецкой: «очень молодой человек с бараньей прической и нескромным взглядом»; «брюки из белой рогожи». */
+export const LYAPIS: DollLook = {
+  id: 'lyapis',
+  h: 1.75,
+  thin: 0.6,
+  skin: '#e6c2a2',
+  hair: { color: '#b08a5a', style: 'curls' },
+  outfit: { top: 'shirt', coat: '#5a6a7a', belt: '#2a2420', legs: '#e6dfcc', boots: '#2a2420', bootH: 0 },
+}
+
+// ───────────── «Союз меча и орала» (Старгород, гл. XIV, XIX, XXVII) ─────────────
+
+/**
+ * Кислярский, председатель «Одесской бубличной артели»: «выставив вперед свой яйцевидный животик, опоясанный широким
+ * дачным поясом с накладным карманчиком для часов»; «поблескивая глазками». С ним — «допровская корзинка».
+ */
+export const KISL: DollLook = {
+  id: 'kisl',
+  h: 1.62,
+  build: 0.98,
+  belly: 0.75,
+  skin: '#e0b090',
+  hair: { color: '#2a2018', style: 'thin' },
+  outfit: { top: 'shirt', coat: '#c8bfa8', belt: '#6a4a2a', legs: '#4a4640', boots: '#2a2018', bootH: 0 },
+}
+/** Гл. XXXIX: «в чесучовом костюме и канотье». */
+export const KISL_SUMMER: DollLook = { ...KISL, id: 'kisl-summer', outfit: { top: 'jacket', coat: '#d8c8a0', shirt: '#efe8d8', legs: '#d8c8a0', boots: '#e8e0d0', bootH: 0 }, hat: { type: 'boater', color: '#e2cf96', band: '#1c1915' } }
+
+/** Дядьев, хозяин «Быстроупака», «губернатор»: «рассудительный»; «гордо рассматривал свои сапоги». */
+export const DYADYEV: DollLook = {
+  id: 'dyadyev',
+  h: 1.74,
+  build: 1.04,
+  belly: 0.25,
+  skin: '#d9ab8c',
+  hair: { color: '#5a4632', style: 'crop' },
+  beard: { color: '#5a4632', style: 'spade', size: 0.8 },
+  outfit: { top: 'jacket', coat: '#3e4a3c', kosovorotka: true, shirt: '#c9b98a', legs: '#33302c', boots: '#1d1915', bootH: 0.3 },
+}
+/** Максим Петрович Чарушников, бывший гласный городской думы: «тучный старик». */
+export const CHARUSH: DollLook = {
+  id: 'charush',
+  h: 1.7,
+  build: 1.1,
+  belly: 0.85,
+  skin: '#dca88c',
+  face: { age: 0.9 },
+  hair: { color: '#c4c0b8', style: 'thin' },
+  stache: { color: '#c4c0b8', style: 'walrus', size: 1 },
+  outfit: { top: 'jacket', coat: '#3a3836', vest: '#4a4642', shirt: '#efe8d8', tie: '#1c1915', legs: '#3a3836', boots: '#1d1915', bootH: 0 },
+}
+/** Никеша и Владя: «вполне созревшие недотепы», «лет под тридцать». */
+export const NIKESHA: DollLook = {
+  id: 'nikesha',
+  h: 1.78,
+  thin: 0.5,
+  skin: '#e2bc9c',
+  hair: { color: '#a8885a', style: 'bowl' },
+  outfit: { top: 'shirt', coat: '#6a7a5a', kosovorotka: true, belt: '#2a2420', legs: '#3a3a40', boots: '#1d1915', bootH: 0.28 },
+}
+export const VLADYA: DollLook = { ...NIKESHA, id: 'vladya', h: 1.7, hair: { color: '#5a4430', style: 'crop' }, outfit: { ...NIKESHA.outfit, coat: '#7a5a4a' } }
+
+// ───────────── Третья часть ─────────────
+
+/** Монтёр театра Колумба Мечников (гл. XXX–XXXI, XXXVI, XXXVIII): в романе не описан — рабочая одежда, кепка, усы. */
+export const MECHNIKOV: DollLook = {
+  id: 'mechnikov',
+  h: 1.72,
+  build: 1.04,
+  skin: '#d4a080',
+  hair: { color: '#4a3a2a', style: 'crop' },
+  stache: { color: '#3a2c20', style: 'brush', size: 1 },
+  outfit: { top: 'shirt', coat: '#4a5058', belt: '#1e1a17', legs: '#3a3e44', boots: '#1d1915', bootH: 0.2 },
+  hat: { type: 'kepka', color: '#3e3a36' },
+}
