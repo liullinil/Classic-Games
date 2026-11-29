@@ -2410,7 +2410,7 @@ function people(k: Kit, P: Props): void {
   const pCue = new Cue()
   const aimPol = (st: PSt) => {
     if (st === 'lecture') aim(V, 'polesov', { at: [1.5, 1.3, -1.95], w: 2.3, h: 1.9, yaw: 18, pitch: 6 })
-    else aim(V, 'polesov', { at: [P_SEAT.x - 0.15, 1.0, P_SEAT.z + 0.05], w: 2.1, h: 1.7, yaw: 42, pitch: 8 })
+    else aim(V, 'polesov', { at: [P_SEAT.x - 0.1, 1.0, P_SEAT.z], w: 2.1, h: 1.7, yaw: -28, pitch: 9 })
   }
   aimPol('')
   const enterP = (st: PSt, my: number) => {
@@ -2736,7 +2736,7 @@ const VIEWS: Record<string, View3D> = {
   door: { at: [(YDOOR.x0 + YDOOR.x1) / 2, 1.2, ZB], w: 2.1, h: 2.5, pitch: 4 },
   bour: { at: [B_BED.x, 0.98, B_BED.z], w: 1.9, h: 1.55, yaw: -42, pitch: 8 },
   gritsa: { at: [G_CHAIR.x, 1.0, G_CHAIR.z], w: 1.9, h: 1.55, yaw: 40, pitch: 8 },
-  polesov: { at: [P_SEAT.x - 0.15, 1.0, P_SEAT.z + 0.05], w: 2.1, h: 1.7, yaw: 42, pitch: 8 },
+  polesov: { at: [P_SEAT.x - 0.1, 1.0, P_SEAT.z], w: 2.1, h: 1.7, yaw: -28, pitch: 9 },
 }
 
 export const bour3d: Scene3D = {
