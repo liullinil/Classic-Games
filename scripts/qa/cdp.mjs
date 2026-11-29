@@ -1,7 +1,7 @@
 // Общие помощники для снимков и проверок «безголовым» Chrome (DevTools Protocol).
 //
 // Куда смотреть:  APP=http://localhost:5173 (dev-сервер; у каждого рабочего дерева — свой порт)
-// Chrome:         CDP_PORT=9352 (поднимется сам, если не запущен)
+// Chrome:         CDP_PORT=9353 — с видеокартой (поднимется сам); QA_GL=swiftshader — программный, 9352
 // Куда класть:    QA_OUT=<корень>/.qa
 //
 // Сцена в режиме разработки готова, когда в window.__prep появилась запись подготовки и полосы не видно.
@@ -14,7 +14,13 @@ import { fileURLToPath } from 'node:url'
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..')
 export const APP = (process.env.APP ?? 'http://localhost:5173').replace(/\/$/, '')
-export const CDP = Number(process.env.CDP_PORT ?? 9352)
+/**
+ * Общий Chrome для снимков. По умолчанию — с настоящей видеокартой (ANGLE/D3D11, порт 9353): так сцены
+ * рисуются как у игрока и в разы быстрее, когда проверок несколько. QA_GL=swiftshader — программная
+ * отрисовка (порт 9352), если видеокарты нет.
+ */
+export const SOFT = process.env.QA_GL === 'swiftshader'
+export const CDP = Number(process.env.CDP_PORT ?? (SOFT ? 9352 : 9353))
 export const OUT = process.env.QA_OUT ?? join(ROOT, '.qa')
 const CHROME = process.env.CHROME ?? 'C:/Program Files/Google/Chrome/Application/chrome.exe'
 
@@ -59,8 +65,7 @@ export async function ensureChrome() {
       `--user-data-dir=${dir}`,
       '--no-first-run',
       '--hide-scrollbars',
-      '--enable-unsafe-swiftshader',
-      '--use-angle=swiftshader',
+      ...(SOFT ? ['--enable-unsafe-swiftshader', '--use-angle=swiftshader'] : ['--use-angle=d3d11', '--enable-gpu', '--enable-gpu-rasterization']),
       '--ignore-gpu-blocklist',
       'about:blank',
     ],

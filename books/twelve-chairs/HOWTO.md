@@ -92,7 +92,7 @@ build(k) {…}, views, hotspots, times, defaultTime, fov, shadow, cast, beasts }
 ## 5. Проверка — обязательно, своими глазами
 
 Своё рабочее дерево — свой dev-сервер на своём порту: `npx vite --port 51NN --strictPort` (в фоне).
-Скрипты смотрят на него через `APP=http://localhost:51NN`. Chrome для снимков общий (порт 9352, поднимется сам).
+Скрипты смотрят на него через `APP=http://localhost:51NN`. Chrome для снимков общий, с настоящей видеокартой (порт 9353, поднимется сам).
 
 ```
 node scripts/ink-compile.mjs                                   # сценарий собирается

@@ -77,7 +77,10 @@ export function compileBook(bookId) {
     const inkJson = story.ToJson()
     const ink = JSON.parse(inkJson)
     const hash = createHash('sha1').update(inkJson).digest('hex').slice(0, 12)
-    writeFileSync(outFile, JSON.stringify({ ink, ...collectByKnot(ink), hash }), 'utf8')
+    const out = JSON.stringify({ ink, ...collectByKnot(ink), hash })
+    // писать только изменившийся сценарий: лишняя запись перезагружает открытые страницы dev-сервера
+    // (и обрывает идущие проверки)
+    if (!existsSync(outFile) || readFileSync(outFile, 'utf8') !== out) writeFileSync(outFile, out, 'utf8')
   }
   return { bookId, ok: errors.length === 0, errors, warnings, outFile }
 }
