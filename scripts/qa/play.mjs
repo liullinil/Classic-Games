@@ -58,7 +58,10 @@ for (let step = 0; step < Number(opt.max ?? 900); step++) {
   const key = `${st.scene}/${st.cam}/${st.time}`
   if (key !== lastKey || opt.every) {
     lastKey = key
-    await sleep(1600) // камера доезжает
+    // камера доезжает и свет меняется: ждать конца переезда (под нагрузкой он дольше 1,6 с)
+    await sleep(400)
+    await page.waitFor(`(() => { const d = window.__dio; return !d || (d.cMix >= 1 && d.pMix >= 1) })()`, 15000, 150)
+    await sleep(250)
     const file = join(dir, `${String(files.length + 1).padStart(3, '0')}-${st.scene}-${st.cam}.jpg`)
     await page.shot(file, { quality: 70 })
     files.push(file)

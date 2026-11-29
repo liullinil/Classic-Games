@@ -159,7 +159,8 @@ export async function openPage({ width = 1200, height = 675, scale = 1, mobile =
       return file
     },
     async close() {
-      await send('Page.close').catch(() => {})
+      // Page.close иногда не отвечает — не ждать его дольше трёх секунд
+      await Promise.race([send('Page.close').catch(() => {}), sleep(3000)])
       await sleep(150)
       ws.close()
     },
