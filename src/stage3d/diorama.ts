@@ -497,6 +497,20 @@ export class Diorama {
     return { x: (v.x * 0.5 + 0.5) * this.w, y: (-v.y * 0.5 + 0.5) * this.h, ok: v.z < 1 && Math.abs(v.x) < 1.02 && Math.abs(v.y) < 1.02 }
   }
 
+  /** Снять кадр сейчас же, вне общего цикла (портреты, превью). */
+  renderNow(): void {
+    if (!this.kit || !this.cTo || !this.pTo) return
+    this.resize()
+    this.applyPreset(this.pTo)
+    this.pDirty = false
+    this.cMix = 1
+    this.applyCamera(0)
+    this.renderer.setRenderTarget(this.rt)
+    this.renderer.render(this.scene, this.camera)
+    this.renderer.setRenderTarget(null)
+    this.renderer.render(this.postScene, this.postCam)
+  }
+
   // ───────────── кадр ─────────────
 
   private camNow(): CamState {

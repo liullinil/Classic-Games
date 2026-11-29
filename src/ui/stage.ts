@@ -4,7 +4,7 @@
 import type { BookDef, SceneDef, UIChoice, ViewState } from '../engine/types'
 import type { Diorama, Scene3D, Style3D } from '../stage3d/diorama'
 import type { V3 } from '../stage3d/kit'
-import { clamp, h, portraitSvg } from './dom'
+import { clamp, faces, h, portraitHtml } from './dom'
 
 interface Cam {
   x: number
@@ -157,6 +157,7 @@ export class Stage {
     Promise.all([import('../stage3d/diorama'), import('../stage3d/doll'), this.book.scenes3d()])
       .then(([m, dl, scenes]) => {
         this.three = { Diorama: m.Diorama, scenes, prepare: dl.prepareLooks, ready: dl.looksReady }
+        void this.shootFaces()
         if (this.lastView) this.apply(this.lastView, { instant: true, sceneChanged: true })
       })
       .catch((e) => {
@@ -171,6 +172,22 @@ export class Stage {
     dio.onFrame = () => this.placeHots()
     if (this.style) dio.setStyle(this.style)
     return dio
+  }
+
+  /** Снять портреты-фотокарточки с лиц кукол — один раз за сеанс. */
+  private async shootFaces(): Promise<void> {
+    if (!this.book.faces3d || Object.keys(faces).length) return
+    try {
+      const [{ renderFaces }, looks] = await Promise.all([import('../stage3d/portrait'), this.book.faces3d()])
+      Object.assign(faces, await renderFaces(looks))
+      if (this.speaker) {
+        const id = this.speaker
+        this.speaker = null
+        this.setSpeaker(id)
+      }
+    } catch (e) {
+      console.warn('[3d] портреты не сняты', e)
+    }
   }
 
   /** Манера изображения объёмной сцены. */
@@ -360,7 +377,7 @@ export class Stage {
     }
     this.speakerEl.hidden = false
     this.speakerEl.innerHTML = ''
-    if (sp.portrait) this.speakerEl.append(h('div', { class: 'pic', html: portraitSvg(sp.portrait) }))
+    if (sp.portrait || faces[id!]) this.speakerEl.append(h('div', { class: 'pic', html: portraitHtml(id!, sp.portrait) }))
     this.speakerEl.append(h('div', { class: 'name' }, sp.name))
     this.speakerEl.classList.remove('pop')
     void this.speakerEl.offsetWidth

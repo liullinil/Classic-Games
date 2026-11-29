@@ -36,6 +36,15 @@ export function typo(text: string): string {
     .replace(/№\s+/g, '№ ')
 }
 
+/** Портреты-фотокарточки с лиц кукол (заполняются, когда куклы вылеплены). */
+export const faces: Record<string, string> = {}
+
+/** Портрет говорящего: фотокарточка, если она уже снята, иначе рисованный медальон. */
+export function portraitHtml(id: string, svgInner?: string): string {
+  if (faces[id]) return `<img src="${faces[id]}" alt="" draggable="false">`
+  return svgInner ? portraitSvg(svgInner) : ''
+}
+
 /** Портрет-медальон: SVG-разметка героя в рамке 200×200. */
 export function portraitSvg(inner: string): string {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true">${inner}</svg>`

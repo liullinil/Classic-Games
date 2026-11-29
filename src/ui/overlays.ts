@@ -3,7 +3,7 @@
 import type { Game } from '../engine/game'
 import { exportSave, importSave, loadSettings, saveSettings, type Settings } from '../engine/store'
 import type { BookDef, ChapterDef, ChapterSummary, NoteData } from '../engine/types'
-import { h, portraitSvg, typo } from './dom'
+import { h, portraitHtml, typo } from './dom'
 
 export class Overlays {
   readonly el = h('div', { class: 'overlays' })
@@ -252,7 +252,7 @@ export function notebook(ov: Overlays, book: BookDef, game: Game): void {
       h(
         'div',
         { class: 'nb-head' },
-        hero?.portrait ? h('div', { class: 'nb-pic', html: portraitSvg(hero.portrait) }) : null,
+        hero?.portrait ? h('div', { class: 'nb-pic', html: portraitHtml('ipp', hero.portrait) }) : null,
         h(
           'div',
           null,

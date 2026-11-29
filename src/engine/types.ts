@@ -60,6 +60,8 @@ export interface BookDef {
   scenes: Record<string, SceneDef>
   /** Объёмные версии сцен (если устройство умеет WebGL); иначе берётся плоская из scenes. */
   scenes3d?: () => Promise<Record<string, import('../stage3d/diorama').Scene3D>>
+  /** Внешность говорящих — для портретов-фотокарточек с лиц кукол. */
+  faces3d?: () => Promise<Record<string, import('../stage3d/doll-parts').DollLook>>
   speakers: Record<string, SpeakerDef>
   meters: MeterDef[]
   noteCategories: { id: string; name: string }[]

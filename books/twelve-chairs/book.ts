@@ -30,6 +30,7 @@ export const book: BookDef = {
   ],
   scenes,
   scenes3d: () => import('./art3d/index').then((m) => m.scenes3d),
+  faces3d: () => import('./art3d/index').then((m) => m.faces3d),
   speakers,
   meters: [
     {

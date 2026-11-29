@@ -1,0 +1,68 @@
+// Портреты-фотокарточки: каждая кукла снимается крупно в маленьком ателье — та же «печать»
+// тонированной фотографии, что и у сцен. Получаются картинки для медальона говорящего.
+
+import { Diorama, type Scene3D, type View3D } from './diorama'
+import { doll, prepareLooks } from './doll'
+import type { DollLook } from './doll-parts'
+
+/** Снять портреты; результат — адреса картинок (data URL) по номерам говорящих. */
+export async function renderFaces(looks: Record<string, DollLook>, size = 256): Promise<Record<string, string>> {
+  const ids = Object.keys(looks)
+  if (!ids.length) return {}
+  await prepareLooks(Object.values(looks))
+  const host = document.createElement('div')
+  host.style.cssText = `position:fixed;left:-${size * 4}px;top:0;width:${size}px;height:${size}px;pointer-events:none`
+  document.body.append(host)
+  const dio = new Diorama(host)
+  try {
+    const step = 1.4
+    const views: Record<string, View3D> = {}
+    ids.forEach((id, i) => {
+      const L = looks[id]
+      const s = L.h / 1.75
+      // лицо и головной убор целиком, чуть сверху
+      views[id] = { at: [i * step, L.h - 0.1 * s, 0.03], w: 0.4 * s, h: 0.4 * s, pitch: 4, yaw: 14 }
+    })
+    const scene: Scene3D = {
+      id: 'faces',
+      title: 'Ателье',
+      fov: 14,
+      shadow: { center: [(ids.length - 1) * step * 0.5, 1.4, 0], size: ids.length * step },
+      defaultTime: 'studio',
+      times: {
+        studio: {
+          sky: ['#bdb39b', '#cfc5ab', '#ddd2b8'],
+          sun: { dir: [0.55, 0.65, 0.75], color: '#fff2d8', power: 3.2 },
+          hemi: { sky: '#e4e2da', ground: '#6f6150', power: 1.2 },
+          fog: { color: '#cfc5ab', density: 0.001 },
+          exposure: 1.18,
+          sat: 0.42,
+          vignette: 0.55,
+        },
+      },
+      build(k) {
+        // задник ателье, чуть светлее за головой
+        k.plane(ids.length * step + 4, 4, k.mat('#cbbf9f', { rough: 1 }), (ids.length - 1) * step * 0.5, 1.6, -1.2, { receive: true })
+        ids.forEach((id, i) => {
+          const d = doll(k, looks[id], i * step, 0, { head: [8, 2, 0] })
+          d.life = 0
+          d.gaze(-10, 2, 0.01)
+        })
+      },
+      views,
+      hotspots: {},
+    }
+    dio.load(scene)
+    dio.setTime('studio', true)
+    const out: Record<string, string> = {}
+    for (const id of ids) {
+      dio.setView(id, true)
+      dio.renderNow()
+      out[id] = dio.canvas.toDataURL('image/jpeg', 0.86)
+    }
+    return out
+  } finally {
+    dio.dispose()
+    host.remove()
+  }
+}

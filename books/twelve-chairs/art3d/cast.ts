@@ -206,6 +206,20 @@ export const WITNESS: DollLook = {
   hat: { type: 'cap', color: '#2b2521' },
 }
 
+/** Цирюльник «Пьер и Константин»: белый халат, напомаженный пробор, усы колечками. */
+export const BARBER: DollLook = {
+  id: 'barber',
+  h: 1.7,
+  belly: 0.25,
+  skin: '#dcb898',
+  face: { age: 0.3, cheeks: 0.4, nose: { len: 0.95 } },
+  hair: { color: '#2a1e16', style: 'crop' },
+  brows: '#2a1e16',
+  stache: { color: '#2a1e16', style: 'walrus', size: 0.75 },
+  eyes: { iris: '#3e3428' },
+  outfit: { top: 'jacket', coat: '#ece6d6', shirt: '#f4f0e4', tie: '#2a2420', legs: '#3a3632', boots: '#1d1915', bootH: 0 },
+}
+
 /** Горожанин и горожанка — для толпы на площади. */
 export const TOWNSMAN: DollLook = {
   id: 'townsman',
