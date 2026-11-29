@@ -575,7 +575,11 @@ function building(k: Kit): DepotParts {
   k.box(1.4, 0.78, 0.8, wood, OFF.x0 + 3.8, 0, -3.8, { parent: walls })
   k.box(1.5, 0.05, 0.9, k.mat('#3e5a3e', { rough: 0.9 }), OFF.x0 + 3.8, 0.78, -3.8, { parent: walls })
   k.box(OFF.x1 - OFF.x0 - 0.5, OFF.h - 0.1, 0.04, k.mat('#8a8070', { rough: 1 }), (OFF.x0 + OFF.x1) / 2, 0, OFF.z0 + 0.34, { parent: walls, cast: false })
+  // голая лампочка на шнуре: в сумерки в конторе горит свет («долго мыл в конторе лицо и руки»)
+  k.cyl(0.006, 0.006, 0.55, k.mat('#1c1a18', { rough: 0.8 }), OFF.x0 + 2.2, OFF.h - 0.6, -3.0, { parent: walls, seg: 4, cast: false })
+  k.lamp(OFF.x0 + 2.2, OFF.h - 0.72, -3.0, '#ffd8a0', 10, 7, LIT)
   k.bake(walls)
+  k.ball(0.06, k.glow('#ffe2b0'), OFF.x0 + 2.2, OFF.h - 0.68, -3.0, { cast: false })
   // передняя стенка конторы: дверь и окно с вывеской; убирается, когда в конторе моется Треухов
   const officeFront = k.group()
   const ow = (OFF.x1 - OFF.x0) / 2
