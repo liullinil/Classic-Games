@@ -509,7 +509,7 @@ export function upperArmPart(L: DollLook, D: Dims): Part {
   const c = new Clay(L.outfit.top === 'dress' ? L.outfit.coat : L.outfit.coat)
   c.k = r(0.02)
   const pat = L.outfit.shiny ? PAT.shiny : PAT.cloth
-  c.cone([0, r(0.02), r(-0.002)], [0, -D.upper, r(0.004)], 0.051 * k, 0.042 * k, { op: 'add', pat })
+  c.cone([0, r(0.004), r(-0.002)], [0, -D.upper, r(0.004)], 0.048 * k, 0.042 * k, { op: 'add', pat })
   // заломы у локтя
   c.bump([0, -D.upper + r(0.02), r(0.03)], r(0.07), (x, y, z) => {
     const f = Math.max(0, 1 - Math.hypot(x, y + D.upper - r(0.02), z - r(0.03)) / r(0.07))
@@ -720,6 +720,19 @@ export interface PartSpec {
   key: string
   kind: PartKind
   g?: 1 | -1
+  /** Во сколько раз крупнее сетка (облегчённая копия для общих планов). */
+  coarse?: number
+}
+
+/** Облегчённая копия части — для дальних планов. */
+export function coarseSpec(spec: PartSpec): PartSpec {
+  return { ...spec, key: spec.key + ':lo', coarse: 2.3 }
+}
+
+/** Все части куклы в двух подробностях: сперва лёгкие, потом подробные. */
+export function allSpecs(L: DollLook): PartSpec[] {
+  const specs = partSpecs(L)
+  return [...specs.map(coarseSpec), ...specs]
 }
 
 const K = (part: string, ...xs: unknown[]) => part + ':' + JSON.stringify(xs)
@@ -758,6 +771,12 @@ export function partSpecs(L: DollLook): PartSpec[] {
 }
 
 export function buildPart(L: DollLook, spec: PartSpec): Part {
+  const part = sculptPart(L, spec)
+  if (spec.coarse) part.step *= spec.coarse
+  return part
+}
+
+function sculptPart(L: DollLook, spec: PartSpec): Part {
   const D = dims(L)
   switch (spec.kind) {
     case 'pelvis':

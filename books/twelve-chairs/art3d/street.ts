@@ -537,8 +537,8 @@ function people(k: Kit): void {
   })
 
   // ── глубокая ночь: спутники идут по улице ──
-  const walkB = bezenchuk(k, -14, 5.9, { turn: 90, armR: ARMS.chest }, { tulup: true })
-  const walkI = ippolit(k, -15.2, 6.3, { turn: 90, head: [-24, 0] }, { hat: true })
+  const walkB = bezenchuk(k, -11.6, 5.9, { turn: 90, armR: ARMS.chest }, { tulup: true })
+  const walkI = ippolit(k, -12.8, 6.3, { turn: 90, head: [-24, 0] }, { hat: true })
   let walking = false
   k.flagHooks.push((f) => {
     const on = f.bez === 'walk'
@@ -546,8 +546,8 @@ function people(k: Kit): void {
     if (on === walking) return
     walking = on
     if (!on) return
-    walkB.place(-14, 5.9, 90)
-    walkI.place(-15.2, 6.3, 90)
+    walkB.place(-11.6, 5.9, 90)
+    walkI.place(-12.8, 6.3, 90)
     void walkB.walkTo(-5.6, 5.9, 0.8).then(() => walkB.pose({ turn: 70, armR: [40, -10, 90, 0] }, 0.6))
     void walkI.walkTo(-6.9, 6.3, 0.8).then(() => walkI.pose({ turn: 100, head: [-30, 2] }, 0.6))
   })
@@ -656,10 +656,10 @@ const times: Record<string, TimePreset> = {
   night: {
     // «Луна давно сгинула. Было по-зимнему холодно» — светает едва-едва
     sky: ['#05090c', '#0d161d', '#22323e'],
-    sun: { dir: [0.5, 0.45, 0.75], color: '#a9bdd0', power: 1.6 },
-    hemi: { sky: '#3a5266', ground: '#0c1014', power: 1.15 },
-    fog: { color: '#0e1820', density: 0.016 },
-    exposure: 1.5,
+    sun: { dir: [0.5, 0.45, 0.75], color: '#a9bdd0', power: 2.6 },
+    hemi: { sky: '#46627a', ground: '#10161b', power: 1.5 },
+    fog: { color: '#0e1820', density: 0.014 },
+    exposure: 2.0,
     sat: 0.25,
     stars: 0.8,
     lit: true,

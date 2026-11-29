@@ -167,6 +167,7 @@ export class Stage {
 
   private makeDiorama(): Diorama {
     const dio = new this.three!.Diorama(this.holder)
+    if (import.meta.env.DEV) (window as unknown as { __dio: Diorama }).__dio = dio
     dio.onFrame = () => this.placeHots()
     if (this.style) dio.setStyle(this.style)
     return dio

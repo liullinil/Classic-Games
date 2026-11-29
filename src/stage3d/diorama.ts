@@ -239,6 +239,9 @@ export class Diorama {
   private running: { start: number; dur: number; run: (p: number) => void }[] = []
   private raf = 0
   private last = 0
+  /** Сдвиг часов сцены (для проверки: ?warp=12 проматывает движения на 12 с вперёд). */
+  private warp = 0
+  private pendingWarp = 0
   private lastDraw = 0
   private w = 1
   private h = 1
@@ -358,6 +361,11 @@ export class Diorama {
 
   // ───────────── сцена ─────────────
 
+  /** Для отладки: вся сцена. */
+  get world(): THREE.Scene {
+    return this.scene
+  }
+
   get sceneId(): string | null {
     return this.def?.id ?? null
   }
@@ -396,6 +404,8 @@ export class Diorama {
     this.timeName = ''
     this.pan.set(0, 0)
     this.setFlags(this.flags)
+    // проматывать будем на первом кадре — когда сцене уже выставлены флаги
+    this.pendingWarp = import.meta.env.DEV ? Number(new URLSearchParams(location.search).get('warp')) || 0 : 0
   }
 
   /** Сменить манеру изображения. */
@@ -619,7 +629,12 @@ export class Diorama {
       this.applyPreset(this.pTo)
       this.pDirty = false
     }
-    for (const fn of this.kit.anims) fn(now, dt)
+    if (this.pendingWarp > 0) {
+      for (let t = 0; t < this.pendingWarp; t += 1 / 30) for (const fn of this.kit.anims) fn(now + this.warp + t, 1 / 30)
+      this.warp += this.pendingWarp
+      this.pendingWarp = 0
+    }
+    for (const fn of this.kit.anims) fn(now + this.warp, dt)
     const t = performance.now() / 1000
     this.running = this.running.filter((e) => {
       const p = Math.min(1, (t - e.start) / e.dur)

@@ -8,7 +8,7 @@
 import * as THREE from 'three'
 import type { Kit, Opt } from './kit'
 import { polygonize, type MeshData } from './sculpt'
-import { PAT, buildPart, dims, eyeAt, partSpecs, shade, type DollLook, type Dims, type PartKind, type PartSpec } from './doll-parts'
+import { PAT, allSpecs, buildPart, coarseSpec, dims, eyeAt, partSpecs, shade, type DollLook, type Dims, type PartKind, type PartSpec } from './doll-parts'
 
 export type { DollLook } from './doll-parts'
 
@@ -90,7 +90,7 @@ export function prepareLooks(looks: DollLook[]): Promise<void> {
   const ws = workers()
   const jobs: Promise<void>[] = []
   for (const look of looks) {
-    for (const spec of partSpecs(look)) {
+    for (const spec of allSpecs(look)) {
       if (geoCache.has(spec.key)) continue
       let p = inFlight.get(spec.key)
       if (!p) {
@@ -118,7 +118,7 @@ export function prepareLooks(looks: DollLook[]): Promise<void> {
 
 /** Все ли части этих кукол уже вылеплены. */
 export function looksReady(looks: DollLook[]): boolean {
-  return looks.every((l) => partSpecs(l).every((s) => geoCache.has(s.key)))
+  return looks.every((l) => allSpecs(l).every((s) => geoCache.has(s.key)))
 }
 
 let dollMat: THREE.MeshStandardMaterial | null = null
@@ -300,6 +300,8 @@ interface Tween {
 }
 
 const D2R = Math.PI / 180
+/** С какого расстояния (м) кукла показывается облегчённой. */
+const LOD_FAR = 12
 const inOut = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2)
 const clamp = (v: number, a: number, b: number) => Math.min(b, Math.max(a, v))
 
@@ -349,7 +351,7 @@ export class Doll {
   private walk: { phase: number; amp: number } = { phase: 0, amp: 0 }
   private moveTo: { x: number; z: number; speed: number; done: () => void } | null = null
   private talkUntil = 0
-  private torsoMesh: THREE.Mesh | null = null
+  private torsoMesh: THREE.Object3D | null = null
   private timers: { at: number; done: () => void }[] = []
 
   constructor(k: Kit, look: DollLook, x: number, z: number, pose: Pose = {}, o: Opt = {}) {
@@ -362,15 +364,23 @@ export class Doll {
     const specs = partSpecs(look)
     const geo = (kind: PartKind, g?: 1 | -1) => {
       const spec = specs.find((s) => s.kind === kind && (g === undefined || s.g === g))
-      return spec ? partGeometry(look, spec) : null
+      return spec ? { hi: partGeometry(look, spec), lo: partGeometry(look, coarseSpec(spec)) } : null
     }
-    const mesh = (g: THREE.BufferGeometry | null, parent: THREE.Object3D, m: THREE.Material = mat) => {
-      if (!g) return null
-      const ms = new THREE.Mesh(g, m)
-      ms.castShadow = true
-      ms.receiveShadow = true
-      parent.add(ms)
-      return ms
+    // вблизи — подробная сетка, на общих планах — облегчённая
+    const mesh = (pair: { hi: THREE.BufferGeometry; lo: THREE.BufferGeometry } | null, parent: THREE.Object3D, m: THREE.Material = mat) => {
+      if (!pair) return null
+      const lod = new THREE.LOD()
+      for (const [g, far] of [
+        [pair.hi, 0],
+        [pair.lo, LOD_FAR * D.s],
+      ] as const) {
+        const ms = new THREE.Mesh(g, m)
+        ms.castShadow = true
+        ms.receiveShadow = true
+        lod.addLevel(ms, far)
+      }
+      parent.add(lod)
+      return lod
     }
     const grp = (parent: THREE.Object3D, px = 0, py = 0, pz = 0, order: THREE.EulerOrder = 'XYZ') => {
       const g = new THREE.Group()
@@ -381,6 +391,7 @@ export class Doll {
     }
 
     this.root = k.group(x, 0, z, o)
+    this.root.name = 'doll:' + look.id
     this.root.rotation.order = 'YXZ'
     this.pelvis = grp(this.root, 0, D.hipY, 0)
     mesh(geo('pelvis'), this.pelvis)
