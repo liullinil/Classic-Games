@@ -9,7 +9,7 @@
 = strada
 # scene: shvarts day; Общежитие имени Семашко
 # clock: Москва · Сивцев Вражек
-# set: ostap=window, ipp=room
+# set: ix=lawn, ostap=window, ipp=room
 # cam: room
 Для концессионеров началась страдная пора.
 # cam: ostap

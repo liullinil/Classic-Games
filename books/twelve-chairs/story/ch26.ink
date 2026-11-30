@@ -337,7 +337,7 @@
 = uchites
 # scene: shvarts day; Общежитие имени Семашко
 # clock: Москва · Сивцев Вражек
-# set: ostap=window, ipp=window, chairs=2
+# set: ix=lawn, ostap=window, ipp=window, chairs=2
 # cam: room
 # note: вещи/Ореховый стул
 # quote: Стул взят голыми руками. Даром.
