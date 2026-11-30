@@ -58,6 +58,9 @@ async function checkBook(vite, bookId) {
   }
 
   console.log(`\n«${book.title}»`)
+  // один id говорящего — одно имя на всю книгу (реестр общий: поздняя глава затёрла бы раннюю)
+  const portraits = await vite.ssrLoadModule(`/books/${bookId}/art/portraits.ts`).catch(() => null)
+  for (const c of portraits?.speakerClashes ?? []) fail(`говорящий с тем же id и другим именем: ${c} — дай новый id`)
   const wholeBook = []
   for (let n = 1; n <= 99; n++) {
     const src = loadSource(bookId, n)

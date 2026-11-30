@@ -4,7 +4,7 @@
 import type { SpeakerDef } from '../../../../src/engine/types'
 
 export const speakers: Record<string, SpeakerDef> = {
-  polesov: { name: 'Виктор Михайлович Полесов' },
+  polesov: { name: 'Полесов' },
   treukhov: { name: 'Инженер Треухов' },
   gavrilin: { name: 'Гаврилин' },
   director: { name: 'Режиссер кинохроники' },

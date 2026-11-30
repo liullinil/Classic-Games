@@ -329,4 +329,12 @@ export const speakers: Record<string, SpeakerDef> = {
   mat: { name: 'Матушка', portrait: mat },
 }
 
-for (const mod of Object.values(more)) Object.assign(speakers, mod.speakers ?? {})
+/** Один id говорящего в разных главах под разными именами — поздняя глава молча затёрла бы раннюю. */
+export const speakerClashes: string[] = []
+for (const [file, mod] of Object.entries(more)) {
+  for (const [id, sp] of Object.entries(mod.speakers ?? {})) {
+    const was = speakers[id]
+    if (was && was.name !== sp.name) speakerClashes.push(`«${id}»: «${was.name}» и «${sp.name}» (${file.replace('./speakers/', '')})`)
+    speakers[id] = sp
+  }
+}
