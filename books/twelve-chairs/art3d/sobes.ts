@@ -13,8 +13,10 @@
 //     сарай, бочка под водосточной трубой, тополь, скамейка богаделок; справа — проезд к воротам (в нём видна улица).
 //     Окошки и дверь стоят так же, как в дворницкой (dvornik.ts): окна — левее двери.
 //
-// Место для интерьеров главы VIII (вестибюль с дубовой лестницей «двумя маршами», комната кружков с «рыжей
-// фисгармонией», спальни с одеялами «Ноги», кухня, столовая, красный уголок) — x ≥ 140: свободно.
+//  C. Дом изнутри (x ≈ 146…175, глава VIII) — parts/starsobes.ts: особняк в разрезе, зритель — со стороны двора:
+//     вестибюль с дубовой лестницей «двумя маршами», комната кружков с «рыжей фисгармонией», спальни с одеялами
+//     «Ноги», кухня, коридор с «Эклером», столовая, квартира завхоза, красный уголок, чердак. Там же — виды, флаги
+//     и время inside (солнце с улицы — в окна). Из декорации глав V на улицу и во двор выходят куклы главы VIII.
 //
 // Время: day (по умолчанию), evening (сумерки, в окнах свет), night (гл. VI: «На его несчастье было новолуние»),
 // morning (гл. VI–VII).
@@ -34,6 +36,7 @@ import { canvasTex, planks, plaster, roofTin, speckle, stains } from '../../../s
 import { oval, rod, type P2 } from './parts/shapes'
 import { board, cameraRig, cobbleTex, Cue, fitText, icicles, marketTex, plate, plateTex, rustTex, sagWire, slabTex, stoneHouse, telePole, trackView, turnTo, woodHouse } from './parts/town'
 import { OSTAP, STARUKHI, TIKHON } from './cast'
+import { buildInside, INSIDE_CAST, INSIDE_HOTSPOTS, INSIDE_TIMES, INSIDE_VIEWS } from './parts/starsobes'
 
 const D2R = Math.PI / 180
 const LIT = ['evening', 'night']
@@ -909,6 +912,7 @@ const times: Record<string, TimePreset> = {
     clouds: { color: '#fffaf0', opacity: 0.45 },
     vignette: 0.34,
   },
+  ...INSIDE_TIMES,
 }
 
 const views: Record<string, View3D> = {
@@ -926,6 +930,8 @@ const views: Record<string, View3D> = {
   yard: { at: [YX + 3, 2.6, 2.5], w: 22, h: 9.5 },
   cellar: { at: [CELLAR.x - 1.0, 0.55, 1.2], w: 5.4, h: 3.0, pitch: 5 },
   pass: { at: [PASS.x0 + 2, 1.6, -4], w: 7, h: 4.4, yaw: -10 },
+  // C. дом изнутри (глава VIII)
+  ...INSIDE_VIEWS,
 }
 
 export const sobes3d: Scene3D = {
@@ -933,7 +939,7 @@ export const sobes3d: Scene3D = {
   title: '2-й дом Старсобеса',
   fov: 30,
   shadow: { center: [-2, 0, -1], size: 24 },
-  cast: [OSTAP, TIKHON, ...STARUKHI.slice(0, 3)],
+  cast: [OSTAP, TIKHON, ...STARUKHI.slice(0, 3), ...INSIDE_CAST],
   defaultTime: 'day',
   times,
   build(k) {
@@ -944,6 +950,7 @@ export const sobes3d: Scene3D = {
     const { cellarDoor } = backFacade(k)
     yardSet(k)
     people(k, views)
+    buildInside(k, views)
     k.flagHooks.push((f) => {
       wicket.rotation.y = f.gate === 'open' ? -1.2 : 0
       // во двор идут — дверь дворницкой приоткрыта
@@ -958,6 +965,7 @@ export const sobes3d: Scene3D = {
     sign: [0, 4.4, RIS.dz + 0.2],
     bench: [BENCH[0] + 0.4, WALK_H + 0.5, BENCH[1] + 0.1],
     number: [GATE.r, 2.35, 0.3],
+    ...INSIDE_HOTSPOTS,
   },
 }
 
