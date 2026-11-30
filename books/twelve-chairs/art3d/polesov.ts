@@ -40,6 +40,13 @@
 //   carts=1 · pole=1 · fire=go · pipe=1 · thief=run · bales=1 · gates5=1 — сцены на улице (см. выше).
 //   gateparts=1 · engine=1 · letters=1 — в мастерской: ворота в разборе; стационарный двигатель; напоминания.
 //   past=1   — видение молодой Елены у колодца.
+// Гл. XIV (ночь на 2 мая; всё строится после прежнего и видно только по этим флагам):
+//   p14      = knock | agape — Полесов стучит в дверь гадалки («Кто там?») / в своей комнате, «оторопевший»;
+//   ipp=door — Воробьянинов (бритый, в пальто) за спиной Полесова; ostap = door | gate — Остап у двери /
+//              сидит на обломке ворот дома № 5 и «развивает фантасмагорические идеи»; bourwin=1 — у гадалки свет.
+//   D. Квартира Полесова (x ≈ 97…103, z ≈ −32,6…−28,7): железная кровать, стол с примусом и керосиновой
+//      лампой, велосипедное колесо, бидон, полка; обломок ворот на двух ящиках. # fx: knock — стук в дверь.
+//   Виды гл. XIV: bourdoor, knock, flat, gatefrag, ipp, ostap (polesov — по месту); предмет gatefrag.
 // Говорящие (виды polesov, bour, dvornik5) — камера наводится туда, где герой сейчас.
 // (Разработка: ?hotdbg — красные бусины на местах меток.)
 
@@ -51,7 +58,7 @@ import { roof, tree, wall, windowUnit, wire, type Flags, type Kit, type MatOpt, 
 import { Clay, polygonize, type P3 } from '../../../src/stage3d/sculpt'
 import { canvasTex, planks, prng, roofTin, softDisc, speckle, stains } from '../../../src/stage3d/textures'
 import { rect, rod, soft, taper } from './parts/shapes'
-import { BOUR, FIREMAN, POLESOV } from './cast'
+import { BOUR, FIREMAN, IPPOLIT_BALD_COAT, OSTAP_DANDY, POLESOV } from './cast'
 import { BOUR_YOUNG, CARTER, DRIVER, DVORNIK5, KIDS, MILITIA, PACKERS, TENANT, THIEF, WOMEN, WORKMEN } from './cast/ch10'
 
 type P2 = [number, number]
@@ -4021,6 +4028,223 @@ function cutFx(k: Kit): void {
   })
 }
 
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+//  Глава XIV «Союз меча и орала»: ночь на 2 мая. Полесов стучит в дверь гадалки, за ним — Воробьянинов
+//  и Остап; квартира Полесова (место D, x ≈ 100, z ≈ −30): «Остап, сидя на обломке ворот дома № 5
+//  по Перелешинскому переулку, стал развивать перед оторопевшим кустарем-одиночкою с мотором
+//  фантасмагорические идеи». Всё строится после прежнего и видно только по флагам главы.
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+
+const FX = 100
+const FZ = -30
+/** Комната Полесова: стены, глубина, высота. */
+const FL = { x0: FX - 3.0, x1: FX + 3.0, zb: FZ - 2.6, zf: FZ + 1.3, h: 2.9 }
+/** Обломок ворот дома № 5 на двух ящиках — скамья, на которой сидит Остап. */
+const FRAG: V3 = [FX - 0.75, 0.44, FZ - 0.9]
+/** Стол у окна с керосиновой лампой. */
+const FTABLE: V3 = [FX + 1.55, 0.76, FZ - 2.05]
+
+/** Комната Полесова: беленые стены, окно во двор, железная кровать, стол с примусом и лампой, хлам. */
+function polesovFlat(k: Kit): { lamp: THREE.PointLight; glow: THREE.Mesh } {
+  const g = k.group()
+  const { x0, x1, zb, zf, h } = FL
+  const W = x1 - x0
+  const D = zf - zb
+  const white = repT(k, stuccoTex('flat', '#c8bfa8', 0.9), [2.6, 2.6], { rough: 1 })
+  // задняя стена с окном, боковые, пол, потолок
+  wall(k, W + 0.5, h + 0.25, white, x0 - 0.25, 0, zb, [[W / 2 + 0.9, 1.0, 1.0, 1.25]], { parent: g, thick: 0.25 })
+  wall(k, D + 0.25, h + 0.25, white, x0, 0, zf, [], { parent: g, thick: 0.25, ry: 90 })
+  wall(k, D + 0.25, h + 0.25, white, x1 + 0.25, 0, zf, [[0.5, 0, 0.9, 2.05]], { parent: g, thick: 0.25, ry: 90 })
+  k.box(W, 0.06, D, rep(k, planks('#5a4634', { dir: 'h', n: 10, worn: 1, key: 'pol-flat-floor' }), 3, 2, { rough: 1 }), FX, -0.06, (zb + zf) / 2, { parent: g })
+  k.box(W + 0.5, 0.1, D + 0.25, k.mat('#b8ae98', { rough: 1 }), FX, h + 0.02, (zb + zf) / 2 - 0.12, { parent: g })
+  // над комнатой — тёмные этажи соседей (чтобы на узком экране не открывалось небо)
+  k.box(W + 0.5, 4.0, D + 0.25, k.mat('#2a2622', { rough: 1 }), FX, h + 0.12, (zb + zf) / 2 - 0.12, { parent: g })
+  // срез: тёмные торцы стен и перекрытия
+  const sec = k.mat('#2a221b', { rough: 1 })
+  k.box(0.25, h + 0.25, 0.012, sec, x0 - 0.125, 0, zf + 0.006, { parent: g })
+  k.box(0.25, h + 0.25, 0.012, sec, x1 + 0.125, 0, zf + 0.006, { parent: g })
+  k.box(W + 0.5, 0.12, 0.012, sec, FX, h, zf + 0.006, { parent: g })
+  // снаружи — ночь: тёмная земля и брандмауэр соседа
+  k.box(24, 0.05, 20, k.mat('#2a2622', { rough: 1 }), FX, -0.12, FZ - 2, { parent: g })
+  // окно: рама, ночное стекло, ситцевая занавеска на шнурке
+  const wx = x0 + W / 2 + 1.4
+  windowUnit(k, 1.0, 1.25, wx, 1.0, zb + 0.13, { parent: g, frame: k.mat('#cfc4ac', { rough: 0.9 }), glass: k.mat('#18202a', { rough: 0.15, metal: 0.3 }), cols: 2, rows: 2 })
+  k.box(1.2, 0.05, 0.22, k.mat('#a89c84', { rough: 1 }), wx, 0.96, zb + 0.2, { parent: g })
+  k.box(0.34, 1.05, 0.012, k.mat('#6a3a2e', { rough: 1, side: THREE.DoubleSide }), wx - 0.58, 1.12, zb + 0.24, { parent: g })
+  // железная кровать под серым одеялом
+  const iron = k.mat('#2a2826', { rough: 0.5, metal: 0.5 })
+  const bx = x0 + 0.55
+  for (const z of [zb + 0.15, zb + 2.05]) {
+    for (const dx of [-0.4, 0.4]) rod(k, [bx + dx, 0, z], [bx + dx, z < zb + 1 ? 1.05 : 0.8, z], 0.018, iron, g, 6)
+    rod(k, [bx - 0.4, z < zb + 1 ? 1.02 : 0.77, z], [bx + 0.4, z < zb + 1 ? 1.02 : 0.77, z], 0.015, iron, g, 6)
+  }
+  k.box(0.82, 0.16, 1.9, k.mat('#5e5a52', { rough: 1 }), bx, 0.38, zb + 1.1, { parent: g })
+  k.box(0.5, 0.1, 0.3, k.mat('#d8d2c2', { rough: 1 }), bx, 0.54, zb + 0.35, { parent: g })
+  // стол: клеёнка, примус, чайник, керосиновая лампа, инструмент
+  const wood = k.mat('#5a4430', { rough: 0.9 })
+  const [tx, ty, tz] = FTABLE
+  k.box(1.1, 0.04, 0.7, k.mat('#6a7a74', { rough: 0.6 }), tx, ty - 0.04, tz, { parent: g })
+  for (const [dx, dz] of [
+    [-0.5, -0.3],
+    [0.5, -0.3],
+    [-0.5, 0.3],
+    [0.5, 0.3],
+  ])
+    k.box(0.05, ty - 0.04, 0.05, wood, tx + dx, 0, tz + dz, { parent: g })
+  const brass = k.mat('#b08c48', { rough: 0.4, metal: 0.7 })
+  k.cyl(0.08, 0.09, 0.1, brass, tx - 0.25, ty, tz - 0.05, { parent: g, seg: 12 })
+  for (let i = 0; i < 3; i++) k.box(0.012, 0.12, 0.012, iron, tx - 0.25 + Math.cos(i * 2.1) * 0.07, ty + 0.1, tz - 0.05 + Math.sin(i * 2.1) * 0.07, { parent: g })
+  k.lathe([[0.001, 0], [0.08, 0.01], [0.09, 0.07], [0.05, 0.12], [0.02, 0.13]], k.mat('#3a3a38', { rough: 0.4, metal: 0.5 }), tx - 0.25, ty + 0.21, tz - 0.05, { parent: g })
+  k.box(0.22, 0.02, 0.05, iron, tx + 0.1, ty, tz + 0.2, { parent: g, ry: 20 })
+  k.box(0.18, 0.03, 0.03, k.mat('#8a3a2a', { rough: 0.7 }), tx + 0.12, ty, tz + 0.15, { parent: g, ry: -14 })
+  // лампа: стеклянный резервуар, стекло, огонь
+  const lg = k.group(tx + 0.32, ty, tz - 0.1, { parent: g })
+  k.lathe([[0.001, 0], [0.06, 0], [0.07, 0.06], [0.03, 0.14], [0.015, 0.16]], k.mat('#c8d4c8', { rough: 0.1, transparent: true, opacity: 0.6 }), 0, 0, 0, { parent: lg })
+  k.cyl(0.022, 0.026, 0.16, k.mat('#eef3f0', { rough: 0.08, transparent: true, opacity: 0.35 }), 0, 0.17, 0, { parent: lg, cast: false })
+  const glow = k.ball(0.014, k.glow('#ffc25a'), tx + 0.32, ty + 0.22, tz - 0.1, { scale: [1, 1.6, 1], cast: false })
+  // табурет, бидон из-под бензина, велосипедное колесо на гвозде, полка с банками, моток проволоки
+  k.cyl(0.17, 0.17, 0.04, wood, tx - 0.55, 0.42, tz + 0.65, { parent: g, seg: 14 })
+  for (let i = 0; i < 3; i++) k.box(0.035, 0.42, 0.035, wood, tx - 0.55 + Math.cos(i * 2.1) * 0.11, 0, tz + 0.65 + Math.sin(i * 2.1) * 0.11, { parent: g })
+  const can = k.group(x1 - 0.45, 0, zb + 0.5, { parent: g })
+  k.box(0.26, 0.42, 0.18, k.mat('#5a6a4a', { rough: 0.5, metal: 0.4 }), 0, 0, 0, { parent: can })
+  k.cyl(0.03, 0.03, 0.06, iron, 0.06, 0.42, 0, { parent: can })
+  const wheelG = k.group(x1 - 0.03, 1.75, zb + 1.35, { parent: g, ry: 90 })
+  const rim = new THREE.Mesh(new THREE.TorusGeometry(0.33, 0.012, 6, 30), iron)
+  wheelG.add(rim)
+  for (let i = 0; i < 12; i++) k.box(0.004, 0.64, 0.004, k.mat('#8a8680', { rough: 0.4, metal: 0.8 }), 0, -0.32, 0, { parent: k.group(0, 0, 0, { parent: wheelG, rz: i * 15 }), cast: false })
+  k.box(0.9, 0.03, 0.22, wood, x0 + 1.9, 1.75, zb + 0.13, { parent: g })
+  for (let i = 0; i < 5; i++) k.cyl(0.05, 0.05, 0.12 + (i % 2) * 0.05, k.mat(['#6a5a3a', '#4a4a44', '#7a3a2a'][i % 3], { rough: 0.6, metal: 0.3 }), x0 + 1.55 + i * 0.17, 1.78, zb + 0.13, { parent: g, seg: 10 })
+  ring(0.14, 0.012, k.mat('#8a6a3a', { rough: 0.5, metal: 0.6 }), g, x0 + 2.65, 0.03, zb + 0.4, [90, 0, 0])
+  ring(0.12, 0.012, k.mat('#8a6a3a', { rough: 0.5, metal: 0.6 }), g, x0 + 2.65, 0.05, zb + 0.4, [90, 0, 0])
+  // обломок ворот дома № 5: створка решётки плашмя на двух ящиках; рядом — отломанные завитушки
+  const [fx, fy, fz] = FRAG
+  const crate = k.mat('#6a5038', { rough: 1 })
+  for (const dx of [-0.55, 0.55]) k.box(0.36, fy - 0.05, 0.5, crate, fx + dx, 0, fz, { parent: g })
+  const frag = k.group(fx - 0.72, fy - 0.04, fz + 0.32, { parent: g, rx: -90 })
+  const leaf = gateLeaf(k, frag, 1)
+  leaf.scale.set(1.02, 0.3, 1)
+  const curl = k.mat('#1f1d1b', { rough: 0.45, metal: 0.6 })
+  ring(0.09, 0.009, curl, g, fx + 1.0, 0.012, fz + 0.45, [90, 0, 0], Math.PI * 1.5)
+  ring(0.08, 0.009, curl, g, fx + 1.2, 0.012, fz + 0.3, [90, 0, 40], Math.PI * 1.5)
+  rod(k, [fx - 0.9, 0.02, fz + 0.55], [fx - 0.1, 0.02, fz + 0.75], 0.012, curl, g, 6)
+  k.bake(g)
+  // свет керосиновой лампы
+  const lamp = new THREE.PointLight('#ffb868', 0, 7, 1.4)
+  lamp.position.set(tx + 0.32, ty + 0.4, tz + 0.1)
+  lamp.castShadow = false
+  k.root.add(lamp)
+  return { lamp, glow }
+}
+
+function chapter14(k: Kit, V: Record<string, View3D>, yard: YardFacade): void {
+  let clock = 0
+  let ticked = false
+  k.anim((t) => {
+    clock = t
+    ticked = true
+  })
+  const F = polesovFlat(k)
+  const fill = new THREE.PointLight('#ffd6a0', 0, 9, 1.2)
+  fill.position.set(FX, 2.2, FZ + 1.6)
+  k.root.add(fill)
+  // свет в кухонном окне гадалки и под дверью
+  const win = k.plane(0.96, 1.5, k.glow('#f0b862', 0.9), YX + YW.kit, 1.8, -1.12)
+  const crack = k.plane(0.8, 0.02, k.glow('#ffd08a', 0.9), YX + YW.dB, 0.025, -0.13, { rx: -90 })
+  const winLight = new THREE.PointLight('#ffbe70', 0, 6, 1.5)
+  winLight.position.set(YX + YW.kit, 1.9, -0.4)
+  k.root.add(winLight)
+  win.visible = crack.visible = false
+  // Свет главы XIV есть в сцене только с её флагами: невидимый свет не утяжеляет шейдеры главы X.
+  // Появившись (до «проявки» сцены), он остаётся до её смены — иначе шейдеры пересобирались бы посреди сцены.
+  const lights14 = [F.lamp, fill, winLight]
+  for (const l of lights14) l.visible = false
+
+  const pol = doll(k, POLESOV, 0, 0, { ...STAND })
+  const ipp = doll(k, IPPOLIT_BALD_COAT, 0, 0, { ...STAND })
+  const ost = doll(k, OSTAP_DANDY, 0, 0, { ...STAND })
+  for (const d of [pol, ipp, ost]) d.root.visible = false
+  k.talker('polesov', pol)
+  k.talker('ipp', ipp)
+  k.talker('ostap', ost)
+  const DOOR_X = YX + YW.dB
+  let ps = ''
+  let is = ''
+  let os = ''
+  let knockAt = -10
+  k.fx('knock', 1.6, (p) => {
+    if (p < 0.05) knockAt = clock
+  })
+  const view = (name: string, d: Doll, o: { w?: number; h?: number; yaw?: number } = {}) => {
+    d.update(clock, 0)
+    d.root.updateMatrixWorld(true)
+    const p = new THREE.Vector3()
+    d.head.getWorldPosition(p)
+    V[name] = { at: [p.x, p.y - 0.1, p.z], w: o.w ?? 1.45, h: o.h ?? 1.1, yaw: o.yaw ?? 0, pitch: 6 }
+  }
+  k.flagHooks.push((f) => {
+    const p = ['knock', 'agape'].includes(f.p14 ?? '') ? f.p14 : ''
+    if (p !== ps) {
+      ps = p
+      pol.root.visible = !!p
+      // стучит в дверь «МОДЫ И ШЛЯПЫ»; в квартире — стоит, оторопев, перед Остапом
+      if (p === 'knock') pol.place(DOOR_X + 0.05, 0.62, 180).set({ ...STAND, bow: 4, armR: [96, -10, 80, 0], armL: ARMS.down, head: [0, 0, 0] })
+      if (p === 'agape') pol.place(FX + 0.55, FZ - 0.55, -64).set({ ...STAND, bow: -4, armL: [10, 8, 30, 0], armR: [10, -8, 30, 0], head: [0, -6, 0] })
+    }
+    const i = f.ipp === 'door' ? 'door' : ''
+    if (i !== is) {
+      is = i
+      ipp.root.visible = !!i
+      if (i) ipp.place(DOOR_X - 0.8, 1.35, 128).set({ ...STAND, bow: 2, armL: ARMS.down, armR: ARMS.down, head: [0, 4, 0] })
+    }
+    const o = ['door', 'gate'].includes(f.ostap ?? '') ? f.ostap : ''
+    if (o !== os) {
+      os = o
+      ost.root.visible = !!o
+      if (o === 'door') ost.place(DOOR_X + 0.85, 1.55, 196).set({ ...STAND, armL: ARMS.back, armR: [20, -10, 60, -30], head: [0, 0, 0] })
+      if (o === 'gate') ost.place(FRAG[0] + 0.1, FRAG[2] + 0.05, 104).set({ sit: true, seat: FRAG[1] + 0.03, lean: 0, twist: 0, bow: 10, head: [0, -4, 0], armL: [30, 20, 60, -20], armR: RAISE14 })
+    }
+    if (f.p14 || f.bourwin) for (const l of lights14) l.visible = true
+    win.visible = crack.visible = f.bourwin === '1'
+    winLight.intensity = f.bourwin === '1' ? 1.6 : 0
+    const inFlat = p === 'agape' || o === 'gate'
+    F.lamp.intensity = inFlat ? 3.2 : 0
+    F.glow.visible = inFlat
+    fill.intensity = inFlat ? 0.9 : 0
+    // виды на героев
+    if (pol.root.visible) view('polesov', pol, p === 'agape' ? { yaw: -36 } : { yaw: 10, w: 1.6, h: 1.2 })
+    if (ipp.root.visible) view('ipp', ipp, { yaw: 62 })
+    if (ost.root.visible) view('ostap', ost, o === 'gate' ? { yaw: 46 } : { yaw: -10 })
+    void ticked
+    void yard
+  })
+  k.anim((t) => {
+    // «Полесов постучал в дверь»: три удара костяшками
+    const kp = t - knockAt
+    if (ps === 'knock') {
+      const hit = kp >= 0 && kp < 1.5 ? Math.max(0, Math.sin(kp * Math.PI * 4)) : 0
+      pol.v.armR2 = 80 + hit * 30
+      pol.v.armR0 = 96 - hit * 8
+      yard.doors.bour.rotation.y = hit * 0.006
+    }
+    // Воробьянинов дрогнул
+    if (is === 'door') ipp.v.lean = kp >= 0.8 && kp < 3 ? Math.sin(t * 30) * 1.2 : 0
+    // фантасмагорические идеи: Остап размахивает рукой
+    if (os === 'gate') {
+      ost.v.armR0 = RAISE14[0] + Math.sin(t * 1.8) * 22
+      ost.v.armR2 = RAISE14[2] + Math.max(0, Math.sin(t * 2.3)) * 40
+      ost.v.headY = Math.sin(t * 0.7) * 18
+      if (Math.sin(t * 1.4) > -0.3) ost.say(0.3)
+    }
+    if (ps === 'agape') pol.v.bow = -4 + Math.sin(t * 0.9) * 1.5
+  })
+  V.bourdoor = { at: [YX + YW.dB - 0.7, 1.7, 0.6], w: 4.6, h: 3.1, pitch: 4 }
+  V.knock = { at: [DOOR_X - 0.1, 1.3, 1.0], w: 2.9, h: 2.1, yaw: -24, pitch: 5 }
+  V.flat = { at: [FX + 0.2, 1.2, FZ - 0.9], w: 5.0, h: 2.9, pitch: 6 }
+  V.gatefrag = { at: [FRAG[0], 0.72, FRAG[2] + 0.1], w: 2.1, h: 1.6, yaw: 22, pitch: 10 }
+}
+
+const RAISE14: Arm = [120, 10, 40, 0]
+
 // ───────────── время суток ─────────────
 
 const times: Record<string, TimePreset> = {
@@ -4134,7 +4358,7 @@ export const polesov3d: Scene3D = {
   title: 'Дом № 7 по Перелешинскому переулку',
   fov: 30,
   shadow: { center: [21.8, 2, -2.2], size: 58 },
-  cast: [POLESOV, BOUR, DVORNIK5, MILITIA, PACKERS[0], PACKERS[1], CARTER, DRIVER, WORKMEN[0], FIREMAN, THIEF, KIDS[0], KIDS[1], KIDS[2], WOMEN[0], WOMEN[1], WOMEN[2], TENANT, BOUR_YOUNG],
+  cast: [POLESOV, BOUR, DVORNIK5, MILITIA, PACKERS[0], PACKERS[1], CARTER, DRIVER, WORKMEN[0], FIREMAN, THIEF, KIDS[0], KIDS[1], KIDS[2], WOMEN[0], WOMEN[1], WOMEN[2], TENANT, BOUR_YOUNG, IPPOLIT_BALD_COAT, OSTAP_DANDY],
   beasts: [HORSE_A, HORSE_B],
   defaultTime: 'day',
   times,
@@ -4169,6 +4393,8 @@ export const polesov3d: Scene3D = {
     const shop = workshop(k)
     farTown(k, WX - 20, WX + 20, WZ - 18)
     people(k, VIEWS, { yard: yf, shed: sh, shop, gates5: h5.gates, samovar5: h5.samovar, poles, wellBucket: wl.bucket, wellDrum: wl.drum })
+    // гл. XIV — после всего прежнего: ночь у двери гадалки, квартира Полесова
+    chapter14(k, VIEWS, yf)
     // огни: окна и фонари вечером и ночью
     k.lamp(0, 3.3, 1.2, '#ffc070', 5, 9, LIT)
     k.lamp(YX + 1, 3.2, 2.5, '#ffc070', 4, 10, LIT)
@@ -4202,5 +4428,7 @@ export const polesov3d: Scene3D = {
     pram: [PRAM[0], 0.75, PRAM[1]],
     engine: [ENGINE[0], 0.7, ENGINE[1]],
     pump: [BENCH.x0 + 1.45, BENCH.h + 0.05, BENCH.z + 0.14],
+    // гл. XIV
+    gatefrag: [FRAG[0] + 0.55, FRAG[1] + 0.02, FRAG[2] + 0.2],
   },
 }

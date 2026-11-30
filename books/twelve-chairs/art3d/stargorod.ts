@@ -44,6 +44,19 @@
 //   water=1 (ручьи) · birds=1 (воробьи) · shine=1 (чистильщик) · alive=1 (тигры и кобры губплана оживают)
 // Говорящие гл. IX: ipp, neznak (отец Федор, пока не узнан), ostap, tochil, ludil, gazet.
 // Предметы гл. IX: notices, gubplan, rails, chair, shoes. Эффект: glass (осколки из окна наверху).
+//
+// Глава XIV «Союз меча и орала» (всё строится после прежнего и видно только по флагам главы):
+//  В месте D ночью — Остап с пятьюстами рублями на извозчике: «Феникс» закрыт (closed=1 — ставни), ночные фонари,
+//  ночной сторож, милиционер, табличка «УЛ. КАРЛА МАРКСА (бывш. Губернаторская)»; время dawn — рассвет.
+//  Утром — угол Кооперативной: «через весь город на извозчике», дворник дома № 5 настигает Полесова.
+// Флаги главы XIV:
+//   o14   = walk | hail                — Остап идёт по тротуару / «— Извозчик! — крикнул он»
+//   cab14 = hail | phoenix | ride | storozh | militia | marx | dawn — пролётка подъезжает, стоит у «Феникса»,
+//           колесит, у сторожа, у милиционера, у таблички, на рассвете (Остап клюёт носом);
+//           morning | turn — утром оба концессионера едут через весь город / заворачивают за угол
+//   closed=1 — ставни «Феникса» · chase = run | beat — Полесов бежит «как пуганая антилопа» / дворник его настиг
+// Говорящие гл. XIV: ostap, ipp, izvozchik. Виды: night14, cab14, izvozchik, phoenix14, ride14, storozh, militia14,
+//   marx14, plate14, koop14, chase14, beat14. Предметы: phoenix14, marx14.
 
 import * as THREE from 'three'
 import type { Scene3D, TimePreset, View3D } from '../../../src/stage3d/diorama'
@@ -87,7 +100,11 @@ import {
   woodHouse,
   wrapSheet,
 } from './parts/town'
-import { FYODOR_COAT, IPPOLIT_BALD_COAT, OSTAP, OSTAP_VEST, TOWNSMAN, TOWNSWOMAN } from './cast'
+import { FYODOR_COAT, IPPOLIT_BALD_COAT, OSTAP, OSTAP_DANDY, OSTAP_VEST, POLESOV, TOWNSMAN, TOWNSWOMAN } from './cast'
+import { DVORNIK5 } from './cast/ch10'
+import { IZVOZCHIK, STOROZH } from './cast/ch14'
+import { CAB_HORSE, cab, rollCab } from './parts/cab'
+import { seatLegs } from './parts/luggage'
 import { AGENT, BESPRIZORNY, HOUSEWIVES, MUZHIK, SLESAR, STALLMAN, TRADER_BOOTS, TRADER_BYVSHY, TRADER_OLD, TRADER_WOMAN } from './cast/ch05'
 import { CHISTILSHCHIK, DANDY, GAZETCHIK, GLAZIER, KRASNOARMEETS, LUDILSHCHIK, MILITSIONER, PIONEER_BOY, PIONEER_GIRL, SCHOOLBOY, TOCHILSHCHIK } from './cast/ch09'
 
@@ -2840,6 +2857,304 @@ function chapter9(k: Kit, views: Record<string, View3D>, fig: GubFigures): void 
 }
 
 
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+//  Глава XIV «Союз меча и орала»: ночь на 2 мая — Остап с пятьюстами рублями на извозчике: «Феникс» закрыт
+//  «по случаю Первого мая», улица Плеханова не находится, Губернаторская «оказалась не Плеханова, а Карла
+//  Маркса»; рассвет. Утром 3 мая — «через весь город на извозчике»: на Кооперативной дворник дома № 5
+//  настигает Полесова. Место D (ночь) и угол Кооперативной (утро). Строится после всего прежнего.
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+
+/** Полоса, по которой едет пролётка (ближняя к тротуару). */
+const LANE14 = 4.4
+/** Где пролётка стоит: у «Феникса», у ночного сторожа, у милиционера, у таблички Карла Маркса, на рассвете. */
+const CAB14: Record<string, number> = { hail: 91.6, phoenix: PHX.x0 + 7.6, storozh: 112.6, militia: 119.0, marx: 123.4, dawn: 106.0 }
+const STOROZH_AT: P2 = [112.0, 1.7]
+const MILITIA_AT: P2 = [116.9, 2.55]
+/** Табличка на углу дома с балконом: «Ул. Карла Маркса (бывш. Губернаторская)». */
+const PLATE14: V3 = [BAL2.x0 + BAL2.w - 0.42, 3.05, 0.07]
+/** Утро: угол Кооперативной (SIDE2). */
+const KOOP_X = SIDE2.x0 - 2.4
+
+function chapter14(k: Kit, views: Record<string, View3D>): void {
+  let clock = 0
+  let ticked = false
+  k.anim((t) => {
+    clock = t
+    ticked = true
+  })
+  // ставни на окнах первого этажа «Феникса» и замок на двери — ресторан закрыт
+  const shut = k.group()
+  {
+    const boards = k.tex(planks('#3a2c20', { dir: 'v', n: 6, worn: 0.9, key: 'sg-shut14' }), [1, 1], { rough: 1 })
+    const iron = k.mat('#1e1c1a', { rough: 0.5, metal: 0.5 })
+    for (const wx of [0.9, 3.1, 5.3, 9.0, 11.2, 13.4]) {
+      const x = PHX.x0 + wx + 0.62
+      k.box(1.36, 1.86, 0.05, boards, x, 1.12, 0.2, { parent: shut })
+      k.box(1.5, 0.07, 0.04, iron, x, 1.95, 0.25, { parent: shut })
+    }
+    k.box(0.16, 0.12, 0.05, iron, PHX.x0 + 6.95 + 0.1, 1.3, 0.2, { parent: shut })
+    k.bake(shut)
+  }
+  k.when((f) => f.closed === '1', shut)
+  // табличка «Ул. Карла Маркса (бывш. Губернаторская)»
+  const plate14 = plate(k, plateTex('marx14', 'УЛ. КАРЛА МАРКСА', 1.3, 0.38, '(бывш. Губернаторская)'), 1.3, 0.38, PLATE14[0], PLATE14[1], PLATE14[2])
+  k.when((f) => !!f.cab14, plate14)
+
+  // ночные фонари на столбах (только в ночь главы XIV): у «Феникса», у дома с балконом, на углу
+  const lampsG = k.group()
+  const lampLights: THREE.PointLight[] = []
+  {
+    const iron = k.mat('#1e1c1a', { rough: 0.5, metal: 0.5 })
+    for (const x of [87.6, PHX.x0 + PHX.w - 1.2, 117.2, BAL2.x0 + BAL2.w - 1.6]) {
+      const g = k.group(x, 0, CURB_Z - 0.32, { parent: lampsG })
+      k.cyl(0.05, 0.08, 3.5, iron, 0, WALK_H, 0, { parent: g, seg: 8 })
+      k.box(0.05, 0.05, 0.6, iron, 0, WALK_H + 3.4, 0.28, { parent: g })
+      const shade = new THREE.Mesh(new THREE.ConeGeometry(0.22, 0.16, 14, 1, true), k.mat('#2e3430', { rough: 0.5, metal: 0.4, side: THREE.DoubleSide }))
+      shade.position.set(0, WALK_H + 3.32, 0.55)
+      g.add(shade)
+      k.ball(0.05, k.glow('#ffe6a8'), 0, WALK_H + 3.24, 0.55, { parent: g, cast: false })
+      const l = new THREE.PointLight('#ffd890', 0, 11, 1.4)
+      l.position.set(x, WALK_H + 3.1, CURB_Z + 0.4)
+      l.visible = false
+      k.root.add(l)
+      lampLights.push(l)
+    }
+  }
+  lampsG.visible = false
+  let night14 = false
+  let want14 = false
+  // Свет фонарей есть в сцене только с ночи главы XIV: невидимый свет не утяжеляет шейдеры прежних глав.
+  // Появившись (до «проявки» сцены), он остаётся до её смены — иначе шейдеры пересобирались бы посреди сцены.
+  let lit14 = false
+  const applyLamps = () => {
+    const on = night14 && want14
+    if (on) lit14 = true
+    lampsG.visible = on
+    for (const l of lampLights) {
+      l.visible = lit14
+      l.intensity = on ? 7 : 0
+    }
+  }
+  k.timed.push((t) => {
+    night14 = t === 'night' || t === 'dawn'
+    applyLamps()
+  })
+
+  // пролётка с извозчиком и седоками
+  const C = cab(k, CAB14.phoenix, LANE14, 0, { horse: CAB_HORSE })
+  C.root.visible = false
+  const izv = doll(k, IZVOZCHIK, C.box[0], C.box[2], { sit: true, seat: C.boxY, turn: 90, armL: [40, -6, 50, -10], armR: [40, -6, 50, -10], head: [0, 6, 0] }, { parent: C.root })
+  seatLegs(izv, 60)
+  k.talker('izvozchik', izv)
+  const oCab = doll(k, OSTAP_DANDY, C.seatNear[0], C.seatNear[2], { sit: true, seat: C.seatY, turn: 90, armL: ARMS.lap, armR: [40, -10, 60, -20] }, { parent: C.root })
+  const iCab = doll(k, IPPOLIT_BALD_COAT, C.seatFar[0], C.seatFar[2], { sit: true, seat: C.seatY, turn: 90, armL: ARMS.lap, armR: ARMS.lap, head: [-20, -4, 0] }, { parent: C.root })
+  for (const d of [oCab, iCab]) seatLegs(d, 70)
+  iCab.root.visible = false
+  // Остап пешком (ночью, «пройдя квартал») и кричит «— Извозчик!»
+  const oWalk = doll(k, OSTAP_DANDY, 86, 1.6, { ...STAND })
+  oWalk.root.visible = false
+  for (const d of [oCab, oWalk]) k.talker('ostap', d)
+  k.talker('ipp', iCab)
+  // ночной сторож с колотушкой, милиционер
+  const storozh = doll(k, STOROZH, STOROZH_AT[0], STOROZH_AT[1], { ...STAND, turn: 140, armL: [30, 10, 60, -20], armR: [50, -10, 40, 0] })
+  const rattle = inHand(k, storozh, 'R', 0, -0.06, 0.03)
+  k.box(0.04, 0.16, 0.04, k.mat('#6a5038', { rough: 0.9 }), 0, -0.02, 0, { parent: rattle })
+  k.box(0.09, 0.05, 0.05, k.mat('#8a6a48', { rough: 0.9 }), 0, 0.12, 0, { parent: rattle })
+  const milits = doll(k, MILITSIONER, MILITIA_AT[0], MILITIA_AT[1], { ...STAND, turn: 150, armL: ARMS.back, armR: [60, -10, 30, 0] })
+  for (const d of [storozh, milits]) d.root.visible = false
+  // утро: Полесов бежит «как пугливая антилопа», за ним — дворник дома № 5
+  const pol = doll(k, POLESOV, KOOP_X, 1.3, { ...STAND })
+  const dv = doll(k, DVORNIK5, KOOP_X + 2, 1.3, { ...STAND })
+  for (const d of [pol, dv]) d.root.visible = false
+
+  let cabSt = ''
+  let cabX = CAB14.phoenix
+  let cabV = 0
+  let cabGoal = cabX
+  let dist = 0
+  let oSt = ''
+  let chaseSt = ''
+  let chaseT = 0
+  const cue = new Cue()
+  const placeCab = (x: number) => {
+    cabX = x
+    C.root.position.x = x
+  }
+  k.flagHooks.push((f) => {
+    // пролётка
+    const cs = ['hail', 'phoenix', 'ride', 'storozh', 'militia', 'marx', 'dawn', 'morning', 'turn'].includes(f.cab14 ?? '') ? f.cab14 : ''
+    if (cs !== cabSt) {
+      const prev = cabSt
+      cabSt = cs
+      C.root.visible = !!cs
+      // сцена только что открыта — пролётка уже на месте; появилась по ходу — въезжает в кадр
+      const still = !ticked
+      if (cs === 'hail') {
+        cabGoal = CAB14.hail
+        placeCab(still ? cabGoal : cabGoal - 6)
+      } else if (cs && CAB14[cs] !== undefined) {
+        cabGoal = CAB14[cs]
+        if (still || cs === 'dawn') placeCab(cabGoal)
+        else if (!prev || Math.abs(cabX - cabGoal) > 14 || cabX > cabGoal) placeCab(cabGoal - (cs === 'phoenix' ? 3.5 : 4.5))
+      } else if (cs === 'ride') {
+        placeCab(still ? 108 : Math.min(cabX, 101))
+        cabGoal = 131
+      } else if (cs === 'morning') {
+        // через весь город: въезжает слева и пересекает кадр
+        placeCab(KOOP_X - 4)
+        cabGoal = KOOP_X + 14
+      } else if (cs === 'turn') {
+        if (still || cabX < KOOP_X + 9) placeCab(KOOP_X + 12)
+        cabGoal = KOOP_X + 22
+      }
+      C.root.position.z = LANE14 + (cs === 'morning' || cs === 'turn' ? 0.8 : 0)
+    }
+    // седоки
+    const o = f.o14 === 'walk' || f.o14 === 'hail' ? f.o14 : ''
+    oWalk.root.visible = !!o
+    if (o !== oSt) {
+      oSt = o
+      const my = cue.next()
+      if (o === 'walk') {
+        oWalk.place(85.6, 1.55, 90).set({ ...STAND, armL: ARMS.down, armR: ARMS.down, head: [0, 0, 0] })
+        void oWalk.walkTo(88.2, 1.55, 0.8).then(() => {
+          if (!cue.live(my)) return
+          // вспомнил о пятистах рублях: хлопнул по карману
+          void oWalk.pose({ armR: [30, -16, 100, -50], head: [0, 20, 0], bow: 8 }, 0.5)
+        })
+      } else if (o === 'hail') oWalk.place(88.4, 2.3, 110).set({ ...STAND, armR: [158, 20, 20, 0], armL: ARMS.down, head: [10, -8, 0] })
+    }
+    const inCab = !!cs && !o
+    oCab.root.visible = inCab
+    iCab.root.visible = inCab && (cs === 'morning' || cs === 'turn')
+    // Остап в пролётке: к извозчику — расспрашивает; на рассвете — «богатый страдалец», понурый
+    if (inCab) {
+      if (cs === 'dawn') oCab.set({ sit: true, seat: C.seatY, turn: 90, bow: 22, head: [0, 26, 0], armL: ARMS.lap, armR: ARMS.lap })
+      else if (cs === 'storozh' || cs === 'militia') oCab.set({ sit: true, seat: C.seatY, turn: 90, bow: 4, head: [-70, 0, 0], armL: ARMS.lap, armR: [70, 30, 30, 0] })
+      else if (cs === 'morning' || cs === 'turn') oCab.set({ sit: true, seat: C.seatY, turn: 90, bow: 2, head: [cs === 'turn' ? -80 : -40, 0, 0], armL: ARMS.lap, armR: [50, -10, 60, -20] })
+      else oCab.set({ sit: true, seat: C.seatY, turn: 90, bow: 4, head: [cs === 'phoenix' ? -60 : 0, 0, 0], armL: ARMS.lap, armR: [40, -10, 60, -20] })
+      iCab.set({ sit: true, seat: C.seatY, turn: 90, bow: 4, head: [cs === 'turn' ? -70 : -30, -4, 0], armL: ARMS.lap, armR: ARMS.lap })
+    }
+    izv.set({ head: [cs === 'phoenix' || cs === 'hail' ? -40 : 0, 6, 0] })
+    // фонари — только в ночь главы XIV
+    want14 = !!cs || !!o
+    applyLamps()
+    storozh.root.visible = cs === 'storozh'
+    milits.root.visible = cs === 'militia'
+    // погоня на Кооперативной
+    const ch = f.chase === 'run' || f.chase === 'beat' ? f.chase : ''
+    if (ch !== chaseSt) {
+      chaseSt = ch
+      chaseT = clock
+      pol.root.visible = dv.root.visible = !!ch
+      if (ch === 'run') {
+        pol.place(KOOP_X + 8.5, 1.3, -90).set({ ...STAND, bow: 18, armL: [60, 10, 70, 0], armR: [-30, -10, 60, 0], head: [0, -10, 0] })
+        dv.place(KOOP_X + 12.0, 1.4, -90).set({ ...STAND, bow: 14, armR: [150, 10, 30, 0], armL: [-20, 6, 50, 0], head: [0, -6, 0] })
+      } else if (ch === 'beat') {
+        pol.place(KOOP_X - 0.5, 1.15, 70).set({ ...STAND, squat: true, bow: 34, armL: [150, 34, 130, 0], armR: [150, -34, 130, 0], head: [0, 24, 0] })
+        dv.place(KOOP_X + 0.5, 1.4, -104).set({ ...STAND, bow: 4, armR: [160, 0, 30, 0], armL: [70, 10, 30, 0], head: [0, 16, 0] })
+      }
+    }
+    snap()
+  })
+  // виды на говорящих — туда, где они (движок читает вид в момент показа строки)
+  const P = new THREE.Vector3()
+  const headAt = (d: Doll, view: View3D, o: { w?: number; h?: number; yaw?: number; dx?: number } = {}) => {
+    d.root.updateMatrixWorld(true)
+    d.head.getWorldPosition(P)
+    view.at = [P.x + (o.dx ?? 0), P.y - 0.1, P.z]
+    view.w = o.w ?? 1.6
+    view.h = o.h ?? 1.2
+    view.yaw = o.yaw ?? 0
+    view.pitch = 6
+  }
+  const snap = () => {
+    // пролётка ставится туда, куда едет (кадр берётся на место остановки)
+    const stopX = cabSt === 'ride' ? cabX : cabGoal
+    const keepX = C.root.position.x
+    C.root.position.x = stopX
+    C.root.updateMatrixWorld(true)
+    for (const d of [izv, oCab, iCab]) if (d.root.visible) d.update(clock, 0)
+    if (oWalk.root.visible) {
+      oWalk.update(clock, 0)
+      const gx = oSt === 'walk' ? 88.2 : oWalk.root.position.x
+      const kx = oWalk.root.position.x
+      oWalk.root.position.x = gx
+      headAt(oWalk, views.ostap, { yaw: oSt === 'walk' ? 30 : -10 })
+      oWalk.root.position.x = kx
+    } else if (oCab.root.visible) headAt(oCab, views.ostap, { yaw: 42, w: 1.8, h: 1.35 })
+    if (C.root.visible) {
+      headAt(izv, views.izvozchik, { yaw: 40, w: 1.8, h: 1.35 })
+      // «— Извозчик!» — в кадре и Остап на тротуаре, и подъезжающая пролётка
+      views.cab14 = cabSt === 'hail' ? { at: [(88.4 + stopX) / 2 + 0.3, 1.6, 3.4], w: 6.4, h: 3.6, yaw: 4, pitch: 5 } : { at: [stopX + 0.2, 1.75, LANE14], w: 4.4, h: 2.9, yaw: 8, pitch: 6 }
+    }
+    if (iCab.root.visible) headAt(iCab, views.ipp, { yaw: 18 })
+    C.root.position.x = keepX
+    C.root.updateMatrixWorld(true)
+  }
+  views.night14 = { at: [87.4, 1.8, 2.4], w: 8.0, h: 4.6, pitch: 4 }
+  views.phoenix14 = { at: [PHX.x0 + PHX.w / 2 + 0.6, 2.9, 2.2], w: 13, h: 6.4, pitch: 4 }
+  views.ride14 = { at: [116, 2.6, 3.2], w: 17, h: 7.4, pitch: 4 }
+  views.storozh = { at: [STOROZH_AT[0] + 0.5, 1.45, 2.8], w: 3.6, h: 2.5, yaw: -12, pitch: 5 }
+  views.militia14 = { at: [MILITIA_AT[0] + 0.5, 1.5, 2.9], w: 3.8, h: 2.6, yaw: -10, pitch: 5 }
+  views.marx14 = { at: [PLATE14[0] - 1.6, 2.2, 2.6], w: 6.4, h: 3.8, yaw: 6, pitch: 4 }
+  views.plate14 = { at: [PLATE14[0], PLATE14[1], PLATE14[2] + 0.1], w: 1.9, h: 1.2, pitch: 2 }
+  views.koop14 = { at: [KOOP_X + 4.5, 2.3, 3.0], w: 14, h: 6.4, pitch: 4 }
+  views.chase14 = { at: [KOOP_X + 5.0, 1.3, 2.4], w: 9.0, h: 4.2, pitch: 5 }
+  views.beat14 = { at: [KOOP_X + 0.1, 1.15, 1.8], w: 3.6, h: 2.4, yaw: 6, pitch: 6 }
+  views.cab14 = { at: [CAB14.phoenix, 1.75, LANE14], w: 4.4, h: 2.9, yaw: 8, pitch: 6 }
+  views.izvozchik = { at: [CAB14.phoenix + 0.3, 2.1, LANE14], w: 1.8, h: 1.35 }
+
+  k.anim((t, dt) => {
+    // пролётка едет к цели и останавливается
+    if (C.root.visible) {
+      const dx = cabGoal - cabX
+      const vmax = cabSt === 'ride' ? 2.6 : cabSt === 'morning' || cabSt === 'turn' ? 2.2 : 1.6
+      const want = Math.abs(dx) < 0.03 ? 0 : Math.sign(dx) * Math.min(vmax, Math.abs(dx) * 0.9 + 0.2)
+      cabV += (want - cabV) * Math.min(1, dt * 2.5)
+      if (Math.abs(dx) < 0.03) cabV = 0
+      cabX += cabV * dt
+      C.root.position.x = cabX
+      dist += Math.abs(cabV) * dt
+      rollCab(C, dist, Math.min(1, Math.abs(cabV) / 1.2))
+      // извозчик понукает: вожжи
+      izv.v.armR0 = 40 + (Math.abs(cabV) > 0.1 ? Math.sin(t * 5) * 6 : 0)
+    }
+    // Остап у «Феникса» негодует; на рассвете — понурый
+    if (oCab.root.visible && cabSt === 'phoenix') oCab.v.armR0 = 40 + Math.max(0, Math.sin(t * 2.4)) * 50
+    // сторож постукивает колотушкой; милиционер «долго пыжился»
+    if (storozh.root.visible) storozh.v.armR2 = 40 + Math.max(0, Math.sin(t * 9)) * 30
+    if (milits.root.visible) milits.v.bow = -6 + Math.sin(t * 0.8) * 3
+    // погоня и расправа
+    if (chaseSt === 'run' && pol.root.visible) {
+      const age = t - chaseT
+      const px = KOOP_X + 8.5 - Math.min(age * 3.2, 9.5)
+      pol.root.position.x = px
+      dv.root.position.x = px + 3.0 - Math.min(age * 0.25, 1.6)
+      const s = Math.sin(t * 13)
+      pol.v.legL0 = s * 34
+      pol.v.legR0 = -s * 34
+      pol.v.armL0 = 30 + s * 40
+      pol.v.armR0 = 30 - s * 40
+      dv.v.legL0 = -s * 30
+      dv.v.legR0 = s * 30
+      dv.v.armR0 = 150 + s * 15
+      if (age > 3.2) {
+        pol.v.legL0 = pol.v.legR0 = dv.v.legL0 = dv.v.legR0 = 0
+      }
+    } else if (chaseSt === 'beat' && pol.root.visible) {
+      // «принялся его дубасить»; Полесов кричит «караул!» и «хам!»
+      const hit = Math.max(0, Math.sin(t * 7))
+      dv.v.armR0 = 160 - hit * 90
+      dv.v.armR2 = 30 + hit * 30
+      dv.v.bow = 4 + hit * 16
+      pol.v.bow = 34 + Math.sin(t * 7 + 1) * 6
+      pol.v.headZ = Math.sin(t * 7 + 0.5) * 8
+      pol.say(0.3)
+    }
+  })
+}
+
 // ───────────── свет ─────────────
 
 const times: Record<string, TimePreset> = {
@@ -2877,6 +3192,17 @@ const times: Record<string, TimePreset> = {
     clouds: { color: '#f0a878', opacity: 0.5 },
     lit: true,
     vignette: 0.52,
+  },
+  // гл. XIV: «Рассвет бледно осветил лицо богатого страдальца, так и не сумевшего развлечься»
+  dawn: {
+    sky: ['#3a4656', '#8a909a', '#d8c4a8'],
+    sun: { dir: [0.78, 0.2, 0.55], color: '#e8d2b4', power: 1.6 },
+    hemi: { sky: '#a4acb6', ground: '#3e3830', power: 0.95 },
+    fog: { color: '#a8a8a6', density: 0.012 },
+    exposure: 1.45,
+    sat: 0.32,
+    disc: { pos: [200, 14, -220], r: 8, color: '#ffe4c0', glow: 0.5 },
+    vignette: 0.55,
   },
   // «под входящей в город луной»
   night: {
@@ -2972,8 +3298,10 @@ export const stargorod3d: Scene3D = {
     OSTAP, BESPRIZORNY, AGENT, SLESAR, TRADER_OLD, TRADER_WOMAN, TRADER_BYVSHY, TRADER_BOOTS, STALLMAN, ...HOUSEWIVES, MUZHIK, TOWNSMAN, TOWNSWOMAN,
     // гл. IX
     IPPOLIT_BALD_COAT, FYODOR_COAT, OSTAP_VEST, GLAZIER, DANDY, SCHOOLBOY, PIONEER_GIRL, PIONEER_BOY, KRASNOARMEETS, MILITSIONER, TOCHILSHCHIK, LUDILSHCHIK, GAZETCHIK, CHISTILSHCHIK,
+    // гл. XIV
+    OSTAP_DANDY, IZVOZCHIK, STOROZH, POLESOV, DVORNIK5,
   ],
-  beasts: [BITYUG, { kind: 'horse', coat: '#7a5a3a', mane: '#2a1e14' }, { kind: 'horse', coat: '#c8b89a', mane: '#6a5a44' }],
+  beasts: [BITYUG, { kind: 'horse', coat: '#7a5a3a', mane: '#2a1e14' }, { kind: 'horse', coat: '#c8b89a', mane: '#6a5a44' }, CAB_HORSE],
   defaultTime: 'day',
   times,
   build(k) {
@@ -2994,6 +3322,8 @@ export const stargorod3d: Scene3D = {
     // гл. IX — после всего прежнего
     placeD(k)
     chapter9(k, views, fig)
+    // гл. XIV — после всего прежнего
+    chapter14(k, views)
     cameraRig(k, times, { refDist: 30, refZ: 2, shadowCenter: [-147, 0, 1], follow: true, followZ: -2 })
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(stargorod3d.hotspots)) k.ball(0.03, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
@@ -3013,6 +3343,9 @@ export const stargorod3d: Scene3D = {
     rails: [2.76, 0.04, 0.4],
     chair: [FYO_STOP[0] - 0.36, 0.85, FYO_STOP[1] + 0.05],
     shoes: [SHINE[0] + 0.05, 0.08, SHINE[1] + 0.12],
+    // гл. XIV
+    phoenix14: [PHX.x0 + PHX.w / 2, 4.05, 0.3],
+    marx14: [PLATE14[0], PLATE14[1], PLATE14[2] + 0.06],
   },
 }
 

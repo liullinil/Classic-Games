@@ -73,6 +73,15 @@
 // Виды гл. XII: двор — yard, sparrows, hen, sky, bin, eaves, cats, run; улица — passers, lineyka, sunny, shutters,
 // sovr, melstroy, polesov, spring; номер — basin, boots, receipt, carve, orders, dandy, heels, shoes, bed1;
 // коридор — fyodor, meet, tease, peek, cutaway, pencil, tugwin, room13 (keyhole — Остап у скважины).
+//
+// ═══ Глава XIV (ночь и «пять часов утра»; свои куклы — флаги глав XI–XII их не трогают) ═══
+//   o14 = bring (входит со стулом) | perch (сидит на стуле посредине) | pliers | ready | grope (шарит между
+//         пружинами) | knees («принялся чистить коленки») | cheer | pace | loot (брошь, браслет, ложечки, ситечко)
+//         | talk | stash (запихивает обломки под кровать) | count | go — Остап-щёголь
+//   i14 = worry (ходит по «ущелью» между кроватями) | stun | rush | hover | push | fume | nunu («Ну? Ну?») | dive |
+//         limp («обвисли руки») | stash | count | go — Ипполит Матвеевич
+//   chair14 = whole | open | under — стул вдовы посредине номера / вскрыт / обломки под кроватью
+//   cash14=1 — деньги на ночном столике. Виды: chair14, loot14; предметы pliers, loot14.
 
 import * as THREE from 'three'
 import type { Scene3D, TimePreset, View3D } from '../../../src/stage3d/diorama'
@@ -84,6 +93,7 @@ import { FYODOR_SHIRT, IPPOLIT_BALD, OSTAP, OSTAP_DANDY, OSTAP_VEST, POLESOV, TO
 import { GORNICHNAYA, KORIDOR, OSTAP_SHIRT, UPRAV } from './cast/ch11'
 import { DELEGATES, LINEYKA_DRIVER, OSTAP_SOCKS, SHOFER, SOVSLUZH } from './cast/ch12'
 import { CAB_HORSE } from './parts/cab'
+import { gambsChair } from './parts/gambs'
 import { bird, birdIdle, cat, catIdle, hen, henFlap, type Bird, type Cat, type Hen } from './parts/critters'
 import { picture, slab, wallX, wallZ } from './parts/cutaway'
 import { bentChairTpl, officeMats, stamp, tableTpl } from './parts/office'
@@ -3033,6 +3043,262 @@ function people(k: Kit, F: Floor, P: Props12, Y: Yard, S: StreetMore, views: Rec
   })
 }
 
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+//  Глава XIV: ночь на 3 мая и «пять часов утра». Ипполит Матвеевич «отправился в «Сорбонну» волноваться»;
+//  «явился Остап со стулом», «поставил стул посредине комнаты и сел»; «Он вынул из кармана плоскогубцы»,
+//  «аккуратно вскрыл стул, стараясь не повредить английского ситца в цветочках»; «Брильянтов не было»;
+//  «золотую брошь со стекляшками, дутый золотой браслет, полдюжины золоченых ложечек и чайное ситечко»;
+//  «запихнули обломки стула под кровать». Свои куклы и стул; всё строится после прежнего.
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+
+/** Середина номера, где стоит стул вдовы. */
+const MID14: P2 = [3.0, -0.52]
+
+function chapter14(k: Kit, F: Floor, views: Record<string, View3D>): void {
+  let clock = 0
+  let ticked = false
+  k.anim((t) => {
+    clock = t
+    ticked = true
+  })
+  const ost = doll(k, OSTAP_DANDY, 0, 0, { ...STAND })
+  const ipp = doll(k, IPPOLIT_BALD, 0, 0, { ...STAND })
+  ost.root.visible = ipp.root.visible = false
+  k.talker('ostap', ost)
+  k.talker('ipp', ipp)
+  // стул вдовы Грицацуевой: целый / вскрытый — и обломки под кроватью
+  const ch = gambsChair(k, MID14[0], MID14[1], 0, { ripped: true })
+  ch.group.visible = false
+  const setChair = (st: string) => {
+    ch.group.visible = !!st
+    if (!st) return
+    if (st === 'carry') {
+      ost.torso.add(ch.group)
+      ch.group.position.set(0, -0.36, 0.34)
+      ch.group.rotation.set(0, Math.PI, 0)
+      ch.cushion.visible = true
+      if (ch.ripped) ch.ripped.visible = false
+      return
+    }
+    if (ch.group.parent !== k.root) k.root.add(ch.group)
+    if (st === 'under') {
+      // «запихнули обломки стула под кровать»: на боку, под кроватью Остапа
+      ch.group.position.set(BEDS[0] + 0.05, 0.2, HEAD_Z + 1.05)
+      ch.group.rotation.set(0, 0.5, Math.PI / 2)
+    } else {
+      ch.group.position.set(MID14[0], 0, MID14[1])
+      ch.group.rotation.set(0, 0, 0)
+    }
+    ch.cushion.visible = st === 'whole'
+    if (ch.ripped) ch.ripped.visible = st !== 'whole'
+  }
+  // плоскогубцы — в руке Остапа
+  const pliers = inHand(k, ost, 'R', 0, -0.07, 0.03)
+  {
+    const steel = k.mat('#7a7a76', { rough: 0.35, metal: 0.85 })
+    for (const s of [-1, 1]) {
+      const j = k.group(0, 0, 0, { parent: pliers, rz: s * 8 })
+      k.box(0.012, 0.11, 0.012, k.mat('#a8321f', { rough: 0.6 }), s * 0.006, -0.06, 0, { parent: j })
+      k.box(0.01, 0.05, 0.01, steel, s * 0.004, -0.13, 0, { parent: j })
+    }
+  }
+  pliers.visible = false
+  // «воспоминание о любимой женщине»: брошь, браслет, полдюжины ложечек, ситечко — в руках Остапа
+  const gold = k.mat('#d4a84a', { rough: 0.25, metal: 0.9 })
+  const lootL = inHand(k, ost, 'L', 0, -0.08, 0.04)
+  {
+    const br = new THREE.Mesh(new THREE.TorusGeometry(0.045, 0.008, 8, 24), gold)
+    br.rotation.x = 0.4
+    lootL.add(br)
+    // ситечко: сеточка-чашечка с ручкой
+    const sieve = k.group(0.05, -0.02, 0.03, { parent: lootL })
+    k.ball(0.028, k.mat('#c8c4b8', { rough: 0.35, metal: 0.85 }), 0, 0, 0, { parent: sieve, scale: [1, 0.5, 1], seg: 10 })
+    k.box(0.07, 0.004, 0.008, k.mat('#c8c4b8', { rough: 0.35, metal: 0.85 }), 0.05, 0, 0, { parent: sieve })
+    // брошь со стекляшками
+    k.ball(0.018, gold, -0.03, 0.03, 0.02, { parent: lootL, scale: [1.3, 1, 0.4] })
+    k.ball(0.008, k.mat('#c8e4f0', { rough: 0.05, metal: 0.2 }), -0.03, 0.03, 0.028, { parent: lootL })
+  }
+  const lootR = inHand(k, ost, 'R', 0, -0.08, 0.04)
+  for (let i = 0; i < 6; i++) {
+    const sp = k.group(0, 0, 0, { parent: lootR, rz: (i - 2.5) * 12 })
+    k.box(0.006, 0.07, 0.003, gold, 0, 0.03, 0, { parent: sp, cast: false })
+    k.ball(0.011, gold, 0, 0.075, 0, { parent: sp, scale: [1, 1.4, 0.35], seg: 8, cast: false })
+  }
+  lootL.visible = lootR.visible = false
+  // пятьсот тридцать пять рублей — на ночном столике
+  const cash = k.group(NIGHT[0] - 0.06, 0.683, NIGHT[2] + 0.04)
+  for (let i = 0; i < 5; i++) k.box(0.09, 0.004 + (i % 2) * 0.006, 0.05, k.mat(['#b8a87a', '#9ab08a', '#c49a7a'][i % 3], { rough: 0.9 }), -0.1 + (i % 3) * 0.08, 0.002, -0.04 + Math.floor(i / 3) * 0.07, { parent: cash, ry: i * 17, cast: false })
+  cash.visible = false
+
+  const sit = (extra: Pose = {}): Pose => ({ sit: true, seat: 0.48, lean: 0, twist: 0, bow: 6, head: [0, 4, 0], armL: ARMS.lap, armR: ARMS.lap, ...extra })
+  const st = (extra: Pose = {}): Pose => ({ ...STAND, bow: 2, head: [0, 0, 0], armL: ARMS.down, armR: ARMS.down, ...extra })
+  type A = { x: number; z: number; turn: number; pose: Pose; walk?: P2[]; speed?: number }
+  const OST: Record<string, A> = {
+    bring: { x: 2.35, z: -0.4, turn: 90, pose: st({ armL: [60, 20, 60, -20], armR: [60, -20, 60, -20], bow: 6 }), walk: [[-0.2, -0.85], [1.6, -0.85], [2.35, -0.4]], speed: 0.8 },
+    perch: { x: MID14[0], z: MID14[1] + 0.05, turn: 0, pose: sit({ bow: -2, armL: [30, 20, 50, -20], armR: [40, -20, 60, -20], head: [-24, -2, 0] }) },
+    // работает сбоку от стула, чтобы стул был виден спереди
+    pliers: { x: MID14[0] + 0.55, z: MID14[1] + 0.12, turn: -90, pose: { squat: true, bow: 26, armR: [76, -10, 40, -10], armL: [70, 10, 40, -10], head: [0, 20, 0] } },
+    ready: { x: MID14[0] + 0.55, z: MID14[1] + 0.12, turn: -90, pose: { squat: true, bow: 20, armR: [60, -10, 40, -10], armL: [40, 10, 40, -10], head: [-30, 0, 0] } },
+    grope: { x: MID14[0] + 0.5, z: MID14[1] + 0.12, turn: -90, pose: { squat: true, bow: 40, armR: [84, -6, 24, -10], armL: [84, 6, 24, -10], head: [0, 26, 0] } },
+    knees: { x: MID14[0] + 0.78, z: MID14[1] + 0.42, turn: -60, pose: st({ bow: 34, armL: [40, 6, 30, 0], armR: [40, -6, 30, 0], head: [0, 20, 0] }) },
+    cheer: { x: MID14[0] + 0.85, z: MID14[1] + 0.6, turn: -20, pose: st({ armR: [70, -10, 50, -20], head: [0, -6, 0] }) },
+    pace: { x: 2.0, z: 0.35, turn: 90, pose: st({ armL: ARMS.back, armR: ARMS.back, bow: 8 }) },
+    loot: { x: 3.6, z: 0.3, turn: -30, pose: st({ armL: [70, -10, 50, -20], armR: [76, -16, 40, -20], bow: 6, head: [0, 10, 0] }) },
+    talk: { x: 3.6, z: 0.3, turn: -30, pose: st({ armR: [64, -10, 60, -30], head: [0, -2, 0] }) },
+    stash: { x: BEDS[0] + 0.1, z: HEAD_Z + 1.75, turn: 180, pose: { squat: true, bow: 40, armR: [70, -10, 30, 0], armL: [70, 10, 30, 0], head: [0, 20, 0] } },
+    count: { x: BEDS[0], z: HEAD_Z + 0.75, turn: 90, pose: sit({ seat: BED_Y + MAT_H, armR: [56, -10, 70, -30], armL: [50, -6, 70, -30], bow: 14, head: [0, 16, 0] }) },
+    go: { x: -0.4, z: -0.85, turn: -90, pose: st(), walk: [[1.7, -0.85], [-0.4, -0.85]], speed: 1.0 },
+  }
+  const IPP: Record<string, A> = {
+    worry: { x: 3.0, z: -1.6, turn: 180, pose: st({ armL: ARMS.back, armR: ARMS.back, bow: 10, head: [0, 10, 0] }) },
+    stun: { x: 2.2, z: -1.15, turn: 70, pose: st({ armL: [16, 14, 20, 0], armR: [16, -14, 20, 0], bow: -6, head: [0, -8, 0] }) },
+    rush: { x: 2.5, z: -0.6, turn: 96, pose: st({ bow: 30, armL: [80, 10, 20, 0], armR: [80, -10, 20, 0], head: [0, 14, 0] }) },
+    hover: { x: 2.38, z: -0.82, turn: 76, pose: st({ bow: 24, armL: [40, 10, 60, -20], armR: [40, -10, 60, -20], head: [0, 20, 0] }) },
+    push: { x: 2.2, z: -0.66, turn: 72, pose: st({ bow: -8, armL: [70, 20, 40, 0], armR: [70, -20, 40, 0], head: [0, -6, 0] }) },
+    fume: { x: 2.15, z: -0.3, turn: 64, pose: st({ armL: [24, 18, 120, -40], armR: [24, -18, 120, -40], head: [0, 6, 0] }) },
+    nunu: { x: 2.4, z: -0.74, turn: 80, pose: st({ bow: 30, armL: [60, 10, 40, 0], armR: [60, -10, 40, 0], head: [0, 20, 0] }) },
+    dive: { x: MID14[0] - 0.48, z: MID14[1] + 0.08, turn: 90, pose: { squat: true, bow: 40, armL: [80, 10, 30, 0], armR: [80, -10, 30, 0], head: [0, 24, 0] } },
+    limp: { x: MID14[0] - 0.55, z: MID14[1] + 0.5, turn: 50, pose: st({ bow: 18, armL: [2, 4, 4, 0], armR: [2, -4, 4, 0], head: [0, 24, 10] }) },
+    stash: { x: BEDS[0] + 0.62, z: HEAD_Z + 1.8, turn: -150, pose: st({ bow: 30, armL: [60, 10, 30, 0], armR: [60, -10, 30, 0], head: [0, 16, 0] }) },
+    count: { x: BEDS[1], z: HEAD_Z + 0.75, turn: -90, pose: sit({ seat: BED_Y + MAT_H - 0.02, armR: [56, -10, 70, -30], bow: 12, head: [0, 18, 0] }) },
+    go: { x: -0.4, z: -0.85, turn: -90, pose: st(), walk: [[1.7, -0.85], [-0.4, -0.85]], speed: 1.0 },
+  }
+  let os = ''
+  let is = ''
+  const cueO = new Cue()
+  const cueI = new Cue()
+  /** Пройти по тропе (и скрыться в коридоре — hide) или встать на место сразу (сцена только что открыта). */
+  const walkIn = (d: Doll, a: A, cue: Cue, hide: boolean) => {
+    const my = cue.next()
+    if (!a.walk || !ticked) {
+      d.root.visible = !hide
+      d.place(a.x, a.z, a.turn).set(a.pose)
+      return
+    }
+    const wasIn = d.root.visible
+    d.root.visible = true
+    void (async () => {
+      if (!wasIn) d.place(a.walk![0][0], a.walk![0][1], a.turn)
+      await d.pose({ ...STAND, armL: a.pose.armL, armR: a.pose.armR, bow: 4, head: [0, 0, 0] }, 0.35)
+      for (const [x, z] of a.walk!.slice(wasIn ? 0 : 1)) {
+        if (!cue.live(my)) return
+        await d.walkTo(x, z, a.speed ?? 0.9)
+      }
+      if (!cue.live(my)) return
+      if (hide) d.root.visible = false
+      else await d.pose({ ...a.pose, turn: a.turn }, 0.5)
+    })()
+  }
+  let doorTo = 0
+  let doorA = 0
+  k.flagHooks.push((f) => {
+    const o = OST[f.o14 ?? ''] ? f.o14! : ''
+    if (o !== os) {
+      os = o
+      if (!o) {
+        cueO.next()
+        ost.root.visible = false
+      } else if (o === 'go') walkIn(ost, OST.go, cueO, true)
+      else if (o === 'bring') walkIn(ost, OST.bring, cueO, false)
+      else {
+        cueO.next()
+        ost.root.visible = true
+        ost.place(OST[o].x, OST[o].z, OST[o].turn).set(OST[o].pose)
+      }
+    }
+    const i = IPP[f.i14 ?? ''] ? f.i14! : ''
+    if (i !== is) {
+      is = i
+      if (!i) {
+        cueI.next()
+        ipp.root.visible = false
+      } else if (i === 'go') walkIn(ipp, IPP.go, cueI, true)
+      else {
+        cueI.next()
+        ipp.root.visible = true
+        ipp.place(IPP[i].x, IPP[i].z, IPP[i].turn).set(IPP[i].pose)
+      }
+    }
+    // стул: несёт Остап — стоит посредине — вскрыт — обломки под кроватью
+    const c = f.chair14 ?? ''
+    setChair(o === 'bring' ? 'carry' : ['whole', 'open', 'under'].includes(c) ? c : '')
+    pliers.visible = ['pliers', 'ready', 'grope'].includes(o)
+    lootL.visible = lootR.visible = o === 'loot'
+    cash.visible = f.cash14 === '1'
+    doorTo = o === 'bring' || o === 'go' || i === 'go' ? 1.45 : 0
+    // виды: на место героя (перелёт камеры — к нему)
+    aimTo('ostap', ost, OST[o])
+    aimTo('ipp', ipp, IPP[i])
+  })
+  const p = new THREE.Vector3()
+  const aimTo = (name: string, d: Doll, a: A | undefined) => {
+    if (!a || !d.root.visible) return
+    const kx = d.root.position.x
+    const kz = d.root.position.z
+    const kt = d.v.turn
+    // кукла может ещё идти: вид — туда, где она остановится
+    d.root.position.set(a.x, d.root.position.y, a.z)
+    d.v.turn = a.turn
+    d.update(clock, 0)
+    d.root.updateMatrixWorld(true)
+    d.head.getWorldPosition(p)
+    d.root.position.set(kx, d.root.position.y, kz)
+    d.v.turn = kt
+    let tr = a.turn
+    while (tr > 180) tr -= 360
+    while (tr < -180) tr += 360
+    const want = clamp(tr * 0.55, -40, 40)
+    const v = views[name]
+    v.at = [p.x, p.y - 0.1, p.z]
+    v.w = 1.45
+    v.h = 1.1
+    // не уводить камеру за стены номера
+    const dist = 3.0
+    const camX = clamp(p.x + Math.sin((want * Math.PI) / 180) * dist, RX0 + 0.14, RX1 - 0.14)
+    v.yaw = (Math.asin(clamp((camX - p.x) / dist, -1, 1)) * 180) / Math.PI
+    v.pitch = 6
+  }
+  views.chair14 = { at: [MID14[0] + 0.05, 0.62, MID14[1] + 0.1], w: 1.9, h: 1.4, yaw: 0, pitch: 20 }
+  views.loot14 = { at: [OST.loot.x - 0.1, 1.08, OST.loot.z + 0.12], w: 1.5, h: 1.15, yaw: -16, pitch: 10 }
+  k.anim((t, dt) => {
+    // дверь номера: открыта, пока Остап входит со стулом или они уходят
+    if (os || is) {
+      doorA += (doorTo - doorA) * (1 - Math.exp(-dt * 4))
+      F.doorR.rotation.y = doorA
+    }
+    // Ипполит Матвеевич волнуется: ходит по «ущелью» между кроватями
+    if (is === 'worry' && ipp.root.visible) {
+      const q = (Math.sin(t * 0.55) + 1) / 2
+      ipp.root.position.z = -2.55 + q * 1.9
+      ipp.v.turn = Math.cos(t * 0.55) > 0 ? 0 : 180
+    }
+    // «Ну? Ну? Ну?»
+    if (is === 'nunu') {
+      ipp.v.bow = 30 + Math.sin(t * 6) * 6
+      ipp.say(0.3)
+    }
+    if (is === 'fume') ipp.v.armL2 = ipp.v.armR2 = 120 + Math.sin(t * 9) * 12
+    // работа закипела: плоскогубцы ходят
+    if (os === 'pliers') {
+      ost.v.armR0 = 76 + Math.sin(t * 7) * 12
+      ost.v.armR3 = -10 + Math.sin(t * 7) * 30
+    }
+    if (os === 'grope') {
+      ost.v.armR0 = 84 + Math.sin(t * 4) * 10
+      ost.v.armL0 = 84 + Math.sin(t * 4 + 2) * 10
+    }
+    // чистит коленки
+    if (os === 'knees') ost.v.armR2 = 30 + Math.max(0, Math.sin(t * 9)) * 30
+    // ходит по комнате
+    if (os === 'pace' && ost.root.visible && ticked) {
+      const q = (Math.sin(t * 0.6) + 1) / 2
+      ost.root.position.x = 1.7 + q * 2.6
+      ost.v.turn = Math.cos(t * 0.6) > 0 ? 90 : -90
+    }
+    if (os === 'loot') ost.v.armR0 = 76 + Math.sin(t * 2) * 8
+  })
+}
+
 // ───────────── свет ─────────────
 
 const times: Record<string, TimePreset> = {
@@ -3198,6 +3464,8 @@ export const sorbonne3d: Scene3D = {
     const S = streetMore(k)
     const P = roomProps(k)
     people(k, F, P, Y, S, views)
+    // гл. XIV — после всего прежнего
+    chapter14(k, F, views)
     // свет: лампочки (вечером и ночью), отсвет стен; днём — из окон
     const lights = [
       { p: BULB_R, c: '#ffcf88', pw: 2.4, d: 7 },
@@ -3264,5 +3532,8 @@ export const sorbonne3d: Scene3D = {
     orders: [2.75, 0.95, -2.3],
     dandy: [3.0, 1.2, -0.45],
     shoes: [NIGHT[0], 0.75, NIGHT[2] + 0.05],
+    // гл. XIV
+    pliers: [MID14[0] + 0.3, 0.62, MID14[1] + 0.3],
+    loot14: [3.5, 1.12, 0.42],
   },
 }
