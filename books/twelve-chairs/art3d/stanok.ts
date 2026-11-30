@@ -51,6 +51,13 @@
 //   rep (комната хроники), mestkom, kontora, rabkor, exped, typing, floor (весь этаж), wide (дом целиком).
 // Виды говорящих (sek, sud, persick, reklama, khud, perevod, inostr, sudbyt, mash, poet, avd, stariki, yunosha,
 //   ostap, zavkhoz) следуют за куклой: при смене флагов кадр пересчитывается.
+// Глава XXVIII («Курочка и тихоокеанский петушок»): в комнате хроники Персицкий «деятельно готовился
+//   к двухсотлетнему юбилею великого математика Исаака Ньютона»; входит Степа из «Науки и жизни», за ним — вдова.
+//   newton  = 1 — портрет Ньютона над столом Персицкого и книги на столе;  vyrezka = desk — заметка
+//             «Попал под лошадь» на столе у Персицкого;
+//   persick = room (пишет) | ask (сидя, поднял голову) | read (склонился над заметкой) | up (встал у стола);
+//   stepa   = enter | run (убегает коридором, посмеиваясь);  gritsa = enter | stand | paper (протягивает
+//             бумажку) | ask (просит).  Виды: newton, vyrezka, botinki (желтые ботинки Персицкого), stepa, gritsa.
 // Первая расстановка после появления сцены (или подъёма сохранения) — сразу на местах, без хождения.
 // (Разработка: ?hotdbg — красные бусины на местах меток; window.__stk — куклы и виды; window.__stkNoWalk = true —
 //  все перестановки мгновенно, для снимков.)
@@ -91,6 +98,7 @@ import {
   YUNOSHA,
   ZAVKHOZ,
 } from './cast/ch24'
+import { GRITSA, STEPA } from './cast/ch28'
 import { arch, hole, picture, rep, room as cutRoom, sashZ as cutSashZ, slab, tm, turnTo, wallX, wallZ } from './parts/cutaway'
 import { chairMats, gambsChair, type GambsParts } from './parts/gambs'
 import {
@@ -134,6 +142,8 @@ import {
   photoTex,
   plateTex,
   redraw,
+  say,
+  SERIF,
   scrapTex,
   stanokSignTex,
   textTex,
@@ -957,6 +967,10 @@ interface Props {
   deskList: THREE.Mesh
   receiver: THREE.Object3D
   smoke: THREE.Sprite[]
+  /** Гл. XXVIII: портрет Ньютона и книги, заметка на столе. */
+  newton: THREE.Group
+  clipDesk: THREE.Mesh
+  clipM: THREE.MeshStandardMaterial
 }
 
 function rooms(k: Kit, M: Mats, O: OfficeMats): Props {
@@ -1195,6 +1209,13 @@ function rooms(k: Kit, M: Mats, O: OfficeMats): Props {
   list.userData.state = listState
   const deskList = sheet(k, k.root, paperM(list, 0.9), 0.21, 0.3, D2.x + 0.12, 0.765, D2.z - 0.22, 6)
   pendant(k, O, S, D1.x, D1.z, shadeGreen, 1.2)
+  // гл. XXVIII: к двухсотлетию Ньютона — портрет над столом и книги; заметка «Попал под лошадь»
+  const newton = k.group()
+  picture(k, newtonTex(), 0.46, 0.58, -1.85, 2.3, ZB + 0.05, k.mat('#6a4a22', { rough: 0.4, metal: 0.4 }), newton)
+  const bookM = [k.mat('#5a2e24', { rough: 0.7 }), k.mat('#2e3a4a', { rough: 0.7 }), k.mat('#4a4430', { rough: 0.7 })]
+  for (let i = 0; i < 3; i++) k.box(0.24 - i * 0.02, 0.045, 0.17 - i * 0.01, bookM[i], D1.x - 0.3 + i * 0.01, 0.842 + i * 0.045, D1.z + 0.1, { parent: newton, ry: 6 - i * 9 })
+  const clipM = k.mat('#ffffff', { map: clipTex(), rough: 0.9, side: THREE.DoubleSide })
+  const clipDesk = sheet(k, k.root, clipM, 0.2, 0.15, D1.x - 0.2, 0.775, D1.z - 0.18, 8)
   // ── контора: барьер с кассовым окошком ──
   const bw = BARRIER.x1 - BARRIER.x0
   k.box(bw, 1.0, 0.06, O.wood, (BARRIER.x0 + BARRIER.x1) / 2, 0, BARRIER.z, { parent: S })
@@ -1265,7 +1286,79 @@ function rooms(k: Kit, M: Mats, O: OfficeMats): Props {
     deskList,
     receiver,
     smoke,
+    newton,
+    clipDesk,
+    clipM,
   }
+}
+
+/** Портрет Исаака Ньютона: парик, кафтан, шейный платок; подпись — годы к двухсотлетию. */
+function newtonTex(): THREE.CanvasTexture {
+  return textTex('stk-newton', 256, 320, (ctx, w, h) => {
+    const g = ctx.createRadialGradient(w / 2, h * 0.4, 20, w / 2, h * 0.45, w * 0.7)
+    g.addColorStop(0, '#5a4630')
+    g.addColorStop(1, '#1e1610')
+    ctx.fillStyle = g
+    ctx.fillRect(0, 0, w, h)
+    // кафтан и платок
+    ctx.fillStyle = '#2a2018'
+    ctx.beginPath()
+    ctx.ellipse(w / 2, h * 0.86, 96, 70, 0, Math.PI, 0)
+    ctx.fill()
+    ctx.fillStyle = '#e8e0cc'
+    ctx.beginPath()
+    ctx.moveTo(w / 2 - 22, h * 0.66)
+    ctx.lineTo(w / 2 + 22, h * 0.66)
+    ctx.lineTo(w / 2 + 8, h * 0.8)
+    ctx.lineTo(w / 2 - 8, h * 0.8)
+    ctx.fill()
+    // парик — кудри до плеч
+    ctx.fillStyle = '#d8d2c4'
+    for (const [x, y, r] of [
+      [-44, 70, 30],
+      [44, 70, 30],
+      [-52, 112, 30],
+      [52, 112, 30],
+      [-50, 152, 28],
+      [50, 152, 28],
+      [-30, 40, 30],
+      [30, 40, 30],
+      [0, 34, 32],
+    ])
+      for (const k of [0, 1]) {
+        ctx.beginPath()
+        ctx.arc(w / 2 + x, 30 + y + k * 6, r - k * 6, 0, Math.PI * 2)
+        ctx.fill()
+        ctx.fillStyle = k ? '#d8d2c4' : '#c4bcac'
+      }
+    // лицо
+    ctx.fillStyle = '#d8b494'
+    ctx.beginPath()
+    ctx.ellipse(w / 2, 118, 30, 40, 0, 0, Math.PI * 2)
+    ctx.fill()
+    ctx.fillStyle = 'rgba(60,40,24,0.7)'
+    ctx.fillRect(w / 2 - 15, 108, 9, 3)
+    ctx.fillRect(w / 2 + 6, 108, 9, 3)
+    ctx.fillRect(w / 2 - 8, 138, 16, 2)
+    say(ctx, 'НЬЮТОН · 1727 — 1927', w / 2, h - 16, 18, w - 30, { color: '#e8d8b0', font: SERIF })
+  })
+}
+
+/** Вырезка из «Станка»: «Попал под лошадь» — то, что вдова молча протянула репортеру. */
+function clipTex(): THREE.CanvasTexture {
+  return textTex('stk-clip', 256, 192, (ctx, w, h) => {
+    ctx.fillStyle = '#e4dbc2'
+    ctx.fillRect(0, 0, w, h)
+    ctx.strokeStyle = 'rgba(80,64,44,0.5)'
+    ctx.lineWidth = 2
+    ctx.strokeRect(3, 3, w - 6, h - 6)
+    say(ctx, 'ПОПАЛ ПОД ЛОШАДЬ', w / 2, 26, 22, w - 24, { color: '#1d1813' })
+    ctx.fillStyle = '#2a221a'
+    ctx.font = `400 15px ${SERIF}`
+    ctx.textAlign = 'left'
+    const lines = ['Вчера на площади Свердлова', 'попал под лошадь извозчика', '№ 8974 гр. О. Бендер.', 'Пострадавший отделался', 'легким испугом.']
+    lines.forEach((t, i) => ctx.fillText(t, 14, 58 + i * 24))
+  })
 }
 
 /** «Синий шестицилиндровый «паккард»» — игрушкой на столе стариков (видение Авдотьева). */
@@ -1410,7 +1503,7 @@ function bigPen(k: Kit): THREE.Group {
 // ───────────── люди ─────────────
 
 type Act = '' | 'read' | 'write' | 'type' | 'draw' | 'scrape' | 'nod' | 'laugh' | 'shout' | 'dictate' | 'tie' | 'abacus' | 'phone' | 'talk' | 'wander'
-type Hold = 'chair' | 'sheet' | 'receiver'
+type Hold = 'chair' | 'sheet' | 'receiver' | 'clip'
 
 /** Место куклы: точка, поворот, поза; from — откуда войти; act — чем занята; hold — что в руках; frame — кадр говорящего. */
 interface Spot {
@@ -1510,6 +1603,10 @@ const ACTORS: Actor[] = [
       room: atDesk(D1, 0.62, {}, { act: 'write', out: [D1.x - 1.0, D1.z - 0.62] }),
       sek: { ...RIGHT_OF_DESK, from: [-4.4, 0.6] },
       corridor: st(-8.0, 0.8, 90, {}, { from: [-4.4, 0.6] }),
+      // гл. XXVIII
+      ask: atDesk(D1, 0.62, { bow: 0, head: [30, -6, 0], armL: DESK_ARM, armR: [40, -8, 70, -30] }, { act: 'talk', out: [D1.x + 0.95, D1.z - 0.62] }),
+      read: atDesk(D1, 0.62, { bow: 18, head: [-6, 32, 0], armL: [44, -10, 62, -26], armR: [44, -10, 62, -26] }, { out: [D1.x + 0.95, D1.z - 0.62] }),
+      up: st(-0.82, -3.12, 66, { armL: ARMS.down, armR: [62, 30, 40, -10] }, { act: 'talk' }),
     },
   },
   {
@@ -1713,6 +1810,26 @@ const ACTORS: Actor[] = [
     spots: { desk: atDesk(D2, 0.62, { bow: 2, head: [0, -4, 0], armL: DESK_ARM, armR: DESK_ARM }, { act: 'talk' }) },
   },
   {
+    id: 'stepa',
+    look: STEPA,
+    talk: 'stepa',
+    spots: {
+      enter: st(-0.32, -1.72, -158, { armR: [44, 40, 30, 0], armL: ARMS.down, head: [0, 4, 0] }, { from: [1.9, 0.75], speed: 1.2, act: 'talk' }),
+      run: st(9.4, 0.95, 90, { bow: 8, armL: [40, 10, 60, 0], armR: [60, -10, 40, 0] }, { speed: 2.2 }),
+    },
+  },
+  {
+    id: 'gritsa',
+    look: GRITSA,
+    talk: 'gritsa',
+    spots: {
+      enter: st(0.62, -1.3, -150, { armL: ARMS.front, armR: ARMS.front }, { from: [2.5, 0.75], speed: 1.1 }),
+      stand: st(0.1, -2.75, -137, { armL: ARMS.front, armR: ARMS.front }, { speed: 1.1 }),
+      paper: st(0.1, -2.75, -137, { armL: ARMS.front, armR: [72, -8, 14, 0], head: [0, -4, 0] }, { hold: 'clip' }),
+      ask: st(0.1, -2.75, -137, { armL: [44, -16, 70, -40], armR: [44, -16, 70, -40], head: [0, -6, 0] }, { act: 'talk' }),
+    },
+  },
+  {
     id: 'ostap',
     look: OSTAP_DANDY,
     talk: 'ostap',
@@ -1817,6 +1934,16 @@ function people(k: Kit, P: Props, G: Garden, C: Corridor, views: Record<string, 
     sheets.set(l, m)
   }
   const persick = byId.get('persick')!
+  // гл. XXVIII: бумажка в руке вдовы
+  const clipHand = new THREE.Mesh(new THREE.PlaneGeometry(0.17, 0.13), P.clipM)
+  {
+    const gr = byId.get('gritsa')!
+    const s = gr.d.h / 1.75
+    clipHand.position.set(0, -0.11 * s, 0.05 * s)
+    clipHand.rotation.set(-0.5, 0.3, 0)
+    clipHand.visible = false
+    gr.d.armR.c.add(clipHand)
+  }
   const recvHand = new THREE.Group()
   {
     const s = persick.d.h / 1.75
@@ -1888,6 +2015,7 @@ function people(k: Kit, P: Props, G: Garden, C: Corridor, views: Record<string, 
     const d = l.d
     const sh = sheets.get(l)
     if (sh) sh.visible = sp?.hold === 'sheet'
+    if (l.a.id === 'gritsa') clipHand.visible = sp?.hold === 'clip'
     if (l === persick) recvHand.visible = sp?.hold === 'receiver'
     if (!sp) {
       d.root.visible = false
@@ -1996,6 +2124,8 @@ function people(k: Kit, P: Props, G: Garden, C: Corridor, views: Record<string, 
     P.bonds.visible = f.bonds === '1' || f.beat === 'tour' || f.beat === 'full'
     P.deskList.visible = f.beat === 'tour' || f.beat === 'full' || f.list === 'full'
     P.receiver.visible = !recvHand.visible
+    P.newton.visible = f.newton === '1'
+    P.clipDesk.visible = f.vyrezka === 'desk'
     const setState = <T>(tex: THREE.CanvasTexture, v: T, draw: (v: T) => (ctx: CanvasRenderingContext2D, w: number, h: number) => void) => {
       const s = tex.userData.state as { v: T }
       if (s.v === v) return
@@ -2277,6 +2407,12 @@ const views: Record<string, View3D> = {
   stariki: { at: [SEK_DESK.x, 1.1, -2.0], w: 6.4, h: 3.0, pitch: 6 },
   yunosha: { at: [0.6, 1.0, -2.4], w: 2.4, h: 1.7, pitch: 8 },
   ostap: { at: [-4.7, 1.25, 0.8], w: 2.6, h: 1.9 },
+  // гл. XXVIII
+  newton: { at: [-1.62, 1.55, -4.2], w: 2.5, h: 2.4, pitch: 6 },
+  vyrezka: { at: [D1.x - 0.2, 0.79, D1.z - 0.18], w: 0.46, h: 0.38, pitch: 58 },
+  botinki: { at: [-0.82, 0.14, -2.95], w: 1.1, h: 0.8, pitch: 14 },
+  stepa: { at: [0.0, 1.2, -1.6], w: 2.6, h: 1.9 },
+  gritsa: { at: [0.1, 1.2, -2.6], w: 2.6, h: 1.9 },
 }
 
 export const stanok3d: Scene3D = {
@@ -2313,6 +2449,8 @@ export const stanok3d: Scene3D = {
     STARIK2,
     YUNOSHA,
     OSTAP_DANDY,
+    STEPA,
+    GRITSA,
     GORODOSHNIK,
   ],
   defaultTime: 'day',
@@ -2369,5 +2507,7 @@ export const stanok3d: Scene3D = {
     bonds: [D2.x - 0.12, 0.8, D2.z + 0.18],
     packard: [DESK_A.x, 0.85, DESK_A.z - 0.05],
     door: [ED_DOOR.x0 + 0.11, 1.0, ZR + 0.02],
+    vyrezka: [D1.x - 0.2, 0.8, D1.z - 0.18],
+    botinki: [-0.82, 0.06, -3.12],
   },
 }
