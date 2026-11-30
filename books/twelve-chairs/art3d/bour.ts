@@ -51,6 +51,35 @@
 // Виды гл. XIV: meet, union (заседание), tea, samovar, cash, veal, balls, pies, youth, pair, receipts, reticule;
 // говорящие ipp, ostap, charush, dyadyev, kisl (наводятся на место героя). Дверь во двор отворяется сама,
 // когда кто-то проходит.
+//
+// Глава XIX «Баллотировка по-европейски» (те же куклы главы XIV — новые состояния в их таблицах; реквизит и видение
+// строятся, когда сцене впервые приходят флаги главы XIX, — прежние главы за них не платят):
+//   b14     = talk19 | shrug19 | nod19 | hero19 (до заседания — за столом с Полесовым) · sit19 | pity19 | propose19 | vote19 |
+//             glad19 | timid19 («робея») | temples19 («схватилась за виски») | rise19 | kiss19 | plead19 | go19 (вечером —
+//             у правого торца стола)
+//   p14     = talk19 | ask19 | hero19 | go19 (до заседания) · pester19 (наседает на Кислярского) | boil19 («Полесов кипел») |
+//             shout19 | eager19 | cheer19 | count19 (с листками) | urn19 (у сахарницы) | secret19 («таинственный жест»)
+//             | sup19 | corner19 («в углу, возле попугая») | me19 («— А я?») | near19 | kissed19 | rasp19 | fire19 |
+//             want19 | laugh19 | planes19 | right19 («На крайнем правом фланге стоял брандмейстер»)
+//   dyadyev = sit19 | calm19 | speak19 | honor19 | boots19 («гордо рассматривал свои сапоги») | deign19 | vote19 | gov19
+//             | mild19 | ask19 | venom19 | war19 | go19
+//   charush = sit19 | puff19 («надуваясь») | cough19 | grand19 | red19 («внезапно покрасневший») | away19 | euro19 |
+//             vote19 | spat19 («как оплеванный») | alive19 | bloom19 («расцвел») | refresh19 | allow19 | grant19 |
+//             mush19 («глотая грибок») | bait19 | kadet19 | demo19 | center19 («центром») | sup19 | go19
+//   kisl    = in19 | black19 («чернел») | fear19 | sit19 | yes19 | abst19 | vote19 | congrat19 | toast19 | baited19 |
+//             grip19 («ухватился за спинку стула») | octo19 | worry19 | sup19 | go19
+//   youth   = couch19 | sure19 | offer19 | vote19 | sup19 | proud19 | bait19 | go19 — и свои флаги кукол nik, vla (поверх
+//             youth); vla = drunk19 («выпивший три рюмки») | agit19
+//   m19=1 — глава XIX (стружки на сапогах Дядьева) · bal19 = write (листки у мест) | pile (пачка в руке Полесова) ·
+//   urn19 = 1 | full (пустая сахарница / листки в ней) · sup19=1 (ужин: водка из «Октября», рюмки, грибки; табурет
+//   с рюмками у диванчика) · vla3=1 (три пустые рюмки Влади) · spisok19=1 (список выбранных перед губернатором) ·
+//   look19=pol (все обернулись к Полесову) · parrot = eye19 (смотрит на Полесова «круглым разумным глазом») ·
+//   vis19 = on — видение (время vision): пожарная колесница с вороными, брандмейстер Полесов в медной каске,
+//   пожарные с факелом и топором, «земля разверзлась», горящий городской театр. # fx: ballots — листки летят
+//   в сахарницу. Румянец Чарушникова и тень на лице Кислярского — сами, по состояниям.
+// Виды гл. XIX: talk19, salon19, kisl19, vote19, saharnica, sapogi, supper19, vodka, three19, spisok, corner19, kiss19,
+//   left19, glaz19, night19, vision, vispol, visfire, viscrack, vistheater; говорящие dyadyev, nikesha, vladya, nikvla.
+//   Предметы гл. XIX: saharnica, sapogi, vodka.
 // (Разработка: ?hotdbg — красные бусины на местах меток.)
 
 import * as THREE from 'three'
@@ -58,8 +87,10 @@ import type { Scene3D, TimePreset, View3D } from '../../../src/stage3d/diorama'
 import { ARMS, doll, type Arm, type Doll, type Pose } from '../../../src/stage3d/doll'
 import { wall, type Flags, type Kit, type MatOpt, type V3 } from '../../../src/stage3d/kit'
 import { canvasTex, cloth, planks, plaster, softDisc, speckle, stains, wallpaper } from '../../../src/stage3d/textures'
-import { drape, rect, soft, taper } from './parts/shapes'
-import { BOUR, CHARUSH, DYADYEV, GRITSA, IPPOLIT_BALD, KISL, NIKESHA, OSTAP_DANDY, POLESOV, VLADYA } from './cast'
+import { drape, rect, rod, soft, taper } from './parts/shapes'
+import { BOUR, CHARUSH, DYADYEV, FIREMAN, GRITSA, IPPOLIT_BALD, KISL, NIKESHA, OSTAP_DANDY, POLESOV, VLADYA } from './cast'
+import { POLESOV_HELMET } from './cast/ch19'
+import { beast, type BeastLook } from '../../../src/stage3d/beast'
 
 type P2 = [number, number]
 
@@ -2828,7 +2859,40 @@ interface Rig14 {
   yardDoor: THREE.Group
 }
 
-function chapter14(k: Kit, R: Rig14): void {
+/** Кукла и её состояния: переход — пешком (если уже в кадре) или сразу; уход — во двор. */
+interface Actor {
+  d: Doll
+  acts: Record<string, Act>
+  flag: string
+  /** Свой флаг куклы, перекрывающий общий (гл. XIX: nik, vla — поверх youth). */
+  alt?: string
+  st: string
+  cue: Cue
+  seatAt: Spot | null
+}
+
+/** Что глава XIV отдаёт следующим главам: свои куклы гостей гадалки и их состояния. */
+interface Cast14 {
+  actors: Actor[]
+  ipp: Doll
+  ost: Doll
+  bur: Doll
+  pol: Doll
+  cha: Doll
+  dya: Doll
+  kis: Doll
+  nik: Doll
+  vla: Doll
+  sitP: (extra?: Pose) => Pose
+  stP: (extra?: Pose) => Pose
+  /** Вид на героя — на место, куда он идёт. */
+  aimAt: (name: string, a: Actor, o?: { w?: number; h?: number; yaw?: number; dy?: number }) => void
+  /** Сейчас ли сцена уже идёт (а не только что открыта). */
+  ticked: () => boolean
+  clock: () => number
+}
+
+function chapter14(k: Kit, R: Rig14): Cast14 {
   const V = R.views
   let clock = 0
   let ticked = false
@@ -3123,15 +3187,6 @@ function chapter14(k: Kit, R: Rig14): void {
     go: { at: at(-4.3, -2.3, 0), pose: stP(), walk: 1.0, exit: true },
   }
 
-  /** Кукла и её состояния: переход — пешком (если уже в кадре) или сразу; уход — во двор. */
-  interface Actor {
-    d: Doll
-    acts: Record<string, Act>
-    flag: string
-    st: string
-    cue: Cue
-    seatAt: Spot | null
-  }
   const actors: Actor[] = [
     { d: ipp, acts: IPP, flag: 'ipp', st: '', cue: new Cue(), seatAt: null },
     { d: ost, acts: OST, flag: 'ostap', st: '', cue: new Cue(), seatAt: null },
@@ -3140,8 +3195,8 @@ function chapter14(k: Kit, R: Rig14): void {
     { d: cha, acts: CHA, flag: 'charush', st: '', cue: new Cue(), seatAt: null },
     { d: dya, acts: DYA, flag: 'dyadyev', st: '', cue: new Cue(), seatAt: null },
     { d: kis, acts: KIS, flag: 'kisl', st: '', cue: new Cue(), seatAt: null },
-    { d: nik, acts: NIK, flag: 'youth', st: '', cue: new Cue(), seatAt: null },
-    { d: vla, acts: VLA, flag: 'youth', st: '', cue: new Cue(), seatAt: null },
+    { d: nik, acts: NIK, flag: 'youth', alt: 'nik', st: '', cue: new Cue(), seatAt: null },
+    { d: vla, acts: VLA, flag: 'youth', alt: 'vla', st: '', cue: new Cue(), seatAt: null },
   ]
   const settle = (a: Actor, act: Act) => {
     const { x, z, turn } = act.at
@@ -3227,7 +3282,8 @@ function chapter14(k: Kit, R: Rig14): void {
   let pieOn = false
   k.flagHooks.push((f) => {
     for (const a of actors) {
-      const want = a.acts[f[a.flag] ?? ''] ? f[a.flag] : ''
+      const key = (a.alt && f[a.alt]) || f[a.flag] || ''
+      const want = a.acts[key] ? key : ''
       if (want === a.st) continue
       a.st = want
       if (!want) {
@@ -3452,6 +3508,990 @@ function chapter14(k: Kit, R: Rig14): void {
     if (bur.root.visible && actors[2].st === 'hug') bur.v.bow = -4 + Math.sin(t * 2) * 2
     void tmp
   })
+  return { actors, ipp, ost, bur, pol, cha, dya, kis, nik, vla, sitP, stP, aimAt, ticked: () => ticked, clock: () => clock }
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+//  Глава XIX «Баллотировка по-европейски»: Полесов отводит душу с гадалкой и попугаем; «К концу недели все
+//  собрались у Елены Станиславовны в комнате с попугаем» — выборы губернатора, городского головы, попечителя
+//  учебного округа «по-европейски — закрыто», бумажками в пустую сахарницу; ужин с водкой Полесова и грибками;
+//  забытый Полесов плачет в углу у попугая и видит себя брандмейстером; Кислярского травят. Куклы — те же, что
+//  в главе XIV (новые состояния — в их таблицах); реквизит и видение строятся, когда сцене впервые приходят флаги
+//  главы XIX, — прежние главы за них не платят.
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+
+/** Угол у попугая: «В углу, возле попугая, стоял вконец расстроенный Полесов». */
+const P_CORNER: Spot = { x: 1.42, z: -1.92, turn: -58 }
+/** Где Елена Станиславовна целует Полесова «в закопченный лоб». */
+const B_KISS: Spot = { x: 0.92, z: -0.38, turn: 64 }
+const P_KISSED: Spot = { x: 1.3, z: -0.2, turn: -112 }
+/** Дядьев «гордо рассматривал свои сапоги» — встал из-за стола, сапоги на виду. */
+const D_BOOTS: Spot = { x: 0.66, z: -1.72, turn: 22 }
+/** Кислярский «ухватился за спинку стула» — стоит за своим стулом у левого торца. */
+const K_GRIP: Spot = { x: -2.17, z: -0.7, turn: 90 }
+/** «Чарушников объявил себя «центром»» — встал посредине, за столом. */
+const C_CENTER: Spot = { x: -0.55, z: -2.02, turn: 0 }
+/** Табурет у диванчика: рюмки Никеши и Влади (к ужину молодые люди остаются «в уголке»). */
+const STOOL: P2 = [-2.5, 0.64]
+/** Кислярский входит из кухни — Полесов наседает на него. */
+const K_IN: Spot = { x: -2.34, z: 0.46, turn: 52 }
+const P_PESTER: Spot = { x: -1.55, z: 1.0, turn: -124 }
+/** Пустая сахарница — посреди стола. */
+const SUGAR: V3 = [TABLE.x + 0.02, TABLE.h + 0.004, TABLE.z + 0.04]
+/** Видение брандмейстера — далеко за домом. */
+const VX = 60
+
+const WRITE19: Arm = [52, -8, 80, -40]
+const TEMPLE: Arm = [118, -14, 152, -56]
+const SOB: Arm = [84, -26, 150, -62]
+const AKIMBO: Arm = [26, 34, 96, 40]
+const TOAST: Arm = [118, -12, 46, -10]
+const SPREAD: Arm = [44, 34, 36, 0]
+const FINGER: Arm = [132, -6, 72, 0]
+const GRIP: Arm = [58, -4, 18, 0]
+
+interface Rig19 {
+  views: Record<string, View3D>
+  parrot: ParrotRig
+  lamp: LampRig
+}
+
+/** Бумажный листок «баллотировки». */
+function slipMesh(k: Kit, m: THREE.Material, parent: THREE.Object3D): THREE.Mesh {
+  const s = k.plane(0.06, 0.04, m, 0, 0, 0, { parent, rx: -90 })
+  s.castShadow = false
+  return s
+}
+
+/** Список выбранных: губерния по местам (рукою Дядьева). */
+function listTex(): THREE.CanvasTexture {
+  return canvasTex('bour-list19', 384, 512, (ctx, w, h, rnd) => {
+    ctx.fillStyle = '#ece4cc'
+    ctx.fillRect(0, 0, w, h)
+    ctx.strokeStyle = 'rgba(60,70,110,0.3)'
+    for (let y = 40; y < h; y += 26) {
+      ctx.beginPath()
+      ctx.moveTo(16, y)
+      ctx.lineTo(w - 16, y)
+      ctx.stroke()
+    }
+    const rows = [
+      'Губернатор — Дядьев',
+      'Городской голова — Чарушников',
+      'Попечитель учебн. округа — Распопов',
+      'Председ. биржевого комитета — Кислярский',
+      'Полицмейстер —',
+      'Зав. пробирной палатой —',
+      'Акцизный, податной, фабричный —',
+      'Окружной прокурор —',
+      'Председатель, секретарь и члены суда —',
+      'Земская и купеческая управы —',
+      'Попечительство о детях —',
+      'Мещанская управа —',
+      '«Капля молока», «Белый цветок» — Е. С. Боур',
+      'Особ. поручения — Никеша, Владя',
+      'Секретарь головы — Черкесов',
+    ]
+    ctx.fillStyle = 'rgba(34,36,70,0.9)'
+    ctx.font = `italic 400 17px ${SERIF}`
+    ctx.textBaseline = 'alphabetic'
+    rows.forEach((r, i) => {
+      ctx.save()
+      ctx.translate(18, 36 + i * 26 - 3)
+      ctx.rotate(-0.012 + rnd() * 0.012)
+      ctx.fillText(r, 0, 0, w - 34)
+      ctx.restore()
+    })
+    stains(ctx, w, h, rnd, 4, 0.14, 0.3)
+  })
+}
+
+/** Этикетка водки из «Октября». */
+function vodkaTex(): THREE.CanvasTexture {
+  return canvasTex('bour-vodka19', 128, 96, (ctx, w, h) => {
+    ctx.fillStyle = '#e8e0c8'
+    ctx.fillRect(0, 0, w, h)
+    ctx.strokeStyle = RED
+    ctx.lineWidth = 4
+    ctx.strokeRect(4, 4, w - 8, h - 8)
+    fitText(ctx, 'ВОДКА', w / 2, 36, 26, w - 20, { color: RED })
+    fitText(ctx, '40°', w / 2, 66, 22, w - 20, { color: INK })
+  })
+}
+
+/** Фасад городского театра, охваченного огнём (видение). */
+function theaterTex(): THREE.CanvasTexture {
+  return canvasTex('bour-theater19', 512, 128, (ctx, w, h) => {
+    ctx.fillStyle = '#d8c8a4'
+    ctx.fillRect(0, 0, w, h)
+    fitText(ctx, 'ГОРОДСКОЙ ТЕАТР', w / 2, h / 2 + 4, 70, w - 50, { color: '#3a2a1e' })
+  })
+}
+
+function chapter19(k: Kit, C: Cast14, R: Rig19): void {
+  const V = R.views
+  const { ipp, ost, bur, pol, cha, dya, kis, nik, vla, sitP, stP } = C
+  void ipp
+  void ost
+  const by = (d: Doll) => C.actors.find((a) => a.d === d)!
+  const aBur = by(bur)
+  const aPol = by(pol)
+  const aCha = by(cha)
+  const aDya = by(dya)
+  const aKis = by(kis)
+  const aNik = by(nik)
+  const aVla = by(vla)
+  const at = (x: number, z: number, turn: number): Spot => ({ x, z, turn })
+  const seat = (s: Spot, turn: number, extra: Pose, view: Partial<Act> = {}): Act => ({ at: { ...s, turn }, seat: CHAIR_SEAT, pose: sitP(extra), ...view })
+  const stand = (s: Spot, extra: Pose, view: Partial<Act> = {}): Act => ({ at: s, pose: stP(extra), ...view })
+  const GO: Act = { at: at(-4.3, -2.3, 0), pose: stP(), walk: 0.9, exit: true }
+  const couch19 = (s: Spot, extra: Pose): Act => ({ at: s, seat: COUCH_SEAT, pose: sitP({ armL: ARMS.lap, armR: ARMS.lap, ...extra }), vy: 40, vw: 1.5 })
+
+  // ── гадалка: днём — за столом с Полесовым; вечером — у правого торца ──
+  Object.assign(aBur.acts, {
+    talk19: seat(SEAT_A, 40, { head: [20, 4, 0] }, { vy: 18 }),
+    shrug19: seat(SEAT_A, 40, { armL: SPREAD, armR: [44, -34, 36, 0], head: [12, -6, 12], bow: -2 }, { vy: 18 }),
+    nod19: seat(SEAT_A, 40, { armL: ARMS.chest, armR: ARMS.chest, head: [10, 20, 0] }, { vy: 18 }),
+    hero19: seat(SEAT_A, 30, { armL: CHEST, armR: CHEST, head: [0, -22, -12], bow: -6 }, { vy: 14 }),
+    sit19: seat(SEAT_F, -90, { head: [-14, 4, 0] }, { vy: -40 }),
+    pity19: seat(SEAT_F, -90, { head: [-24, 8, 10], armR: CHEEK, bow: 8 }, { vy: -40 }),
+    propose19: seat(SEAT_F, -90, { head: [-20, -4, 0], armR: [76, -12, 40, 0] }, { vy: -40 }),
+    vote19: seat(SEAT_F, -90, { bow: 16, head: [0, 22, 0], armR: WRITE19, armL: [40, -10, 50, -20] }, { vy: -40 }),
+    glad19: seat(SEAT_F, -90, { armL: CHEST, armR: ARMS.lap, head: [-10, -12, 8], bow: -4 }, { vy: -40 }),
+    timid19: seat(SEAT_F, -90, { bow: 10, head: [-24, 14, 0], armL: [40, -14, 64, -34], armR: [40, -14, 64, -34] }, { vy: -40 }),
+    temples19: seat(SEAT_F, -90, { bow: -4, head: [40, -10, 0], armL: TEMPLE, armR: TEMPLE }, { vy: -50 }),
+    rise19: stand(at(0.82, -0.52, 60), { armL: CHEST, armR: [60, 30, 30, 0], head: [10, -6, 0] }, { walk: 0.6, vy: -30, vw: 1.8 }),
+    kiss19: stand(B_KISS, { bow: -12, head: [0, -28, 0], armL: [108, -10, 64, -30], armR: [108, -10, 64, -30] }, { vy: -24, vw: 1.8 }),
+    plead19: stand(at(0.86, -0.46, -108), { armL: SPREAD, armR: [44, -34, 36, 0], head: [0, -6, 0] }, { vy: -30, vw: 1.8 }),
+    go19: GO,
+  })
+  // ── Полесов ──
+  Object.assign(aPol.acts, {
+    talk19: seat(SEAT_F, -90, { armR: [60, -10, 50, -20], head: [0, -6, 0] }, { vy: -36 }),
+    ask19: seat(SEAT_F, -90, { bow: 16, armL: [50, -10, 60, -30], armR: [50, -10, 60, -30], head: [0, 4, 0] }, { vy: -36 }),
+    hero19: stand(at(0.98, -0.32, -112), { armR: RAISE, armL: [60, 20, 40, 0], head: [0, -10, 0] }, { walk: 0.9, vy: -36, vw: 1.8 }),
+    go19: { ...GO, walk: 1.6 },
+    pester19: stand(P_PESTER, { armR: [78, -10, 70, -30], armL: [50, 30, 60, 0], bow: 10, head: [0, 6, 0] }, { vy: -10, vw: 2.0 }),
+    boil19: stand(at(1.1, -0.1, -112), { armL: AKIMBO, armR: AKIMBO, bow: -4, head: [-10, -6, 0] }, { walk: 0.9, vy: -36 }),
+    shout19: stand(at(1.1, -0.1, -112), { armR: RAISE, armL: [150, -14, 30, 0], bow: -8, head: [0, -14, 0] }, { vy: -36 }),
+    eager19: stand(at(1.1, -0.1, -112), { armR: [86, -10, 30, 0], armL: [80, 10, 30, 0], bow: 10, head: [0, 0, 0] }, { vy: -36 }),
+    cheer19: stand(at(1.1, -0.1, -112), { armR: [96, 30, 10, 0], armL: [30, 10, 40, 0], bow: -6, head: [-30, -10, 0] }, { vy: -36 }),
+    count19: stand(at(0.3, 0.42, -62), { armL: [64, -16, 70, -40], armR: [64, -6, 60, -30], bow: 16, head: [0, 24, 0] }, { walk: 0.7, vy: -20, vw: 1.8 }),
+    urn19: stand(at(0.18, 0.28, -150), { armL: [70, -16, 60, -30], armR: [76, -4, 40, -20], bow: 30, head: [0, 30, 0] }, { walk: 0.7, vy: -24, vw: 1.8 }),
+    secret19: stand(at(0.6, 0.35, -100), { armR: [110, -40, 130, -60], armL: ARMS.down, bow: 4, head: [-20, 0, 6] }, { walk: 0.8, vy: -30 }),
+    sup19: seat(SEAT_G, -44, { armR: EAT, armL: [40, -6, 50, -20], head: [0, 6, 0] }, { vy: -30 }),
+    corner19: stand(P_CORNER, { armR: SOB, armL: ARMS.down, bow: 18, head: [0, 26, 0] }, { walk: 0.6, vy: 2, vw: 1.9 }),
+    me19: stand(P_CORNER, { armR: [40, -10, 60, -30], armL: [40, 10, 60, -30], bow: -4, head: [0, -10, 0] }, { vy: 2, vw: 1.9 }),
+    near19: stand(P_KISSED, { armL: ARMS.down, armR: SOB, bow: 12, head: [0, 18, 0] }, { walk: 0.5, vy: -34, vw: 1.8 }),
+    kissed19: stand(P_KISSED, { armL: ARMS.down, armR: ARMS.down, bow: 24, head: [0, 26, 0] }, { vy: -34, vw: 1.8 }),
+    rasp19: stand(P_KISSED, { armL: SPREAD, armR: [44, -34, 36, 0], bow: 2, head: [0, -4, 14] }, { vy: -34, vw: 1.8 }),
+    fire19: stand(P_KISSED, { armL: [120, 20, 40, 0], armR: [120, -20, 40, 0], bow: -6, head: [0, -16, 0] }, { vy: -34, vw: 1.8 }),
+    want19: stand(P_KISSED, { armL: RAISE, armR: [150, -14, 30, 0], bow: -12, head: [0, -24, 0] }, { vy: -34, vw: 1.8 }),
+    laugh19: stand(at(1.46, -1.02, -100), { armL: AKIMBO, armR: [60, -10, 50, -20], bow: -8, head: [-10, -10, 0] }, { walk: 0.7, vy: 8 }),
+    planes19: stand(at(1.46, -1.02, -100), { armL: AKIMBO, armR: [130, -10, 40, 0], bow: -4, head: [0, -8, 0] }, { vy: 8 }),
+    right19: stand(at(1.46, -1.02, -100), { armL: ARMS.down, armR: ARMS.down, bow: -14, head: [0, -20, 0] }, { vy: 8 }),
+    go19e: { ...GO, walk: 1.0 },
+  })
+  // ── Дядьев ──
+  Object.assign(aDya.acts, {
+    sit19: seat(SEAT_B, 0, { armL: [50, -10, 50, -20], armR: [50, 10, 50, -20], head: [0, 4, 0] }, { vy: 0 }),
+    calm19: seat(SEAT_B, 18, { armR: [70, 20, 20, -40], armL: [50, -10, 50, -20], head: [40, 4, 0] }, { vy: 6 }),
+    speak19: seat(SEAT_B, 0, { armR: [74, -14, 40, -10], armL: [50, -10, 50, -20], head: [0, -4, 0] }, { vy: 0 }),
+    honor19: stand(at(0.02, -1.97, 0), { armL: CHEST, armR: [40, -10, 60, -30], bow: 10, head: [0, 10, 0] }, { walk: 0.5, vy: 0 }),
+    boots19: stand(D_BOOTS, { armL: BELLY, armR: BELLY, bow: 24, head: [0, 40, 0] }, { walk: 0.5, vy: -20 }),
+    deign19: stand(D_BOOTS, { armL: BELLY, armR: [70, -20, 40, -10], bow: 0, head: [-30, -6, 0] }, { vy: -20 }),
+    vote19: seat(SEAT_B, 0, { bow: 16, head: [0, 22, 0], armR: WRITE19, armL: [40, -10, 50, -20] }, { vy: 0 }),
+    gov19: seat(SEAT_B, 0, { armR: [70, 30, 30, 0], armL: [50, -10, 50, -20], head: [40, -6, 0], bow: -6 }, { vy: 6 }),
+    mild19: seat(SEAT_B, 0, { armR: [60, -20, 30, 0], armL: [50, -10, 50, -20], head: [-40, 6, 0] }, { vy: -6 }),
+    ask19: seat(SEAT_B, 20, { armR: [70, 26, 30, 0], armL: [50, -10, 50, -20], head: [40, 0, 0] }, { vy: 10 }),
+    venom19: seat(SEAT_B, 0, { bow: 12, armR: FINGER, armL: [50, -10, 50, -20], head: [-20, 8, 6] }, { vy: 0 }),
+    war19: seat(SEAT_B, 0, { bow: 14, armR: [80, -10, 50, -10], armL: [64, 10, 50, -10], head: [0, 2, 0] }, { vy: 0 }),
+    go19: GO,
+  })
+  // ── Чарушников ──
+  Object.assign(aCha.acts, {
+    sit19: seat(SEAT_A, 0, { head: [0, 4, 0] }, { vy: 0 }),
+    puff19: seat(SEAT_A, 0, { bow: -8, armL: BELLY, armR: BELLY, head: [10, -10, 0] }, { vy: 0 }),
+    cough19: seat(SEAT_A, 0, { armR: MOUTH, armL: ARMS.lap, head: [10, 12, 0] }, { vy: 0 }),
+    grand19: seat(SEAT_A, 0, { armR: RAISE, armL: BELLY, head: [0, -14, 0], bow: -6 }, { vy: 0 }),
+    red19: stand(at(-1.25, -2.0, 8), { armR: FINGER, armL: BELLY, bow: -4, head: [-26, -6, 0] }, { walk: 0.5, vy: 0 }),
+    away19: stand(at(-1.25, -2.0, 8), { armR: ARMS.down, armL: BELLY, bow: 0, head: [-62, 0, 0] }, { vy: 0 }),
+    euro19: seat(SEAT_A, 0, { armR: [70, -20, 50, -10], armL: BELLY, head: [-50, -4, 0] }, { vy: 0 }),
+    vote19: seat(SEAT_A, 0, { bow: 16, head: [0, 22, 0], armR: WRITE19, armL: [40, -10, 50, -20] }, { vy: 0 }),
+    spat19: seat(SEAT_A, 0, { bow: 26, head: [0, 30, 0], armL: ARMS.lap, armR: ARMS.lap }, { vy: 0 }),
+    alive19: seat(SEAT_A, 0, { bow: -6, armR: [84, -10, 40, 0], armL: BELLY, head: [0, -10, 0] }, { vy: 0 }),
+    bloom19: seat(SEAT_A, 0, { bow: -10, armL: SPREAD, armR: [44, -34, 36, 0], head: [10, -16, 0] }, { vy: 0 }),
+    refresh19: seat(SEAT_A, 0, { armR: [80, 30, 20, 0], armL: BELLY, head: [50, -4, 0], bow: -4 }, { vy: 0 }),
+    allow19: seat(SEAT_A, 0, { armR: FINGER, armL: [70, 20, 40, 0], head: [40, -10, 0], bow: -8 }, { vy: 0 }),
+    grant19: seat(SEAT_A, 0, { armR: [60, 30, 20, 0], armL: BELLY, head: [30, -10, 0], bow: -6 }, { vy: 0 }),
+    mush19: seat(SEAT_A, 0, { armR: MOUTH, armL: [40, -6, 50, -20], head: [0, 6, 14], bow: 8 }, { vy: 0 }),
+    bait19: seat(SEAT_A, 0, { armR: [96, -40, 20, 0], armL: BELLY, head: [-36, -4, 0], bow: 4 }, { vy: 0 }),
+    kadet19: seat(SEAT_A, 0, { armR: [60, -20, 40, -20], armL: ARMS.lap, head: [-20, 22, 0], bow: 14 }, { vy: 0 }),
+    demo19: seat(SEAT_A, 0, { armR: FINGER, armL: BELLY, head: [0, -8, 0], bow: -4 }, { vy: 0 }),
+    center19: stand(C_CENTER, { armL: CHEST, armR: BELLY, bow: -8, head: [0, -14, 0] }, { walk: 0.5, vy: 0 }),
+    sup19: seat(SEAT_A, 0, { armR: EAT, armL: [40, -6, 50, -20], head: [0, 6, 0] }, { vy: 0 }),
+    go19: GO,
+  })
+  // ── Кислярский ──
+  Object.assign(aKis.acts, {
+    in19: stand(K_IN, { armL: ARMS.front, armR: ARMS.front, head: [10, 0, 0] }, { vy: 14, vw: 1.6 }),
+    black19: stand(K_IN, { armL: CHEST, armR: CHEST, bow: 14, head: [16, 24, 0] }, { vy: 14, vw: 1.6 }),
+    fear19: stand(K_IN, { armL: CHEST, armR: CHEST, bow: -4, head: [30, -6, 0] }, { vy: 14, vw: 1.6 }),
+    sit19: seat(SEAT_E, 90, { head: [0, 4, 0] }, { vy: 40 }),
+    yes19: seat(SEAT_E, 90, { armL: [44, -14, 70, -40], armR: [44, -14, 70, -40], head: [0, 10, 0], bow: -4 }, { vy: 40 }),
+    abst19: seat(SEAT_E, 90, { armL: ARMS.lap, armR: ARMS.lap, head: [-30, 26, 10], bow: 14 }, { vy: 40 }),
+    vote19: seat(SEAT_E, 90, { bow: 16, head: [0, 22, 0], armR: WRITE19, armL: [40, -10, 50, -20] }, { vy: 40 }),
+    congrat19: seat(SEAT_E, 90, { armR: [84, 24, 20, 0], armL: ARMS.lap, head: [40, -6, 0], bow: -4 }, { vy: 40 }),
+    toast19: seat(SEAT_E, 90, { armR: TOAST, armL: ARMS.lap, head: [10, -8, 0], bow: -2 }, { vy: 40 }),
+    baited19: seat(SEAT_E, 90, { armL: [64, 24, 96, 0], armR: [64, -24, 96, 0], head: [0, 0, 0], bow: -8 }, { vy: 40 }),
+    grip19: stand(K_GRIP, { armL: GRIP, armR: GRIP, bow: -2, head: [0, -10, 0] }, { walk: 0.5, vy: 40, vw: 1.6 }),
+    octo19: stand(K_GRIP, { armL: GRIP, armR: GRIP, bow: -10, head: [0, -22, 0] }, { vy: 40, vw: 1.6 }),
+    worry19: seat(SEAT_E, 90, { armL: CHEST, armR: CHEST, head: [10, -4, 0], bow: 10 }, { vy: 40 }),
+    sup19: seat(SEAT_E, 90, { armR: EAT, armL: [40, -6, 50, -20], head: [0, 6, 0] }, { vy: 40 }),
+    go19: GO,
+  })
+  // ── Никеша и Владя: на диванчике в уголке; к ужину — за стол ──
+  const youth = (seatN: Spot, seatV: Spot) => ({
+    couch19: [couch19(seatN, { head: [30, 6, 0] }), couch19(seatV, { head: [40, 6, 0] })],
+    sure19: [couch19(seatN, { head: [30, -10, 0], bow: -8, armL: CHEST, armR: CHEST }), couch19(seatV, { head: [40, -10, 0], bow: -8, armL: CHEST, armR: CHEST })],
+    offer19: [stand(at(-2.55, -0.36, 96), { armR: RAISE, armL: [100, 20, 40, 0], bow: -6, head: [0, -10, 0] }, { vy: 40, vw: 1.6 }), stand(at(-2.5, 0.34, 88), { armR: RAISE, armL: [100, 20, 40, 0], bow: -6, head: [0, -10, 0] }, { vy: 40, vw: 1.6 })],
+    vote19: [couch19(seatN, { bow: 16, head: [0, 24, 0], armR: WRITE19 }), couch19(seatV, { bow: 16, head: [0, 24, 0], armR: WRITE19 })],
+    sup19: [couch19(seatN, { armR: EAT, head: [20, 6, 0] }), couch19(seatV, { armR: [60, -10, 60, -20], head: [30, 6, 0] })],
+    proud19: [couch19(seatN, { bow: -10, armL: CHEST, head: [20, -14, 0] }), couch19(seatV, { bow: -10, armL: CHEST, head: [30, -14, 0] })],
+    bait19: [stand(at(-2.64, -0.28, 104), { armR: [96, 20, 10, 0], armL: AKIMBO, head: [0, 0, 0], bow: -4 }, { vy: 40, vw: 1.6 }), stand(at(-2.62, 0.22, 118), { armR: [96, -10, 10, 0], armL: [60, 20, 60, 0], head: [0, 0, 0], bow: -4 }, { vy: 40, vw: 1.6 })],
+    go19: [GO, GO],
+  })
+  const Y = youth(COUCH_N, COUCH_V)
+  for (const [name, [n, v]] of Object.entries(Y)) {
+    aNik.acts[name] = n
+    aVla.acts[name] = v
+  }
+  Object.assign(aVla.acts, {
+    drunk19: couch19(COUCH_V, { armR: [104, -10, 50, 0], head: [30, -6, 10], bow: 4 }),
+    agit19: couch19(COUCH_V, { armR: [150, 10, 30, 0], head: [30, 10, 0], bow: 10 }),
+  })
+  k.talker('dyadyev', dya)
+  k.talker('nikesha', nik)
+  k.talker('vladya', vla)
+  k.talker('nikvla', nik)
+  k.talker('nikvla', vla)
+
+  // ═════ реквизит главы и видение — строятся при первых флагах главы XIX ═════
+  let built = false
+  /** Листки «баллотировки»: у мест (пишут) и в руках у Полесова (считает), в сахарнице. */
+  let slipsAt: THREE.Mesh[] = []
+  let slipsPile: THREE.Group | null = null
+  let slipsUrn: THREE.Group | null = null
+  let sugar: THREE.Group | null = null
+  let supper: THREE.Group | null = null
+  let three: THREE.Group | null = null
+  let stool: THREE.Group | null = null
+  let listS: THREE.Mesh | null = null
+  let blush: THREE.Mesh | null = null
+  let soot: THREE.Mesh | null = null
+  let shavings: THREE.Group | null = null
+  let vis: Vision | null = null
+  let fall: THREE.Mesh[] = []
+  let fallT = -1
+  const SLIP_SEATS: P2[] = [
+    [SEAT_A.x + 0.06, SEAT_A.z + 0.42],
+    [SEAT_B.x - 0.06, SEAT_B.z + 0.42],
+    [SEAT_E.x + 0.45, SEAT_E.z + 0.06],
+    [SEAT_F.x - 0.45, SEAT_F.z - 0.06],
+    [TABLE.x + 0.5, TABLE.z + 0.38],
+  ]
+  /** Откуда летят листки в сахарницу: от мест за столом, от Полесова и от молодых людей (дотянулись из уголка). */
+  const FALL_FROM: P2[] = [...SLIP_SEATS, [TABLE.x - 0.85, TABLE.z + 0.5], [TABLE.x - 0.6, TABLE.z + 0.62]]
+
+  const build = () => {
+    built = true
+    const paper = k.mat('#efe8d4', { rough: 0.95, side: THREE.DoubleSide })
+    // листки на столе — у мест голосующих
+    slipsAt = SLIP_SEATS.map(([x, z], i) => {
+      const s = slipMesh(k, paper, k.root)
+      s.position.set(x, TABLE.h + 0.008 + i * 0.0004, z)
+      s.rotation.z = (i * 0.7) % 1.2
+      s.visible = false
+      return s
+    })
+    // пачка листков в руке Полесова
+    slipsPile = k.group()
+    for (let i = 0; i < 7; i++) {
+      const s = slipMesh(k, paper, slipsPile)
+      s.position.set(i * 0.004, i * 0.0025, -i * 0.003)
+      s.rotation.z = i * 0.12
+    }
+    slipsPile.visible = false
+    // пустая сахарница — урна «честной европейской баллотировки»; крышка отложена рядом
+    sugar = k.group(SUGAR[0], SUGAR[1], SUGAR[2])
+    {
+      const china = k.mat('#ece6da', { rough: 0.25 })
+      const gilt = k.mat('#c8a050', { rough: 0.35, metal: 0.8 })
+      k.lathe(
+        [
+          [0.001, 0],
+          [0.045, 0],
+          [0.05, 0.012],
+          [0.064, 0.05],
+          [0.066, 0.08],
+          [0.06, 0.098],
+          [0.056, 0.098],
+          [0.06, 0.08],
+          [0.058, 0.05],
+          [0.044, 0.016],
+          [0.001, 0.014],
+        ],
+        china,
+        0,
+        0,
+        0,
+        { parent: sugar },
+      )
+      ring(0.061, 0.004, gilt, sugar, 0, 0.098, 0, [90, 0, 0], Math.PI * 2, false)
+      for (const s of [-1, 1]) ring(0.022, 0.005, china, sugar, s * 0.07, 0.06, 0, [0, 0, 0], Math.PI, true)
+      const lid = k.group(0.13, 0, 0.06, { parent: sugar })
+      k.lathe(
+        [
+          [0.001, 0.03],
+          [0.02, 0.028],
+          [0.06, 0.012],
+          [0.064, 0.0],
+          [0.001, 0.0],
+        ],
+        china,
+        0,
+        0,
+        0,
+        { parent: lid },
+      )
+      k.ball(0.012, gilt, 0, 0.036, 0, { parent: lid, seg: 8 })
+    }
+    sugar.visible = false
+    // листки в сахарнице
+    slipsUrn = k.group(SUGAR[0], SUGAR[1] + 0.05, SUGAR[2], { parent: k.root })
+    for (let i = 0; i < 7; i++) {
+      const s = slipMesh(k, paper, slipsUrn)
+      s.position.set(Math.sin(i * 2.3) * 0.02, i * 0.006, Math.cos(i * 1.7) * 0.02)
+      s.rotation.set(-Math.PI / 2 + Math.sin(i) * 0.4, 0, i * 0.9)
+    }
+    slipsUrn.visible = false
+    // летящие в сахарницу листки
+    fall = Array.from({ length: 7 }, () => {
+      const s = slipMesh(k, paper, k.root)
+      s.visible = false
+      return s
+    })
+    // ужин: водка Полесова из «Октября», рюмки, грибки, хлеб, тарелки
+    supper = k.group(TABLE.x, TABLE.h + 0.004, TABLE.z)
+    {
+      const g = supper
+      const glassM = k.mat('#d4dcd8', { rough: 0.04, metal: 0.15, transparent: true, opacity: 0.5 })
+      const bottleM = k.mat('#c8d4cc', { rough: 0.06, metal: 0.2, transparent: true, opacity: 0.55 })
+      const vodkaM = k.mat('#e8eee8', { rough: 0.05, transparent: true, opacity: 0.35 })
+      const china = k.mat('#ece6da', { rough: 0.28 })
+      const label = k.mat('#ffffff', { map: vodkaTex(), rough: 0.8 })
+      const cap = k.mat(RED, { rough: 0.6 })
+      for (const [bx, bz, full] of [
+        [0.12, -0.02, 1],
+        [-0.36, 0.06, 0.45],
+      ] as const) {
+        k.lathe(
+          [
+            [0.001, 0],
+            [0.038, 0],
+            [0.04, 0.02],
+            [0.04, 0.17],
+            [0.03, 0.21],
+            [0.014, 0.24],
+            [0.013, 0.3],
+            [0.001, 0.3],
+          ],
+          bottleM,
+          bx,
+          0,
+          bz,
+          { parent: g },
+        )
+        k.cyl(0.036, 0.036, 0.17 * full, vodkaM, bx, 0.01, bz, { parent: g, seg: 12, cast: false })
+        const lb = k.cyl(0.0405, 0.0405, 0.07, label, bx, 0.06, bz, { parent: g, seg: 16, cast: false })
+        lb.rotation.y = -0.6
+        k.cyl(0.015, 0.015, 0.02, cap, bx, 0.296, bz, { parent: g, seg: 8 })
+      }
+      // рюмки — у мест
+      const seats: P2[] = [
+        [SEAT_A.x - TABLE.x + 0.18, SEAT_A.z - TABLE.z + 0.44],
+        [SEAT_B.x - TABLE.x - 0.18, SEAT_B.z - TABLE.z + 0.44],
+        [SEAT_E.x - TABLE.x + 0.4, SEAT_E.z - TABLE.z - 0.16],
+        [SEAT_F.x - TABLE.x - 0.4, SEAT_F.z - TABLE.z + 0.16],
+        [SEAT_G.x - TABLE.x - 0.34, SEAT_G.z - TABLE.z + 0.4],
+      ]
+      for (const [x, z] of seats) {
+        k.lathe(
+          [
+            [0.001, 0],
+            [0.02, 0],
+            [0.02, 0.006],
+            [0.004, 0.012],
+            [0.004, 0.04],
+            [0.016, 0.05],
+            [0.02, 0.085],
+            [0.018, 0.085],
+            [0.001, 0.055],
+          ],
+          glassM,
+          x,
+          0,
+          z,
+          { parent: g, cast: false },
+        )
+        k.cyl(0.075, 0.065, 0.01, china, x + (x < 0 ? 0.12 : -0.12), 0, z + 0.02, { parent: g, seg: 16 })
+      }
+      // грибки на блюде, хлеб
+      k.cyl(0.13, 0.11, 0.014, china, -0.08, 0, 0.22, { parent: g, seg: 20 })
+      const shroom = k.mat('#6a4a2e', { rough: 0.35 })
+      const stem = k.mat('#d8c8a8', { rough: 0.6 })
+      for (let i = 0; i < 11; i++) {
+        const a = i * 2.4
+        const r = i ? 0.035 + (i % 3) * 0.022 : 0
+        k.ball(0.017, shroom, -0.08 + Math.cos(a) * r, 0.03 + (i % 2) * 0.006, 0.22 + Math.sin(a) * r, { parent: g, scale: [1, 0.55, 1], seg: 8, cast: false })
+        k.cyl(0.006, 0.007, 0.016, stem, -0.08 + Math.cos(a) * r, 0.014, 0.22 + Math.sin(a) * r, { parent: g, seg: 5, cast: false })
+      }
+      k.cyl(0.1, 0.09, 0.01, china, 0.42, 0, 0.18, { parent: g, seg: 16 })
+      for (let i = 0; i < 3; i++) k.box(0.1, 0.025, 0.06, k.mat('#c8a070', { rough: 0.9 }), 0.42 + (i - 1) * 0.02, 0.012 + i * 0.02, 0.18, { parent: g, ry: 15 * i })
+      k.bake(g)
+    }
+    supper.visible = false
+    // табурет у диванчика: рюмки и грибки Никеши с Владей
+    stool = k.group(STOOL[0], 0, STOOL[1])
+    {
+      const wood = k.mat('#3a2014', { rough: 0.5 })
+      k.cyl(0.19, 0.19, 0.035, wood, 0, 0.5, 0, { parent: stool, seg: 18 })
+      for (let i = 0; i < 3; i++) {
+        const a = (i / 3) * Math.PI * 2
+        k.cyl(0.018, 0.022, 0.5, wood, Math.cos(a) * 0.13, 0, Math.sin(a) * 0.13, { parent: stool, seg: 6 })
+      }
+      const glassM = k.mat('#d4dcd8', { rough: 0.04, metal: 0.15, transparent: true, opacity: 0.5 })
+      for (const [gx, gz] of [
+        [-0.07, 0.06],
+        [0.08, 0.04],
+      ] as const)
+        k.lathe([[0.001, 0], [0.02, 0], [0.02, 0.006], [0.004, 0.012], [0.004, 0.04], [0.016, 0.05], [0.02, 0.085], [0.018, 0.085], [0.001, 0.055]], glassM, gx, 0.535, gz, { parent: stool, cast: false })
+      k.cyl(0.07, 0.06, 0.01, k.mat('#ece6da', { rough: 0.28 }), 0.0, 0.535, -0.08, { parent: stool, seg: 14 })
+      for (let i = 0; i < 5; i++) k.ball(0.014, k.mat('#6a4a2e', { rough: 0.35 }), Math.cos(i * 2.4) * 0.03, 0.555, -0.08 + Math.sin(i * 2.4) * 0.025, { parent: stool, scale: [1, 0.55, 1], seg: 8, cast: false })
+    }
+    stool.visible = false
+    // три пустые рюмки Влади — на табурете
+    three = k.group(STOOL[0] + 0.02, 0.535, STOOL[1] + 0.1)
+    {
+      const glassM = k.mat('#d4dcd8', { rough: 0.04, metal: 0.15, transparent: true, opacity: 0.5 })
+      for (let i = 0; i < 3; i++)
+        k.lathe(
+          [
+            [0.001, 0],
+            [0.02, 0],
+            [0.02, 0.006],
+            [0.004, 0.012],
+            [0.004, 0.04],
+            [0.016, 0.05],
+            [0.02, 0.085],
+            [0.018, 0.085],
+            [0.001, 0.055],
+          ],
+          glassM,
+          -0.07 + i * 0.07,
+          0,
+          (i % 2) * 0.04,
+          { parent: three, cast: false },
+        )
+    }
+    three.visible = false
+    // список выбранных — перед губернатором
+    listS = k.plane(0.21, 0.28, k.mat('#ffffff', { map: listTex(), rough: 0.9 }), SEAT_B.x - 0.02, TABLE.h + 0.009, SEAT_B.z + 0.5, { rx: -90, rz: 4 })
+    listS.visible = false
+    // «внезапно покрасневший Чарушников» — румянец; «Кислярский чернел» — тень на лице
+    const shell = (d: Doll, color: string): THREE.Mesh => {
+      // передняя половина головы-шара, без макушки (волосы остаются своими)
+      const sc = d.h / 1.75
+      const m = new THREE.MeshStandardMaterial({ color: new THREE.Color(color), roughness: 0.6, transparent: true, opacity: 0, depthWrite: false })
+      const sh = new THREE.Mesh(new THREE.SphereGeometry(0.112 * sc * 1.045, 20, 12, 0, Math.PI, Math.PI * 0.3, Math.PI * 0.56), m)
+      sh.position.set(0, 0.03 * sc, 0)
+      d.head.add(sh)
+      sh.visible = false
+      return sh
+    }
+    blush = shell(cha, '#d8321e')
+    soot = shell(kis, '#1a1210')
+    // стружки на сапогах Дядьева
+    shavings = k.group(0, 0, 0, { parent: dya.root })
+    {
+      const wood = k.mat('#e2c890', { rough: 0.7, side: THREE.DoubleSide })
+      const s = dya.h / 1.75
+      for (let i = 0; i < 12; i++) {
+        const curl = new THREE.Mesh(new THREE.TorusGeometry(0.02 * s, 0.0045 * s, 5, 12, Math.PI * (1.2 + (i % 3) * 0.3)), wood)
+        const side = i % 2 ? 1 : -1
+        curl.position.set(side * (0.04 + (i % 4) * 0.018) * s, (0.012 + (i % 4) * 0.016) * s, (0.13 + (i % 3) * 0.025) * s)
+        curl.rotation.set(i * 1.3, i * 0.7, i * 2.1)
+        curl.castShadow = false
+        shavings.add(curl)
+      }
+      for (let i = 0; i < 10; i++) {
+        const a = i * 2.1
+        const r = 0.16 + (i % 4) * 0.06
+        const curl = new THREE.Mesh(new THREE.TorusGeometry(0.022, 0.005, 5, 12, Math.PI * 1.4), wood)
+        curl.position.set(Math.sin(a) * r, 0.008, Math.cos(a) * r + 0.06)
+        curl.rotation.set(Math.PI / 2 + Math.sin(i) * 0.4, 0, a)
+        curl.castShadow = false
+        shavings.add(curl)
+      }
+    }
+    shavings.visible = false
+    // видение
+    vis = vision(k, V)
+  }
+
+  /** Есть ли во флагах что-то из главы XIX. */
+  const is19 = (f: Flags) => Object.entries(f).some(([key, v]) => key.endsWith('19') || (v ?? '').endsWith('19'))
+
+  // ── попугай смотрит на Полесова «своим круглым разумным глазом» ──
+  let eye = false
+  const par = R.parrot
+  const pp = new THREE.Vector3()
+  // ── свои виды ──
+  const PARROT_HEAD: V3 = [CAGE.x, 0, CAGE.z]
+  V.talk19 = { at: [-0.25, 1.05, -1.05], w: 2.8, h: 1.9, pitch: 9 }
+  V.salon19 = { at: [-0.65, 1.2, -0.85], w: 5.4, h: 2.9, pitch: 10 }
+  V.kisl19 = { at: [(K_IN.x + P_PESTER.x) / 2, 1.25, (K_IN.z + P_PESTER.z) / 2 - 0.1], w: 2.2, h: 1.6, yaw: 4, pitch: 5 }
+  V.vote19 = { at: [-0.55, 0.98, -0.75], w: 3.4, h: 2.2, pitch: 26 }
+  V.saharnica = { at: [SUGAR[0], SUGAR[1] + 0.06, SUGAR[2]], w: 0.62, h: 0.48, pitch: 36 }
+  V.sapogi = { at: [D_BOOTS.x - 0.04, 0.18, D_BOOTS.z + 0.08], w: 0.9, h: 0.7, yaw: 34, pitch: 22 }
+  V.supper19 = { at: [TABLE.x, TABLE.h + 0.25, TABLE.z], w: 2.6, h: 1.7, pitch: 30 }
+  V.vodka = { at: [TABLE.x + 0.12, TABLE.h + 0.16, TABLE.z - 0.02], w: 0.62, h: 0.48, pitch: 16 }
+  V.three19 = { at: [STOOL[0] - 0.12, 0.72, STOOL[1] - 0.02], w: 1.25, h: 0.95, yaw: 26, pitch: 20 }
+  V.spisok = { at: [SEAT_B.x - 0.02, TABLE.h + 0.02, SEAT_B.z + 0.5], w: 0.42, h: 0.34, pitch: 64 }
+  V.corner19 = { at: [P_CORNER.x + 0.02, 1.25, P_CORNER.z + 0.05], w: 2.0, h: 1.55, yaw: 2, pitch: 6 }
+  V.kiss19 = { at: [(B_KISS.x + P_KISSED.x) / 2, 1.4, (B_KISS.z + P_KISSED.z) / 2], w: 1.9, h: 1.45, yaw: -14, pitch: 5 }
+  V.left19 = { at: [-1.9, 1.15, -0.6], w: 2.2, h: 1.6, yaw: 24, pitch: 6 }
+  V.glaz19 = { at: [PARROT_HEAD[0], CAGE.stand + 0.36, PARROT_HEAD[2]], w: 0.36, h: 0.3, yaw: -24, pitch: 4 }
+  V.night19 = { at: [-1.6, 1.3, -0.6], w: 5.6, h: 3.0, pitch: 6 }
+
+  let polSt = ''
+  let fxOn = false
+  let lookPol = false
+  const lp = new THREE.Vector3()
+  k.flagHooks.push((f) => {
+    if (!built && is19(f)) build()
+    if (!built) return
+    const b = f.bal19 ?? ''
+    // листки: пишут — у мест; считает — в руке Полесова; в сахарнице
+    slipsAt.forEach((s) => (s.visible = b === 'write'))
+    if (slipsPile) {
+      slipsPile.visible = b === 'pile'
+      if (b === 'pile') {
+        pol.armR.c.add(slipsPile)
+        const sc = pol.h / 1.75
+        slipsPile.position.set(0, -0.07 * sc, 0.04 * sc)
+        slipsPile.rotation.set(1.2, 0, 0)
+      }
+    }
+    if (sugar) sugar.visible = !!f.urn19
+    if (slipsUrn) slipsUrn.visible = f.urn19 === 'full'
+    if (supper) supper.visible = f.sup19 === '1'
+    if (three) three.visible = f.vla3 === '1'
+    if (stool) stool.visible = f.sup19 === '1'
+    lookPol = f.look19 === 'pol'
+    if (listS) listS.visible = f.spisok19 === '1'
+    if (shavings) shavings.visible = !!f.m19
+    eye = f.parrot === 'eye19'
+    // виды на Никешу и Владю
+    C.aimAt('nikesha', aNik, { w: 1.45 })
+    C.aimAt('vladya', aVla, { w: 1.45 })
+    const an = aNik.acts[aNik.st]
+    const av = aVla.acts[aVla.st]
+    if (an && av && !an.exit && !av.exit) {
+      V.nikvla = { at: [(an.at.x + av.at.x) / 2, (an.seat ? 1.0 : 1.4), (an.at.z + av.at.z) / 2], w: Math.max(1.9, Math.hypot(an.at.x - av.at.x, an.at.z - av.at.z) + 1.3), h: 1.6, yaw: an.at.x < -2 ? 40 : 0, pitch: 6 }
+    }
+    polSt = aPol.st
+    // Полесов в углу у попугая — камера на него и на клетку
+    if (aPol.st === 'corner19' || aPol.st === 'me19') V.polesov = { at: [P_CORNER.x + 0.05, 1.35, P_CORNER.z], w: 1.7, h: 1.3, yaw: 2, pitch: 5 }
+    // видение
+    if (vis) vis.show(f.vis19 ?? '')
+    if (fxOn && f.urn19 !== 'fall') fxOn = false
+  })
+  // «В пустую сахарницу посыпались бумажки» — листки летят из рук голосующих
+  k.fx('ballots', 2.6, (p) => {
+    if (!built) return
+    fallT = p
+    fall.forEach((s, i) => {
+      const t0 = i * 0.1
+      const q = Math.min(1, Math.max(0, (p - t0) / 0.38))
+      const [sx, sz] = FALL_FROM[i]
+      const x = lerp(sx, SUGAR[0], q)
+      const z = lerp(sz, SUGAR[2], q)
+      const y = TABLE.h + 0.3 + Math.sin(q * Math.PI) * 0.12 - q * 0.2
+      s.visible = q > 0 && q < 1
+      s.position.set(x, y, z)
+      s.rotation.set(-Math.PI / 2 + q * 3, q * 4, i)
+    })
+    if (p >= 1) for (const s of fall) s.visible = false
+  })
+  void fallT
+
+  k.anim((t, dt) => {
+    if (!built) return
+    // попугай: голова набок — к Полесову одним глазом; клюв — «как бы говоря»
+    if (eye) {
+      pol.root.getWorldPosition(pp)
+      const ang = Math.atan2(pp.x - CAGE.x, pp.z - CAGE.z) - par.root.rotation.y
+      par.head.rotation.set(0.1, ang - Math.PI / 2, 0.42 + Math.sin(t * 0.7) * 0.06)
+      par.body.rotation.x = 0.05
+      par.beakLow.position.y = -0.018 - Math.abs(Math.sin(t * 7)) * 0.006
+      par.crest.rotation.x = -0.25 + Math.sin(t * 0.9) * 0.1
+    }
+    // румянец Чарушникова; тень на лице Кислярского
+    const cs = aCha.st
+    if (blush) {
+      const want = cs === 'red19' || cs === 'away19' || cs === 'euro19' ? 1 : cs === 'bloom19' ? 0.55 : 0
+      const m = blush.material as THREE.MeshStandardMaterial
+      m.opacity += (want * 0.42 - m.opacity) * (1 - Math.exp(-dt * 2))
+      blush.visible = m.opacity > 0.01
+    }
+    if (soot) {
+      const want = aKis.st === 'black19' ? 1 : aKis.st === 'fear19' ? 0.6 : 0
+      const m = soot.material as THREE.MeshStandardMaterial
+      m.opacity += (want * 0.55 - m.opacity) * (1 - Math.exp(-dt * 1.4))
+      soot.visible = m.opacity > 0.01
+    }
+    // «надуваясь»: щёки Чарушникова
+    const puff = cs === 'puff19' || cs === 'grand19' ? 1 : 0
+    const hs = (cha.head.userData.s0 ??= cha.head.scale.x) as number
+    const cur = cha.head.scale.x / hs - 1
+    const nx = cur + (puff * 0.14 - cur) * (1 - Math.exp(-dt * 3))
+    cha.head.scale.x = hs * (1 + nx)
+    cha.head.scale.z = hs * (1 + nx * 0.4)
+    // Полесов: кипит; плачет; трепещет; хохочет
+    if (pol.root.visible) {
+      const v = pol.v
+      if (polSt === 'boil19' || polSt === 'shout19') {
+        v.lean = Math.sin(t * 17) * 1.2
+        v.headY = Math.sin(t * 2.3) * 22
+        pol.say(0.3)
+      } else if (polSt === 'pester19') {
+        v.armR0 = 78 + Math.sin(t * 4.1) * 26
+        v.armL0 = 50 + Math.sin(t * 3.3 + 1) * 26
+        v.headY = Math.sin(t * 1.7) * 18
+        pol.say(0.3)
+      } else if (polSt === 'corner19' || polSt === 'near19') {
+        // «на черных веках закипали слезы» — плечи вздрагивают
+        v.bow = (polSt === 'corner19' ? 18 : 12) + Math.max(0, Math.sin(t * 5.5)) * 4
+        v.headZ = Math.sin(t * 5.5) * 3
+      } else if (polSt === 'count19' || polSt === 'urn19') {
+        // «трепещущий Полесов»
+        v.lean = Math.sin(t * 23) * 0.8
+        v.armR2 = 60 + Math.sin(t * 19) * 4
+      } else if (polSt === 'fire19' || polSt === 'want19') {
+        v.lean = Math.sin(t * 9) * 1.5
+        v.armL0 = 140 + Math.sin(t * 6) * 16
+      } else if (polSt === 'laugh19') v.bow = -8 + Math.max(0, Math.sin(t * 9)) * 6
+      else if (polSt === 'planes19') v.armR0 = 130 + Math.sin(t * 3) * 25
+      else if (polSt === 'talk19' || polSt === 'hero19') {
+        v.armR0 = (polSt === 'hero19' ? 140 : 60) + Math.sin(t * 2.6) * 22
+        v.headY = Math.sin(t * 1.1) * 14
+      }
+    }
+    // Дядьев говорит — жесты рукой; Чарушников мычит; Кислярский кивает
+    if (dya.root.visible && ['speak19', 'war19', 'gov19', 'calm19'].includes(aDya.st)) dya.v.armR0 = 70 + Math.sin(t * 2.2) * 18
+    if (kis.root.visible) {
+      if (aKis.st === 'yes19' || aKis.st === 'congrat19') kis.v.headX = 10 + Math.max(0, Math.sin(t * 6)) * 14
+      else if (aKis.st === 'baited19') kis.v.headY = Math.sin(t * 3.1) * 40
+      else if (aKis.st === 'octo19' || aKis.st === 'grip19') kis.v.lean = Math.sin(t * 29) * 0.6
+      else if (aKis.st === 'fear19') {
+        kis.v.lean = Math.sin(t * 31) * 1.6
+        kis.v.headZ = Math.sin(t * 27) * 3
+      }
+    }
+    if (cha.root.visible && aCha.st === 'kadet19') cha.v.headY = -20 + Math.sin(t * 1.3) * 10
+    // Никеша и Владя «всем своим видом»: кивают
+    for (const [d, a] of [
+      [nik, aNik],
+      [vla, aVla],
+    ] as const) {
+      if (!d.root.visible) continue
+      if (a.st === 'sure19' || a.st === 'agit19') d.v.headX = -10 + Math.max(0, Math.sin(t * 5 + (d === vla ? 1 : 0))) * 22
+      else if (a.st === 'offer19') d.v.armR0 = 150 + Math.sin(t * 4 + (d === vla ? 1.5 : 0)) * 14
+    }
+    // Владя «выпивший три рюмки»: покачивается
+    vla.sway = aVla.st === 'drunk19' || aVla.st === 'agit19' ? 3 : 0
+    // «Все обернулись»: головы гостей — к Полесову в углу
+    if (lookPol && pol.root.visible) {
+      pol.root.getWorldPosition(lp)
+      for (const a of [aCha, aDya, aKis, aNik, aVla, aBur]) {
+        const d = a.d
+        if (!d.root.visible) continue
+        if (a === aBur && !['sit19', 'glad19', 'pity19'].includes(a.st)) continue
+        const p = d.root.position
+        let ang = turnTo(p.x, p.z, lp.x, lp.z) - d.v.turn
+        while (ang > 180) ang -= 360
+        while (ang < -180) ang += 360
+        d.v.headY = Math.max(-85, Math.min(85, ang))
+        d.v.headX = 0
+      }
+    }
+    vis?.tick(t, dt)
+  })
+}
+
+// ───────────── видение брандмейстера ─────────────
+
+/** «вороные драконы» — лошади пожарной колесницы. */
+const BLACK_HORSE: BeastLook = { kind: 'horse', coat: '#1c1816', mane: '#0c0a08' }
+
+interface Vision {
+  show(st: string): void
+  tick(t: number, dt: number): void
+}
+
+/**
+ * «Перед ним мгновенно возникли пожарные колесницы, блеск огней, звуки труб и барабанная дробь. Засверкали топоры,
+ * закачались факелы, земля разверзлась, и вороные драконы понесли его на пожар городского театра.»
+ * Далеко за домом (x ≈ VX): тёмная земля с огненной трещиной, вдали — горящий городской театр с портиком,
+ * на переднем плане несётся красная колесница с медным колоколом, бочкой и барабаном: на ней — брандмейстер Полесов
+ * в медной каске, пожарные с факелом и топором; впряжены две вороные лошади. Колесница мчится на месте —
+ * земля, искры и дым летят мимо. Флаг vis19 = on (видение показано).
+ */
+function vision(k: Kit, V: Record<string, View3D>): Vision {
+  const g = k.group(VX, 0, 0)
+  // земля: тёмная, с бегущими пятнами (едет «под колёсами»)
+  const groundTex = canvasTex('bour-visground', 256, 256, (ctx, w, h, rnd) => {
+    ctx.fillStyle = '#2a1e18'
+    ctx.fillRect(0, 0, w, h)
+    for (let i = 0; i < 260; i++) {
+      ctx.fillStyle = rnd() < 0.5 ? 'rgba(90,60,40,0.5)' : 'rgba(10,8,6,0.5)'
+      ctx.fillRect(rnd() * w, rnd() * h, 4 + rnd() * 18, 2 + rnd() * 5)
+    }
+  })
+  groundTex.wrapS = groundTex.wrapT = THREE.RepeatWrapping
+  groundTex.repeat.set(6, 4)
+  const ground = k.plane(40, 26, new THREE.MeshStandardMaterial({ map: groundTex, roughness: 1 }), 0, 0.002, -4, { parent: g, rx: -90, receive: true })
+  void ground
+  // огненная трещина — «земля разверзлась»
+  const crackM = k.glow('#ff5a1e')
+  const crack = k.group(0, 0.012, 0, { parent: g })
+  {
+    let x = -12
+    let z = 3.2
+    for (let i = 0; i < 24; i++) {
+      const nx = x + 1.0 + Math.sin(i * 1.7) * 0.3
+      const nz = z - 0.55 + Math.cos(i * 2.3) * 0.35
+      const len = Math.hypot(nx - x, nz - z)
+      const seg = k.box(len + 0.08, 0.004, 0.2 + Math.abs(Math.sin(i * 0.9)) * 0.55, crackM, (x + nx) / 2, 0, (z + nz) / 2, { parent: crack, cast: false })
+      seg.rotation.y = -Math.atan2(nz - z, nx - x)
+      x = nx
+      z = nz
+    }
+  }
+  // городской театр: портик с колоннами, фронтон, надпись; окна в огне
+  const th = k.group(-6, 0, -14, { parent: g })
+  {
+    const stone = k.mat('#9a8a70', { rough: 0.95 })
+    const dark = k.mat('#2a2018', { rough: 1 })
+    k.box(14, 7.5, 6, stone, 0, 0, -3, { parent: th })
+    k.box(15, 0.6, 3.2, stone, 0, 0, 1.2, { parent: th })
+    for (let i = 0; i < 6; i++) k.cyl(0.34, 0.4, 6.0, stone, -5 + i * 2, 0.6, 2.2, { parent: th, seg: 14 })
+    k.box(12.6, 0.7, 1.6, stone, 0, 6.6, 2.0, { parent: th })
+    k.extrude(
+      [
+        [-6.5, 0],
+        [6.5, 0],
+        [0, 2.4],
+      ],
+      1.4,
+      stone,
+      0,
+      7.3,
+      2.6,
+      { parent: th },
+    )
+    k.plane(5.2, 0.6, k.mat('#ffffff', { map: theaterTex(), rough: 0.9 }), 0, 6.95, 2.81, { parent: th })
+    for (let i = 0; i < 5; i++) k.box(1.1, 2.4, 0.1, dark, -4 + i * 2, 1.2, 0.02, { parent: th })
+    k.bake(th)
+    // окна театра горят
+    const winM = k.glow('#ff8a3a', 0.9)
+    for (let i = 0; i < 5; i++) {
+      k.plane(1.0, 2.2, winM, -6 + -4 + i * 2, 2.4, -13.9, { parent: g })
+      k.plane(1.0, 1.6, winM, -6 + -4 + i * 2, 5.0, -13.9, { parent: g })
+    }
+  }
+  // языки огня над театром и дым
+  const flameMap = softDisc('#ff7a2a', 'vis-flame')
+  const flameMap2 = softDisc('#ffd060', 'vis-flame2')
+  const smokeMap = softDisc('#2a2420', 'vis-smoke')
+  const flames = Array.from({ length: 34 }, (_, i) => {
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: i % 3 ? flameMap : flameMap2, transparent: true, opacity: 0.85, depthWrite: false, blending: THREE.AdditiveBlending, fog: false }))
+    // над кровлей и из окон второго яруса
+    const roofF = i < 22
+    sp.userData = roofF ? { x: -6 + (i - 11) * 0.62, y: 7.4 + (i % 4) * 0.5, z: -13 + (i % 3) * 0.6, s: 1.8 + (i % 5) * 0.6, ph: i * 1.7 } : { x: -6 - 4 + ((i - 22) % 6) * 2, y: 5.4, z: -13.6, s: 1.1 + (i % 3) * 0.3, ph: i * 1.3 }
+    g.add(sp)
+    return sp
+  })
+  const smoke = Array.from({ length: 10 }, (_, i) => {
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: smokeMap, transparent: true, opacity: 0.6, depthWrite: false, fog: false }))
+    sp.userData = { x: -6 + (i - 5) * 1.3, ph: i * 0.37 }
+    g.add(sp)
+    return sp
+  })
+  // колесница: красный ход, бочка, лестница, медный колокол, барабан; колёса
+  const cart = k.group(0, 0, 0.6, { parent: g })
+  const body = k.group(0, 0, 0, { parent: cart })
+  const red = k.mat('#b42a1a', { rough: 0.5 })
+  const wood = k.mat('#5a3e28', { rough: 0.8 })
+  const brass = k.mat('#d2aa48', { rough: 0.28, metal: 0.85 })
+  const iron = k.mat('#2a2622', { rough: 0.6, metal: 0.4 })
+  {
+    k.box(3.0, 0.1, 1.1, red, 0.4, 0.7, 0, { parent: body })
+    const bar = k.cyl(0.42, 0.42, 1.3, red, 0.9, 1.22, 0, { parent: body, seg: 18 })
+    bar.rotation.z = Math.PI / 2
+    bar.position.set(1.55, 1.22, 0)
+    for (const dx of [0.4, 0.9, 1.4]) ring(0.43, 0.02, brass, body, dx + 0.25, 1.22, 0, [0, 90, 0])
+    for (const s of [-1, 1]) {
+      rod(k, [-1.0, 0.95, s * 0.58], [1.9, 0.95, s * 0.58], 0.022, wood, body)
+      rod(k, [-1.0, 1.15, s * 0.58], [1.9, 1.15, s * 0.58], 0.022, wood, body)
+      for (let i = 0; i < 10; i++) rod(k, [-0.9 + i * 0.3, 0.95, s * 0.58], [-0.9 + i * 0.3, 1.15, s * 0.58], 0.012, wood, body)
+    }
+    // скамья пожарных, барабан, колокол на стойке, дышло
+    k.box(1.0, 0.08, 0.9, wood, 0.0, 1.05, 0, { parent: body })
+    const drum = k.cyl(0.2, 0.2, 0.22, k.mat('#e8e0c8', { rough: 0.7 }), -0.55, 1.13, 0.32, { parent: body, seg: 16 })
+    ring(0.2, 0.02, red, body, -0.55, 1.13, 0.32, [90, 0, 0])
+    ring(0.2, 0.02, red, body, -0.55, 1.35, 0.32, [90, 0, 0])
+    void drum
+    rod(k, [-1.05, 0.78, 0.4], [-1.05, 1.6, 0.4], 0.016, iron, body)
+    k.lathe(
+      [
+        [0.001, 0],
+        [0.1, 0],
+        [0.11, 0.03],
+        [0.07, 0.13],
+        [0.02, 0.16],
+      ],
+      brass,
+      -1.05,
+      1.45,
+      0.4,
+      { parent: body },
+    )
+    rod(k, [-1.1, 0.6, 0], [-2.8, 0.75, 0], 0.04, wood, body)
+    // топоры на борту
+    for (const dx of [-0.2, 0.5]) {
+      rod(k, [dx, 0.82, 0.62], [dx + 0.5, 0.82, 0.62], 0.016, wood, body)
+      k.box(0.08, 0.14, 0.012, k.mat('#d8dcdc', { rough: 0.15, metal: 0.95 }), dx + 0.52, 0.76, 0.63, { parent: body })
+    }
+    k.bake(body)
+  }
+  const wheels: THREE.Mesh[] = []
+  for (const [wx, wr] of [
+    [-0.7, 0.42],
+    [1.5, 0.52],
+  ] as const)
+    for (const s of [-1, 1]) {
+      const w = new THREE.Mesh(new THREE.TorusGeometry(wr, 0.035, 6, 20), iron)
+      w.position.set(wx, wr, s * 0.66)
+      cart.add(w)
+      for (let i = 0; i < 4; i++) {
+        const sp = k.box(0.03, wr * 2, 0.02, wood, 0, -wr, 0, { parent: w, rz: i * 45, cast: false })
+        sp.geometry.translate(0, 0, 0)
+      }
+      wheels.push(w)
+    }
+  // вороные кони — впряжены парой, головой к театру (−X)
+  const horses = [-0.42, 0.42].map((dz) => beast(k, BLACK_HORSE, -3.55, dz, { parent: cart }))
+  for (const h of horses) h.walk = 1
+  // брандмейстер Полесов в медной каске; пожарные с факелом и топором
+  const chief = doll(k, POLESOV_HELMET, -0.75, 0.0, { ...STAND, turn: -70, armR: [150, -20, 20, 0], armL: [26, 34, 96, 40], bow: -10, head: [0, -16, 0] }, { parent: cart })
+  chief.root.position.y = 0.8
+  const f1 = doll(k, FIREMAN, 0.1, 0.25, { sit: true, seat: 0.36, turn: -90, armR: [150, 10, 20, 0], armL: ARMS.lap, head: [0, -10, 0] }, { parent: cart })
+  const f2 = doll(k, FIREMAN, 0.1, -0.25, { sit: true, seat: 0.36, turn: -90, armR: [140, -10, 30, 0], armL: ARMS.lap, head: [0, -6, 0] }, { parent: cart })
+  for (const d of [f1, f2]) d.root.position.y = 0.75
+  // факел и топор в руках пожарных
+  const torch = k.group(0, -0.05, 0.03, { parent: f1.armR.c })
+  rod(k, [0, -0.1, 0], [0, 0.4, 0], 0.016, wood, torch, 3)
+  const torchF = new THREE.Sprite(new THREE.SpriteMaterial({ map: flameMap, transparent: true, opacity: 0.95, depthWrite: false, blending: THREE.AdditiveBlending, fog: false }))
+  torchF.position.set(0, 0.5, 0)
+  torchF.scale.setScalar(0.5)
+  torch.add(torchF)
+  const axe = k.group(0, -0.05, 0.03, { parent: f2.armR.c })
+  rod(k, [0, -0.2, 0], [0, 0.45, 0], 0.016, wood, axe, 3)
+  k.box(0.16, 0.12, 0.015, k.mat('#e4e8e8', { rough: 0.12, metal: 0.95 }), 0.07, 0.36, 0, { parent: axe })
+  // зарево за театром
+  const glare = new THREE.Sprite(new THREE.SpriteMaterial({ map: softDisc('#ff4a1a', 'vis-glare'), transparent: true, opacity: 0.55, depthWrite: false, blending: THREE.AdditiveBlending, fog: false }))
+  glare.position.set(-6, 8, -19)
+  glare.scale.set(30, 18, 1)
+  g.add(glare)
+  // искры и дым, летящие мимо колесницы
+  const sparks = Array.from({ length: 18 }, (_, i) => {
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: flameMap2, transparent: true, opacity: 0.9, depthWrite: false, blending: THREE.AdditiveBlending, fog: false }))
+    sp.scale.setScalar(0.18)
+    sp.userData = { ph: i / 18, y: 0.6 + (i % 5) * 0.5, z: -1.4 + (i % 7) * 0.5 }
+    g.add(sp)
+    return sp
+  })
+  // огненный отсвет на колеснице (свет — вне группы: он есть в сцене всегда, видение лишь зажигает его)
+  const glow = new THREE.PointLight('#ff7a3a', 0, 14, 1.5)
+  glow.position.set(VX - 2, 3.0, 3.2)
+  k.root.add(glow)
+  g.visible = false
+
+  V.vision = { at: [VX - 2.4, 2.6, -2.5], w: 15, h: 8.4, pitch: 5 }
+  V.vispol = { at: [VX - 0.75, 2.05, 0.6], w: 2.6, h: 1.9, yaw: -24, pitch: 4 }
+  V.visfire = { at: [VX + 0.1, 1.6, 0.6], w: 3.4, h: 2.4, yaw: 16, pitch: 6 }
+  V.viscrack = { at: [VX - 5, 0.6, 1.4], w: 9, h: 5, yaw: -6, pitch: 22 }
+  V.vistheater = { at: [VX - 6, 5.2, -12], w: 17, h: 11, pitch: 4 }
+
+  let on = false
+  let ride = 0
+  return {
+    show(st: string) {
+      on = st === 'on'
+      g.visible = on
+      glow.intensity = on ? 3.2 : 0
+    },
+    tick(t: number, dt: number) {
+      if (!on) return
+      ride += dt * 6
+      groundTex.offset.x = -ride / 6.7
+      // колесница прыгает на ухабах, колёса крутятся
+      cart.position.y = Math.abs(Math.sin(t * 9)) * 0.06
+      cart.rotation.z = Math.sin(t * 9) * 0.015
+      for (const w of wheels) w.rotation.z = ride * 1.6
+      for (const [i, h] of horses.entries()) h.root.position.y = Math.abs(Math.sin(t * 7 + i)) * 0.12
+      chief.v.armR0 = 150 + Math.sin(t * 3) * 10
+      f1.v.armR0 = 150 + Math.sin(t * 5) * 18
+      f2.v.armR0 = 130 + Math.sin(t * 4 + 1) * 30
+      torchF.scale.setScalar(0.45 + Math.sin(t * 17) * 0.08)
+      // огонь над театром
+      for (const sp of flames) {
+        const u = sp.userData as { x: number; y: number; z: number; s: number; ph: number }
+        const q = (t * 0.6 + u.ph) % 1
+        sp.position.set(u.x + Math.sin(t * 2 + u.ph) * 0.2, u.y + q * 2.4, u.z)
+        sp.scale.set(u.s * (1 - q * 0.6) * 0.7, u.s * (1 - q * 0.4) * 1.5, 1)
+        ;(sp.material as THREE.SpriteMaterial).opacity = 0.9 * (1 - q)
+      }
+      for (const sp of smoke) {
+        const u = sp.userData as { x: number; ph: number }
+        const q = (t * 0.12 + u.ph) % 1
+        sp.position.set(u.x + q * 3, 9 + q * 7, -14)
+        sp.scale.setScalar(2.5 + q * 5)
+        ;(sp.material as THREE.SpriteMaterial).opacity = 0.55 * Math.sin(q * Math.PI)
+      }
+      // искры летят назад, мимо колесницы
+      for (const sp of sparks) {
+        const u = sp.userData as { ph: number; y: number; z: number }
+        const q = (t * 0.7 + u.ph) % 1
+        sp.position.set(-4 + q * 9, u.y + Math.sin(q * 9 + u.ph * 7) * 0.3, u.z)
+        ;(sp.material as THREE.SpriteMaterial).opacity = 0.9 * Math.sin(q * Math.PI)
+      }
+      ;(crack.children as THREE.Mesh[]).forEach((c, i) => c.scale.set(1, 1, 1 + Math.sin(t * 6 + i) * 0.25))
+      glow.intensity = 3.0 + Math.sin(t * 13) * 0.5
+    },
+  }
 }
 
 // ───────────── время суток ─────────────
@@ -3467,6 +4507,19 @@ const times: Record<string, TimePreset> = {
     sat: 0.46,
     clouds: { color: '#fffaf0', opacity: 0.35 },
     vignette: 0.5,
+  },
+  // гл. XIX: видение брандмейстера — «пожарные колесницы, блеск огней»; багровое небо, огненный свет
+  vision: {
+    sky: ['#0a0406', '#3a1208', '#8a3414'],
+    sun: { dir: [-0.55, 0.32, 0.78], color: '#ff9a5a', power: 2.4 },
+    hemi: { sky: '#7a3018', ground: '#1a0c08', power: 0.95 },
+    fog: { color: '#2a1008', density: 0.01 },
+    exposure: 1.45,
+    sat: 0.6,
+    lit: true,
+    ink: '#140604',
+    paper: '#f2d6b2',
+    vignette: 0.78,
   },
   // вечер «Союза меча и орала»: за окнами сумерки, горит лампа над столом
   evening: {
@@ -3512,7 +4565,8 @@ export const bour3d: Scene3D = {
   title: 'Квартира гадалки',
   fov: 30,
   shadow: { center: [0, 1.3, -1.0], size: 7.2 },
-  cast: [BOUR, GRITSA, POLESOV, IPPOLIT_BALD, OSTAP_DANDY, CHARUSH, DYADYEV, KISL, NIKESHA, VLADYA],
+  cast: [BOUR, GRITSA, POLESOV, IPPOLIT_BALD, OSTAP_DANDY, CHARUSH, DYADYEV, KISL, NIKESHA, VLADYA, POLESOV_HELMET, FIREMAN],
+  beasts: [BLACK_HORSE],
   defaultTime: 'day',
   times,
   build(k) {
@@ -3544,7 +4598,9 @@ export const bour3d: Scene3D = {
     k.when((f) => f.samovar === 'table', samT)
     people(k, { views: VIEWS, yardDoor: yd, drawer: t8.drawer, t8top: t8.top, kit, dish: cmp.dish, parrot: par, cageDoor: cg.door })
     // гл. XIV — после всего прежнего
-    chapter14(k, { views: VIEWS, samK, samT, yardDoor: yd })
+    const c14 = chapter14(k, { views: VIEWS, samK, samT, yardDoor: yd })
+    // гл. XIX — после всего прежнего (строится, когда сцене впервые приходят флаги главы)
+    chapter19(k, c14, { views: VIEWS, parrot: par, lamp })
     // (разработка) ?hotdbg — красные бусины на местах меток
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(bour3d.hotspots)) k.ball(0.025, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
@@ -3570,7 +4626,7 @@ export const bour3d: Scene3D = {
     const stoveGlow = point(k, [STOVE[0], STOVE[1] + 0.15, STOVE[2] + 0.2], '#ff9a40', 0.35, 1.2, 2)
     let lit = false
     k.timed.push((time) => {
-      lit = time === 'evening'
+      lit = time === 'evening' || time === 'vision'
       lamp.flame.visible = lamp.glow.visible = lamp.spot.visible = lamp.point.visible = lit
       lamp.shade.emissiveIntensity = lit ? 0.8 : 0
       front.intensity = lit ? 0.3 : 1.15
@@ -3621,5 +4677,9 @@ export const bour3d: Scene3D = {
     receipts: [O_SPEECH.x - 0.14, 1.16, O_SPEECH.z + 0.3],
     cash: [CASH[0], CASH[1] + 0.02, CASH[2]],
     reticule: [CASH[0] - 0.28, TABLE.h + 0.08, CASH[2] + 0.12],
+    // гл. XIX
+    saharnica: [SUGAR[0], SUGAR[1] + 0.06, SUGAR[2]],
+    sapogi: [D_BOOTS.x + 0.02, 0.06, D_BOOTS.z + 0.1],
+    vodka: [TABLE.x + 0.12, TABLE.h + 0.2, TABLE.z - 0.02],
   },
 }

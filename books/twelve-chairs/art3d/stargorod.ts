@@ -57,6 +57,13 @@
 //   closed=1 — ставни «Феникса» · chase = run | beat — Полесов бежит «как пуганая антилопа» / дворник его настиг
 // Говорящие гл. XIV: ostap, ipp, izvozchik. Виды: night14, cab14, izvozchik, phoenix14, ride14, storozh, militia14,
 //   marx14, plate14, koop14, chase14, beat14. Предметы: phoenix14, marx14.
+//
+// Глава XIX «Баллотировка по-европейски» (за полночь, время night; строится после прежнего):
+//   gub19 = walk | talk | shout | reply | go — губернатор Дядьев провожает городского голову Чарушникова по Второй
+//           Советской: «Оба шли преувеличенно ровно»; остановились и спорят; «закричал вдруг Чарушников на всю
+//           улицу»; «спросил губернатор»; спор продолжается на ходу. При gub19 горит фонарь на углу.
+//   zv19=1 — «Сияла звезда» (звезда видна и при gub19).
+// Говорящие гл. XIX: dyadyev, charush. Виды: gub19, zvezda19, sov19.
 
 import * as THREE from 'three'
 import type { Scene3D, TimePreset, View3D } from '../../../src/stage3d/diorama'
@@ -65,7 +72,7 @@ import { PAT } from '../../../src/stage3d/doll-parts'
 import { beast, type BeastLook } from '../../../src/stage3d/beast'
 import { fence, tree, wall, windowUnit, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { Clay } from '../../../src/stage3d/sculpt'
-import { canvasTex, chintz, planks, plaster, roofTin, signTex, speckle, stains } from '../../../src/stage3d/textures'
+import { canvasTex, chintz, planks, plaster, roofTin, signTex, softDisc, speckle, stains } from '../../../src/stage3d/textures'
 import { follower } from './parts/follow'
 import { gambsChair } from './parts/gambs'
 import { rod } from './parts/shapes'
@@ -103,6 +110,7 @@ import {
 import { FYODOR_COAT, IPPOLIT_BALD_COAT, OSTAP, OSTAP_DANDY, OSTAP_VEST, POLESOV, TOWNSMAN, TOWNSWOMAN } from './cast'
 import { DVORNIK5 } from './cast/ch10'
 import { IZVOZCHIK, STOROZH } from './cast/ch14'
+import { CHARUSH_OUT, DYADYEV_OUT } from './cast/ch19'
 import { CAB_HORSE, cab, rollCab } from './parts/cab'
 import { seatLegs } from './parts/luggage'
 import { AGENT, BESPRIZORNY, HOUSEWIVES, MUZHIK, SLESAR, STALLMAN, TRADER_BOOTS, TRADER_BYVSHY, TRADER_OLD, TRADER_WOMAN } from './cast/ch05'
@@ -3155,6 +3163,200 @@ function chapter14(k: Kit, views: Record<string, View3D>): void {
   })
 }
 
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+//  Глава XIX «Баллотировка по-европейски»: «Разошлись за полночь. Губернатор пошел провожать городского голову.
+//  Оба шли преувеличенно ровно»; «— Па-апрашу со мной не острить! — закричал вдруг Чарушников на всю улицу»;
+//  «Сияла звезда. Ночь была волшебна. На Второй Советской продолжался спор губернатора с городским головой».
+//  Вторая Советская — за углом Кооперативной, вдоль дома с длинным балконом. Две куклы, фонарь и звезда —
+//  строится после всего прежнего и видно только по флагам главы.
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+
+/** Где идут губернатор и городской голова: от угла Кооперативной вдоль дома с балконом. */
+const GUB19 = { x0: SIDE2.x1 + 1.2, stop: SIDE2.x1 + 4.6, x1: SIDE2.x1 + 12.5, z: 1.45 }
+/** Фонарь на Второй Советской. */
+const LAMP19: P2 = [SIDE2.x1 + 5.6, CURB_Z - 0.32]
+
+function chapter19(k: Kit, views: Record<string, View3D>): void {
+  let clock = 0
+  let ticked = false
+  k.anim((t) => {
+    clock = t
+    ticked = true
+  })
+  const dya = doll(k, DYADYEV_OUT, GUB19.x0, GUB19.z - 0.3, { ...STAND })
+  const cha = doll(k, CHARUSH_OUT, GUB19.x0 - 0.7, GUB19.z + 0.3, { ...STAND })
+  for (const d of [dya, cha]) {
+    d.root.visible = false
+    d.root.position.y = WALK_H
+  }
+  k.talker('dyadyev', dya)
+  k.talker('charush', cha)
+  // фонарь на столбе: свет есть в сцене только в ночь главы XIX (появившись до «проявки», остаётся до смены сцены)
+  const post = k.group(LAMP19[0], 0, LAMP19[1])
+  {
+    const iron = k.mat('#1e1c1a', { rough: 0.5, metal: 0.5 })
+    k.cyl(0.05, 0.08, 3.6, iron, 0, WALK_H, 0, { parent: post, seg: 8 })
+    k.box(0.05, 0.05, 0.62, iron, 0, WALK_H + 3.5, 0.28, { parent: post })
+    const shade = new THREE.Mesh(new THREE.ConeGeometry(0.22, 0.16, 14, 1, true), k.mat('#2e3430', { rough: 0.5, metal: 0.4, side: THREE.DoubleSide }))
+    shade.position.set(0, WALK_H + 3.42, 0.56)
+    post.add(shade)
+    k.ball(0.05, k.glow('#ffe6a8'), 0, WALK_H + 3.34, 0.56, { parent: post, cast: false })
+  }
+  post.visible = false
+  const lampL = new THREE.PointLight('#ffd890', 0, 12, 1.4)
+  lampL.position.set(LAMP19[0], WALK_H + 3.2, CURB_Z + 0.3)
+  lampL.visible = false
+  k.root.add(lampL)
+  // «Сияла звезда»: большая звезда над крышами — свечение и лучи
+  const star = k.group(SIDE2.x1 + 9, 23, -70)
+  const starM = new THREE.SpriteMaterial({ map: softDisc('#fff6dc', 'sg-star19'), transparent: true, opacity: 0.95, depthWrite: false, blending: THREE.AdditiveBlending, fog: false })
+  const core = new THREE.Sprite(starM)
+  core.scale.setScalar(2.4)
+  star.add(core)
+  const rays = [0, 1].map((i) => {
+    const r = new THREE.Sprite(new THREE.SpriteMaterial({ map: softDisc('#fffaf0', 'sg-ray19'), transparent: true, opacity: 0.8, depthWrite: false, blending: THREE.AdditiveBlending, fog: false, rotation: i ? Math.PI / 2 : 0 }))
+    r.scale.set(9, 0.5, 1)
+    star.add(r)
+    return r
+  })
+  star.visible = false
+  let night = false
+  let lit19 = false
+  let want = false
+  const applyLamp = () => {
+    const on = night && want
+    if (on) lit19 = true
+    post.visible = on
+    lampL.visible = lit19
+    lampL.intensity = on ? 7 : 0
+  }
+  k.timed.push((t) => {
+    night = t === 'night'
+    applyLamp()
+  })
+
+  let st = ''
+  let t0 = 0
+  const cue = new Cue()
+  /** Оба идут «преувеличенно ровно»: прямые как палки, руки по швам, подбородки вверх. */
+  const stiff: Pose = { ...STAND, bow: -7, head: [0, -12, 0], armL: [6, 8, 8, 0], armR: [6, -8, 8, 0] }
+  const enter = (s: string) => {
+    const my = cue.next()
+    t0 = clock
+    for (const d of [dya, cha]) d.root.visible = !!s
+    if (!s) return
+    const pairAt = (x: number) => {
+      dya.place(x + 0.35, GUB19.z - 0.25, 90)
+      cha.place(x - 0.35, GUB19.z + 0.25, 90)
+    }
+    switch (s) {
+      case 'walk':
+        pairAt(ticked ? GUB19.x0 : GUB19.stop - 0.6)
+        dya.set(stiff)
+        cha.set(stiff)
+        break
+      case 'talk':
+      case 'shout':
+      case 'reply':
+        // остановились посреди тротуара, лицом друг к другу (и вполоборота к зрителю)
+        dya.place(GUB19.stop + 0.42, GUB19.z - 0.05, -118).set({ ...stiff, armL: ARMS.back, armR: [60, -20, 40, -10] })
+        cha.place(GUB19.stop - 0.46, GUB19.z + 0.12, 112).set({ ...stiff, armL: [20, 10, 100, -60], armR: [132, -6, 72, 0] })
+        if (s === 'shout') cha.set({ ...stiff, bow: -14, head: [0, -30, 0], armL: [150, 20, 30, 0], armR: [150, -20, 30, 0] })
+        if (s === 'reply') dya.set({ ...stiff, armL: ARMS.back, armR: [90, -10, 40, 0], head: [0, -6, 0] })
+        break
+      case 'go':
+        // спор продолжается: идут дальше, по Второй Советской, и машут руками
+        pairAt(GUB19.stop)
+        dya.set({ ...stiff, armR: [70, -20, 40, 0] })
+        cha.set({ ...stiff, armR: [80, 20, 40, 0] })
+        break
+    }
+    void my
+  }
+  k.flagHooks.push((f) => {
+    const s = ['walk', 'talk', 'shout', 'reply', 'go'].includes(f.gub19 ?? '') ? f.gub19 : ''
+    if (s !== st) {
+      st = s
+      enter(s)
+    }
+    star.visible = f.zv19 === '1' || !!s
+    want = !!s
+    applyLamp()
+    aimAll()
+  })
+  const P = new THREE.Vector3()
+  const headAt = (d: Doll, view: string, yaw: number) => {
+    d.update(clock, 0)
+    d.root.updateMatrixWorld(true)
+    d.head.getWorldPosition(P)
+    views[view] = { at: [P.x, P.y - 0.1, P.z], w: 1.6, h: 1.2, yaw, pitch: 6 }
+  }
+  const aimAll = () => {
+    if (!dya.root.visible) return
+    if (st === 'walk') {
+      views.gub19 = { at: [(GUB19.x0 + GUB19.stop) / 2, 1.5, GUB19.z], w: 6.4, h: 4.0, yaw: -6, pitch: 5 }
+      // реплики на ходу — камера на всю пару
+      views.dyadyev = views.charush = views.gub19
+      return
+    }
+    if (st === 'go') {
+      views.gub19 = { at: [GUB19.stop + 4.0, 1.9, GUB19.z], w: 11, h: 5.5, yaw: -8, pitch: 5 }
+      views.dyadyev = views.charush = views.gub19
+      return
+    }
+    views.gub19 = { at: [GUB19.stop, 1.45, GUB19.z], w: 3.0, h: 2.1, yaw: 0, pitch: 5 }
+    headAt(dya, 'dyadyev', -30)
+    headAt(cha, 'charush', 30)
+    if (st === 'shout') views.charush = { at: [GUB19.stop - 0.2, 1.9, GUB19.z], w: 6.0, h: 4.4, yaw: 14, pitch: 4 }
+  }
+  views.gub19 = { at: [(GUB19.x0 + GUB19.stop) / 2, 1.5, GUB19.z], w: 6.4, h: 4.0, yaw: -6, pitch: 5 }
+  views.zvezda19 = { at: [SIDE2.x1 + 9, 15, -40], w: 22, h: 16, pitch: -8 }
+  views.sov19 = { at: [PLATE2[0] + 2.6, 2.6, 1.8], w: 9, h: 5.4, yaw: -12, pitch: 4 }
+  if (!views.dyadyev) views.dyadyev = { ...views.gub19 }
+  if (!views.charush) views.charush = { ...views.gub19 }
+
+  k.anim((t, dt) => {
+    if (!dya.root.visible) return
+    const age = t - t0
+    // «преувеличенно ровно»: мелкие шаги, корпус не гнётся, лёгкий крен — и выправляются
+    const sw = Math.sin(t * 1.3) * 1.6
+    dya.v.lean = sw
+    cha.v.lean = -sw * 1.2
+    if (st === 'walk' || st === 'go') {
+      const v = st === 'walk' ? 0.42 : 0.55
+      const goal = st === 'walk' ? GUB19.stop - 0.6 : GUB19.x1
+      const x = dya.root.position.x
+      if (x < goal) {
+        const dx = Math.min(goal - x, v * dt)
+        dya.root.position.x += dx
+        cha.root.position.x += dx
+        const ph = t * 5.2
+        dya.v.legL0 = Math.sin(ph) * 14
+        dya.v.legR0 = -Math.sin(ph) * 14
+        cha.v.legL0 = -Math.sin(ph) * 12
+        cha.v.legR0 = Math.sin(ph) * 12
+      } else {
+        dya.v.legL0 = dya.v.legR0 = cha.v.legL0 = cha.v.legR0 = 0
+      }
+      if (st === 'go') {
+        dya.v.armR0 = 70 + Math.sin(t * 2.4) * 24
+        cha.v.armR0 = 80 + Math.sin(t * 2.0 + 1) * 30
+        if (Math.sin(t * 1.7) > 0) cha.say(0.3)
+        else dya.say(0.3)
+      }
+    } else if (st === 'shout') {
+      cha.v.armL0 = 150 + Math.sin(t * 6) * 10
+      cha.v.armR0 = 150 + Math.sin(t * 6 + 1) * 10
+      cha.say(0.3)
+    }
+    void age
+    // звезда мерцает
+    const tw = 0.85 + Math.sin(t * 2.3) * 0.1 + Math.sin(t * 5.1) * 0.05
+    core.scale.setScalar(2.4 * tw)
+    rays.forEach((r, i) => (r.scale.set(9 * tw * (i ? 0.8 : 1), 0.5, 1)))
+  })
+}
+
 // ───────────── свет ─────────────
 
 const times: Record<string, TimePreset> = {
@@ -3300,6 +3502,8 @@ export const stargorod3d: Scene3D = {
     IPPOLIT_BALD_COAT, FYODOR_COAT, OSTAP_VEST, GLAZIER, DANDY, SCHOOLBOY, PIONEER_GIRL, PIONEER_BOY, KRASNOARMEETS, MILITSIONER, TOCHILSHCHIK, LUDILSHCHIK, GAZETCHIK, CHISTILSHCHIK,
     // гл. XIV
     OSTAP_DANDY, IZVOZCHIK, STOROZH, POLESOV, DVORNIK5,
+    // гл. XIX
+    DYADYEV_OUT, CHARUSH_OUT,
   ],
   beasts: [BITYUG, { kind: 'horse', coat: '#7a5a3a', mane: '#2a1e14' }, { kind: 'horse', coat: '#c8b89a', mane: '#6a5a44' }, CAB_HORSE],
   defaultTime: 'day',
@@ -3324,6 +3528,8 @@ export const stargorod3d: Scene3D = {
     chapter9(k, views, fig)
     // гл. XIV — после всего прежнего
     chapter14(k, views)
+    // гл. XIX — после всего прежнего
+    chapter19(k, views)
     cameraRig(k, times, { refDist: 30, refZ: 2, shadowCenter: [-147, 0, 1], follow: true, followZ: -2 })
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(stargorod3d.hotspots)) k.ball(0.03, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
