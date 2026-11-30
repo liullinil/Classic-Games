@@ -232,6 +232,8 @@ export class Kit {
     const dead: THREE.Mesh[] = []
     grp.traverse((o) => {
       if (!(o instanceof THREE.Mesh) || Array.isArray(o.material)) return
+      // размноженные копии (InstancedMesh) не сливаем: слитая — это одна копия вместо всех
+      if ((o as THREE.InstancedMesh).isInstancedMesh) return
       const mat = o.material as THREE.Material
       if (mat.transparent || !(mat instanceof THREE.MeshStandardMaterial)) return
       const g = o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone()
