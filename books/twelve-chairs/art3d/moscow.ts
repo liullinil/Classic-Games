@@ -25,10 +25,14 @@
 //   pair  = 0 — пролётка без седоков (извозчик один);
 //   geese = 1 — лоточники бегут врассыпную, милиционер трусит следом (по умолчанию стоят у рядов);
 //   train = 0 — на мосту нет состава;   tram = 0 — трамвай не идёт;
-//   crowd = 0 — убрать прохожих.
+//   crowd = 0 — убрать прохожих;
+//   гл. XVII (Пречистенский бульвар, воскресенье): liza = run («Лиза бежала по улице, проглатывая слезы») | slow («Она
+//           пошла медленнее») | stop («— Это просто безобразие! — сказала она вслух») | buy («купила у торговки бутерброд
+//           с вареной колбасой») | look («Она оглянулась») | go (уходит к особняку); torg = 1 — торговка с лотком.
 // Виды мест: wide, bridge, panorama, ohotny, lotki, mil, chan, arbat, praga, cinema, boulevard, gogol, hram
 //   (трамвай «А» ходит по бульварному кольцу через вид arbat; Кремль — на заднике вида panorama).
-// Виды говорящих (ostap, ipp) и cab — следуют за пролёткой.
+// Виды говорящих (ostap, ipp) и cab — следуют за пролёткой; liza — за Лизой (гл. XVII).
+// Гл. XVII: виды lizawalk (Лиза на тротуаре у бульвара), torgovka (Лиза и торговка), buterbrod (лоток с бутербродами).
 // (Разработка: ?hotdbg — красные бусины на местах меток.)
 
 import * as THREE from 'three'
@@ -36,8 +40,9 @@ import type { Scene3D, TimePreset, View3D } from '../../../src/stage3d/diorama'
 import { ARMS, doll, type Doll, type Pose } from '../../../src/stage3d/doll'
 import { type Flags, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { canvasTex, mud, planks, plaster, roofTin, signTex, softDisc, speckle, stains } from '../../../src/stage3d/textures'
-import { IPPOLIT_BALD_HAT, OSTAP_DANDY } from './cast'
+import { IPPOLIT_BALD_HAT, LIZA_CAP, OSTAP_DANDY } from './cast'
 import { BESPRIZ, BESPRIZ2, IZVOZCHIK16, LOTOCHNIK, LOTOCHNIK2, MILITSIONER, PROHOZHIE } from './cast/ch16'
+import { TORGOVKA } from './cast/ch17'
 import { CAB_HORSE, cab, rollCab } from './parts/cab'
 import { seatLegs } from './parts/luggage'
 import { rod, taper } from './parts/shapes'
@@ -885,6 +890,86 @@ function people(k: Kit, P: { views: Record<string, View3D>; bridge: Bridge; ohot
   })
 }
 
+// ───────────── гл. XVII: Лиза одна на бульваре ─────────────
+
+/** Ближний тротуар у Пречистенского бульвара: по нему идёт Лиза; торговка — у фонаря. */
+const LZ = { z: ROAD.z + ROAD.half + 1.05, torgX: XD + 3.6 }
+
+/** Бутерброд с вареной колбасой: ломоть хлеба, кружки колбасы. */
+function buterbrod(k: Kit, parent: THREE.Object3D, x: number, y: number, z: number, ry = 0): THREE.Group {
+  const g = k.group(x, y, z, { parent, ry })
+  k.box(0.11, 0.02, 0.075, k.mat('#d8b878', { rough: 0.9 }), 0, 0, 0, { parent: g, cast: false })
+  k.box(0.1, 0.004, 0.066, k.mat('#a8743a', { rough: 0.9 }), 0, 0.0005, 0, { parent: g, cast: false })
+  for (const dx of [-0.025, 0.022]) k.cyl(0.03, 0.03, 0.008, k.mat('#cf8a84', { rough: 0.6 }), dx, 0.02, 0, { parent: g, cast: false, seg: 12 })
+  return g
+}
+
+function lizaAlone(k: Kit, views: Record<string, View3D>): void {
+  const STAND17: Pose = { sit: false, lean: 0, twist: 0, bow: 0, head: [0, 0, 0], armL: ARMS.down, armR: ARMS.down }
+  const liza = doll(k, LIZA_CAP, XD - 12, LZ.z, { ...STAND17, turn: 90 })
+  liza.root.position.y = 0.15
+  liza.root.visible = false
+  k.talker('liza', liza)
+  // бутерброд — в руке, когда куплен
+  const bite = buterbrod(k, liza.armR.c, 0, -0.08, 0.05, 90)
+  bite.visible = false
+  // торговка с лотком на ремне
+  const torg = doll(k, TORGOVKA, LZ.torgX, LZ.z + 0.35, { ...STAND17, turn: -70, armL: [50, -12, 40, -20], armR: [50, -12, 40, -20], head: [0, 8, 0] })
+  torg.root.position.y = 0.15
+  const tray = k.group(0, 0.24, 0.24, { parent: torg.torso })
+  k.box(0.56, 0.04, 0.38, k.mat('#8a6a48', { rough: 0.8 }), 0, 0, 0, { parent: tray })
+  for (const s of [-1, 1]) k.box(0.56, 0.06, 0.015, k.mat('#6a4a30', { rough: 0.8 }), 0, 0.04, s * 0.19, { parent: tray })
+  k.box(0.5, 0.008, 0.32, k.mat('#ece6d6', { rough: 1 }), 0, 0.04, 0, { parent: tray, cast: false })
+  for (let i = 0; i < 6; i++) buterbrod(k, tray, -0.17 + (i % 3) * 0.17, 0.055, -0.08 + Math.floor(i / 3) * 0.16, (i * 23) % 40 - 20)
+  rod(k, [-0.26, 0.04, -0.17], [-0.12, 0.5, -0.28], 0.008, k.mat('#3a2a1e', { rough: 0.8 }), tray, 4)
+  rod(k, [0.26, 0.04, -0.17], [0.12, 0.5, -0.28], 0.008, k.mat('#3a2a1e', { rough: 0.8 }), tray, 4)
+  torg.root.visible = false
+
+  type Walk = { from: number; to: number; speed: number; pose: Pose; turn: number }
+  const W: Record<string, Walk> = {
+    run: { from: XD - 11, to: XD - 3.5, speed: 1.7, pose: { bow: 8, head: [0, 10, 0] }, turn: 90 },
+    slow: { from: XD - 4.5, to: XD + 0.4, speed: 0.5, pose: { bow: 6, head: [0, 18, 0], armL: ARMS.front, armR: ARMS.front }, turn: 90 },
+    stop: { from: XD + 0.6, to: XD + 0.6, speed: 0.5, pose: { head: [0, -6, 0], armL: [30, 20, 60, -20], armR: [30, 20, 60, -20] }, turn: 30 },
+    buy: { from: XD + 1.0, to: LZ.torgX - 0.75, speed: 0.6, pose: { bow: 8, armR: [62, -8, 24, -10], head: [0, 12, 0] }, turn: 80 },
+    look: { from: LZ.torgX - 0.6, to: LZ.torgX - 0.6, speed: 0.5, pose: { armR: [50, -10, 70, -30], head: [-60, -4, 0] }, turn: 140 },
+    go: { from: LZ.torgX - 0.4, to: XD + 11, speed: 0.9, pose: { armR: [40, -10, 70, -30] }, turn: 90 },
+  }
+  let key = ''
+  let seq = 0
+  k.flagHooks.push((f: Flags) => {
+    torg.root.visible = f.torg === '1'
+    const w = W[f.liza ?? '']
+    const k2 = w ? f.liza! : ''
+    if (k2 !== key) {
+      key = k2
+      const my = ++seq
+      liza.root.visible = !!w
+      if (w) {
+        const cont = Math.abs(liza.root.position.x - w.from) < 1.5 && liza.root.visible
+        if (!cont) liza.place(w.from, LZ.z, 90)
+        liza.set({ ...STAND17, ...w.pose, turn: w.from === w.to ? w.turn : 90 })
+        if (w.to !== w.from)
+          void liza.walkTo(w.to, LZ.z, w.speed).then(() => {
+            if (my === seq) void liza.pose({ ...w.pose, turn: w.turn }, 0.5)
+          })
+      }
+    }
+    bite.visible = ['buy', 'look', 'go'].includes(key)
+    // кадр говорящей Лизы — там, где она остановится
+    if (w) views.liza = { at: [w.to - 0.2, 1.45, LZ.z], w: 2.2, h: 1.8, yaw: key === 'go' ? 20 : 0, pitch: 5 }
+  })
+  // торговка зазывает, Лиза глотает слёзы; живые виды — следом за идущей Лизой
+  k.anim((t) => {
+    if (torg.root.visible) torg.v.headY = Math.sin(t * 0.5) * 25
+    if (key === 'run' || key === 'slow') liza.v.headX = (key === 'run' ? 10 : 18) + Math.sin(t * 3.1) * 3
+    if (key === 'run' || key === 'slow' || key === 'go') {
+      const x = liza.root.position.x
+      views.lizawalk.at = [x + 1.6, 1.5, LZ.z - 1.2]
+      views.liza.at = [x + 0.3, 1.45, LZ.z]
+    }
+  })
+}
+
 // ───────────── свет ─────────────
 
 const times: Record<string, TimePreset> = {
@@ -941,10 +1026,12 @@ export const moscow3d: Scene3D = {
   title: 'Москва',
   fov: 30,
   shadow: { center: [XB, 1, -4], size: 30 },
-  cast: [OSTAP_DANDY, IPPOLIT_BALD_HAT, IZVOZCHIK16, LOTOCHNIK, LOTOCHNIK2, MILITSIONER, BESPRIZ, BESPRIZ2, PROHOZHIE[0], PROHOZHIE[1], PROHOZHIE[2]],
+  cast: [OSTAP_DANDY, IPPOLIT_BALD_HAT, IZVOZCHIK16, LOTOCHNIK, LOTOCHNIK2, MILITSIONER, BESPRIZ, BESPRIZ2, PROHOZHIE[0], PROHOZHIE[1], PROHOZHIE[2], LIZA_CAP, TORGOVKA],
   beasts: [CAB_HORSE],
   defaultTime: 'day',
   times,
+  // живые виды (гл. XVII): камера идёт за Лизой вдоль бульвара; прочие виды на ходу не меняются
+  liveViews: true,
   build(k) {
     const M = mats(k)
     const bridge = partA(k, M)
@@ -952,6 +1039,7 @@ export const moscow3d: Scene3D = {
     const arbat = partC(k, M)
     partD(k, M)
     people(k, { views: moscow3d.views, bridge, ohot, arbat })
+    lizaAlone(k, moscow3d.views)
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(moscow3d.hotspots)) k.ball(0.1, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
     // тень и подсветка — там, куда смотрит камера (солнце одно на всю сцену: его тень — около Охотного ряда)
@@ -974,6 +1062,11 @@ export const moscow3d: Scene3D = {
     boulevard: { at: [XD, 3, -12], w: 34, h: 16, pitch: 6 },
     gogol: { at: [XD - 33, 3.6, -8.6], w: 5.6, h: 6.4, pitch: 6 },
     hram: { at: [XD + 26, 18, -70], w: 40, h: 34, pitch: 2 },
+    // гл. XVII: Лиза у бульвара, торговка
+    lizawalk: { at: [XD - 2.5, 1.5, LZ.z - 1.2], w: 10, h: 5.6, pitch: 6 },
+    torgovka: { at: [LZ.torgX - 0.5, 1.25, LZ.z + 0.1], w: 3.4, h: 2.3, pitch: 6 },
+    buterbrod: { at: [LZ.torgX + 0.05, 1.05, LZ.z + 0.62], w: 0.9, h: 0.7, yaw: -20, pitch: 34 },
+    liza: { at: [XD, 1.45, LZ.z], w: 2.2, h: 1.8, pitch: 5 },
     // пролётка и седоки — пересчитываются по флагам
     cab: { at: [XB, 1.6, -4], w: 9, h: 6, pitch: 8 },
     ostap: { at: [XB, 1.6, -4], w: 9, h: 6, pitch: 8 },
@@ -985,5 +1078,6 @@ export const moscow3d: Scene3D = {
     praga: [XC + 22, 3.4, -10],
     hram: [XD + 26, 22, -60],
     panorama: [XA, 14, -190],
+    buterbrod: [LZ.torgX + 0.08, 1.1, LZ.z + 0.62],
   },
 }

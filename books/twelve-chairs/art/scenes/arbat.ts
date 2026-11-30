@@ -1,0 +1,42 @@
+// Арбат воскресным днём — плоский запасной вариант (объёмная сцена — art3d/arbat.ts).
+
+import { stub } from './_stub'
+
+export const arbat = stub(
+  'arbat',
+  'Арбат',
+  [
+    'arbat',
+    'rynok',
+    'cab',
+    'matrac',
+    'respect',
+    'lizarun',
+    'poor',
+    'telegraf',
+    'verse',
+    'room',
+    'roommatrac',
+    'sleep',
+    'door',
+    'juvel',
+    'etazherka',
+    'rubel',
+    'kover',
+    'kids',
+    'push',
+    'museum',
+    'hall',
+    'plafond',
+    'touch',
+    'mural',
+    'stair',
+    'kamin',
+    'oak',
+    'kupec',
+    'tour',
+    'poet17',
+    'lyudi',
+  ],
+  ['matrac', 'rynok', 'verse', 'juvel', 'etazherka', 'rubel', 'kover', 'kolyaska', 'plafond', 'vase', 'mural', 'kamin', 'statue', 'oak'],
+)

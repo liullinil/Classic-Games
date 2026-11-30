@@ -22,7 +22,7 @@
 //    № 5 — Зверевы: «Там ржал примус и целовались».
 //  Двор (перед домом): сарай, поленница, бельё, ворота в переулок (здесь «ряды новых студентов» штурмуют общежитие).
 //
-// Время: day (утро, по умолчанию) · dark (тёмный коридор: свет — от лестницы и спички) · evening (весенний вечер,
+// Время: day (утро, по умолчанию; в гл. XVII — воскресный обед) · dream (видения гл. XVII) · dark (тёмный коридор: свет — от лестницы и спички) · evening (весенний вечер,
 //   окна раскрыты, горят керосинки в палатке — гл. XXI) · night (дождь, газовый фонарь, «голубоватым аквариумным
 //   светом уличного фонаря» — гл. XL).
 // Флаги (куклы стоят там, куда их поставил флаг; при смене флага на том же этаже — идут):
@@ -41,11 +41,22 @@
 //   siege = 1 — у ворот новые студенты с чемоданами, экс-химики держат ворота;
 //   pens  = 0 — убрать соседей из пеналов (по умолчанию все дома);   quarrel = 1 — перепалка: соседи у дверей;
 //   primus = 0 — у Зверевых примус погашен;   lane = 0 — убрать милиционера и теннисистов.
+//   гл. XVII: kolya = call («— Лиза, пойдем обедать!») | pace (ходит вдоль матраца) | stop («изумленно замолчал») |
+//           preach («пылко заговорил») | dream (видит свиную котлету) | tolstoy («дрожащим голосом») | listen («Он
+//           прислушался»);
+//           liza = curl («свернувшись в узелок») | upright (спорит) | lopal («Лопал! Лопал! Лопал!») | cry («всплакнула») |
+//           cap (натягивает голубую вязаную шапочку) | go (уходит по проходу) | lane (бежит по переулку) | gone (ушла:
+//           шапочки на гвозде нет);
+//           whisper = 1 — соседи прильнули к фанере; glee = 1 — «В пеналах громко ликовали»;
+//           vision = bureau (чертежное бюро «Техносила») | canteen (столовая «Не укради») | cutlet («обширная свиная
+//           котлета») | asparagus («граф ел спаржу») | meat («лопал, лопал, лопал!») — видения (время dream).
 // Эффекты: shake — «Все фанерное сооружение затряслось»; clang — удар о кассу (касса вздрагивает).
 // Виды говорящих (ostap, ipp, kolya, liza, levaya, pen2, pen3) следуют за куклой: при смене флагов кадр пересчитывается.
 // Виды мест: wide, yard, chem, gate, facade, sign, cab, lane, fence, embassy, tennis, lamp, stairs, corridor, snore, safe,
 //   key, skeleton, spiral, mez, pens, passage, door, pen4 (Колькина щель сверху), couple (Коля и Лиза на матраце вблизи),
-//   mattress, zverev, primus, pen1, pen2v, pen3v, ivdoor, note, room, wall, window, sill, sleep, cushion, chairs.
+//   mattress, zverev, primus, pen1, pen2v, pen3v, ivdoor, note, room, wall, window, sill, sleep, cushion, chairs;
+//   гл. XVII: quarrel (Колькина щель сверху: Лиза на матраце, Коля ходит), cap (шапочка на гвозде), lanerun (Лиза бежит
+//   по переулку), bureau, budget, canteen, menu, cutlet, tolstoy (видения); говорящий ivan — крайний пенал слева.
 // Кадры в пеналах снимаются изнутри пенала (камера у двери или у окна): фанера ближнего фасада — за камерой.
 // (Разработка: ?hotdbg — красные бусины на местах меток.)
 
@@ -54,8 +65,9 @@ import type { Scene3D, TimePreset, View3D } from '../../../src/stage3d/diorama'
 import { ARMS, doll, type Doll, type Pose } from '../../../src/stage3d/doll'
 import { type Flags, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { canvasTex, mud, planks, plaster, roofTin, signTex, softDisc, speckle, stains, wallpaper } from '../../../src/stage3d/textures'
-import { IPPOLIT_BALD_HAT, KOLYA, LIZA, OSTAP_DANDY } from './cast'
+import { IPPOLIT_BALD_HAT, KOLYA, LIZA, LIZA_CAP, OSTAP_DANDY } from './cast'
 import { BEREMENNAYA, EKSHIMICHKA, EKSHIMIK, IVAN_ANDREEVICH, IZVOZCHIK16, MILITSIONER, NOVICHOK, SONYA, SOSEDKA, SPLETNIK, SPLETNITSA, TENNIS1, TENNIS2, ZVEREV, ZVEREVA } from './cast/ch16'
+import { TOLSTOY } from './cast/ch17'
 import { CAB_HORSE, cab, rollCab, type Cab } from './parts/cab'
 import { hole, rep, room, sash, slab, tm, wallX, wallZ } from './parts/cutaway'
 import { chairMats, gambsChair, type GambsParts } from './parts/gambs'
@@ -1067,8 +1079,16 @@ function mezzanine(k: Kit, M: Mats): Mez {
     // гвоздь с голубой шапочкой Лизы, рейсшина и свёрток кальки
     k.box(0.02, 0.02, 0.05, M.iron, x0 + 0.03, FM + 1.6, -1.5, { parent: S })
     cap.position.set(x0 + 0.1, FM + 1.52, -1.5)
-    k.ball(0.09, k.mat('#5b86c4', { rough: 1 }), 0, 0, 0, { parent: cap, scale: [0.5, 1, 1] })
-    S.add(cap)
+    const knit = k.mat('#5b86c4', { rough: 1 })
+    const dome = new THREE.Mesh(new THREE.SphereGeometry(0.1, 14, 8, 0, Math.PI * 2, 0, Math.PI / 2), knit)
+    dome.scale.set(0.55, 1.15, 1)
+    dome.rotation.x = 0.2
+    dome.castShadow = true
+    cap.add(dome)
+    const band = new THREE.Mesh(new THREE.TorusGeometry(0.095, 0.022, 6, 18), k.mat('#4a72ae', { rough: 1 }))
+    band.rotation.set(Math.PI / 2 + 0.2, 0, 0)
+    band.scale.set(0.55, 1, 1)
+    cap.add(band)
     k.box(0.04, 0.9, 0.24, M.wood, x0 + 1.33, FM, -1.0, { parent: S, rz: -6 })
     k.cyl(0.04, 0.04, 0.7, k.mat('#c8d4dc', { rough: 0.8 }), x0 + 1.25, FM, -1.6, { parent: S, rz: -10 })
     // «за вчерашнее стекло» — треснувшее окно заклеено газетой
@@ -1338,6 +1358,306 @@ function lane(k: Kit, M: Mats): Lane {
   return { ball, flag, lampGlow: [lampLit, lampHalo], lampLight, stallGlow }
 }
 
+// ───────────── гл. XVII: видения Коли и Лизы ─────────────
+//
+// Видения вынесены высоко над двором, вдоль солнечного луча времени dream (так они — в карте теней и освещены
+// спереди); обычные виды дома их не видят, а показываются они только по флагу vision.
+
+/** Полы «студий» видений (середина пола): бюро «Техносила», столовая «Не укради», котлета, граф Толстой. */
+const V17 = {
+  bureau: [0.4, 21.0, 14.6] as V3,
+  canteen: [4.1, 21.0, 13.2] as V3,
+  cutlet: [7.8, 21.0, 11.7] as V3,
+  tolstoy: [11.5, 21.0, 10.2] as V3,
+}
+
+/** Колины вычисления — на небесного цвета кальке. */
+function budgetTex(): THREE.CanvasTexture {
+  return canvasTex('shv-budget', 384, 288, (ctx, w, h, rnd) => {
+    ctx.fillStyle = '#b8d0e4'
+    ctx.fillRect(0, 0, w, h)
+    ctx.strokeStyle = 'rgba(40,70,110,0.25)'
+    ctx.lineWidth = 1
+    for (let x = 0; x < w; x += 16) {
+      ctx.beginPath()
+      ctx.moveTo(x, 0)
+      ctx.lineTo(x, h)
+      ctx.stroke()
+    }
+    for (let y = 0; y < h; y += 16) {
+      ctx.beginPath()
+      ctx.moveTo(0, y)
+      ctx.lineTo(w, y)
+      ctx.stroke()
+    }
+    const rows: [string, string][] = [
+      ['Калька, «Техносила»', '+ 40 р.'],
+      ['Квартира', '—'],
+      ['Курсы кройки (Лиза)', '− 10 р.'],
+      ['Обед, «Не укради»', '− 13 р.'],
+      ['Остальные', '???'],
+    ]
+    rows.forEach(([a, b], i) => {
+      fitText(ctx, a, 130, 44 + i * 44, 26, 230, { font: HAND, italic: true, weight: 400, color: '#1e2a4a' })
+      fitText(ctx, b, 320, 44 + i * 44, 28, 110, { font: HAND, italic: true, weight: 700, color: i === 4 ? RED : '#1e2a4a' })
+    })
+    ctx.strokeStyle = '#1e2a4a'
+    ctx.lineWidth = 2
+    ctx.beginPath()
+    ctx.moveTo(250, 214)
+    ctx.lineTo(370, 214)
+    ctx.stroke()
+    fitText(ctx, 'Куда идут деньги?', w / 2, 262, 30, w - 40, { font: HAND, italic: true, weight: 700, color: RED })
+    stains(ctx, w, h, rnd, 4, 0.1, 0.3)
+  })
+}
+
+/** Меню вегетарианской столовой. */
+function menuTex(): THREE.CanvasTexture {
+  return canvasTex('shv-menu', 256, 352, (ctx, w, h, rnd) => {
+    ctx.fillStyle = '#26302a'
+    ctx.fillRect(0, 0, w, h)
+    ctx.strokeStyle = '#c9a24a'
+    ctx.lineWidth = 4
+    ctx.strokeRect(8, 8, w - 16, h - 16)
+    fitText(ctx, 'МЕНЮ', w / 2, 40, 34, w - 40, { font: SERIF, color: '#efe6d0' })
+    const items = ['Борщ монастырский', 'Заяц фальшивый', 'Лапша настоящая', 'Сосиски морковные', 'Сосиски гороховые', 'Жаркое морковное', 'Шарлотка']
+    items.forEach((t, i) => fitText(ctx, t, w / 2, 88 + i * 36, 21, w - 34, { font: HAND, italic: true, weight: 400, color: '#e6dcc0' }))
+    stains(ctx, w, h, rnd, 6, 0.2, 0.3)
+  })
+}
+
+/** Голубая калька с чертежом на доске. */
+function kalkaTex(): THREE.CanvasTexture {
+  return canvasTex('shv-kalka', 384, 256, (ctx, w, h, rnd) => {
+    ctx.fillStyle = '#c4dcee'
+    ctx.fillRect(0, 0, w, h)
+    ctx.strokeStyle = '#1e2a4a'
+    ctx.lineWidth = 2
+    ctx.strokeRect(14, 14, w - 28, h - 28)
+    ctx.strokeRect(w - 130, h - 60, 116, 46)
+    ctx.lineWidth = 1.5
+    // деталь: вал со шкивом
+    ctx.beginPath()
+    ctx.moveTo(60, 120)
+    ctx.lineTo(240, 120)
+    ctx.moveTo(60, 150)
+    ctx.lineTo(240, 150)
+    ctx.stroke()
+    ctx.beginPath()
+    ctx.ellipse(250, 135, 18, 52, 0, 0, Math.PI * 2)
+    ctx.stroke()
+    for (let i = 0; i < 6; i++) {
+      ctx.beginPath()
+      ctx.moveTo(70 + i * 30, 112)
+      ctx.lineTo(70 + i * 30, 158)
+      ctx.stroke()
+    }
+    ctx.setLineDash([8, 5])
+    ctx.beginPath()
+    ctx.moveTo(40, 135)
+    ctx.lineTo(300, 135)
+    ctx.stroke()
+    ctx.setLineDash([])
+    fitText(ctx, 'ТЕХНОСИЛА', w - 72, h - 37, 18, 100, { font: SANS, color: '#1e2a4a' })
+    stains(ctx, w, h, rnd, 3, 0.08, 0.3)
+  })
+}
+
+interface Visions17 {
+  sets: Record<string, THREE.Group>
+  line: THREE.Mesh
+  pen: THREE.Group
+  cutlet: THREE.Group
+  smoke: THREE.Sprite[]
+  fat: THREE.Mesh[]
+  asparagus: THREE.Group
+  meat: THREE.Group
+  leg: THREE.Group
+}
+
+/** «Студия» видения: пол и задник-циклорама. */
+function v17studio(k: Kit, at: V3, floor: THREE.Material, back: THREE.Material, w = 5.6, d = 3.2, hh = 4.6): { g: THREE.Group; st: THREE.Group } {
+  const g = k.group(at[0], at[1], at[2])
+  const st = k.group(0, 0, 0, { parent: g })
+  k.box(w, 0.12, d, floor, 0, -0.12, 0, { parent: st })
+  k.box(w, hh, 0.12, back, 0, -0.12, -d / 2, { parent: st })
+  for (const s of [-1, 1]) k.box(0.12, hh, d * 0.7, back, s * (w / 2 - 0.06), -0.12, -d / 2 + d * 0.35, { parent: st })
+  return { g, st }
+}
+
+function visions17(k: Kit, M: Mats): Visions17 {
+  const sets: Record<string, THREE.Group> = {}
+  let line!: THREE.Mesh
+  let pen!: THREE.Group
+  const plasterB = tm(k, rep(plaster('#d8ccb0', { worn: 0.4, key: 'shv-v-bureau' }), 1 / 2.4), { rough: 0.95 })
+  // ── чертежное бюро «Техносила» ──
+  {
+    const { g, st: gs } = v17studio(k, V17.bureau, M.floor, plasterB)
+    sets.bureau = g
+    const sign = signTex('shv-tehnosila', 4.2, 0.8, [{ text: 'ЧЕРТЕЖНОЕ БЮРО «ТЕХНОСИЛА»', size: 0.4, ls: 0.06, serif: true }], { bg: '#1c1915', border: '#c9a24a', worn: 0.3 })
+    k.plane(2.6, 0.5, k.mat('#ffffff', { map: sign, rough: 0.6 }), 0, 2.75, -1.52, { parent: gs })
+    // калька с вычислениями приколота к стене
+    k.plane(1.0, 0.75, k.mat('#ffffff', { map: budgetTex(), rough: 0.9 }), -1.25, 1.75, -1.52, { parent: gs })
+    for (const [x, y] of [[-1.7, 2.08], [-0.8, 2.08], [-1.7, 1.42], [-0.8, 1.42]] as const) k.ball(0.015, k.mat(RED, { rough: 0.6 }), x, y, -1.5, { parent: gs, cast: false, seg: 6 })
+    // чертёжный стол: наклонная доска на станке
+    const dt = k.group(0.55, 0, -0.4, { parent: gs })
+    for (const sx of [-0.6, 0.6]) {
+      k.box(0.06, 0.82, 0.06, M.woodD, sx, 0, -0.25, { parent: dt })
+      k.box(0.06, 0.95, 0.06, M.woodD, sx, 0, 0.25, { parent: dt })
+    }
+    k.box(1.3, 0.04, 0.6, M.woodD, 0, 0.3, 0, { parent: dt })
+    const board = k.group(0, 0.92, 0, { parent: dt, rx: -16 })
+    k.box(1.4, 0.04, 0.9, M.wood, 0, 0, 0, { parent: board })
+    k.plane(1.2, 0.8, k.mat('#ffffff', { map: kalkaTex(), rough: 0.85 }), 0, 0.022, 0, { parent: board, rx: -90 })
+    k.box(1.42, 0.03, 0.04, M.woodD, 0, 0.04, 0.4, { parent: board })
+    k.box(1.3, 0.025, 0.05, k.mat('#d8c8a0', { rough: 0.6 }), 0, 0.045, 0.05, { parent: board })
+    // рулоны кальки и чертежей
+    for (let i = 0; i < 3; i++) k.cyl(0.04, 0.04, 0.9, k.mat(i === 1 ? '#b8d0e4' : '#e8e0cc', { rough: 0.8 }), -1.7 + i * 0.12, 0, -1.2, { parent: gs, rz: 4 - i * 3, seg: 10 })
+    k.bake(gs)
+    // «длинную и тонкую линию» тянет рейсфедер — по той же доске (вне слитой группы)
+    const bd = k.group(0.55, 0.92, -0.4, { parent: g, rx: -16 })
+    line = k.box(1, 0.003, 0.006, k.mat('#1e2a4a', { rough: 0.5 }), 0, 0.03, 0.02, { parent: bd, cast: false })
+    line.geometry.translate(0.5, 0, 0)
+    line.position.x = -0.5
+    pen = k.group(-0.5, 0.03, 0.02, { parent: bd })
+    rod(k, [0, 0, 0], [0.02, 0.14, 0.04], 0.006, M.brass, pen, 5)
+    rod(k, [0.02, 0.14, 0.04], [0.04, 0.24, 0.07], 0.01, M.woodD, pen, 6)
+  }
+  // ── вегетарианская столовая «Не укради» ──
+  {
+    const tile = tm(k, rep(wallpaper('#d8d4c4', '#c8c4b4', '#8a8a7a'), 1 / 1.2), { rough: 0.9 })
+    const { g, st: gs } = v17studio(k, V17.canteen, M.floorMez, tile)
+    sets.canteen = g
+    const sign = signTex('shv-neukradi', 4.8, 1.2, [{ text: 'ВЕГЕТАРИАНСКАЯ СТОЛОВАЯ', size: 0.34, ls: 0.06 }, { text: '«НЕ УКРАДИ»', size: 0.5, ls: 0.12, serif: true }], { bg: '#2a3a2e', border: '#c9a24a', worn: 0.3 })
+    k.plane(2.8, 0.7, k.mat('#ffffff', { map: sign, rough: 0.6 }), -0.3, 2.65, -1.52, { parent: gs })
+    k.plane(0.7, 0.96, k.mat('#ffffff', { map: menuTex(), rough: 0.7 }), 1.55, 1.7, -1.52, { parent: gs })
+    // столик на двоих, скатерть
+    const tb = k.group(-0.2, 0, -0.3, { parent: gs })
+    k.cyl(0.42, 0.42, 0.04, M.wood, 0, 0.72, 0, { parent: tb, seg: 20 })
+    k.cyl(0.46, 0.46, 0.02, k.mat('#ece6d6', { rough: 1 }), 0, 0.76, 0, { parent: tb, seg: 20 })
+    k.cyl(0.05, 0.07, 0.72, M.woodD, 0, 0, 0, { parent: tb, seg: 8 })
+    // «одно первое — борщ монастырский и одно второе — фальшивый заяц»: одна тарелка, две ложки
+    k.cyl(0.13, 0.09, 0.05, k.mat('#f2eee2', { rough: 0.3 }), -0.1, 0.78, 0.05, { parent: tb, seg: 16 })
+    k.cyl(0.11, 0.11, 0.012, k.mat(RED, { rough: 0.5 }), -0.1, 0.815, 0.05, { parent: tb, seg: 16 })
+    k.cyl(0.15, 0.15, 0.015, k.mat('#f2eee2', { rough: 0.3 }), 0.18, 0.78, -0.08, { parent: tb, seg: 16 })
+    k.ball(0.08, k.mat('#c89a5a', { rough: 0.8 }), 0.18, 0.81, -0.08, { parent: tb, scale: [1.3, 0.5, 0.9] })
+    for (const s of [-1, 1]) rod(k, [-0.1 + s * 0.16, 0.79, 0.25], [-0.1 + s * 0.08, 0.8, 0.08], 0.008, k.mat('#a8a8a4', { rough: 0.3, metal: 0.7 }), tb, 4)
+    for (const s of [-1, 1]) {
+      const ch = k.group(s * 0.62, 0, 0.05, { parent: tb, ry: -s * 90 })
+      k.box(0.4, 0.04, 0.4, M.wood, 0, 0.45, 0, { parent: ch })
+      for (const sx of [-0.16, 0.16]) for (const sz of [-0.16, 0.16]) k.box(0.035, 0.45, 0.035, M.woodD, sx, 0, sz, { parent: ch })
+      k.box(0.4, 0.5, 0.035, M.woodD, 0, 0.47, -0.19, { parent: ch })
+    }
+    k.bake(gs)
+  }
+  // ── «обширная свиная котлета» ──
+  const smoke: THREE.Sprite[] = []
+  const fat: THREE.Mesh[] = []
+  let cutlet!: THREE.Group
+  {
+    const back = k.mat('#c8bca4', { rough: 1 })
+    const { g, st: gs } = v17studio(k, V17.cutlet, k.mat('#a89c84', { rough: 1 }), back)
+    sets.cutlet = g
+    // фон «из пресных и вялых лапшевников, каши и картофельной чепухи» — бледный, в глубине
+    const grey = k.mat('#d4ccbc', { rough: 0.9, transparent: true, opacity: 0.6 })
+    for (const [x, kind] of [[-1.5, 0], [-0.5, 1], [0.6, 2], [1.5, 0]] as const) {
+      const pg = k.group(x, 0.6, -1.0, { parent: gs })
+      k.box(0.5, 0.6, 0.4, k.mat('#b8ac94', { rough: 1 }), 0, -0.6, 0, { parent: pg })
+      k.cyl(0.2, 0.15, 0.04, grey, 0, 0, 0, { parent: pg, seg: 14 })
+      if (kind === 0) k.box(0.22, 0.07, 0.14, grey, 0, 0.04, 0, { parent: pg })
+      else if (kind === 1) k.ball(0.12, grey, 0, 0.05, 0, { parent: pg, scale: [1, 0.6, 1] })
+      else k.ball(0.14, grey, 0, 0.04, 0, { parent: pg, scale: [1.2, 0.4, 1] })
+    }
+    // сковорода на плите
+    k.box(1.0, 0.7, 0.7, k.mat('#2e2c2a', { rough: 0.5, metal: 0.4 }), 0, 0, 0.1, { parent: gs })
+    const pan = k.group(0, 0.72, 0.1, { parent: gs })
+    k.cyl(0.36, 0.3, 0.06, k.mat('#1c1a18', { rough: 0.4, metal: 0.6 }), 0, 0, 0, { parent: pan, seg: 24 })
+    rod(k, [0.34, 0.05, 0], [0.8, 0.12, 0.05], 0.02, k.mat('#1c1a18', { rough: 0.4, metal: 0.6 }), pan, 6)
+    // котлета — «только что соскочила со сковороды»: висит над ней; кость торчит, «как дуэльный пистолет»
+    cutlet = k.group(0, 0.92, 0.12, { parent: g })
+    k.ball(0.3, k.mat('#9a5a2a', { rough: 0.7 }), 0, 0, 0, { parent: cutlet, scale: [1.15, 0.32, 0.85] })
+    k.ball(0.27, k.mat('#b8743a', { rough: 0.6 }), 0, 0.03, 0, { parent: cutlet, scale: [1.1, 0.25, 0.8] })
+    const bone = k.mat('#ece2c8', { rough: 0.5 })
+    taper(k, [[0.2, 0.02, 0.02], [0.42, 0.06, 0.04], [0.6, 0.1, 0.05]], 0.035, bone, { parent: cutlet, sides: 8 })
+    k.ball(0.05, bone, 0.62, 0.11, 0.05, { parent: cutlet, scale: [1, 0.8, 1.2] })
+    k.ball(0.04, bone, 0.6, 0.08, 0.09, { parent: cutlet })
+    for (let i = 0; i < 7; i++) {
+      const b = k.ball(0.018, k.mat('#f4e2b0', { rough: 0.2 }), (i - 3) * 0.08, 0.76, 0.1 + ((i * 37) % 5) * 0.04 - 0.1, { parent: g, cast: false, seg: 6 })
+      fat.push(b)
+    }
+    for (let i = 0; i < 8; i++) {
+      const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: softDisc('#8a7a6a'), transparent: true, opacity: 0.4, depthWrite: false }))
+      s.scale.set(0.4, 0.4, 1)
+      g.add(s)
+      smoke.push(s)
+    }
+    k.bake(gs)
+  }
+  // ── граф Толстой: кабинет, стол, рукописи; спаржа или мясо ──
+  const asparagus = k.group()
+  const meat = k.group()
+  let leg!: THREE.Group
+  {
+    const wood = tm(k, rep(planks('#8a6a48', { dir: 'v', n: 10, worn: 0.4, key: 'shv-v-study' }), 1 / 2), { rough: 0.7 })
+    const { g, st: gs } = v17studio(k, V17.tolstoy, M.floor, wood)
+    sets.tolstoy = g
+    // книжный шкаф и окно
+    const bk = k.group(-1.5, 0, -1.3, { parent: gs })
+    k.box(1.0, 2.4, 0.4, M.woodD, 0, 0, 0, { parent: bk })
+    for (let r = 0; r < 4; r++) for (let i = 0; i < 9; i++) k.box(0.08, 0.36, 0.26, k.mat(['#5a3a2a', '#3a4a5a', '#6a5a3a', '#4a3a3a', '#2a3a2a'][(i + r) % 5], { rough: 0.8 }), -0.4 + i * 0.1, 0.2 + r * 0.55, 0.1, { parent: bk })
+    k.box(0.9, 1.4, 0.05, k.mat('#c8d4d8', { rough: 0.2 }), 0.9, 1.0, -1.52, { parent: gs })
+    for (const [w, h, x, y] of [[1.0, 0.06, 0.9, 0.97], [1.0, 0.06, 0.9, 2.4], [0.05, 1.4, 0.9, 1.0], [1.0, 0.04, 0.9, 1.7]] as const) k.box(w, h, 0.06, M.frame, x, y, -1.48, { parent: gs })
+    for (const x of [0.42, 1.38]) k.box(0.06, 1.48, 0.06, M.frame, x, 0.96, -1.48, { parent: gs })
+    // письменный стол под зелёным сукном
+    const desk = k.group(0.3, 0, 0.05, { parent: gs })
+    k.box(1.6, 0.06, 0.8, M.woodD, 0, 0.74, 0, { parent: desk })
+    k.box(1.5, 0.012, 0.7, k.mat('#3a5a3a', { rough: 1 }), 0, 0.8, 0, { parent: desk, cast: false })
+    for (const sx of [-0.7, 0.7]) k.box(0.36, 0.74, 0.7, M.woodD, sx, 0, 0, { parent: desk })
+    // рукописи: «Война и мир», «Анна Каренина»
+    const ms = (key: string, title: string, x: number, n: number) => {
+      const t = signTex('shv-ms-' + key, 2.0, 1.4, [{ text: title, size: 0.26, serif: true, color: INK }], { bg: '#ece2c6', worn: 0.3 })
+      for (let i = 0; i < n; i++) k.box(0.3, 0.025, 0.22, M.news, x, 0.81 + i * 0.025, -0.15, { parent: desk, cast: false })
+      // заглавный лист — стоймя перед стопкой, чтобы было видно с кресла зрителя
+      k.plane(0.28, 0.2, k.mat('#ffffff', { map: t, rough: 0.9 }), x, 0.81 + n * 0.025 + 0.1, -0.03, { parent: desk, rx: -18 })
+    }
+    ms('wim', 'ВОЙНА И МИР', -0.45, 12)
+    ms('ak', 'АННА КАРЕНИНА', 0.0, 7)
+    // подсвечник
+    k.cyl(0.05, 0.07, 0.04, M.brass, 0.6, 0.81, -0.25, { parent: desk, seg: 10 })
+    k.cyl(0.015, 0.015, 0.22, k.mat('#f2ead2', { rough: 0.6 }), 0.6, 0.85, -0.25, { parent: desk, seg: 6 })
+    // кресло
+    const ch = k.group(0.3, 0, -0.66, { parent: gs, ry: 180 })
+    k.box(0.56, 0.08, 0.5, k.mat('#4a3020', { rough: 0.6 }), 0, 0.44, 0, { parent: ch })
+    k.box(0.56, 0.6, 0.08, k.mat('#4a3020', { rough: 0.6 }), 0, 0.5, 0.22, { parent: ch })
+    for (const sx of [-0.24, 0.24]) for (const sz of [-0.2, 0.2]) k.box(0.05, 0.44, 0.05, M.woodD, sx, 0, sz, { parent: ch })
+    k.bake(gs)
+    // «граф ел спаржу»: тарелка спаржи
+    asparagus.position.set(V17.tolstoy[0] + 0.62, V17.tolstoy[1] + 0.81, V17.tolstoy[2] + 0.22)
+    k.cyl(0.16, 0.12, 0.025, k.mat('#f2eee2', { rough: 0.3 }), 0, 0, 0, { parent: asparagus, seg: 16 })
+    for (let i = 0; i < 6; i++) k.cyl(0.008, 0.01, 0.2, k.mat('#7a9a5a', { rough: 0.7 }), -0.06 + i * 0.024, 0.03, 0, { parent: asparagus, rz: 90 - 6 + i * 2, seg: 5 })
+    // «лопал, лопал, лопал!»: окорок, жаркое
+    meat.position.copy(asparagus.position)
+    k.cyl(0.22, 0.18, 0.03, k.mat('#f2eee2', { rough: 0.3 }), -0.05, 0, 0, { parent: meat, seg: 18 })
+    k.ball(0.14, k.mat('#8a4a2a', { rough: 0.6 }), -0.08, 0.1, 0, { parent: meat, scale: [1.4, 0.8, 1] })
+    k.ball(0.07, k.mat('#8a4a2a', { rough: 0.6 }), 0.14, 0.08, 0.08, { parent: meat })
+    leg = k.group(0, 0, 0)
+    k.ball(0.08, k.mat('#9a5430', { rough: 0.6 }), 0, -0.02, 0.06, { parent: leg, scale: [1, 1.3, 1] })
+    rod(k, [0, 0.04, 0.06], [0, 0.18, 0.06], 0.014, k.mat('#ece2c8', { rough: 0.5 }), leg, 6)
+  }
+  return {
+    sets,
+    line,
+    pen,
+    cutlet,
+    smoke,
+    fat,
+    asparagus,
+    meat,
+    leg,
+  }
+}
+
 // ───────────── люди ─────────────
 
 /** Место куклы: точка, поворот, поза; y — уровень пола; frame — кадр говорящего вместо расчётного. */
@@ -1358,6 +1678,18 @@ const COR_FRAME = (x: number, w = 2.6): View3D => ({ at: [x, F2 + 1.15, 0.95], w
 const ROOM_FRAME: View3D = { at: [IV_MID, F2 + 1.1, -1.4], w: 2.2, h: 2.3, pitch: 8 }
 const STAIR_FRAME = (z: number): View3D => ({ at: [-6.5, stairY(z) + 1.0, z], w: 3.6, h: 3.4, yaw: 14, pitch: 6 })
 const CAB_FRAME: View3D = { at: [CAB_AT.x - 0.4, 1.7, CAB_AT.z], w: 3.4, h: 2.8, yaw: 168, pitch: 8 }
+/** Гл. XVII. Коля в щели — с конца у окна, поверх Лизы на матраце: он ходит к двери и обратно. */
+const KOL17: View3D = { at: [penMid(3) + 0.42, FM + 1.1, -1.0], w: 1.5, h: 1.8, yaw: 180, pitch: 24 }
+/** Лиза на матраце — от двери, сверху и левее Коли (он ходит по правую руку). */
+const LIZA17: View3D = { at: [penMid(3) - 0.08, FM + 0.72, -3.35], w: 1.2, h: 1.1, yaw: -8, pitch: 24 }
+/** Голубая шапочка на гвозде у левой фанеры — камера в щели, у правой стенки. */
+const CAP_FRAME: View3D = { at: [PEN_X[3] + 0.16, FM + 1.48, -1.5], w: 0.78, h: 0.68, yaw: 55, pitch: 10 }
+/** Лиза натягивает шапочку — с конца у окна (она лицом к окну, у двери). */
+const CAP_ON: View3D = { at: [penMid(3) - 0.1, FM + 1.3, -1.2], w: 1.2, h: 1.2, yaw: 180, pitch: 10 }
+/** Переулок: Лиза бежит от дверей розового домика вдоль тротуара (смотрим от посольской ограды). */
+const LANE_RUN: View3D = { at: [-1.2, YG + 0.9, -5.6], w: 7.6, h: 4.0, yaw: 180, pitch: 16 }
+/** Лиза уходит по проходу мезонина к винтовой лестнице. */
+const GO_FRAME: View3D = { at: [1.5, FM + 1.1, 0.8], w: 3.2, h: 2.5, pitch: 6 }
 
 const OSTAP_AT: Record<string, Spot> = {
   facade: sp(-1.2, -7.6, YG, 10, { armR: [40, -10, 60, -20], head: [0, -14, 0] }, { frame: LANE_FRAME(-0.7, -7.5) }),
@@ -1404,34 +1736,54 @@ const KOLYA_AT: Record<string, Spot> = {
   back: sp(penMid(3) + 0.12, -0.08, FM, -150, { armL: ARMS.down, armR: [70, -10, 40, -10] }, { frame: PASS_FRAME }),
   door: sp(penMid(3) + 0.1, 0.35, FM, 160, { armR: ARMS.wave }, { frame: PASS_FRAME }),
   lane: sp(-3.0, -6.2, YG, 40, { armL: ARMS.back, armR: ARMS.back }, { frame: LANE_FRAME(-2.6, -6.4) }),
-  pace: sp(penMid(3) + 0.4, -2.0, FM, 180, { armL: ARMS.back, armR: ARMS.back, head: [0, 14, 0] }, { frame: KOL_FRAME }),
+  // гл. XVII: ссора из-за вегетарианского обеда — Коля в Колькиной щели, Лиза на матраце
+  call: sp(penMid(3) + 0.36, -1.0, FM, 186, { armR: [56, -10, 40, -20], head: [0, 8, 0] }, { frame: KOL17 }),
+  pace: sp(penMid(3) + 0.36, -2.15, FM, 180, { armL: ARMS.back, armR: ARMS.back, head: [0, 10, 0] }, { frame: KOL17 }),
+  stop: sp(penMid(3) + 0.36, -1.5, FM, 200, { armL: ARMS.down, armR: ARMS.down, head: [-10, 4, 0], lean: -3 }, { frame: KOL17 }),
+  preach: sp(penMid(3) + 0.36, -1.85, FM, 196, { armL: [40, -20, 60, -20], armR: [130, 10, 40, 0], head: [0, -4, 0] }, { frame: KOL17 }),
+  dream: sp(penMid(3) + 0.36, -1.3, FM, 176, { armL: ARMS.down, armR: ARMS.down, head: [0, -26, 0] }, { frame: KOL17 }),
+  tolstoy: sp(penMid(3) + 0.36, -1.7, FM, 196, { armL: ARMS.down, armR: ARMS.chest, head: [0, 10, 0], bow: 6 }, { frame: KOL17 }),
+  listen: sp(penMid(3) + 0.15, -0.55, FM, 150, { armL: ARMS.down, armR: [140, 20, 150, 0], head: [0, 6, 22] }, { frame: KOL17 }),
 }
 
 const LIZA_AT: Record<string, Spot> = {
   mat: sp(penMid(3) + 0.25, -3.25, FM, -6, { ...SIT_MAT, head: [-12, 6, 0] }, { legs: 84, frame: KOL_FRAME }),
   talk: sp(penMid(3) + 0.25, -3.25, FM, 10, { ...SIT_MAT, armR: [40, -10, 60, -20], head: [-6, -4, 0] }, { legs: 84, frame: KOL_FRAME }),
   shout: sp(penMid(3) + 0.3, -3.2, FM, 80, { ...SIT_MAT, armL: [70, -20, 120, -60], armR: [40, 10, 40, 0], head: [10, -8, 0] }, { legs: 84, frame: KOL_FRAME }),
-  curl: sp(penMid(3) + 0.1, -3.4, FM, 0, { sit: true, seat: 0.3, bow: 30, armL: ARMS.lap, armR: ARMS.lap, head: [0, 20, 0] }, { legs: 30, frame: KOL_FRAME }),
-  cap: sp(penMid(3) + 0.1, -0.6, FM, 0, { armL: [150, -10, 120, 0], armR: [150, 10, 120, 0], head: [0, 10, 0] }, { frame: KOL_FRAME }),
+  curl: sp(penMid(3) - 0.05, -3.45, FM, 10, { sit: true, seat: 0.3, bow: 30, armL: ARMS.lap, armR: ARMS.lap, head: [0, 20, 0] }, { legs: 30, frame: LIZA17 }),
+  upright: sp(penMid(3) - 0.05, -3.45, FM, 14, { sit: true, seat: 0.3, bow: 4, armL: ARMS.lap, armR: [60, -14, 50, -20], head: [10, -6, 0] }, { legs: 30, frame: LIZA17 }),
+  lopal: sp(penMid(3) - 0.05, -3.4, FM, 18, { sit: true, seat: 0.3, bow: -4, armL: [110, -10, 100, 0], armR: [110, 10, 100, 0], head: [0, -10, 0] }, { legs: 30, frame: LIZA17 }),
+  cry: sp(penMid(3) - 0.05, -3.45, FM, 10, { sit: true, seat: 0.3, bow: 34, armL: [100, -30, 140, -40], armR: [100, -30, 140, -40], head: [0, 30, 0] }, { legs: 30, frame: LIZA17 }),
+}
+
+/** Лиза в голубой вязаной шапочке (гл. XVII): у гвоздя, в проходе, в переулке. */
+const LIZA_CAP_AT: Record<string, Spot> = {
+  cap: sp(penMid(3) - 0.12, -1.25, FM, 172, { armL: [160, -10, 120, 0], armR: [160, 10, 120, 0], head: [0, -6, 0] }, { frame: CAP_ON }),
+  go: sp(2.5, 0.95, FM, 90, { armL: ARMS.down, armR: ARMS.down, head: [0, 6, 0] }, { frame: GO_FRAME, from: [penMid(3) + 0.1, 0.4] }),
+  lane: sp(1.2, -5.65, YG + 0.15, 90, { bow: 8, head: [0, 8, 0] }, { frame: LANE_RUN, from: [DOOR_ST.x, -5.4] }),
 }
 
 /** Кадры соседей-говорящих: камера — в их пенале. */
 const NEIGHBOR_FRAMES: Record<string, View3D> = {
   levaya: PEN_FRAME(0, -3.0),
+  ivan: PEN_FRAME(0, -3.0),
   pen2: PEN_FRAME(1, -3.1, FM + 0.65),
   pen3: PEN_FRAME(2, -2.9, FM + 0.95),
 }
 
-function people(k: Kit, P: { views: Record<string, View3D>; mez: Mez; sec: Second; iv: Iv; cab: Cab; gate: THREE.Group }): void {
+function people(k: Kit, P: { views: Record<string, View3D>; mez: Mez; sec: Second; iv: Iv; cab: Cab; gate: THREE.Group; v17: Visions17 }): void {
   const ostap = doll(k, OSTAP_DANDY, 0, 0, { ...STAND })
   const ipp = doll(k, IPPOLIT_BALD_HAT, 0, 0, { ...STAND })
   const kolya = doll(k, KOLYA, 0, 0, { ...STAND })
   const liza = doll(k, LIZA, 0, 0, { ...STAND })
+  // гл. XVII: Лиза «поспешно с затылка на лоб натягивала голубую вязаную шапочку»
+  const lizaCap = doll(k, LIZA_CAP, 0, 0, { ...STAND })
   k.talker('ostap', ostap)
   k.talker('ipp', ipp)
   k.talker('kolya', kolya)
   k.talker('liza', liza)
-  for (const d of [ostap, ipp, kolya, liza]) d.root.visible = false
+  k.talker('liza', lizaCap)
+  for (const d of [ostap, ipp, kolya, liza, lizaCap]) d.root.visible = false
 
   // в пролётке: Остап ближе к зрителю (смотрим от посольства), Ипполит Матвеевич — дальше
   const C = P.cab
@@ -1468,6 +1820,9 @@ function people(k: Kit, P: { views: Record<string, View3D>; mez: Mez; sec: Secon
   k.talker('levaya', sosedka)
   k.talker('pen2', sonya)
   k.talker('pen3', spletnitsa)
+  k.talker('pen3', spletnik)
+  // гл. XVII: «— Много воли дано вашей сестре при советской власти, — сказали в крайнем слева пенале»
+  k.talker('ivan', ivan)
 
   // ── переулок: милиционер ходит, посольские играют в теннис ──
   const mil = doll(k, MILITSIONER, 2, LANE.far1 + 0.6, { ...STAND, armL: ARMS.back, armR: ARMS.back })
@@ -1511,7 +1866,7 @@ function people(k: Kit, P: { views: Record<string, View3D>; mez: Mez; sec: Secon
   type St = { cur: string; seq: number }
   const S = new Map<Doll, St>()
   const cur = new Map<Doll, Spot | null>()
-  for (const d of [ostap, ipp, kolya, liza]) S.set(d, { cur: '?', seq: 0 })
+  for (const d of [ostap, ipp, kolya, liza, lizaCap]) S.set(d, { cur: '?', seq: 0 })
   const floorOf = (s: Spot) => (s.y < F1 - 0.1 ? 'lane' : s.y < F2 - 0.4 ? 'g' : s.y < FM - 0.4 ? '2' : 'm')
   const go = (d: Doll, table: Record<string, Spot>, key: string | undefined) => {
     const st = S.get(d)!
@@ -1534,7 +1889,14 @@ function people(k: Kit, P: { views: Record<string, View3D>; mez: Mez; sec: Secon
     seatLegs(d, s.legs ?? (pose.sit ? 70 : 0))
     if (d === ipp) ipp.hat(!s.hat, 'R')
     const same = !!prev && !prev.lie && !lie && !pose.sit && !prev.pose?.sit && floorOf(prev) === floorOf(s) && Math.abs(prev.y - s.y) < 0.2 && Math.hypot(prev.x - s.x, prev.z - s.z) < 7
-    if (same && prev) {
+    if (s.from && !same) {
+      d.place(s.from[0], s.from[1], s.turn)
+      d.root.position.y = s.y
+      d.set({ ...pose, armL: ARMS.down, armR: ARMS.down, turn: s.turn })
+      void d.walkTo(s.x, s.z, d === lizaCap && s.y < F1 ? 2.0 : 1.0).then(() => {
+        if (S.get(d)!.seq === my) void d.pose({ ...pose, turn: s.turn }, 0.5)
+      })
+    } else if (same && prev) {
       d.root.position.y = s.y
       void d.pose({ ...STAND, armL: ARMS.down, armR: ARMS.down }, 0.3)
       void d.walkTo(s.x, s.z, 0.9).then(() => {
@@ -1548,7 +1910,7 @@ function people(k: Kit, P: { views: Record<string, View3D>; mez: Mez; sec: Secon
   }
 
   const frameSpeakers = (f: Flags) => {
-    for (const [id, d] of [['ostap', ostap], ['ipp', ipp], ['kolya', kolya], ['liza', liza]] as [string, Doll][]) {
+    for (const [id, d] of [['ostap', ostap], ['ipp', ipp], ['kolya', kolya], ['liza', lizaCap.root.visible ? lizaCap : liza]] as [string, Doll][]) {
       const s = cur.get(d)
       if (f[id] === 'cab') P.views[id] = CAB_FRAME
       else if (id === 'ostap' && (f.skel === '1' || f.skel === 'fall')) P.views[id] = { at: [SAFE.x + 0.5, F2 + 1.05, 0.75], w: 3.0, h: 2.5, pitch: 5 }
@@ -1585,7 +1947,41 @@ function people(k: Kit, P: { views: Record<string, View3D>; mez: Mez; sec: Secon
     go(ostap, OSTAP_AT, f.ostap)
     go(ipp, IPP_AT, f.ipp)
     go(kolya, KOLYA_AT, f.kolya)
-    go(liza, LIZA_AT, f.liza)
+    const capped = !!f.liza && !!LIZA_CAP_AT[f.liza]
+    go(liza, LIZA_AT, capped || f.liza === 'gone' ? undefined : f.liza)
+    go(lizaCap, LIZA_CAP_AT, capped ? f.liza : undefined)
+    P.mez.cap.visible = !capped && f.liza !== 'gone'
+    // гл. XVII: Коля ходит вдоль матраца, от его изголовья к двери и обратно
+    const myP = ++paceSeq
+    if (f.kolya === 'pace') {
+      const pts: P2[] = [
+        [penMid(3) + 0.36, -2.2],
+        [penMid(3) + 0.36, -0.75],
+      ]
+      const step = async (j: number): Promise<void> => {
+        if (myP !== paceSeq) return
+        const [x, z] = pts[j % 2]
+        await kolya.walkTo(x, z, 0.55)
+        if (myP !== paceSeq) return
+        await kolya.pose({ turn: j % 2 ? 180 : 0 }, 0.35)
+        if (myP !== paceSeq) return
+        await kolya.wait(0.35)
+        return step(j + 1)
+      }
+      void kolya.wait(0.9).then(() => step(1))
+    }
+    whisper = f.whisper === '1'
+    glee = f.glee === '1'
+    // видения
+    const vis = f.vision ?? ''
+    for (const [id, g] of Object.entries(P.v17.sets)) g.visible = vis === id || (id === 'tolstoy' && (vis === 'asparagus' || vis === 'meat'))
+    for (const d of vKolya) d.root.visible = false
+    vKolya[0].root.visible = vis === 'bureau'
+    vKolya[1].root.visible = vLiza.root.visible = vis === 'canteen'
+    tolstoy.root.visible = vis === 'asparagus' || vis === 'meat'
+    P.v17.asparagus.visible = vis === 'asparagus'
+    P.v17.meat.visible = P.v17.leg.visible = vis === 'meat'
+    visMode = vis
     // пролётка
     C.root.visible = !!f.cab || inCab
     ostapCab.root.visible = f.ostap === 'cab'
@@ -1658,6 +2054,74 @@ function people(k: Kit, P: { views: Record<string, View3D>; mez: Mez; sec: Secon
       c.cushion.visible = !ripped
     })
     frameSpeakers(f)
+  })
+
+  // ── гл. XVII: видения и соседи ──
+  const V = P.v17
+  const at = (v: V3, x: number, z: number): [number, number] => [v[0] + x, v[2] + z]
+  const vKolya = [
+    doll(k, KOLYA, ...at(V17.bureau, 0.05, -0.05), { ...STAND, turn: 120, bow: 22, armR: [70, -6, 30, -10], armL: [40, -10, 50, -20], head: [0, 20, 0] }),
+    doll(k, KOLYA, ...at(V17.canteen, -0.82, -0.25), { sit: true, seat: 0.49, turn: 90, bow: 10, armR: [60, -6, 50, -20], armL: ARMS.lap, head: [0, 14, 0] }),
+  ]
+  vKolya[0].root.position.y = V17.bureau[1]
+  vKolya[1].root.position.y = V17.canteen[1]
+  seatLegs(vKolya[1], 70)
+  const vLiza = doll(k, LIZA_CAP, ...at(V17.canteen, 0.42, -0.25), { sit: true, seat: 0.49, turn: -90, bow: 8, armL: [60, -6, 50, -20], armR: ARMS.lap, head: [0, 10, 0] })
+  vLiza.root.position.y = V17.canteen[1]
+  seatLegs(vLiza, 70)
+  const tolstoy = doll(k, TOLSTOY, ...at(V17.tolstoy, 0.3, -0.62), { sit: true, seat: 0.48, turn: 0, bow: 6, armL: [50, -10, 40, -20], armR: [70, -10, 90, -30], head: [0, 6, 0] })
+  tolstoy.root.position.y = V17.tolstoy[1]
+  seatLegs(tolstoy, 70)
+  tolstoy.armR.c.add(V.leg)
+  V.leg.position.set(0, -0.06, 0.04)
+  // спаржа в руке графа
+  const spear = k.cyl(0.008, 0.01, 0.2, k.mat('#7a9a5a', { rough: 0.7 }), 0, -0.04, 0.03, { parent: tolstoy.armR.c, rx: 70, seg: 5, cast: false })
+  for (const d of [...vKolya, vLiza, tolstoy]) d.root.visible = false
+  let paceSeq = 0
+  let whisper = false
+  let glee = false
+  let visMode = ''
+  k.anim((t) => {
+    // рейсфедер тянет линию
+    if (visMode === 'bureau') {
+      const q = (t * 0.3) % 1
+      V.line.scale.x = Math.max(0.01, q)
+      V.pen.position.x = -0.5 + q
+    }
+    // котлета шипит, булькает, пускает пряный дым
+    if (visMode === 'cutlet') {
+      V.cutlet.position.y = 0.92 + Math.abs(Math.sin(t * 2.2)) * 0.05
+      V.cutlet.rotation.z = Math.sin(t * 1.7) * 0.05
+      V.fat.forEach((b, i) => b.scale.setScalar(0.6 + Math.abs(Math.sin(t * 6 + i * 1.7)) * 0.9))
+      V.smoke.forEach((sm, i) => {
+        const q = (t * 0.32 + i / V.smoke.length) % 1
+        sm.position.set(Math.sin(q * 5 + i) * 0.25, 1.0 + q * 1.4, 0.12 + Math.cos(q * 4 + i) * 0.1)
+        const sc = 0.25 + q * 0.7
+        sm.scale.set(sc, sc, 1)
+        sm.material.opacity = 0.45 * Math.sin(q * Math.PI)
+      })
+    }
+    // граф ест: спаржу — чинно, мясо — «лопал, лопал, лопал!»
+    if (visMode === 'asparagus' || visMode === 'meat') {
+      const fast = visMode === 'meat'
+      const q = Math.max(0, Math.sin(t * (fast ? 4.2 : 1.6)))
+      tolstoy.v.armR0 = 70 + q * (fast ? 60 : 45)
+      tolstoy.v.armR2 = 90 + q * 40
+      tolstoy.v.headX = 6 - q * (fast ? 10 : 4)
+      if (fast && q > 0.8) tolstoy.say(0.2)
+      spear.visible = !fast
+    }
+    // соседи прильнули к фанере / ликуют
+    if (whisper || glee) {
+      spletnitsa.v.headZ = 18 + (glee ? Math.sin(t * 7) * 10 : 0)
+      spletnik.v.armR0 = glee ? 90 + Math.sin(t * 8) * 30 : 70
+      ivan.v.headZ = whisper ? 18 : Math.sin(t * 5) * 8
+      ivan.v.armL0 = glee ? 60 + Math.max(0, Math.sin(t * 9)) * 30 : 50
+      ivan.v.armR0 = glee ? 60 + Math.max(0, Math.sin(t * 9 + 1)) * 30 : 50
+      sosedka.v.headY = glee ? Math.sin(t * 4) * 20 : 30
+      sosedka.v.armR0 = glee ? 120 + Math.sin(t * 6) * 25 : sosedka.v.armR0
+      if (glee && Math.sin(t * 5) > 0.5) sosedka.say(0.2)
+    }
   })
 
   // ── эффекты: фанера трясётся, касса вздрагивает ──
@@ -1758,6 +2222,18 @@ const times: Record<string, TimePreset> = {
     paper: '#f2e2c0',
     vignette: 0.44,
   },
+  // видения гл. XVII: светлая дымка, солнце спереди — над двором, где висят «студии» видений
+  dream: {
+    sky: ['#e8dcc4', '#efe4cc', '#f4ead4'],
+    sun: { dir: [0.25, 0.75, 0.62], color: '#fff6e4', power: 2.6 },
+    hemi: { sky: '#f6eedc', ground: '#a89070', power: 1.4 },
+    fog: { color: '#efe4cc', density: 0.003 },
+    exposure: 1.25,
+    sat: 0.42,
+    ink: '#20160e',
+    paper: '#f2e2c0',
+    vignette: 0.62,
+  },
   // «совершенно темный коридор»: свет — с лестницы и от спички
   dark: {
     sky: ['#3a3e44', '#4a4c4e', '#5a5856'],
@@ -1804,7 +2280,7 @@ export const shvarts3d: Scene3D = {
   title: 'Общежитие имени монаха Бертольда Шварца',
   fov: 30,
   shadow: { center: [0, 4.2, -2.4], size: 13 },
-  cast: [OSTAP_DANDY, IPPOLIT_BALD_HAT, KOLYA, LIZA, SOSEDKA, IVAN_ANDREEVICH, SONYA, SPLETNITSA, SPLETNIK, ZVEREV, ZVEREVA, EKSHIMIK, EKSHIMICHKA, NOVICHOK, BEREMENNAYA, MILITSIONER, TENNIS1, TENNIS2, IZVOZCHIK16],
+  cast: [OSTAP_DANDY, IPPOLIT_BALD_HAT, KOLYA, LIZA, LIZA_CAP, TOLSTOY, SOSEDKA, IVAN_ANDREEVICH, SONYA, SPLETNITSA, SPLETNIK, ZVEREV, ZVEREVA, EKSHIMIK, EKSHIMICHKA, NOVICHOK, BEREMENNAYA, MILITSIONER, TENNIS1, TENNIS2, IZVOZCHIK16],
   beasts: [CAB_HORSE],
   defaultTime: 'day',
   times,
@@ -1818,7 +2294,8 @@ export const shvarts3d: Scene3D = {
     const yd = yard(k, M)
     lan = lane(k, M)
     const c = cab(k, CAB_AT.x, CAB_AT.z, 0)
-    people(k, { views: shvarts3d.views, mez, sec, iv, cab: c, gate: yd.gate })
+    const v17 = visions17(k, M)
+    people(k, { views: shvarts3d.views, mez, sec, iv, cab: c, gate: yd.gate, v17 })
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(shvarts3d.hotspots)) k.ball(0.03, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
     // подсветка разреза со двора: этажи, мезонин; свет с лестницы в тёмном коридоре
@@ -1879,6 +2356,17 @@ export const shvarts3d: Scene3D = {
     sleep: { at: [IV_MID, F2 + 0.35, -2.3], w: 2.0, h: 1.8, pitch: 20 },
     cushion: { at: [IV_MID - 0.08, F2 + 0.1, -4.0], w: 0.9, h: 0.7, pitch: 38 },
     chairs: { at: [IV_MID, F2 + 0.7, -2.2], w: 2.0, h: 2.0, pitch: 12 },
+    // гл. XVII
+    quarrel: { at: [penMid(3) + 0.08, FM + 0.6, -2.15], w: 1.9, h: 2.5, pitch: 52 },
+    cap: CAP_FRAME,
+    lanerun: LANE_RUN,
+    bureau: { at: [V17.bureau[0] + 0.1, V17.bureau[1] + 1.25, V17.bureau[2] - 0.3], w: 3.4, h: 2.4, pitch: 6 },
+    budget: { at: [V17.bureau[0] - 1.25, V17.bureau[1] + 1.75, V17.bureau[2] - 1.5], w: 1.3, h: 1.0, pitch: 0 },
+    canteen: { at: [V17.canteen[0], V17.canteen[1] + 1.25, V17.canteen[2] - 0.3], w: 3.4, h: 2.5, pitch: 6 },
+    menu: { at: [V17.canteen[0] + 1.55, V17.canteen[1] + 1.7, V17.canteen[2] - 1.5], w: 1.0, h: 1.2, pitch: 0 },
+    cutlet: { at: [V17.cutlet[0] + 0.1, V17.cutlet[1] + 0.95, V17.cutlet[2] - 0.3], w: 2.4, h: 1.75, pitch: 16 },
+    tolstoy: { at: [V17.tolstoy[0] + 0.3, V17.tolstoy[1] + 1.1, V17.tolstoy[2] - 0.15], w: 2.4, h: 1.8, pitch: 8 },
+    ivan: PEN_FRAME(0, -3.0),
     // говорящие — пересчитываются по флагам
     ostap: { at: [0, FM + 1.1, 0.8], w: 2.4, h: 2.0 },
     ipp: { at: [0, FM + 1.1, 0.8], w: 2.4, h: 2.0 },
@@ -1904,5 +2392,9 @@ export const shvarts3d: Scene3D = {
     embassy: [(TOWER.x0 + TOWER.x1) / 2, 5.0, TOWER.z0],
     spiral: [SP.x, F2 + 1.4, SP.z + 0.3],
     chairs: [IV_MID, F2 + 0.6, -2.2],
+    cap: [PEN_X[3] + 0.1, FM + 1.52, -1.5],
+    budget: [V17.bureau[0] - 1.25, V17.bureau[1] + 1.75, V17.bureau[2] - 1.48],
+    menu: [V17.canteen[0] + 1.55, V17.canteen[1] + 1.7, V17.canteen[2] - 1.48],
+    cutlet: [V17.cutlet[0], V17.cutlet[1] + 0.98, V17.cutlet[2] + 0.12],
   },
 }
