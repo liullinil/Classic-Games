@@ -54,6 +54,12 @@
 //           фигура»); liza = meet20 (в шапочке — спустилась к кассе); ostap = stare20 («рассматривал… но ничего не
 //           сказал»); pfefer = walk | ask | crawl — «искатель Пфеферкорнов»; passers = 1 — жильцы идут по коридору;
 //           gram = 1 — граммофоны в пеналах; vision = spain (серенада) | kasha (рисовая кашица и сено) — время dream.
+//   гл. XXI (parts/shvarts21.ts, время evening): spring = 1 (весна: створки, горшки, керосиновые лампочки) | singer = 1 |
+//           kot = 1 | ivwin = open | agents = whistle | 4 | 6 | pay | bloknot = 1 | zapas = 1;
+//           ostap = walk21 | egg21 | window21 | shout21 | room21 | boys21 | pay21 | comb21; ipp = walk21 | greet21 | hit21 |
+//           elbow21 | fence21 | room21 | duel21 | sit21; kolya = pace21 | greet21 | hit21 | slap21 | neck21 | pocket21 | away21;
+//           эффекты punch21, slap21, neck21, whistle; виды vrazhek21, okna21, singer, kot, stall21, ograda, window21, room21,
+//           whistle21, boys21, ag0…ag5, bloknot, zapas; говорящие besp, malch, gonets.
 // Эффекты: shake — «Все фанерное сооружение затряслось»; clang — удар о кассу (касса вздрагивает).
 // Виды говорящих (ostap, ipp, kolya, liza, levaya, pen2, pen3) следуют за куклой: при смене флагов кадр пересчитывается.
 // Виды мест: wide, yard, chem, gate, facade, sign, cab, lane, fence, embassy, tennis, lamp, stairs, corridor, snore, safe,
@@ -79,6 +85,7 @@ import { chairMats, gambsChair, type GambsParts } from './parts/gambs'
 import { newsTex, seatLegs, suitcaseInHand } from './parts/luggage'
 import { drape, rod, soft, taper, type P2 } from './parts/shapes'
 import { SHVARTS20_CAST, SHVARTS20_VIEWS, shvarts20 } from './parts/shvarts20'
+import { SHVARTS21_CAST, SHVARTS21_VIEWS, shvarts21, spots21 } from './parts/shvarts21'
 
 const D2R = Math.PI / 180
 const INK = '#1c1915'
@@ -557,6 +564,9 @@ function plyDoor(k: Kit, parent: THREE.Object3D, w: number, h: number, M: Mats, 
 
 interface Shell {
   litWindows: THREE.Mesh[]
+  /** Окно Иванопуло — рама со стеклом отдельно (гл. XXI: окно распахивают) и вечерний свет в нём. */
+  ivSash: THREE.Group
+  ivLit: THREE.Mesh
 }
 
 function shell(k: Kit, M: Mats): Shell {
@@ -589,7 +599,9 @@ function shell(k: Kit, M: Mats): Shell {
   surround(DOOR_ST.x, F1, DOOR_ST.w, DOOR_ST.h)
   // рамы и стёкла
   for (const x of WIN1) sash(k, x, 0.85, 0.9, 1.5, ZB, T, M.frame, M.glass, g, { cols: 2, rows: 3 })
-  for (const x of WIN2) sash(k, x, F2 + 0.85, 0.86, 1.55, ZB, T, M.frame, M.glass, g, { cols: 2, rows: 3 })
+  const ivSash = k.group()
+  for (const x of WIN2) sash(k, x, F2 + 0.85, 0.86, 1.55, ZB, T, M.frame, M.glass, x === IV_WIN.x ? ivSash : g, { cols: 2, rows: 3 })
+  k.bake(ivSash)
   // окна в левой стене
   for (const [z, y] of [[-2.17, F2 + 0.9], [-0.77, 0.9]] as const) {
     const sg = k.group(XL - T / 2, 0, z, { parent: g, ry: 90 })
@@ -717,7 +729,7 @@ function shell(k: Kit, M: Mats): Shell {
     const p = k.litPane(0.78, 1.42, x, y, ZB - T / 2 + 0.02, ['evening', 'night'], { color: '#f0c070', ry: 180 })
     litWindows.push(p)
   }
-  return { litWindows }
+  return { litWindows, ivSash, ivLit: litWindows[WIN2.indexOf(IV_WIN.x)] }
 }
 
 /** Полукруглое окно (точки контура) с плоским низом на высоте v (в координатах фронтона). */
@@ -1781,6 +1793,12 @@ const LIZA_CAP_AT: Record<string, Spot> = {
   meet20: sp(SAFE.x + 0.85, 1.0, F2, -90, { armL: [30, -10, 40, 0], armR: [40, 10, 60, -20], head: [0, 10, 0] }, { frame: MEET20, from: [SP.x - 0.1, 0.55] }),
 }
 
+// гл. XXI: Сивцев Вражек весенним вечером, побои у розового домика, окно Иванопуло, донесения (parts/shvarts21.ts)
+const S21 = spots21({ YG, F2, ivMid: IV_MID, ivWinY0: IV_WIN.y0, iv0: IV0, ZB, lamp: LAMP, fenceZ: LANE.fence })
+Object.assign(OSTAP_AT, S21.ostap)
+Object.assign(IPP_AT, S21.ipp)
+Object.assign(KOLYA_AT, S21.kolya)
+
 /** Кадры соседей-говорящих: камера — в их пенале. */
 const NEIGHBOR_FRAMES: Record<string, View3D> = {
   levaya: PEN_FRAME(0, -3.0),
@@ -1789,7 +1807,7 @@ const NEIGHBOR_FRAMES: Record<string, View3D> = {
   pen3: PEN_FRAME(2, -2.9, FM + 0.95),
 }
 
-function people(k: Kit, P: { views: Record<string, View3D>; mez: Mez; sec: Second; iv: Iv; cab: Cab; gate: THREE.Group; v17: Visions17 }): void {
+function people(k: Kit, P: { views: Record<string, View3D>; mez: Mez; sec: Second; iv: Iv; cab: Cab; gate: THREE.Group; v17: Visions17 }): { ostap: Doll; ipp: Doll; kolya: Doll } {
   const ostap = doll(k, OSTAP_DANDY, 0, 0, { ...STAND })
   const ipp = doll(k, IPPOLIT_BALD_HAT, 0, 0, { ...STAND })
   const kolya = doll(k, KOLYA, 0, 0, { ...STAND })
@@ -2220,6 +2238,7 @@ function people(k: Kit, P: { views: Record<string, View3D>; mez: Mez; sec: Secon
     // флаг посольства колышется
     lan.flag.rotation.y = Math.sin(t * 1.3) * 0.25
   })
+  return { ostap, ipp, kolya }
 }
 
 let lan: Lane
@@ -2298,7 +2317,7 @@ export const shvarts3d: Scene3D = {
   title: 'Общежитие имени монаха Бертольда Шварца',
   fov: 30,
   shadow: { center: [0, 4.2, -2.4], size: 13 },
-  cast: [OSTAP_DANDY, IPPOLIT_BALD_HAT, KOLYA, LIZA, LIZA_CAP, TOLSTOY, SOSEDKA, IVAN_ANDREEVICH, SONYA, SPLETNITSA, SPLETNIK, ZVEREV, ZVEREVA, EKSHIMIK, EKSHIMICHKA, NOVICHOK, BEREMENNAYA, MILITSIONER, TENNIS1, TENNIS2, IZVOZCHIK16, ...SHVARTS20_CAST],
+  cast: [OSTAP_DANDY, IPPOLIT_BALD_HAT, KOLYA, LIZA, LIZA_CAP, TOLSTOY, SOSEDKA, IVAN_ANDREEVICH, SONYA, SPLETNITSA, SPLETNIK, ZVEREV, ZVEREVA, EKSHIMIK, EKSHIMICHKA, NOVICHOK, BEREMENNAYA, MILITSIONER, TENNIS1, TENNIS2, IZVOZCHIK16, ...SHVARTS20_CAST, ...SHVARTS21_CAST],
   beasts: [CAB_HORSE],
   defaultTime: 'day',
   times,
@@ -2313,11 +2332,16 @@ export const shvarts3d: Scene3D = {
     lan = lane(k, M)
     const c = cab(k, CAB_AT.x, CAB_AT.z, 0)
     const v17 = visions17(k, M)
-    people(k, { views: shvarts3d.views, mez, sec, iv, cab: c, gate: yd.gate, v17 })
+    const dolls = people(k, { views: shvarts3d.views, mez, sec, iv, cab: c, gate: yd.gate, v17 })
     // гл. XX: искатель Пфеферкорнов, жильцы в коридоре, граммофоны, видения серенады
     const s20 = shvarts20(k, { F2, FM, safeX: SAFE.x, penX: PEN_X, ivX: IV0, stairX: ST.x1 + 0.3 }, shvarts3d.views)
     k.flagHooks.push(s20.flags)
     k.anim(s20.tick)
+    // гл. XXI: весенний вечер, толстяк у окна, кот, распахнутое окно Иванопуло, агенты Остапа, блокнот
+    const s21 = shvarts21(k, { YG, F1, F2, ZB, T, ivMid: IV_MID, ivWin: IV_WIN, iv0: IV0, xr: XR, win1: WIN1, lamp: LAMP, stall: STALL, fenceZ: LANE.fence, ivSash: sh.ivSash, ivLit: sh.ivLit }, shvarts3d.views)
+    k.flagHooks.push(s21.flags)
+    k.anim(s21.tick)
+    s21.attach(dolls)
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(shvarts3d.hotspots)) k.ball(0.03, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
     // подсветка разреза со двора: этажи, мезонин; свет с лестницы в тёмном коридоре
@@ -2393,6 +2417,8 @@ export const shvarts3d: Scene3D = {
     wait20: WAIT20,
     meet20: MEET20,
     ...SHVARTS20_VIEWS,
+    // гл. XXI (остальные дописывает parts/shvarts21.ts)
+    ...SHVARTS21_VIEWS,
     // говорящие — пересчитываются по флагам
     ostap: { at: [0, FM + 1.1, 0.8], w: 2.4, h: 2.0 },
     ipp: { at: [0, FM + 1.1, 0.8], w: 2.4, h: 2.0 },
@@ -2422,5 +2448,10 @@ export const shvarts3d: Scene3D = {
     budget: [V17.bureau[0] - 1.25, V17.bureau[1] + 1.75, V17.bureau[2] - 1.48],
     menu: [V17.canteen[0] + 1.55, V17.canteen[1] + 1.7, V17.canteen[2] - 1.48],
     cutlet: [V17.cutlet[0], V17.cutlet[1] + 0.98, V17.cutlet[2] + 0.12],
+    // гл. XXI
+    bloknot: [IV_WIN.x - 0.12, IV_WIN.y0 + 0.03, ZB + 0.2],
+    zapas: [XR - 0.14, F2 + 0.4, -3.0],
+    ograda: [1.25, YG + 1.2, LANE.fence],
+    okna21: [WIN1[4], 0.9, ZB - T - 0.12],
   },
 }
