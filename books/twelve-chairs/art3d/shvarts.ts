@@ -50,6 +50,10 @@
 //           whisper = 1 — соседи прильнули к фанере; glee = 1 — «В пеналах громко ликовали»;
 //           vision = bureau (чертежное бюро «Техносила») | canteen (столовая «Не укради») | cutlet («обширная свиная
 //           котлета») | asparagus («граф ел спаржу») | meat («лопал, лопал, лопал!») — видения (время dream).
+//   гл. XX (parts/shvarts20.ts): ipp = wait20 (ждёт Лизу у несгораемой кассы) | wreck20 (у Иванопуло, «измочаленная
+//           фигура»); liza = meet20 (в шапочке — спустилась к кассе); ostap = stare20 («рассматривал… но ничего не
+//           сказал»); pfefer = walk | ask | crawl — «искатель Пфеферкорнов»; passers = 1 — жильцы идут по коридору;
+//           gram = 1 — граммофоны в пеналах; vision = spain (серенада) | kasha (рисовая кашица и сено) — время dream.
 // Эффекты: shake — «Все фанерное сооружение затряслось»; clang — удар о кассу (касса вздрагивает).
 // Виды говорящих (ostap, ipp, kolya, liza, levaya, pen2, pen3) следуют за куклой: при смене флагов кадр пересчитывается.
 // Виды мест: wide, yard, chem, gate, facade, sign, cab, lane, fence, embassy, tennis, lamp, stairs, corridor, snore, safe,
@@ -57,6 +61,7 @@
 //   mattress, zverev, primus, pen1, pen2v, pen3v, ivdoor, note, room, wall, window, sill, sleep, cushion, chairs;
 //   гл. XVII: quarrel (Колькина щель сверху: Лиза на матраце, Коля ходит), cap (шапочка на гвозде), lanerun (Лиза бежит
 //   по переулку), bureau, budget, canteen, menu, cutlet, tolstoy (видения); говорящий ivan — крайний пенал слева.
+//   гл. XX: wait20, meet20, smell, gram, spain, balcony, kasha; говорящий pfefer.
 // Кадры в пеналах снимаются изнутри пенала (камера у двери или у окна): фанера ближнего фасада — за камерой.
 // (Разработка: ?hotdbg — красные бусины на местах меток.)
 
@@ -73,6 +78,7 @@ import { hole, rep, room, sash, slab, tm, wallX, wallZ } from './parts/cutaway'
 import { chairMats, gambsChair, type GambsParts } from './parts/gambs'
 import { newsTex, seatLegs, suitcaseInHand } from './parts/luggage'
 import { drape, rod, soft, taper, type P2 } from './parts/shapes'
+import { SHVARTS20_CAST, SHVARTS20_VIEWS, shvarts20 } from './parts/shvarts20'
 
 const D2R = Math.PI / 180
 const INK = '#1c1915'
@@ -1691,6 +1697,11 @@ const LANE_RUN: View3D = { at: [-1.2, YG + 0.9, -5.6], w: 7.6, h: 4.0, yaw: 180,
 /** Лиза уходит по проходу мезонина к винтовой лестнице. */
 const GO_FRAME: View3D = { at: [1.5, FM + 1.1, 0.8], w: 3.2, h: 2.5, pitch: 6 }
 
+/** Гл. XX: Ипполит Матвеевич у кассы в темноте; Лиза спускается к нему; Остап у Иванопуло. */
+const WAIT20: View3D = { at: [SAFE.x - 0.5, F2 + 1.2, 0.95], w: 1.9, h: 1.7, yaw: 10, pitch: 4 }
+const MEET20: View3D = { at: [SAFE.x + 0.55, F2 + 1.2, 0.95], w: 3.0, h: 2.1, pitch: 4 }
+const STARE20: View3D = { at: [IV_MID + 0.32, F2 + 1.5, -2.15], w: 1.2, h: 1.1, yaw: 6, pitch: 6 }
+
 const OSTAP_AT: Record<string, Spot> = {
   facade: sp(-1.2, -7.6, YG, 10, { armR: [40, -10, 60, -20], head: [0, -14, 0] }, { frame: LANE_FRAME(-0.7, -7.5) }),
   lane: sp(-1.5, -6.9, YG, 20, { armL: ARMS.back, armR: ARMS.back }, { frame: LANE_FRAME(-1.2, -7.0) }),
@@ -1708,6 +1719,8 @@ const OSTAP_AT: Record<string, Spot> = {
   room: sp(IV_MID + 0.15, -0.9, F2, 170, { armL: [30, 10, 80, -40], armR: ARMS.down, head: [0, -6, 0] }, { frame: ROOM_FRAME }),
   window: sp(IV_MID + 0.1, -3.9, F2, 180, { armL: ARMS.back, armR: ARMS.back }, { frame: { at: [IV_MID, F2 + 1.3, -3.6], w: 1.9, h: 1.9, pitch: 4 } }),
   sleep: sp(IV_MID + 0.12, -0.15, F2 + 0.14, 30, { armL: [20, 10, 30, 0], armR: [60, -20, 110, -60] }, { lie: true, frame: { at: [IV_MID, F2 + 0.35, -2.3], w: 2.0, h: 1.8, pitch: 20 } }),
+  // гл. XX: «Остап долго, с удивлением, рассматривал измочаленную фигуру Ипполита Матвеевича, но ничего не сказал»
+  stare20: sp(IV_MID + 0.36, -2.15, F2, -60, { armL: ARMS.crossed, armR: ARMS.crossedB, head: [-8, 6, 0] }, { frame: STARE20 }),
 }
 
 const IPP_AT: Record<string, Spot> = {
@@ -1728,6 +1741,9 @@ const IPP_AT: Record<string, Spot> = {
   window: sp(IV_MID - 0.2, -3.5, F2, 170, { armL: ARMS.back }, { frame: { at: [IV_MID, F2 + 1.3, -3.4], w: 1.9, h: 1.9, pitch: 4 } }),
   sill: sp(IV_MID, -3.9, F2, 180, { sit: true, seat: 0.5, bow: 18, armL: [60, -10, 60, -20], armR: [60, -10, 60, -20] }, { frame: { at: [IV_MID, F2 + 1.1, -3.7], w: 1.7, h: 1.6, pitch: 10 } }),
   sleep: sp(IV_MID - 0.08, -2.35, F2 + 0.14, -20, { armL: ARMS.lap, armR: ARMS.lap }, { lie: true, frame: { at: [IV_MID, F2 + 0.35, -2.3], w: 2.0, h: 1.8, pitch: 20 } }),
+  // гл. XX: занял позицию у несгораемой кассы — ждёт; наутро — «измочаленная фигура» у Иванопуло
+  wait20: sp(SAFE.x - 0.6, 0.95, F2, 100, { lean: 3, armL: ARMS.chest, armR: [50, 14, 50, -20], head: [18, 8, 0] }, { frame: WAIT20, hat: true }),
+  wreck20: sp(IV_MID - 0.34, -1.45, F2, 120, { bow: 16, lean: -5, armL: ARMS.down, armR: [20, 10, 40, 0], head: [0, 24, 6] }, { frame: ROOM_FRAME, hat: true }),
 }
 
 const KOLYA_AT: Record<string, Spot> = {
@@ -1761,6 +1777,8 @@ const LIZA_CAP_AT: Record<string, Spot> = {
   cap: sp(penMid(3) - 0.12, -1.25, FM, 172, { armL: [160, -10, 120, 0], armR: [160, 10, 120, 0], head: [0, -6, 0] }, { frame: CAP_ON }),
   go: sp(2.5, 0.95, FM, 90, { armL: ARMS.down, armR: ARMS.down, head: [0, 6, 0] }, { frame: GO_FRAME, from: [penMid(3) + 0.1, 0.4] }),
   lane: sp(1.2, -5.65, YG + 0.15, 90, { bow: 8, head: [0, 8, 0] }, { frame: LANE_RUN, from: [DOOR_ST.x, -5.4] }),
+  // гл. XX: «Только к девяти часам пришла Лиза» — спускается по винтовой лестнице к кассе
+  meet20: sp(SAFE.x + 0.85, 1.0, F2, -90, { armL: [30, -10, 40, 0], armR: [40, 10, 60, -20], head: [0, 10, 0] }, { frame: MEET20, from: [SP.x - 0.1, 0.55] }),
 }
 
 /** Кадры соседей-говорящих: камера — в их пенале. */
@@ -2280,7 +2298,7 @@ export const shvarts3d: Scene3D = {
   title: 'Общежитие имени монаха Бертольда Шварца',
   fov: 30,
   shadow: { center: [0, 4.2, -2.4], size: 13 },
-  cast: [OSTAP_DANDY, IPPOLIT_BALD_HAT, KOLYA, LIZA, LIZA_CAP, TOLSTOY, SOSEDKA, IVAN_ANDREEVICH, SONYA, SPLETNITSA, SPLETNIK, ZVEREV, ZVEREVA, EKSHIMIK, EKSHIMICHKA, NOVICHOK, BEREMENNAYA, MILITSIONER, TENNIS1, TENNIS2, IZVOZCHIK16],
+  cast: [OSTAP_DANDY, IPPOLIT_BALD_HAT, KOLYA, LIZA, LIZA_CAP, TOLSTOY, SOSEDKA, IVAN_ANDREEVICH, SONYA, SPLETNITSA, SPLETNIK, ZVEREV, ZVEREVA, EKSHIMIK, EKSHIMICHKA, NOVICHOK, BEREMENNAYA, MILITSIONER, TENNIS1, TENNIS2, IZVOZCHIK16, ...SHVARTS20_CAST],
   beasts: [CAB_HORSE],
   defaultTime: 'day',
   times,
@@ -2296,6 +2314,10 @@ export const shvarts3d: Scene3D = {
     const c = cab(k, CAB_AT.x, CAB_AT.z, 0)
     const v17 = visions17(k, M)
     people(k, { views: shvarts3d.views, mez, sec, iv, cab: c, gate: yd.gate, v17 })
+    // гл. XX: искатель Пфеферкорнов, жильцы в коридоре, граммофоны, видения серенады
+    const s20 = shvarts20(k, { F2, FM, safeX: SAFE.x, penX: PEN_X, ivX: IV0, stairX: ST.x1 + 0.3 }, shvarts3d.views)
+    k.flagHooks.push(s20.flags)
+    k.anim(s20.tick)
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(shvarts3d.hotspots)) k.ball(0.03, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
     // подсветка разреза со двора: этажи, мезонин; свет с лестницы в тёмном коридоре
@@ -2367,6 +2389,10 @@ export const shvarts3d: Scene3D = {
     cutlet: { at: [V17.cutlet[0] + 0.1, V17.cutlet[1] + 0.95, V17.cutlet[2] - 0.3], w: 2.4, h: 1.75, pitch: 16 },
     tolstoy: { at: [V17.tolstoy[0] + 0.3, V17.tolstoy[1] + 1.1, V17.tolstoy[2] - 0.15], w: 2.4, h: 1.8, pitch: 8 },
     ivan: PEN_FRAME(0, -3.0),
+    // гл. XX (высоты дописывает parts/shvarts20.ts)
+    wait20: WAIT20,
+    meet20: MEET20,
+    ...SHVARTS20_VIEWS,
     // говорящие — пересчитываются по флагам
     ostap: { at: [0, FM + 1.1, 0.8], w: 2.4, h: 2.0 },
     ipp: { at: [0, FM + 1.1, 0.8], w: 2.4, h: 2.0 },

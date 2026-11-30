@@ -63,6 +63,16 @@ export const shvarts = stub(
     'cutlet',
     'tolstoy',
     'ivan',
+    // гл. XX
+    'wait20',
+    'meet20',
+    'smell',
+    'pfefer',
+    'gram',
+    'spain',
+    'balcony',
+    'kasha',
+    'out20',
   ],
   ['sign', 'safe', 'key', 'skeleton', 'mattress', 'primus', 'door', 'note', 'wall', 'window', 'cushion', 'tennis', 'embassy', 'spiral', 'chairs', 'cap', 'budget', 'menu', 'cutlet'],
 )
