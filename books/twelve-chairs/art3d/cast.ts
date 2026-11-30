@@ -673,7 +673,8 @@ export const ERNEST: DollLook = {
 export const ERNEST_NAKED: DollLook = {
   ...ERNEST,
   id: 'ernest-naked',
-  outfit: { top: 'shirt', coat: '#e0b898', legs: '#e0b898', boots: '#d8ae8e', bootH: 0 },
+  // без пуговиц и ворота толстовки — они проступили бы на голом теле
+  outfit: { top: 'shirt', coat: '#e0b898', shirt: '#e0b898', buttons: '#e0b898', legs: '#e0b898', boots: '#d8ae8e', bootH: 0 },
 }
 
 /**

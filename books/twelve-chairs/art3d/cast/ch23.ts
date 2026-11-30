@@ -28,11 +28,7 @@ export const IZNUR_SHIRT: DollLook = {
  * «…взрослый усатый человек с высшим образованием, абсолютно голый и покрытый шевелящейся еще мыльной пеной».
  * Как ERNEST_NAKED, но без пуговиц и ворота толстовки (они бы проступили на голом теле); пену добавляет сцена.
  */
-export const ERNEST_BARE: DollLook = {
-  ...ERNEST_NAKED,
-  id: 'ernest-bare',
-  outfit: { ...ERNEST_NAKED.outfit, shirt: '#e0b898', buttons: '#e0b898' },
-}
+export const ERNEST_BARE: DollLook = ERNEST_NAKED
 
 // ───────────── автобус № 6 ─────────────
 
