@@ -17,6 +17,11 @@ export interface View3D {
   /** Поворот камеры вокруг цели, градусы. */
   yaw?: number
   pitch?: number
+  /**
+   * Ближняя граница видимости, м. По умолчанию — четверть расстояния до цели (точнее глубина, меньше мерцания);
+   * у дальнего вида это срезает передний план — тогда задай её явно.
+   */
+  near?: number
 }
 
 export interface TimePreset {
@@ -61,6 +66,11 @@ export interface Scene3D {
    * сдвиги повторяет сразу, большие проходит переездом. Без этого вид читается один раз, в момент показа.
    */
   liveViews?: boolean
+  /**
+   * Тени — вокруг текущего вида, а не одной области `shadow`: для декораций из нескольких мест (участки улиц,
+   * дорога, ущелье). Размер области — `shadow.size`.
+   */
+  shadowFollow?: boolean
 }
 
 /** Манера изображения. */
@@ -242,6 +252,11 @@ export class Diorama {
   private cFrom: CamState | null = null
   private cTo: CamState | null = null
   private cMix = 1
+  /** Ближняя граница текущего вида (View3D.near) или null — по расстоянию. */
+  private viewNear: number | null = null
+  /** Центр области теней и направление на солнце (для shadowFollow). */
+  private shadowCenter: V3 = [0, 0, 0]
+  private sunDir = new THREE.Vector3(0, 1, 0)
   private pan = new THREE.Vector2()
   private sway = new THREE.Vector2()
   private swayTo = new THREE.Vector2()
@@ -410,6 +425,7 @@ export class Diorama {
     cam.far = 160
     cam.updateProjectionMatrix()
     this.sun.target.position.set(...sh.center)
+    this.shadowCenter = [...sh.center] as V3
     this.pFrom = this.pTo = null
     this.cFrom = this.cTo = null
     this.timeName = ''
@@ -539,6 +555,8 @@ export class Diorama {
     const v = def.views[name] ?? def.views.wide
     if (!v) return
     this.viewName = name
+    this.viewNear = v.near ?? null
+    if (def.shadowFollow) this.moveShadow(v.at)
     const next: CamState = { at: new THREE.Vector3(...v.at), w: v.w, h: v.h ?? v.w * 0.56, yaw: v.yaw ?? 0, pitch: v.pitch ?? 4 }
     this.pan.set(0, 0)
     if (instant || !this.cTo) {
@@ -599,6 +617,14 @@ export class Diorama {
 
   // ───────────── кадр ─────────────
 
+  /** Область теней — к точке (Scene3D.shadowFollow). */
+  private moveShadow(c: V3): void {
+    this.shadowCenter = [c[0], c[1], c[2]]
+    const d = this.sunDir
+    this.sun.target.position.set(c[0], c[1], c[2])
+    this.sun.position.set(c[0] + d.x * 70, c[1] + d.y * 70, c[2] + d.z * 70)
+  }
+
   /** Живой вид (Scene3D.liveViews): сцена поменяла вид на ходу — камера повторяет. */
   private refreshView(): void {
     const v = this.def?.views[this.viewName]
@@ -609,6 +635,8 @@ export class Diorama {
     const pitch = v.pitch ?? 4
     if (b.at.x === v.at[0] && b.at.y === v.at[1] && b.at.z === v.at[2] && b.w === v.w && b.h === h && b.yaw === yaw && b.pitch === pitch) return
     const next: CamState = { at: new THREE.Vector3(...v.at), w: v.w, h, yaw, pitch }
+    this.viewNear = v.near ?? null
+    if (this.def?.shadowFollow) this.moveShadow(v.at)
     if (this.cMix >= 1) {
       // на месте: мелкий сдвиг (кукла идёт) — следом сразу; крупный (новый кадр по флагам) — переездом
       const far = next.at.distanceTo(b.at) > Math.max(0.35, b.w * 0.12) || Math.abs(next.w - b.w) > b.w * 0.15 || Math.abs(next.yaw - b.yaw) > 8 || Math.abs(next.pitch - b.pitch) > 6
@@ -674,8 +702,8 @@ export class Diorama {
     ctx.fillStyle = g
     ctx.fillRect(0, 0, 4, 256)
     this.skyTex.needsUpdate = true
-    const c = this.def?.shadow?.center ?? [0, 0, 0]
-    const d = new THREE.Vector3(...p.sun.dir).normalize()
+    const c = this.shadowCenter
+    const d = this.sunDir.set(...p.sun.dir).normalize()
     this.sun.position.set(c[0] + d.x * 70, c[1] + d.y * 70, c[2] + d.z * 70)
     this.sun.color.set(p.sun.color)
     this.sun.intensity = p.sun.power
@@ -728,7 +756,7 @@ export class Diorama {
     this.camera.lookAt(at)
     // ближняя плоскость — по расстоянию до кадра: чем она дальше, тем точнее глубина и тем меньше
     // мерцают близко лежащие поверхности (лужа на земле, вывеска на стене)
-    const near = Math.min(12, Math.max(0.3, d * 0.25))
+    const near = this.viewNear ?? Math.min(12, Math.max(0.3, d * 0.25))
     if (Math.abs(near - this.camera.near) > 0.01) {
       this.camera.near = near
       this.camera.updateProjectionMatrix()
