@@ -41,10 +41,29 @@
 //   door41 = open;  girls = 1 (девушки в окне напротив);  paper = floor (брошенная газета);
 //   bus    = come (подходит и встаёт у остановки) | stop (стоит) | go (уходит);  people = 0 (без прохожих);
 //   sparrows = 1 — на углу с переулком навозная куча и прыгающие воробьи (гл. XXVI).
-// Для главы XXVI: тот же порядок — стул посредине (без флага chair), кот, девушки; добавить куклу Остапа и «смешливую
-//   девушку из предместья» (можно DEVUSHKA_A из cast/ch23.ts) — новыми флагами ostap = … , marg = chair; печати трясутся
-//   сами, когда Изнуренков бегает (iznur = run | fuss); путь со стулом вниз — ipPath() (обратный путь stairs) и угол
-//   с переулком (вид corner: тротуар на углу, место для «навозной кучи» с воробьями — CORNER).
+// Глава XXVI («Два визита»). Изнуренков — в костюме и галстуке (кукла IZNUR), ключи свои:
+//   iznur  = dash (несётся по тротуару, «как испуганная курица») | rush (бегает по комнате вокруг стула — печати трясутся) |
+//            shop (мечется по кондитерской) | buy (у прилавка с коробкой шоколада) | kassa (пританцовывает у кассы,
+//            хватаясь за галстук) | pay (бросает трёхрублёвку на стеклянную дощечку) | flee (убегает из магазина) |
+//            declaim («Царица голосом и взором…») | kiss (целует королеве руки) | choc (протягивает шоколад) | catgirl
+//            (суёт ей кота) | bow (кланяется в окошко, прижав руки к груди) | wit (острит) | alarm (вглядывается в
+//            посетителя) | ask («Какого курьера?») | shield (закрывает стул своим телом) | aside (оттёрт от стула) |
+//            protest | kissbye (целует руку и бежит за Остапом) | chase (бежит коридором к лестнице) | stairs (вниз
+//            по лестнице следом за Остапом) | bee («вился вокруг Остапа, как пчела») | corner (на углу у воробьёв) |
+//            laugh («заливаясь смехом») | home (подскакивая, бежит домой) | back (дома, у двери);
+//   ostap  = door (в дверях № 41, «вертел в руках клочок бумаги») | enter | demand | grab (схватил стул и трясёт им
+//            в воздухе) | out (со стулом в коридор) | stairs (спускается по лестнице и ждёт внизу, в вестибюле) |
+//            street (с крыльца тротуаром к углу) | corner (от угла за переулок, к извозчику — там скрывается) |
+//            cab (в пролётке, стул рядом);
+//   marg   = chair (смешливая девушка на ореховом стуле) | hand (протягивает руку для поцелуя) | up (поднялась с места) |
+//            mid (стоит посреди комнаты);
+//   chair  = ostap (в руках у Остапа) | cab (в пролётке) | gone (унесён);  cat = sit (на тахте) | iznur (в руках у
+//            Изнуренкова) | corner (полетел в угол);  choc = 1 — коробка шоколада на столике (открыта);
+//   shop   = 1 — кондитерская в первом этаже: задняя стена снята, приказчики, кассирша в стеклянной будке;
+//   trehrub = 1 — «измятая трехрублевка» на стеклянной дощечке;  cab = 1 (пролётка за переулком) | go (уезжает).
+//   Эффект: pencil — «из двигающихся рук карандаш вылетал, как стрела».
+//   Виды: shop, prikaz, prilavok, shokolad, kassa, trehrub (магазин); stol, pechati, marg, choc, brosh, klochok
+//   (комната); vorobi, cab (улица); говорящий ostap — следует за куклой; marg, brosh, klochok, choc, cab — тоже живые.
 // Виды: wide (дом с улицы), gate (Красные ворота), stop (остановка, автобус), pace (тротуар у дома), facade (обшарпанный
 //   фасад), sign (полустёртое «ГОСТИНИЦА»), porch (подъезд), notice (объявление), beer (пивная), stairs (вестибюль и
 //   марш — со двора), corridor (коридор второго этажа), door41 (дверь № 41 вдоль коридора), card (карточка), room
@@ -60,11 +79,13 @@ import { ARMS, doll, type Doll, type DollLook, type Pose } from '../../../src/st
 import { roof, type Flags, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { canvasTex, planks, plaster, speckle, stains } from '../../../src/stage3d/textures'
 import { BUS_KONDUKTOR, BUS_SHOFER, DEVUSHKA_A, DEVUSHKA_B, IPPOLIT_LAWN_HAT, IZNUR_COAT, IZNUR_SHIRT, PROHOZHIY_S } from './cast/ch23'
+import { DEVUSHKA_MARG, IZNUR, IZVOZCHIK26, KASSIRSHA_K, OSTAP_DANDY, PRIKAZCHIK_A, PRIKAZCHIK_B } from './cast/ch26'
 import { BUS, bus as makeBus, rollBus, shakeBus } from './parts/bus'
-import { arch, rep, tm, wallX, wallZ } from './parts/cutaway'
+import { CAB_HORSE, cab as makeCab, rollCab } from './parts/cab'
+import { arch, rep, slab, tm, wallX, wallZ } from './parts/cutaway'
 import { chairMats, gambsChair } from './parts/gambs'
 import { newsTex } from './parts/luggage'
-import { stamp } from './parts/office'
+import { stamp, type Place } from './parts/office'
 import { rect, rod, soft, taper, type P2 } from './parts/shapes'
 import { cobbleTex, fitText, slabTex, stoneHouse } from './parts/town'
 import { Walker } from './parts/walker'
@@ -146,6 +167,27 @@ const BUS_FROM_X = 46
 const GATE = { x: -44, z: 24 }
 /** Угол с переулком (для гл. XXVI: «Авессалом Владимирович бежал за стулом до самого угла»). */
 const CORNER: P2 = [20.2, 1.8]
+/** Навозная куча с воробьями — на мостовой у бордюра, на углу. */
+const HEAP: P2 = [CORNER[0] + 1.2, CORNER[1] + 2.1]
+
+/**
+ * Гл. XXVI: кондитерская в первом этаже бывшей гостиницы («В магазинах Авессалом Владимирович производил такой
+ * сумбур…») — от стены вестибюля до перегородки; задняя стена этого участка снимается флагом shop.
+ */
+const SHOP = { x0: COR.x0 + 0.14, x1: 14.4, z0: IZ0, z1: IZ1 }
+const SHOPX = (SHOP.x0 + SHOP.x1) / 2
+/** Окна задней стены в магазине и дальше (в первом этаже). */
+const BACK_SHOP_WINS = [9.0, 12.4]
+const BACK_REST_WINS = [15.8]
+/** Прилавок вдоль фасада (за ним — приказчики), касса — стеклянная будка у вестибюля, дощечка — у окошка кассы. */
+const COUNTER = { x0: 8.4, x1: 13.7, z: -1.85, d: 0.62, h: 0.92 }
+const BOOTH = { x0: 7.0, x1: 8.2, z0: -4.75, z1: -3.45 }
+const BOOTHZ = (BOOTH.z0 + BOOTH.z1) / 2
+const PLATE = { x: BOOTH.x1 + 0.1, y: F1 + 1.02, z: BOOTHZ }
+/** Дверь в перегородке (Изнуренков «исчезал» за ней). */
+const SHOP_DOOR = { z0: -3.65, z1: -2.75 }
+/** Пролётка извозчика — на Садовой за переулком (лошадь — головой к +X). */
+const CAB = { x: 28.6, z: 4.55 }
 
 // ───────────── фактуры ─────────────
 
@@ -523,6 +565,163 @@ function tileTex(): THREE.CanvasTexture {
   })
 }
 
+// ───────────── гл. XXVI: кондитерская, клочок бумаги, трёхрублёвка ─────────────
+
+/** Вывеска над прилавком: золото по тёмному лаку. */
+function shopSignTex(): THREE.CanvasTexture {
+  return canvasTex('izn-shop-sign', 1024, 160, (ctx, w, h, rnd) => {
+    const g = ctx.createLinearGradient(0, 0, 0, h)
+    g.addColorStop(0, '#3a2418')
+    g.addColorStop(1, '#24160e')
+    ctx.fillStyle = g
+    ctx.fillRect(0, 0, w, h)
+    ctx.strokeStyle = '#c9a24a'
+    ctx.lineWidth = 5
+    ctx.strokeRect(10, 10, w - 20, h - 20)
+    ctx.lineWidth = 1.5
+    ctx.strokeRect(20, 20, w - 40, h - 40)
+    fitText(ctx, 'КОНФЕКТЫ · ШОКОЛАД · КАКАО', w / 2, h / 2 + 4, 76, w * 0.86, { font: SERIF, color: '#e0bc62', weight: 700, ls: 0.06 })
+    stains(ctx, w, h, rnd, 5, 0.12, 0.3)
+  })
+}
+
+/** Крышки коробок шоколада: рамка-орнамент, бант наискось, «ШОКОЛАД». */
+function chocTex(i: number): THREE.CanvasTexture {
+  const bg = ['#6a1a1e', '#26344a', '#e2d6b8'][i]
+  const ink = ['#e8c868', '#e0c47a', '#6a1a1e'][i]
+  return canvasTex(`izn-choc-${i}`, 256, 176, (ctx, w, h, rnd) => {
+    ctx.fillStyle = bg
+    ctx.fillRect(0, 0, w, h)
+    ctx.strokeStyle = ink
+    ctx.lineWidth = 6
+    ctx.strokeRect(10, 10, w - 20, h - 20)
+    ctx.lineWidth = 2
+    for (let k = 0; k < 14; k++) {
+      ctx.beginPath()
+      ctx.arc(22 + (k * (w - 44)) / 13, 22, 4, 0, Math.PI * 2)
+      ctx.arc(22 + (k * (w - 44)) / 13, h - 22, 4, 0, Math.PI * 2)
+      ctx.stroke()
+    }
+    // бант наискось — красный уцелеет в сепии
+    ctx.fillStyle = i === 2 ? '#a01c22' : '#c8321f'
+    ctx.save()
+    ctx.translate(w * 0.24, h * 0.5)
+    ctx.rotate(-0.6)
+    ctx.fillRect(-120, -9, 240, 18)
+    ctx.restore()
+    fitText(ctx, 'ШОКОЛАД', w * 0.6, h * 0.5, 38, w * 0.62, { font: SERIF, color: ink, weight: 700, ls: 0.08 })
+    speckle(ctx, w, h, rnd, 400, 0.06)
+  })
+}
+
+/** «КАССА» над окошком будки. */
+function kassaTex(): THREE.CanvasTexture {
+  return canvasTex('izn-kassa', 256, 80, (ctx, w, h) => {
+    ctx.fillStyle = '#1e2430'
+    ctx.fillRect(0, 0, w, h)
+    ctx.strokeStyle = '#c9a24a'
+    ctx.lineWidth = 3
+    ctx.strokeRect(5, 5, w - 10, h - 10)
+    fitText(ctx, 'КАССА', w / 2, h / 2 + 2, 46, w * 0.7, { color: '#eadcb0', weight: 700, ls: 0.2 })
+  })
+}
+
+/** Прейскурант на стене магазина. */
+function priceTex(): THREE.CanvasTexture {
+  return canvasTex('izn-price', 256, 340, (ctx, w, h, rnd) => {
+    ctx.fillStyle = '#eee6d2'
+    ctx.fillRect(0, 0, w, h)
+    fitText(ctx, 'ПРЕЙСКУРАНТ', w / 2, 34, 30, w * 0.86, { font: SERIF, color: '#1c1915', weight: 700, ls: 0.06 })
+    ctx.fillRect(30, 50, w - 60, 2)
+    ctx.font = `500 17px ${SERIF}`
+    ctx.fillStyle = '#2a2420'
+    const rows: [string, string][] = [
+      ['Шоколад «Золотой ярлык»', '1 р. 20'],
+      ['Шоколад в коробке', '3 р. —'],
+      ['Конфекты «Мишка»', '2 р. 40'],
+      ['Карамель в ассорт.', '— 90'],
+      ['Монпансье', '— 80'],
+      ['Какао, ½ ф.', '1 р. 10'],
+      ['Пастила', '1 р. 30'],
+    ]
+    rows.forEach(([a, b], i) => {
+      const y = 86 + i * 34
+      ctx.textAlign = 'left'
+      ctx.fillText(a, 18, y)
+      ctx.textAlign = 'right'
+      ctx.fillText(b, w - 16, y)
+      ctx.fillStyle = 'rgba(40,30,20,0.35)'
+      ctx.fillRect(18, y + 8, w - 34, 1)
+      ctx.fillStyle = '#2a2420'
+    })
+    stains(ctx, w, h, rnd, 6, 0.14, 0.3)
+  })
+}
+
+/** «Измятая трехрублевка»: зеленоватый билет, «3» и «ТРИ РУБЛЯ», складки. */
+function rubTex(): THREE.CanvasTexture {
+  return canvasTex('izn-rub3', 256, 128, (ctx, w, h, rnd) => {
+    ctx.fillStyle = '#b8c4a2'
+    ctx.fillRect(0, 0, w, h)
+    ctx.strokeStyle = '#4a6040'
+    ctx.lineWidth = 4
+    ctx.strokeRect(8, 8, w - 16, h - 16)
+    for (let i = 0; i < 40; i++) {
+      ctx.strokeStyle = `rgba(60,90,60,${0.15 + rnd() * 0.2})`
+      ctx.lineWidth = 1
+      ctx.beginPath()
+      ctx.arc(w * 0.22, h / 2, 10 + i * 0.9, 0, Math.PI * 2)
+      ctx.stroke()
+    }
+    fitText(ctx, '3', w * 0.22, h / 2 + 4, 66, 60, { font: SERIF, color: '#2e4a2e', weight: 700 })
+    fitText(ctx, 'ТРИ РУБЛЯ', w * 0.64, h * 0.38, 26, w * 0.6, { font: SERIF, color: '#2e3a2a', weight: 700, ls: 0.06 })
+    fitText(ctx, 'ГОСУДАРСТВЕННЫЙ КАЗНАЧЕЙСКИЙ БИЛЕТ', w * 0.64, h * 0.62, 12, w * 0.6, { color: '#3a4a36', weight: 600 })
+    // складки и потёртость
+    for (let i = 0; i < 9; i++) {
+      ctx.strokeStyle = `rgba(30,30,20,${0.12 + rnd() * 0.2})`
+      ctx.lineWidth = 1 + rnd() * 1.5
+      ctx.beginPath()
+      const x = rnd() * w
+      ctx.moveTo(x, 0)
+      ctx.lineTo(x + (rnd() - 0.5) * 60, h)
+      ctx.stroke()
+    }
+    stains(ctx, w, h, rnd, 6, 0.2, 0.3)
+  })
+}
+
+/** «Клочок бумаги» в руках у Остапа: оборванный листок, чернильные строчки, будто казённая бумага. */
+function scrapTex(): THREE.CanvasTexture {
+  return canvasTex('izn-scrap', 192, 160, (ctx, w, h, rnd) => {
+    ctx.clearRect(0, 0, w, h)
+    ctx.fillStyle = '#ece4cc'
+    ctx.beginPath()
+    ctx.moveTo(6, 8)
+    for (let x = 6; x <= w - 6; x += 12) ctx.lineTo(x, 6 + rnd() * 9)
+    ctx.lineTo(w - 6, h - 8)
+    for (let x = w - 6; x >= 6; x -= 10) ctx.lineTo(x, h - 6 - rnd() * 8)
+    ctx.closePath()
+    ctx.fill()
+    ctx.strokeStyle = '#2a2a48'
+    ctx.lineWidth = 2
+    for (let i = 0; i < 6; i++) {
+      ctx.beginPath()
+      let x = 18
+      const y = 30 + i * 20
+      ctx.moveTo(x, y)
+      while (x < w - 24 - (i === 5 ? 60 : 0)) {
+        x += 6 + rnd() * 8
+        ctx.lineTo(x, y + (rnd() - 0.5) * 5)
+      }
+      ctx.stroke()
+    }
+    ctx.fillStyle = 'rgba(120,40,60,0.55)'
+    ctx.beginPath()
+    ctx.arc(w - 40, h - 36, 16, 0, Math.PI * 2)
+    ctx.fill()
+  })
+}
+
 // ───────────── материалы ─────────────
 
 interface Mats {
@@ -623,10 +822,13 @@ function house(k: Kit, M: Mats): House {
   wallZ(k, IX1, T, BZ0, IZ1, 0, EAVE, M.side, sh, g)
   // ── левая (общая с соседом) стена ──
   wallZ(k, 0, T, BZ0, IZ1, 0, EAVE, M.core, [], g, false)
-  // ── задняя стена: первый этаж правее вестибюля и третий этаж; второй этаж и вестибюль — вскрыты ──
-  const bh: P2[][] = []
-  for (const x of [9.0, 12.4, 15.8]) bh.push(rect(x - 0.5, F1 + 0.9, 1.0, 1.6))
-  wallX(k, COR.x0, IX1, IZ0, T, 0, F2 - SLAB, M.side, bh, g)
+  // ── задняя стена: первый этаж правее вестибюля и третий этаж; второй этаж и вестибюль — вскрыты.
+  //    Участок первого этажа у кондитерской (гл. XXVI) — отдельной сеткой: флаг shop его снимает. Обе части
+  //    в одной развёртке (от COR.x0) — штукатурка без шва ──
+  const backHoles = (xs: number[]) => xs.map((x) => rect(x - 0.5 - COR.x0, F1 + 0.9, 1.0, 1.6))
+  k.extrude(rect(SHOP.x1 - COR.x0, 0, IX1 - SHOP.x1, F2 - SLAB), T, M.side, COR.x0, 0, IZ0, { holes: backHoles(BACK_REST_WINS), parent: g })
+  const backShop = k.group()
+  k.extrude(rect(0, 0, SHOP.x1 - COR.x0, F2 - SLAB), T, M.side, COR.x0, 0, IZ0, { holes: backHoles(BACK_SHOP_WINS), parent: backShop })
   const bh3: P2[][] = []
   for (const x of [2.2, 5.6, 9.0, 12.4, 15.8]) bh3.push(rect(x - 0.5, F3 + 0.85, 1.0, 1.6))
   wallX(k, IX0, IX1, IZ0, T, F3, EAVE, M.side, bh3, g)
@@ -675,15 +877,22 @@ function house(k: Kit, M: Mats): House {
   for (const x of FWIN) places.push({ x, y: F1 + 0.9, z: 0, turn: 0 })
   for (const fl of [F2, F3]) for (const x of FWIN2) places.push({ x, y: fl + 0.85, z: 0, turn: 0 })
   for (const [z, fl] of LANE_WINS) places.push({ x: BX1, y: fl + 0.85, z, turn: 90 })
-  for (const x of [9.0, 12.4, 15.8]) places.push({ x, y: F1 + 0.9, z: BZ0, turn: 180 })
+  for (const x of BACK_REST_WINS) places.push({ x, y: F1 + 0.9, z: BZ0, turn: 180 })
   for (const x of [2.2, 5.6, 9.0, 12.4, 15.8]) places.push({ x, y: F3 + 0.85, z: BZ0, turn: 180 })
   stamp(k, 'izn-win', winTpl(M), places, k.root)
-  // стёкла и тёмные комнаты за ними
-  for (const p of places) {
-    const gl = k.group(p.x, p.y, p.z, { ry: p.turn })
+  // окна снимаемого участка задней стены (гл. XXVI) — своими копиями, вместе со стеной
+  const shopWins = BACK_SHOP_WINS.map((x) => ({ x, y: F1 + 0.9, z: BZ0, turn: 180 }))
+  stamp(k, 'izn-win', winTpl(M), shopWins, backShop)
+  // стёкла и тёмные комнаты за ними; за окнами кондитерской темнота убирается, когда магазин открыт
+  for (const p of [...places, ...shopWins]) {
+    const back = shopWins.includes(p)
+    const gl = k.group(p.x, p.y, p.z, { ry: p.turn, parent: back ? backShop : k.root })
     k.plane(WINW - 0.06, (p.turn === 180 ? 1.6 : WINH) - 0.06, M.glass, 0, (p.turn === 180 ? 1.6 : WINH) / 2, -0.24, { parent: gl })
-    k.plane(WINW + 0.1, WINH + 0.1, M.dark, 0, WINH / 2, -0.52, { parent: gl })
+    const dark = k.plane(WINW + 0.1, WINH + 0.1, M.dark, 0, WINH / 2, -0.52, { parent: gl })
+    if (p.turn === 0 && p.y < F2 && p.x > COR.x0 - 0.6 && p.x < SHOP.x1) k.when((f) => f.shop !== '1', dark)
   }
+  // (копии окон — InstancedMesh: группу со стеной не сливаем)
+  k.when((f) => f.shop !== '1', backShop)
   // подушка на подоконнике и бельё — жильцы
   soft(k, 0.7, 0.18, 0.3, 0.07, k.mat('#e8e0d0', { rough: 1 }), FWIN2[4], F3 + 0.83, 0.12)
   for (let i = 0; i < 4; i++) k.plane(0.3, 0.42 + (i % 2) * 0.1, k.mat(['#e8e2d4', '#c8b8a0', '#d8c4b0', '#eee6da'][i], { rough: 1, side: THREE.DoubleSide }), BX1 + 0.6, F3 + 2.25 - 0.21, -5.9 + i * 0.38, { ry: 90 })
@@ -794,6 +1003,243 @@ function house(k: Kit, M: Mats): House {
   return { door41: leaf, cards: [card], roomLight }
 }
 
+// ───────────── гл. XXVI: кондитерская в первом этаже ─────────────
+
+interface Shop {
+  /** Трёхрублёвка на стеклянной дощечке. */
+  note: THREE.Group
+}
+
+/** Коробка шоколада: короб и крышка с рисунком (лежит — крышкой вверх; стоит — крышкой к +Z). */
+function chocBox(k: Kit, g: THREE.Object3D, i: number, stand: boolean, open = false): void {
+  const body = k.mat(['#4a1416', '#1e2a3a', '#cfc2a0'][i], { rough: 0.55 })
+  const lid = k.mat('#ffffff', { map: chocTex(i), rough: 0.45 })
+  if (stand) {
+    k.box(0.24, 0.16, 0.045, body, 0, 0, 0, { parent: g })
+    k.plane(0.236, 0.156, lid, 0, 0.08, 0.0232, { parent: g })
+    return
+  }
+  k.box(0.24, 0.045, 0.16, body, 0, 0, 0, { parent: g })
+  if (!open) {
+    k.plane(0.236, 0.156, lid, 0, 0.0462, 0, { parent: g, rx: -90 })
+    return
+  }
+  // открытая: внутри — ряды конфет в гофрированных бумажках, крышка откинута назад
+  const paper = k.mat('#e8dcc4', { rough: 0.8 })
+  const candy = k.mat('#3a2014', { rough: 0.4 })
+  k.box(0.22, 0.004, 0.14, paper, 0, 0.042, 0, { parent: g, cast: false })
+  for (let a = 0; a < 5; a++)
+    for (let b = 0; b < 3; b++) k.ball(0.016, candy, -0.088 + a * 0.044, 0.056, -0.044 + b * 0.044, { parent: g, cast: false, seg: 7, scale: [1, 0.7, 1] })
+  const hinge = k.group(0, 0.045, -0.08, { parent: g, rx: -105 })
+  k.box(0.24, 0.006, 0.16, body, 0, 0, 0.08, { parent: hinge })
+  k.plane(0.236, 0.156, lid, 0, 0.0065, 0.08, { parent: hinge, rx: -90 })
+}
+
+/**
+ * «В магазинах Авессалом Владимирович производил такой сумбур, так быстро появлялся и исчезал на глазах пораженных
+ * приказчиков, так экспансивно покупал коробку шоколада, что кассирша ожидала получить с него по крайней мере рублей
+ * тридцать. Но Изнуренков, пританцовывая у кассы и хватаясь за галстук, как будто его душили, бросал на стеклянную
+ * дощечку измятую трехрублевку и, благодарно блея, убегал». Кондитерская — в первом этаже той же бывшей гостиницы:
+ * вдоль фасада прилавок со стеклянной витриной, за ним полки с коробками и банками; в окнах — коробки на показ;
+ * у стены вестибюля — касса: стеклянная будка с окошком и «стеклянной дощечкой» для денег; над прилавком вывеска.
+ * Видна со двора, когда флаг shop снимает заднюю стену.
+ */
+function shop(k: Kit, M: Mats): Shop {
+  const sg = k.group()
+  k.when((f) => f.shop === '1', sg)
+  const wallM = tm(k, rep(plaster('#d8cbae', { worn: 0.45, key: 'izn-shopwall' }), 1 / 2.5), { rough: 0.9 })
+  const dado = k.mat('#5a4232', { rough: 0.5 })
+  const woodD = k.mat('#4a3020', { rough: 0.5 })
+  const woodL = k.mat('#8a6440', { rough: 0.45 })
+  const glass = new THREE.MeshStandardMaterial({ color: '#dfe8e6', roughness: 0.05, metalness: 0.2, transparent: true, opacity: 0.16, depthWrite: false })
+  const Y1 = F2 - SLAB
+  const st = k.group(0, 0, 0, { parent: sg }) // неподвижное — сольётся
+  // пол — плитка, потолок — побелка
+  k.extrude(rect(SHOP.x0, -SHOP.z1, SHOP.x1 - SHOP.x0, SHOP.z1 - SHOP.z0), 0.03, M.tile, 0, F1 + 0.012, 0, { rx: -90, parent: st, cast: false })
+  slab(k, SHOP.x0, SHOP.x1, SHOP.z0, SHOP.z1, Y1 - 0.012, 0.02, M.ceil, st, true)
+  // обшивка: фасадная стена с окнами-витринами, стена вестибюля, перегородка с дверью
+  const winHoles = [8.8, 11.2, 13.6].map((x) => rect(x - WINW / 2, F1 + 0.9, WINW, WINH))
+  winHoles.push(rect(SHOP.x0 + 0.02, F1 + 0.9, 6.4 + WINW / 2 - SHOP.x0 - 0.02, WINH))
+  wallX(k, SHOP.x0 + 0.006, SHOP.x1 - 0.006, IZ1 - 0.006, 0.02, F1, Y1, wallM, winHoles, st, false)
+  wallZ(k, SHOP.x0 + 0.006, 0.02, SHOP.z0, SHOP.z1 - 0.03, F1, Y1, wallM, [], st, false)
+  const doorHole = [rect(SHOP_DOOR.z0, F1, SHOP_DOOR.z1 - SHOP_DOOR.z0, 2.2)]
+  wallZ(k, SHOP.x1, 0.14, SHOP.z0, SHOP.z1, F1, Y1, M.core, doorHole, st)
+  wallZ(k, SHOP.x1 - 0.026, 0.02, SHOP.z0, SHOP.z1 - 0.03, F1, Y1, wallM, doorHole, st, false)
+  // за дверью в перегородке — тёмная подсобка
+  k.box(0.04, 2.3, SHOP_DOOR.z1 - SHOP_DOOR.z0 + 0.4, M.dark, SHOP.x1 + 0.5, F1, (SHOP_DOOR.z0 + SHOP_DOOR.z1) / 2, { parent: st, cast: false })
+  k.box(0.06, 0.08, SHOP_DOOR.z1 - SHOP_DOOR.z0 + 0.16, woodD, SHOP.x1 - 0.03, F1 + 2.2, (SHOP_DOOR.z0 + SHOP_DOOR.z1) / 2, { parent: st })
+  // панели нижнего пояса и карниз
+  const panelH = 0.82
+  for (const [x0, x1] of [
+    [SHOP.x0 + 0.03, 8.24],
+    [9.36, 10.64],
+    [11.76, 13.04],
+  ])
+    k.box(x1 - x0, panelH, 0.014, dado, (x0 + x1) / 2, F1, IZ1 - 0.034, { parent: st, cast: false })
+  k.box(0.014, panelH, SHOP.z1 - SHOP.z0 - 0.08, dado, SHOP.x0 + 0.034, F1, (SHOP.z0 + SHOP.z1) / 2, { parent: st, cast: false })
+  k.box(0.014, panelH, SHOP_DOOR.z0 - SHOP.z0 - 0.06, dado, SHOP.x1 - 0.034, F1, (SHOP.z0 + SHOP_DOOR.z0) / 2, { parent: st, cast: false })
+  k.box(0.014, panelH, SHOP.z1 - SHOP_DOOR.z1 - 0.08, dado, SHOP.x1 - 0.034, F1, (SHOP_DOOR.z1 + SHOP.z1) / 2 - 0.01, { parent: st, cast: false })
+  k.box(SHOP.x1 - SHOP.x0 - 0.06, 0.1, 0.06, M.trim, SHOPX, Y1 - 0.12, IZ1 - 0.056, { parent: st, cast: false })
+
+  // ── прилавок вдоль фасада: тёмный короб с филёнками, светлая доска; на левом краю — стеклянная витрина ──
+  const cx = (COUNTER.x0 + COUNTER.x1) / 2
+  const len = COUNTER.x1 - COUNTER.x0
+  const front = COUNTER.z - COUNTER.d / 2
+  const topY = F1 + COUNTER.h
+  k.box(len, COUNTER.h - 0.05, COUNTER.d, woodD, cx, F1, COUNTER.z, { parent: st })
+  k.box(len + 0.08, 0.05, COUNTER.d + 0.1, woodL, cx, topY - 0.05, COUNTER.z + 0.02, { parent: st })
+  for (let i = 0; i < 6; i++) k.box(len / 6 - 0.14, COUNTER.h - 0.36, 0.012, woodL, COUNTER.x0 + (i + 0.5) * (len / 6), F1 + 0.16, front - 0.007, { parent: st, cast: false })
+  k.box(len, 0.1, 0.03, k.mat('#2a1a10', { rough: 0.6 }), cx, F1, front + 0.01, { parent: st, cast: false })
+  // витрина на прилавке (x 11.5…13.6): рама и стёкла, внутри — коробки
+  const vit = { x0: 11.5, x1: 13.6, d: 0.42, h: 0.3 }
+  const vz = COUNTER.z - 0.06
+  for (const x of [vit.x0, vit.x1]) for (const z of [vz - vit.d / 2, vz + vit.d / 2]) k.box(0.025, vit.h, 0.025, M.brass, x, topY, z, { parent: st })
+  for (const z of [vz - vit.d / 2, vz + vit.d / 2]) k.box(vit.x1 - vit.x0, 0.022, 0.025, M.brass, (vit.x0 + vit.x1) / 2, topY + vit.h - 0.02, z, { parent: st })
+  const vg = k.group(0, 0, 0, { parent: sg })
+  k.plane(vit.x1 - vit.x0, vit.h, glass, (vit.x0 + vit.x1) / 2, topY + vit.h / 2, vz - vit.d / 2 - 0.004, { parent: vg, ry: 180 })
+  k.plane(vit.x1 - vit.x0, vit.d, glass, (vit.x0 + vit.x1) / 2, topY + vit.h + 0.004, vz, { parent: vg, rx: -90 })
+  for (const x of [vit.x0, vit.x1]) k.plane(vit.d, vit.h, glass, x, topY + vit.h / 2, vz, { parent: vg, ry: 90 })
+  // весы с гирьками, рулон обёрточной бумаги, бечёвка
+  const scale = k.group(9.25, topY, COUNTER.z - 0.05, { parent: st })
+  k.box(0.34, 0.06, 0.16, k.mat('#2a2622', { rough: 0.5 }), 0, 0, 0, { parent: scale })
+  k.box(0.03, 0.22, 0.03, M.brass, 0, 0.06, 0, { parent: scale })
+  k.box(0.3, 0.015, 0.02, M.brass, 0, 0.27, 0, { parent: scale })
+  for (const s of [-1, 1]) k.cyl(0.075, 0.06, 0.02, M.brass, s * 0.15, 0.08, 0, { parent: scale, seg: 14 })
+  for (let i = 0; i < 3; i++) k.cyl(0.018 - i * 0.004, 0.02 - i * 0.004, 0.04 - i * 0.008, M.brass, 0.15 + (i - 1) * 0.04, 0.1, 0.0, { parent: scale, seg: 8 })
+  k.cyl(0.07, 0.07, 0.5, k.mat('#c8b896', { rough: 0.9 }), 10.15, topY + 0.07, COUNTER.z + 0.12, { parent: st, rz: 90, seg: 12 })
+  k.box(0.5, 0.004, 0.32, k.mat('#d8cba8', { rough: 0.9 }), 10.4, topY, COUNTER.z - 0.12, { parent: st, cast: false, ry: 8 })
+
+  // ── полки за прилавком (в простенках фасада) и коробки на показ ──
+  const shelfAt: [number, number][] = [
+    [SHOP.x0 + 0.08, 8.16],
+    [9.42, 10.58],
+    [11.82, 12.98],
+  ]
+  const boards = [F1 + 0.95, F1 + 1.42, F1 + 1.89, F1 + 2.36]
+  const SZ0 = IZ1 - 0.04
+  const SD = 0.32
+  const flatBoxes: Record<number, Place[]> = { 0: [], 1: [], 2: [] }
+  const standBoxes: Record<number, Place[]> = { 0: [], 1: [], 2: [] }
+  const jars: Place[] = []
+  shelfAt.forEach(([x0, x1], u) => {
+    const w = x1 - x0
+    const mx = (x0 + x1) / 2
+    k.box(w, boards[3] + 0.4 - F1, 0.02, woodD, mx, F1, SZ0 - 0.01, { parent: st, cast: false })
+    for (const x of [x0 + 0.02, x1 - 0.02]) k.box(0.04, boards[3] + 0.42 - F1, SD, woodD, x, F1, SZ0 - SD / 2, { parent: st })
+    k.box(w, 0.88, SD, woodD, mx, F1, SZ0 - SD / 2, { parent: st })
+    for (const y of boards) k.box(w - 0.06, 0.025, SD - 0.02, woodL, mx, y, SZ0 - SD / 2, { parent: st })
+    boards.forEach((y, b) => {
+      if ((b + u) % 3 === 2) {
+        // банки с монпансье
+        for (let j = 0; j < 3; j++) jars.push({ x: x0 + 0.2 + j * ((w - 0.4) / 2), y: y + 0.025, z: SZ0 - SD / 2 - 0.02 })
+        return
+      }
+      const n = w > 1.1 ? 4 : 3
+      for (let j = 0; j < n; j++) {
+        const c = (j + b + u) % 3
+        const x = x0 + 0.17 + j * ((w - 0.34) / (n - 1))
+        if (b % 2) standBoxes[c].push({ x, y: y + 0.025, z: SZ0 - SD + 0.08, turn: 180 + (j - 1) * 6 })
+        else for (let s = 0; s < 3; s++) flatBoxes[c].push({ x, y: y + 0.025 + s * 0.046, z: SZ0 - SD / 2, turn: (s % 2) * 6 - 3 })
+      }
+    })
+  })
+  // коробки в окнах — на показ улице (и в витрине на прилавке)
+  for (const x of [8.8, 11.2, 13.6])
+    for (let j = 0; j < 3; j++) standBoxes[(j + Math.round(x)) % 3].push({ x: x + (j - 1) * 0.3, y: F1 + 0.9, z: IZ1 + 0.13, turn: (j - 1) * 14 })
+  for (let j = 0; j < 6; j++) flatBoxes[j % 3].push({ x: vit.x0 + 0.22 + (j % 3) * 0.6 + Math.floor(j / 3) * 0.12, y: topY + Math.floor(j / 3) * 0.046, z: vz + (j % 2 ? 0.06 : -0.05), turn: j * 7 - 10 })
+  for (const c of [0, 1, 2]) {
+    stamp(k, `izn-choc-f${c}`, (g, kk) => chocBox(kk, g, c, false), flatBoxes[c], sg)
+    stamp(k, `izn-choc-s${c}`, (g, kk) => chocBox(kk, g, c, true), standBoxes[c], sg)
+  }
+  const jarGlass = new THREE.MeshStandardMaterial({ color: '#e8f0ec', roughness: 0.05, metalness: 0.1, transparent: true, opacity: 0.3, depthWrite: false })
+  stamp(
+    k,
+    'izn-jar',
+    (g, kk) => {
+      kk.cyl(0.065, 0.065, 0.2, kk.mat('#c8321f', { rough: 0.35 }), 0, 0.005, 0, { parent: g, seg: 12 })
+      kk.cyl(0.075, 0.075, 0.26, jarGlass, 0, 0, 0, { parent: g, seg: 14 })
+      kk.cyl(0.05, 0.05, 0.04, kk.mat('#8a7a5a', { rough: 0.4, metal: 0.5 }), 0, 0.26, 0, { parent: g, seg: 12 })
+    },
+    jars,
+    sg,
+  )
+
+  // ── вывеска над прилавком, прейскурант, лампы ──
+  const sign = k.group(cx + 0.1, Y1 - 0.62, COUNTER.z + 0.1, { parent: sg })
+  k.box(2.9, 0.42, 0.04, woodD, 0, 0, 0, { parent: sign })
+  k.plane(2.82, 0.36, k.mat('#ffffff', { map: shopSignTex(), rough: 0.5 }), 0, 0.21, -0.022, { parent: sign, ry: 180 })
+  for (const s of [-1, 1]) rod(k, [s * 1.2, 0.42, 0], [s * 1.2, 0.62, 0], 0.008, M.iron, sign, 5)
+  k.plane(0.5, 0.66, k.mat('#ffffff', { map: priceTex(), rough: 0.8 }), SHOP.x0 + 0.044, F1 + 1.75, -2.45, { parent: sg, ry: 90 })
+  const shade = k.mat('#3e5a44', { rough: 0.5 })
+  for (const x of [9.7, 12.4]) {
+    rod(k, [x, Y1 - 0.02, -3.0], [x, Y1 - 0.62, -3.0], 0.006, M.iron, st, 4)
+    k.cyl(0.05, 0.24, 0.16, shade, x, Y1 - 0.78, -3.0, { parent: st, seg: 14 })
+    k.ball(0.05, k.glow('#fff0c8'), x, Y1 - 0.74, -3.0, { parent: sg, cast: false, seg: 8 })
+  }
+  const lamp = new THREE.PointLight('#ffe2b0', 9, 10, 1.4)
+  lamp.position.set(SHOPX, Y1 - 0.9, -3.2)
+  sg.add(lamp)
+  const fill = new THREE.PointLight('#fff1dc', 10, 13, 1.2)
+  fill.position.set(SHOPX, F1 + 1.8, -9.0)
+  sg.add(fill)
+
+  // ── касса: стеклянная будка с окошком к прилавку, «стеклянная дощечка» для денег ──
+  const bx = (BOOTH.x0 + BOOTH.x1) / 2
+  const bw = BOOTH.x1 - BOOTH.x0
+  const bd = BOOTH.z1 - BOOTH.z0
+  const B0 = F1 + 0.95
+  const B1 = F1 + 2.15
+  k.box(bw, 0.95, bd, woodD, bx, F1, BOOTHZ, { parent: st })
+  for (const x of [BOOTH.x0 + 0.03, BOOTH.x1 - 0.03]) for (const z of [BOOTH.z0 + 0.03, BOOTH.z1 - 0.03]) k.box(0.05, B1 - B0, 0.05, woodD, x, B0, z, { parent: st })
+  k.box(bw + 0.12, 0.07, bd + 0.12, woodD, bx, B1, BOOTHZ, { parent: st })
+  k.box(bw + 0.04, 0.05, bd + 0.04, woodL, bx, B1 + 0.07, BOOTHZ, { parent: st })
+  k.box(bw - 0.04, 0.04, bd - 0.04, woodL, bx, B0 - 0.04, BOOTHZ, { parent: st })
+  // стёкла будки: со двора, с фасада, у вестибюля — целые; к прилавку (+X) — с окошком
+  const bg = k.group(0, 0, 0, { parent: sg })
+  const gh = B1 - B0
+  k.plane(bw - 0.06, gh, glass, bx, B0 + gh / 2, BOOTH.z0 + 0.03, { parent: bg, ry: 180 })
+  k.plane(bw - 0.06, gh, glass, bx, B0 + gh / 2, BOOTH.z1 - 0.03, { parent: bg })
+  k.plane(bd - 0.06, gh, glass, BOOTH.x0 + 0.03, B0 + gh / 2, BOOTHZ, { parent: bg, ry: -90 })
+  const ow = 0.3
+  const oh = 0.32
+  k.plane(bd - 0.06, gh - oh, glass, BOOTH.x1 - 0.03, B0 + oh + (gh - oh) / 2, BOOTHZ, { parent: bg, ry: 90 })
+  const side = (bd - 0.06 - ow) / 2
+  for (const s of [-1, 1]) k.plane(side, oh, glass, BOOTH.x1 - 0.03, B0 + oh / 2, BOOTHZ + s * (ow / 2 + side / 2), { parent: bg, ry: 90 })
+  k.box(0.04, 0.03, ow + 0.06, woodD, BOOTH.x1 - 0.03, B0 + oh, BOOTHZ, { parent: st })
+  // «КАССА»
+  k.plane(0.52, 0.16, k.mat('#ffffff', { map: kassaTex(), rough: 0.4 }), BOOTH.x1 + 0.065, B1 + 0.18, BOOTHZ, { parent: sg, ry: 90 })
+  k.box(0.04, 0.2, 0.56, woodD, BOOTH.x1 + 0.04, B1 + 0.08, BOOTHZ, { parent: st })
+  // внутри: доска у окошка, никелированный кассовый аппарат, высокий табурет
+  k.box(0.36, 0.035, bd - 0.1, woodL, BOOTH.x1 - 0.22, B0 - 0.02, BOOTHZ, { parent: st })
+  const nickel = k.mat('#cfcac0', { rough: 0.22, metal: 0.85 })
+  const reg = k.group(BOOTH.x1 - 0.27, B0 + 0.015, BOOTH.z0 + 0.3, { parent: st, ry: 90 })
+  k.box(0.26, 0.16, 0.2, nickel, 0, 0, 0, { parent: reg })
+  k.box(0.26, 0.05, 0.12, nickel, 0, 0.16, -0.04, { parent: reg, rx: -18 })
+  k.box(0.2, 0.08, 0.02, k.mat('#1c1915', { rough: 0.5 }), 0, 0.2, -0.1, { parent: reg })
+  const stool = k.group(7.42, F1, BOOTHZ, { parent: st })
+  k.cyl(0.16, 0.16, 0.04, woodL, 0, 0.7, 0, { parent: stool, seg: 14 })
+  for (let i = 0; i < 3; i++) {
+    const a = (i / 3) * Math.PI * 2
+    rod(k, [Math.cos(a) * 0.12, 0, Math.sin(a) * 0.12], [Math.cos(a) * 0.08, 0.7, Math.sin(a) * 0.08], 0.014, woodD, stool, 5)
+  }
+  // стеклянная дощечка на медных кронштейнах — за окошком, к покупателю
+  k.box(0.22, 0.012, 0.3, glass, PLATE.x, PLATE.y - 0.012, PLATE.z, { parent: bg })
+  for (const s of [-1, 1]) rod(k, [BOOTH.x1, PLATE.y - 0.12, PLATE.z + s * 0.12], [PLATE.x + 0.08, PLATE.y - 0.014, PLATE.z + s * 0.12], 0.006, M.brass, st, 4)
+  // измятая трёхрублёвка — на дощечке (флаг trehrub)
+  const note = k.group(PLATE.x + 0.02, PLATE.y + 0.002, PLATE.z + 0.075, { parent: sg, ry: 18 })
+  const rubM = k.mat('#ffffff', { map: rubTex(), rough: 0.9, side: THREE.DoubleSide })
+  const geo = new THREE.PlaneGeometry(0.15, 0.075, 6, 3)
+  const pos = geo.attributes.position as THREE.BufferAttribute
+  for (let i = 0; i < pos.count; i++) pos.setZ(i, Math.sin(pos.getX(i) * 60) * 0.006 + Math.cos(pos.getY(i) * 70) * 0.004 + 0.006)
+  geo.computeVertexNormals()
+  const nm = new THREE.Mesh(geo, rubM)
+  nm.rotation.x = -Math.PI / 2
+  note.add(nm)
+  k.when((f) => f.trehrub === '1', note)
+  k.bake(st)
+  return { note }
+}
+
 // ───────────── комната № 41 ─────────────
 
 interface Room {
@@ -804,6 +1250,8 @@ interface Room {
   seals: THREE.Group[]
   coat: THREE.Group
   chair: ReturnType<typeof gambsChair>
+  /** Гл. XXVI: открытая коробка шоколада на столике. */
+  choc: THREE.Group
 }
 
 const TAHTA = { x0: 15.0, x1: 17.1, z1: R41.z1 - 0.03, d: 0.82, h: 0.42 }
@@ -989,13 +1437,20 @@ function room41(k: Kit, M: Mats): Room {
   k.box(0.14, 0.06, 0.5, coatM, -0.32, 0.01, 0.1, { parent: coat, ry: 30 })
   coat.visible = false
 
-  return { newsHeap, newsFrom, newsTo, thrown, seals, coat, chair }
+  // ── гл. XXVI: «Ну, ешьте шоколад, ну, я вас прошу!..» — открытая коробка на столике ──
+  const choc = k.group(TABLE.x - 0.14, F2 + 0.752, TABLE.z - 0.13, { ry: 204 })
+  chocBox(k, choc, 0, false, true)
+  choc.visible = false
+
+  return { newsHeap, newsFrom, newsTo, thrown, seals, coat, chair, choc }
 }
 
 // ───────────── улица, соседи, Красные ворота ─────────────
 
 interface Street {
   bus: ReturnType<typeof makeBus>
+  /** Гл. XXVI: извозчик, на котором Остап отвёз стул. */
+  cab: ReturnType<typeof makeCab>
 }
 
 function street(k: Kit, M: Mats): Street {
@@ -1104,7 +1559,10 @@ function street(k: Kit, M: Mats): Street {
   rod(k, [STOP.x, YG, STOP.z], [STOP.x, YG + 2.6, STOP.z], 0.035, M.iron, k.root, 8)
   k.plane(0.36, 0.45, k.mat('#ffffff', { map: stopTex(), rough: 0.5, side: THREE.DoubleSide }), STOP.x, YG + 2.3, STOP.z + 0.04)
   const bus = makeBus(k, { x: BUS_STOP_X, z: BUS_Z, ry: 180 })
-  return { bus }
+  // гл. XXVI: «Остап отвез стул на извозчике» — пролётка ждёт за переулком, у дома напротив
+  const cab = makeCab(k, CAB.x, CAB.z, 0)
+  cab.root.visible = false
+  return { bus, cab }
 }
 
 /** Красные ворота (до сноса в 1927 году — стояли на площади): красные стены, белые колонны и тяги, золотой ангел. */
@@ -1289,6 +1747,136 @@ const FUSS_LOOP: V3[] = [
   [15.6, F2, -5.2],
 ]
 
+// ── гл. XXVI ──
+
+/** Изнуренков в костюме: места (на том же этаже — идёт, на другом — оказывается сразу). */
+const IZN26: Record<string, Spot> = {
+  // кондитерская
+  buy: sp(10.75, -2.6, F1, 18, { armL: [148, 26, 30, 0], armR: [148, 26, 30, 0], head: [-12, -10, 0] }),
+  kassa: sp(8.84, BOOTHZ + 0.04, F1, -90, { armL: [30, -10, 74, -30], armR: [26, -14, 148, -70], head: [0, -8, 0] }),
+  pay: sp(8.8, BOOTHZ + 0.02, F1, -90, { armL: [30, -10, 74, -30], armR: [78, -4, 14, 0], bow: 10, head: [0, 14, 0] }),
+  // комната № 41, у ореховой спинки
+  declaim: sp(15.3, -4.5, F2, 68, { armL: [128, 30, 30, 0], armR: [128, 30, 30, 0], head: [0, -10, 0] }),
+  kiss: sp(15.6, -4.36, F2, 72, { bow: 36, armL: [46, 6, 30, 0], armR: [46, 6, 30, 0], head: [0, 10, 0] }),
+  choc: sp(15.42, -4.48, F2, 70, { armL: [64, -12, 30, 0], armR: [64, -12, 30, 0], bow: 10, head: [0, 10, 0] }),
+  catgirl: sp(15.5, -4.46, F2, 70, { armL: [72, -16, 40, -10], armR: [72, -16, 40, -10], bow: 14, head: [0, 10, 0] }),
+  bow: sp(17.42, W41Z + 0.15, F2, 90, { armL: ARMS.chest, armR: ARMS.chest, head: [0, -6, 0] }),
+  wit: sp(16.86, -4.64, F2, -58, { armL: [40, 10, 60, -20], armR: [100, 24, 40, -10], head: [0, -4, 0] }),
+  alarm: sp(16.72, -4.8, F2, -118, { armL: [30, -6, 50, -10], armR: [30, -6, 50, -10], head: [0, -6, 0], lean: -3 }),
+  ask: sp(16.66, -4.84, F2, -120, { armL: [112, 34, 60, -10], armR: [112, 34, 60, -10], head: [0, -12, 0] }),
+  shield: sp(15.8, -4.68, F2, -140, { armL: [84, 72, 10, 0], armR: [84, 72, 10, 0], head: [0, -6, 0] }),
+  aside: sp(16.62, -4.78, F2, -128, { armL: [146, 20, 30, 0], armR: [120, 30, 40, 0], head: [0, -10, 0] }),
+  protest: sp(15.92, -5.12, F2, -112, { armL: [92, 20, 40, 0], armR: [134, 24, 30, 0], head: [0, -8, 0] }),
+  kissbye: sp(16.38, -4.12, F2, 40, { bow: 34, armL: [40, 6, 30, 0], armR: [46, 6, 30, 0], head: [0, 10, 0] }),
+  // улица
+  corner: sp(20.35, 2.45, YG, 36, { armL: [70, 20, 90, -40], armR: [70, 20, 90, -40], head: [0, 18, 0] }),
+  laugh: sp(20.35, 2.45, YG, 28, { armL: [104, 30, 60, -20], armR: [104, 30, 60, -20], head: [-10, -12, 0] }),
+  // дома: стула нет, девушка посреди комнаты
+  back: sp(14.92, D41Z + 0.12, F2, 100, { armL: ARMS.down, armR: [30, 6, 40, 0], head: [12, 2, 0] }),
+}
+/** Ключи Изнуренкова в костюме, у которых нет одного места: бег по кругу, пути, «пчела». */
+const JACK_MODES = new Set(['rush', 'shop', 'dash', 'chase', 'stairs', 'home', 'flee', 'bee'])
+/** Носится по комнате вокруг девушки на стуле. */
+const RUSH_LOOP = RUN_LOOP
+/** Мечется по кондитерской: от прилавка к кассе, исчезает за перегородкой и появляется снова. */
+const DOORZ = (SHOP_DOOR.z0 + SHOP_DOOR.z1) / 2
+const SHOP_LOOP: V3[] = [
+  [12.9, F1, -2.75],
+  [9.4, F1, -2.8],
+  [9.1, F1, -3.8],
+  [10.8, F1, -4.7],
+  [13.6, F1, DOORZ],
+  [14.95, F1, DOORZ],
+  [15.05, F1, DOORZ - 0.3],
+  [14.95, F1, DOORZ],
+  [13.6, F1, DOORZ],
+  [12.9, F1, -2.75],
+]
+/** «…несясь по улице, как испуганная курица»: туда и сюда по тротуару. */
+const DASH_LOOP: V3[] = [
+  [2.2, YG, 1.35],
+  [9.0, YG, 1.9],
+  [15.6, YG, 1.45],
+  [9.4, YG, 1.15],
+  [2.2, YG, 1.35],
+]
+/** Остап со стулом: из комнаты в коридор; вниз по лестнице в вестибюль; на улицу и к углу; за угол к извозчику. */
+const OST_OUT: V3[] = [
+  [15.95, F2, -4.62],
+  [15.05, F2, -5.5],
+  [14.55, F2, D41Z],
+  [13.7, F2, D41Z],
+  [12.2, F2, CORZ],
+]
+const OST_STAIRS: V3[] = [
+  [COR.x0 + 1.1, F2, CORZ],
+  [FL.x1 + 0.05, F2, FLZ],
+  [FL.x0 - 0.1, F1, FLZ],
+  [FL.x0 - 0.3, F1, FLZ + 0.6],
+  [1.8, F1, -3.4],
+]
+/** «Таким манером оба очутились на улице» — с крыльца тротуаром направо (сразу на крыльце: монтажный стык). */
+const OST_STREET: V3[] = [
+  [ENTX + 0.15, YG + 0.3, 0.2],
+  [ENTX + 0.4, YG, 0.95],
+  [9.0, YG, 1.45],
+  [14.0, YG, 1.55],
+]
+/** «…бежал за стулом до самого угла» — от угла дальше, за переулок, к извозчику (там Остап скрывается). */
+const OST_CORNER: V3[] = [
+  [16.6, YG, 1.6],
+  [20.2, YG, 1.75],
+  [23.4, YG, 1.7],
+  [26.6, YG, 2.3],
+  [27.5, YG, 3.1],
+]
+/** Изнуренков за Остапом: из комнаты к лестнице, вниз; домой — подскакивая. */
+const IZN_CHASE: V3[] = [
+  [16.38, F2, -4.12],
+  [15.1, F2, -5.45],
+  [14.55, F2, D41Z],
+  [13.6, F2, D41Z],
+  [COR.x0 + 1.4, F2, CORZ],
+]
+const IZN_STAIRS: V3[] = [
+  [COR.x0 + 1.4, F2, CORZ],
+  [FL.x1 + 0.05, F2, FLZ],
+  [FL.x0 - 0.1, F1, FLZ],
+  [FL.x0 + 0.1, F1, FLZ + 0.95],
+]
+const IZN_HOME: V3[] = [
+  [20.35, YG, 2.45],
+  [17.0, YG, 1.95],
+  [10.0, YG, 1.75],
+  [ENTX + 0.35, YG, 0.95],
+  [ENTX + 0.1, YG + 0.3, 0.2],
+  [ENTX, F1, -0.55],
+]
+const IZN_FLEE: V3[] = [
+  [8.8, F1, BOOTHZ + 0.02],
+  [11.0, F1, -3.5],
+  [13.7, F1, DOORZ],
+  [15.1, F1, DOORZ],
+]
+/** Девушка из предместья: на стуле; протянула руку; встала; посреди комнаты, где был стул. */
+const MARG_AT: Record<string, Spot> = {
+  chair: sp(CHAIR_AT.x, CHAIR_AT.z, F2, CHAIR_AT.turn, { sit: true, seat: 0.5, armL: ARMS.lap, armR: ARMS.lap, head: [0, 4, 0] }),
+  hand: sp(CHAIR_AT.x, CHAIR_AT.z, F2, CHAIR_AT.turn, { sit: true, seat: 0.5, armL: [54, 42, 16, 0], armR: ARMS.lap, head: [-24, 2, 0] }),
+  up: sp(16.78, -3.68, F2, 205, { armL: ARMS.front, armR: ARMS.front, head: [-22, 0, 0] }),
+  mid: sp(16.1, -4.3, F2, -150, { armL: ARMS.front, armR: ARMS.front, head: [0, 2, 0] }),
+}
+/** Остап в комнате № 41: в дверях с клочком бумаги, перед стулом, со стулом в руках. */
+const PAPER_ARMS: Pose = { armR: [64, -14, 66, -40], armL: [56, -18, 70, -40], head: [0, 8, 0] }
+const OST26: Record<string, Spot> = {
+  door: sp(14.8, D41Z + 0.06, F2, 96, PAPER_ARMS),
+  enter: sp(15.28, -5.32, F2, 52, { ...PAPER_ARMS, head: [0, -2, 0] }),
+  demand: sp(15.3, -5.26, F2, 46, { armR: [74, 16, 30, 0], armL: [60, -18, 70, -40], head: [0, -4, 0] }),
+  grab: sp(15.95, -4.62, F2, -138, { armL: [112, -6, 30, 0], armR: [112, -6, 30, 0], bow: -4, head: [-8, -4, 0] }),
+  hall: sp(1.8, -3.4, F1, 125, { armL: [52, -14, 40, -10], armR: [52, -14, 40, -10], bow: 4 }),
+}
+/** Со стулом в руках — на ходу. */
+const CARRY: Pose = { armL: [54, -16, 42, -10], armR: [54, -16, 42, -10], bow: 5 }
+
 function people(k: Kit, P: { views: Record<string, View3D>; H: House; R: Room; S: Street; cat: Cat }): void {
   const mk = (look: DollLook, pose: Pose = {}) => {
     const d = doll(k, look, 0, 0, { ...STAND, ...pose })
@@ -1315,6 +1903,53 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; R: Room; S
   coin.visible = false
   const coinI = k.cyl(0.016, 0.016, 0.004, k.mat('#d8d4cc', { rough: 0.25, metal: 0.9 }), 0, -0.11, 0.03, { parent: ipp.armR.c, rx: 90, seg: 14 })
   coinI.visible = false
+
+  // ── гл. XXVI: Изнуренков в костюме, Остап, «королева из предместья», приказчики, кассирша, извозчик ──
+  const jack = mk(IZNUR)
+  k.talker('iznur', jack)
+  const ostap = mk(OSTAP_DANDY)
+  k.talker('ostap', ostap)
+  const marg = mk(DEVUSHKA_MARG)
+  // стеклянная брошка на груди
+  const ms = marg.h / 1.75
+  const brooch = k.group(0, marg.h * 0.25, 0.13 * ms, { parent: marg.torso })
+  const bead = new THREE.MeshStandardMaterial({ color: '#e8f2f0', roughness: 0.04, metalness: 0.3, emissive: '#3a4644', emissiveIntensity: 0.4 })
+  k.ball(0.012, bead, 0, 0, 0.004, { parent: brooch, seg: 10, scale: [1, 1.25, 0.55], cast: false })
+  const rim = new THREE.Mesh(new THREE.TorusGeometry(0.0135, 0.0025, 5, 16), k.mat('#c9a24a', { rough: 0.3, metal: 0.85 }))
+  rim.scale.y = 1.25
+  rim.position.z = 0.004
+  brooch.add(rim)
+  // «клочок бумаги» в руке у Остапа
+  const os = ostap.h / 1.75
+  const scrap = k.plane(0.13, 0.108, k.mat('#ffffff', { map: scrapTex(), rough: 0.9, transparent: true, side: THREE.DoubleSide }), 0, -0.11 * os, 0.05 * os, { parent: ostap.armR.c, rx: -70 })
+  scrap.visible = false
+  // коробка шоколада у Изнуренкова: закрытая (из магазина) и открытая (угощает королеву)
+  const js = jack.h / 1.75
+  const boxShut = k.group(0, 0, 0, { parent: jack.torso })
+  chocBox(k, boxShut, 0, false)
+  const boxOpen = k.group(0, 0.27 * js, 0.36 * js, { parent: jack.torso, rx: 8 })
+  chocBox(k, boxOpen, 0, false, true)
+  boxShut.visible = boxOpen.visible = false
+  // карандаш, вылетающий из рук «как стрела» (эффект pencil)
+  const pencil = k.group()
+  k.cyl(0.0045, 0.0045, 0.16, k.mat('#c8321f', { rough: 0.5 }), 0, -0.08, 0, { parent: pencil, cast: false, seg: 6 })
+  k.cyl(0.0, 0.0045, 0.022, k.mat('#d8c098', { rough: 0.7 }), 0, 0.08, 0, { parent: pencil, cast: false, seg: 6 })
+  pencil.visible = false
+  // кондитерская: приказчики за прилавком, кассирша в будке
+  const prk = [doll(k, PRIKAZCHIK_A, 10.05, -1.18, { ...STAND, turn: 180, armL: [30, -10, 50, -20], armR: [30, -10, 50, -20] }), doll(k, PRIKAZCHIK_B, 12.8, -1.15, { ...STAND, turn: 192, armL: ARMS.front, armR: ARMS.front })]
+  const kass = doll(k, KASSIRSHA_K, 7.44, BOOTHZ, { sit: true, seat: 0.72, turn: 90, armL: [40, -10, 56, -24], armR: [44, -10, 60, -26], head: [0, 6, 0] })
+  for (const d of [...prk, kass]) {
+    d.root.position.y = F1
+    d.root.visible = false
+    k.when((f) => f.shop === '1', d.root)
+  }
+  // извозчик на козлах; Остап в пролётке (дальнее место), стул — на ближнем, как второй седок
+  const CB = P.S.cab
+  const izv = doll(k, IZVOZCHIK26, CB.box[0], CB.box[2], { sit: true, seat: CB.boxY, turn: 90, armL: [40, -6, 50, -10], armR: [40, -6, 50, -10], head: [0, 6, 0] }, { parent: CB.root })
+  izv.life = 0.6
+  const ostapCab = doll(k, OSTAP_DANDY, CB.seatFar[0], CB.seatFar[2], { sit: true, seat: CB.seatY, turn: 90, armL: ARMS.lap, armR: [40, -24, 60, -30], head: [24, 0, 0] }, { parent: CB.root })
+  ostapCab.root.visible = false
+  k.talker('ostap', ostapCab)
   // девушки в окне напротив: по пояс над подоконником, лицом к комнате № 41
   const girls = [mk(DEVUSHKA_A, { armL: [70, -20, 80, -30], armR: [60, 20, 90, 20], bow: 22 }), mk(DEVUSHKA_B, { armL: [70, -20, 100, -40], armR: [80, 20, 100, 40], bow: 18 })]
   girls[0].place(OPP_X + 0.35, OPP_WIN.z - 0.27, -90)
@@ -1336,25 +1971,38 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; R: Room; S
   passer.place(-10, 1.9, 90)
   void walk(1)
   // для гл. XXVI: «воробьев, прыгавших вокруг навозной кучи» на углу с переулком (флаг sparrows = 1)
-  const heap = k.group(CORNER[0] + 1.2, 0.04, CORNER[1] + 1.4)
-  const dung = k.mat('#5a4630', { rough: 1 })
-  for (const [x, z, r] of [
-    [0, 0, 0.3],
-    [0.25, 0.15, 0.22],
-    [-0.2, 0.18, 0.2],
-    [0.05, -0.2, 0.18],
-  ] as const)
-    k.ball(r, dung, x, r * 0.35, z, { parent: heap, scale: [1, 0.55, 1], seg: 8 })
+  const heap = k.group(HEAP[0], 0.04, HEAP[1])
+  // куча: невысокий ком из конских «яблок» вперемешку с соломой
+  const dung = k.mat('#4e3c28', { rough: 1 })
+  const dung2 = k.mat('#6a5236', { rough: 1 })
+  for (let i = 0; i < 26; i++) {
+    const a = i * 2.39996
+    const r = Math.sqrt(i / 26) * 0.34
+    const x = Math.cos(a) * r
+    const z = Math.sin(a) * r * 0.85
+    const rr = 0.06 + ((i * 7) % 5) * 0.008
+    k.ball(rr, i % 3 ? dung : dung2, x, (0.34 - r) * 0.42 + rr * 0.3, z, { parent: heap, scale: [1, 0.75, 1.1], seg: 7, cast: i % 4 === 0 })
+  }
+  const straw = k.mat('#b89a5a', { rough: 1 })
+  for (let i = 0; i < 18; i++) {
+    const a = i * 1.7
+    const r = 0.08 + ((i * 5) % 7) * 0.045
+    const x0 = Math.cos(a) * r
+    const z0 = Math.sin(a) * r * 0.85
+    const y0 = Math.max(0.02, (0.34 - r) * 0.42)
+    rod(k, [x0, y0, z0], [x0 + Math.cos(a + 1.2) * 0.16, y0 * 0.5 + 0.012, z0 + Math.sin(a + 1.2) * 0.16], 0.004, straw, heap, 3)
+  }
   const sparrows: THREE.Group[] = []
   const feather = k.mat('#7a6650', { rough: 1 })
+  const featherD = k.mat('#4a3a2c', { rough: 1 })
   const beak = k.mat('#3a3028', { rough: 0.6 })
-  for (let i = 0; i < 6; i++) {
-    const a = (i / 6) * Math.PI * 2
-    const b = k.group(Math.cos(a) * 0.7, 0, Math.sin(a) * 0.6, { parent: heap, ry: (-a * 180) / Math.PI })
+  for (let i = 0; i < 7; i++) {
+    const a = (i / 7) * Math.PI * 2 + 0.3
+    const b = k.group(Math.cos(a) * (0.55 + (i % 2) * 0.18), 0, Math.sin(a) * (0.5 + (i % 3) * 0.1), { parent: heap, ry: (-a * 180) / Math.PI + (i % 2 ? 160 : 0) })
     k.ball(0.045, feather, 0, 0.05, 0, { parent: b, scale: [1, 0.85, 1.4], seg: 7 })
-    k.ball(0.028, feather, 0, 0.09, 0.05, { parent: b, seg: 6 })
-    k.cyl(0.0, 0.008, 0.02, beak, 0, 0.088, 0.08, { parent: b, rx: 90, seg: 4 })
-    k.box(0.03, 0.008, 0.05, feather, 0, 0.05, -0.07, { parent: b, rx: -20 })
+    k.ball(0.03, featherD, 0, 0.095, 0.05, { parent: b, seg: 6 })
+    k.cyl(0.0, 0.008, 0.02, beak, 0, 0.092, 0.084, { parent: b, rx: 90, seg: 4 })
+    k.box(0.03, 0.008, 0.06, featherD, 0, 0.055, -0.075, { parent: b, rx: -24 })
     sparrows.push(b)
   }
   heap.visible = false
@@ -1398,14 +2046,19 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; R: Room; S
       d.set({ ...pose, turn: s.turn })
     }
   }
-  const goPath = (d: Doll, path: V3[], speed: number, instant: boolean, end: Pose, endTurn?: number, hop?: { hop?: number; roll?: number }) => {
+  /** Пройти путь (с высотами); o.walk — поза на ходу (стул в руках), o.vanish — по приходе скрыться. */
+  const goPath = (d: Doll, path: V3[], speed: number, instant: boolean, end: Pose, endTurn?: number, hop?: { hop?: number; roll?: number }, o: { walk?: Pose; vanish?: boolean } = {}) => {
     const my = ++state(d).seq
     d.root.visible = true
-    d.set({ ...STAND })
+    d.set({ ...STAND, ...(o.walk ?? {}) })
     const w = walker(d)
     w.start(path, speed, 0, hop)
     const fin = () => {
       if (state(d).seq !== my) return
+      if (o.vanish) {
+        d.root.visible = false
+        return
+      }
       if (endTurn !== undefined) d.v.turn = endTurn
       void d.pose({ ...STAND, ...end, ...(endTurn !== undefined ? { turn: endTurn } : {}) }, 0.4)
     }
@@ -1428,6 +2081,62 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; R: Room; S
   let jumping = false
   let sealShake = 0
   const C = P.R.chair
+  // гл. XXVI
+  let lastOst = ''
+  let lastMarg = ''
+  let lastMargSeat = false
+  let chairShake = false
+  let cabMode = ''
+  let cabT = 0
+  /** Изнуренков в костюме: чем занят (ключ флага), петля бега (если бегает по кругу), угол «пчелы». */
+  let jackMode = ''
+  let jackLoop: { path: V3[]; speed: number; hop: number; roll: number } | null = null
+  let beeA = 0
+  const JACK_LOOPS: Record<string, { path: V3[]; speed: number; hop: number; roll: number }> = {
+    rush: { path: RUSH_LOOP, speed: 1.75, hop: 0.07, roll: 0.11 },
+    shop: { path: SHOP_LOOP, speed: 2.0, hop: 0.07, roll: 0.1 },
+    dash: { path: DASH_LOOP, speed: 2.7, hop: 0.09, roll: 0.15 },
+  }
+  const jackGo = (zk: string, prev: string, instant: boolean) => {
+    jackMode = zk
+    jackLoop = null
+    if (!zk) {
+      state(jack).seq++
+      walker(jack).active = false
+      jack.root.visible = false
+      return
+    }
+    const L = JACK_LOOPS[zk]
+    if (L) {
+      state(jack).seq++
+      jack.root.visible = true
+      jack.root.rotation.z = 0
+      jack.set({ ...STAND, armL: [60, 40, 60, -20], armR: [70, 40, 40, 20] })
+      jackLoop = L
+      walker(jack).start(L.path, L.speed, 0, { hop: L.hop, roll: L.roll })
+      return
+    }
+    const fast = { hop: 0.08, roll: 0.1 }
+    if (zk === 'chase') return goPath(jack, IZN_CHASE, 2.2, instant, { armL: [60, 30, 40, 0], armR: [80, 30, 40, 0] }, -90, fast)
+    if (zk === 'stairs') return goPath(jack, IZN_STAIRS, 1.15, instant, { armL: [90, 40, 50, -10], armR: [110, 40, 40, 0] }, 160, fast)
+    if (zk === 'home') return goPath(jack, IZN_HOME, 1.9, instant, {}, 180, { hop: 0.15, roll: 0.12 }, { vanish: true })
+    if (zk === 'flee') return goPath(jack, IZN_FLEE, 2.3, instant, {}, 90, fast, { vanish: true })
+    if (zk === 'bee') {
+      state(jack).seq++
+      walker(jack).active = false
+      jack.root.visible = true
+      jack.set({ ...STAND, armL: [90, 40, 50, -10], armR: [110, 40, 40, 0] })
+      const o = ostap.root.position
+      const p = jack.root.position
+      beeA = Math.atan2(p.z - o.z, p.x - o.x)
+      if (prev !== 'stairs' || instant) {
+        p.set(o.x + Math.cos(beeA) * 0.8, o.y, o.z + Math.sin(beeA) * 0.8)
+      }
+      return
+    }
+    const s = IZN26[zk]
+    if (s) goSpot(jack, s, instant, 1.3)
+  }
 
   const update = (f: Flags) => {
     const instant = first
@@ -1487,54 +2196,129 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; R: Room; S
       ipp.hat(ik === 'thanks', 'L')
     }
     coinI.visible = ik === 'coin' || ik === 'thanks'
+    // ── Остап (гл. XXVI) ──
+    const ok = f.ostap ?? ''
+    if (ok !== lastOst) {
+      const prev = lastOst
+      lastOst = ok
+      ostapCab.root.visible = ok === 'cab'
+      if (ok === 'door') goPath(ostap, [[13.3, F2, D41Z], [OST26.door.x, F2, OST26.door.z]], 0.95, instant || !!prev, OST26.door.pose ?? {}, OST26.door.turn)
+      else if (ok === 'out') goPath(ostap, OST_OUT, 0.95, instant, CARRY, -90, undefined, { walk: CARRY })
+      else if (ok === 'stairs') goPath(ostap, OST_STAIRS, 1.25, instant, OST26.hall.pose ?? {}, OST26.hall.turn, undefined, { walk: CARRY })
+      else if (ok === 'street') goPath(ostap, OST_STREET, 1.5, instant, CARRY, 92, undefined, { walk: CARRY })
+      else if (ok === 'corner') goPath(ostap, OST_CORNER, 1.5, instant, CARRY, 140, undefined, { walk: CARRY, vanish: true })
+      else if (OST26[ok]) goSpot(ostap, OST26[ok], instant, 0.9)
+      else {
+        state(ostap).seq++
+        walker(ostap).active = false
+        ostap.root.visible = false
+      }
+    }
+    scrap.visible = ['door', 'enter'].includes(ok)
     // ── стул ──
     const ck = f.chair ?? (['chair', 'drag', 'hold'].includes(ik) ? 'drag' : ['release', 'go', 'cat', 'attention', 'coin', 'thanks', 'leave', 'street'].includes(ik) ? 'door' : '')
+    C.group.visible = ck !== 'gone'
+    chairShake = ck === 'ostap' && ok === 'grab'
     if (ck === 'drag') {
       // в руках: стул перед Ипполитом Матвеевичем, спинкой к нему
       if (C.group.parent !== ipp.root) ipp.root.add(C.group)
       C.group.position.set(0, ik === 'chair' ? 0 : 0.05, 0.48)
       C.group.rotation.set(ik === 'chair' ? 0 : 0.1, 0, 0)
+    } else if (ck === 'ostap') {
+      // гл. XXVI: у Остапа — «схватил стул и потряс им в воздухе», потом несёт перед собой
+      if (C.group.parent !== ostap.root) ostap.root.add(C.group)
+      if (ok === 'grab') C.group.position.set(0, 0.78, 0.5)
+      else C.group.position.set(0, 0.3, 0.44)
+      C.group.rotation.set(0.08, 0, 0)
+    } else if (ck === 'cab') {
+      // в пролётке — на сиденье рядом с Остапом, как второй седок
+      if (C.group.parent !== CB.root) CB.root.add(C.group)
+      C.group.position.set(CB.seatNear[0] + 0.03, CB.seatY + 0.02, CB.seatNear[2] + 0.04)
+      C.group.rotation.set(0, Math.PI / 2, 0)
     } else {
       if (C.group.parent !== k.root) k.root.add(C.group)
       C.group.rotation.set(0, (ck === 'door' ? 150 : CHAIR_AT.turn) * D2R, 0)
       if (ck === 'door') C.group.position.set(15.5, F2, -4.6)
       else C.group.position.set(CHAIR_AT.x, F2, CHAIR_AT.z)
     }
+    // ── девушка из предместья ──
+    const mk2 = f.marg ?? ''
+    if (mk2 !== lastMarg) {
+      const wasSeat = lastMargSeat
+      lastMarg = mk2
+      const s = MARG_AT[mk2]
+      lastMargSeat = mk2 === 'chair' || mk2 === 'hand'
+      if (!s) marg.root.visible = false
+      else if (wasSeat && lastMargSeat && marg.root.visible) void marg.pose({ ...STAND, ...(s.pose ?? {}), turn: s.turn }, 0.45)
+      else goSpot(marg, s, instant || lastMargSeat, 0.7)
+    }
     // ── Изнуренков ──
     const zk = f.iznur ?? ''
     if (zk !== lastIzn) {
+      const prevZ = lastIzn
       lastIzn = zk
-      const inCoat = zk === 'door' || zk === 'jump'
-      const d = inCoat ? coatD : shirtD
-      const other = inCoat ? shirtD : coatD
-      other.root.visible = false
-      state(other).seq++
-      walker(other).active = false
-      if (loopMode === 'run' || loopMode === 'fuss') loopMode = ''
-      jumping = zk === 'jump'
-      if (!zk) {
-        d.root.visible = false
-        state(d).seq++
-      } else if (zk === 'run' || zk === 'fuss') {
-        state(d).seq++
-        d.root.visible = true
-        d.root.position.y = F2
-        d.set({ ...STAND, armL: [60, -40, 60, -20], armR: [70, 40, 40, 20] })
-        loopMode = zk
-        loopT = 0
-        const path = zk === 'run' ? RUN_LOOP : FUSS_LOOP
-        const w = walker(d)
-        w.start(path, zk === 'run' ? 1.6 : 1.9, 0, { hop: 0.06, roll: 0.1 })
-      } else {
-        const s = IZN_AT[zk] ?? IZN_AT.calm
-        if (s === IZN_AT.calm && zk !== 'calm' && !IZN_AT[zk]) {
+      if (IZN26[zk] || JACK_MODES.has(zk)) {
+        // гл. XXVI — в костюме; прежние куклы (в пальто, в рубашке) убраны
+        for (const d of [coatD, shirtD]) {
           d.root.visible = false
-        } else goSpot(d, s, instant, 1.1)
+          state(d).seq++
+          walker(d).active = false
+        }
+        if (loopMode === 'run' || loopMode === 'fuss') loopMode = ''
+        jumping = false
+        jackGo(zk, prevZ, instant)
+      } else {
+        jackGo('', prevZ, instant)
+        const inCoat = zk === 'door' || zk === 'jump'
+        const d = inCoat ? coatD : shirtD
+        const other = inCoat ? shirtD : coatD
+        other.root.visible = false
+        state(other).seq++
+        walker(other).active = false
+        if (loopMode === 'run' || loopMode === 'fuss') loopMode = ''
+        jumping = zk === 'jump'
+        if (!zk) {
+          d.root.visible = false
+          state(d).seq++
+        } else if (zk === 'run' || zk === 'fuss') {
+          state(d).seq++
+          d.root.visible = true
+          d.root.position.y = F2
+          d.set({ ...STAND, armL: [60, -40, 60, -20], armR: [70, 40, 40, 20] })
+          loopMode = zk
+          loopT = 0
+          const path = zk === 'run' ? RUN_LOOP : FUSS_LOOP
+          const w = walker(d)
+          w.start(path, zk === 'run' ? 1.6 : 1.9, 0, { hop: 0.06, roll: 0.1 })
+        } else {
+          const s = IZN_AT[zk] ?? IZN_AT.calm
+          if (s === IZN_AT.calm && zk !== 'calm' && !IZN_AT[zk]) {
+            d.root.visible = false
+          } else goSpot(d, s, instant, 1.1)
+        }
       }
     }
-    // пальто на полу, когда он в рубашке
-    P.R.coat.visible = !!zk && zk !== 'door' && zk !== 'jump'
+    // пальто на полу, когда он в рубашке (гл. XXIII)
+    P.R.coat.visible = !!zk && zk !== 'door' && zk !== 'jump' && !IZN26[zk] && !JACK_MODES.has(zk)
     coin.visible = zk === 'coin'
+    // коробка шоколада: закрытая — в магазине; открытая — в руках у королевы на виду, потом на столике
+    boxShut.visible = ['buy', 'kassa', 'pay', 'flee'].includes(zk)
+    if (zk === 'buy') {
+      boxShut.position.set(0, 0.62 * js, 0.2 * js)
+      boxShut.rotation.set(-0.5, 0, 0)
+    } else {
+      boxShut.position.set(0.16 * js, 0.22 * js, 0.1 * js)
+      boxShut.rotation.set(0, 0, 1.25)
+    }
+    boxOpen.visible = zk === 'choc'
+    P.R.choc.visible = f.choc === '1' && zk !== 'choc'
+    // ── пролётка ──
+    const cbk = f.cab ?? ''
+    if (cbk !== cabMode) {
+      cabMode = cbk
+      cabT = instant && cbk === 'go' ? 99 : 0
+    }
+    CB.root.visible = !!cbk || ok === 'cab'
     // ── газеты и кот ──
     const nk = f.news ?? ''
     if (nk !== newsMode) {
@@ -1542,6 +2326,11 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; R: Room; S
       newsT = instant ? 9 : 0
     }
     const ck2 = f.cat ?? ''
+    // гл. XXVI: «Потом кот полетел в угол» — из рук Изнуренкова
+    if (ck2 === 'corner' && catMode === 'iznur' && !instant) {
+      jack.root.updateMatrixWorld(true)
+      catFly = { t: 0, from: cat.g.getWorldPosition(new THREE.Vector3()) }
+    } else if (ck2 !== 'corner') catFly = null
     catMode = ck2
     catPlace(ck2)
     P.R.thrown.visible = f.paper === 'floor'
@@ -1560,6 +2349,9 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; R: Room; S
     passer.root.visible = f.people !== '0'
     heap.visible = f.sparrows === '1'
   }
+  /** Кот летит в угол: откуда (в мире) и сколько прошло. */
+  let catFly: { t: number; from: THREE.Vector3 } | null = null
+  const CAT_CORNER = new THREE.Vector3(17.5, F2 + 0.03, -2.42)
 
   // кот: где и в какой позе
   const cat = P.cat
@@ -1573,11 +2365,20 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; R: Room; S
       g.position.set(0, 0.1 * s, 0.2 * s)
       g.rotation.set(0, 0, 0)
       g.scale.setScalar(1)
+    } else if (m === 'iznur') {
+      // гл. XXVI: «совал ей кота» — на вытянутых руках
+      if (g.parent !== jack.torso) jack.torso.add(g)
+      g.position.set(0, 0.1 * js, 0.36 * js)
+      g.rotation.set(0, 0, 0)
     } else {
       if (g.parent !== k.root) k.root.add(g)
       if (m === 'floor') {
         g.position.set(16.75, F2 + 0.03, -3.35)
         g.rotation.set(0, -40 * D2R, 0)
+      } else if (m === 'corner') {
+        if (catFly) g.position.copy(catFly.from)
+        else g.position.copy(CAT_CORNER)
+        g.rotation.set(0, -150 * D2R, 0)
       } else {
         g.position.set(16.35, F2 + TAHTA.h + 0.02, TAHTA_Z - 0.12)
         g.rotation.set(0, 170 * D2R, 0)
@@ -1602,14 +2403,16 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; R: Room; S
     const inside = p.z < -0.6
     if (!d.root.visible) return
     // пока идёт или бегает — ракурс не крутится вслед за поворотами
-    const moving = walker(d).active || (d === ipp && loopMode === 'pace') || (d === shirtD && (loopMode === 'run' || loopMode === 'fuss'))
+    const moving = walker(d).active || (d === ipp && loopMode === 'pace') || (d === shirtD && (loopMode === 'run' || loopMode === 'fuss')) || (d === jack && (!!jackLoop || jackMode === 'bee'))
     let lo = inside ? 128 : -55
     let hi = inside ? 232 : 55
     if (inside) {
       // камера со двора не должна упираться в боковые стены: луч до среза (z = IZ0) остаётся между ними
       const up = p.y > F2 - 0.5
-      const x0 = (up ? (p.x > COR.x1 ? R41.x0 : IX0) : IX0) + 0.15
-      const x1 = (up ? (p.x > COR.x1 ? R41.x1 : COR.x1) : COR.x0) - 0.15
+      // первый этаж: вестибюль — или кондитерская за его стеной (гл. XXVI)
+      const shopSide = !up && p.x > COR.x0
+      const x0 = (up ? (p.x > COR.x1 ? R41.x0 : IX0) : shopSide ? SHOP.x0 : IX0) + 0.15
+      const x1 = (up ? (p.x > COR.x1 ? R41.x1 : COR.x1) : shopSide ? SHOP.x1 : COR.x0) - 0.15
       const dz = Math.max(0.3, p.z - IZ0)
       lo = Math.max(lo, 180 + (Math.atan((p.x - x1) / dz) * 180) / Math.PI + 4)
       hi = Math.min(hi, 180 + (Math.atan((p.x - x0) / dz) * 180) / Math.PI - 4)
@@ -1696,8 +2499,9 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; R: Room; S
     })
     // кот виден, когда газеты разлетелись (или по флагу)
     if (catMode === '' && newsMode === 'fall' && newsT > 0.6) cat.g.visible = true
-    // печати качаются; трясутся, когда хозяин бегает
-    sealShake += ((loopMode === 'run' || loopMode === 'fuss' || jumping ? 1 : 0.12) - sealShake) * Math.min(1, dt * 3)
+    // печати качаются; трясутся, когда хозяин бегает («как серьги у танцующей цыганки»)
+    const jackRuns = jack.root.visible && (jackMode === 'rush' || jackMode === 'chase')
+    sealShake += ((loopMode === 'run' || loopMode === 'fuss' || jumping || jackRuns ? 1 : 0.12) - sealShake) * Math.min(1, dt * 3)
     P.R.seals.forEach((s, i) => {
       s.rotation.z = Math.sin(t * (2.2 + i * 0.3) + i) * 0.08 * sealShake
       s.rotation.x = Math.cos(t * (1.9 + i * 0.4) + i * 2) * 0.06 * sealShake
@@ -1735,16 +2539,211 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; R: Room; S
     B.root.position.x = bx
     rollBus(B, -bx)
     shakeBus(B, t, moving, 0)
+    // ── гл. XXVI ──
+    anim26(t, dt)
     // кадры говорящих
     frameOf(ipp, 'ipp')
-    frameOf(coatD.root.visible ? coatD : shirtD, 'iznur')
+    frameOf(jack.root.visible ? jack : coatD.root.visible ? coatD : shirtD, 'iznur')
+    if (ostap.root.visible) frameOf(ostap, 'ostap')
+    else if (ostapCab.root.visible) P.views.ostap = { ...P.views.cab }
+    frameOf(marg, 'marg')
+    liveSpots()
   })
   k.flagHooks.push(update)
   P.views.ipp = { at: [IPP_AT.stop.x, YG + 1.1, IPP_AT.stop.z], w: 3, h: 2.6, yaw: 12, pitch: 5 }
   P.views.iznur = { at: [14.6, F2 + 1.2, D41Z], w: 2.4, h: 2.1, yaw: 200, pitch: 6 }
+
+  // ── гл. XXVI: покадрово ──
+  const _v = new THREE.Vector3()
+  /** Высота пола в точке: на марше — по ступеням, иначе — как у ведущего. */
+  const floorAt = (x: number, z: number, y: number) => {
+    if (Math.abs(z - FLZ) < 0.75 && x > FL.x0 - 0.05 && x < FL.x1 + 0.05 && y > F1 - 0.2 && y < F2 + 0.2) return F1 + clamp01((x - FL.x0) / (FL.x1 - FL.x0)) * (F2 - F1)
+    return y
+  }
+  const ang = (fx: number, fz: number, tx: number, tz: number) => (Math.atan2(tx - fx, tz - fz) * 180) / Math.PI
+  const wrap = (a: number) => {
+    while (a > 180) a -= 360
+    while (a < -180) a += 360
+    return a
+  }
+  // карандаш вылетает из руки «как стрела» и падает на пол
+  let pencilFrom: THREE.Vector3 | null = null
+  const pencilTo = new THREE.Vector3()
+  const pencilDir = new THREE.Vector3()
+  const UP = new THREE.Vector3(0, 1, 0)
+  const arc = (u: number) => Math.sin(u * Math.PI) * 0.35 * (1 - u * 0.6)
+  k.fx('pencil', 0.9, (p) => {
+    if (!jack.root.visible) return
+    if (!pencilFrom) {
+      jack.root.updateMatrixWorld(true)
+      pencilFrom = jack.armR.c.getWorldPosition(new THREE.Vector3())
+      const a = ((jack.v.turn ?? 0) + 25) * D2R
+      const y0 = jack.root.position.y
+      const floorY = y0 > F2 - 0.5 ? F2 : y0 < F1 - 0.1 ? YG : F1
+      pencilTo.set(pencilFrom.x + Math.sin(a) * 2.3, floorY + 0.012, pencilFrom.z + Math.cos(a) * 2.3)
+      if (floorY === F2) {
+        pencilTo.x = Math.min(R41.x1 - 0.2, Math.max(R41.x0 + 0.2, pencilTo.x))
+        pencilTo.z = Math.min(R41.z1 - 0.2, Math.max(R41.z0 + 0.25, pencilTo.z))
+      }
+      if (pencil.parent !== k.root) k.root.add(pencil)
+    }
+    pencil.visible = true
+    const q = Math.min(1, p)
+    pencil.position.lerpVectors(pencilFrom, pencilTo, q)
+    pencil.position.y += arc(q)
+    if (q < 1) {
+      const q2 = Math.min(1, q + 0.02)
+      _v.lerpVectors(pencilFrom, pencilTo, q2)
+      _v.y += arc(q2)
+      pencilDir.subVectors(_v, pencil.position).normalize()
+      pencil.quaternion.setFromUnitVectors(UP, pencilDir)
+    } else {
+      pencilDir.subVectors(pencilTo, pencilFrom).setY(0).normalize()
+      pencil.quaternion.setFromUnitVectors(UP, pencilDir)
+      pencilFrom = null
+    }
+  })
+  /** Изнуренков, «пчела», девушка, Остап со стулом, кот, приказчики, пролётка. */
+  const anim26 = (t: number, dt: number) => {
+    const jv = jack.v
+    if (jack.root.visible) {
+      // по кругу — заново; руки — «как испуганная курица»
+      if (jackLoop) {
+        const w = walker(jack)
+        if (!w.active) w.start(jackLoop.path, jackLoop.speed, 0.12, { hop: jackLoop.hop, roll: jackLoop.roll })
+        const fl = jackMode === 'dash' ? 1.35 : 1
+        jv.armL0 = 64 + Math.sin(t * 9 * fl) * 46 * fl
+        jv.armR0 = 70 + Math.cos(t * 8 * fl) * 52 * fl
+        jv.armL1 = 36 + Math.sin(t * 9 * fl) * 22
+        jv.armR1 = 36 + Math.cos(t * 8 * fl) * 22
+        if (Math.sin(t * 2.6) > -0.3) jack.say(0.2)
+      }
+      // «вился вокруг Остапа, как пчела»; в дверях — следом
+      if (jackMode === 'bee') {
+        const o = ostap.root.position
+        beeA += dt * 2.7
+        const inDoor = o.z > -1.4 && o.z < 1.2 && Math.abs(o.x - ENTX) < 1.6
+        const onStairs = o.y > F1 + 0.05 && o.y < F2 - 0.05
+        let tx = o.x + Math.cos(beeA) * 0.82
+        let tz = o.z + Math.sin(beeA) * 0.82
+        if (inDoor || onStairs) {
+          const a = (ostap.v.turn ?? 0) * D2R
+          tx = o.x - Math.sin(a) * 0.9
+          tz = o.z - Math.cos(a) * 0.9
+        }
+        const p = jack.root.position
+        const kk = Math.hypot(tx - p.x, tz - p.z) > 3 ? 1 : Math.min(1, dt * 7)
+        p.x += (tx - p.x) * kk
+        p.z += (tz - p.z) * kk
+        p.y = floorAt(p.x, p.z, o.y) + Math.abs(Math.sin(t * 11)) * 0.06
+        jv.turn = ang(p.x, p.z, o.x, o.z)
+        jack.root.rotation.z = Math.sin(t * 11) * 0.08
+        jv.armL0 = 90 + Math.sin(t * 8) * 30
+        jv.armR0 = 110 + Math.cos(t * 7) * 30
+        jack.say(0.2)
+      }
+      // у кассы пританцовывает, хватаясь за галстук, «как будто его душили»
+      if (jackMode === 'kassa' || jackMode === 'pay') {
+        jack.root.position.y = F1 + Math.abs(Math.sin(t * 7.5)) * 0.05
+        jv.headZ = Math.sin(t * 5) * 9
+        if (jackMode === 'kassa') jv.turn = -90 + Math.sin(t * 3.6) * 14
+      }
+      if (jackMode === 'buy') {
+        jv.armL0 = 148 + Math.sin(t * 4) * 10
+        jv.armR0 = 148 + Math.sin(t * 4 + 0.4) * 10
+        jack.say(0.2)
+      }
+      // «поминутно целовал королеве руки»
+      if (jackMode === 'kiss' || jackMode === 'kissbye') jv.bow = 24 + Math.max(0, Math.sin(t * 3.2)) * 20
+      // прижав руки к груди, раскланивается в окошко
+      if (jackMode === 'bow') {
+        jv.bow = 10 + Math.max(0, Math.sin(t * 6)) * 24
+        jv.headX = Math.sin(t * 6) * 8
+      }
+      // острит, ахает, протестует — руки в ходу
+      const sp26 = IZN26[jackMode]
+      if (sp26 && ['declaim', 'wit', 'ask', 'protest', 'aside', 'laugh', 'corner'].includes(jackMode)) {
+        const fast = jackMode === 'laugh' || jackMode === 'corner' ? 2 : 1
+        const r = sp26.pose?.armR ?? ARMS.down
+        jv.armR0 = r[0] + Math.sin(t * 3.4 * fast) * 14
+        jv.armR2 = r[2] + Math.sin(t * 2.7 * fast) * 12
+        if (jackMode === 'laugh') {
+          jv.bow = 8 + Math.abs(Math.sin(t * 7)) * 14
+          jv.armL1 = 30 + Math.sin(t * 6) * 26
+          jv.armR1 = 30 + Math.sin(t * 6) * 26
+        }
+        if (jackMode === 'corner') {
+          // всплеснул руками
+          jv.armL1 = 20 + Math.max(0, Math.sin(t * 5)) * 30
+          jv.armR1 = 20 + Math.max(0, Math.sin(t * 5)) * 30
+        }
+      }
+    }
+    // девушка смеётся («смешливая»)
+    if (marg.root.visible) {
+      const seat = lastMarg === 'chair' || lastMarg === 'hand'
+      marg.v.headZ = Math.sin(t * 2.3) * (seat ? 8 : 4)
+      if (seat) marg.v.bow = 4 + Math.max(0, Math.sin(t * 3.1)) * 7
+    }
+    // Остап вертит в руках клочок бумаги; стул трясётся «в воздухе»
+    if (scrap.visible) scrap.rotation.z = Math.sin(t * 1.7) * 0.5
+    if (chairShake) {
+      C.group.rotation.z = Math.sin(t * 15) * 0.1
+      C.group.position.y = 0.78 + Math.abs(Math.sin(t * 15)) * 0.05
+    } else if (C.group.parent === ostap.root) C.group.rotation.z = 0
+    // кот летит в угол
+    if (catFly) {
+      catFly.t += dt
+      const q = Math.min(1, catFly.t / 0.75)
+      cat.g.position.lerpVectors(catFly.from, CAT_CORNER, q)
+      cat.g.position.y += Math.sin(q * Math.PI) * 0.7
+      cat.g.rotation.set(q * Math.PI * 2, -150 * D2R, 0)
+      if (q >= 1) {
+        catFly = null
+        cat.g.position.copy(CAT_CORNER)
+        cat.g.rotation.set(0, -150 * D2R, 0)
+      }
+    }
+    // приказчики (и кассирша), поражённые, следят за покупателем
+    if (prk[0].root.visible && jack.root.visible)
+      for (const d of [...prk, kass]) {
+        const p = d.root.position
+        const a = wrap(ang(p.x, p.z, jack.root.position.x, jack.root.position.z) - (d.v.turn ?? 0))
+        d.v.headY += (Math.max(-75, Math.min(75, a)) - d.v.headY) * Math.min(1, dt * 5)
+      }
+    // пролётка: стоит; уезжает — вправо, всё быстрее
+    if (CB.root.visible) {
+      let dist = 0
+      if (cabMode === 'go') {
+        cabT += dt
+        dist = Math.min(60, cabT * cabT * 0.35)
+      }
+      CB.root.position.x = CAB.x + dist
+      rollCab(CB, dist, cabMode === 'go' && dist < 60 ? 1 : 0)
+    }
+  }
+  /** Живые виды: брошка, клочок бумаги, коробка шоколада, пролётка. */
+  const liveSpots = () => {
+    const v = P.views
+    if (boxOpen.visible) {
+      boxOpen.getWorldPosition(_v)
+      v.choc = { at: [_v.x, _v.y + 0.05, _v.z], w: 0.9, h: 0.8, yaw: v.iznur.yaw, pitch: 22 }
+    } else v.choc = CHOC_VIEW
+    if (marg.root.visible) {
+      brooch.getWorldPosition(_v)
+      v.brosh = { at: [_v.x, _v.y, _v.z], w: 0.5, h: 0.44, yaw: v.marg.yaw, pitch: 4 }
+    }
+    if (scrap.visible) {
+      scrap.getWorldPosition(_v)
+      v.klochok = { at: [_v.x, _v.y, _v.z], w: 0.62, h: 0.54, yaw: v.ostap.yaw, pitch: 8 }
+    }
+    const cx = CB.root.position.x
+    v.cab = { at: [Math.min(cx, CAB.x + 3.5) - 0.2, 1.5, CAB.z - 0.2], w: 4.8, h: 3.3, yaw: 10, pitch: 6 }
+  }
   void shof
   void kond
 }
+
 
 // ───────────── свет ─────────────
 
@@ -1765,6 +2764,9 @@ const times: Record<string, TimePreset> = {
 }
 
 // ───────────── виды ─────────────
+
+/** Гл. XXVI: открытая коробка шоколада на столике. */
+const CHOC_VIEW: View3D = { at: [TABLE.x - 0.14, F2 + 0.8, TABLE.z - 0.13], w: 0.62, h: 0.52, yaw: 200, pitch: 40 }
 
 const views: Record<string, View3D> = {
   wide: { at: [8.0, 5.2, 0], w: 24, h: 14, yaw: 12, pitch: 7 },
@@ -1797,9 +2799,28 @@ const views: Record<string, View3D> = {
   girls: { at: [21.6, OPP_WIN.y0 + 0.6, OPP_WIN.z], w: 3.2, h: 2.6, yaw: -90, pitch: 2 },
   lane: { at: [21.4, F2 + 1.4, -3.5], w: 7.2, h: 5.8, yaw: 0, pitch: 28 },
   coin: { at: [15.4, F2 + 1.0, -5.1], w: 2.2, h: 1.9, yaw: 186, pitch: 10 },
+  // гл. XXVI: кондитерская (со двора, задняя стена снята)
+  shop: { at: [SHOPX + 0.1, F1 + 1.35, -3.0], w: 6.8, h: 3.6, yaw: 184, pitch: 9 },
+  prikaz: { at: [11.4, F1 + 1.3, -1.4], w: 3.6, h: 2.3, yaw: 182, pitch: 6 },
+  prilavok: { at: [11.0, F1 + 1.15, -2.2], w: 2.6, h: 2.0, yaw: 204, pitch: 12 },
+  kassa: { at: [8.3, F1 + 1.3, BOOTHZ], w: 2.5, h: 2.1, yaw: 176, pitch: 6 },
+  trehrub: { at: [PLATE.x + 0.02, PLATE.y + 0.02, PLATE.z + 0.07], w: 0.42, h: 0.36, yaw: 14, pitch: 42 },
+  // гл. XXVI: комната № 41
+  stol: { at: [TABLE.x - 0.05, F2 + 0.85, TABLE.z], w: 1.5, h: 1.3, yaw: 206, pitch: 16 },
+  pechati: { at: [16.05, F2 + 0.45, TAHTA_Z - TAHTA.d / 2], w: 2.2, h: 1.3, yaw: 178, pitch: 10 },
+  choc: CHOC_VIEW,
+  shokolad: { at: [11.1, F1 + 1.55, -0.75], w: 2.8, h: 2.1, yaw: 180, pitch: 3 },
+  // гл. XXVI: улица
+  vorobi: { at: [HEAP[0], 0.22, HEAP[1]], w: 1.5, h: 1.15, yaw: -16, pitch: 24 },
+  // живые: девушка, брошка, клочок бумаги, пролётка (пересчитываются каждый кадр)
+  marg: { at: [CHAIR_AT.x, F2 + 1.0, CHAIR_AT.z], w: 2.4, h: 2.2, yaw: 160, pitch: 6 },
+  brosh: { at: [CHAIR_AT.x, F2 + 0.95, CHAIR_AT.z - 0.15], w: 0.5, h: 0.44, yaw: 160, pitch: 4 },
+  klochok: { at: [15.15, F2 + 1.05, D41Z], w: 0.62, h: 0.54, yaw: 160, pitch: 8 },
+  cab: { at: [CAB.x - 0.2, 1.5, CAB.z - 0.2], w: 4.8, h: 3.3, yaw: 10, pitch: 6 },
   // говорящие — живые (следуют за куклой)
   ipp: { at: [IPP_AT.stop.x, YG + 1.1, IPP_AT.stop.z], w: 3, h: 2.6, yaw: 12, pitch: 5 },
   iznur: { at: [14.6, F2 + 1.2, D41Z], w: 2.4, h: 2.1, yaw: 200, pitch: 6 },
+  ostap: { at: [14.8, F2 + 1.2, D41Z], w: 2.4, h: 2.1, yaw: 200, pitch: 6 },
 }
 
 export const iznur3d: Scene3D = {
@@ -1807,7 +2828,8 @@ export const iznur3d: Scene3D = {
   title: 'Садовая-Спасская, комната № 41',
   fov: 30,
   shadow: { center: [10, 4.0, -2.0], size: 15 },
-  cast: [IPPOLIT_LAWN_HAT, IZNUR_COAT, IZNUR_SHIRT, DEVUSHKA_A, DEVUSHKA_B, PROHOZHIY_S, BUS_SHOFER, BUS_KONDUKTOR],
+  cast: [IPPOLIT_LAWN_HAT, IZNUR_COAT, IZNUR_SHIRT, DEVUSHKA_A, DEVUSHKA_B, PROHOZHIY_S, BUS_SHOFER, BUS_KONDUKTOR, IZNUR, OSTAP_DANDY, PRIKAZCHIK_A, PRIKAZCHIK_B, KASSIRSHA_K, IZVOZCHIK26],
+  beasts: [CAB_HORSE],
   defaultTime: 'day',
   times,
   liveViews: true,
@@ -1816,6 +2838,7 @@ export const iznur3d: Scene3D = {
     const H = house(k, M)
     const R = room41(k, M)
     const S = street(k, M)
+    shop(k, M)
     const cat = makeCat(k)
     people(k, { views: iznur3d.views, H, R, S, cat })
     // заливающий свет со двора (вскрытый дом) и с улицы
@@ -1845,5 +2868,15 @@ export const iznur3d: Scene3D = {
     seals: [CHAIR_AT.x + 0.1, F2 + 0.75, CHAIR_AT.z + 0.08],
     journal: [TABLE.x - 0.08, F2 + 0.76, TABLE.z + 0.02],
     piano: [R41.x0 + 0.04, F2 + 1.0, -4.25],
+    // гл. XXVI
+    shokolad: [11.1, F1 + 1.08, -0.68],
+    kassa: [BOOTH.x1 + 0.06, F1 + 1.15, BOOTHZ],
+    trehrub: [PLATE.x + 0.02, PLATE.y + 0.01, PLATE.z + 0.075],
+    pechati: [TAHTA.x0 + 0.3, F2 + TAHTA.h - 0.18, TAHTA_Z - TAHTA.d / 2 - 0.03],
+    choc: [TABLE.x - 0.14, F2 + 0.8, TABLE.z - 0.13],
+    brosh: [CHAIR_AT.x + 0.03, F2 + 0.98, CHAIR_AT.z - 0.12],
+    klochok: [15.12, F2 + 1.05, D41Z],
+    vorobi: [HEAP[0], 0.12, HEAP[1]],
+    cab: [CAB.x - 0.6, 1.5, CAB.z],
   },
 }

@@ -46,6 +46,18 @@
 //   list    = full — подписной лист заполнен;  bonds = 1 — облигации на столе юноши;
 //   clock   = five — на часах пять;  smoke = 1 — дымок над машинками;
 //   packard = 1 — «синий шестицилиндровый «паккард»» на столе у стариков;  gorod = 0 — городошников нет.
+// Глава XXVI («Два визита»): Остап обходит редакцию «с простецким видом» и добирается до кабинета редактора.
+//   ostap   = obhod (коридором к месткому, руки за спиной) | mest (в дверях месткома) | kont (у барьера конторы:
+//             «делал вид, что ожидает резолюции») | rab (у читчиков) | sek (у стола секретаря: «условия подписки») |
+//             fel (в комнате фельетонистов) | kabinet | razv («долго разворачивал экземпляр «Станка»») | oglyad
+//             («Оглянувшись на дверь») | pokaz (тычет в заметку на столе) | laskovo («ласково смотрел на редактора и на
+//             стул») | vyhod (покидает кабинет, коридором направо);
+//   editor  = phone (с трубкой в руке: «трубил в телефонную трубку») | beseda (говорит с Остапом) | chit (читает заметку);
+//   beat    = avto — «заседание молодых автомобилистов» в месткоме (Авдотьев стоя, за столом под кумачом — Персицкий,
+//             голубоглазый юноша, художники); в хронике пишет фельетонист (поэт), в секретариате — старики;
+//   gazeta  = desk — развёрнутый «Станок» на столе редактора (отдел «Что случилось за день»).
+//   Виды: avto, obhod, kab2 (Остап и редактор вдвоём), zamok (американский замок изнутри), steklo (стекло у замка
+//   снаружи), gazeta (заметка); говорящий redaktor.
 // Виды для следующих глав: kabinet (кабинет редактора), editor, stul, door (стеклянная дверь с замком),
 //   corridor (коридор спереди), hall (коридор вдоль, к окну), entry (дверь на лестницу), sekr (секретариат),
 //   rep (комната хроники), mestkom, kontora, rabkor, exped, typing, floor (весь этаж), wide (дом целиком).
@@ -247,6 +259,12 @@ const GUESTS: [number, number, number][] = [
 ]
 const PEN = { base: [-14.43, -5.45] as P2, top: [-14.7, -5.79] as P2, len: 3.58 }
 const ED_DOOR = { x0: -10.55, x1: -9.62 }
+/** Гл. XXVI: американский замок на двери кабинета (изнутри — латунная коробка у левого края створки). */
+const LOCK: V3 = [ED_DOOR.x0 + 0.11, 1.06, ZR - 0.062]
+/** Гл. XXVI: развёрнутый «Станок» на левом краю стола редактора. */
+const GZ = { x: -12.08, z: -3.7, w: 0.42, h: 0.56, turn: 30 }
+/** Где на этой полосе — заметка (центр отдела «Что случилось за день», в мире). */
+const GZ_NOTE: V3 = [GZ.x + 0.139, 0.78, GZ.z + 0.111]
 // художественный отдел
 const DRAFT = { x: -16.3, z: -3.15 }
 const ART_TABLE = { x: -18.9, z: -3.4, w: 2.2, d: 0.9 }
@@ -985,6 +1003,9 @@ interface Props {
   bonds: THREE.Group
   deskList: THREE.Mesh
   receiver: THREE.Object3D
+  /** Гл. XXVI: трубка на рычаге телефона редактора; развёрнутый «Станок» на его столе. */
+  edPhoneRecv: THREE.Object3D[]
+  deskGazeta: THREE.Mesh
   smoke: THREE.Sprite[]
   /** Гл. XXVIII: портрет Ньютона и книги, заметка на столе. */
   newton: THREE.Group
@@ -1065,9 +1086,12 @@ function rooms(k: Kit, M: Mats, O: OfficeMats): Props {
   stamp(k, 'typewriter', typewriterTpl(O), typeAt, I)
   stamp(k, 'phone', phoneTpl(O), [
     { x: SEK_DESK.x + 0.65, z: SEK_DESK.z - 0.2, y: 0.77, turn: 200 },
-    { x: ED_DESK.x - 0.62, z: ED_DESK.z - 0.18, y: 0.77, turn: 160 },
     { x: D1.x - 0.5, z: D1.z - 0.15, y: 0.77, turn: 190 },
   ], I)
+  // телефон редактора — своими сетками: трубку (две последние детали) он берёт в руку (гл. XXVI)
+  const edPhone = k.group(ED_DESK.x - 0.62, 0.77, ED_DESK.z - 0.18, { ry: 160 })
+  phoneTpl(O)(edPhone, k)
+  const edPhoneRecv = edPhone.children.slice(-2)
   stamp(k, 'inkstand', inkstandTpl(O), [
     { x: SEK_DESK.x - 0.05, z: SEK_DESK.z - 0.28, y: 0.77, turn: 180 },
     { x: ED_DESK.x, z: ED_DESK.z - 0.25, y: 0.77, turn: 180 },
@@ -1151,6 +1175,9 @@ function rooms(k: Kit, M: Mats, O: OfficeMats): Props {
   // «паккард» на столе у стариков — видение Авдотьева
   const packard = toyPackard(k, DESK_A.x, 0.77, DESK_A.z - 0.05)
   // ── кабинет редактора ──
+  // гл. XXVI: развёрнутый «Станок» с заметкой в отделе «Что случилось за день» — Остап кладёт его перед редактором
+  const deskGazeta = sheet(k, k.root, paperM(stanokPageTex(), 0.9), GZ.w, GZ.h, GZ.x, 0.775, GZ.z, GZ.turn)
+  deskGazeta.visible = false
   ensureDrawn(chintz())
   const edChair = gambsChair(k, ED_CHAIR[0], ED_CHAIR[1], ED_TURN, { mats: chairMats(k), ripped: true })
   bigPen(k)
@@ -1308,6 +1335,8 @@ function rooms(k: Kit, M: Mats, O: OfficeMats): Props {
     bonds,
     deskList,
     receiver,
+    edPhoneRecv,
+    deskGazeta,
     smoke,
     newton,
     clipDesk,
@@ -1543,6 +1572,86 @@ function clipTex(): THREE.CanvasTexture {
   })
 }
 
+/**
+ * Гл. XXVI: полоса «Станка», сложенная вчетверо: шапка, колонки, разоблачительные отделы «Наши шпильки» и
+ * «Злоупотребителей — под суд» и в углу — отдел «Что случилось за день», где «нонпарелью было напечатано:
+ * Вчера на площади Свердлова попал под лошадь извозчика № 8974 гр. О. Бендер. Пострадавший отделался легким испугом».
+ */
+function stanokPageTex(): THREE.CanvasTexture {
+  return textTex('stk-page26', 576, 768, (ctx, w, h) => {
+    let seed = 2611
+    const rnd = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646
+    ctx.fillStyle = '#e6dcc2'
+    ctx.fillRect(0, 0, w, h)
+    for (let i = 0; i < 18; i++) {
+      ctx.fillStyle = `rgba(120,100,70,${0.03 + rnd() * 0.05})`
+      ctx.beginPath()
+      ctx.ellipse(rnd() * w, rnd() * h, 20 + rnd() * 80, 10 + rnd() * 50, rnd() * 3, 0, Math.PI * 2)
+      ctx.fill()
+    }
+    // шапка
+    ctx.fillStyle = '#231e1a'
+    ctx.fillRect(18, 16, w - 36, 70)
+    say(ctx, 'СТАНОК', w / 2, 52, 60, w - 80, { color: '#ece2cc' })
+    say(ctx, 'ЕЖЕДНЕВНАЯ ГАЗЕТА · СУББОТА', w / 2, 102, 16, w - 80, { color: '#3a3028', weight: 500 })
+    ctx.fillStyle = 'rgba(30,24,20,0.8)'
+    ctx.fillRect(18, 114, w - 36, 3)
+    // колонки набора
+    const col = (x: number, y: number, cw: number, ch: number) => {
+      for (let yy = y; yy < y + ch; yy += 7) {
+        const ww = cw * (0.72 + rnd() * 0.28)
+        ctx.fillStyle = `rgba(40,32,26,${0.32 + rnd() * 0.2})`
+        ctx.fillRect(x, yy, ww, 2.6)
+      }
+    }
+    const head = (t: string, x: number, y: number, cw: number, size = 17) => {
+      say(ctx, t, x + cw / 2, y, size, cw - 6, { font: SERIF })
+      ctx.fillStyle = 'rgba(30,24,20,0.6)'
+      ctx.fillRect(x + 4, y + size * 0.75, cw - 8, 1.5)
+    }
+    const cw = (w - 44) / 3
+    const X = [20, 22 + cw, 24 + cw * 2]
+    head('ПЛЕНУМ', X[0], 136, cw)
+    col(X[0], 160, cw - 4, 300)
+    head('НАШИ ШПИЛЬКИ', X[1], 136, cw, 16)
+    col(X[1], 160, cw - 4, 140)
+    head('ЗЛОУПОТРЕБИТЕЛЕЙ —', X[1], 320, cw, 14)
+    head('ПОД СУД', X[1], 338, cw, 14)
+    col(X[1], 360, cw - 4, 100)
+    head('ТЕЛЕГРАММЫ', X[2], 136, cw)
+    col(X[2], 160, cw - 4, 300)
+    col(X[0], 476, cw - 4, h - 500)
+    // «Что случилось за день»: в рамке, мелко
+    const bx = X[1] - 2
+    const by = 478
+    const bw = cw * 2 + 6
+    const bh = h - by - 22
+    ctx.strokeStyle = 'rgba(30,24,20,0.75)'
+    ctx.lineWidth = 2
+    ctx.strokeRect(bx, by, bw, bh)
+    say(ctx, 'ЧТО СЛУЧИЛОСЬ ЗА ДЕНЬ', bx + bw / 2, by + 22, 21, bw - 20, { font: SERIF })
+    ctx.fillRect(bx + 10, by + 38, bw - 20, 1.5)
+    col(bx + 10, by + 50, bw - 20, 56)
+    // та самая заметка — обведена карандашом
+    ctx.fillStyle = '#1d1813'
+    ctx.font = `500 16px ${SERIF}`
+    ctx.textAlign = 'left'
+    ctx.textBaseline = 'alphabetic'
+    const note = ['Вчера на площади Свердлова попал под', 'лошадь извозчика № 8974 гр. О. Бендер.', 'Пострадавший отделался легким испугом.']
+    note.forEach((t, i) => ctx.fillText(t, bx + 14, by + 132 + i * 21))
+    ctx.strokeStyle = 'rgba(160,40,30,0.85)'
+    ctx.lineWidth = 2.5
+    ctx.beginPath()
+    ctx.ellipse(bx + bw / 2, by + 140, bw / 2 - 4, 40, -0.02, 0, Math.PI * 2)
+    ctx.stroke()
+    col(bx + 10, by + 190, bw - 20, bh - 200)
+    // сгибы
+    ctx.fillStyle = 'rgba(60,50,40,0.18)'
+    ctx.fillRect(w / 2 - 1, 0, 2, h)
+    ctx.fillRect(0, h / 2 - 1, w, 2)
+  })
+}
+
 /** «Синий шестицилиндровый «паккард»» — игрушкой на столе стариков (видение Авдотьева). */
 function toyPackard(k: Kit, x: number, y: number, z: number): THREE.Group {
   // боком к зрителю, капотом вправо; игрушка в полруки длиной
@@ -1685,7 +1794,7 @@ function bigPen(k: Kit): THREE.Group {
 // ───────────── люди ─────────────
 
 type Act = '' | 'read' | 'write' | 'type' | 'draw' | 'scrape' | 'nod' | 'laugh' | 'shout' | 'dictate' | 'tie' | 'abacus' | 'phone' | 'talk' | 'wander'
-type Hold = 'chair' | 'sheet' | 'receiver' | 'clip' | 'book'
+type Hold = 'chair' | 'sheet' | 'receiver' | 'clip' | 'book' | 'gazeta'
 
 /** Место куклы: точка, поворот, поза; from — откуда войти; act — чем занята; hold — что в руках; frame — кадр говорящего. */
 interface Spot {
@@ -1748,6 +1857,17 @@ const PEN_LOOK = (x: number, z: number, turn: number): [number, number, number] 
   while (a < -180) a += 360
   return [Math.max(-70, Math.min(70, a)), -14, 0]
 }
+
+/** Гл. XXVI. Кадры: местком (заседание автомобилистов), коридор, контора, рабкоры, хроника; Остап и редактор вдвоём. */
+const MEST_X = (-24.4 + -20.8) / 2
+const AVTO_FRAME: View3D = { at: [MEST_X + 0.35, 1.2, -2.5], w: 4.2, h: 3.0, pitch: 8 }
+const OBHOD_FRAME: View3D = { at: [-7.9, 1.35, 0.7], w: 6.6, h: 3.6, pitch: 4 }
+const KONT_FRAME: View3D = { at: [3.8, 1.25, -2.0], w: 3.6, h: 2.7, yaw: 12, pitch: 6 }
+const RAB_FRAME: View3D = { at: [11.3, 1.15, -3.4], w: 3.4, h: 2.6, yaw: -8, pitch: 10 }
+const FEL_FRAME: View3D = { at: [-1.7, 1.15, -3.6], w: 3.0, h: 2.4, yaw: 8, pitch: 10 }
+const KAB2: View3D = { at: [-12.45, 1.2, -3.05], w: 2.9, h: 2.3, yaw: -32, pitch: 8 }
+const OGLYAD_FRAME: View3D = { at: [-11.2, 1.3, -1.6], w: 3.4, h: 2.6, yaw: -40, pitch: 4 }
+const VYHOD_FRAME: View3D = { at: [-9.75, 1.3, 0.0], w: 4.2, h: 3.0, yaw: 12, pitch: 4 }
 
 /** Гл. XXIX. Кадры: Ляпис с Персицким в секретариате и в хронике; толпа сотрудников. */
 const L_PARA: View3D = { at: [-5.95, 1.2, -1.75], w: 3.0, h: 2.3, pitch: 6 }
@@ -1824,6 +1944,8 @@ const ACTORS: Actor[] = [
       l_tom: st(-0.18, -2.52, 90, { armL: [50, -10, 70, -30], armR: [50, -10, 70, -30], head: [0, 12, 0] }, { from: [2.3, 0.85], via: [[-0.3, 0.75], [-0.3, -1.4]], speed: 1.5, hold: 'book', frame: L_PARA2 }),
       l_read: st(-0.18, -2.52, 90, { bow: 22, head: [0, 30, 0], armL: [44, -4, 40, -16], armR: [60, -10, 50, -20] }, { act: 'read', frame: { at: [0.2, 1.1, -2.55], w: 2.6, h: 2.0, pitch: 12 } }),
       l_face: st(1.2, -4.0, -130, { bow: 12, armL: [118, -36, 150, -30], armR: [118, -36, 150, -30], head: [0, 14, 0] }, { act: 'laugh', frame: L_PARA2 }),
+      // гл. XXVI: на заседании автомобилистов
+      mest: sit(MEST_X + 0.55, -3.95, 0, { head: [-12, 2, 0], armL: ARMS.lap, armR: GESTURE }, { act: 'talk' }),
     },
   },
   {
@@ -1868,17 +1990,28 @@ const ACTORS: Actor[] = [
           sit(ART_TABLE.x - 1.4, ART_TABLE.z, 90, { bow: 18, head: [0, 26, 0], armL: [50, -8, 50, -20], armR: [54, -12, 60, -28] }, { act: 'scrape' }),
           sit(ART_TABLE.x + 1.4, ART_TABLE.z - 0.1, -90, { bow: 20, head: [0, 30, 0], armL: [50, -8, 50, -20], armR: [54, -12, 60, -28] }, { act: 'scrape' }),
         ][i],
+        // гл. XXVI — «заседание молодых автомобилистов» в месткоме
+        mest: [
+          sit(MEST_X - 1.2, -3.2, 90, { head: [0, 4, 0], armL: ARMS.lap, armR: [40, -8, 56, -24] }, { act: 'read' }),
+          sit(MEST_X + 0.55, -2.45, 180, { head: [-10, 2, 0], armL: [40, -8, 56, -24], armR: ARMS.lap }),
+          sit(MEST_X - 0.55, -2.45, 180, { head: [14, 2, 0], armL: ARMS.lap, armR: ARMS.lap }, { act: 'laugh' }),
+          sit(MEST_X - 0.55, -2.45, 180, { head: [14, 2, 0], armL: ARMS.lap, armR: ARMS.lap }),
+        ][i],
       },
     }),
   ),
   {
     id: 'editor',
     look: REDAKTOR,
+    talk: 'redaktor',
     base: 'desk',
     spots: {
       desk: sit(ED_CHAIR[0], ED_CHAIR[1], ED_TURN, { seat: 0.5, armL: [40, -8, 56, -24], armR: [44, -10, 60, -26], head: [0, 18, 0], bow: 6 }, { act: 'read' }),
       explain: sit(ED_CHAIR[0], ED_CHAIR[1], ED_TURN, { seat: 0.5, armL: [40, -8, 56, -24], armR: [44, -10, 60, -26], head: [0, 2, 0] }, { act: 'nod' }),
-      phone: sit(ED_CHAIR[0], ED_CHAIR[1], ED_TURN, { seat: 0.5, armL: [40, -8, 56, -24], armR: PHONE_ARM, head: [10, 6, 0] }, { act: 'phone' }),
+      phone: sit(ED_CHAIR[0], ED_CHAIR[1], ED_TURN, { seat: 0.5, armL: [40, -8, 56, -24], armR: PHONE_ARM, head: [10, 6, 0] }, { act: 'phone', hold: 'receiver' }),
+      // гл. XXVI: говорит с Остапом; читает заметку на столе
+      beseda: sit(ED_CHAIR[0], ED_CHAIR[1], ED_TURN, { seat: 0.5, armL: [40, -8, 56, -24], armR: GESTURE, head: [0, 4, 0] }, { act: 'talk', frame: KAB2 }),
+      chit: sit(ED_CHAIR[0], ED_CHAIR[1], 74, { seat: 0.5, bow: 20, armL: [44, -10, 60, -26], armR: [44, -10, 60, -26], head: [-6, 26, 0] }, { act: 'read', frame: KAB2 }),
     },
   },
   {
@@ -1971,6 +2104,8 @@ const ACTORS: Actor[] = [
       flee: st(13.5, 1.2, 90, {}, { speed: 3.2 }),
       l_sek: st(-4.55, -2.3, -125, { armL: ARMS.back, armR: [30, -10, 40, -10] }, { from: [-4.4, 0.6], act: 'laugh' }),
       l_rep: st(-2.25, -0.8, 145, { armL: ARMS.back, armR: ARMS.back }, { speed: 1.4, act: 'laugh' }),
+      // гл. XXVI: в комнате фельетонистов — пишет фельетон в стихах
+      fel: atDesk(D1, 0.62, { head: [0, 24, 0] }, { act: 'write', out: [D1.x + 0.95, D1.z - 0.62] }),
     },
   },
   {
@@ -2009,6 +2144,8 @@ const ACTORS: Actor[] = [
       full: st(-0.7, -2.25, 105, { armR: GESTURE }, { act: 'talk' }),
       l_sek: st(-4.95, -2.78, -165, { armL: [30, -10, 40, -10], armR: [30, -10, 40, -10] }, { from: [-4.4, 0.6], act: 'laugh' }),
       l_rep: st(1.42, -2.85, -150, { armL: ARMS.back, armR: [30, -10, 40, -10] }, { speed: 1.4, act: 'laugh' }),
+      // гл. XXVI: ведёт заседание автомобилистов — стоя, во главе стола
+      mest: st(MEST_X + 1.32, -3.2, -90, { armR: GESTURE, armL: [30, -10, 50, -20], head: [0, -2, 0] }, { act: 'talk' }),
     },
   },
   {
@@ -2041,6 +2178,7 @@ const ACTORS: Actor[] = [
       desk: atDesk(D2, 0.62, { bow: 2, head: [0, -4, 0], armL: DESK_ARM, armR: DESK_ARM }, { act: 'talk' }),
       l_sek: st(-4.35, -1.05, -105, { armL: ARMS.back, armR: ARMS.back }, { from: [-4.4, 0.6], act: 'laugh' }),
       l_rep: st(-1.45, -1.35, 140, { armL: ARMS.back, armR: ARMS.back }, { speed: 1.4, act: 'laugh' }),
+      mest: sit(MEST_X - 0.55, -3.95, 0, { head: [10, 4, 0], armL: [40, -8, 56, -24], armR: [40, -8, 56, -24] }, { act: 'nod' }),
     },
   },
   {
@@ -2110,9 +2248,22 @@ const ACTORS: Actor[] = [
     talk: 'ostap',
     spots: {
       corridor: st(-5.3, 0.88, 90, { armR: [24, -6, 40, -10], head: [0, -2, 0] }, { from: [-11.6, 0.45], speed: 1.25 }),
-      sek: { ...LEFT_OF_DESK, from: [-7.6, 0.6] },
+      sek: { ...LEFT_OF_DESK, from: [-7.6, 0.6], snap: true },
       kabinet: st(-12.1, -2.55, -140, { armR: GESTURE, armL: ARMS.down }, { from: [ED_DOOR.x0 + 0.4, 0.6] }),
       door: st(ED_DOOR.x0 + 0.35, -1.0, 170, { head: [0, 8, 0], armL: ARMS.back, armR: ARMS.back }, { from: [ED_DOOR.x0 + 0.4, 0.6] }),
+      // гл. XXVI: «напустил на себя простецкий вид и предпринял обход редакционных помещений»
+      obhod: st(-9.6, 0.8, -90, { armL: ARMS.back, armR: ARMS.back, head: [0, -4, 0] }, { from: [-5.3, 0.88], speed: 1.3, frame: OBHOD_FRAME }),
+      mest: st(-21.15, -0.95, -150, { armL: ARMS.back, armR: ARMS.back, head: [10, 6, 0] }, { snap: true, frame: AVTO_FRAME }),
+      kont: st(4.55, -1.55, -110, { armL: ARMS.back, armR: ARMS.back, head: [46, -8, 0] }, { snap: true, frame: KONT_FRAME }),
+      rab: st(10.55, -3.35, 122, { armR: GESTURE, armL: ARMS.down, head: [0, 6, 0] }, { snap: true, frame: RAB_FRAME }),
+      fel: st(-2.15, -3.4, 136, { armR: GESTURE, armL: ARMS.down, head: [0, 4, 0] }, { snap: true, frame: FEL_FRAME }),
+      // в кабинет — сперва у самой двери (оказался сразу), потом к столу редактора
+      kabvhod: st(ED_DOOR.x0 - 0.15, -1.55, -150, { armL: ARMS.back, armR: ARMS.back, head: [-20, 0, 0] }, { snap: true }),
+      razv: st(-12.1, -2.55, -140, { armL: [66, -26, 48, -30], armR: [66, -26, 48, -30], head: [0, 16, 0] }, { hold: 'gazeta', frame: KAB2 }),
+      oglyad: st(-12.1, -2.55, 96, { armL: [60, -24, 48, -30], armR: [60, -24, 48, -30], head: [-58, -4, 0] }, { hold: 'gazeta', frame: OGLYAD_FRAME }),
+      pokaz: st(-12.3, -2.98, 178, { bow: 20, armR: [62, -6, 16, 0], armL: ARMS.back, head: [0, 20, 0] }, { frame: KAB2 }),
+      laskovo: st(-12.1, -2.62, -142, { armL: ARMS.back, armR: ARMS.back, head: [0, 16, 0] }, { frame: KAB2 }),
+      vyhod: st(-8.7, 0.86, 90, { armL: ARMS.back, armR: ARMS.back }, { via: [[-10.7, -1.3], [-10.15, 0.35]], speed: 1.05, frame: VYHOD_FRAME }),
     },
   },
 ]
@@ -2143,6 +2294,8 @@ const BEATS: Record<string, Record<string, string>> = {
   tour: { persick: 'tour', avd: 'tour', yunosha: 'desk', star1: 'desk', star2: 'desk', schet: '0', gor1: '0', gor2: '0' },
   full: { persick: 'full', avd: 'full', yunosha: 'desk', sek: 'rep', star1: 'desk', star2: 'desk', schet: '0', gor1: '0', gor2: '0' },
   ostap: { sek: 'corridor', ostap: 'corridor' },
+  // гл. XXVI: «уже шло заседание молодых автомобилистов»; в хронике пишет фельетонист, в секретариате — старики
+  avto: { avd: 'mest', yunosha: 'mest', persick: 'mest', art2: 'mest', art3: 'mest', art4: 'mest', poet: 'fel', chit2: 'read', star1: 'desk', star2: 'desk', pasha: 'table' },
   // гл. XXIX: секретариат за работой; «десяток сотрудников «Станка»» — в секретариате и в соседней комнате (хроника)
   l_0: { sek: 'desk', star1: 'desk', star2: 'desk', pasha: 'table', gor1: '0', gor2: '0' },
   l_sek: { sud: 'l_sek', sudbyt: 'l_sek', reklama: 'l_sek', khud: 'l_sek', poet: 'l_sek', avd: 'l_sek', yunosha: 'l_sek', sek: 'l_laugh', star1: 'up', star2: 'up', pasha: 'table', gor1: '0', gor2: '0' },
@@ -2250,6 +2403,38 @@ function people(k: Kit, P: Props, G: Garden, C: Corridor, views: Record<string, 
     recvHand.visible = false
     persick.d.armR.c.add(recvHand)
   }
+  // гл. XXVI: развёрнутый «Станок» в руках у Остапа; телефонная трубка в руке у редактора
+  const ostapL = byId.get('ostap')!
+  const gazetaHand = new THREE.Group()
+  {
+    const s = ostapL.d.h / 1.75
+    const src = P.deskGazeta.material as THREE.MeshStandardMaterial
+    const gm = k.mat('#ffffff', { map: src.map ?? undefined, rough: 0.9, side: THREE.DoubleSide })
+    for (const side of [-1, 1]) {
+      const page = new THREE.Mesh(new THREE.PlaneGeometry(0.3 * s, 0.42 * s), gm)
+      page.position.set(side * 0.145 * s, 0, side * -0.02 * s)
+      page.rotation.y = side * -0.22
+      page.castShadow = true
+      gazetaHand.add(page)
+    }
+    gazetaHand.position.set(0, 0.36 * s, 0.36 * s)
+    gazetaHand.rotation.set(-0.25, 0, 0)
+    gazetaHand.visible = false
+    ostapL.d.torso.add(gazetaHand)
+  }
+  const editorL = byId.get('editor')!
+  const edRecv = new THREE.Group()
+  {
+    const s = editorL.d.h / 1.75
+    const blk = k.mat('#141210', { rough: 0.35 })
+    const c1 = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.14, 8), blk)
+    const c2 = new THREE.Mesh(new THREE.CylinderGeometry(0.026, 0.013, 0.04, 10), blk)
+    c2.position.y = -0.07
+    edRecv.add(c1, c2)
+    edRecv.position.set(0, -0.08 * s, 0.03 * s)
+    edRecv.visible = false
+    editorL.d.armR.c.add(edRecv)
+  }
   const zav = byId.get('zavkhoz')!
   const chair = P.edChair
   const chairHome = () => {
@@ -2313,6 +2498,11 @@ function people(k: Kit, P: Props, G: Garden, C: Corridor, views: Record<string, 
     if (l === persick) {
       recvHand.visible = sp?.hold === 'receiver'
       bookHand.visible = sp?.hold === 'book'
+    }
+    if (l === ostapL) gazetaHand.visible = sp?.hold === 'gazeta'
+    if (l === editorL) {
+      edRecv.visible = sp?.hold === 'receiver'
+      for (const o of P.edPhoneRecv) o.visible = !edRecv.visible
     }
     if (!sp) {
       d.root.visible = false
@@ -2434,6 +2624,7 @@ function people(k: Kit, P: Props, G: Garden, C: Corridor, views: Record<string, 
     P.clipDesk.visible = f.vyrezka === 'desk'
     P.kajma.visible = f.kajma === '1'
     P.tom.visible = f.tom === 'open'
+    P.deskGazeta.visible = f.gazeta === 'desk'
     const setState = <T>(tex: THREE.CanvasTexture, v: T, draw: (v: T) => (ctx: CanvasRenderingContext2D, w: number, h: number) => void) => {
       const s = tex.userData.state as { v: T }
       if (s.v === v) return
@@ -2806,6 +2997,14 @@ const views: Record<string, View3D> = {
   tom: { at: [TOM[0], TOM[1] + 0.06, TOM[2]], w: 0.66, h: 0.5, pitch: 60 },
   lyapis: L_PARA,
   prisut: SEK_CROWD,
+  // гл. XXVI: обход редакции и кабинет редактора
+  avto: AVTO_FRAME,
+  obhod: OBHOD_FRAME,
+  kab2: KAB2,
+  zamok: { at: [LOCK[0] + 0.08, 1.28, LOCK[2]], w: 0.95, h: 0.9, yaw: 162, pitch: -4 },
+  steklo: { at: [LOCK[0] + 0.12, 1.2, ZR], w: 0.9, h: 0.8, yaw: -12, pitch: 2 },
+  gazeta: { at: GZ_NOTE, w: 0.4, h: 0.32, yaw: 30, pitch: 60 },
+  redaktor: KAB2,
   // гл. XXVIII
   newton: { at: [-1.62, 1.55, -4.2], w: 2.5, h: 2.4, pitch: 6 },
   vyrezka: { at: [D1.x - 0.2, 0.79, D1.z - 0.18], w: 0.46, h: 0.38, pitch: 58 },
@@ -2880,6 +3079,10 @@ export const stanok3d: Scene3D = {
       k.root.add(l)
       return l
     })
+    // гл. XXVI: отсвет у двери кабинета изнутри — американский замок виден, а не чернеет
+    const doorGlow = new THREE.PointLight(new THREE.Color('#fff0d8'), 2.2, 2.6, 1.6)
+    doorGlow.position.set(LOCK[0] + 0.25, 1.5, LOCK[2] - 0.9)
+    k.root.add(doorGlow)
     const lamps = [-12.3, -2.2, 12.0].map((x) => {
       const l = new THREE.PointLight(new THREE.Color('#ffc884'), 0, 9, 1.6)
       l.position.set(x, H - 0.8, -2.0)
@@ -2917,5 +3120,8 @@ export const stanok3d: Scene3D = {
     ambulat: [AMB_X, YG + 2.85, ZF + 0.03],
     kajma: [KAJMA[0], KAJMA[1], KAJMA[2] + 0.03],
     tom: [TOM[0], TOM[1] + 0.06, TOM[2]],
+    // гл. XXVI
+    zamok: [LOCK[0], LOCK[1], LOCK[2] - 0.03],
+    gazeta: GZ_NOTE,
   },
 }

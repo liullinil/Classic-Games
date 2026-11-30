@@ -1,4 +1,5 @@
-// Дом на Садовой-Спасской у Красных ворот и комната № 41 Изнуренкова — плоский запасной вариант
+// Дом на Садовой-Спасской у Красных ворот, комната № 41 Изнуренкова и кондитерская в первом этаже (гл. XXVI) —
+// плоский запасной вариант
 // (объёмная сцена — art3d/iznur.ts).
 
 import { stub } from './_stub'
@@ -38,6 +39,22 @@ export const iznur = stub(
     'coin',
     'ipp',
     'iznur',
+    // гл. XXVI
+    'shop',
+    'prikaz',
+    'prilavok',
+    'kassa',
+    'trehrub',
+    'shokolad',
+    'stol',
+    'pechati',
+    'choc',
+    'marg',
+    'brosh',
+    'klochok',
+    'vorobi',
+    'cab',
+    'ostap',
   ],
-  ['facade', 'sign', 'notice', 'beer', 'card', 'sill', 'tahta', 'shelf', 'cats', 'chair', 'seals', 'journal', 'piano'],
+  ['facade', 'sign', 'notice', 'beer', 'card', 'sill', 'tahta', 'shelf', 'cats', 'chair', 'seals', 'journal', 'piano', 'shokolad', 'kassa', 'trehrub', 'pechati', 'choc', 'brosh', 'klochok', 'vorobi', 'cab'],
 )
