@@ -60,6 +60,12 @@ export const stanok = stub(
     'stariki',
     'yunosha',
     'ostap',
+    // гл. XXVIII
+    'newton',
+    'vyrezka',
+    'botinki',
+    'stepa',
+    'gritsa',
   ],
-  ['maket', 'peredovaya', 'chair', 'cartoon', 'tables', 'scraps', 'pen', 'stul', 'garden', 'clock', 'kipy', 'list', 'bonds', 'packard', 'door'],
+  ['maket', 'peredovaya', 'chair', 'cartoon', 'tables', 'scraps', 'pen', 'stul', 'garden', 'clock', 'kipy', 'list', 'bonds', 'packard', 'door', 'vyrezka', 'botinki'],
 )
