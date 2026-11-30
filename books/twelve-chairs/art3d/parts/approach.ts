@@ -45,6 +45,9 @@ export interface CarDims {
   TABLE: number
   RAIL: number
   GROUND: number
+  /** Полудлина вагона и высота борта. */
+  XE: number
+  H: number
 }
 
 // ───────────── фактуры ─────────────
@@ -274,7 +277,11 @@ export function approachWorld(k: Kit, D: CarDims): Approach {
   // ── узел: шлак, пути, стрелки с фонарями-«топориками», семафоры, маневровый паровоз, стрелочник ──
   const yard = k.group()
   k.plane(400, 60, k.texN(slagTex(), 60, 9, { rough: 1 }), 0, G + 0.04, -30, { parent: yard, rx: -90 })
-  for (const z of [-4.3, -8.4, -12.5, -16.6]) yard.add(track(k, -28, 28, z, G + 0.38))
+  for (const z of [-4.3, -8.4, -12.5]) {
+    const tr = track(k, -26, 26, z, G + 0.38)
+    yard.add(tr)
+    k.bake(tr)
+  }
   const arms: Approach['arms'] = []
   for (let i = 0; i < 3; i++) {
     const s = k.group(0, G, -6.3 - (i % 2) * 4.1, { parent: yard })
@@ -310,9 +317,40 @@ export function approachWorld(k: Kit, D: CarDims): Approach {
 
   // ── коридор между порожними составами: теплушки у самого окна ──
   const corridor = k.group()
-  const carM = k.texN(planks('#6a4a3a', { dir: 'v', n: 20, worn: 0.8, key: 'apr-tepl' }), 3, 1, { rough: 0.9 })
+  const carM = k.texN(planks('#8a6a52', { dir: 'v', n: 20, worn: 0.8, key: 'apr-tepl' }), 3, 1, { rough: 0.9 })
+  // теплушки стоят на соседнем пути, под ними и вокруг — шлак
+  k.plane(140, 40, k.texN(slagTex(), 21, 6, { rough: 1 }), 0, G - 0.02, -21, { parent: corridor, rx: -90 })
+  // из окна вдоль коридора путь виден только впереди по ходу (−X)
+  const ctr = track(k, -44, 8, -4.2, G + 0.38)
+  corridor.add(ctr)
+  k.bake(ctr)
+  // соседние вагоны своего поезда — вперёд, к паровозу: из открытого окна видны вдоль коридора
+  const nb = k.group(0, 0, 0, { parent: corridor })
+  const zO = D.ZW - 0.08
+  const zI = -D.ZW
+  const CL = 2 * D.XE
+  const nbM = k.texN(planks('#8a6a46', { dir: 'v', n: 14, worn: 0.7, key: 'tr-lining' }), 10, 1.2, { rough: 0.6 })
+  const nbRoof = k.texN(roofTin('#4a4844'), 6, 1, { rough: 0.7, metal: 0.3 })
+  const nbDark = k.mat('#1e1c1a', { rough: 0.7, metal: 0.2 })
+  const nbWin = k.mat('#2a2e30', { rough: 0.2, metal: 0.4 })
+  const nbFrame = k.mat('#5a3e26', { rough: 0.55 })
+  for (let i = 0; i < 2; i++) {
+    const xc = -D.XE - 0.9 - D.XE - i * (CL + 0.9)
+    k.box(CL, D.H + 0.42, zI - zO, nbM, xc, 0, (zO + zI) / 2, { parent: nb })
+    k.box(CL + 0.3, 0.1, zI - zO + 0.3, nbRoof, xc, D.H + 0.42, (zO + zI) / 2, { parent: nb })
+    k.box(CL - 1.0, 0.18, 1.5, nbRoof, xc, D.H + 0.52, -0.1, { parent: nb })
+    k.box(CL + 1.0, 0.24, 1.9, nbDark, xc, -0.4, 0, { parent: nb })
+    for (const bx of [-4.6, 4.6]) k.box(2.6, 0.7, 1.7, nbDark, xc + bx, -1.1, 0, { parent: nb })
+    for (const bx of D.BAYS) {
+      k.box(D.WIN.w + 0.12, D.WIN.h + 0.12, 0.03, nbFrame, xc + bx, D.WIN.y0 - 0.06, zO - 0.015, { parent: nb, cast: false })
+      k.box(D.WIN.w - 0.02, D.WIN.h - 0.02, 0.03, nbWin, xc + bx, D.WIN.y0 - 0.01, zO - 0.035, { parent: nb, cast: false })
+    }
+    // переходная площадка с «гармошкой» — между вагонами
+    k.box(0.9, 2.3, 1.3, nbDark, xc + D.XE + 0.45, 0.05, 0, { parent: nb })
+  }
+  k.bake(nb)
   for (let i = 0; i < 9; i++) {
-    const c = k.group(0, R - 0.3, -4.2, { parent: corridor })
+    const c = k.group(0, G + 0.38, -4.2, { parent: corridor })
     k.box(7.0, 2.8, 2.7, carM, 0, 1.0, 0, { parent: c })
     k.box(7.2, 0.12, 2.9, k.mat('#3a3632', { rough: 0.8 }), 0, 3.8, 0, { parent: c })
     k.box(1.6, 2.2, 0.04, k.mat('#2a1e16', { rough: 0.9 }), 0, 1.2, 1.36, { parent: c })
@@ -333,7 +371,9 @@ export function approachWorld(k: Kit, D: CarDims): Approach {
   dg.add(ring)
   const table = k.group(0, 0.1, 0, { parent: dg })
   k.box(14, 0.4, 2.4, iron, 0, 0, 0, { parent: table })
-  table.add(track(k, -7, 7, 0, 0.75))
+  const ttr = track(k, -7, 7, 0, 0.75)
+  table.add(ttr)
+  k.bake(ttr)
   // стойла: полукруглое депо с воротами
   const brick = k.mat('#8a5a44', { rough: 0.95 })
   for (let s = 0; s < 6; s++) {
@@ -357,24 +397,32 @@ export function approachWorld(k: Kit, D: CarDims): Approach {
   k.box(60, PT - G, 6, k.texN(asphaltTex(), 20, 3, { rough: 0.8 }), 0, G, -5.0, { parent: perron })
   k.box(60, 0.08, 0.2, k.mat('#ece6d6', { rough: 0.7 }), 0, PT, -2.15, { parent: perron, cast: false })
   // навес на чугунных колоннах
-  for (let x = -24; x <= 24; x += 6) {
+  for (let x = -21; x <= 21; x += 6) {
     k.cyl(0.1, 0.12, 4.0, iron, x, PT, -5.4, { parent: perron, seg: 8 })
     k.box(0.08, 0.08, 2.6, iron, x, R + 4.1, -4.2, { parent: perron })
   }
   const canopy = k.box(56, 0.12, 6.2, k.texN(roofTin('#5a5a54'), 12, 1, { rough: 0.6, metal: 0.4 }), 0, R + 4.3, -4.6, { parent: perron })
   canopy.rotation.x = -0.05
-  // стена вокзала за перроном, вывеска «МОСКВА»
+  // стена вокзала за перроном: высокие окна в рамах, над ними — вывеска «МОСКВА»
   k.box(60, 9, 0.6, k.mat('#ddd4c0', { rough: 0.9 }), 0, G, -8.4, { parent: perron })
+  const sashM = k.mat('#7a6a52', { rough: 0.7 })
+  const paneM = k.mat('#4a5458', { rough: 0.2, metal: 0.4 })
   for (let x = -22; x <= 22; x += 5.5) {
-    k.box(2.2, 3.4, 0.05, k.mat('#2e3236', { rough: 0.3, metal: 0.3 }), x, R + 0.6, -8.08, { parent: perron, cast: false })
+    k.box(1.98, 2.0, 0.04, paneM, x, PT + 0.45, -8.08, { parent: perron, cast: false })
+    for (const s of [-1, 1]) {
+      k.box(2.3, 0.15, 0.07, sashM, x, s < 0 ? PT + 0.3 : PT + 2.45, -8.065, { parent: perron, cast: false })
+      k.box(0.15, 2.0, 0.07, sashM, x + s * 1.075, PT + 0.45, -8.065, { parent: perron, cast: false })
+    }
+    k.box(0.06, 2.0, 0.05, sashM, x, PT + 0.45, -8.06, { parent: perron, cast: false })
+    k.box(1.98, 0.06, 0.05, sashM, x, PT + 1.75, -8.06, { parent: perron, cast: false })
   }
   const ms = signTex('apr-moskva', 4.2, 0.8, [{ text: 'МОСКВА', size: 0.56, ls: 0.2, serif: true }], { bg: '#1c1915', fg: '#efe6d0', border: '#c9a24a', worn: 0.3 })
-  k.plane(4.2, 0.8, k.mat('#ffffff', { map: ms, rough: 0.8 }), 1.0, R + 3.2, -8.08, { parent: perron })
+  k.plane(4.2, 0.8, k.mat('#ffffff', { map: ms, rough: 0.8 }), 1.0, PT + 3.05, -8.03, { parent: perron })
   k.bake(perron)
   const perronPeople = [
-    doll(k, PORTER, -0.9, -3.3, { turn: 10, armL: ARMS.down, armR: [30, -10, 40, 0] }, { parent: perron }),
-    doll(k, PASS_WOMAN, 1.4, -4.4, { turn: 0, armR: ARMS.wave }, { parent: perron }),
-    doll(k, PASS_NEPMAN, 2.5, -3.5, { turn: -20 }, { parent: perron }),
+    doll(k, PORTER, 0.1, -3.7, { turn: 10, armL: ARMS.down, armR: [30, -10, 40, 0] }, { parent: perron }),
+    doll(k, PASS_WOMAN, 0.9, -5.5, { turn: 0, armR: ARMS.wave }, { parent: perron }),
+    doll(k, PASS_NEPMAN, 1.6, -4.5, { turn: -20 }, { parent: perron }),
   ]
   for (const d of perronPeople) d.root.position.y = PT
 
@@ -518,7 +566,7 @@ export function dreamCorridor(k: Kit): Dream {
   // красная ковровая дорожка
   k.box(1.1, 0.012, len, k.mat(RED, { rough: 1 }), 0, 0.0, z0 + len / 2, { parent: group, cast: false })
   // пилястры и картины в рамах
-  for (let z = z0 + 2; z < z0 + len; z += 6)
+  for (let z = z0 + 2; z < z0 + len; z += 9)
     for (const s of [-1, 1]) {
       k.box(0.12, 4.2, 0.4, k.mat('#d8ccb0', { rough: 0.9 }), s * (W / 2 - 0.06), 0, z, { parent: group })
       k.box(0.04, 0.7, 0.9, k.mat('#8a6a3a', { rough: 0.5, metal: 0.3 }), s * (W / 2 - 0.02), 2.4, z + 3, { parent: group })

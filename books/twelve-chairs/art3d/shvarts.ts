@@ -44,8 +44,9 @@
 // Эффекты: shake — «Все фанерное сооружение затряслось»; clang — удар о кассу (касса вздрагивает).
 // Виды говорящих (ostap, ipp, kolya, liza, levaya, pen2, pen3) следуют за куклой: при смене флагов кадр пересчитывается.
 // Виды мест: wide, yard, chem, gate, facade, sign, cab, lane, fence, embassy, tennis, lamp, stairs, corridor, snore, safe,
-//   key, skeleton, spiral, mez, pens, passage, door, pen4, mattress, zverev, primus, pen1, pen2v, pen3v, ivdoor, note,
-//   room, wall, window, sill, sleep, cushion, chairs.
+//   key, skeleton, spiral, mez, pens, passage, door, pen4 (Колькина щель сверху), couple (Коля и Лиза на матраце вблизи),
+//   mattress, zverev, primus, pen1, pen2v, pen3v, ivdoor, note, room, wall, window, sill, sleep, cushion, chairs.
+// Кадры в пеналах снимаются изнутри пенала (камера у двери или у окна): фанера ближнего фасада — за камерой.
 // (Разработка: ?hotdbg — красные бусины на местах меток.)
 
 import * as THREE from 'three'
@@ -1362,7 +1363,7 @@ const OSTAP_AT: Record<string, Spot> = {
   facade: sp(-1.2, -7.6, YG, 10, { armR: [40, -10, 60, -20], head: [0, -14, 0] }, { frame: LANE_FRAME(-0.7, -7.5) }),
   lane: sp(-1.5, -6.9, YG, 20, { armL: ARMS.back, armR: ARMS.back }, { frame: LANE_FRAME(-1.2, -7.0) }),
   stairs: sp(-6.55, -0.4, F1 + stairY(-0.4), 0, { legL: [30, 4, 40, 0], armR: [20, 10, 30, 0] }, { frame: STAIR_FRAME(-0.8) }),
-  corridor: sp(-4.4, 0.95, F2, 90, { armL: [40, -4, 30, 0], armR: [44, 10, 20, 0] }, { frame: COR_FRAME(-4.6) }),
+  corridor: sp(-1.5, 0.95, F2, 90, { armL: [40, -4, 30, 0], armR: [44, 10, 20, 0] }, { frame: COR_FRAME(-2.1, 2.8) }),
   safe: sp(0.45, 1.1, F2, 90, { armL: [60, -6, 30, 0], armR: [50, 12, 30, 0], head: [-30, 0, 0] }, { frame: COR_FRAME(0.8) }),
   spiral: sp(3.0, 0.95, F2, 70, { armR: [70, -10, 60, -20], head: [0, -20, 0] }, { frame: COR_FRAME(3.0, 2.8) }),
   door: sp(penMid(3) - 0.05, 0.62, FM, 180, { armR: [30, -6, 70, -30], bow: 6, head: [0, 6, 0] }, { frame: PASS_FRAME }),
@@ -1381,8 +1382,8 @@ const IPP_AT: Record<string, Spot> = {
   facade: sp(0.4, -7.8, YG, -16, { armL: ARMS.back, head: [0, -18, 0] }, { frame: LANE_FRAME(0.0, -7.7), hat: true }),
   lane: sp(0.1, -7.2, YG, -10, { armL: ARMS.back }, { frame: LANE_FRAME(0.0, -7.2), hat: true }),
   stairs: sp(-6.6, -1.5, F1 + stairY(-1.5), 0, { legR: [30, 4, 40, 0], armL: [20, -10, 30, 0] }, { frame: STAIR_FRAME(-1.5), hat: true }),
-  corridor: sp(-5.2, 1.05, F2, 90, { armL: [50, -4, 20, 0], armR: [50, 4, 20, 0], head: [0, -6, 0] }, { frame: COR_FRAME(-4.8), hat: true }),
-  snore: sp(-1.6, 1.15, F2, 160, { lean: -6, armL: [30, 30, 90, -40], armR: [30, 30, 90, -40], head: [-20, -10, 0] }, { frame: COR_FRAME(-1.5, 2.2), hat: true }),
+  corridor: sp(-2.9, 1.05, F2, 90, { armL: [50, -4, 20, 0], armR: [50, 4, 20, 0], head: [0, -6, 0] }, { frame: COR_FRAME(-2.3), hat: true }),
+  snore: sp(-2.5, 1.15, F2, 160, { lean: -6, armL: [30, 30, 90, -40], armR: [30, 30, 90, -40], head: [-20, -10, 0] }, { frame: COR_FRAME(-2.2, 2.4), hat: true }),
   hit: sp(SAFE.x - 0.05, SAFE.z + SAFE.d + 0.42, F2, 120, { bow: 24, armL: ARMS.chest, armR: ARMS.chest, head: [0, 20, 0] }, { frame: COR_FRAME(SAFE.x, 2.2), hat: true }),
   safe: sp(SAFE.x - 0.4, 1.25, F2, 110, { armL: ARMS.chest, armR: [30, 10, 40, -10], head: [10, 10, 0] }, { frame: COR_FRAME(SAFE.x - 0.2, 2.4), hat: true }),
   spiral: sp(2.3, 1.15, F2, 70, { armL: ARMS.chest, head: [0, -16, 0] }, { frame: COR_FRAME(2.9, 2.8), hat: true }),
@@ -1823,7 +1824,7 @@ export const shvarts3d: Scene3D = {
     // подсветка разреза со двора: этажи, мезонин; свет с лестницы в тёмном коридоре
     const fills = [point(k, [0.5, 1.8, 5.0], '#ffe2c0', 5.6, 18, 1.0), point(k, [1.5, 4.9, 4.2], '#ffe2c0', 3.0, 13, 1.2), point(k, [-0.5, 8.1, 4.0], '#ffe6c8', 2.8, 12, 1.2)]
     // в тёмном коридоре — холодный отсвет с лестницы и из пролёта винтовой лестницы
-    const stairGlow = point(k, [-1.0, F2 + 2.2, 1.3], '#b8c8de', 0, 11, 1.1)
+    const stairGlow = point(k, [0.0, F2 + 2.2, 1.3], '#b8c8de', 0, 11, 1.1)
     k.timed.push((time, lit) => {
       const dark = time === 'dark'
       fills.forEach((f, i) => {
@@ -1852,7 +1853,7 @@ export const shvarts3d: Scene3D = {
     lamp: { at: [LAMP.x, 2.4, LAMP.z], w: 3.6, h: 4.4, yaw: 160, pitch: 6 },
     stairs: { at: [-6.5, 1.9, -1.6], w: 4.4, h: 4.6, yaw: 14, pitch: 6 },
     corridor: { at: [-1.2, F2 + 1.2, 0.95], w: 9.4, h: 4.0, pitch: 4 },
-    snore: { at: [-1.4, F2 + 1.2, 0.85], w: 2.6, h: 2.2, pitch: 4 },
+    snore: { at: [-2.1, F2 + 1.2, 0.85], w: 2.6, h: 2.2, pitch: 4 },
     safe: { at: [SAFE.x, F2 + 0.8, SAFE.z + 0.3], w: 1.9, h: 1.7, yaw: -14, pitch: 8 },
     key: { at: [SAFE.x + 0.1, F2 + 0.05, SAFE.z + SAFE.d], w: 0.9, h: 0.75, yaw: -10, pitch: 22 },
     skeleton: { at: [SAFE.x + 0.5, F2 + 1.0, 0.7], w: 2.6, h: 2.4, pitch: 6 },

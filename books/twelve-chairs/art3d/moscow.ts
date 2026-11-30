@@ -26,7 +26,8 @@
 //   geese = 1 — лоточники бегут врассыпную, милиционер трусит следом (по умолчанию стоят у рядов);
 //   train = 0 — на мосту нет состава;   tram = 0 — трамвай не идёт;
 //   crowd = 0 — убрать прохожих.
-// Виды мест: wide, bridge, panorama, kreml, ohotny, lotki, mil, chan, arbat, praga, cinema, tram, boulevard, gogol, hram.
+// Виды мест: wide, bridge, panorama, ohotny, lotki, mil, chan, arbat, praga, cinema, boulevard, gogol, hram
+//   (трамвай «А» ходит по бульварному кольцу через вид arbat; Кремль — на заднике вида panorama).
 // Виды говорящих (ostap, ipp) и cab — следуют за пролёткой.
 // (Разработка: ?hotdbg — красные бусины на местах меток.)
 

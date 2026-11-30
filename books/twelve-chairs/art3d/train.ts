@@ -312,6 +312,7 @@ function car(k: Kit): Car {
   k.box(L - 1.0, 0.08, 1.5, roofM, 0, H + 0.62, -0.1, { parent: g })
   k.box(L + 1.0, 0.24, 1.9, k.mat('#1e1c1a', { rough: 0.7, metal: 0.2 }), 0, -0.4, 0, { parent: g })
   for (const bx of [-4.6, 4.6]) k.box(2.6, 0.3, 1.7, k.mat('#1e1c1a', { rough: 0.7, metal: 0.2 }), bx, -0.86, 0, { parent: g })
+  k.box(L, 0.44, 0.08, dark, 0, H, ZW - 0.04, { parent: g })
 
   // отсеки
   const bench = k.mat('#7a5634', { rough: 0.55 })
@@ -869,12 +870,12 @@ const times: Record<string, TimePreset> = {
   // «коридор между порожними составами»: солнце заслонено
   shade: {
     sky: ['#7e8a90', '#a6a8a0', '#c4bea8'],
-    sun: { dir: [0.5, 0.7, 0.5], color: '#d8d4c8', power: 0.7 },
-    hemi: { sky: '#a8acaa', ground: '#4a4034', power: 1.0 },
-    fog: { color: '#8a8a84', density: 0.006 },
-    exposure: 1.1,
-    sat: 0.36,
-    vignette: 0.55,
+    sun: { dir: [0.5, 0.7, 0.5], color: '#d8d4c8', power: 0.9 },
+    hemi: { sky: '#c4c6c0', ground: '#7a705c', power: 2.4 },
+    fog: { color: '#9a9890', density: 0.02 },
+    exposure: 1.6,
+    sat: 0.38,
+    vignette: 0.45,
   },
   // мечта о музее мебели (гл. XVI): светлая дымка, «многоверстный» коридор тает вдали
   dream: {
@@ -906,7 +907,7 @@ export const train3d: Scene3D = {
     const persons = people(k, C, S)
     void persons
     // ── глава XVI: подход к Москве ──
-    const D = { ZW, BAYS, BW, WIN, TABLE, RAIL, GROUND }
+    const D = { ZW, BAYS, BW, WIN, TABLE, RAIL, GROUND, XE, H }
     const A: Approach = approachWorld(k, D)
     const P2 = pair(k, C.rock, D)
     const DR = dreamCorridor(k)
@@ -1012,9 +1013,11 @@ export const train3d: Scene3D = {
     pass: { at: [BAYS[3], 1.05, -0.55], w: 2.7, h: 2.2, pitch: 6 },
     land: { at: [0, -1.6, -26], w: 14, h: 8.5, pitch: 3 },
     junction: { at: [0, -0.4, -22], w: 12, h: 7.5, pitch: 3 },
-    teplushki: { at: [BAYS[2], 1.3, -4.2], w: 3.6, h: 2.6, pitch: 2 },
+    // коридор между порожними составами — из открытого окна вдоль поезда: слева свой вагон и соседние,
+    // справа «щелкают» теплушки
+    teplushki: { at: [-2.0, 1.15, -2.19], w: 1.6, h: 1.4, yaw: 90, pitch: 3 },
     depot: { at: [0, 0.4, -24], w: 15, h: 9, pitch: 5 },
-    perron: { at: [0.8, 0.9, -8.0], w: 5.0, h: 3.6, pitch: 4 },
+    perron: { at: [0.6, 0.17, -8.0], w: 5.0, h: 3.6, pitch: 5 },
     dream: { at: [0, 1.6, 134], w: 3.0, h: 2.6, pitch: 3 },
   },
   hotspots: {
