@@ -8,12 +8,22 @@
 //
 // Флаги: gav = sit | look | talk | phone | plan | corridor;  tr = enter | listen | angry | out | corridor | called.
 // Эффект: slam — дверь кабинета захлопывается.
+//
+// Глава XI: «В тот же день концессионеры побывали в Старкомхозе, где получили все необходимые сведения. Оказалось, что
+// жилотдел был расформирован в 1921 году и что обширный его архив слит с архивом Старкомхоза». В торце коридора —
+// дверь «Архив Старкомхоза», над ней — прежняя надпись «Жилотдел», перечёркнутая мелом; в дверях — архивный служащий.
+// Флаги (гл. XI): ostap = ask | address — расспрашивает служащего / записывает адрес архивариуса;
+//                 ipp = listen — Ипполит Матвеевич (бритый, в пальто) слушает;  clerk = door — служащий в дверях архива.
+// Виды (гл. XI): archive — дверь архива с героями; ostap, ipp — говорящие.
 
 import * as THREE from 'three'
 import type { Scene3D, TimePreset, View3D } from '../../../src/stage3d/diorama'
 import { ARMS, doll, type Pose } from '../../../src/stage3d/doll'
 import { wall, windowUnit, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { canvasTex, planks, plaster, signTex, speckle } from '../../../src/stage3d/textures'
+import { inHand, trackView, turnTo } from './parts/town'
+import { IPPOLIT_BALD_COAT, OSTAP } from './cast'
+import { ARKHIV } from './cast/ch11'
 import { GAVRILIN, TREUKHOV } from './cast/ch13'
 import { INK, RED, wbox } from './parts/parade'
 import { rod, soft } from './parts/shapes'
@@ -25,6 +35,8 @@ const X1 = 8.4
 const ZB = -3.0
 const ZF = 1.2
 const DOOR = { z0: -2.4, z1: -1.4 }
+/** Глава XI: дверь архива в правом торце коридора. */
+const ARCH = { z0: -2.25, z1: -1.35 }
 const PAPER_C = '#efe6d0'
 
 // ───────────── фактуры ─────────────
@@ -232,6 +244,7 @@ function build(k: Kit): Rig {
   }
   chair(-2.3, -2.1, 0, true)
   chair(-0.95, -1.25, -100, false)
+  archiveDoor(k, g, doorM)
   attic(k, X0 - 0.6, X1 + 0.6, H + 3.06, ZB - 0.2, ZF + 0.1)
   k.bake(g)
   // дверь кабинета — на петлях у задней стороны проёма
@@ -239,6 +252,38 @@ function build(k: Kit): Rig {
   k.box(0.05, 2.18, DOOR.z1 - DOOR.z0 - 0.04, doorM, 0, 0, (DOOR.z1 - DOOR.z0) / 2, { parent: door })
   k.ball(0.03, k.mat('#c9a24a', { metal: 0.8 }), 0.05, 1.0, DOOR.z1 - DOOR.z0 - 0.12, { parent: door, cast: false })
   return { door, plans, phone }
+}
+
+/** Глава XI: дверь архива в правом торце коридора; над ней — перечёркнутая мелом прежняя надпись «Жилотдел». */
+function archiveDoor(k: Kit, g: THREE.Group, doorM: THREE.Material): void {
+  const x = X1 - 0.006
+  const z = (ARCH.z0 + ARCH.z1) / 2
+  const jamb = k.mat('#4a3626', { rough: 0.7 })
+  k.box(0.04, 2.2, ARCH.z1 - ARCH.z0, doorM, x - 0.02, 0, z, { parent: g })
+  for (const zz of [ARCH.z0 - 0.04, ARCH.z1 + 0.04]) k.box(0.05, 2.28, 0.08, jamb, x - 0.025, 0, zz, { parent: g })
+  k.box(0.05, 0.08, ARCH.z1 - ARCH.z0 + 0.16, jamb, x - 0.025, 2.2, z, { parent: g })
+  k.ball(0.03, k.mat('#c9a24a', { metal: 0.8 }), x - 0.05, 1.0, ARCH.z1 - 0.12, { parent: g, cast: false })
+  const plate = signTex('kh-arch', 3.0, 0.9, [{ text: 'АРХИВ', size: 0.3, color: PAPER_C }, { text: 'СТАРКОМХОЗА', size: 0.22, color: PAPER_C }], { bg: INK, worn: 0.3 })
+  k.plane(0.62, 0.2, k.mat('#ffffff', { map: plate, rough: 0.7 }), x - 0.05, 1.72, z, { parent: g, ry: -90 })
+  const old = canvasTex('kh-zhilotdel', 512, 128, (ctx, w, h, rnd) => {
+    ctx.clearRect(0, 0, w, h)
+    ctx.font = "700 74px 'Old Standard TT', Georgia, serif"
+    ctx.fillStyle = 'rgba(40,34,26,0.55)'
+    ctx.textAlign = 'center'
+    ctx.textBaseline = 'middle'
+    ctx.fillText('ЖИЛОТДЕЛ', w / 2, h / 2 + 4)
+    // перечёркнуто мелом
+    ctx.strokeStyle = 'rgba(240,236,224,0.85)'
+    ctx.lineWidth = 7
+    ctx.beginPath()
+    ctx.moveTo(30, h * 0.72)
+    ctx.lineTo(w - 26, h * 0.3)
+    ctx.moveTo(40, h * 0.34)
+    ctx.lineTo(w - 40, h * 0.68)
+    ctx.stroke()
+    void rnd
+  })
+  k.plane(1.1, 0.27, k.mat('#ffffff', { map: old, rough: 1, transparent: true }), x - 0.004, 2.6, z, { parent: g, ry: -90 })
 }
 
 /** Чердак в разрезе: треугольник под двускатной крышей над верхним этажом. */
@@ -396,6 +441,42 @@ function people(k: Kit, R: Rig, def: Scene3D): void {
   })
 }
 
+/** Глава XI: концессионеры у архива. */
+function concessioners(k: Kit, def: Scene3D): void {
+  const ostap = doll(k, OSTAP, 6.6, -1.3, STAND)
+  const ipp = doll(k, IPPOLIT_BALD_COAT, 5.75, -0.85, STAND)
+  const clerk = doll(k, ARKHIV, X1 - 0.35, (ARCH.z0 + ARCH.z1) / 2, STAND)
+  for (const d of [ostap, ipp, clerk]) d.root.visible = false
+  k.talker('ostap', ostap)
+  k.talker('ipp', ipp)
+  trackView(k, def.views.ostap, () => (ostap.root.visible ? ostap : null), { yawMax: 40 })
+  trackView(k, def.views.ipp, () => (ipp.root.visible ? ipp : null), { yawMax: 40, w: 1.45, h: 1.1 })
+  // записная книжка в руке Остапа
+  const note = inHand(k, ostap, 'L', 0, -0.06, 0.05, [20, 0, 0])
+  k.box(0.08, 0.11, 0.012, k.mat('#5a3a2a', { rough: 0.7 }), 0, 0, 0, { parent: note, cast: false })
+  const pencil = inHand(k, ostap, 'R', 0, -0.06, 0.04, [0, 0, 60])
+  k.cyl(0.004, 0.004, 0.12, k.mat('#c8a040', { rough: 0.6 }), 0, -0.06, 0, { parent: pencil, cast: false })
+  let os = ''
+  k.flagHooks.push((f) => {
+    const o = f.ostap === 'ask' || f.ostap === 'address' ? f.ostap : ''
+    ostap.root.visible = o !== ''
+    note.visible = pencil.visible = o === 'address'
+    if (o !== os) {
+      os = o
+      if (o === 'ask') ostap.place(6.65, -1.3, turnTo(6.65, -1.3, X1 - 0.35, -1.8)).set({ ...STAND, armR: [50, -10, 60, -20], armL: ARMS.back, head: [0, 0, 0] })
+      if (o === 'address') ostap.place(6.65, -1.25, turnTo(6.65, -1.25, X1, -1.8) - 30).set({ ...STAND, armL: [60, -20, 80, -30], armR: [60, -24, 90, -40], head: [0, 24, 0] })
+    }
+    ipp.root.visible = f.ipp === 'listen'
+    if (f.ipp === 'listen') ipp.place(5.8, -0.85, turnTo(5.8, -0.85, X1 - 0.35, -1.8)).set({ ...STAND, armL: ARMS.front, armR: ARMS.front, head: [0, 6, 0] })
+    clerk.root.visible = f.clerk === 'door'
+    if (f.clerk === 'door') clerk.place(X1 - 0.35, (ARCH.z0 + ARCH.z1) / 2 + 0.05, -95).set({ ...STAND, bow: 6, armR: [40, -10, 60, -20], armL: ARMS.down, head: [0, 4, 0] })
+  })
+  k.anim((t) => {
+    if (os === 'address') ostap.v.armR2 = 90 + Math.sin(t * 9) * 8
+    if (clerk.root.visible) clerk.v.armR0 = 40 + Math.max(0, Math.sin(t * 2)) * 30
+  })
+}
+
 const times: Record<string, TimePreset> = {
   day: {
     sky: ['#9fb0bc', '#cfd3cc', '#ece4cc'],
@@ -413,12 +494,13 @@ const def: Scene3D = {
   title: 'Старкомхоз',
   fov: 30,
   shadow: { center: [1.6, 1.4, -0.9], size: 7.6 },
-  cast: [GAVRILIN, TREUKHOV],
+  cast: [GAVRILIN, TREUKHOV, OSTAP, IPPOLIT_BALD_COAT, ARKHIV],
   defaultTime: 'day',
   times,
   build(k) {
     const R = build(k)
     people(k, R, def)
+    concessioners(k, def)
     // свет из окон и лампочка в коридоре
     k.lamp(-1.5, 2.2, 0.6, '#fff0dc', 5, 8)
     k.lamp(4.6, 2.6, -1.0, '#ffe8c8', 4, 7)
@@ -435,6 +517,10 @@ const def: Scene3D = {
     plans: { at: [-2.35, 0.84, -1.35], w: 1.2, h: 0.85, pitch: 62 },
     door: { at: [0.4, 1.3, -1.6], w: 3.6, h: 2.4, pitch: 4 },
     corridor: { at: [4.0, 1.4, -1.2], w: 7.4, h: 3.2, pitch: 4 },
+    // глава XI
+    archive: { at: [7.2, 1.45, -1.5], w: 3.4, h: 2.6, yaw: -38, pitch: 4 },
+    ostap: { at: [6.6, 1.6, -1.3], w: 1.35, h: 1.0 },
+    ipp: { at: [5.8, 1.7, -0.85], w: 1.45, h: 1.1 },
   },
   hotspots: {
     plans: [-2.35, 0.84, -1.35],
