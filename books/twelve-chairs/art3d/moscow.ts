@@ -958,10 +958,15 @@ function lizaAlone(k: Kit, views: Record<string, View3D>): void {
     // кадр говорящей Лизы — там, где она остановится
     if (w) views.liza = { at: [w.to - 0.2, 1.45, LZ.z], w: 2.2, h: 1.8, yaw: key === 'go' ? 20 : 0, pitch: 5 }
   })
-  // торговка зазывает, Лиза глотает слёзы
+  // торговка зазывает, Лиза глотает слёзы; живые виды — следом за идущей Лизой
   k.anim((t) => {
     if (torg.root.visible) torg.v.headY = Math.sin(t * 0.5) * 25
     if (key === 'run' || key === 'slow') liza.v.headX = (key === 'run' ? 10 : 18) + Math.sin(t * 3.1) * 3
+    if (key === 'run' || key === 'slow' || key === 'go') {
+      const x = liza.root.position.x
+      views.lizawalk.at = [x + 1.6, 1.5, LZ.z - 1.2]
+      views.liza.at = [x + 0.3, 1.45, LZ.z]
+    }
   })
 }
 
@@ -1025,6 +1030,8 @@ export const moscow3d: Scene3D = {
   beasts: [CAB_HORSE],
   defaultTime: 'day',
   times,
+  // живые виды (гл. XVII): камера идёт за Лизой вдоль бульвара; прочие виды на ходу не меняются
+  liveViews: true,
   build(k) {
     const M = mats(k)
     const bridge = partA(k, M)

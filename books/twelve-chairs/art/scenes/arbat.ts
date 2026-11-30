@@ -35,7 +35,7 @@ export const arbat = stub(
     'oak',
     'kupec',
     'tour',
-    'poet',
+    'poet17',
     'lyudi',
   ],
   ['matrac', 'rynok', 'verse', 'juvel', 'etazherka', 'rubel', 'kover', 'kolyaska', 'plafond', 'vase', 'mural', 'kamin', 'statue', 'oak'],

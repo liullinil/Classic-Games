@@ -1079,7 +1079,16 @@ function mezzanine(k: Kit, M: Mats): Mez {
     // гвоздь с голубой шапочкой Лизы, рейсшина и свёрток кальки
     k.box(0.02, 0.02, 0.05, M.iron, x0 + 0.03, FM + 1.6, -1.5, { parent: S })
     cap.position.set(x0 + 0.1, FM + 1.52, -1.5)
-    k.ball(0.09, k.mat('#5b86c4', { rough: 1 }), 0, 0, 0, { parent: cap, scale: [0.5, 1, 1] })
+    const knit = k.mat('#5b86c4', { rough: 1 })
+    const dome = new THREE.Mesh(new THREE.SphereGeometry(0.1, 14, 8, 0, Math.PI * 2, 0, Math.PI / 2), knit)
+    dome.scale.set(0.55, 1.15, 1)
+    dome.rotation.x = 0.2
+    dome.castShadow = true
+    cap.add(dome)
+    const band = new THREE.Mesh(new THREE.TorusGeometry(0.095, 0.022, 6, 18), k.mat('#4a72ae', { rough: 1 }))
+    band.rotation.set(Math.PI / 2 + 0.2, 0, 0)
+    band.scale.set(0.55, 1, 1)
+    cap.add(band)
     k.box(0.04, 0.9, 0.24, M.wood, x0 + 1.33, FM, -1.0, { parent: S, rz: -6 })
     k.cyl(0.04, 0.04, 0.7, k.mat('#c8d4dc', { rough: 0.8 }), x0 + 1.25, FM, -1.6, { parent: S, rz: -10 })
     // «за вчерашнее стекло» — треснувшее окно заклеено газетой
@@ -1670,7 +1679,7 @@ const ROOM_FRAME: View3D = { at: [IV_MID, F2 + 1.1, -1.4], w: 2.2, h: 2.3, pitch
 const STAIR_FRAME = (z: number): View3D => ({ at: [-6.5, stairY(z) + 1.0, z], w: 3.6, h: 3.4, yaw: 14, pitch: 6 })
 const CAB_FRAME: View3D = { at: [CAB_AT.x - 0.4, 1.7, CAB_AT.z], w: 3.4, h: 2.8, yaw: 168, pitch: 8 }
 /** Гл. XVII. Коля в щели — с конца у окна, поверх Лизы на матраце: он ходит к двери и обратно. */
-const KOL17: View3D = { at: [penMid(3) + 0.3, FM + 1.25, -1.15], w: 1.25, h: 1.25, yaw: 180, pitch: 14 }
+const KOL17: View3D = { at: [penMid(3) + 0.42, FM + 1.1, -1.0], w: 1.5, h: 1.8, yaw: 180, pitch: 24 }
 /** Лиза на матраце — от двери, сверху и левее Коли (он ходит по правую руку). */
 const LIZA17: View3D = { at: [penMid(3) - 0.08, FM + 0.72, -3.35], w: 1.2, h: 1.1, yaw: -8, pitch: 24 }
 /** Голубая шапочка на гвозде у левой фанеры — камера в щели, у правой стенки. */
@@ -1678,7 +1687,7 @@ const CAP_FRAME: View3D = { at: [PEN_X[3] + 0.16, FM + 1.48, -1.5], w: 0.78, h: 
 /** Лиза натягивает шапочку — с конца у окна (она лицом к окну, у двери). */
 const CAP_ON: View3D = { at: [penMid(3) - 0.1, FM + 1.3, -1.2], w: 1.2, h: 1.2, yaw: 180, pitch: 10 }
 /** Переулок: Лиза бежит от дверей розового домика вдоль тротуара (смотрим от посольской ограды). */
-const LANE_RUN: View3D = { at: [0.5, YG + 1.1, -5.6], w: 8.4, h: 4.4, yaw: 180, pitch: 9 }
+const LANE_RUN: View3D = { at: [-1.2, YG + 0.9, -5.6], w: 7.6, h: 4.0, yaw: 180, pitch: 16 }
 /** Лиза уходит по проходу мезонина к винтовой лестнице. */
 const GO_FRAME: View3D = { at: [1.5, FM + 1.1, 0.8], w: 3.2, h: 2.5, pitch: 6 }
 
@@ -1751,7 +1760,7 @@ const LIZA_AT: Record<string, Spot> = {
 const LIZA_CAP_AT: Record<string, Spot> = {
   cap: sp(penMid(3) - 0.12, -1.25, FM, 172, { armL: [160, -10, 120, 0], armR: [160, 10, 120, 0], head: [0, -6, 0] }, { frame: CAP_ON }),
   go: sp(2.5, 0.95, FM, 90, { armL: ARMS.down, armR: ARMS.down, head: [0, 6, 0] }, { frame: GO_FRAME, from: [penMid(3) + 0.1, 0.4] }),
-  lane: sp(4.5, -5.6, YG + 0.15, 90, { bow: 8, head: [0, 8, 0] }, { frame: LANE_RUN, from: [DOOR_ST.x, -5.4] }),
+  lane: sp(1.2, -5.65, YG + 0.15, 90, { bow: 8, head: [0, 8, 0] }, { frame: LANE_RUN, from: [DOOR_ST.x, -5.4] }),
 }
 
 /** Кадры соседей-говорящих: камера — в их пенале. */
@@ -2355,7 +2364,7 @@ export const shvarts3d: Scene3D = {
     budget: { at: [V17.bureau[0] - 1.25, V17.bureau[1] + 1.75, V17.bureau[2] - 1.5], w: 1.3, h: 1.0, pitch: 0 },
     canteen: { at: [V17.canteen[0], V17.canteen[1] + 1.25, V17.canteen[2] - 0.3], w: 3.4, h: 2.5, pitch: 6 },
     menu: { at: [V17.canteen[0] + 1.55, V17.canteen[1] + 1.7, V17.canteen[2] - 1.5], w: 1.0, h: 1.2, pitch: 0 },
-    cutlet: { at: [V17.cutlet[0] + 0.15, V17.cutlet[1] + 1.05, V17.cutlet[2] + 0.05], w: 1.7, h: 1.3, pitch: 18 },
+    cutlet: { at: [V17.cutlet[0] + 0.1, V17.cutlet[1] + 0.95, V17.cutlet[2] - 0.3], w: 2.4, h: 1.75, pitch: 16 },
     tolstoy: { at: [V17.tolstoy[0] + 0.3, V17.tolstoy[1] + 1.1, V17.tolstoy[2] - 0.15], w: 2.4, h: 1.8, pitch: 8 },
     ivan: PEN_FRAME(0, -3.0),
     // говорящие — пересчитываются по флагам

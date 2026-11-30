@@ -15,6 +15,6 @@ export const faces: Record<string, DollLook> = {
   liza: LIZA,
   ivan: IVAN_ANDREEVICH,
   pen3: SPLETNITSA,
-  poet: POET,
+  poet17: POET,
   lyudi: BORODACH,
 }

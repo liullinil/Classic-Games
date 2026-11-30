@@ -37,8 +37,9 @@
 //   tour  = 1 — экскурсия марширует по залам;   ghost = lackeys | wood | merchant — видения.
 // Эффекты: zvon — пружины звенят (матрацы подпрыгивают, вылетают ноты); ball — «звон падающего мяча».
 // Виды мест: wide, arbat, rynok, cab, matrac, respect, lizarun, poor, telegraf, verse, room, roommatrac, sleep, door,
-//   juvel, etazherka, rubel, kover, kids, push, museum, hall, plafond, touch, mural, stair, kamin, oak, tour.
-// Виды говорящих (matrac, poet, lyudi) пересчитываются по флагам.
+//   juvel, etazherka, rubel, kover, kids, push, museum, hall, plafond, touch, mural, stair, kamin, oak, kupec, tour.
+// Виды говорящих (matrac, poet17, lyudi) пересчитываются по флагам. Живые виды (liveViews): кадры cab, matrac, poet17,
+// respect идут за подъезжающей пролёткой, lizarun — за бегущей Лизой.
 // (Разработка: ?hotdbg — красные бусины на местах меток.)
 
 import * as THREE from 'three'
@@ -1432,6 +1433,7 @@ function people(k: Kit, P: Parts): void {
   }
   mkRun(LANE_R, 1, 0.12, SEREDNYAK, SEREDNYACHKA, CAB_HORSE_GREY)
   mkRun(LANE_L, -1, 0.55, MOLODOY, MOLODAYA)
+  mkRun(LANE_R, 1, 0.62, MOLODOY, MOLODAYA)
 
   // ── извозчик у тротуара: молодожёны или поэт ──
   const F = cab(k, FCAB.x, FCAB.z, 0)
@@ -1440,7 +1442,7 @@ function people(k: Kit, P: Parts): void {
   const fHim = rider(k, F, MOLODOY, true, { head: [30, -6, 0] })
   const fHer = rider(k, F, MOLODAYA, false, { head: [-30, -6, 0] })
   const poet = rider(k, F, POET, true, { head: [60, -14, 0], lean: -10 })
-  k.talker('poet', poet)
+  k.talker('poet17', poet)
   // матрац говорит: подпрыгивает, звенит пружинами
   let matTalk = 0
   let matTalkAt = -10
@@ -1604,14 +1606,13 @@ function people(k: Kit, P: Parts): void {
     // говорящие: матрац, поэт, «особая категория»
     if (f.fcab === 'poet') {
       P.views.matrac = { at: [FCAB.x - 0.15, 2.0, FCAB.z], w: 1.8, h: 2.1, yaw: 6, pitch: 4 }
-      P.views.poet = { at: [FCAB.x - 0.55, 1.75, FCAB.z + 0.1], w: 1.5, h: 1.3, yaw: 18, pitch: 4 }
+      P.views.poet17 = { at: [FCAB.x - 0.55, 1.75, FCAB.z + 0.1], w: 1.5, h: 1.3, yaw: 18, pitch: 4 }
     } else if (f.room) {
       P.views.matrac = { at: [R_MAT.x, 0.75, R_MAT.z + 0.3], w: 2.8, h: 1.7, pitch: 20 }
-      P.views.poet = TELE_POET
-    } else if (f.poor === '1') P.views.poet = { at: [3.4, 1.4, 0.9], w: 3.4, h: 2.2, pitch: 4 }
-    else if (f.tele === '1') P.views.poet = TELE_POET
-    const who = f.kat === 'mid' ? bor : gosp
-    const p = who.root.position
+      P.views.poet17 = TELE_POET
+    } else if (f.poor === '1') P.views.poet17 = { at: [3.4, 1.4, 0.9], w: 3.4, h: 2.2, pitch: 4 }
+    else if (f.tele === '1') P.views.poet17 = TELE_POET
+    const p = bor.root.position
     P.views.lyudi = { at: [p.x, 1.45, p.z], w: 1.8, h: 1.5, pitch: 4 }
   }
 
@@ -1662,7 +1663,7 @@ function people(k: Kit, P: Parts): void {
     stage = Number(f.room) || 0
     P.room.stage.forEach((list, i) => list.forEach((o) => (o.visible = stage >= i && i > 0)))
     const sleep = f.sleep === '1'
-    owner.root.visible = stage > 0
+    owner.root.visible = stage > 1 || sleep
     if (sleep) {
       owner.root.rotation.x = -Math.PI / 2
       owner.root.position.set(R_MAT.x + 0.88, R_MAT.legs + MH + 0.13, R_MAT.z + 0.05)
@@ -1673,8 +1674,8 @@ function people(k: Kit, P: Parts): void {
       owner.root.position.y = 0
       owner.life = 1
       if (stage >= 8) owner.place(XD - 1.5, -1.7, 40).set({ ...STAND, bow: 18, armL: [50, -10, 40, -20], armR: [50, -10, 40, -20], head: [0, 16, 0] })
-      else if (stage >= 3) owner.place(XD - 0.6, -2.3, 30).set({ ...STAND, armL: ARMS.back, armR: ARMS.back, head: [0, 6, 0] })
-      else owner.place(XD - 0.2, -2.2, 60).set({ ...STAND, armL: [40, 30, 30, 0], armR: [40, 30, 30, 0], head: [10, -4, 0] })
+      else if (stage >= 3) owner.place(XD - 1.75, -2.2, 40).set({ ...STAND, armL: ARMS.back, armR: ARMS.back, head: [0, 6, 0] })
+      else owner.place(XD - 0.6, -1.9, 60).set({ ...STAND, armL: [40, 30, 30, 0], armR: [40, 30, 30, 0], head: [10, -4, 0] })
     }
     // финагент и девушки
     fin.root.visible = stage === 2
@@ -1717,7 +1718,7 @@ function people(k: Kit, P: Parts): void {
       gosp.place(XE - 0.2, -2.6, 10).set({ ...STAND, turn: 10, head: [0, -20, 0] })
       dama.place(XE + 0.6, -2.0, -20).set({ ...STAND, turn: -20 })
     }
-    bor.root.visible = kat === 'mid' || kat === ''
+    bor.root.visible = ['', 'ceil', 'touch', 'count', 'mid'].includes(kat)
     const cl = kat === 'stair'
     if (cl && !climb) climbT = 0
     climb = cl
@@ -1777,9 +1778,9 @@ function people(k: Kit, P: Parts): void {
     for (const r of runs) {
       r.c.root.visible = cabsOn
       if (!cabsOn) continue
-      const L = 84
+      const L = 70
       const q = (t * 1.7 / L + r.phase) % 1
-      const x = r.dir > 0 ? -42 + q * L : 42 - q * L
+      const x = r.dir > 0 ? -35 + q * L : 35 - q * L
       r.c.root.position.set(x, 0, r.z)
       rollCab(r.c, q * L, 1)
       r.mat.position.y = 1.02 + ML / 2 + Math.abs(Math.sin(t * 5.4 + r.phase * 9)) * 0.012
@@ -1793,6 +1794,15 @@ function people(k: Kit, P: Parts): void {
       F.root.position.x = FCAB.x - 2.6 + d
       rollCab(F, d, d < 2.6 ? 1 : 0)
     }
+    // живые виды: кадры пролётки у тротуара и бегущей Лизы — следом за ними
+    if (fcabKey) {
+      const fx = F.root.position.x
+      P.views.cab.at = [fx + 1.0, 1.6, FCAB.z]
+      P.views.respect.at = [fx + 3.2, 1.4, -1.0]
+      if (fcabKey === 'poet' || !stage) P.views.matrac.at = [fx - 0.15, 2.0, FCAB.z]
+      if (fcabKey === 'poet') P.views.poet17.at = [fx - 0.55, 1.75, FCAB.z + 0.1]
+    }
+    if (lizaRun) P.views.lizarun.at = [Math.min(12, Math.max(1, liza.root.position.x + 1.6)), 1.15, 0.5]
     // говорящий матрац: подпрыгивает
     const mt = t - matTalkAt
     const talking = mt >= 0 && mt < matTalk
@@ -1946,7 +1956,7 @@ const views: Record<string, View3D> = {
   wide: { at: [XA - 1, 4.4, -7], w: 26, h: 14.5, pitch: 6 },
   arbat: { at: [XA + 2, 3.2, -6], w: 20, h: 11, pitch: 6 },
   rynok: { at: [MKT.x0 + 3.6, 1.9, FAC_Z + 1.6], w: 8.6, h: 5.4, pitch: 5 },
-  cab: { at: [FCAB.x + 0.4, 1.6, FCAB.z], w: 6.2, h: 3.6, pitch: 5 },
+  cab: { at: [FCAB.x + 1.0, 1.6, FCAB.z], w: 6.2, h: 3.6, pitch: 5 },
   matrac: { at: [FCAB.x - 0.15, 2.0, FCAB.z], w: 1.8, h: 2.1, yaw: 6, pitch: 4 },
   respect: { at: [FCAB.x + 1.6, 1.4, -1.0], w: 7.4, h: 4.0, pitch: 6 },
   lizarun: { at: [XA + 4, 1.15, 0.5], w: 10, h: 5.2, pitch: 5 },
@@ -1976,7 +1986,7 @@ const views: Record<string, View3D> = {
   kupec: { at: [XE + 11.0, 1.15, -3.5], w: 2.8, h: 2.0, yaw: -32, pitch: 8 },
   tour: { at: [XE - 0.4, 1.3, -1.8], w: 10, h: 4.4, pitch: 6 },
   // говорящие — пересчитываются по флагам
-  poet: { at: [FCAB.x - 0.55, 1.75, FCAB.z + 0.1], w: 1.5, h: 1.3, yaw: 18, pitch: 4 },
+  poet17: { at: [FCAB.x - 0.55, 1.75, FCAB.z + 0.1], w: 1.5, h: 1.3, yaw: 18, pitch: 4 },
   lyudi: { at: [XE - 0.2, 1.45, -2.6], w: 1.8, h: 1.5, pitch: 4 },
 }
 
@@ -1989,6 +1999,7 @@ export const arbat3d: Scene3D = {
   beasts: [CAB_HORSE, CAB_HORSE_GREY],
   defaultTime: 'sunday',
   times,
+  liveViews: true,
   build(k) {
     const M = mats(k)
     const st = streetA(k, M)
@@ -2004,7 +2015,7 @@ export const arbat3d: Scene3D = {
     k.timed.push((time, lit) => {
       const night = time === 'night'
       fills[0].intensity = night ? 0.8 : 10
-      moon.intensity = night ? 3.2 : 0
+      moon.intensity = night ? 5.5 : 0
       room.yardM.color.set(night ? '#36404e' : '#ffffff')
       fills[1].intensity = fills[2].intensity = lit ? 12 : 22
       fills[3].intensity = lit ? 4 : 6
