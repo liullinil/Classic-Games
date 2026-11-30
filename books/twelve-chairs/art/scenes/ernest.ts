@@ -1,0 +1,45 @@
+// Квартира под крышей девятиэтажного дома и лестница с площадкой девятого этажа — плоский запасной вариант
+// (объёмная сцена — art3d/ernest.ts).
+
+import { stub } from './_stub'
+
+export const ernest = stub(
+  'ernest',
+  'Квартира под крышей девятиэтажного дома',
+  [
+    'house',
+    'hall',
+    'dining',
+    'desk',
+    'chair',
+    'bedroom',
+    'trumo',
+    'flakes',
+    'window',
+    'shaft',
+    'kitchen',
+    'ktap',
+    'backdoor',
+    'bath',
+    'tub',
+    'tap',
+    'mug',
+    'landing',
+    'door',
+    'lock',
+    'well',
+    'down',
+    'stairs',
+    'mid',
+    'vitrage',
+    'floor8',
+    'floor6',
+    'pram',
+    'footprints',
+    'street',
+    'ernest',
+    'woman',
+    'old',
+  ],
+  ['trumo', 'desk', 'chair', 'mug', 'tap', 'window', 'lock', 'vitrage', 'backdoor'],
+)
