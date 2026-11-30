@@ -228,7 +228,8 @@ export interface ChairSpot {
   flip?: boolean
 }
 
-const chairTpl = new WeakMap<Kit, THREE.Mesh[]>()
+/** Образец стула — по Kit и по обивке (ChairMats): у второго гарнитура с другой обивкой — свой образец. */
+const chairTpl = new WeakMap<Kit, Map<ChairMats, THREE.Mesh[]>>()
 
 /**
  * Много одинаковых стульев Гамбса сразу: стул строится один раз (parts/gambs.ts), сливается по материалам
@@ -236,13 +237,15 @@ const chairTpl = new WeakMap<Kit, THREE.Mesh[]>()
  * Спрятать стул: chairShow(set, i, false).
  */
 export function chairSet(k: Kit, CM: ChairMats, spots: ChairSpot[], parent: THREE.Object3D): THREE.InstancedMesh[] {
-  let tpl = chairTpl.get(k)
+  let byMats = chairTpl.get(k)
+  if (!byMats) chairTpl.set(k, (byMats = new Map()))
+  let tpl = byMats.get(CM)
   if (!tpl) {
     const tmp = new THREE.Group()
     gambs(k, tmp, CM)
     k.bake(tmp)
     tpl = tmp.children.filter((c): c is THREE.Mesh => c instanceof THREE.Mesh)
-    chairTpl.set(k, tpl)
+    byMats.set(CM, tpl)
   }
   return tpl.map((src) => {
     const im = new THREE.InstancedMesh(src.geometry, src.material, spots.length)
