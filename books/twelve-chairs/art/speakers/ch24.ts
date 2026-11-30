@@ -14,6 +14,7 @@ export const speakers: Record<string, SpeakerDef> = {
   mash: { name: 'Машинистка' },
   poet: { name: 'Редакционный поэт' },
   avd: { name: 'Авдотьев' },
+  zavkhoz: { name: 'Завхоз' },
   stariki: { name: 'Старички' },
   yunosha: { name: 'Голубоглазый юноша' },
   ostap: { name: 'Остап Бендер' },
