@@ -178,6 +178,8 @@ export function pegHeadPart(L: DollLook, D: Dims): Part {
           const z = Math.sin(a) * Math.cos(el)
           const y = Math.sin(el)
           if (z > 0.55 && y < 0.75) continue
+          // под шапкой (кепка, шляпа) — только завитки у висков и на затылке: макушку закрывает убор
+          if (L.hat && y > 0.42) continue
           h.sphere(v(x * R * 1.04, cy + 0.016 + y * R * 1.02, -0.006 + z * R * 1.03), r(0.026), { ...P, k: r(0.01) })
         }
         break
