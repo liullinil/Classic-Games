@@ -33,6 +33,11 @@
 //   (трамвай «А» ходит по бульварному кольцу через вид arbat; Кремль — на заднике вида panorama).
 // Виды говорящих (ostap, ipp) и cab — следуют за пролёткой; liza — за Лизой (гл. XVII).
 // Гл. XVII: виды lizawalk (Лиза на тротуаре у бульвара), torgovka (Лиза и торговка), buterbrod (лоток с бутербродами).
+// Гл. XXV (Арбатская площадь, «вся Москва… собралась к нему на раут»): флаги host = cross (переходит улицу) | square
+//   (остановился на площади) | mil (делает глазки милиционеру на посту) | bus (подсаживает даму в автобус) | raut
+//   (принимает гостей) | chat (беседует с моссельпромщицей) | tired (утомился; часы — шестой час) | go (уходит);
+//   bus25 = stop | go — автобус у остановки / отходит. Виды host (за Остапом), raut, glazki, avtobus, mossel, tumba25,
+//   chasy; метки mossel, tumba25, chasy.
 // (Разработка: ?hotdbg — красные бусины на местах меток.)
 
 import * as THREE from 'three'
@@ -43,6 +48,8 @@ import { canvasTex, mud, planks, plaster, roofTin, signTex, softDisc, speckle, s
 import { IPPOLIT_BALD_HAT, LIZA_CAP, OSTAP_DANDY } from './cast'
 import { BESPRIZ, BESPRIZ2, IZVOZCHIK16, LOTOCHNIK, LOTOCHNIK2, MILITSIONER, PROHOZHIE } from './cast/ch16'
 import { TORGOVKA } from './cast/ch17'
+import { DAMA, DAMA2, MOSSELPROM } from './cast/ch25'
+import { BUS, bus, rollBus, shakeBus } from './parts/bus'
 import { CAB_HORSE, cab, rollCab } from './parts/cab'
 import { seatLegs } from './parts/luggage'
 import { rod, taper } from './parts/shapes'
@@ -970,6 +977,212 @@ function lizaAlone(k: Kit, views: Record<string, View3D>): void {
   })
 }
 
+// ───────────── гл. XXV: хозяин Москвы на Арбатской площади ─────────────
+
+/** Где стоят: милиционер на посту, автобус у остановки, моссельпромщица, уличные часы, тумба (её ставит partC). */
+const H25 = { milX: XC + 3.2, milZ: -0.9, busX: XC + 13.5, busZ: 0.35, mosX: XC - 5.4, mosZ: 2.75, clockX: XC + 6.2, clockZ: 3.3, tumbaX: XC - 8, tumbaZ: ROAD.z + ROAD.half + 1.0 }
+
+/** Циферблат: без десяти шесть — «был уже шестой час». */
+function clockTex(): THREE.CanvasTexture {
+  return canvasTex('msk-clock25', 128, 128, (ctx, w, h) => {
+    ctx.fillStyle = '#efe8d6'
+    ctx.beginPath()
+    ctx.arc(w / 2, h / 2, 60, 0, Math.PI * 2)
+    ctx.fill()
+    ctx.strokeStyle = INK
+    ctx.lineWidth = 4
+    ctx.stroke()
+    for (let i = 0; i < 12; i++) {
+      const a = (i / 12) * Math.PI * 2
+      ctx.fillStyle = INK
+      ctx.fillRect(w / 2 + Math.sin(a) * 50 - 2, h / 2 - Math.cos(a) * 50 - 2, 4, 4)
+    }
+    const hand = (a: number, len: number, wd: number) => {
+      ctx.lineWidth = wd
+      ctx.beginPath()
+      ctx.moveTo(w / 2, h / 2)
+      ctx.lineTo(w / 2 + Math.sin(a) * len, h / 2 - Math.cos(a) * len)
+      ctx.stroke()
+    }
+    hand(((5 + 50 / 60) / 12) * Math.PI * 2, 30, 6)
+    hand((50 / 60) * Math.PI * 2, 46, 4)
+  })
+}
+
+function host25(k: Kit, views: Record<string, View3D>): void {
+  const STAND25: Pose = { sit: false, lean: 0, twist: 0, bow: 0, head: [0, 0, 0], armL: ARMS.down, armR: ARMS.down }
+  const W = 0.15
+  // уличные часы на чугунном столбе
+  const ck = k.group(H25.clockX, W, H25.clockZ)
+  const iron = k.mat('#2a2826', { rough: 0.45, metal: 0.55 })
+  k.cyl(0.07, 0.11, 2.9, iron, 0, 0, 0, { parent: ck, seg: 8 })
+  k.cyl(0.36, 0.36, 0.16, iron, 0, 3.2, -0.08, { parent: ck, rx: 90, seg: 20 })
+  const face = k.mat('#ffffff', { map: clockTex(), rough: 0.6 })
+  for (const sgn of [1, -1]) k.plane(0.6, 0.6, face, 0, 3.2, sgn * 0.085, { parent: ck, ry: sgn > 0 ? 0 : 180 })
+  k.ball(0.06, k.mat('#c9a24a', { rough: 0.3, metal: 0.8 }), 0, 3.6, 0, { parent: ck })
+  // афиша на тумбе Арбатской площади
+  const af = canvasTex('msk-tumba25', 128, 192, (ctx, w, h, rnd) => {
+    ctx.fillStyle = '#e8dcc0'
+    ctx.fillRect(0, 0, w, h)
+    ctx.fillStyle = RED
+    ctx.fillRect(0, 0, w, 40)
+    fitText(ctx, 'КИНО · СЕГОДНЯ', w / 2, 21, 22, w - 14, { color: '#efe2c0' })
+    fitText(ctx, '«БУХТА', w / 2, 84, 26, w - 14, { font: SERIF })
+    fitText(ctx, 'СМЕРТИ»', w / 2, 114, 26, w - 14, { font: SERIF })
+    fitText(ctx, 'в 6, 8 и 10 ч.', w / 2, 156, 16, w - 20, { font: SERIF, weight: 400 })
+    stains(ctx, w, h, rnd, 5, 0.15, 0.3)
+  })
+  k.plane(0.86, 1.3, k.mat('#ffffff', { map: af, rough: 0.9 }), H25.tumbaX, W + 1.45, H25.tumbaZ + 0.615)
+  // автобус у остановки (вход — на задней площадке, к тротуару) и знак остановки
+  const B = bus(k, { x: H25.busX, z: H25.busZ })
+  B.root.visible = false
+  k.cyl(0.04, 0.05, 2.4, iron, H25.busX + BUS.rear - 0.6, W, 1.95, { seg: 6 })
+  const stopT = signTex('msk-stop25', 1.0, 0.6, [{ text: 'АВТОБУС', size: 0.22 }, { text: 'остановка', size: 0.16, serif: true, italic: true, weight: 400 }], { bg: '#e8dcc0', fg: INK, border: RED, worn: 0.3 })
+  k.plane(0.55, 0.34, k.mat('#ffffff', { map: stopT, rough: 0.8, side: THREE.DoubleSide }), H25.busX + BUS.rear - 0.6, W + 2.2, 1.95)
+  // люди: Остап, милиционер на посту, две дамы, моссельпромщица с лотком
+  const ostap = doll(k, OSTAP_DANDY, XC, -9, { ...STAND25 })
+  ostap.root.visible = false
+  const mil = doll(k, MILITSIONER, H25.milX, H25.milZ, { ...STAND25, turn: 34, armL: ARMS.back, armR: ARMS.back })
+  mil.root.visible = false
+  const dama = doll(k, DAMA, 0, 0, { ...STAND25 })
+  const dama2 = doll(k, DAMA2, 0, 0, { ...STAND25, armL: [40, -10, 70, -30] })
+  for (const d of [dama, dama2]) d.root.visible = false
+  k.box(0.22, 0.16, 0.08, k.mat('#3a2a2a', { rough: 0.6 }), 0, -0.2, 0.02, { parent: dama2.armL.c })
+  const mos = doll(k, MOSSELPROM, H25.mosX, H25.mosZ, { ...STAND25, turn: 20, armL: [50, -12, 40, -20], armR: [50, -12, 40, -20], head: [0, 6, 0] })
+  mos.root.position.y = W
+  mos.root.visible = false
+  const tray = k.group(0, 0.24, 0.24, { parent: mos.torso })
+  k.box(0.56, 0.04, 0.36, k.mat('#8a6a48', { rough: 0.8 }), 0, 0, 0, { parent: tray })
+  const goods = ['#d8c8a0', '#c8321f', '#e6dcc4', '#5a7a9a']
+  for (let i = 0; i < 12; i++) k.box(0.1, 0.03, 0.07, k.mat(goods[i % 4], { rough: 0.7 }), -0.2 + (i % 4) * 0.13, 0.04, -0.1 + Math.floor(i / 4) * 0.1, { parent: tray, cast: false })
+  const trayT = signTex('msk-mossel25', 1.2, 0.2, [{ text: 'МОССЕЛЬПРОМ', size: 0.13, ls: 0.12 }], { bg: RED, fg: '#efe2c0' })
+  k.plane(0.54, 0.09, k.mat('#ffffff', { map: trayT, rough: 0.8 }), 0, 0.0, 0.185, { parent: tray })
+  rod(k, [-0.26, 0.04, -0.16], [-0.12, 0.48, -0.28], 0.008, k.mat('#3a2a1e', { rough: 0.8 }), tray, 4)
+  rod(k, [0.26, 0.04, -0.16], [0.12, 0.48, -0.28], 0.008, k.mat('#3a2a1e', { rough: 0.8 }), tray, 4)
+  k.talker('ostap', ostap)
+
+  // ── места Остапа ──
+  const doorX = H25.busX + BUS.rear + 0.25
+  type S25 = { x: number; z: number; turn: number; pose: Pose; from?: [number, number]; speed?: number }
+  const AT: Record<string, S25> = {
+    cross: { x: XC + 0.6, z: -1.2, turn: 20, pose: { armL: ARMS.back, armR: ARMS.back, head: [0, -6, 0] }, from: [XC - 3.0, -12.5], speed: 1.1 },
+    square: { x: XC + 0.6, z: -1.2, turn: 150, pose: { armL: ARMS.back, armR: ARMS.back, head: [0, -10, 0] } },
+    mil: { x: H25.milX + 1.15, z: H25.milZ + 0.6, turn: -62, pose: { armL: ARMS.back, armR: [56, -16, 96, -30], head: [-6, 4, 16], bow: 8 }, from: [XC + 0.6, -1.2], speed: 1.0 },
+    bus: { x: doorX - 0.2, z: 1.75, turn: 120, pose: { bow: 10, armL: ARMS.down, armR: [70, -20, 30, -10], head: [0, 10, 0] }, from: [H25.milX + 1.15, H25.milZ + 0.6], speed: 1.4 },
+    raut: { x: XC + 4.2, z: -0.4, turn: -10, pose: { armL: [70, -40, 30, 0], armR: [70, 40, 30, 0], head: [0, -8, 0] }, from: [doorX - 0.2, 1.75], speed: 1.1 },
+    chat: { x: H25.mosX + 0.95, z: H25.mosZ - 0.15, turn: -80, pose: { bow: 8, armL: ARMS.back, armR: [60, -10, 70, -30], head: [0, 6, 0] } },
+    tired: { x: H25.clockX - 0.7, z: H25.clockZ - 0.35, turn: 30, pose: { armL: ARMS.down, armR: [150, -20, 140, -40], head: [0, -14, 0], lean: -3 }, from: [H25.mosX + 0.95, H25.mosZ - 0.15], speed: 0.8 },
+    go: { x: XC + 30, z: H25.clockZ - 0.2, turn: 90, pose: { armL: ARMS.back, armR: ARMS.back }, from: [H25.clockX - 0.7, H25.clockZ - 0.35], speed: 1.3 },
+  }
+  let key = ''
+  let seq = 0
+  let busMode = ''
+  let busT = 0
+  k.flagHooks.push((f: Flags) => {
+    const on = !!AT[f.host ?? '']
+    mil.root.visible = mos.root.visible = on
+    if (on) {
+      mil.place(H25.milX, H25.milZ, 34).set({ ...STAND25, turn: 34, armL: ARMS.back, armR: ARMS.back })
+      mil.root.position.y = 0
+    }
+    const bm = f.bus25 ?? ''
+    if (bm !== busMode) {
+      busMode = bm
+      busT = 0
+    }
+    B.root.visible = bm === 'stop' || bm === 'go'
+    dama.root.visible = bm === 'stop'
+    dama2.root.visible = bm === 'stop'
+    if (bm === 'stop') {
+      dama.place(doorX + 0.25, 1.35, -60).set({ ...STAND25, turn: -60, legL: [40, 0, 40, 0], armL: [60, 20, 40, 0], armR: [40, -10, 30, 0] })
+      dama.root.position.y = 0.42
+      dama2.place(doorX - 0.9, 2.3, 100).set({ ...STAND25, turn: 100, armL: [40, -10, 70, -30], head: [0, 8, 0] })
+      dama2.root.position.y = W
+    }
+    const k2 = AT[f.host ?? ''] ? f.host! : ''
+    if (k2 === key) return
+    const prev = key
+    key = k2
+    const my = ++seq
+    const s = AT[k2]
+    ostap.root.visible = !!s
+    if (!s) return
+    const pose: Pose = { ...STAND25, ...s.pose }
+    const y = (z: number) => (z > ROAD.z + ROAD.half ? W : 0)
+    if (s.from && prev !== '' && prev !== k2) {
+      ostap.place(s.from[0], s.from[1], s.turn)
+      ostap.root.position.y = y(s.from[1])
+      ostap.set({ ...STAND25 })
+      void ostap.walkTo(s.x, s.z, s.speed ?? 1.1).then(() => {
+        if (seq === my) void ostap.pose({ ...pose, turn: s.turn }, 0.5)
+      })
+    } else if (s.from && prev === '' && k2 === 'cross') {
+      ostap.place(s.from[0], s.from[1], s.turn)
+      ostap.set({ ...STAND25 })
+      void ostap.walkTo(s.x, s.z, s.speed ?? 1.1).then(() => {
+        if (seq === my) void ostap.pose({ ...pose, turn: s.turn }, 0.5)
+      })
+    } else if (prev && Math.hypot(ostap.root.position.x - s.x, ostap.root.position.z - s.z) > 0.3) {
+      ostap.set({ ...STAND25 })
+      void ostap.walkTo(s.x, s.z, 2.0).then(() => {
+        if (seq === my) void ostap.pose({ ...pose, turn: s.turn }, 0.5)
+      })
+    } else {
+      ostap.place(s.x, s.z, s.turn).set({ ...pose, turn: s.turn })
+      ostap.root.position.y = y(s.z)
+    }
+  })
+
+  // ── покадрово ──
+  const hp = new THREE.Vector3()
+  k.anim((t, dt) => {
+    if (!ostap.root.visible) return
+    ostap.root.position.y = ostap.root.position.z > ROAD.z + ROAD.half ? W : 0
+    // хозяин осматривается; подмигивает; разводит руками, принимая гостей; беседует
+    if (key === 'square') ostap.v.headY = Math.sin(t * 0.7) * 40
+    if (key === 'mil') ostap.v.headZ = 14 + Math.sin(t * 3) * 6
+    if (key === 'raut') {
+      ostap.v.headY = Math.sin(t * 0.6) * 30
+      ostap.v.armL0 = 70 + Math.sin(t * 1.3) * 12
+      ostap.v.armR0 = 70 + Math.sin(t * 1.3 + 1) * 12
+    }
+    if (key === 'chat') {
+      ostap.v.armR0 = 60 + Math.sin(t * 2.2) * 20
+      mos.v.headY = Math.sin(t * 0.9) * 10
+      if (Math.sin(t * 2.7) > 0) mos.say(0.2)
+    }
+    if (key === 'mil') mil.v.headY = Math.sin(t * 0.5) * 10
+    // автобус: дрожит мотором у остановки, отходит
+    if (B.root.visible) {
+      if (busMode === 'go') {
+        busT += dt
+        const d = Math.min(40, busT * busT * 0.7)
+        B.root.position.x = H25.busX + d
+        rollBus(B, d)
+        shakeBus(B, t, 1)
+      } else {
+        B.root.position.x = H25.busX
+        shakeBus(B, t, 0.35)
+      }
+    }
+    // кадр «хозяина» — за Остапом
+    ostap.head.getWorldPosition(hp)
+    const v = views.host
+    v.at = [hp.x, hp.y - 0.4, hp.z]
+    v.w = 3.2
+    v.h = 2.5
+    v.yaw = 0
+    v.pitch = 6
+  })
+  views.host = { at: [XC + 0.6, 1.4, -1.2], w: 3.2, h: 2.5, pitch: 6 }
+  views.raut = { at: [XC + 3.0, 2.6, -3.5], w: 19, h: 10.5, pitch: 5 }
+  views.glazki = { at: [H25.milX + 0.6, 1.5, H25.milZ + 0.3], w: 3.2, h: 2.4, yaw: 6, pitch: 4 }
+  views.avtobus = { at: [doorX - 0.4, 1.6, 1.2], w: 5.4, h: 3.6, yaw: 12, pitch: 5 }
+  views.mossel = { at: [H25.mosX + 0.45, 1.45, H25.mosZ - 0.1], w: 2.8, h: 2.2, yaw: -12, pitch: 5 }
+  views.tumba25 = { at: [H25.tumbaX, 1.65, H25.tumbaZ + 0.6], w: 2.2, h: 2.4, pitch: 3 }
+  views.chasy = { at: [H25.clockX, 3.1, H25.clockZ], w: 1.6, h: 1.4, yaw: 6, pitch: -4 }
+}
+
 // ───────────── свет ─────────────
 
 const times: Record<string, TimePreset> = {
@@ -1026,7 +1239,7 @@ export const moscow3d: Scene3D = {
   title: 'Москва',
   fov: 30,
   shadow: { center: [XB, 1, -4], size: 30 },
-  cast: [OSTAP_DANDY, IPPOLIT_BALD_HAT, IZVOZCHIK16, LOTOCHNIK, LOTOCHNIK2, MILITSIONER, BESPRIZ, BESPRIZ2, PROHOZHIE[0], PROHOZHIE[1], PROHOZHIE[2], LIZA_CAP, TORGOVKA],
+  cast: [OSTAP_DANDY, IPPOLIT_BALD_HAT, IZVOZCHIK16, LOTOCHNIK, LOTOCHNIK2, MILITSIONER, BESPRIZ, BESPRIZ2, PROHOZHIE[0], PROHOZHIE[1], PROHOZHIE[2], LIZA_CAP, TORGOVKA, DAMA, DAMA2, MOSSELPROM],
   beasts: [CAB_HORSE],
   defaultTime: 'day',
   times,
@@ -1040,6 +1253,7 @@ export const moscow3d: Scene3D = {
     partD(k, M)
     people(k, { views: moscow3d.views, bridge, ohot, arbat })
     lizaAlone(k, moscow3d.views)
+    host25(k, moscow3d.views)
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(moscow3d.hotspots)) k.ball(0.1, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
     // тень и подсветка — там, куда смотрит камера (солнце одно на всю сцену: его тень — около Охотного ряда)
@@ -1067,6 +1281,14 @@ export const moscow3d: Scene3D = {
     torgovka: { at: [LZ.torgX - 0.5, 1.25, LZ.z + 0.1], w: 3.4, h: 2.3, pitch: 6 },
     buterbrod: { at: [LZ.torgX + 0.05, 1.05, LZ.z + 0.62], w: 0.9, h: 0.7, yaw: -20, pitch: 34 },
     liza: { at: [XD, 1.45, LZ.z], w: 2.2, h: 1.8, pitch: 5 },
+    // гл. XXV (пересчитывает host25)
+    host: { at: [XC + 0.6, 1.4, -1.2], w: 3.2, h: 2.5, pitch: 6 },
+    raut: { at: [XC + 3.0, 2.6, -3.5], w: 19, h: 10.5, pitch: 5 },
+    glazki: { at: [XC + 3.8, 1.5, -0.6], w: 3.2, h: 2.4, yaw: 6, pitch: 4 },
+    avtobus: { at: [XC + 9.4, 1.6, 1.2], w: 5.4, h: 3.6, yaw: 12, pitch: 5 },
+    mossel: { at: [XC - 4.9, 1.45, 2.65], w: 2.8, h: 2.2, yaw: -12, pitch: 5 },
+    tumba25: { at: [XC - 8, 1.65, 3.1], w: 2.2, h: 2.4, pitch: 3 },
+    chasy: { at: [XC + 6.2, 3.1, 3.3], w: 1.6, h: 1.4, yaw: 6, pitch: -4 },
     // пролётка и седоки — пересчитываются по флагам
     cab: { at: [XB, 1.6, -4], w: 9, h: 6, pitch: 8 },
     ostap: { at: [XB, 1.6, -4], w: 9, h: 6, pitch: 8 },
@@ -1079,5 +1301,9 @@ export const moscow3d: Scene3D = {
     hram: [XD + 26, 22, -60],
     panorama: [XA, 14, -190],
     buterbrod: [LZ.torgX + 0.08, 1.1, LZ.z + 0.62],
+    // гл. XXV
+    mossel: [XC - 5.4, 1.35, 3.0],
+    tumba25: [XC - 8, 1.7, 3.12],
+    chasy: [XC + 6.2, 3.35, 3.4],
   },
 }

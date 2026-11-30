@@ -96,6 +96,9 @@ export const shvarts = stub(
     'besp',
     'malch',
     'gonets',
+    // гл. XXV
+    'room25',
+    'chair4',
   ],
-  ['sign', 'safe', 'key', 'skeleton', 'mattress', 'primus', 'door', 'note', 'wall', 'window', 'cushion', 'tennis', 'embassy', 'spiral', 'chairs', 'cap', 'budget', 'menu', 'cutlet', 'bloknot', 'zapas', 'ograda', 'okna21'],
+  ['sign', 'safe', 'key', 'skeleton', 'mattress', 'primus', 'door', 'note', 'wall', 'window', 'cushion', 'tennis', 'embassy', 'spiral', 'chairs', 'cap', 'budget', 'menu', 'cutlet', 'bloknot', 'zapas', 'ograda', 'okna21', 'chair4'],
 )

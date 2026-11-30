@@ -30,8 +30,18 @@
 //            дверь) | creep (крадётся вниз вдоль перил) | mid (на площадке между восьмым и девятым: «арлекин») | turn
 //            (повернул в новый пролёт) | home (взлетел к себе) | dash (скачет вниз) | six (замер на площадке шестого) |
 //            flee (взлетает на девятый) | cry (плачет, раскачиваясь) | butt (бодает стену) | spin (вертится на площадке)
-//            | sit (сидит на плитках у двери, держась за голову, — гл. XXV);
-//   dress  = naked | clothed — переодеть принудительно (без флага: в толстовке — wander, desk, jump; дальше голый);
+//            | гл. XXV: sit (сидит на плитках у двери спиной к лестнице, держась за голову и раскачиваясь) | look («Голый
+//            посмотрел на Остапа») | runin («с радостным воем вбежал в затопленную квартиру» — до ванной) | taps (закрывает
+//            краны) | stand (стоит перед Остапом в столовой) | grieve (рассказывает, «то омрачаясь, то нервно смеясь») |
+//            bucket (собирает воду ведром) | hear (бросил ведро и слушает) | bye (провожает до самой двери);
+//   dress  = naked | clothed | wet («голый до пояса и в закатанных до колен мокрых брюках», гл. XXV) — переодеть
+//            принудительно (без флага: в толстовке — wander, desk, jump; дальше голый);
+//   key    = 1 — ключ в кармане мокрых штанов (гл. XXV);
+//   ostap  = knock (днём стучит в запертую дверь) | climb (через две ступеньки — до седьмого этажа) | look («Он посмотрел
+//            вверх») | wet (водопадик — прямо в глаза) | run (бросился наверх) | ask (на площадке девятого, у голого) |
+//            laugh (за перилами от хохота) | nail (ногтем в щели американского замка) | in (в затопленную квартиру, к стулу)
+//            | chair (сидит на стуле, поджав ноги) | tell (рассказывает про Миргород) | out (со стулом на площадке) | down
+//            (уносит стул вниз по лестнице) — гл. XXV;
 //   foam   = fresh (хлопья пены, «елочный дед») | dry (застывшая корка) | dirty («грязным и страшным»);  tears = 1;
 //   door   = open (дверь квартиры открыта);  water = run (из кранов бежит вода);  flakes = 1 (хлопья на паркете);
 //   footprints = 1 (мокрые следы на площадке и ступенях);  sun = 0 (без солнечного блика в трюмо);
@@ -42,17 +52,19 @@
 //   «лебединым ходом» плывут ночные туфли), fall = 1 («водопадик грязной воды» из-под двери: по площадке девятого,
 //   по маршу и струями вниз в пролёт до седьмого этажа).
 // Эффекты: slam (дверь захлопнулась: «Стена задрожала»), gurgle (кран «захлебнулся»: дрожит), trickle (тонкая струйка),
-//   bump (удар головой в стену).
+//   bump (удар головой в стену); гл. XXV: drop (на голову Остапу падает тяжёлая капля), splash (водопадик хлещет
+//   в глаза), hic (голый икает «с поразительной быстротой»).
 // Виды: house (дом с улицы целиком), wide (девятый этаж: квартира и площадка), hall, dining, desk, chair, bedroom,
 //   trumo, flakes, window (инженер у окна), shaft (дно дворовой шахты сверху), kitchen, ktap (кухонный кран), backdoor,
 //   bath, tub, tap, mug, landing (площадка девятого сбоку), door (дверь квартиры), lock (американский замок), well
 //   (пролёт сверху вниз), down (вся лестница вниз), stairs (верхние этажи сбоку), mid (площадка между 8 и 9), vitrage
 //   (высоченное окно), floor8, floor6, pram, footprints, street (улица внизу, грузовик);
-//   говорящие ernest, woman, old — следуют за куклой (liveViews).
-// Для главы XXV: путь по лестнице — stairPath(с, по) (вверх — тот же путь наоборот); комнаты — ROOMS, проходы между
-//   ними — aptPath(); стул — в столовой (CHAIR), «окурки» — в углу спальни; голый инженер «сидел прямо на кафельных
-//   плитках» — ernest = sit; Остапа (OSTAP_DANDY) и его места добавить в cast и в people() — по образцу ERN_AT;
-//   «голый до пояса и в закатанных до колен мокрых брюках» — новая внешность (dress = …).
+//   гл. XXV: pov (с верхней ступени — голый у двери, спиной), waterfall (вода по маршам и в пролёт с девятого до седьмого),
+//   seven (площадка седьмого), splash (водопадик в глаза), threshold (вода из щели под дверью), whirl (водоворот в
+//   столовой), burun (бурунчики у ножек стула), slippers (туфли плывут по пруду спальни), butts (окурки в углу), bucket
+//   (инженер с ведром), bye (провожает до двери), pocket (ключ в кармане мокрых штанов);
+//   говорящие ernest, ostap, woman, old — следуют за куклой (liveViews).
+// Путь по лестнице — stairPath(с, по) (вверх — тот же путь наоборот); комнаты — ROOMS, проходы между ними — aptPath().
 // (Разработка: ?hotdbg — красные бусины на местах меток.)
 
 import * as THREE from 'three'
@@ -62,9 +74,10 @@ import { ARMS, doll, type Doll, type DollLook, type Pose } from '../../../src/st
 import type { Flags, Kit, V3 } from '../../../src/stage3d/kit'
 import { canvasTex, planks, plaster, softDisc, speckle, stains } from '../../../src/stage3d/textures'
 import { BARYSHNYA, DEVOCHKA, ERNEST, ERNEST_BARE, MALCHIK, MAMASHA, STARUSHKA } from './cast/ch23'
+import { ERNEST_WET, OSTAP_DANDY } from './cast/ch25'
 import { rep, tm, wallX, wallZ } from './parts/cutaway'
 import { chairMats, gambsChair } from './parts/gambs'
-import { newsTex } from './parts/luggage'
+import { newsTex, seatLegs } from './parts/luggage'
 import { rect, rod, soft, taper, type P2 } from './parts/shapes'
 import { cobbleTex, fitText, slabTex, stoneHouse } from './parts/town'
 import { Walker } from './parts/walker'
@@ -425,6 +438,25 @@ function footsTex(): THREE.CanvasTexture {
   })
 }
 
+/** Бегущая грязная вода (гл. XXV): светлые струйки вдоль листа — сцена сдвигает рисунок, и вода «течёт». */
+function flowTex(key: string): THREE.CanvasTexture {
+  return canvasTex('ern-flow-' + key, 64, 256, (ctx, w, h, rnd) => {
+    ctx.fillStyle = '#8e8670'
+    ctx.fillRect(0, 0, w, h)
+    for (let i = 0; i < 26; i++) {
+      const x = rnd() * w
+      const y = rnd() * h
+      const len = 30 + rnd() * 90
+      ctx.strokeStyle = `rgba(240,236,222,${0.25 + rnd() * 0.45})`
+      ctx.lineWidth = 1 + rnd() * 2.2
+      ctx.beginPath()
+      ctx.moveTo(x, y)
+      ctx.bezierCurveTo(x + (rnd() - 0.5) * 8, y + len / 3, x + (rnd() - 0.5) * 8, y + (len * 2) / 3, x + (rnd() - 0.5) * 6, y + len)
+      ctx.stroke()
+    }
+  })
+}
+
 /** Номер квартиры. */
 function numTex(n: string): THREE.CanvasTexture {
   return canvasTex(`ern-num-${n}`, 64, 40, (ctx, w, h) => {
@@ -518,8 +550,14 @@ function gridPlane(k: Kit, m: THREE.Material, w: number, h: number, x: number, y
 // ───────────── дом ─────────────
 
 interface House {
+  /** Гл. XXV: рисунок бегущей воды (сдвигается каждый кадр). */
+  flow: THREE.Texture[]
   fall: THREE.Group
   fallStreams: THREE.Mesh[]
+  /** Гл. XXV: тяжёлая капля и водопадик, хлынувший Остапу в глаза. */
+  drop: THREE.Mesh
+  splash: THREE.Group
+  spray: THREE.Sprite[]
   aptDoor: THREE.Group
   door8: THREE.Group
   patches: THREE.Mesh[]
@@ -753,29 +791,64 @@ function house(k: Kit, M: Mats): House {
     k.box(0.8, 0.12, 0.8, brick, x, ROOF + 1.9, z, { parent: cg })
   }
   k.bake(cg)
-  // «водопадик грязной воды» (гл. XXV): из-под двери по площадке девятого, по маршу и вниз в пролёт
+  // «водопадик грязной воды» (гл. XXV): из щели под дверью — по площадке девятого, вниз по маршам и площадкам
+  // до седьмого этажа; струи льются в пролёт между маршами
   const fall = k.group()
-  const dirty = new THREE.MeshStandardMaterial({ color: '#a8a088', roughness: 0.05, metalness: 0.2, transparent: true, opacity: 0.55, depthWrite: false })
+  const flowMat = (key: string, rx: number, ry: number) => {
+    const t = rep(flowTex(key), rx, ry)
+    return new THREE.MeshStandardMaterial({ map: t, color: '#d8d0b8', emissive: new THREE.Color('#2e2a22'), roughness: 0.08, metalness: 0.15, transparent: true, opacity: 0.86, depthWrite: false })
+  }
+  const dirty = flowMat('land', 2, 1)
+  const dirtyA = flowMat('a', 1, 3)
+  const dirtyB = flowMat('b', 1, 3)
+  const dirtyS = flowMat('s', 1, 8)
+  const flow = [dirty, dirtyA, dirtyB, dirtyS].map((m) => m.map as THREE.Texture)
   k.box(SX1 - 0.3, 0.01, LAND_Z - SZ0 - 0.2, dirty, SX1 / 2, L9 + 0.03, (SZ0 + LAND_Z) / 2, { parent: fall, cast: false })
-  const slope = k.box(FB.x1 - FB.x0 - 0.06, 0.01, len, dirty, FBc, 0, 0, { parent: fall, cast: false })
-  slope.position.set(FBc, MID(NF - 1) + FH / 4 + 0.03, (LAND_Z + MID_Z) / 2)
-  slope.rotation.x = ang * D2R
+  k.box(0.55, 0.012, DOOR.z1 - DOOR.z0 - 0.06, dirty, SX1 - 0.28, L9 + 0.036, DOORZ, { parent: fall, cast: false })
+  const flightSheet = (xc: number, w: number, base: number, up: 1 | -1) => {
+    const sl = k.box(w, 0.01, len, up > 0 ? dirtyA : dirtyB, 0, 0, 0, { parent: fall, cast: false })
+    sl.position.set(xc, base + FH / 4 + 0.03 - 0.005, (LAND_Z + MID_Z) / 2)
+    sl.rotation.x = (up > 0 ? -ang : ang) * D2R
+  }
+  flightSheet(FBc, FB.x1 - FB.x0 - 0.06, MID(NF - 1), -1)
+  flightSheet(FAc, FA.x1 - FA.x0 - 0.06, L(NF - 1), 1)
+  flightSheet(FBc, FB.x1 - FB.x0 - 0.06, MID(NF - 2), -1)
+  flightSheet(FAc, FA.x1 - FA.x0 - 0.06, L(NF - 2), 1)
+  for (const f of [NF - 1, NF - 2]) k.box(SX1 - 0.3, 0.01, SZ1 - MID_Z - 0.2, dirty, SX1 / 2, MID(f) + 0.03, (MID_Z + SZ1) / 2, { parent: fall, cast: false })
   const fallStreams: THREE.Mesh[] = []
-  for (const [x, z] of [
-    [(FA.x1 + FB.x0) / 2, LAND_Z + 0.25],
-    [(FA.x1 + FB.x0) / 2 + 0.08, LAND_Z + 0.6],
+  for (const [x, z, r] of [
+    [(FA.x1 + FB.x0) / 2, LAND_Z + 0.22, 0.05],
+    [(FA.x1 + FB.x0) / 2 + 0.1, LAND_Z + 0.62, 0.04],
+    [(FA.x1 + FB.x0) / 2 - 0.12, MID_Z - 0.2, 0.035],
   ]) {
-    const st = k.cyl(0.035, 0.05, L9 - L(7), dirty, x, L(7), z, { parent: fall, cast: false, seg: 8 })
+    const st = k.cyl(r * 0.55, r * 0.8, L9 - L(7), dirtyS, x, L(7), z, { parent: fall, cast: false, seg: 10 })
     fallStreams.push(st)
   }
   for (const f of [7, 8]) k.box(SX1 - 0.6, 0.01, 1.2, dirty, SX1 / 2, L(f) + 0.03, LAND_Z - 0.7, { parent: fall, cast: false })
   fall.visible = false
-  return { aptDoor: leaf9, door8: leaf8, patches, bulbs, fall, fallStreams }
+  // тяжёлая капля и водопадик — «прямо в глаза ему хлынул с верхней площадки»
+  const drop = k.ball(0.028, dirty, (FA.x1 + FB.x0) / 2, L(7) + 3, LAND_Z - 0.3, { cast: false, seg: 8, scale: [1, 1.5, 1] })
+  drop.visible = false
+  const splash = k.group((FA.x1 + FB.x0) / 2, L(7), LAND_Z - 0.12)
+  k.cyl(0.035, 0.06, L9 - L(7) - 1.55, dirtyS, 0, 1.55, 0, { parent: splash, cast: false, seg: 10 })
+  const spray: THREE.Sprite[] = []
+  for (let i = 0; i < 9; i++) {
+    const sp2 = new THREE.Sprite(new THREE.SpriteMaterial({ map: softDisc('#e8e2d0'), transparent: true, opacity: 0.7, depthWrite: false, fog: false }))
+    sp2.scale.set(0.12, 0.12, 1)
+    splash.add(sp2)
+    spray.push(sp2)
+  }
+  splash.visible = false
+  return { aptDoor: leaf9, door8: leaf8, patches, bulbs, fall, fallStreams, drop, splash, spray, flow }
 }
 
 // ───────────── квартира ─────────────
 
 interface Apt {
+  /** Воробьяниновский стул (гл. XXV: на нём сидит Остап, его уносят). */
+  chair: THREE.Group
+  /** «Сонной рыбьей стайкой сбились в угол окурки» — на воде всплывают. */
+  butts: THREE.Group
   whirl: THREE.Mesh
   burun: THREE.Group
   slippers: THREE.Group[]
@@ -882,15 +955,32 @@ function apartment(k: Kit, M: Mats): Apt {
   k.ball(0.3, k.mat('#8a6a5a', { rough: 1 }), 12.2, y0 + 0.24, -5.8, { scale: [1.2, 0.8, 1.0], seg: 12 })
   soft(k, 0.4, 0.14, 0.22, 0.05, k.mat('#ffffff', { map: newsTex(), rough: 0.9 }), 11.6, y0 + 0.012, -5.9)
   const slippers: THREE.Group[] = []
+  const wakeM = new THREE.MeshBasicMaterial({ color: '#f2eee2', transparent: true, opacity: 0.45, depthWrite: false, fog: false })
   for (const [x, z, a] of [
     [10.6, -5.2, 20],
     [10.85, -5.05, -10],
   ] as const) {
     const sl = k.group(x, y0 + 0.012, z, { ry: a })
     soft(k, 0.11, 0.05, 0.27, 0.03, k.mat('#6a3a3a', { rough: 0.9 }), 0, 0, 0, sl)
+    // «лебединым ходом»: усы волны за носком
+    for (const sgn of [-1, 1]) {
+      const wv = new THREE.Mesh(new THREE.PlaneGeometry(0.012, 0.34), wakeM)
+      wv.rotation.set(-Math.PI / 2, 0, sgn * 0.42)
+      wv.position.set(sgn * 0.09, 0.012, -0.2)
+      wv.visible = false
+      wv.name = 'wake'
+      sl.add(wv)
+    }
     slippers.push(sl)
   }
-  for (let i = 0; i < 6; i++) k.cyl(0.006, 0.006, 0.05, k.mat('#e8e0cc', { rough: 0.9 }), 12.75 + (i % 3) * 0.04, y0 + 0.02, -6.15 + Math.floor(i / 3) * 0.05, { rz: 90, ry: i * 30, cast: false })
+  const butts = k.group(0, y0 + 0.02, 0)
+  const buttM = k.mat('#f2ead6', { rough: 0.9 })
+  const ashM = k.mat('#6a5a4a', { rough: 1 })
+  for (let i = 0; i < 14; i++) {
+    const b = k.group(12.68 + (i % 4) * 0.075 + Math.sin(i * 2.1) * 0.02, 0.008, -6.24 + Math.floor(i / 4) * 0.06 + Math.cos(i * 1.7) * 0.015, { parent: butts, ry: i * 26 })
+    k.cyl(0.009, 0.009, 0.075, buttM, 0, 0, 0, { parent: b, rz: 90, cast: false, seg: 6 })
+    k.cyl(0.0092, 0.0092, 0.016, ashM, -0.04, 0, 0, { parent: b, rz: 90, cast: false, seg: 6 })
+  }
   // хлопья пены на паркете у трюмо
   const flakes = k.group()
   for (let i = 0; i < 14; i++) k.ball(0.03 + (i % 3) * 0.012, k.mat('#f6f2ea', { rough: 0.6 }), TRUMO.x + 0.7 + Math.sin(i * 2.3) * 0.45, y0 + 0.02, TRUMO.z + Math.cos(i * 1.7) * 0.5, { parent: flakes, scale: [1, 0.4, 1], seg: 7, cast: false })
@@ -982,7 +1072,7 @@ function apartment(k: Kit, M: Mats): Apt {
     burun.add(r)
   }
   flood.visible = false
-  return { glare, flakes, streams, tubWater, flood, tapBath, clothes, whirl, burun, slippers }
+  return { chair: chair.group, butts, glare, flakes, streams, tubWater, flood, tapBath, clothes, whirl, burun, slippers }
 }
 
 // ───────────── двор, улица, соседи ─────────────
@@ -1202,7 +1292,33 @@ const ERN_AT: Record<string, Spot> = {
   cry: sp(SX1 - 0.6, DOORZ + 0.2, L9, 150, { armL: [160, -10, 140, -20], armR: [160, 10, 140, 20], bow: 20, head: [0, 26, 0] }),
   butt: sp(1.0, SZ0 + 0.42, L9, 180, { armL: [10, -6, 20, 0], armR: [10, 6, 20, 0], bow: 30, head: [0, 30, 0] }),
   spin: sp(1.6, -5.2, L9, 0, { armL: [70, -50, 60, -20], armR: [70, 50, 60, 20], head: [0, 0, 0] }),
-  sit: sp(SX1 - 0.7, DOORZ + 0.1, L9, -60, { sit: true, seat: 0.06, armL: [150, -10, 150, -20], armR: [150, 10, 150, 20], bow: 30, head: [0, 30, 0] }),
+  // гл. XXV: «У двери щукинской квартиры, спиной к нему, сидел голый человек… держась за голову и раскачиваясь»
+  sit: sp(SX1 - 0.74, DOORZ + 0.16, L9, 188, { sit: true, seat: 0.06, armL: [150, -10, 150, -20], armR: [150, 10, 150, 20], bow: 30, head: [0, 30, 0] }),
+  look: sp(SX1 - 0.74, DOORZ + 0.16, L9, 8, { sit: true, seat: 0.06, armL: [30, -6, 60, -20], armR: [40, 10, 70, -20], bow: 12, head: [0, -4, 0] }),
+  taps: sp(TUB.x1 - 0.3, TUB.z1 + 0.42, L9, 180, { bow: 26, armL: ARMS.down, armR: [70, -10, 20, 0], head: [0, 20, 0] }),
+  stand: sp(CHAIR.x + 1.2, CHAIR.z + 0.62, L9, -64, { armL: [24, -12, 50, -10], armR: [24, 12, 50, 10], head: [0, 6, 0] }),
+  grieve: sp(CHAIR.x + 1.2, CHAIR.z + 0.62, L9, -64, { armL: [60, -20, 80, -30], armR: [90, 20, 70, 0], head: [0, -4, 0] }),
+  bucket: sp(CHAIR.x + 1.7, CHAIR.z + 1.3, L9, -58, { bow: 46, armL: [60, -10, 30, 0], armR: [64, 10, 20, 0], head: [0, 16, 0] }),
+  hear: sp(CHAIR.x + 1.55, CHAIR.z + 1.2, L9, -62, { armL: ARMS.down, armR: [26, 10, 96, 20], head: [-8, 6, 14] }),
+  bye: sp(AX0 + 0.55, DOORZ + 0.55, L9, -112, { armL: [44, -12, 40, 0], armR: ARMS.down, head: [0, 2, 0] }),
+}
+/** Остап (гл. XXV): площадки седьмого и девятого этажей, квартира. */
+const WELL_X = (FA.x1 + FB.x0) / 2
+const CARRY: Pose = { armL: [44, -22, 60, -40], armR: [44, 22, 60, 40], head: [0, 8, 0] }
+const OST_AT: Record<string, Spot> = {
+  knock: sp(SX1 - 0.46, DOORZ - 0.06, L9, 90, { armL: ARMS.down, armR: [100, 6, 84, 0], head: [0, 4, 0] }),
+  climb: sp(WELL_X, LAND_Z - 0.18, L(7), 4, { bow: 14, armL: [40, -20, 40, -10], armR: [40, 20, 40, 10], head: [0, -14, 0] }),
+  look: sp(WELL_X, LAND_Z - 0.18, L(7), 4, { bow: 6, armL: [30, -20, 40, -10], armR: [30, 20, 40, 10], head: [0, -55, 0] }),
+  wet: sp(WELL_X - 0.05, LAND_Z - 0.45, L(7), 20, { lean: -6, bow: -12, armL: [30, -16, 50, -10], armR: [140, -14, 124, -40], head: [0, -10, 0] }),
+  run: sp(FBc - 0.1, LAND_Z - 0.42, L9, 188, { armL: ARMS.down, armR: ARMS.down, head: [0, 12, 0] }),
+  ask: sp(FBc - 0.12, LAND_Z - 0.46, L9, 196, { armL: [20, 34, 116, 44], armR: [20, 34, 116, 44], head: [0, 12, 0] }),
+  laugh: sp(0.95, LAND_Z - 0.24, L9, 2, { bow: 44, armL: [62, -22, 24, 0], armR: [62, 22, 24, 0], head: [0, 16, 0] }),
+  nail: sp(SX1 - 0.4, DOOR.z1 - 0.3, L9, 90, { bow: 8, armL: ARMS.down, armR: [72, -8, 26, -20], head: [0, 16, 0] }),
+  in: sp(CHAIR.x + 0.8, CHAIR.z + 1.05, L9, -146, { armL: ARMS.back, armR: ARMS.back, head: [0, 18, 0] }),
+  chair: sp(CHAIR.x, CHAIR.z, L9, CHAIR.turn, { sit: true, seat: 0.5, armL: [34, -6, 70, -30], armR: [34, 6, 70, -30], head: [0, 2, 0] }),
+  tell: sp(CHAIR.x, CHAIR.z, L9, CHAIR.turn, { sit: true, seat: 0.5, armL: [34, -6, 70, -30], armR: [70, -14, 60, -30], head: [-12, -2, 0] }),
+  out: sp(SX1 - 0.95, DOORZ + 0.2, L9, -96, CARRY),
+  down: sp(FAc, LAND_Z - 0.45, L(NF - 1), -150, CARRY),
 }
 /** Бродит по пустой квартире: столовая → спальня и обратно. */
 const WANDER: V3[] = [
@@ -1231,6 +1347,35 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; A: Apt; O:
   }
   const dressed = mk(ERNEST)
   const naked = mk(ERNEST_BARE)
+  // гл. XXV: «голый до пояса и в закатанных до колен мокрых брюках»; ключ — в кармане мокрых штанов; ведро
+  const wet = mk(ERNEST_WET)
+  const pocketKey = k.group(0.165, -0.06, 0.03, { parent: wet.pelvis })
+  const brass2 = k.mat('#c9a24a', { rough: 0.3, metal: 0.85 })
+  const keyRing = new THREE.Mesh(new THREE.TorusGeometry(0.028, 0.006, 6, 14), brass2)
+  keyRing.position.set(0, 0.045, 0.012)
+  keyRing.rotation.y = Math.PI / 2
+  pocketKey.add(keyRing)
+  k.box(0.009, 0.07, 0.009, brass2, 0, -0.03, 0.012, { parent: pocketKey, cast: false })
+  k.box(0.008, 0.02, 0.02, brass2, 0, -0.055, 0.02, { parent: pocketKey, cast: false })
+  pocketKey.visible = false
+  const bucketM = k.mat('#9aa0a0', { rough: 0.35, metal: 0.6 })
+  const mkBucket = (parent: THREE.Object3D) => {
+    const b = k.group(0, 0, 0, { parent })
+    k.cyl(0.15, 0.11, 0.26, bucketM, 0, 0, 0, { parent: b, seg: 14 })
+    const bail = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.006, 4, 14, Math.PI), k.mat('#3a3632', { rough: 0.5, metal: 0.5 }))
+    bail.position.y = 0.26
+    b.add(bail)
+    return b
+  }
+  const bucketHand = mkBucket(wet.armR.c)
+  bucketHand.position.set(0, -0.36, 0.05)
+  bucketHand.visible = false
+  const bucketFloor = mkBucket(k.root)
+  bucketFloor.position.set(CHAIR.x + 2.05, L9 + 0.16, CHAIR.z + 1.75)
+  bucketFloor.rotation.set(0, 0.6, Math.PI / 2)
+  bucketFloor.visible = false
+  // Остап (гл. XXV)
+  const ostap = mk(OSTAP_DANDY)
   const F = foamOn(k, naked)
   const ballet = mk(BARYSHNYA, { armR: [20, -6, 20, 0] })
   const mama = mk(MAMASHA)
@@ -1238,6 +1383,8 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; A: Apt; O:
   const kids = [mk(MALCHIK), mk(DEVOCHKA)]
   k.talker('ernest', dressed)
   k.talker('ernest', naked)
+  k.talker('ernest', wet)
+  k.talker('ostap', ostap)
   k.talker('woman', mama)
   k.talker('old', old)
   // балетный чемоданчик у барышни, палка у старушки
@@ -1276,13 +1423,13 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; A: Apt; O:
   }
   // мокрые следы на площадке и по ступеням
   const steps = k.group()
-  const wet = new THREE.MeshStandardMaterial({ map: footTex(), transparent: true, opacity: 0.8, roughness: 0.15, depthWrite: false })
+  const wetFoot = new THREE.MeshStandardMaterial({ map: footTex(), transparent: true, opacity: 0.8, roughness: 0.15, depthWrite: false })
   const sheet = k.plane(SX1 - 0.3, LAND_Z - SZ0 - 0.2, new THREE.MeshStandardMaterial({ map: footsTex(), transparent: true, opacity: 0.85, roughness: 0.15, depthWrite: false }), SX1 / 2, L9 + 0.035, (SZ0 + LAND_Z) / 2, { rx: -90 })
   sheet.renderOrder = 3
   steps.add(sheet)
   for (let i = 0; i < 9; i++) {
     const y = L9 - (i + 0.5) * RISE
-    const m = k.plane(0.11, 0.24, wet, FBc + (i % 2 ? 0.16 : -0.16), y + 0.025, LAND_Z + (i + 0.5) * RUN, { rx: -90, rz: 180 })
+    const m = k.plane(0.11, 0.24, wetFoot, FBc + (i % 2 ? 0.16 : -0.16), y + 0.025, LAND_Z + (i + 0.5) * RUN, { rx: -90, rz: 180 })
     m.renderOrder = 3
     steps.add(m)
   }
@@ -1360,21 +1507,21 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; A: Apt; O:
   let door8Open = 0
   let harlequin = 0
   let flooding = false
-  const lookFor = (key: string, f: Flags) => (f.dress === 'clothed' ? dressed : f.dress === 'naked' ? naked : ['', 'wander', 'desk', 'jump'].includes(key) ? dressed : naked)
+  const lookFor = (key: string, f: Flags) => (f.dress === 'wet' ? wet : f.dress === 'clothed' ? dressed : f.dress === 'naked' ? naked : ['', 'wander', 'desk', 'jump'].includes(key) ? dressed : naked)
   /** Где инженер сейчас (для путей): последняя точка. */
   const here = (d: Doll): V3 => [d.root.position.x, d.root.position.y, d.root.position.z]
 
   const update = (f: Flags) => {
     const instant = first
-    first = false
+    if (Object.keys(f).length) first = false
     const key = f.ernest ?? ''
     const d = lookFor(key, f)
-    const other = d === naked ? dressed : naked
     if (key !== last || !d.root.visible) {
       const prev = last
       last = key
       // переодевание: новая кукла встаёт туда, где была прежняя
-      if (other.root.visible) {
+      for (const other of [dressed, naked, wet]) {
+        if (other === d || !other.root.visible) continue
         d.place(other.root.position.x, other.root.position.z, other.v.turn ?? 0)
         d.root.position.y = other.root.position.y
         other.root.visible = false
@@ -1409,7 +1556,7 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; A: Apt; O:
         const to: V3 = [AX0 + 0.4, L9, DOORZ]
         if (instant || !from) place(d, sp(to[0], to[2], L9, -90))
         else walk(d, aptPath(from, to), 1.0, false, sp(to[0], to[2], L9, -90))
-      } else if (['lean', 'slip', 'pull', 'listen', 'rub', 'push', 'cry', 'butt', 'sit'].includes(key)) {
+      } else if (['lean', 'slip', 'pull', 'listen', 'rub', 'push', 'cry', 'butt', 'sit', 'look'].includes(key)) {
         if (prev === 'out' && !instant && key === 'lean') walk(d, [[AX0 + 0.4, L9, DOORZ], [SX1 - 0.3, L9, DOORZ], [ERN_AT.lean.x, L9, ERN_AT.lean.z]], 0.7, false, ERN_AT.lean)
         else onLanding(ERN_AT[key])
       } else if (key === 'pace') {
@@ -1430,7 +1577,22 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; A: Apt; O:
       } else if (key === 'dash') walk(d, [[2.2, L9, LAND_Z - 0.5], ...stairPath(NF, 6).slice(1)], 6.0, instant, ERN_AT.six, { hop: 0.12, roll: 0.12 })
       else if (key === 'six') place(d, ERN_AT.six)
       else if (key === 'flee') walk(d, [...stairPath(NF, 6)].reverse().slice(0, -1).concat([[1.8, L9, -5.3]]), 4.2, instant, sp(1.8, -5.3, L9, 90, { ...COVER }), { hop: 0.14, roll: 0.12 })
-      else if (!key) {
+      else if (key === 'runin') {
+        // «голый с радостным воем вбежал в затопленную квартиру» — через прихожую к кранам ванной
+        const to = ERN_AT.taps
+        const p0: V3 = from && from[0] < SX1 ? from : [SX1 - 0.74, L9, DOORZ + 0.16]
+        const path: V3[] = [p0, [SX1 - 0.3, L9, DOORZ], [AX0 + 0.45, L9, DOORZ], ...aptPath([AX0 + 0.45, L9, DOORZ], [to.x, to.y, to.z]).slice(1)]
+        walk(d, path, 2.6, instant, to, { hop: 0.08, roll: 0.12 })
+      } else if (['taps', 'stand', 'grieve', 'bucket', 'hear', 'bye'].includes(key)) {
+        const s = ERN_AT[key]
+        const near = from && Math.hypot(from[0] - s.x, from[2] - s.z) < 0.7 && Math.abs(from[1] - s.y) < 0.2
+        if (near && !instant) {
+          bump(d)
+          walker(d).active = false
+          d.v.turn = s.turn
+          void d.pose({ ...STAND, ...(s.pose ?? {}), turn: s.turn }, 0.45)
+        } else go(s, key === 'bye' ? 1.7 : 1.0)
+      } else if (!key) {
         d.root.visible = false
         bump(d)
       }
@@ -1447,7 +1609,11 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; A: Apt; O:
     if (key === 'slip' || (!f.door && !['out', 'lean'].includes(key))) doorTo = 0
     if (instant) doorOpen = doorTo
     // одежда на стуле, хлопья, вода
-    P.A.clothes.visible = d === naked || f.clothes === '1'
+    P.A.clothes.visible = (d === naked && f.flood !== '1') || f.clothes === '1'
+    bucketHand.visible = key === 'bucket'
+    bucketFloor.visible = key === 'hear'
+    pocketKey.visible = f.key === '1'
+    updateOstap(f, instant)
     P.A.flakes.visible = f.flakes === '1'
     const water = f.water === 'run'
     for (const s of P.A.streams) s.visible = water
@@ -1507,6 +1673,61 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; A: Apt; O:
     harlequin = key === 'mid' || key === 'creep' || key === 'turn' ? 1 : 0
   }
 
+  // ── Остап (гл. XXV): места, пути, стул в руках ──
+  let oLast = ''
+  const homeChair = () => {
+    const g = P.A.chair
+    if (g.parent !== k.root) k.root.add(g)
+    g.position.set(CHAIR.x, L9, CHAIR.z)
+    g.rotation.set(0, CHAIR.turn * D2R, 0)
+  }
+  const carryChair = () => {
+    const g = P.A.chair
+    if (g.parent !== ostap.torso) ostap.torso.add(g)
+    g.position.set(0, -0.52, 0.36)
+    g.rotation.set(0.12, 0, 0)
+  }
+  function updateOstap(f: Flags, instant: boolean): void {
+    const key = f.ostap ?? ''
+    const carry = key === 'out' || key === 'down'
+    if (carry) carryChair()
+    else homeChair()
+    P.A.burun.visible = !carry
+    if (key === oLast && (ostap.root.visible || !key)) return
+    oLast = key
+    const d = ostap
+    const s = OST_AT[key]
+    if (!s) {
+      d.root.visible = false
+      bump(d)
+      walker(d).active = false
+      return
+    }
+    const from: V3 | null = d.root.visible ? here(d) : null
+    seatLegs(d, key === 'chair' || key === 'tell' ? 80 : 0)
+    const end: V3 = [s.x, s.y, s.z]
+    if (instant) return place(d, s)
+    if (key === 'climb') {
+      // «шагая через две ступеньки, поднялся до седьмого этажа»
+      walk(d, [...[...stairPath(7, 6)].reverse().slice(0, -1), end], 2.8, false, s, { hop: 0.07, roll: 0.06 })
+      return
+    }
+    if (!from) return place(d, s)
+    if (key === 'run') walk(d, [from, ...[...stairPath(NF, 7)].reverse().slice(1, -1), end], 3.0, false, s, { hop: 0.09, roll: 0.08 })
+    else if (key === 'in') walk(d, [from, [SX1 - 0.3, L9, DOORZ], [AX0 + 0.45, L9, DOORZ], ...aptPath([AX0 + 0.45, L9, DOORZ], end).slice(1)], 1.0, false, s)
+    else if (key === 'out') {
+      const a: V3 = [CHAIR.x + 0.55, L9, CHAIR.z + 0.7]
+      walk(d, [a, ...aptPath(a, [AX0 + 0.45, L9, DOORZ]).slice(1), [SX1 - 0.3, L9, DOORZ], end], 1.5, false, s, undefined, CARRY)
+    } else if (key === 'down') walk(d, [from, ...stairPath(NF, NF - 1).slice(1)], 0.8, false, s, { hop: 0.03, roll: 0.05 }, CARRY)
+    else if (Math.hypot(from[0] - s.x, from[2] - s.z) < 0.7 && Math.abs(from[1] - s.y) < 0.2) {
+      bump(d)
+      walker(d).active = false
+      d.v.turn = s.turn
+      void d.pose({ ...STAND, ...(s.pose ?? {}), turn: s.turn }, 0.4)
+    } else if (Math.abs(from[1] - s.y) < 0.3 && from[0] < SX1 && s.x < SX1) walk(d, [from, end], 1.1, false, s)
+    else place(d, s)
+  }
+
   // ── эффекты ──
   let clock = 0
   let slamAt = -10
@@ -1525,6 +1746,18 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; A: Apt; O:
   })
   k.fx('bump', 0.9, (p) => {
     if (p < 0.05) bumpAt = clock
+  })
+  let dropAt = -10
+  let splashAt = -10
+  let hicAt = -10
+  k.fx('drop', 0.9, (p) => {
+    if (p < 0.05) dropAt = clock
+  })
+  k.fx('splash', 2.2, (p) => {
+    if (p < 0.05) splashAt = clock
+  })
+  k.fx('hic', 1.4, (p) => {
+    if (p < 0.05) hicAt = clock
   })
 
   // ── живые виды говорящих ──
@@ -1552,7 +1785,7 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; A: Apt; O:
   k.anim((t, dt) => {
     clock = t
     for (const w of W.values()) w.update(dt)
-    const d = naked.root.visible ? naked : dressed
+    const d = naked.root.visible ? naked : wet.root.visible ? wet : dressed
     // ходьба по кругу
     if (loop && !walker(d).active) {
       if (loop === 'wander') walker(d).start(WANDER, 0.7, 0.6)
@@ -1588,10 +1821,17 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; A: Apt; O:
         sl.position.x = 10.6 + i * 0.3 + Math.sin(t * 0.21 + i * 2) * 0.6
         sl.position.z = -4.6 + Math.cos(t * 0.17 + i) * 0.7
         sl.rotation.y = t * 0.15 + i
+        for (const c of sl.children) if (c.name === 'wake') c.visible = true
       })
       P.A.burun.children.forEach((c, i) => c.scale.setScalar(1 + Math.sin(t * 6 + i * 1.7) * 0.15))
     }
-    if (P.H.fall.visible) for (const st of P.H.fallStreams) st.scale.x = st.scale.z = 1 + Math.sin(t * 30 + st.id) * 0.2
+    if (P.H.fall.visible || P.H.splash.visible) {
+      for (const st of P.H.fallStreams) st.scale.x = st.scale.z = 1 + Math.sin(t * 30 + st.id) * 0.2
+      P.H.flow[0].offset.y = (t * 0.35) % 1
+      P.H.flow[1].offset.y = (t * 0.6) % 1
+      P.H.flow[2].offset.y = (-t * 0.6) % 1
+      P.H.flow[3].offset.y = (t * 1.8) % 1
+    }
     // вода в ванне поднимается
     if (P.A.streams[0].visible) P.A.tubWater.position.y = Math.min(L9 + 0.5, P.A.tubWater.position.y + dt * 0.004)
     // дверь квартиры: захлопывается с дрожью
@@ -1627,8 +1867,59 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; A: Apt; O:
       P.O.truck.position.y = Math.sin(t * 17) * 0.01
       for (const w of P.O.wheels) w.rotation.z = -x / 0.42
     } else P.O.truck.position.x = -60
+    // гл. XXV: голый икает; рассказывает, то омрачаясь, то нервно смеясь; собирает воду ведром
+    const hg = t - hicAt
+    if (hg >= 0 && hg < 1.4 && naked.root.visible) {
+      const q = Math.max(0, Math.sin(hg * Math.PI * 5))
+      naked.v.bow = 12 - q * 16
+      naked.v.headX = -4 - q * 10
+      naked.root.position.y = L9 + q * 0.035
+      if (q > 0.6) naked.say(0.1)
+    }
+    if (last === 'grieve') {
+      d.v.armR0 = 90 + Math.sin(t * 2.6) * 30
+      d.v.armL0 = 60 + Math.sin(t * 1.9 + 1) * 20
+      d.v.headX = Math.sin(t * 0.7) * 12
+      if (Math.sin(t * 3) > -0.3) d.say(0.15)
+    }
+    if (last === 'bucket') d.v.bow = 46 + Math.sin(t * 2.2) * 10
+    // Остап: стучит; хохочет у перил; ногтем в замке; рассказывает
+    if (oLast === 'knock') ostap.v.armR2 = 84 + Math.max(0, Math.sin(t * 9)) * 30
+    if (oLast === 'laugh' && !walker(ostap).active) {
+      ostap.v.bow = 44 + Math.sin(t * 11) * 6
+      ostap.root.rotation.z = Math.sin(t * 7) * 0.03
+      if (Math.sin(t * 5) > 0) ostap.say(0.2)
+    }
+    if (oLast === 'nail') ostap.v.armR3 = -20 + Math.sin(t * 2.2) * 25
+    if (oLast === 'tell') {
+      ostap.v.armR0 = 70 + Math.sin(t * 2.1) * 18
+      ostap.v.headY = -12 + Math.sin(t * 0.8) * 10
+    }
+    // капля — с площадки восьмого этажа Остапу на голову; водопадик в глаза — струя и брызги
+    const dg = t - dropAt
+    P.H.drop.visible = dg >= 0 && dg < 0.6
+    if (P.H.drop.visible) {
+      const q = clamp01(dg / 0.55)
+      P.H.drop.position.set(ostap.root.position.x, L(7) + 3.0 - q * q * 1.2, ostap.root.position.z + 0.05)
+    }
+    const sg = t - splashAt
+    P.H.splash.visible = sg >= 0 && sg < 2.2
+    if (P.H.splash.visible)
+      P.H.spray.forEach((s2, i) => {
+        const q = (sg * 1.6 + i / 9) % 1
+        s2.position.set(Math.sin(i * 2.1) * 0.25 * q, 1.62 + Math.cos(i * 1.3) * 0.08 - q * 0.6, -0.12 + Math.cos(i * 2.1) * 0.25 * q)
+        s2.material.opacity = 0.75 * (1 - q)
+      })
+    // стул в потоке подрагивает, «собирался немедленно уплыть»; окурки всплыли
+    if (flooding && P.A.chair.parent === k.root) {
+      const sitting = oLast === 'chair' || oLast === 'tell'
+      P.A.chair.rotation.z = sitting ? 0 : Math.sin(t * 23) * 0.01
+      P.A.chair.position.x = CHAIR.x + (sitting ? 0 : Math.sin(t * 17) * 0.005)
+    }
+    P.A.butts.position.y = L9 + 0.02 + (flooding ? 0.034 + Math.sin(t * 1.1) * 0.003 : 0)
     // кадры говорящих
     frame('ernest', d)
+    frame('ostap', ostap)
     frame('woman', mama)
     frame('old', old)
   })
@@ -1646,6 +1937,7 @@ function people(k: Kit, P: { views: Record<string, View3D>; H: House; A: Apt; O:
     k.plane(1.7, 2.4, beamM, 0, 1.25, z, { parent: beam, ry })
   for (const c of beam.children) c.renderOrder = 4
   P.views.ernest = { at: [7.5, L9 + 1.0, -2.4], w: 2.6, h: 2.3, yaw: 8, pitch: 6 }
+  P.views.ostap = { at: [SX1 - 0.46, L9 + 1.0, DOORZ], w: 3.2, h: 2.8, yaw: -78, pitch: 5 }
   P.views.woman = { at: [FBc, MID(5) + 1.5, -2.6], w: 3.2, h: 2.8, yaw: -80, pitch: 5 }
   P.views.old = { at: [BDOOR.x0 + 0.5, L(NF - 1) + 1.0, SZ0 + 0.8], w: 3.0, h: 2.6, yaw: -70, pitch: 5 }
   return { update }
@@ -1715,10 +2007,25 @@ const views: Record<string, View3D> = {
   pram: { at: [1.5, MID(3), -3.0], w: 4.6, h: 4.4, yaw: -86, pitch: 8 },
   footprints: { at: [1.5, L9 + 0.1, -5.0], w: 2.6, h: 2.2, yaw: -70, pitch: 58 },
   street: { at: [7, 1.2, TRUCK_Z - 1], w: 17, h: 11, yaw: 12, pitch: 26 },
+  // гл. XXV
+  pov: { at: [2.35, L9 + 0.55, -5.45], w: 2.6, h: 2.2, yaw: 0, pitch: 22 },
+  waterfall: { at: [1.5, L(8) + 1.0, -3.3], w: 5.2, h: 9.2, yaw: -84, pitch: 4 },
+  seven: { at: [1.5, L(7) + 1.35, -4.5], w: 3.0, h: 2.7, yaw: -76, pitch: 6 },
+  splash: { at: [WELL_X, L(7) + 1.7, -4.4], w: 1.7, h: 1.5, yaw: -66, pitch: 4 },
+  threshold: { at: [SX1 - 0.3, L9 + 0.15, DOORZ + 0.1], w: 1.9, h: 1.4, yaw: -56, pitch: 26 },
+  whirl: { at: [CHAIR.x - 0.2, L9 + 0.1, CHAIR.z + 0.9], w: 2.6, h: 2.0, yaw: 6, pitch: 44 },
+  burun: { at: [CHAIR.x, L9 + 0.14, CHAIR.z], w: 1.3, h: 1.0, yaw: 16, pitch: 26 },
+  slippers: { at: [10.9, L9 + 0.1, -4.6], w: 2.6, h: 2.0, yaw: 4, pitch: 36 },
+  butts: { at: [12.82, L9 + 0.06, -6.12], w: 0.7, h: 0.55, yaw: 0, pitch: 42 },
+  lock25: { at: [SX1 - 0.05, L9 + 1.3, DOOR.z1 - 0.18], w: 0.7, h: 0.6, yaw: -38, pitch: 4 },
+  bucket: { at: [CHAIR.x + 1.6, L9 + 0.7, CHAIR.z + 1.2], w: 2.2, h: 1.9, yaw: 10, pitch: 12 },
+  bye: { at: [AX0 + 0.8, L9 + 1.1, DOORZ + 0.6], w: 2.8, h: 2.4, yaw: 12, pitch: 6 },
+  pocket: { at: [AX0 + 0.5, L9 + 0.76, DOORZ + 0.7], w: 0.8, h: 0.7, yaw: 4, pitch: 10 },
   // говорящие (следуют за куклой)
   ernest: { at: [7.5, L9 + 1.0, -2.4], w: 2.6, h: 2.3, yaw: 8, pitch: 6 },
   woman: { at: [FBc, MID(5) + 1.5, -2.6], w: 3.2, h: 2.8, yaw: -80, pitch: 5 },
   old: { at: [BDOOR.x0 + 0.5, L(NF - 1) + 1.0, SZ0 + 0.8], w: 3.0, h: 2.6, yaw: -70, pitch: 5 },
+  ostap: { at: [SX1 - 0.46, L9 + 1.0, DOORZ], w: 3.2, h: 2.8, yaw: -78, pitch: 5 },
 }
 
 export const ernest3d: Scene3D = {
@@ -1726,7 +2033,7 @@ export const ernest3d: Scene3D = {
   title: 'Квартира под крышей девятиэтажного дома',
   fov: 30,
   shadow: { center: [8.5, L9, -3.4], size: 12 },
-  cast: [ERNEST, ERNEST_BARE, BARYSHNYA, MAMASHA, STARUSHKA, MALCHIK, DEVOCHKA],
+  cast: [ERNEST, ERNEST_BARE, ERNEST_WET, OSTAP_DANDY, BARYSHNYA, MAMASHA, STARUSHKA, MALCHIK, DEVOCHKA],
   defaultTime: 'day',
   times,
   liveViews: true,
@@ -1772,5 +2079,12 @@ export const ernest3d: Scene3D = {
     lock: [SX1 - 0.03, L9 + 1.34, DOOR.z1 - 0.16],
     vitrage: [1.5, MID(NF - 1) + 2.5, -0.4],
     backdoor: [(BACK.x0 + BACK.x1) / 2, L9 + 1.1, SZ0 - 0.02],
+    // гл. XXV
+    whirl: [CHAIR.x - 0.2, L9 + 0.06, CHAIR.z + 0.9],
+    slippers: [10.9, L9 + 0.08, -4.8],
+    butts: [12.8, L9 + 0.06, -6.1],
+    bucket: [CHAIR.x + 2.05, L9 + 0.2, CHAIR.z + 1.75],
+    pocket: [AX0 + 0.5, L9 + 0.76, DOORZ + 0.72],
+    threshold: [SX1 - 0.08, L9 + 0.05, DOORZ],
   },
 }
