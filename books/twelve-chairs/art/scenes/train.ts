@@ -1,5 +1,6 @@
 ﻿// Бесплацкартный вагон — плоский запасной вариант (объёмная сцена — art3d/train.ts).
-// Глава XVI: у открытого окна, мир за окном на подходе к Москве, мечта о музее мебели.
+// Глава XV: концессионеры спят на верхних полках, мост через Оку. Глава XVI: у открытого окна, мир за окном
+// на подходе к Москве, мечта о музее мебели.
 
 import { stub } from './_stub'
 
@@ -29,6 +30,12 @@ export const train = stub(
     'depot',
     'perron',
     'dream',
+    'sleepers',
+    'ostapsleep',
+    'ippsleep',
+    'dumka',
+    'lower',
+    'oka',
   ],
-  ['kettles', 'chickens', 'food', 'window', 'map', 'basket', 'paper'],
+  ['kettles', 'chickens', 'food', 'window', 'map', 'basket', 'paper', 'dumka', 'shelves', 'oka'],
 )
