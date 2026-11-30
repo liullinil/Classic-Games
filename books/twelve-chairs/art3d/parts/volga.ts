@@ -265,7 +265,8 @@ export function steamer(k: Kit, name: string, o: { parent?: THREE.Object3D; x?: 
   k.box(23, 0.12, 7.4, deckM, -2, 4.1, 0, { parent: g })
   k.box(15, 0.12, 6.0, k.mat('#5a5650', { rough: 0.8 }), -3, 6.2, 0, { parent: g })
   // рубка и труба
-  k.box(3, 1.6, 3.2, white, 6, 6.3, 0, { parent: g })
+  // рубка — на крыше верхнего яруса (он кончается у x = 4), а не в воздухе за ним
+  k.box(3, 1.6, 3.2, white, 2.4, 6.3, 0, { parent: g })
   k.cyl(0.7, 0.75, 6.5, black, -3, 6.3, 0, { parent: g, seg: 16 })
   k.cyl(0.76, 0.76, 0.8, k.mat('#b8281c', { rough: 0.6 }), -3, 11.4, 0, { parent: g, seg: 16 })
   // колёсные кожухи с названием
