@@ -26,6 +26,12 @@
 //            talk (вполоборота друг к другу) | ache («царство зубной боли»)
 //   win    = open — окно среднего отсека опущено;   eaten = 1 — на столиках объедки и «Старгородская правда»
 //   dream  = museum — мечта о музее мебели: «многоверстный коридор» со стульями (вид dream; время dream)
+// Ночь перед Москвой (глава XV: «Концессионеры лежали на верхних полках и еще спали, когда поезд осторожно перешел
+// Оку и, усилив ход, стал приближаться к Москве»); время dawn — рассвет, свечи в фонарях догорают:
+//   pair   = sleep — концессионеры спят на вторых (верхних) полках среднего отсека головой к проходу: у Остапа
+//            кремовая кепка в руке на груди; у Ипполита Матвеевича — шляпа на груди, голова на подушке-думке
+//   pass   = dawn — все спят; средний отсек внизу — свои попутчики (мастеровой и баба), лежат на лавках
+//   out    = bridge — мост через Оку (фермы у самого окна, внизу река; поля не видны);  slow = 1 — поезд идёт осторожно
 // Эффекты: laugh — «весь вагон надсаживается от смеха», чайники бряцают, цыплята летают на верхних полках;
 //          switch — поезд «прорезает стрелку»: толчок, чайники бряцают, кульки подпрыгивают;
 //          brake — «От резкого торможения хрустнули поездные суставы»: вагон бросает вперёд, всё бряцает.
@@ -37,8 +43,10 @@ import { wall, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { canvasTex, planks, roofTin, softDisc, speckle, stains } from '../../../src/stage3d/textures'
 import { IPPOLIT_BALD_HAT, OSTAP_DANDY } from './cast'
 import { CONDUCTOR, FYODOR_COAT_SHORT, PASS_BABA, PASS_LAD, PASS_MUZHIK, PASS_NEPMAN, PASS_WOMAN, PASS_WORKER, PORTER, TELLER, VELVET } from './cast/ch04'
+import { POPUTCHIK, POPUTCHITSA } from './cast/ch15'
 import { approachWorld, COW, COW2, dreamCorridor, pair, remains, rollApproach, setLocoPlace, walkDream, type Approach } from './parts/approach'
 import { basket, bundle, chickenCone, egg, kettle, newsTex, seatLegs, suitcase, tintDoll } from './parts/luggage'
+import { soft } from './parts/shapes'
 import { CAR_FLOOR } from './parts/rail'
 
 const D2R = Math.PI / 180
@@ -674,20 +682,25 @@ function people(k: Kit, C: Car, S: Stuff): Person[] {
   const show = (mode: string) => {
     const on = mode !== ''
     const daylike = mode === 'day' || mode === 'moscow'
+    // «dawn» (гл. XV) — как «sleep», но средний отсек внизу занят своими попутчиками (upper15)
+    const asleep = mode === 'sleep' || mode === 'dawn'
     // «moscow» (гл. XVI): средний отсек свободен — там у окна концессионеры; остальные смотрят в окна
-    for (const p of persons) p.d.root.visible = on && (!daylike || p.seat.role !== 'eater') && !(mode === 'moscow' && p.seat.bay === 2)
+    for (const p of persons) p.d.root.visible = on && (!daylike || p.seat.role !== 'eater') && !((mode === 'moscow' || mode === 'dawn') && p.seat.bay === 2)
     for (const d of extra) d.root.visible = on
-    for (const d of sleepers) d.root.visible = mode === 'night' || mode === 'sleep'
+    // на рассвете у дальнего окна никого: в кадре не больше четырнадцати кукол
+    if (mode === 'dawn') extra[0].root.visible = false
+    for (const d of extra) d.set(mode === 'dawn' ? { bow: 24, head: [d.v.headY > 0 ? 30 : -30, 30, 12] } : { bow: SIT.bow, head: [d.v.headY > 0 ? 40 : -40, 4, 0] })
+    for (const d of sleepers) d.root.visible = mode === 'night' || asleep
     for (const p of persons) {
       p.d.set(p.base)
-      p.d.life = mode === 'sleep' ? 0.2 : 1
-      if (mode === 'sleep') p.d.set({ bow: 22, head: [0, 30, 10] })
+      p.d.life = asleep ? 0.2 : 1
+      if (asleep) p.d.set({ bow: 22, head: [0, 30, 10] })
       if (mode === 'moscow') p.d.set({ head: [p.seat.side > 0 ? -50 : 50, -4, 0] })
       if (p.chicken) p.chicken.visible = mode === 'night'
     }
   }
   k.flagHooks.push((f) => {
-    const mode = ['night', 'day', 'sleep', 'moscow'].includes(f.pass) ? f.pass : ''
+    const mode = ['night', 'day', 'sleep', 'moscow', 'dawn'].includes(f.pass) ? f.pass : ''
     if (mode !== pass) {
       pass = mode
       show(mode)
@@ -805,6 +818,60 @@ function people(k: Kit, C: Car, S: Stuff): Person[] {
   return persons
 }
 
+// ───────────── глава XV: «Концессионеры лежали на верхних полках и еще спали» ─────────────
+
+interface Upper {
+  set(f: Record<string, string>): void
+}
+
+/**
+ * Средний отсек в последнюю ночь перед Москвой. На вторых (верхних) полках — концессионеры, головой к проходу:
+ * Остап спит, держа кремовую кепку на груди; Ипполит Матвеевич — на подушке-думке, «которую возил
+ * с собой» (гл. XVI), касторовая шляпа — в руке на груди. Внизу на лавках — свои попутчики: мастеровой в ватнике
+ * и баба с узелком под головой. Концессионеры — при pair=sleep, попутчики — при pass=dawn.
+ */
+function upper15(k: Kit, rock: THREE.Group): Upper {
+  const xc = BAYS[2]
+  const top = SHELF2 + 0.05
+  const zEnd = ZW + 0.03
+  const lie = (d: Doll, y: number, life: number) => {
+    d.root.rotation.x = -Math.PI / 2
+    d.root.position.y = y
+    d.life = life
+  }
+  // Остап — на левой полке (от прохода): одна рука вдоль тела, на другой, на груди, — кремовая кепка
+  const ostap = doll(k, OSTAP_DANDY, xc - (BW - 0.29), zEnd, { turn: 180, armL: [8, 4, 14, 0], armR: [22, -14, 118, -70], head: [-18, -6, 0] }, { parent: rock })
+  lie(ostap, top + 0.15, 0.25)
+  ostap.hat(true, 'R')
+  // Ипполит Матвеевич — на правой; шляпа — в правой руке на груди
+  const ipp = doll(k, IPPOLIT_BALD_HAT, xc + (BW - 0.29), zEnd, { turn: 180, armL: [16, -14, 108, -66], armR: [26, -18, 118, -74], head: [22, 6, 0] }, { parent: rock })
+  lie(ipp, top + 0.125, 0.22)
+  ipp.hat(true, 'R')
+  // подушка-думка с вышитым цветком — под головой Ипполита Матвеевича
+  const dumka = k.group(xc + (BW - 0.29), top, zEnd + IPPOLIT_BALD_HAT.h - 0.17, { parent: rock })
+  const pillow = k.mat('#e6d8c4', { rough: 0.9 })
+  soft(k, 0.34, 0.1, 0.24, 0.045, pillow, 0, 0, 0, dumka)
+  // вышивка — красный цветок
+  k.ball(0.03, k.mat(RED, { rough: 0.8 }), 0.09, 0.098, 0.05, { parent: dumka, scale: [1.2, 0.25, 1], seg: 8, cast: false })
+  for (const s of [-1, 1]) k.ball(0.022, k.mat('#5a6a3a', { rough: 0.8 }), 0.09 + s * 0.035, 0.096, 0.035, { parent: dumka, scale: [1.4, 0.2, 0.7], seg: 6, cast: false })
+  // попутчики внизу
+  const p1 = doll(k, POPUTCHIK, xc - (BW - 0.27), zEnd + 0.04, { turn: 180, armL: [14, -10, 96, -60], armR: [8, 4, 14, 0], head: [30, 0, 0] }, { parent: rock })
+  lie(p1, SEAT + 0.15, 0.2)
+  const p2 = doll(k, POPUTCHITSA, xc + (BW - 0.27), zEnd + 0.05, { turn: 180, armL: [150, 20, 130, 0], armR: [24, -10, 90, -40], head: [-30, 4, 10] }, { parent: rock })
+  lie(p2, SEAT + 0.15, 0.2)
+  const knot = bundle(k, rock, xc + (BW - 0.27), SEAT - 0.02, zEnd + 0.05 + POPUTCHITSA.h - 0.12, '#8a6a4a', 0.13)
+  const all15 = [ostap.root, ipp.root, dumka]
+  const low = [p1.root, p2.root, knot]
+  return {
+    set(f) {
+      const on = f.pair === 'sleep'
+      for (const o of all15) o.visible = on
+      const dawn = f.pass === 'dawn'
+      for (const o of low) o.visible = dawn
+    },
+  }
+}
+
 // ───────────── свет ─────────────
 
 const times: Record<string, TimePreset> = {
@@ -877,6 +944,19 @@ const times: Record<string, TimePreset> = {
     sat: 0.38,
     vignette: 0.45,
   },
+  // гл. XV: рассвет перед Окой — низкое солнце бьёт в окна сзади-справа, в фонарях догорают свечи
+  dawn: {
+    sky: ['#5e6e80', '#bcaea4', '#ecc49a'],
+    sun: { dir: [0.78, 0.18, -0.6], color: '#ffc28a', power: 2.0 },
+    hemi: { sky: '#9ea8b4', ground: '#4a4038', power: 1.3 },
+    fog: { color: '#d6c0a2', density: 0.009 },
+    exposure: 1.55,
+    sat: 0.38,
+    disc: { pos: [210, 16, -230], r: 8, color: '#ffe2b4', glow: 0.75 },
+    clouds: { color: '#f6d6b8', opacity: 0.45 },
+    lit: true,
+    vignette: 0.5,
+  },
   // мечта о музее мебели (гл. XVI): светлая дымка, «многоверстный» коридор тает вдали
   dream: {
     sky: ['#e8dcc4', '#efe4cc', '#f4ead4'],
@@ -896,7 +976,7 @@ export const train3d: Scene3D = {
   title: 'Бесплацкартный вагон',
   fov: 32,
   shadow: { center: [0, 1.0, -0.6], size: 8 },
-  cast: [FYODOR_COAT_SHORT, VELVET, TELLER, PASS_BABA, PASS_LAD, PASS_MUZHIK, PASS_WOMAN, PASS_WORKER, PASS_NEPMAN, OSTAP_DANDY, IPPOLIT_BALD_HAT, CONDUCTOR, PORTER],
+  cast: [FYODOR_COAT_SHORT, VELVET, TELLER, PASS_BABA, PASS_LAD, PASS_MUZHIK, PASS_WOMAN, PASS_WORKER, PASS_NEPMAN, OSTAP_DANDY, IPPOLIT_BALD_HAT, CONDUCTOR, PORTER, POPUTCHIK, POPUTCHITSA],
   beasts: [COW, COW2],
   defaultTime: 'night',
   times,
@@ -939,6 +1019,14 @@ export const train3d: Scene3D = {
       if (DR.group.visible) walkDream(DR, t)
     })
     void outMode
+    // ── глава XV: концессионеры на верхних полках, мост через Оку ──
+    const U = upper15(k, C.rock)
+    k.flagHooks.push((f) => {
+      U.set(f)
+      // «поезд осторожно перешел Оку»: на мосту не видно полей — внизу река
+      if (f.out === 'bridge') O.groundPlane.visible = false
+      if (f.slow === '1') speedTo = 4.5
+    })
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(train3d.hotspots)) k.ball(0.025, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
     const fill = point(k, [0, 1.9, 3.4], '#ffd6a8', 2.6, 12, 1.1)
@@ -1019,6 +1107,13 @@ export const train3d: Scene3D = {
     depot: { at: [0, 0.4, -24], w: 15, h: 9, pitch: 5 },
     perron: { at: [0.6, 0.17, -8.0], w: 5.0, h: 3.6, pitch: 5 },
     dream: { at: [0, 1.6, 134], w: 3.0, h: 2.6, pitch: 3 },
+    // глава XV: верхние полки среднего отсека — с прохода, чуть сверху; Ока — в окно, вниз на реку
+    sleepers: { at: [BAYS[2], 1.55, -0.5], w: 2.5, h: 1.8, pitch: 10 },
+    ostapsleep: { at: [BAYS[2] - (BW - 0.29), 1.58, -0.45], w: 1.6, h: 1.1, pitch: 12, yaw: 50 },
+    ippsleep: { at: [BAYS[2] + (BW - 0.29), 1.56, -0.45], w: 1.6, h: 1.1, pitch: 12, yaw: -50 },
+    dumka: { at: [BAYS[2] + (BW - 0.29), 1.5, ZW + 0.03 + IPPOLIT_BALD_HAT.h - 0.17], w: 0.7, h: 0.55, pitch: 26, yaw: -10 },
+    lower: { at: [BAYS[2], 0.75, -0.5], w: 2.6, h: 1.7, pitch: 14 },
+    oka: { at: [BAYS[2], 0.82, -2.21], w: 1.93, h: 1.7, pitch: 35 },
   },
   hotspots: {
     kettles: [BAYS[2] + BW - 0.3, SHELF3 + 0.12, -0.95],
@@ -1028,5 +1123,8 @@ export const train3d: Scene3D = {
     map: [MAP.x, MAP.y, ZW + 0.03],
     basket: [BAYS[2] - BW + 0.5, 0.66, -0.3],
     paper: [BAYS[2] + 0.06, TABLE + 0.05, ZW + 0.24],
+    dumka: [BAYS[2] + (BW - 0.29), SHELF2 + 0.12, ZW + 0.03 + IPPOLIT_BALD_HAT.h - 0.17],
+    shelves: [BAYS[2] - (BW - 0.29), SHELF2 + 0.3, -0.5],
+    oka: [BAYS[2], WIN.y0 + 0.3, ZW - 0.05],
   },
 }
