@@ -35,6 +35,14 @@
 //   guests = go — гости встают и уходят через переднюю («гости стали расходиться»); при guests — ещё кум с кумой;
 //   rest14=1 — на заре Остап сидит на гамбсовском стуле на мостках у калитки («отдыхал на стуле по пути»).
 //   Виды гл. XIV: note (записка «Твой Суслик» на столе), rest14; предмет note.
+// Гл. XIX (свои куклы — вдова и три соседки):
+//   w19  = sov | light | paper | gloom | rise | gate | wait | night | love — совет за столом / «разглядывали ее на свет» /
+//          над тремя номерами газеты / «Чело вдовы омрачалось» / встала («радикальные меры») / у ворот, рука козырьком
+//          («Горизонт оставался чистым») / ждёт / ночью смотрит в небо / руки к сердцу («а вдова все любила его»)
+//   nb19 = sov | light | bench — соседки за столом / вокруг вдовы у окна / на лавочке у ворот («Соседки судачили»)
+//   gaz19=1 — три номера «Старгородской правды» с обведённым объявлением; m19=1 при chair=gone — следы стула на полу.
+//   # fx: raketa — «муж мелькнул, как ракета». Виды: sov19, svet19, zapiska, propazha, gazety19, vorota19, gorizont19,
+//   lavka19, raketa19. Предметы: zapiska, propazha, gazety.
 // Говорящие: ostap, ipp, gritsa — вдова под тем же id, что в гл. X (виды следуют за куклами).
 // Предметы: chair, portrait, stove, plate, shop.
 // Виды: дом — wide, room, chair, table, hall, bedroom, portrait, stove, icon, buffet; улица — house, street, gate,
@@ -44,10 +52,12 @@ import * as THREE from 'three'
 import type { Scene3D, TimePreset, View3D } from '../../../src/stage3d/diorama'
 import { ARMS, doll, type Doll, type Pose } from '../../../src/stage3d/doll'
 import { fence, roof, tree, windowUnit, type Kit, type V3 } from '../../../src/stage3d/kit'
-import { canvasTex, chintz, planks, plaster, roofTin, signTex, speckle, stains, wallpaper } from '../../../src/stage3d/textures'
+import { canvasTex, chintz, planks, plaster, roofTin, signTex, softDisc, speckle, stains, wallpaper } from '../../../src/stage3d/textures'
 import { GRITSA, IPPOLIT_BALD, OSTAP_DANDY } from './cast'
 import { GUESTS } from './cast/ch12'
 import { WEDDING_MORE } from './cast/ch14'
+import { SOSEDKI } from './cast/ch19'
+import { gazetaTex } from './parts/gazeta'
 import { cat, catIdle } from './parts/critters'
 import { picture, room, wallX, wallZ } from './parts/cutaway'
 import { gambsChair } from './parts/gambs'
@@ -990,6 +1000,270 @@ function chapter14(k: Kit, views: Record<string, View3D>): void {
   views.rest14 = { at: [GATE_X + 3.0, 1.35, 1.5], w: 6.2, h: 3.7, yaw: -4, pitch: 5 }
 }
 
+// ───────────── глава XIX: вдова с соседками; три номера газеты; «мелькнул, как ракета» ─────────────
+
+/**
+ * Глава XIX «Баллотировка по-европейски»: «двойная вдова Грицацуева, женщина толстая и слабая, совещалась
+ * и конспирировала со своими соседками. Все скопом рассматривали оставленную Бендером записку и даже разглядывали
+ * ее на свет»; «Горизонт оставался чистым»; «Троекратно прозвучал призыв со страниц «Старгородской правды»»;
+ * «Соседки судачили»; «Чело вдовы омрачалось с каждым днем все больше»; «муж мелькнул, как ракета, утащив с собой
+ * в черное небо хороший стул и семейное ситечко, а вдова все любила его». Свои куклы (вдова гл. XII/XIV не трогается).
+ */
+function chapter19(k: Kit, views: Record<string, View3D>): void {
+  let clock = 0
+  let ticked = false
+  k.anim((t) => {
+    clock = t
+    ticked = true
+  })
+  const wid = doll(k, GRITSA, 0, 0, { ...STAND })
+  const nb = SOSEDKI.map((L) => doll(k, L, 0, 0, { ...STAND }))
+  for (const d of [wid, ...nb]) d.root.visible = false
+  k.talker('gritsa', wid)
+  // записка Бендера — в поднятой руке, против света окна (светится насквозь: водяных знаков на ней нет)
+  const nt = noteTex()
+  const noteM = new THREE.MeshStandardMaterial({ map: nt, emissiveMap: nt, emissive: new THREE.Color('#fff4dc'), emissiveIntensity: 0, roughness: 0.9, side: THREE.DoubleSide })
+  const note = k.plane(0.16, 0.12, noteM, 0, 0, 0, { cast: false })
+  note.visible = false
+  // три номера «Старгородской правды» с обведённым объявлением — на клеёнке
+  const gaz = k.group(TABLE[0] + 0.05, TABLE[1] + 0.776, TABLE[2] + 0.05)
+  ;[
+    [-0.32, 0.02, 8],
+    [0.04, -0.04, -5],
+    [0.38, 0.05, 14],
+  ].forEach(([dx, dz, rz], i) => {
+    const pg = k.plane(0.36, 0.5, k.mat('#ffffff', { map: gazetaTex('gr' + i, { ad: true, pencil: true, num: 105 + i * 2 }), rough: 0.9 }), dx, 0.002 + i * 0.002, dz, { parent: gaz, rx: -90, rz })
+    pg.receiveShadow = true
+  })
+  gaz.visible = false
+  // где стоял стул: невыцветший квадрат на полу и четыре вмятины от ножек
+  const ghost = k.group(CHAIR[0], FL + 0.003, CHAIR[2], { ry: 76 })
+  k.box(0.46, 0.002, 0.46, k.mat('#8a5a3e', { rough: 0.7 }), 0, 0, 0, { parent: ghost, cast: false })
+  for (const [dx, dz] of [
+    [-0.19, -0.19],
+    [0.19, -0.19],
+    [-0.19, 0.19],
+    [0.19, 0.19],
+  ] as const)
+    k.cyl(0.024, 0.024, 0.003, k.mat('#3a2418', { rough: 0.9 }), dx, 0, dz, { parent: ghost, seg: 10, cast: false })
+  ghost.visible = false
+
+  // где кто: у окна столовой (второе окно), за столом, у ворот на мостках, на лавочке у ворот
+  const WX = WINS[1].x
+  const WZ = ZB + 0.72
+  const GATE = { x: GATE_X + 1.0, z: 1.05 }
+  const BENCH = { x: GATE_X - 1.1, z: 0.52 }
+  const SHADE: [number, number, number, number] = [150, -16, 120, -40]
+  const sitAt = (d: Doll, x: number, z: number, turn: number, extra: Pose = {}) => {
+    d.root.position.y = FL
+    d.place(x, z, turn).set({ ...STAND, sit: true, seat: SEAT, armL: ARMS.lap, armR: ARMS.lap, head: [0, 6, 0], ...extra })
+  }
+  const standAt = (d: Doll, x: number, z: number, turn: number, y: number, extra: Pose = {}) => {
+    d.root.position.y = y
+    d.place(x, z, turn).set({ ...STAND, armL: ARMS.down, armR: ARMS.down, head: [0, 0, 0], ...extra })
+  }
+  let wSt = ''
+  let nSt = ''
+  const wCue = new Cue()
+  const enterW = (st: string) => {
+    const my = wCue.next()
+    const alive = () => wCue.live(my)
+    note.visible = st === 'light'
+    switch (st) {
+      case 'sov':
+        // во главе совета — за столом, записка перед ней
+        sitAt(wid, TABLE[0] + 1.15, TABLE[2], -90, { bow: 22, head: [0, 20, 0], armL: [50, -10, 50, -20], armR: [56, 10, 60, -30] })
+        break
+      case 'light':
+        // «разглядывали ее на свет»: подняла записку к окну
+        standAt(wid, WX + 0.22, WZ + 0.3, 180, FL, { bow: -8, head: [0, -26, 0], armR: [160, 12, 24, 0], armL: [30, 10, 40, 0] })
+        break
+      case 'paper':
+        sitAt(wid, TABLE[0] + 1.15, TABLE[2], -90, { bow: 24, head: [0, 26, 0], armL: [56, -10, 50, -20], armR: [56, 10, 50, -20] })
+        break
+      case 'gloom':
+        // «Чело вдовы омрачалось»: локоть на столе, щека на ладони
+        sitAt(wid, TABLE[0] + 1.15, TABLE[2], -90, { bow: 18, head: [0, 22, 20], armR: [64, -22, 142, -60], armL: ARMS.lap })
+        break
+      case 'rise':
+        // «приняла радикальные меры»: встала, подбоченилась
+        standAt(wid, TABLE[0] + 1.3, TABLE[2] + 0.55, -64, FL, { bow: -8, head: [0, -16, 0], armL: [26, 34, 96, 40], armR: [26, -34, 96, 40] })
+        if (ticked) {
+          sitAt(wid, TABLE[0] + 1.15, TABLE[2], -90, { bow: 10, head: [0, 10, 0] })
+          void (async () => {
+            await wid.pose({ ...STAND, bow: -8, head: [0, -16, 0], armL: [26, 34, 96, 40], armR: [26, -34, 96, 40] }, 0.9)
+            if (!alive()) return
+            await wid.walkTo(TABLE[0] + 1.3, TABLE[2] + 0.55, 0.6)
+            if (alive()) await wid.pose({ turn: -64 }, 0.4)
+          })()
+        }
+        break
+      case 'gate':
+        // у ворот, рука козырьком: «Горизонт оставался чистым»
+        standAt(wid, GATE.x, GATE.z, 70, WALK_Y, { bow: -2, head: [-30, -8, 0], armR: SHADE, armL: ARMS.down })
+        break
+      case 'wait':
+        standAt(wid, GATE.x, GATE.z, 30, WALK_Y, { bow: 6, head: [-10, 10, 0], armL: ARMS.crossed, armR: ARMS.crossedB })
+        break
+      case 'night':
+        // ночью у ворот — смотрит в чёрное небо
+        standAt(wid, GATE.x, GATE.z, 10, WALK_Y, { bow: -10, head: [0, -34, 0], armL: ARMS.chest, armR: ARMS.chest })
+        break
+      case 'love':
+        standAt(wid, GATE.x, GATE.z, 20, WALK_Y, { bow: 4, head: [0, 14, 12], armL: ARMS.chest, armR: [40, -16, 120, -70] })
+        break
+    }
+  }
+  const enterN = (st: string) => {
+    const [a, b, c] = nb
+    switch (st) {
+      case 'sov':
+        // головы — к середине стола
+        sitAt(a, TABLE[0] - 0.3, TABLE[2] - 0.75, 26, { bow: 24, head: [0, 18, 0], armL: [50, -10, 50, -20], armR: [50, 10, 50, -20] })
+        sitAt(b, TABLE[0] + 0.3, TABLE[2] - 0.75, -16, { bow: 26, head: [0, 20, 0], armL: [50, -10, 50, -20], armR: [50, 10, 50, -20] })
+        standAt(c, TABLE[0] - 1.1, TABLE[2] + 0.05, 84, FL, { bow: 30, head: [0, 20, 0], armL: [60, -6, 30, -10], armR: [60, 6, 30, -10] })
+        break
+      case 'light':
+        // скопом — вокруг вдовы у окна, все задрали головы
+        standAt(a, WX - 0.72, WZ + 0.55, 150, FL, { bow: -6, head: [0, -24, 0], armL: ARMS.chest, armR: [40, -10, 60, -30] })
+        standAt(b, WX + 0.55, WZ + 0.62, -152, FL, { bow: -8, head: [0, -26, 0], armL: [30, 10, 40, 0], armR: [60, -10, 40, -10] })
+        standAt(c, WX + 0.02, WZ + 1.08, 176, FL, { bow: -4, head: [0, -20, 0], armL: [40, 20, 60, 0], armR: [40, -20, 60, 0] })
+        break
+      case 'bench':
+        // «Соседки судачили» — на лавочке у ворот
+        for (const [i, d] of nb.entries()) {
+          d.root.position.y = 0
+          d.place(BENCH.x - 0.55 + i * 0.55, BENCH.z, [24, 0, -24][i]).set({ ...STAND, sit: true, seat: 0.47, armL: ARMS.lap, armR: ARMS.lap, head: [0, 0, 0] })
+        }
+        break
+    }
+  }
+  // записка — у кисти, лицом к комнате (против окна)
+  const hp = new THREE.Vector3()
+  const placeNote = () => {
+    if (!note.visible) return
+    wid.armR.c.updateWorldMatrix(true, false)
+    wid.armR.c.localToWorld(hp.set(0, -0.07, 0.02))
+    note.position.set(hp.x + 0.02, hp.y + 0.1, hp.z - 0.04)
+    note.rotation.set(0, 0, -0.08)
+  }
+  const aimW = () => {
+    if (!wid.root.visible) return
+    if (wSt === 'light') Object.assign(views.gritsa, { at: [WX + 0.2, FL + 1.55, WZ + 0.3], w: 1.6, h: 1.2, yaw: 24, pitch: 6 })
+    else if (['gate', 'wait', 'night', 'love'].includes(wSt)) {
+      wid.head.getWorldPosition(hp)
+      Object.assign(views.gritsa, { at: [hp.x, hp.y - 0.1, hp.z], w: 1.5, h: 1.15, yaw: wSt === 'gate' ? 34 : 6, pitch: wSt === 'night' ? 2 : 5 })
+    } else aim(views.gritsa, wid, { w: 1.45, h: 1.1 })
+    if (note.visible) views.zapiska = { at: [note.position.x, note.position.y - 0.02, note.position.z], w: 0.5, h: 0.38, yaw: 12, pitch: 2 }
+  }
+  k.flagHooks.push((f) => {
+    const w = f.w19 ?? ''
+    if (w !== wSt) {
+      wSt = w
+      wid.root.visible = !!w
+      if (w) enterW(w)
+      else {
+        wCue.next()
+        note.visible = false
+      }
+    }
+    const n = f.nb19 ?? ''
+    if (n !== nSt) {
+      nSt = n
+      for (const d of nb) d.root.visible = !!n
+      if (n) enterN(n)
+    }
+    gaz.visible = f.gaz19 === '1'
+    if (f.m19 === '1') gateL.visible = true
+    gateWant = ['gate', 'wait', 'night', 'love'].includes(f.w19 ?? '')
+    applyGate()
+    ghost.visible = f.chair === 'gone' && f.m19 === '1'
+    noteM.emissiveIntensity = w === 'light' ? 0.75 : 0
+    for (const d of [wid, ...nb]) {
+      if (!d.root.visible) continue
+      d.update(clock, 0)
+      d.root.updateMatrixWorld(true)
+    }
+    placeNote()
+    aimW()
+  })
+  // ночью у ворот вдову освещает окно дома: этот свет есть в сцене только в главе XIX (m19 — с открытия сцены,
+  // до «проявки»; невидимый свет не утяжеляет шейдеры прежних глав)
+  const gateL = new THREE.PointLight('#ffd6a0', 0, 7, 1.3)
+  gateL.position.set(GATE.x - 1.6, 2.4, 2.4)
+  gateL.visible = false
+  k.root.add(gateL)
+  let gateOn = false
+  let gateWant = false
+  const applyGate = () => (gateL.intensity = gateOn && gateWant ? 2.4 : 0)
+  k.timed.push((time) => {
+    gateOn = time === 'night' || time === 'evening'
+    applyGate()
+  })
+  // ракета: голова и искристый хвост — из-за крыши дома в чёрное небо (# fx: raketa)
+  const sparkM = new THREE.SpriteMaterial({ map: softDisc('#ffc070', 'gr-spark'), transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, fog: false })
+  const headM = new THREE.SpriteMaterial({ map: softDisc('#ff7a3a', 'gr-raketa'), transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, fog: false })
+  const rHead = new THREE.Sprite(headM)
+  rHead.scale.setScalar(1.6)
+  const trail = Array.from({ length: 16 }, () => {
+    const sp = new THREE.Sprite(sparkM.clone())
+    sp.scale.setScalar(0.6)
+    return sp
+  })
+  const rocket = k.group()
+  rocket.add(rHead, ...trail)
+  rocket.visible = false
+  const path = (q: number): THREE.Vector3 => {
+    // из-за конька крыши — круто вверх и вправо, дугой
+    const x = SX - 1.5 + q * 16
+    const y = FL + H + 2.6 + Math.sin(Math.min(1, q * 1.3) * Math.PI * 0.5) * 12 - Math.max(0, q - 0.75) * 6
+    return new THREE.Vector3(x, y, -4 - q * 6)
+  }
+  const jit = new THREE.Vector3()
+  k.fx('raketa', 2.8, (p) => {
+    rocket.visible = p < 1
+    const q = Math.min(1, p * 1.15)
+    rHead.position.copy(path(q))
+    headM.opacity = p < 0.85 ? 1 : (1 - p) / 0.15
+    trail.forEach((sp, i) => {
+      const qi = Math.max(0, q - (i + 1) * 0.022)
+      sp.position.copy(path(qi)).add(jit.set(Math.sin(i * 7.1 + p * 30) * 0.12, -i * 0.03, 0))
+      ;(sp.material as THREE.SpriteMaterial).opacity = (q > (i + 1) * 0.022 ? 0.85 * (1 - i / 16) : 0) * (p < 0.9 ? 1 : (1 - p) / 0.1)
+    })
+  })
+  k.anim((t) => {
+    if (wid.root.visible) {
+      if (wSt === 'light') {
+        wid.v.headX = -26 + Math.sin(t * 0.8) * 5
+        placeNote()
+      } else if (wSt === 'gloom') wid.v.bow = 18 + Math.sin(t * 0.7) * 2
+      else if (wSt === 'gate') wid.v.headY = -30 + Math.sin(t * 0.25) * 25
+      else if (wSt === 'sov') {
+        wid.v.headY = Math.sin(t * 0.6) * 18
+        if (Math.sin(t * 1.3) > 0.3) wid.say(0.3)
+      }
+    }
+    if (nSt === 'sov' || nSt === 'bench') {
+      // перешёптываются: головы ходят от одной к другой
+      nb.forEach((d, i) => {
+        d.v.headY = Math.sin(t * (0.9 + i * 0.2) + i * 2.1) * (nSt === 'bench' ? 40 : 22)
+        if (Math.sin(t * (1.7 + i * 0.3) + i) > 0.35) d.say(0.3)
+        if (nSt === 'bench') d.v.armR0 = 30 + Math.max(0, Math.sin(t * 1.3 + i * 2)) * 40
+      })
+    } else if (nSt === 'light') nb.forEach((d, i) => (d.v.headY = Math.sin(t * 0.5 + i * 1.7) * 10))
+    if (wid.root.visible && ['gate', 'wait', 'night', 'love'].includes(wSt)) aimW()
+  })
+  views.sov19 = { at: [TABLE[0] - 0.1, FL + 1.05, TABLE[2] - 0.15], w: 3.4, h: 2.4, pitch: 12 }
+  views.svet19 = { at: [WX - 0.05, FL + 1.6, WZ + 0.55], w: 3.0, h: 2.3, pitch: 3 }
+  views.zapiska = { at: [WX + 0.05, FL + 1.95, WZ + 0.1], w: 0.5, h: 0.38, yaw: 22, pitch: 2 }
+  views.propazha = { at: [CHAIR[0] - 0.4, FL + 0.7, CHAIR[2] - 0.55], w: 2.4, h: 1.8, yaw: 8, pitch: 18 }
+  views.gazety19 = { at: [TABLE[0] + 0.05, FL + 0.8, TABLE[2] + 0.05], w: 1.2, h: 0.9, pitch: 52 }
+  views.vorota19 = { at: [GATE.x - 0.4, 1.6, GATE.z], w: 4.6, h: 3.2, yaw: -6, pitch: 4 }
+  views.gorizont19 = { at: [GATE.x + 3.2, 1.9, 1.6], w: 12, h: 6, yaw: -20, pitch: 4 }
+  views.lavka19 = { at: [BENCH.x, 1.05, BENCH.z + 0.1], w: 2.9, h: 2.0, yaw: 4, pitch: 6 }
+  views.raketa19 = { at: [SX + 3, 8.5, -1], w: 20, h: 14, pitch: 6 }
+}
+
 // ───────────── свет ─────────────
 
 const times: Record<string, TimePreset> = {
@@ -1068,7 +1342,7 @@ export const gritsa3d: Scene3D = {
   fov: 30,
   shadow: { center: [0, 1.2, -1.2], size: 8 },
   liveViews: true,
-  cast: [OSTAP_DANDY, IPPOLIT_BALD, GRITSA, ...GUESTS, ...WEDDING_MORE],
+  cast: [OSTAP_DANDY, IPPOLIT_BALD, GRITSA, ...GUESTS, ...WEDDING_MORE, ...SOSEDKI],
   defaultTime: 'day',
   times,
   build(k) {
@@ -1077,6 +1351,8 @@ export const gritsa3d: Scene3D = {
     people(k, Hs, views)
     // гл. XIV — после всего прежнего
     chapter14(k, views)
+    // гл. XIX
+    chapter19(k, views)
     // свет: лампа под абажуром (вечер, ночь), отсвет окон днём
     const lampL = new THREE.PointLight('#ffc878', 0, 7, 1.4)
     lampL.position.set(TABLE[0], FL + H - 0.95, TABLE[2])
@@ -1112,5 +1388,9 @@ export const gritsa3d: Scene3D = {
     shop: [HOUSE.x0 + 1.15, 2.9, 0.2],
     // гл. XIV
     note: [TABLE[0] + 0.4, FL + 0.81, TABLE[2] + 0.15],
+    // гл. XIX
+    zapiska: [WINS[1].x - 0.02, FL + 2.0, ZB + 0.6],
+    propazha: [CHAIR[0], FL + 0.06, CHAIR[2]],
+    gazety: [TABLE[0] + 0.1, FL + 0.79, TABLE[2] + 0.1],
   },
 }
