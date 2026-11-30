@@ -1,0 +1,40 @@
+// Клуб «Картонажник»: касса и зал (глава XXXIV) — плоский запасной вариант (объёмная сцена — art3d/kartonazhnik.ts).
+
+import { stub } from './_stub'
+
+export const kartonazhnik = stub(
+  'kartonazhnik',
+  'Клуб «Картонажник»',
+  [
+    'lobby',
+    'booth',
+    'basket',
+    'window',
+    'queue',
+    'afisha',
+    'door',
+    'hall',
+    'flags',
+    'slogan',
+    'stage',
+    'rows',
+    'books',
+    'session',
+    'board1',
+    'boards',
+    'notes',
+    'photo',
+    'lamp',
+    'close',
+    'dark',
+    'ostap',
+    'ipp',
+    'odnoglazy',
+    'brunet',
+    'blond',
+    'vasyuk',
+    'eye',
+    'shoes',
+  ],
+  ['basket', 'afisha', 'slogan', 'shoes', 'books', 'notes'],
+)
