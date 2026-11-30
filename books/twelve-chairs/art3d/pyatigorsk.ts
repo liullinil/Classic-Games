@@ -22,12 +22,18 @@
 //   bags = 1 — «туристы-середнячки» идут по перрону, концессионеры несут их чемоданы;
 //   pair  = perron | gaze | afisha | kiosk | tram | bags (A) · shop | tumba (B, Остап один) · door (C) · sleep (D)
 //   theatre = play (фасад освещён, идёт «Женитьба») | sleep (за кулисами спят Галкин, Палкин…) | cards (играют
-//             в карты на третьем стуле) | locked (гл. XXXVIII: дверь бутафорской на замке, за ней — монтёр)
+//             в карты на третьем стуле) | locked (гл. XXXVIII: дверь бутафорской на замке, за ней, в разрезе, —
+//             монтёр среди бутафории и бутылок) | gone (гл. XXXVIII: театр уехал — закулисье пусто, мусор)
 //   duel = sleep — концессионеры спят у обелиска (то же, что pair=sleep).
+// Глава XXXVIII:
+//   train = go — дачный поезд уходит вправо; columbus = 1 — к нему прицеплена платформа с бутафорией театра Колумба
+//           (щиты цветов спектра, ящики, зелёный зонтик и третий гамбсовский стул на самом верху)
+//   conductor = 1 — проводник в тамбуре вагона;  pair = hare — Киса лезет в вагон «зайцем» с полевой стороны, проводник
+//           его ссаживает; wait — концессионеры ждут у запертой бутафорской; gone — в пустом закулисье; fuss — Остап
+//           суетится.
 // Виды: wide, mashuk, perron, crowd, pair, girls, nachst, cap, gaze, afisha, kiosk, tram, bags (A) · street, shop, tumba,
 //   book (B) · theatre, door, backstage, cards, props (C) · duel, obelisk, sleep (D); говорящие ostap, ipp — за куклой.
-// Для главы XXXVIII: вокзал (A) и закулисье (C) годятся как есть; монтёра в бутафорской сцена пока не ставит
-//   (флаг theatre=locked показывает только запертую дверь) — его кукла MECH_SHABBY есть в cast/ch36.ts.
+//   Глава XXXVIII: leave, hare (A) · waitdoor, butaf, fuss (C); метка butaf — дверь бутафорской.
 // (Разработка: ?hotdbg — красные бусины на местах меток.)
 
 import * as THREE from 'three'
@@ -35,10 +41,11 @@ import type { Scene3D, TimePreset, View3D } from '../../../src/stage3d/diorama'
 import { ARMS, doll, type Arm, type Doll, type DollLook, type Pose } from '../../../src/stage3d/doll'
 import { roof, type Flags, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { canvasTex, planks, plaster, roofTin, signTex, softDisc, speckle, stains } from '../../../src/stage3d/textures'
-import { IPP_RAGGED_HAT, KURORT_M, KURORT_W, NACHST, OSTAP_DUSTY, TOURISTS, ZVUK } from './cast/ch36'
+import { CONDUCTOR } from './cast/ch04'
+import { IPP_BEGGAR_HAT, IPP_RAGGED_HAT, KURORT_M, KURORT_W, MECH_SHABBY, NACHST, OSTAP_DUSTY, TOURISTS, ZVUK } from './cast/ch36'
 import { gambsChair } from './parts/gambs'
 import { suitcaseInHand } from './parts/luggage'
-import { CAR_HALF, carriage, locomotive, track } from './parts/rail'
+import { CAR_FLOOR, CAR_HALF, CAR_STEPS, carriage, locomotive, rollCar, rollLoco, track } from './parts/rail'
 import { rod } from './parts/shapes'
 import { acacia, bench, boulder, bush, faceTo, farGround, glass, grassTex, gravelTex, lampPost, lieGroup, mountain, poplar, roundTree, slopeTex } from './parts/summer'
 import { TRAM, tramCar } from './parts/tramcar'
@@ -71,6 +78,11 @@ const STAGE_DOOR: [number, number] = [XC + 6.2, -3.6]
 const BACK = { x0: XC + 9, x1: XC + 17, z0: -7, z1: -1, h: 3.6 }
 /** D: обелиск. */
 const OBEL: [number, number] = [XD, -4]
+/** Дачный поезд: где стоит; вагон — серединой в TRAIN_X − 4. Площадка вагона с полевой стороны — у подножки CAR_STEPS[0]. */
+const TRAIN_X = XA + 50
+const HARE: [number, number] = [TRAIN_X - 4 + CAR_STEPS[0], TRACK_Z + CAR_HALF + 0.9]
+/** Бутафорская (гл. XXXVIII) — пристройка за задней стеной закулисья, правее его; спереди — в разрезе. */
+const BUTAF = { x0: XC + 14.6, x1: XC + 20.4, z0: -10.6, z1: -7.08, h: 3.2 }
 
 const STAND: Pose = { legL: [0, 3, 0, 0], legR: [0, 3, 0, 0], sit: false, lean: 0, twist: 0, bow: 0, head: [0, 0, 0], armL: ARMS.down, armR: ARMS.down }
 const SITP = (seat: number, more: Pose = {}): Pose => ({ ...STAND, sit: true, seat, armL: ARMS.lap, armR: ARMS.lap, ...more })
@@ -137,8 +149,44 @@ interface Station {
   tram: THREE.Group
   tramWheels: THREE.Group[]
   train: THREE.Group
+  loco: ReturnType<typeof locomotive>
+  car: ReturnType<typeof carriage>
+  flat: THREE.Group
   clockM: THREE.Object3D
   clockH: THREE.Object3D
+}
+
+/**
+ * Гл. XXXVIII: «театр Колумба выехал по железной дороге через Махач-Кала и Баку» — платформа с бутафорией:
+ * фанерные щиты цветов спектра, ящики, зелёный зонтик, а на самом верху — третий, «последний из колумбовских стульев».
+ */
+function columbusFlat(k: Kit, parent: THREE.Object3D): THREE.Group {
+  const g = k.group(-16.6, 0, 0, { parent })
+  const dark = k.mat('#2a2622', { rough: 0.7, metal: 0.3 })
+  const wood = k.tex(planks('#7a6448', { dir: 'h', n: 6, worn: 0.6, key: 'pya-flat' }), [1.2, 1.2], { rough: 0.85 })
+  // платформа: рама, настил, борта, тележки
+  k.box(12, 0.24, 2.6, dark, 0, 0.9, 0, { parent: g })
+  k.box(12, 0.1, 2.7, wood, 0, 1.14, 0, { parent: g })
+  for (const s of [-1, 1]) k.box(12, 0.35, 0.06, wood, 0, 1.24, s * 1.33, { parent: g })
+  for (const bx of [-4, 4]) k.box(2.4, 0.3, 1.6, dark, bx, 0.36, 0, { parent: g })
+  for (const bx of [-4.7, -3.3, 3.3, 4.7])
+    for (const s of [-1, 1]) {
+      const w = new THREE.Mesh(new THREE.CylinderGeometry(0.45, 0.45, 0.1, 14), dark)
+      w.rotation.x = Math.PI / 2
+      w.position.set(bx, 0.45, s * 0.8)
+      g.add(w)
+    }
+  // ящики и щиты всех цветов спектра (гл. XXX)
+  const crate = k.mat('#8a6e4c', { rough: 0.8 })
+  for (const [x, z, w, h, d] of [[-4.2, -0.4, 1.6, 1.0, 1.4], [-2.4, 0.5, 1.2, 0.8, 1.0], [-2.6, -0.6, 1.4, 1.3, 1.0], [2.8, 0.2, 2.0, 1.1, 1.8], [4.6, -0.3, 1.2, 0.7, 1.4]] as const) k.box(w, h, d, crate, x, 1.24, z, { parent: g })
+  const spectrum = ['#c8321f', '#d8862a', '#e0c840', '#4e8a4a', '#5a9ab8', '#3a4a9a', '#7a4a9a']
+  spectrum.forEach((c, i) => k.box(2.2, 1.6 - (i % 3) * 0.25, 0.05, k.mat(c, { rough: 0.8 }), -0.6 + i * 0.18, 1.24, -0.9 + i * 0.26, { parent: g, rx: -14 + i * 2, ry: 6 }))
+  rod(k, [3.8, 2.3, 0.6], [4.6, 3.6, 0.2], 0.035, k.mat('#3e6a3a', { rough: 0.7 }), g, 6)
+  k.bake(g)
+  // третий стул — на ящике, привязан
+  const ch = gambsChair(k, 2.8, 0.2, 30, { parent: g }).group
+  ch.position.y = 1.24 + 1.1
+  return g
 }
 
 function station(k: Kit): Station {
@@ -227,14 +275,13 @@ function station(k: Kit): Station {
   const board = signTex('pya-tram', 3.2, 0.5, [{ text: 'ВОКЗАЛ — ЦВЕТНИК', size: 0.3, color: INK, ls: 0.08 }], { bg: '#efe6d0', border: INK, worn: 0.2, pad: 0.05 })
   k.plane(1.3, 0.2, k.mat('#ffffff', { map: board, rough: 0.6 }), TRAM.L / 2 + 0.012, TRAM.top - 0.18, 0, { parent: tc.root, ry: 90 })
   k.plane(1.8, 0.28, k.mat('#ffffff', { map: board, rough: 0.6 }), 0, TRAM.top - 0.22, TRAM.W / 2 + 0.03, { parent: tc.root })
-  // дачный поезд справа у перрона
-  const train = k.group(XA + 50, 0, TRACK_Z)
-  {
-    const loco = locomotive(k, train)
-    loco.root.position.x = 15
-    const car = carriage(k, { parent: train })
-    car.root.position.x = -4
-  }
+  // дачный поезд справа у перрона (гл. XXXVIII — с платформой бутафории театра Колумба)
+  const train = k.group(TRAIN_X, 0, TRACK_Z)
+  const loco = locomotive(k, train)
+  loco.root.position.x = 15
+  const car = carriage(k, { parent: train })
+  car.root.position.x = -4
+  const flat = columbusFlat(k, train)
   // фонари на перроне
   const lamps: THREE.Mesh[] = []
   for (const x of [-13.5, 4.5]) lamps.push(lampPost(k, XA + x, PER.z1 - 0.5, { h: 3.2 }).globe)
@@ -244,7 +291,7 @@ function station(k: Kit): Station {
   // Машук — один на весь город: над вокзалом, улицей, театром и местом дуэли
   mountain(k, XA + 120, -520, 340, 74, { tex: slopeTex('pya'), seed: 7 })
   farGround(k, XA + 120, -250, 1000, 560)
-  return { lamps, tram: tc.root, tramWheels: tc.wheels, train, clockM, clockH }
+  return { lamps, tram: tc.root, tramWheels: tc.wheels, train, loco, car, flat, clockM, clockH }
 }
 
 // ───────────── B. улица ─────────────
@@ -303,6 +350,13 @@ interface Theatre {
   chair: THREE.Group
   cards: THREE.Group
   lockSign: THREE.Object3D
+  /** Бутафория закулисья (щиты, зонтик, тюфяки) — исчезает, когда театр уехал (гл. XXXVIII). */
+  props: THREE.Group
+  /** Мусор в опустевшем закулисье и бутафорской. */
+  litter: THREE.Group
+  /** Бутылки монтёра в бутафорской. */
+  bottles: THREE.Group
+  butafLight: THREE.PointLight
 }
 
 function theatre(k: Kit): Theatre {
@@ -336,15 +390,58 @@ function theatre(k: Kit): Theatre {
   k.box(0.15, h, z1 - z0, boards, x0, 0.12, (z0 + z1) / 2, { parent: g })
   k.box(0.15, h, z1 - z0, boards, x1, 0.12, (z0 + z1) / 2, { parent: g })
   k.box(x1 - x0 + 0.3, 0.12, z1 - z0 + 0.3, k.mat('#6a5a46', { rough: 0.8 }), (x0 + x1) / 2, h + 0.12, (z0 + z1) / 2 - 0.15, { parent: g })
+  // бутафория — отдельной группой (в гл. XXXVIII театр уезжает, и её нет)
+  const props = k.group()
   // «фанерные прямоугольники цветов спектра» (гл. XXX)
   const spectrum = ['#c8321f', '#d8862a', '#e0c840', '#4e8a4a', '#5a9ab8', '#3a4a9a', '#7a4a9a']
-  spectrum.forEach((c, i) => k.box(1.0, 2.0 - (i % 3) * 0.3, 0.04, k.mat(c, { rough: 0.8 }), x0 + 0.8 + i * 0.32, 0.12, z0 + 0.3 + i * 0.05, { parent: g, rz: (i % 2 ? 1 : -1) * 6, rx: -8 }))
+  spectrum.forEach((c, i) => k.box(1.0, 2.0 - (i % 3) * 0.3, 0.04, k.mat(c, { rough: 0.8 }), x0 + 0.8 + i * 0.32, 0.12, z0 + 0.3 + i * 0.05, { parent: props, rz: (i % 2 ? 1 : -1) * 6, rx: -8 }))
   // зелёный зонтик Агафьи Тихоновны, котелок на гвозде
-  rod(k, [x0 + 3.6, 0.15, z0 + 0.4], [x0 + 3.9, 1.6, z0 + 0.25], 0.03, k.mat('#3e6a3a', { rough: 0.7 }), g, 6)
-  k.ball(0.11, k.mat('#161414', { rough: 0.5 }), x0 + 5.2, 2.2, z0 + 0.2, { parent: g, scale: [1, 0.7, 1], seg: 10 })
+  rod(k, [x0 + 3.6, 0.15, z0 + 0.4], [x0 + 3.9, 1.6, z0 + 0.25], 0.03, k.mat('#3e6a3a', { rough: 0.7 }), props, 6)
+  k.ball(0.11, k.mat('#161414', { rough: 0.5 }), x0 + 5.2, 2.2, z0 + 0.2, { parent: props, scale: [1, 0.7, 1], seg: 10 })
   // тюфяки на полу — здесь ночует звуковое оформление
   const mattress = k.mat('#8a7a68', { rough: 1 })
-  for (let i = 0; i < 5; i++) k.box(0.8, 0.14, 1.9, mattress, x0 + 1.0 + i * 1.3, 0.12, z1 - 1.6, { parent: g, ry: (i % 2 ? 1 : -1) * 4 })
+  for (let i = 0; i < 5; i++) k.box(0.8, 0.14, 1.9, mattress, x0 + 1.0 + i * 1.3, 0.12, z1 - 1.6, { parent: props, ry: (i % 2 ? 1 : -1) * 4 })
+  k.bake(props)
+  // опустевшее закулисье: обрывки афиш, бумага, окурки, разбитая бутылка
+  const litter = k.group()
+  const paperM = k.mat('#e8e0cc', { rough: 0.9, side: THREE.DoubleSide })
+  for (let i = 0; i < 16; i++) k.box(0.22 + (i % 3) * 0.08, 0.01, 0.16, paperM, x0 + 0.6 + ((i * 1.37) % 7.2), 0.13, z0 + 0.5 + ((i * 0.83) % 5), { parent: litter, ry: i * 47, rz: (i % 4) * 4, cast: false })
+  k.box(0.9, 0.01, 0.6, k.mat('#c8321f', { rough: 0.8 }), x0 + 2.6, 0.13, z1 - 1.2, { parent: litter, ry: 20, cast: false })
+  for (let i = 0; i < 4; i++) k.box(0.05, 0.02, 0.09, k.mat('#2e4a2a', { rough: 0.2, metal: 0.2 }), x0 + 5.1 + i * 0.08, 0.13, z0 + 1.8 + (i % 2) * 0.1, { parent: litter, ry: i * 70, cast: false })
+  k.bake(litter)
+  litter.visible = false
+  // бутафорская — пристройка за задней стеной, правее закулисья; передняя стена — в разрезе
+  {
+    const b = BUTAF
+    const bw = k.group()
+    k.box(b.x1 - b.x0, 0.12, b.z1 - b.z0, floor, (b.x0 + b.x1) / 2, 0, (b.z0 + b.z1) / 2, { parent: bw })
+    k.box(b.x1 - b.x0, b.h, 0.15, boards, (b.x0 + b.x1) / 2, 0.12, b.z0, { parent: bw })
+    k.box(0.15, b.h, b.z1 - b.z0 + 0.15, boards, b.x1, 0.12, (b.z0 + b.z1) / 2, { parent: bw })
+    k.box(b.x1 - b.x0 + 0.3, 0.12, b.z1 - b.z0 + 0.3, k.mat('#6a5a46', { rough: 0.8 }), (b.x0 + b.x1) / 2, b.h + 0.12, (b.z0 + b.z1) / 2, { parent: bw })
+    // бутафория: свёрнутый ковёр, щит с нарисованным окном, колесо, ящик, корона из картона
+    k.cyl(0.22, 0.22, 2.2, k.mat('#7a3a2a', { rough: 0.9 }), b.x0 + 2.6, 0.34, b.z0 + 0.6, { parent: bw, rz: 90, seg: 10 })
+    k.box(1.6, 2.0, 0.05, k.mat('#5a9ab8', { rough: 0.8 }), b.x1 - 0.9, 0.12, b.z0 + 0.4, { parent: bw, ry: -20, rx: -6 })
+    const wheel = new THREE.Mesh(new THREE.TorusGeometry(0.42, 0.04, 6, 18), k.mat('#4a3a2a', { rough: 0.8 }))
+    wheel.position.set(b.x1 - 0.35, 0.6, b.z0 + 1.6)
+    wheel.rotation.y = Math.PI / 2 - 0.3
+    bw.add(wheel)
+    k.box(0.9, 0.55, 0.7, k.mat('#8a6e4c', { rough: 0.8 }), b.x1 - 1.6, 0.12, b.z1 - 1.1, { parent: bw, ry: 12 })
+    k.bake(bw)
+  }
+  // бутылки монтёра: «обратил все двадцать рублей на покупку простой водки»
+  const bottles = k.group()
+  const bottleM = k.mat('#3a5a3a', { rough: 0.15, metal: 0.2 })
+  for (const [x, z, lie] of [[BUTAF.x1 - 1.4, BUTAF.z1 - 0.9, 0], [BUTAF.x1 - 1.75, BUTAF.z1 - 1.25, 0], [BUTAF.x0 + 2.0, BUTAF.z1 - 0.7, 1], [BUTAF.x0 + 2.6, BUTAF.z1 - 1.5, 1]] as const) {
+    const bt = k.group(x, lie ? 0.17 : 0.12, z, { parent: bottles, rz: lie ? 90 : 0, ry: x * 40 })
+    k.cyl(0.04, 0.04, 0.2, bottleM, 0, 0, 0, { parent: bt, seg: 10 })
+    k.cyl(0.014, 0.04, 0.09, bottleM, 0, 0.2, 0, { parent: bt, seg: 8 })
+  }
+  bottles.visible = false
+  const butafLight = new THREE.PointLight(new THREE.Color('#ffcf8a'), 0, 6, 1.6)
+  butafLight.position.set((BUTAF.x0 + BUTAF.x1) / 2 + 0.8, 2.6, (BUTAF.z0 + BUTAF.z1) / 2)
+  k.root.add(butafLight)
+  k.ball(0.05, k.glow('#ffe6b0'), butafLight.position.x, 2.7, butafLight.position.z, { cast: false })
+  rod(k, [butafLight.position.x, BUTAF.h + 0.1, butafLight.position.z], [butafLight.position.x, 2.75, butafLight.position.z], 0.005, k.mat('#1c1a18', { rough: 0.6 }))
   // дверь бутафорской
   k.box(0.95, 2.2, 0.06, dark, x1 - 1.2, 0.12, z0 + 0.1, { parent: g })
   const bt = signTex('pya-butaf', 1.4, 0.32, [{ text: 'БУТАФОРСКАЯ', size: 0.13, color: INK, ls: 0.06 }], { bg: PAPER, border: INK, worn: 0.3, pad: 0.06 })
@@ -371,8 +468,8 @@ function theatre(k: Kit): Theatre {
   light.position.set(cx, 2.3, cz)
   k.root.add(light)
   roundTree(k, XC - 11, -5, 8, { seed: 31 })
-  poplar(k, XC + 20, -8, 15, { seed: 32 })
-  return { lamps, light, chair, cards, lockSign }
+  poplar(k, XC + 23.5, -9, 15, { seed: 32 })
+  return { lamps, light, chair, cards, lockSign, props, litter, bottles, butafLight }
 }
 
 // ───────────── D. место дуэли ─────────────
@@ -507,6 +604,11 @@ function people(k: Kit, views: Record<string, View3D>, S: Station, T: Theatre): 
   spots.forEach(([x, z], i) => {
     if (i % 2) k.box(0.5, 0.42, 0.4, k.mat('#7a6448', { rough: 0.8 }), x, 0.12, z, { parent: crates, ry: i * 30 })
   })
+  // гл. XXXVIII: монтёр взаперти в бутафорской; проводник дачного поезда; Киса — уже нищий, в мятой шляпе
+  const mech = doll(k, MECH_SHABBY, BUTAF.x1 - 1.9, BUTAF.z1 - 1.4, STAND)
+  const cond = doll(k, CONDUCTOR, HARE[0], TRACK_Z + 0.8, STAND)
+  const ippB = doll(k, IPP_BEGGAR_HAT, 0, 0, STAND)
+  k.talker('ipp', ippB)
 
   // ── флаги ──
   const cueP = new Cue()
@@ -517,6 +619,8 @@ function people(k: Kit, views: Record<string, View3D>, S: Station, T: Theatre): 
   let bagsOn: boolean | null = null
   let tramGo = false
   let tramT = 0
+  let trainGo = false
+  let trainT = 0
   let writing = false
   const setPair = (s: string) => {
     if (s === pairSt) return
@@ -528,7 +632,10 @@ function people(k: Kit, views: Record<string, View3D>, S: Station, T: Theatre): 
       ostap.life = ipp.life = 1
     }
     ostap.root.visible = s !== ''
-    ipp.root.visible = s !== '' && s !== 'shop' && s !== 'tumba'
+    // гл. XXXVIII: Киса — нищий (растоптанный пиджак, мятая шляпа)
+    const late = s === 'wait' || s === 'gone' || s === 'fuss' || s === 'hare'
+    ipp.root.visible = s !== '' && s !== 'shop' && s !== 'tumba' && !late
+    ippB.root.visible = late
     glassI.visible = glassO.visible = s === 'kiosk'
     caseO.visible = caseO2.visible = caseI.visible = s === 'bags'
     bookO.visible = s === 'tumba'
@@ -582,6 +689,33 @@ function people(k: Kit, views: Record<string, View3D>, S: Station, T: Theatre): 
       case 'door':
         at(ostap, STAGE_DOOR[0] - 0.4, STAGE_DOOR[1] + 0.2, 180, { armR: [60, -10, 20, 0], head: [0, -4, 0] })
         at(ipp, STAGE_DOOR[0] - 1.4, STAGE_DOOR[1] + 0.9, 150, { armL: ARMS.back, armR: ARMS.back, head: [0, 6, 0] })
+        break
+      case 'wait':
+        // «ждали от Мечникова третьего… стула»: у запертой двери бутафорской; Остап стучит
+        at(ostap, BACK.x1 - 1.45, BACK.z0 + 0.75, 180, { armR: [100, -10, 60, 0], armL: HIP, head: [0, -4, 0] }, 0.12)
+        at(ippB, BACK.x1 - 2.6, BACK.z0 + 1.4, 150, { armL: ARMS.back, armR: ARMS.back, bow: 6, head: [0, 4, 0] }, 0.12)
+        break
+      case 'gone':
+        // театр уехал: пустое закулисье
+        at(ostap, (BACK.x0 + BACK.x1) / 2 + 0.6, BACK.z0 + 2.6, 200, { armL: HIP, armR: [70, -30, 40, 0], head: [0, -6, 0] }, 0.12)
+        at(ippB, (BACK.x0 + BACK.x1) / 2 - 0.8, BACK.z0 + 3.2, 160, { bow: 10, armL: ARMS.back, armR: ARMS.back, head: [0, 10, 0] }, 0.12)
+        break
+      case 'fuss':
+        // «Остап стал гораздо суетливее, чем прежде»: мечется по пустому закулисью
+        at(ippB, (BACK.x0 + BACK.x1) / 2 - 0.8, BACK.z0 + 3.2, 160, { bow: 10, armL: ARMS.back, armR: ARMS.back, head: [0, 10, 0] }, 0.12)
+        at(ostap, BACK.x0 + 1.5, BACK.z0 + 2.2, 90, { armL: HIP, head: [0, -6, 0] }, 0.12)
+        void (async () => {
+          for (let i = 0; cueP.live(id) && i < 30; i++) {
+            await ostap.walkTo(i % 2 ? BACK.x0 + 1.5 : BACK.x1 - 1.5, BACK.z0 + 2.0 + (i % 3) * 0.6, 1.7)
+            if (!cueP.live(id)) return
+            await ostap.pose({ turn: 180, armR: i % 2 ? [90, -30, 40, 0] : HIP }, 0.25)
+          }
+        })()
+        break
+      case 'hare':
+        // «бездарным железнодорожным зайцем»: лезет в тамбур с полевой стороны, проводник ссаживает
+        at(ippB, HARE[0] - 0.2, HARE[1] - 0.5, 160, { armR: [120, -10, 40, 0], bow: 8, head: [0, -12, 0] })
+        at(ostap, HARE[0] - 2.9, HARE[1] + 1.0, 110, { armL: HIP, armR: HIP, head: [0, -4, 0] })
         break
       case 'sleep':
         // ночуют на траве у обелиска — навзничь
@@ -656,13 +790,33 @@ function people(k: Kit, views: Record<string, View3D>, S: Station, T: Theatre): 
     crates.visible = s === 'cards'
     T.cards.visible = s === 'cards'
     T.lockSign.visible = s === 'locked'
+    // гл. XXXVIII: монтёр взаперти — среди бутафории и бутылок; театр уехал — всё пусто
+    const gone = s === 'gone'
+    T.props.visible = !gone
+    T.chair.visible = !gone
+    T.litter.visible = gone
+    T.bottles.visible = s === 'locked'
+    T.butafLight.intensity = s === 'locked' ? 9 : 0
+    mech.root.visible = s === 'locked'
+    if (s === 'locked') {
+      at(mech, BUTAF.x1 - 2.1, BUTAF.z1 - 1.0, -160, SITP(0.2, { bow: 24, lean: 14, armR: [60, -10, 70, -30], armL: [10, 30, 10, 0], head: [-10, 34, 12] }), 0.12)
+      mech.life = 0.4
+    }
   }
   k.flagHooks.push((f: Flags) => {
     setPair(f.duel === 'sleep' ? 'sleep' : f.pair ?? '')
     setCrowd(f.crowd === '1')
     setBags(f.bags === '1')
     boss.root.visible = f.nachst === '1'
-    S.train.visible = f.train === '1'
+    S.train.visible = f.train === '1' || f.train === 'go'
+    S.flat.visible = f.columbus === '1'
+    if ((f.train === 'go') !== trainGo) {
+      trainGo = f.train === 'go'
+      trainT = 0
+      S.train.position.x = TRAIN_X
+    }
+    cond.root.visible = f.conductor === '1'
+    if (cond.root.visible) at(cond, HARE[0] + 0.05, TRACK_Z + 0.5, 200, { armR: [80, 40, 10, 0], armL: HIP, head: [0, 8, 0] }, CAR_FLOOR)
     if ((f.tram === 'go') !== tramGo) {
       tramGo = f.tram === 'go'
       tramT = 0
@@ -689,12 +843,14 @@ function people(k: Kit, views: Record<string, View3D>, S: Station, T: Theatre): 
   k.anim((t, dt) => {
     if (ostap.root.visible) follow(views.ostap, ostap)
     if (ipp.root.visible) follow(views.ipp, ipp)
-    if (ostap.root.visible && ipp.root.visible) {
+    else if (ippB.root.visible) follow(views.ipp, ippB)
+    if (ostap.root.visible && (ipp.root.visible || ippB.root.visible)) {
+      const ip = ipp.root.visible ? ipp : ippB
       ostap.head.getWorldPosition(hp)
       const ox = hp.x
       const oy = hp.y
       const oz = hp.z
-      ipp.head.getWorldPosition(hp)
+      ip.head.getWorldPosition(hp)
       views.pair.at = [(ox + hp.x) / 2, Math.min(oy, hp.y) - 0.45, (oz + hp.z) / 2]
       views.pair.w = Math.max(3.4, Math.abs(ox - hp.x) + 2.4)
       views.pair.h = views.pair.w * 0.72
@@ -714,6 +870,26 @@ function people(k: Kit, views: Record<string, View3D>, S: Station, T: Theatre): 
       S.tram.position.x = TRAM_AT[0] + Math.max(0, tramT - 1.2) * v
       for (const w of S.tramWheels) w.rotation.z -= dt * (v / TRAM.wheelR) * (tramT > 1.2 ? 1 : 0)
     }
+    // гл. XXXVIII: поезд с бутафорией театра уходит вправо — «через Махач-Кала и Баку»
+    if (trainGo) {
+      trainT += dt
+      const v = Math.min(trainT * 0.5, 6)
+      const dist = Math.max(0, trainT - 1.5) * v * 0.5
+      S.train.position.x = TRAIN_X + dist
+      rollLoco(S.loco, dist)
+      rollCar(S.car, dist)
+    }
+    // Киса лезет на подножку — проводник отпихивает, Киса пятится и снова лезет
+    if (pairSt === 'hare' && ippB.root.visible) {
+      const c = (t * 0.32) % 1
+      const push = c > 0.5 && c < 0.75
+      ippB.root.position.x = HARE[0] - 0.2 - (push ? (c - 0.5) * 4 : c > 0.75 ? (1 - c) * 4 : 0)
+      ippB.v.armR0 = push ? 40 : 120
+      ippB.v.bow = push ? -10 : 8
+      cond.v.armR0 = push ? 100 : 60
+      cond.v.armR1 = push ? 10 : 40
+    }
+    if (mech.root.visible) mech.v.headZ = 12 + Math.sin(t * 0.6) * 8
     // часы: воскресный вечер, около семи
     S.clockM.rotation.z = -(t * 0.002) % (Math.PI * 2)
   })
@@ -798,6 +974,12 @@ const views: Record<string, View3D> = {
   duel: { at: [XD + 1.5, 2.4, -2.5], w: 12, h: 8, pitch: 6 },
   obelisk: { at: [OBEL[0], 2.8, OBEL[1] + 0.8], w: 5.4, h: 6.4, pitch: 4 },
   sleep: { at: [OBEL[0] + 4, 0.6, OBEL[1] + 3.8], w: 4.4, h: 3, pitch: 24 },
+  // гл. XXXVIII
+  leave: { at: [TRAIN_X - 6, 2.6, TRACK_Z], w: 30, h: 15, pitch: 5 },
+  hare: { at: [HARE[0] - 1.6, 1.6, HARE[1]], w: 7.5, h: 5, yaw: 10, pitch: 6 },
+  waitdoor: { at: [BACK.x1 + 0.4, 1.5, BACK.z0 + 0.2], w: 9.4, h: 5.2, yaw: -6, pitch: 9 },
+  butaf: { at: [BUTAF.x0 + 3.5, 1.0, BUTAF.z1 - 1.1], w: 5.2, h: 3.6, yaw: 18, pitch: 10 },
+  fuss: { at: [(BACK.x0 + BACK.x1) / 2, 1.4, BACK.z0 + 2.6], w: 8.6, h: 5, pitch: 8 },
   // говорящие — за куклой
   ostap: { at: [XA, 1.9, -2.5], w: 1.5, h: 1.15 },
   ipp: { at: [XA, 1.9, -2.5], w: 1.5, h: 1.15 },
@@ -808,7 +990,7 @@ export const pyatigorsk3d: Scene3D = {
   title: 'Пятигорск',
   fov: 30,
   shadow: { center: [XA, 1, -3], size: 22 },
-  cast: [OSTAP_DUSTY, IPP_RAGGED_HAT, NACHST, ...KURORT_M, ...KURORT_W, TOURISTS[0], TOURISTS[1], ...ZVUK],
+  cast: [OSTAP_DUSTY, IPP_RAGGED_HAT, IPP_BEGGAR_HAT, NACHST, ...KURORT_M, ...KURORT_W, TOURISTS[0], TOURISTS[1], ...ZVUK, MECH_SHABBY, CONDUCTOR],
   defaultTime: 'evening',
   times,
   liveViews: true,
@@ -846,5 +1028,6 @@ export const pyatigorsk3d: Scene3D = {
     tumba: [TUMBA[0], 0.5, TUMBA[1] + 0.3],
     obelisk: [OBEL[0], 1.3, OBEL[1] + 0.85],
     props: [BACK.x0 + 1.6, 1.2, BACK.z0 + 0.5],
+    butaf: [BACK.x1 - 1.2, 1.4, BACK.z0 + 0.25],
   },
 }
