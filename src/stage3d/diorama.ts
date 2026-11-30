@@ -55,6 +55,12 @@ export interface Scene3D {
   cast?: DollLook[]
   /** Животные сцены — тоже лепятся заранее, в фоновых потоках. */
   beasts?: BeastLook[]
+  /**
+   * Живые виды: камера каждый кадр сверяется с видом в views. Сцена может менять вид на ходу — пересчитать
+   * по флагам, вести за идущей куклой — и камера это повторит: в полёте летит к новому месту, на месте малые
+   * сдвиги повторяет сразу, большие проходит переездом. Без этого вид читается один раз, в момент показа.
+   */
+  liveViews?: boolean
 }
 
 /** Манера изображения. */
@@ -593,6 +599,27 @@ export class Diorama {
 
   // ───────────── кадр ─────────────
 
+  /** Живой вид (Scene3D.liveViews): сцена поменяла вид на ходу — камера повторяет. */
+  private refreshView(): void {
+    const v = this.def?.views[this.viewName]
+    const b = this.cTo
+    if (!v || !b) return
+    const h = v.h ?? v.w * 0.56
+    const yaw = v.yaw ?? 0
+    const pitch = v.pitch ?? 4
+    if (b.at.x === v.at[0] && b.at.y === v.at[1] && b.at.z === v.at[2] && b.w === v.w && b.h === h && b.yaw === yaw && b.pitch === pitch) return
+    const next: CamState = { at: new THREE.Vector3(...v.at), w: v.w, h, yaw, pitch }
+    if (this.cMix >= 1) {
+      // на месте: мелкий сдвиг (кукла идёт) — следом сразу; крупный (новый кадр по флагам) — переездом
+      const far = next.at.distanceTo(b.at) > Math.max(0.35, b.w * 0.12) || Math.abs(next.w - b.w) > b.w * 0.15 || Math.abs(next.yaw - b.yaw) > 8 || Math.abs(next.pitch - b.pitch) > 6
+      if (far) {
+        this.cFrom = this.camNow()
+        this.cMix = 0
+      } else this.cFrom = next
+    }
+    this.cTo = next
+  }
+
   private camNow(): CamState {
     const a = this.cFrom!
     const b = this.cTo!
@@ -745,6 +772,7 @@ export class Diorama {
       return p < 1
     })
     for (let i = 0; i < this.clouds.length; i++) this.clouds[i].position.x += dt * (0.25 + i * 0.04)
+    if (this.def?.liveViews) this.refreshView()
     this.applyCamera(dt)
     this.post.uniforms.uTime.value = now
     this.renderer.setRenderTarget(this.rt)
