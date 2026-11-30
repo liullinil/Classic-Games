@@ -26,8 +26,24 @@
 //   agent = pass | gone                         — агент угрозыска дважды проходит мимо / уходит
 //   slesar = buy                                — слесарь покупает астролябию
 // Говорящие: ostap, besp (виды на них следуют за куклами). Предметы: apple, scarf, boots, astrolabe, plate1, plate2.
-// Свободно для следующих глав: corner (угол Ленских событий и Ерофеевского — там в гл. IX чистят ботинки), balcony,
-// gubplan, tigers, tram, stargiko, pivnaya. Флаг crowd=1 — горожане на улицах (без флага — двое-трое прохожих).
+//
+// Глава IX «Где ваши локоны?» (всё строится после прежнего и видно только по флагам главы):
+//  D. Улица Маркса и Энгельса (x 86…134): ресторан «Феникс» с птицей в пламени на вывеске, переулок вглубь,
+//     на углу — второй двухэтажный дом с длинным балконом и табличкой «УЛ. МАРКСА И ЭНГЕЛЬСА»; из-за угла
+//     выходят стекольщик, франт, школьники; точильщик со станком, лудильщик с жаровней, газетчик, милиционер.
+//  В местах A и C: ручьи у бордюра, воробьи у навоза, загнивший лёд в переулке окраины, взвод красноармейцев
+//  в «буденовках», прохожие, грузовик Мельстроя, отряд пионеров с барабаном и знаменем; угол Ленских событий
+//  и Ерофеевского — Остап у чистильщика; пивная «Стенька Разин»; губплан под луной («тигры… размахивали хвостами»).
+// Флаги главы IX:
+//   ipp    = out | walk | stroll | lost | cross | lane | tram | wait | hiccup | grab | tug | go | sleeves | run |
+//            arm | pivnaya | home | look          — бритый Ипполит Матвеевич в пальто
+//   fyodor = carry | grab | tug | go               — отец Федор в штатском со стулом «как виолончель»
+//   ostap  = shine | pay | arm | pivnaya | home | look   — Остап в голубом жилете (имена не совпадают с главой V)
+//   street = glazier | dandy | kids                — кто выходит из-за угла · cries=1 — уличные голоса и милиционер
+//   police = whistle · truck = go · crowd3=1 (трое зевак) · crowd=1 (прохожие) · army = cross · pioneers = march
+//   water=1 (ручьи) · birds=1 (воробьи) · shine=1 (чистильщик) · alive=1 (тигры и кобры губплана оживают)
+// Говорящие гл. IX: ipp, neznak (отец Федор, пока не узнан), ostap, tochil, ludil, gazet.
+// Предметы гл. IX: notices, gubplan, rails, chair, shoes. Эффект: glass (осколки из окна наверху).
 
 import * as THREE from 'three'
 import type { Scene3D, TimePreset, View3D } from '../../../src/stage3d/diorama'
@@ -37,10 +53,13 @@ import { beast, type BeastLook } from '../../../src/stage3d/beast'
 import { fence, tree, wall, windowUnit, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { Clay } from '../../../src/stage3d/sculpt'
 import { canvasTex, chintz, planks, plaster, roofTin, signTex, speckle, stains } from '../../../src/stage3d/textures'
+import { follower } from './parts/follow'
+import { gambsChair } from './parts/gambs'
 import { rod } from './parts/shapes'
 import {
   board,
   cameraRig,
+  clamp,
   capel,
   cart,
   clayGeo,
@@ -51,6 +70,7 @@ import {
   fitText,
   icicles,
   inHand,
+  lerp,
   marketTex,
   noticeTex,
   roadTex,
@@ -63,11 +83,13 @@ import {
   stoneHouse,
   telePole,
   trackView,
+  turnTo,
   woodHouse,
   wrapSheet,
 } from './parts/town'
-import { OSTAP, TOWNSMAN, TOWNSWOMAN } from './cast'
+import { FYODOR_COAT, IPPOLIT_BALD_COAT, OSTAP, OSTAP_VEST, TOWNSMAN, TOWNSWOMAN } from './cast'
 import { AGENT, BESPRIZORNY, HOUSEWIVES, MUZHIK, SLESAR, STALLMAN, TRADER_BOOTS, TRADER_BYVSHY, TRADER_OLD, TRADER_WOMAN } from './cast/ch05'
+import { CHISTILSHCHIK, DANDY, GAZETCHIK, GLAZIER, KRASNOARMEETS, LUDILSHCHIK, MILITSIONER, PIONEER_BOY, PIONEER_GIRL, SCHOOLBOY, TOCHILSHCHIK } from './cast/ch09'
 
 type P2 = [number, number]
 const D2R = Math.PI / 180
@@ -838,7 +860,7 @@ function postNotices(k: Kit, x: number, z: number, key: string): void {
 
 // ───────────── C. улицы ─────────────
 
-function placeC(k: Kit): void {
+function placeC(k: Kit): GubFigures {
   // мостовая: главная улица и устья боковых
   const cob = k.texN(cobbleTex(), 66, 7, { rough: 0.85 })
   k.plane(132, 14, cob, 20, 0.003, CURB_Z + 7, { rx: -90, receive: true })
@@ -861,7 +883,7 @@ function placeC(k: Kit): void {
     [-34, 5.0, 1.8, 0.6],
   ] as const)
     k.puddle(x, z, rx, rz, 0.016)
-  gubplan(k)
+  const fig = gubplan(k)
   // садик с решёткой слева от губплана
   {
     const g = k.group()
@@ -934,10 +956,11 @@ function placeC(k: Kit): void {
     [84, -6, 10, 121],
   ] as const)
     tree(k, x, z, h, '#33291f', s)
+  return fig
 }
 
 /** Губплан: бывшая губернская земская управа — портик, фронтон, «гипсовые тигры, победы и кобры». */
-function gubplan(k: Kit): void {
+function gubplan(k: Kit): GubFigures {
   const { x0, w, h1, h2, plinth } = GUB
   const H = plinth + h1 + h2
   const g = k.group(x0, 0, 0)
@@ -1054,6 +1077,7 @@ function gubplan(k: Kit): void {
   const tGeo = clayGeo('sg-tiger', tigerClay)
   const cGeo = clayGeo('sg-cobra', cobraClay)
   const ped = k.mat('#e2ddd0', { rough: 0.9 })
+  const fig: GubFigures = { tigers: [], cobras: [] }
   k.box(0.9, 0.5, 0.8, ped, ax, top - 0.25, 0.72)
   clayMesh(k, vGeo, ax, top + 0.25, 0.72, { s: 0.95 })
   for (const s of [-1, 1]) {
@@ -1061,11 +1085,11 @@ function gubplan(k: Kit): void {
     const kx = RW / 2 - RW * 0.27
     const ky = (PH * (RW / 2 + 0.35 - kx)) / (RW / 2 + 0.35)
     k.box(0.7, 0.35, 0.7, ped, ax + s * kx, H + ky - 0.3, 0.65)
-    clayMesh(k, cGeo, ax + s * kx, H + ky + 0.05, 0.65, { ry: s * -20, s: 0.8 })
+    fig.cobras.push(clayMesh(k, cGeo, ax + s * kx, H + ky + 0.05, 0.65, { ry: s * -20, s: 0.8 }))
     // тигр — на парапете рядом с ризалитом
     const tx = x0 + (s < 0 ? RX - 1.25 : RX + RW + 1.25)
     k.box(1.3, 0.25, 2.0, ped, tx, H + PAR, 0.1)
-    clayMesh(k, tGeo, tx, H + PAR + 0.25, 0.25, { ry: -s * 22, s: 0.95 })
+    fig.tigers.push(clayMesh(k, tGeo, tx, H + PAR + 0.25, 0.25, { ry: -s * 22, s: 0.95 }))
     // Победа на угловой тумбе аттика
     const vx = x0 + (s < 0 ? 0.3 : w - 0.3)
     clayMesh(k, vGeo, vx, H + PAR + 0.3, 0.05, { s: 0.8, ry: s * -12 })
@@ -1095,6 +1119,13 @@ function gubplan(k: Kit): void {
   })
   // сосульки и капель с карниза
   icicles(k, x0 + 0.2, x0 + w - 0.2, H - 0.4, 0.58, 40)
+  return fig
+}
+
+/** Гипсовые тигры и кобры губплана — им в конце главы IX «ласково размахивать хвостами» и «радостно сокращаться». */
+interface GubFigures {
+  tigers: THREE.Mesh[]
+  cobras: THREE.Mesh[]
 }
 
 /** Витрины магазина: большие стёкла с товаром за ними (вместо обычных окон первого этажа). */
@@ -1123,16 +1154,17 @@ function curtains(k: Kit, x0: number, xs: number[], plinth: number): void {
   k.bake(g)
 }
 
-/** Двухэтажный дом с длинным балконом (гл. IX): каменный низ с лавками, деревянный верх, балкон во весь фасад. */
-function balconyHouse(k: Kit): void {
-  const x0 = SIDE2.x1
-  const w = SIDE3.x0 - SIDE2.x1
+/** Двухэтажный дом с длинным балконом: каменный низ с лавкой, деревянный верх, балкон во весь фасад. */
+function balconyHouse(k: Kit, o: { x0?: number; w?: number; key?: string; shop?: string; stone?: string; wood?: string } = {}): void {
+  const x0 = o.x0 ?? SIDE2.x1
+  const w = o.w ?? SIDE3.x0 - SIDE2.x1
+  const key = o.key ?? 'sg-bal'
   const g = k.group(x0, 0, 0)
   const P = 0.35
   const h1 = 3.4
   const h2 = 3.2
-  const stone = k.tex(plaster('#bfb196', { worn: 0.8, key: 'sg-bal' }), [4, 4], { rough: 0.95 })
-  const clapT = planks('#8a7458', { dir: 'h', n: 16, worn: 0.8, key: 'sg-bal-wood' })
+  const stone = k.tex(plaster(o.stone ?? '#bfb196', { worn: 0.8, key }), [4, 4], { rough: 0.95 })
+  const clapT = planks(o.wood ?? '#8a7458', { dir: 'h', n: 16, worn: 0.8, key: key + '-wood' })
   const wood = k.tex(clapT, [2.2, 2.2], { rough: 1 })
   const winsL = [1.0, 3.6, 9.2, 12.0]
   const holes1: [number, number, number, number][] = winsL.map((x) => [x, P + 0.8, 1.15, 1.8])
@@ -1140,7 +1172,7 @@ function balconyHouse(k: Kit): void {
   wall(k, w, P + h1, stone, 0, 0, 0, holes1, { parent: g, thick: 0.5 })
   const winsU = [0.9, 3.1, 5.3, 7.5, 9.7, 11.9, 14.1].filter((x) => x + 1 < w - 0.3)
   wall(k, w, h2, wood, 0, P + h1, -0.15, winsU.map((x) => [x, 0.6, 0.95, 1.6] as [number, number, number, number]), { parent: g, thick: 0.3 })
-  const side = k.texN(plaster('#bfb196', { worn: 0.8, key: 'sg-bal-s' }), 2.5, 2, { rough: 1 })
+  const side = k.texN(plaster(o.stone ?? '#bfb196', { worn: 0.8, key: key + '-s' }), 2.5, 2, { rough: 1 })
   k.box(0.5, P + h1 + h2, 8.5, side, 0.25, 0, -0.52 - 4.25, { parent: g })
   k.box(0.5, P + h1 + h2, 8.5, side, w - 0.25, 0, -0.52 - 4.25, { parent: g })
   k.box(w - 1, P + h1 + h2 - 0.2, 0.05, k.mat('#1f1a16', { rough: 1 }), w / 2, 0.1, -1.5, { parent: g })
@@ -1161,7 +1193,7 @@ function balconyHouse(k: Kit): void {
   const dm = k.mat('#4a3426', { rough: 0.8 })
   k.box(0.72, 2.5, 0.07, dm, 6.78, P - 0.25, -0.16, { parent: g })
   k.box(0.72, 2.5, 0.07, dm, 7.52, P - 0.25, -0.16, { parent: g })
-  board(k, signTex('sg-bal-shop', 4.0, 0.7, [{ text: 'ЧАСОВЩИК · ГРАВЁР', size: 0.3, color: PAPER, ls: 0.12 }], { bg: '#2a2420', worn: 0.5 }), 3.0, 0.5, 7.15, 3.0, 0.08, { parent: g, frame: '#1a140e' })
+  board(k, signTex(key + '-shop', 4.0, 0.7, [{ text: o.shop ?? 'ЧАСОВЩИК · ГРАВЁР', size: 0.3, color: PAPER, ls: 0.12 }], { bg: '#2a2420', worn: 0.5 }), 3.0, 0.5, 7.15, 3.0, 0.08, { parent: g, frame: '#1a140e' })
   // балкон во весь фасад: плита на кронштейнах, точёные балясины, перила
   const by = P + h1
   k.box(w - 0.4, 0.14, 1.15, k.mat('#6a5846', { rough: 0.9 }), w / 2, by - 0.02, 0.45, { parent: g })
@@ -1472,6 +1504,8 @@ function people(k: Kit, views: Record<string, View3D>): void {
     k.anim((_t, dt) => {
       g.position.x += dt * 1.5
       if (g.position.x > 92) g.position.x = -40
+      // гл. IX: «Золотые битюги нарочито громко гремели копытами» — вид на битюга, чуть впереди него
+      if (views.bityug) views.bityug.at = [g.position.x + 4.5, 1.3, 7.4]
     })
   }
 
@@ -1667,6 +1701,1145 @@ function people(k: Kit, views: Record<string, View3D>): void {
 
 const BITYUG: BeastLook = { kind: 'horse', coat: '#a9824e', mane: '#3a2818' }
 
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+//  Глава IX «Где ваши локоны?»: бритый Ипполит Матвеевич бродит по родному городу; улица Маркса и Энгельса
+//  (место D, x 86…134); угол Ленских событий и Ерофеевского; пивная, вечер, губплан под луной.
+//  Всё главы IX строится после всего прежнего (случайные числа декорации главы V не сдвигаются) и показывается
+//  только по её флагам.
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+
+const SIDE4 = { x0: 104, x1: 110 }
+const D_END = 134
+/** Ресторан «Феникс» и второй дом с длинным балконом — на углах улицы Маркса и Энгельса. */
+const PHX = { x0: 88.2, w: 15.4 }
+const BAL2 = { x0: 110.3, w: 16 }
+/** Где Ипполит Матвеевич ждёт знакомого: у угла «Феникса», лицом к дому с балконом. */
+const WAIT: P2 = [102.7, 1.45]
+/** Где отец Федор со стулом останавливается перед ним и где рвут стул. */
+const FYO_STOP: P2 = [105.0, 1.5]
+const TUG_X = 103.9
+/** Кто выходит из-за угла: по правой стороне переулка — и по тротуару мимо Ипполита Матвеевича. */
+const ROUND: P2[] = [
+  [109.3, -5],
+  [109.3, 2.05],
+  [86, 2.2],
+]
+const TOCHIL_AT: P2 = [117.6, 1.75]
+const LUDIL_AT: P2 = [124.4, 1.35]
+const GAZET_AT: P2 = [97.2, 1.9]
+const POLICE_AT: P2 = [111.2, 3.25]
+/** Угол Ленских событий и Ерофеевского переулка: Остапу чистят ботинки. */
+const SHINE: P2 = [SIDE3.x1 + 0.95, 1.45]
+const SHINER: P2 = [SIDE3.x1 + 1.6, 1.98]
+const RAZIN_DOOR: P2 = [75.9, 0.75]
+/** Победа на вершине фронтона губплана («вглядываясь в гипсовую победу»). */
+const VICTORY: V3 = [GUB.x0 + GUB.w / 2, GUB.plinth + GUB.h1 + GUB.h2 + 2.3 + 1.35, 0.72]
+const I9 = ['out', 'walk', 'stroll', 'lost', 'cross', 'lane', 'tram', 'wait', 'hiccup', 'grab', 'tug', 'go', 'sleeves', 'run', 'arm', 'pivnaya', 'home', 'look']
+const O9 = ['shine', 'pay', 'arm', 'pivnaya', 'home', 'look']
+const F9 = ['carry', 'grab', 'tug', 'go']
+
+// ───────────── фактуры главы IX ─────────────
+
+/** Вывеска ресторана «Феникс»: золотая птица в красном пламени. */
+function phoenixTex(): THREE.CanvasTexture {
+  return canvasTex('sg-phoenix', 768, 160, (ctx, w, h, rnd) => {
+    ctx.fillStyle = INK
+    ctx.fillRect(0, 0, w, h)
+    ctx.strokeStyle = OCHRE
+    ctx.lineWidth = 4
+    ctx.strokeRect(6, 6, w - 12, h - 12)
+    fitText(ctx, 'РЕСТОРАН', w * 0.5, h * 0.27, 28, w * 0.36, { color: OCHRE, weight: 600, ls: 0.45 })
+    fitText(ctx, '«ФЕНИКС»', w * 0.5, h * 0.66, 62, w * 0.56, { font: SERIF, color: PAPER, weight: 700, ls: 0.1 })
+    for (const s of [-1, 1]) {
+      const cx = w / 2 + s * w * 0.39
+      const cy = h * 0.62
+      ctx.fillStyle = RED
+      for (let i = 0; i < 5; i++) {
+        const fx = cx + (i - 2) * 10
+        ctx.beginPath()
+        ctx.moveTo(fx - 7, cy + 34)
+        ctx.quadraticCurveTo(fx - 10, cy + 6, fx + (rnd() - 0.5) * 6, cy - 6 - rnd() * 14)
+        ctx.quadraticCurveTo(fx + 10, cy + 6, fx + 7, cy + 34)
+        ctx.fill()
+      }
+      ctx.fillStyle = OCHRE
+      ctx.beginPath()
+      ctx.ellipse(cx, cy - 4, 9, 16, 0, 0, Math.PI * 2)
+      ctx.fill()
+      ctx.beginPath()
+      ctx.arc(cx, cy - 26, 6.5, 0, Math.PI * 2)
+      ctx.fill()
+      for (const g of [-1, 1]) {
+        ctx.beginPath()
+        ctx.moveTo(cx + g * 6, cy - 10)
+        ctx.quadraticCurveTo(cx + g * 30, cy - 40, cx + g * 44, cy - 52)
+        ctx.quadraticCurveTo(cx + g * 30, cy - 18, cx + g * 8, cy + 2)
+        ctx.fill()
+      }
+    }
+    stains(ctx, w, h, rnd, 6, 0.3, 0.2)
+  })
+}
+
+/** Газета в руке газетчика — «гайзета «Звестие»». */
+function newsTex(): THREE.CanvasTexture {
+  return canvasTex('sg-izvestia', 128, 176, (ctx, w, h, rnd) => {
+    ctx.fillStyle = '#e2dac4'
+    ctx.fillRect(0, 0, w, h)
+    fitText(ctx, 'ИЗВЕСТИЯ', w / 2, 17, 21, w * 0.9, { font: SERIF, color: INK, weight: 700 })
+    ctx.fillStyle = INK
+    ctx.fillRect(6, 30, w - 12, 1.5)
+    ctx.fillRect(6, 33, w - 12, 0.8)
+    const cw = (w - 12) / 3
+    for (let c = 0; c < 3; c++)
+      for (let y = 40; y < h - 6; y += 4.2) {
+        ctx.fillStyle = `rgba(28,25,21,${0.22 + rnd() * 0.35})`
+        ctx.fillRect(6 + c * cw + 2, y, cw - 5 - rnd() * 7, 1.6)
+      }
+  })
+}
+
+/** «Загнивший лед» в переулках: серый, ноздреватый, с вмёрзшей грязью. */
+function iceTex(): THREE.CanvasTexture {
+  return canvasTex('sg-ice', 128, 128, (ctx, w, h, rnd) => {
+    ctx.fillStyle = '#b2b6b0'
+    ctx.fillRect(0, 0, w, h)
+    stains(ctx, w, h, rnd, 12, 0.3, 0.3)
+    for (let i = 0; i < 240; i++) {
+      ctx.fillStyle = rnd() < 0.7 ? `rgba(70,66,58,${0.15 + rnd() * 0.3})` : `rgba(240,244,240,${0.3 + rnd() * 0.4})`
+      ctx.beginPath()
+      ctx.ellipse(rnd() * w, rnd() * h, 1 + rnd() * 3, 1 + rnd() * 2, rnd() * 3, 0, Math.PI * 2)
+      ctx.fill()
+    }
+  })
+}
+
+/** Ручей у бордюра: светлые струи (повторяется вдоль улицы и бежит). */
+function streamTex(): THREE.CanvasTexture {
+  return canvasTex('sg-stream', 256, 32, (ctx, w, h, rnd) => {
+    ctx.fillStyle = 'rgba(118,134,138,0.5)'
+    ctx.fillRect(0, 0, w, h)
+    for (let i = 0; i < 70; i++) {
+      const x = rnd() * w
+      const y = 3 + rnd() * (h - 6)
+      const l = 10 + rnd() * 40
+      ctx.strokeStyle = `rgba(244,250,252,${0.25 + rnd() * 0.45})`
+      ctx.lineWidth = 0.8 + rnd() * 1.4
+      for (const dx of [0, -w]) {
+        ctx.beginPath()
+        ctx.moveTo(x + dx, y)
+        ctx.quadraticCurveTo(x + dx + l / 2, y + (rnd() - 0.5) * 3, x + dx + l, y + (rnd() - 0.5) * 2)
+        ctx.stroke()
+      }
+    }
+  })
+}
+
+// ───────────── D. улица Маркса и Энгельса ─────────────
+
+function placeD(k: Kit): void {
+  // мостовая дальше по улице и переулок Маркса и Энгельса вглубь; тротуары с бордюром
+  k.plane(D_END - 86, 14, k.texN(cobbleTex(), (D_END - 86) / 2, 7, { rough: 0.85 }), (86 + D_END) / 2, 0.003, CURB_Z + 7, { rx: -90, receive: true })
+  k.plane(SIDE4.x1 - SIDE4.x0 + 0.02, 48, k.texN(cobbleTex(), 3, 24, { rough: 0.85 }), (SIDE4.x0 + SIDE4.x1) / 2, 0.004, CURB_Z - 24, { rx: -90, receive: true })
+  const slab = (x0: number, x1: number) => {
+    k.box(x1 - x0, WALK_H, CURB_Z, k.texN(slabTex(), (x1 - x0) / 2, CURB_Z / 2, { rough: 0.95 }), (x0 + x1) / 2, 0, CURB_Z / 2)
+    k.box(x1 - x0, WALK_H + 0.02, 0.18, k.mat('#8a8478', { rough: 1 }), (x0 + x1) / 2, 0, CURB_Z - 0.09)
+  }
+  slab(86, SIDE4.x0)
+  slab(SIDE4.x1, D_END)
+  for (const [x, z, rx, rz] of [
+    [96, 6.8, 1.8, 0.6],
+    [119, 5.2, 2.2, 0.7],
+    [107, 9.5, 1.4, 0.5],
+  ] as const)
+    k.puddle(x, z, rx, rz, 0.016)
+  // деревянный домик за пивной
+  woodHouse(k, { x0: 81.2, w: 6.4, clap: true, color: '#8a7a62', wins: [0.7, 2.75, 4.8], key: 'sg-d1', casing: '#e2d8c2', lit: LIT })
+  // ресторан «Феникс»: двухэтажный, руст по первому этажу, вывеска с птицей в пламени
+  stoneHouse(k, { x0: PHX.x0, w: PHX.w, floors: 2, color: '#c8b89c', rust: true, wins: [0.9, 3.1, 5.3, 9.0, 11.2, 13.4], door: { x: 6.95, w: 1.5, h: 2.6, color: '#3a2a1e' }, key: 'sg-phoenix', sandrik: true, lit: LIT, plinth: 0.45 })
+  board(k, phoenixTex(), 6.2, 1.3, PHX.x0 + PHX.w / 2, 4.05, 0.16, { frame: '#1a120c' })
+  curtains(k, PHX.x0, [0.9, 3.1, 11.2, 13.4], 0.45)
+  // дом с длинным балконом на углу улицы Маркса и Энгельса
+  balconyHouse(k, { x0: BAL2.x0, w: BAL2.w, key: 'sg-bal2', shop: 'СТЕКЛО · ЗАМАЗКА · РАМЫ', stone: '#b8ad98', wood: '#7e6a52' })
+  // табличка: улица Маркса и Энгельса — на углу дома с балконом
+  plate(k, plateTex('marx', 'УЛ. МАРКСА И ЭНГЕЛЬСА', 1.3, 0.38, '(бывш. Дворянская)'), 1.3, 0.38, BAL2.x0 + 0.35, 3.05, 0.5, { ry: -60 })
+  // за домом с балконом — забор и ворота, дальше улица уходит в дымку
+  fence(k, BAL2.x0 + BAL2.w + 0.3, D_END + 6, -0.2, 2.2, k.mat('#6d5a40', { rough: 1 }))
+  // дома в глубину переулка
+  {
+    const g = k.group()
+    const cols = ['#b8aa8e', '#a89a7e', '#c4b69a', '#9a8e78']
+    for (const side of [-1, 1]) {
+      const face = side < 0 ? SIDE4.x0 - 0.2 : SIDE4.x1 + 0.2
+      const x = face + (side * 9) / 2
+      for (let z = -9.6; z > -46; z -= 9.6) {
+        const w = 8.4 + k.rnd() * 0.8
+        const h = 5.2 + k.rnd() * 3.5
+        k.box(9, h, w, k.mat(cols[Math.floor(k.rnd() * cols.length)], { rough: 1 }), x, 0, z, { parent: g })
+        for (const sg of [-1, 1]) k.box(9 / 2 + 0.7, 0.12, w + 0.4, k.mat('#4a443e', { rough: 1 }), x + (sg * 9) / 4, h + 1.05, z, { parent: g, rz: -sg * 26 })
+      }
+    }
+    k.bake(g)
+  }
+  // столбы с проводами — дальше по улице
+  const xs = [86, 98.5, 111, 123.5, 136]
+  const poles = xs.map((x) => telePole(k, x, CURB_Z - 0.32, 8.2))
+  for (let i = 0; i < poles.length - 1; i++) for (let j = 0; j < 4; j++) sagWire(k, poles[i].tops[j], poles[i + 1].tops[j], 0.55)
+  farRoofs(k, 86, 140, -30, -60)
+  for (const [x, z, h, s] of [
+    [100, -14, 11, 131],
+    [127, -9, 10, 133],
+    [116, -22, 12, 135],
+  ] as const)
+    tree(k, x, z, h, '#33291f', s)
+  icicles(k, PHX.x0 + 0.2, PHX.x0 + PHX.w - 0.2, 0.45 + 6.6 - 0.25, 0.42, 30)
+}
+
+// ───────────── реквизит главы IX ─────────────
+
+/** Зимний шлем-«буденовка»: суконный купол со шпилем, отвороты, козырёк, суконная звезда. */
+function budenovka(k: Kit, cloth: string): THREE.Group {
+  const g = new THREE.Group()
+  const m = k.mat(cloth, { rough: 0.95 })
+  const dome = new THREE.Mesh(
+    new THREE.LatheGeometry(
+      [
+        [0.122, 0],
+        [0.124, 0.05],
+        [0.118, 0.1],
+        [0.1, 0.15],
+        [0.066, 0.2],
+        [0.032, 0.25],
+        [0.013, 0.29],
+        [0.001, 0.305],
+      ].map(([r, y]) => new THREE.Vector2(r, y)),
+      18,
+    ),
+    m,
+  )
+  dome.castShadow = true
+  g.add(dome)
+  const flap = new THREE.Mesh(new THREE.CylinderGeometry(0.129, 0.131, 0.07, 20), m)
+  flap.position.y = 0.025
+  flap.castShadow = true
+  g.add(flap)
+  const visor = new THREE.Mesh(new THREE.CylinderGeometry(0.115, 0.115, 0.008, 16, 1, false, -Math.PI / 2, Math.PI), k.mat('#3a3a30', { rough: 0.7 }))
+  visor.scale.z = 0.55
+  visor.position.y = -0.005
+  g.add(visor)
+  const star = new THREE.Shape()
+  for (let i = 0; i < 10; i++) {
+    const a = (i / 10) * Math.PI * 2 - Math.PI / 2
+    const r = i % 2 ? 0.016 : 0.04
+    if (i) star.lineTo(Math.cos(a) * r, -Math.sin(a) * r)
+    else star.moveTo(Math.cos(a) * r, -Math.sin(a) * r)
+  }
+  const st = new THREE.Mesh(new THREE.ExtrudeGeometry(star, { depth: 0.004, bevelEnabled: false }), k.mat('#b8261a', { rough: 0.8 }))
+  st.position.set(0, 0.095, 0.113)
+  st.rotation.x = -0.32
+  g.add(st)
+  const btn = new THREE.Mesh(new THREE.SphereGeometry(0.012, 8, 6), m)
+  btn.position.y = 0.3
+  g.add(btn)
+  return g
+}
+
+/** Винтовка на ремне — за правым плечом. */
+function rifle(k: Kit): THREE.Group {
+  const g = new THREE.Group()
+  const wood = k.mat('#5a4430', { rough: 0.7 })
+  const iron = k.mat('#2a2826', { rough: 0.45, metal: 0.6 })
+  const stock = new THREE.Mesh(new THREE.BoxGeometry(0.045, 0.75, 0.07), wood)
+  stock.position.y = 0.375
+  g.add(stock)
+  const barrel = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.6, 6), iron)
+  barrel.position.set(0, 1.0, 0.012)
+  g.add(barrel)
+  const bay = new THREE.Mesh(new THREE.CylinderGeometry(0.001, 0.006, 0.4, 4), iron)
+  bay.position.set(0, 1.5, 0.03)
+  g.add(bay)
+  for (const o of g.children) o.castShadow = true
+  return g
+}
+
+/** Ящик стекольщика за спиной: деревянная рама, листы бемского стекла, лямки. */
+function glassBox(k: Kit, parent: THREE.Object3D): THREE.Group {
+  const g = k.group(0, 0.06, -0.21, { parent })
+  const wood = k.mat('#7a6448', { rough: 0.9 })
+  k.box(0.66, 0.05, 0.12, wood, 0, -0.28, 0, { parent: g })
+  for (const s of [-1, 1]) k.box(0.04, 0.6, 0.12, wood, s * 0.31, -0.28, 0, { parent: g })
+  k.box(0.66, 0.03, 0.12, wood, 0, 0.3, 0, { parent: g })
+  const glass = k.mat('#a8c0c8', { rough: 0.08, metal: 0.4, transparent: true, opacity: 0.45, side: THREE.DoubleSide })
+  for (let i = 0; i < 3; i++) k.plane(0.58, 0.54, glass, 0, 0.02, -0.035 + i * 0.035, { parent: g })
+  const strap = k.mat('#3a2e24', { rough: 0.9 })
+  for (const s of [-1, 1]) k.box(0.04, 0.5, 0.012, strap, s * 0.1, 0.0, 0.16, { parent: g, rx: -8 })
+  return g
+}
+
+/** Станок точильщика: козлы, большое маховое колесо с педалью, точило наверху. */
+function grinder(k: Kit, x: number, z: number, ry: number): THREE.Group {
+  const g = k.group(x, 0, z, { ry })
+  const wood = k.mat('#6a5640', { rough: 0.9 })
+  const iron = k.mat('#3a3632', { rough: 0.5, metal: 0.5 })
+  for (const s of [-1, 1]) {
+    k.box(0.05, 1.0, 0.05, wood, -0.25, 0, s * 0.16, { parent: g, rz: -10 })
+    k.box(0.05, 1.0, 0.05, wood, 0.25, 0, s * 0.16, { parent: g, rz: 10 })
+  }
+  k.box(0.6, 0.05, 0.38, wood, 0, 0.88, 0, { parent: g })
+  const wheel = k.group(0, 0.48, 0, { parent: g })
+  const rim = new THREE.Mesh(new THREE.TorusGeometry(0.32, 0.022, 6, 22), iron)
+  wheel.add(rim)
+  for (let i = 0; i < 6; i++) k.box(0.62, 0.018, 0.018, wood, 0, 0, 0, { parent: wheel, rz: i * 30 })
+  const stone = k.group(0.12, 1.02, 0, { parent: g })
+  k.cyl(0.11, 0.11, 0.06, k.mat('#8a8680', { rough: 0.95 }), 0, -0.03, 0, { parent: stone, rx: 90, seg: 16 })
+  k.box(0.32, 0.02, 0.05, wood, -0.08, -0.47, 0.22, { parent: g, rz: -8 })
+  k.anim((t) => {
+    wheel.rotation.z = -t * 2.4
+    stone.rotation.z = -t * 7
+  })
+  return g
+}
+
+/** Жаровня лудильщика: железный ящик на ножках, тлеющие угли, паяльник, чайник. */
+function brazier(k: Kit, x: number, z: number): THREE.Group {
+  const g = k.group(x, 0, z)
+  const iron = k.mat('#2e2c2a', { rough: 0.6, metal: 0.4 })
+  for (const [dx, dz] of [
+    [-0.13, -0.08],
+    [0.13, -0.08],
+    [-0.13, 0.08],
+    [0.13, 0.08],
+  ] as const)
+    k.box(0.025, 0.42, 0.025, iron, dx, 0, dz, { parent: g })
+  k.box(0.32, 0.12, 0.22, iron, 0, 0.4, 0, { parent: g })
+  for (let i = 0; i < 6; i++) k.box(0.05, 0.03, 0.05, k.mat('#e8642a', { emissive: '#ff5a1e', emissiveIntensity: 1.6 }), -0.1 + (i % 3) * 0.1, 0.5, -0.05 + Math.floor(i / 3) * 0.1, { parent: g, cast: false, ry: i * 23 })
+  rod(k, [0.05, 0.52, 0.02], [0.3, 0.62, 0.1], 0.008, iron, g, 5)
+  k.lathe(
+    [
+      [0.001, 0],
+      [0.09, 0],
+      [0.1, 0.08],
+      [0.07, 0.15],
+      [0.03, 0.17],
+      [0.001, 0.17],
+    ],
+    k.mat('#6a6a64', { rough: 0.4, metal: 0.6 }),
+    -0.35,
+    0,
+    0.05,
+    { parent: g },
+  )
+  k.puff('#b0a8a0', 0.4, 0, 0.75, 0, 0.25, g)
+  return g
+}
+
+/** Ящик чистильщика с подставкой для ноги, банки «канареечного» крема, щётки; низкий табурет. */
+function shoeBox(k: Kit): THREE.Group {
+  const g = k.group(SHINE[0] + 0.16, 0, SHINE[1] + 0.3, { ry: 30 })
+  const wood = k.mat('#5a4430', { rough: 0.8 })
+  k.box(0.42, 0.24, 0.26, wood, 0, 0, 0, { parent: g })
+  k.extrude(
+    [
+      [-0.1, 0],
+      [0.12, 0],
+      [0.12, 0.06],
+      [-0.1, 0.13],
+    ],
+    0.12,
+    k.mat('#3a2c20', { rough: 0.7 }),
+    0,
+    0.24,
+    0.06,
+    { parent: g, ry: 90 },
+  )
+  const tin = k.mat('#e2c23e', { rough: 0.35, metal: 0.4 })
+  for (const dx of [-0.14, -0.04]) k.cyl(0.035, 0.035, 0.03, tin, dx, 0.24, 0.07, { parent: g, seg: 12 })
+  k.box(0.12, 0.035, 0.05, k.mat('#2a2018', { rough: 0.9 }), 0.13, 0.24, -0.06, { parent: g })
+  // табурет чистильщика
+  const st = k.group(SHINER[0] - SHINE[0] - 0.16 + 0.05, 0, SHINER[1] - SHINE[1] - 0.3, { parent: g, ry: -30 })
+  k.cyl(0.16, 0.16, 0.04, wood, 0, 0.26, 0, { parent: st, seg: 12 })
+  for (let i = 0; i < 3; i++) k.cyl(0.015, 0.02, 0.27, wood, Math.cos(i * 2.1) * 0.1, 0, Math.sin(i * 2.1) * 0.1, { parent: st, seg: 5 })
+  return g
+}
+
+/** Грузовик Мельстроя (полуторка АМО): капот, открытая кабина под тентом, кузов с бортами, на борту — надпись. Смотрит в +X. */
+function truckMesh(k: Kit): THREE.Group {
+  const g = k.group(0, 0, 0)
+  const body = k.mat('#4a5046', { rough: 0.6, metal: 0.2 })
+  const dark = k.mat('#1e1c1a', { rough: 0.6 })
+  const wood = k.mat('#7a6448', { rough: 0.9 })
+  const tire = k.mat('#2a2826', { rough: 0.9 })
+  // рама и колёса
+  k.box(4.9, 0.16, 0.9, dark, 0, 0.42, 0, { parent: g })
+  for (const wx of [1.55, -1.25])
+    for (const s of [-1, 1]) {
+      k.cyl(0.42, 0.42, 0.16, tire, wx, 0.42, s * 0.78, { parent: g, rx: 90, seg: 16 })
+      k.cyl(0.24, 0.24, 0.17, k.mat('#5a5a54', { rough: 0.5, metal: 0.4 }), wx, 0.42, s * 0.78, { parent: g, rx: 90, seg: 10 })
+    }
+  // капот, радиатор, крылья, фары
+  k.box(1.05, 0.62, 0.78, body, 1.95, 0.6, 0, { parent: g })
+  k.box(0.08, 0.72, 0.8, k.mat('#2a2c28', { rough: 0.5, metal: 0.4 }), 2.5, 0.55, 0, { parent: g })
+  for (let i = 0; i < 7; i++) k.box(0.02, 0.6, 0.012, k.mat('#8a8a84', { rough: 0.3, metal: 0.7 }), 2.545, 0.6, -0.3 + i * 0.1, { parent: g })
+  for (const s of [-1, 1]) {
+    k.box(1.2, 0.05, 0.3, body, 1.75, 0.86, s * 0.7, { parent: g, rx: s * 8 })
+    k.box(0.9, 0.04, 0.26, dark, 0.65, 0.5, s * 0.72, { parent: g })
+    k.cyl(0.07, 0.08, 0.1, k.mat('#c8c4b8', { rough: 0.2, metal: 0.6 }), 2.5, 1.0, s * 0.5, { parent: g, rz: -90, seg: 10 })
+  }
+  // кабина: пол, сиденье, руль, стойки и тент
+  k.box(0.9, 0.08, 1.5, body, 0.95, 0.58, 0, { parent: g })
+  k.box(0.08, 0.95, 1.5, body, 0.5, 0.6, 0, { parent: g })
+  k.box(0.4, 0.3, 1.3, k.mat('#3a2e24', { rough: 0.8 }), 0.75, 0.66, 0, { parent: g })
+  rod(k, [1.35, 0.9, 0.2], [1.15, 1.35, 0.2], 0.02, dark, g, 6)
+  const wheelS = new THREE.Mesh(new THREE.TorusGeometry(0.16, 0.012, 5, 16), dark)
+  wheelS.position.set(1.15, 1.37, 0.2)
+  wheelS.rotation.set(0, Math.PI / 2, 0.45)
+  g.add(wheelS)
+  for (const [dx, dz] of [
+    [1.4, -0.72],
+    [1.4, 0.72],
+    [0.52, -0.72],
+    [0.52, 0.72],
+  ] as const)
+    k.box(0.05, 1.05, 0.05, dark, dx, 1.2, dz, { parent: g })
+  k.box(1.0, 0.04, 1.56, k.mat('#5a5a4a', { rough: 0.9 }), 0.96, 2.25, 0, { parent: g })
+  k.box(0.04, 0.5, 1.4, k.mat('#2a343a', { rough: 0.2, metal: 0.35, transparent: true, opacity: 0.5 }), 1.42, 1.65, 0, { parent: g })
+  // кузов с бортами
+  k.box(2.7, 0.1, 1.8, wood, -1.25, 0.6, 0, { parent: g })
+  for (const s of [-1, 1]) k.box(2.7, 0.45, 0.05, wood, -1.25, 0.7, s * 0.9, { parent: g })
+  k.box(0.05, 0.45, 1.8, wood, -2.6, 0.7, 0, { parent: g })
+  for (const s of [-1, 1]) board(k, signTex('sg-melstroy', 2.4, 0.42, [{ text: 'МЕЛЬСТРОЙ', size: 0.27, color: PAPER, ls: 0.24 }], { bg: '#3a3e36', worn: 0.5 }), 2.0, 0.34, -1.25, 0.76, s * 0.93, { parent: g, ry: s > 0 ? 0 : 180, frame: '#2a2420' })
+  // груз: брусья и мешки
+  for (let i = 0; i < 4; i++) k.box(2.6, 0.12, 0.14, k.mat('#a08a68', { rough: 0.9 }), -1.25, 0.7 + Math.floor(i / 2) * 0.12, -0.5 + (i % 2) * 0.18, { parent: g })
+  for (let i = 0; i < 4; i++) k.ball(0.22, k.mat('#cfc6b0', { rough: 1 }), -0.6 - (i % 2) * 0.5, 0.82 + Math.floor(i / 2) * 0.16, 0.35, { parent: g, scale: [1.3, 0.75, 0.9], seg: 9 })
+  k.bake(g)
+  return g
+}
+
+/** Ручьи вдоль бордюра — «По мостовой бежала светлая весенняя вода». */
+function streams(k: Kit): THREE.Mesh {
+  const len = D_END + 45
+  const t = streamTex().clone()
+  t.wrapS = t.wrapT = THREE.RepeatWrapping
+  t.repeat.set(len / 1.3, 1)
+  t.needsUpdate = true
+  const m = new THREE.MeshStandardMaterial({ map: t, transparent: true, roughness: 0.12, metalness: 0.25, depthWrite: false })
+  const mesh = new THREE.Mesh(new THREE.PlaneGeometry(len, 0.4), m)
+  mesh.rotation.x = -Math.PI / 2
+  mesh.position.set(-45 + len / 2, 0.024, CURB_Z + 0.25)
+  mesh.receiveShadow = true
+  k.root.add(mesh)
+  k.anim((_t, dt) => {
+    if (mesh.visible) t.offset.x -= dt * 0.35
+  })
+  return mesh
+}
+
+/** Воробьи у кучек навоза на мостовой: прыгают, клюют, вертятся. */
+function sparrows(k: Kit): THREE.Group {
+  const all = k.group()
+  const brown = k.mat('#8a6a4c', { rough: 0.9 })
+  const grey = k.mat('#c2bcb0', { rough: 0.9 })
+  const dark = k.mat('#1e1a16', { rough: 0.6 })
+  const crown = k.mat('#6e6c68', { rough: 0.9 })
+  const dung = k.mat('#4a3a28', { rough: 1 })
+  const birds: { g: THREE.Group; hx: number; hz: number; x: number; z: number; tx: number; tz: number; t0: number; ph: number }[] = []
+  for (const [hx, hz, n] of [
+    [24.6, 5.3, 4],
+    [30.8, 4.7, 3],
+    [11.2, 5.9, 3],
+  ] as const) {
+    for (let i = 0; i < 4; i++) k.ball(0.05 + k.rnd() * 0.03, dung, hx + (k.rnd() - 0.5) * 0.4, 0.004, hz + (k.rnd() - 0.5) * 0.3, { parent: all, scale: [1.3, 0.45, 1], seg: 7, cast: false })
+    for (let i = 0; i < n; i++) {
+      const g = k.group(hx, 0, hz, { parent: all })
+      k.ball(0.032, brown, 0, 0.045, 0, { parent: g, scale: [1, 0.8, 1.45], seg: 8, cast: false })
+      k.ball(0.026, grey, 0, 0.032, 0.006, { parent: g, scale: [0.95, 0.7, 1.2], seg: 8, cast: false })
+      k.ball(0.021, crown, 0, 0.074, 0.038, { parent: g, seg: 8, cast: false })
+      k.ball(0.014, dark, 0, 0.058, 0.05, { parent: g, scale: [1, 1.2, 0.6], seg: 6, cast: false })
+      k.cyl(0.0, 0.006, 0.014, dark, 0, 0.07, 0.056, { parent: g, rx: 90, seg: 5, cast: false })
+      k.box(0.028, 0.006, 0.045, brown, 0, 0.048, -0.06, { parent: g, rx: -18, cast: false })
+      const a = k.rnd() * Math.PI * 2
+      const x = hx + Math.cos(a) * 0.35
+      const z = hz + Math.sin(a) * 0.25
+      g.position.set(x, 0, z)
+      birds.push({ g, hx, hz, x, z, tx: x, tz: z, t0: -10, ph: k.rnd() * 6 })
+    }
+  }
+  k.anim((t) => {
+    if (!all.visible) return
+    for (const b of birds) {
+      const q = (t - b.t0) / 0.28
+      if (q >= 1) {
+        b.x = b.tx
+        b.z = b.tz
+        // клюёт, потом — новый прыжок
+        b.g.rotation.x = Math.max(0, Math.sin((t + b.ph) * 9)) * 0.6
+        if (Math.sin(t * 0.9 + b.ph * 3) > 0.985 || (t - b.t0 > 2.5 + (b.ph % 2) && Math.sin(t * 3 + b.ph) > 0.9)) {
+          const a = Math.atan2(b.hz - b.z, b.hx - b.x) + (Math.sin(t * 7 + b.ph) - 0.2) * 2
+          b.tx = clamp(b.x + Math.cos(a) * 0.18, b.hx - 0.6, b.hx + 0.6)
+          b.tz = clamp(b.z + Math.sin(a) * 0.14, b.hz - 0.45, b.hz + 0.45)
+          b.t0 = t
+          b.g.rotation.y = Math.atan2(b.tx - b.x, b.tz - b.z)
+        }
+        b.g.position.set(b.x, 0, b.z)
+      } else {
+        b.g.rotation.x = 0
+        b.g.position.set(lerp(b.x, b.tx, q), Math.sin(q * Math.PI) * 0.06, lerp(b.z, b.tz, q))
+      }
+    }
+  })
+  return all
+}
+
+/** Загнивший лёд в переулке окраины (место A). */
+function rottenIce(k: Kit): THREE.Group {
+  const g = k.group()
+  const m = k.tex(iceTex(), [0.8, 0.8], { rough: 0.35 })
+  for (const [x, z, r, s] of [
+    [-141.2, 3.4, 0.9, 1.8],
+    [-137.4, 5.6, 0.7, 1.4],
+    [-146.5, 2.4, 0.6, 1.2],
+    [-132.6, 3.0, 0.8, 2.0],
+    [-128.4, 5.4, 0.5, 1.3],
+  ] as const) {
+    const pts: [number, number][] = []
+    for (let i = 0; i < 14; i++) {
+      const a = (i / 14) * Math.PI * 2
+      const rr = r * (0.7 + k.rnd() * 0.45)
+      pts.push([Math.cos(a) * rr * s, Math.sin(a) * rr])
+    }
+    k.extrude(pts, 0.035, m, x, 0.026, z, { parent: g, rx: -90, bevel: 0.01 })
+  }
+  return g
+}
+
+// ───────────── куклы главы IX ─────────────
+
+function chapter9(k: Kit, views: Record<string, View3D>, fig: GubFigures): void {
+  const noShadow = (d: Doll) => d.root.traverse((o) => (o.castShadow = false))
+  const hide = (...ds: Doll[]) => ds.forEach((d) => (d.root.visible = false))
+  // ── вода, воробьи, лёд — по флагам ──
+  const water = streams(k)
+  k.when((f) => f.water === '1', water)
+  k.when((f) => f.birds === '1', sparrows(k))
+  k.when((f) => f.ipp === 'lane', rottenIce(k))
+  // фонарь у подъезда губплана: ночью освещает тех, кто идёт домой мимо тигров и кобр
+  {
+    const lx = GUB.x0 + GUB.w / 2 + 2.6
+    const g = k.group(lx, 0, CURB_Z - 0.3)
+    const iron = k.mat('#1e1c1a', { rough: 0.5, metal: 0.5 })
+    k.cyl(0.06, 0.09, 3.6, iron, 0, 0, 0, { parent: g, seg: 8 })
+    k.cyl(0.11, 0.11, 0.5, iron, 0, 0, 0, { parent: g, seg: 8 })
+    k.cyl(0.05, 0.22, 0.2, iron, 0, 3.86, 0, { parent: g, seg: 8 })
+    k.box(0.22, 0.3, 0.22, k.mat('#d8d0b0', { rough: 0.3, transparent: true, opacity: 0.6 }), 0, 3.56, 0, { parent: g, cast: false })
+    const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.07, 8, 6), k.glow('#ffe2a0'))
+    bulb.position.set(0, 3.7, 0)
+    g.add(bulb)
+    k.timed.push((t) => (bulb.visible = LIT.includes(t)))
+    k.lamp(lx, 3.5, CURB_Z - 0.1, '#ffd890', 9, 12, LIT)
+  }
+
+  // ── Ипполит Матвеевич, бритый, в пальто ──
+  const ipp = doll(k, IPPOLIT_BALD_COAT, 55, 1, { ...STAND })
+  k.talker('ipp', ipp)
+  // упреждение 1,7 с: перелёт камеры (1,5 с) и миг, пока кадр устоится
+  const fIpp = follower(k, views.ipp, () => (ipp.root.visible ? ipp : null), { yawMax: 40, w: 2.1, h: 1.5, lead: 1.7 })
+  // ── отец Федор в штатском со стулом «как виолончель» ──
+  const fyo = doll(k, FYODOR_COAT, FYO_STOP[0], FYO_STOP[1], { ...STAND, turn: -90 })
+  k.talker('neznak', fyo)
+  k.talker('fyodor', fyo)
+  const fFyo = follower(k, views.neznak, () => (fyo.root.visible ? fyo : null), { yawMax: 45, w: 2.0, h: 1.45, lead: 1.7 })
+  const chair = gambsChair(k, 0, 0, 0)
+  chair.group.visible = false
+  const cello = (on: boolean) => {
+    if (on) {
+      fyo.root.add(chair.group)
+      chair.group.position.set(0, 0.3, 0.36)
+      chair.group.rotation.set(0, 0, 0)
+    } else k.root.add(chair.group)
+  }
+  // ── Остап в голубом жилете ──
+  const ostap = doll(k, OSTAP_VEST, SHINE[0], SHINE[1], { ...STAND, turn: 25 })
+  k.talker('ostap', ostap)
+  const fOst = follower(k, views.ostap, () => (ostap.root.visible ? ostap : null), { w: 1.8, h: 1.3, lead: 1.7 })
+  // ── чистильщик ──
+  const shiner = doll(k, CHISTILSHCHIK, SHINER[0], SHINER[1], { sit: true, seat: 0.3, turn: turnTo(SHINER[0], SHINER[1], SHINE[0], SHINE[1]), bow: 30, armL: [70, -10, 40, 0], armR: [70, -10, 40, 0], head: [0, 18, 0] })
+  const brushes = [inHand(k, shiner, 'L', 0, -0.07, 0.03), inHand(k, shiner, 'R', 0, -0.07, 0.03)]
+  for (const b of brushes) k.box(0.1, 0.03, 0.05, k.mat('#2a2018', { rough: 0.9 }), 0, 0, 0, { parent: b })
+  const box = shoeBox(k)
+  k.when((f) => f.shine === '1', box)
+
+  // ── улица Маркса и Энгельса: из-за угла — стекольщик, франт, школьники; уличные голоса; милиционер ──
+  const glazier = doll(k, GLAZIER, ROUND[0][0], ROUND[0][1], { ...STAND })
+  glassBox(k, glazier.torso)
+  k.ball(0.05, k.mat('#a8683e', { rough: 0.7 }), 0, 0, 0, { parent: inHand(k, glazier, 'R', 0, -0.06, 0.05), scale: [1.4, 0.9, 1.9], seg: 9 })
+  const dandy = doll(k, DANDY, ROUND[0][0], ROUND[0][1], { ...STAND })
+  const kidLooks = [SCHOOLBOY, PIONEER_GIRL, SCHOOLBOY]
+  const kids = kidLooks.map((l, i) => {
+    const d = doll(k, l, ROUND[0][0] - 0.5 + i * 0.5, ROUND[0][1] - i * 0.6, { ...STAND })
+    const b = inHand(k, d, i % 2 ? 'L' : 'R', 0, -0.07, 0.04)
+    const bg = k.group(0, -0.05, 0, { parent: b })
+    for (let j = 0; j < 3; j++) k.box(0.15, 0.028, 0.2, k.mat(['#5a3a2a', '#3a4a5a', '#6a5a3a'][j], { rough: 0.8 }), 0, j * 0.028, 0, { parent: bg, ry: j * 6 })
+    k.box(0.02, 0.1, 0.22, k.mat('#2a2018', { rough: 0.9 }), 0, -0.006, 0, { parent: bg })
+    return d
+  })
+  const tochil = doll(k, TOCHILSHCHIK, TOCHIL_AT[0], TOCHIL_AT[1], { ...STAND, turn: -30, armL: [40, -10, 60, -20], armR: ARMS.down })
+  const grind = grinder(k, TOCHIL_AT[0] + 0.75, TOCHIL_AT[1] - 0.15, 10)
+  const ludil = doll(k, LUDILSHCHIK, LUDIL_AT[0], LUDIL_AT[1], { ...STAND, turn: -40, armR: [50, -10, 40, 0] })
+  const braz = brazier(k, LUDIL_AT[0] + 0.55, LUDIL_AT[1] + 0.2)
+  const gazet = doll(k, GAZETCHIK, GAZET_AT[0], GAZET_AT[1], { ...STAND, turn: 30, armR: [150, 10, 30, 0] })
+  const paper = inHand(k, gazet, 'R', 0, -0.05, 0.05, [0, 0, 0])
+  k.plane(0.16, 0.22, k.mat('#ffffff', { map: newsTex(), rough: 1, side: THREE.DoubleSide }), 0, 0.08, 0, { parent: paper })
+  k.box(0.3, 0.24, 0.08, k.mat('#8a7a5a', { rough: 1 }), 0.2, -0.05, 0, { parent: gazet.torso })
+  const police = doll(k, MILITSIONER, POLICE_AT[0], POLICE_AT[1], { ...STAND, turn: -35, armL: ARMS.back, armR: ARMS.back })
+  const street9 = [glazier, dandy, ...kids, tochil, ludil, gazet, police]
+  for (const d of [glazier, dandy, ...kids, ludil, police]) noShadow(d)
+  const fStreet = [
+    follower(k, views.glazier, () => (glazier.root.visible ? glazier : null), { yawMax: 40, w: 2.4, h: 1.7 }),
+    follower(k, views.dandy, () => (dandy.root.visible ? dandy : null), { yawMax: 40, w: 2.2, h: 1.6 }),
+    follower(k, views.kids, () => (kids[1].root.visible ? kids[1] : null), { yawMax: 40, w: 3.0, h: 1.9, down: 0.2 }),
+    follower(k, views.tochil, () => (tochil.root.visible ? tochil : null), { yawMax: 40, w: 2.2, h: 1.6 }),
+    follower(k, views.ludil, () => (ludil.root.visible ? ludil : null), { yawMax: 40, w: 2.0, h: 1.5 }),
+    follower(k, views.gazet, () => (gazet.root.visible ? gazet : null), { yawMax: 40, w: 1.6, h: 1.2 }),
+    follower(k, views.police, () => (police.root.visible ? police : null), { yawMax: 40, w: 1.8, h: 1.3 }),
+  ]
+  for (const [d, id] of [
+    [tochil, 'tochil'],
+    [ludil, 'ludil'],
+    [gazet, 'gazet'],
+  ] as const)
+    k.talker(id, d)
+  // грузовик Мельстроя с шофёром
+  const truck = truckMesh(k)
+  doll(k, MUZHIK, 0.85, 0.35, { sit: true, seat: 0.95, turn: 90, armL: [60, -10, 30, 0], armR: [60, -10, 30, 0] }, { parent: truck })
+  truck.visible = false
+  const puffs = [0, 1, 2].map(() => k.puff('#9a948c', 0.6, 0, 0.5, 0, 0.0))
+  // осколки стекла: «Где-то наверху со звоном высадили стекло»
+  const shardMat = k.mat('#c8dce0', { rough: 0.05, metal: 0.6, transparent: true, opacity: 0.8, side: THREE.DoubleSide })
+  const shards = Array.from({ length: 14 }, (_, i) => {
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(0.06 + (i % 3) * 0.04, 0.05 + (i % 4) * 0.03), shardMat)
+    m.visible = false
+    k.root.add(m)
+    return m
+  })
+  const WIN: V3 = [BAL2.x0 + 9.7 + 0.47, 0.35 + 3.4 + 1.4, -0.1]
+  k.fx('glass', 1.3, (p) => {
+    shards.forEach((s, i) => {
+      s.visible = p < 1
+      const a = i * 2.4
+      const tt = p * 1.3
+      s.position.set(WIN[0] + Math.cos(a) * 0.2 * (1 + tt), WIN[1] - 4.9 * tt * tt + Math.sin(a) * 0.1, WIN[2] + 0.2 + tt * (0.6 + (i % 3) * 0.3))
+      s.rotation.set(tt * (5 + i), tt * (3 + i * 0.5), tt * 2)
+      if (s.position.y < 0.13) s.position.y = 0.13
+    })
+  })
+
+  // ── красноармейцы: взвод в зимних шлемах ──
+  const helmet = budenovka(k, '#6a6656')
+  const gun = rifle(k)
+  const army = Array.from({ length: 8 }, (_, i) => {
+    const d = doll(k, KRASNOARMEETS, 0, 0, { ...STAND, armR: [10, 4, 30, 0], armL: ARMS.down })
+    const hb = helmet.clone()
+    hb.position.y = 0.03 * (KRASNOARMEETS.h / 1.75) - 0.015
+    d.head.add(hb)
+    const r = gun.clone()
+    r.position.set(-0.17, 0.05, -0.08)
+    r.rotation.set(-0.15, 0, 0.08)
+    d.torso.add(r)
+    if (i > 1) noShadow(d)
+    return d
+  })
+  // ── пионеры: два ряда, барабанщик и знаменосец впереди ──
+  const pioneers = Array.from({ length: 9 }, (_, i) => doll(k, i % 2 ? PIONEER_GIRL : PIONEER_BOY, 0, 0, { ...STAND }))
+  pioneers.slice(2).forEach(noShadow)
+  const drummer = pioneers[0]
+  const drum = k.group(0, 0.06, 0.2, { parent: drummer.torso })
+  k.cyl(0.13, 0.13, 0.14, k.mat('#e8e2d2', { rough: 0.6 }), 0, 0, 0, { parent: drum, seg: 16 })
+  for (const y of [0.0, 0.14]) {
+    const hoop = new THREE.Mesh(new THREE.TorusGeometry(0.132, 0.012, 5, 18), k.mat('#c8321f', { rough: 0.6 }))
+    hoop.rotation.x = Math.PI / 2
+    hoop.position.y = y
+    drum.add(hoop)
+  }
+  for (const side of ['L', 'R'] as const) k.cyl(0.006, 0.006, 0.26, k.mat('#c8b080', { rough: 0.6 }), 0, -0.02, 0.06, { parent: inHand(k, drummer, side, 0, -0.04, 0.03), rx: 70, seg: 5 })
+  const bearer = pioneers[1]
+  bearer.set({ armR: [40, 12, 70, 0] })
+  const pole = k.group(-0.24, 0, 0.14, { parent: bearer.root })
+  k.cyl(0.015, 0.015, 2.3, k.mat('#5a4430', { rough: 0.7 }), 0, 0.35, 0, { parent: pole, seg: 6 })
+  const cloth = new THREE.PlaneGeometry(0.9, 0.6, 10, 4)
+  cloth.translate(0.45, -0.3, 0)
+  const base = Float32Array.from(cloth.attributes.position.array)
+  const banner = new THREE.Mesh(cloth, k.mat('#b8261a', { rough: 0.85, side: THREE.DoubleSide }))
+  banner.position.set(0, 2.62, 0)
+  banner.rotation.y = Math.PI / 2
+  pole.add(banner)
+  // ── прохожие: «носили другую одежду, другие шляпы» ──
+  const passerLooks: DollLook[] = [TOWNSMAN, HOUSEWIVES[0], AGENT, TOWNSWOMAN, TRADER_BYVSHY, STALLMAN]
+  const passers = passerLooks.map((l, i) => {
+    const d = doll(k, l, 18 + i * 5, i % 2 ? 1.0 : 1.8, { ...STAND, turn: i % 2 ? 90 : -90 })
+    noShadow(d)
+    return d
+  })
+  // ── битюг в переулке ──
+  const laneG = k.group(-160, 0, ROAD_Z + 0.3)
+  cart(k, 0, 0, { load: 'hay', parent: laneG, ry: 180 })
+  const laneH = beast(k, BITYUG, 4.1, 0, { parent: laneG })
+  laneH.root.rotation.y = Math.PI
+  laneH.walk = 1
+  doll(k, MUZHIK, -1.4, 0, { ...STAND, turn: 90, armL: [40, 0, 40, 0], armR: [40, 0, 40, 0] }, { parent: laneG })
+  laneG.visible = false
+
+  hide(ipp, fyo, ostap, shiner, ...street9, ...army, ...pioneers, ...passers)
+
+  // ── состояния ──
+  const icue = new Cue()
+  const ocue = new Cue()
+  let iSt = ''
+  let oSt = ''
+  let fSt = ''
+  let sSt = ''
+  let crowd3 = false
+  let truckT = -1
+  let armyOn = false
+  let pioOn = false
+  let crowdOn = false
+  let laneT = -1
+  let now = 0
+  let t9 = 0
+  let aliveOn = false
+  /** С какой скоростью куклы пошли в новой позе (для упреждения камеры). */
+  let ippSpeed = 0
+  let ostSpeed = 0
+  let fyoSpeed = 0
+  const walkPath = async (d: Doll, pts: P2[], speed: number, live: () => boolean) => {
+    for (const [x, z] of pts) {
+      if (!live()) return
+      await d.walkTo(x, z, speed)
+    }
+  }
+  const enterIpp = (s: string) => {
+    const id = icue.next()
+    const live = () => icue.live(id)
+    ipp.sway = 0
+    ipp.root.position.y = 0
+    ippSpeed = 0
+    switch (s) {
+      case 'out':
+        // выходит с улицы Ленских событий; рука — к бритому затылку: «чувствуя холод в бритой голове»
+        ipp.place(SIDE3.x0 + 3.0, -7, 0).set({ ...STAND, armL: [150, 24, 150, 0], armR: ARMS.down, head: [0, 6, 0] })
+        void walkPath(ipp, [[SIDE3.x0 + 2.8, 0.9], [SIDE3.x0 - 4, 1.3]], 0.8, live)
+        ippSpeed = 0.8
+        break
+      case 'walk':
+        ipp.place(46, 1.3, -90).set({ ...STAND, armL: ARMS.down, armR: ARMS.down, head: [0, 2, 0] })
+        void walkPath(ipp, [[-8, 1.3]], 0.75, live)
+        ippSpeed = 0.75
+        break
+      case 'stroll':
+        // между столбами: камера не упирается в столб
+        ipp.place(31.5, 1.4, -90).set({ ...STAND, armL: ARMS.back, armR: ARMS.back, head: [0, 0, 0] })
+        void walkPath(ipp, [[24.5, 1.4]], 0.5, live)
+        ippSpeed = 0.5
+        break
+      case 'lost':
+        // «шел бледный, холодный, потерянный»
+        ipp.place(27.5, 1.5, 15).set({ ...STAND, armL: ARMS.down, armR: ARMS.down, head: [0, 12, 0] })
+        ipp.sway = 1.2
+        break
+      case 'cross':
+        ipp.place(26.5, 1.6, 150).set({ ...STAND, armL: ARMS.down, armR: ARMS.down, head: [0, 4, 0] })
+        void walkPath(ipp, [[19.5, 9.5]], 0.8, live)
+        ippSpeed = 0.8
+        break
+      case 'lane':
+        ipp.place(-143, 1.15, 90).set({ ...STAND, armL: ARMS.back, armR: ARMS.back, head: [0, 8, 0] })
+        void walkPath(ipp, [[-126, 1.15]], 0.75, live)
+        ippSpeed = 0.75
+        break
+      case 'tram':
+        // «удивили никогда не виданные им в Старгороде рельсы и трамвайные столбы с проводами»
+        ipp.place(3.4, -4.2, 160).set({ ...STAND, armL: ARMS.down, armR: [20, 10, 30, 0], head: [-10, -22, 0] })
+        break
+      case 'wait':
+        ipp.place(WAIT[0], WAIT[1], 75).set({ ...STAND, armL: ARMS.down, armR: ARMS.down, head: [0, -4, 0] })
+        break
+      case 'hiccup':
+        ipp.place(WAIT[0], WAIT[1], 85).set({ ...STAND, armL: [30, -16, 70, -20], armR: ARMS.down, head: [0, 0, 0] })
+        break
+      case 'sleeves':
+        // возвращается с пустыря (слева, со стороны дома с балконом), чистя на ходу рукава
+        ipp.place(SHINE[0] - 7.5, 1.3, 90).set({ ...STAND, armL: [34, -20, 40, -10], armR: [40, -10, 90, -20], head: [0, -4, 0] })
+        void walkPath(ipp, [[SHINE[0] - 2.2, 1.35]], 0.8, live)
+        ippSpeed = 0.8
+        break
+      case 'run':
+        void walkPath(ipp, [[SHINE[0] - 1.05, SHINE[1] + 0.1]], 2.0, live).then(() => live() && void ipp.pose({ turn: 100, armL: [40, 10, 40, 0], armR: ARMS.down }, 0.4))
+        break
+      case 'arm':
+        // Остап ведёт его под руку — к пивной
+        // (за телеграфным столбом — чтобы он не заслонял их в кадре)
+        ipp.place(SHINE[0] + 2.5, 1.75, 90).set({ ...STAND, armL: [30, -24, 70, 0], armR: [40, 10, 50, -10], head: [-30, 0, 0] })
+        void walkPath(ipp, [[RAZIN_DOOR[0] - 1.6, 1.7]], 0.85, live)
+        ippSpeed = 0.85
+        break
+      case 'pivnaya':
+        ipp.place(RAZIN_DOOR[0] - 0.9, RAZIN_DOOR[1] + 0.7, 160).set({ ...STAND, armL: ARMS.down, armR: ARMS.down, head: [0, -8, 0] })
+        break
+      case 'home':
+        ipp.place(-5, 1.75, -90).set({ ...STAND, armL: ARMS.back, armR: ARMS.back, head: [0, -6, 0] })
+        void walkPath(ipp, [[VICTORY[0] - 0.4, 1.85]], 0.7, live)
+        ippSpeed = 0.7
+        break
+      case 'look':
+        ipp.place(VICTORY[0] - 0.4, 1.85, 175).set({ ...STAND, armL: ARMS.back, armR: ARMS.back, head: [0, -38, 0] })
+        break
+      case 'grab':
+      case 'tug':
+      case 'go':
+        ipp.set({ ...STAND, armL: [62, -14, 34, -10], armR: [58, -18, 42, -14], head: [0, 0, 0] })
+        break
+    }
+  }
+  const enterOstap = (s: string) => {
+    const id = ocue.next()
+    const live = () => ocue.live(id)
+    ostap.root.position.y = 0
+    ostSpeed = 0
+    switch (s) {
+      case 'shine':
+        // «стоял вполоборота, приподняв левую ногу» и «беззаботно мурлыкал «Шимми»»
+        ostap.place(SHINE[0], SHINE[1], 28).set({ ...STAND, lean: -4, armL: [-8, 26, 96, 30], armR: [-8, 26, 96, 30], head: [-14, -6, 4] })
+        break
+      case 'pay':
+        ostap.place(SHINE[0], SHINE[1], 70).set({ ...STAND, armR: [56, 8, 24, 0], armL: [-8, 26, 96, 30], head: [0, 16, 0] })
+        break
+      case 'arm':
+        ostap.place(SHINE[0] + 2.5, 1.25, 90).set({ ...STAND, armR: [30, -24, 70, 0], armL: [-8, 26, 96, 30], head: [20, 0, 0] })
+        void walkPath(ostap, [[RAZIN_DOOR[0] - 1.6, 1.2]], 0.85, live)
+        ostSpeed = 0.85
+        break
+      case 'pivnaya':
+        ostap.place(RAZIN_DOOR[0], RAZIN_DOOR[1] + 0.25, 180).set({ ...STAND, armR: [70, -6, 30, 0], armL: ARMS.down, head: [0, 0, 0] })
+        break
+      case 'home':
+        ostap.place(-5, 1.2, -90).set({ ...STAND, armL: ARMS.back, armR: ARMS.back, head: [0, 4, 0] })
+        void walkPath(ostap, [[VICTORY[0] + 0.45, 1.3]], 0.7, live)
+        ostSpeed = 0.7
+        break
+      case 'look':
+        ostap.place(VICTORY[0] + 0.45, 1.3, -60).set({ ...STAND, armL: ARMS.back, armR: ARMS.back, head: [0, 6, 0] })
+        break
+    }
+  }
+  const enterFyo = (s: string) => {
+    fyoSpeed = 0
+    cello(s === 'carry')
+    fyo.root.position.y = 0
+    switch (s) {
+      case 'carry':
+        fyo.place(FYO_STOP[0] + 3.0, 1.55, -90).set({ ...STAND, armL: [52, -30, 60, -20], armR: [52, -30, 60, -20], head: [0, 4, 0] })
+        void fyo.walkTo(FYO_STOP[0], FYO_STOP[1], 1.0)
+        fyoSpeed = 1.0
+        break
+      default:
+        fyo.set({ ...STAND, armL: [58, -18, 42, -14], armR: [62, -14, 34, -10], head: [0, 0, 0] })
+    }
+  }
+  // кто выходит из-за угла дома с балконом: стекольщик и франт — через улицу (налево и направо),
+  // школьники — бегом мимо Ипполита Матвеевича (если глава открыта посреди — вышедшие раньше уже в пути)
+  const started = { glazier: false, dandy: false, kids: false }
+  const corner: P2 = [ROUND[1][0], ROUND[1][1]]
+  const startGlazier = (z: number) => {
+    started.glazier = true
+    glazier.place(ROUND[0][0], z, 0).set({ ...STAND, armL: [10, 6, 20, 0], armR: [44, -8, 40, 0] })
+    void walkPath(glazier, [corner, [corner[0] - 1.2, 9.5], [corner[0] - 4, 16]], 0.95, () => !crowd3)
+  }
+  const startDandy = (z: number) => {
+    started.dandy = true
+    dandy.place(ROUND[0][0], z, 0).set({ ...STAND, armL: ARMS.back, armR: [20, 10, 50, -10], head: [0, -6, 0] })
+    void walkPath(dandy, [corner, [corner[0] + 2.5, 9.0], [corner[0] + 6, 16]], 1.15, () => !crowd3)
+  }
+  const startKids = () => {
+    started.kids = true
+    kids.forEach((d, i) => {
+      d.place(ROUND[0][0] - 0.4 + i * 0.4, ROUND[0][1] + 1.5 - i * 0.8, 0).set({ ...STAND, head: [0, -10, 0] })
+      void walkPath(
+        d,
+        [
+          [corner[0] - 0.3 + i * 0.35, corner[1] + 0.3 + i * 0.25],
+          [ROUND[2][0], ROUND[2][1] + 0.4 + i * 0.3],
+        ],
+        1.7 + i * 0.1,
+        () => true,
+      )
+    })
+  }
+  const enterStreet = (s: string) => {
+    const order = ['glazier', 'dandy', 'kids']
+    const lvl = order.indexOf(s)
+    glazier.root.visible = lvl >= 0
+    dandy.root.visible = lvl >= 1
+    for (const d of kids) d.root.visible = lvl >= 2
+    if (lvl < 0) {
+      started.glazier = started.dandy = started.kids = false
+      return
+    }
+    if (!started.glazier) startGlazier(lvl === 0 ? ROUND[0][1] : 1.0)
+    if (lvl >= 1 && !started.dandy) startDandy(lvl === 1 ? ROUND[0][1] + 1 : 0.5)
+    if (lvl >= 2 && !started.kids) startKids()
+  }
+  const onlookers = () => {
+    // «Человека три уже стояло поблизости»: стекольщик, франт и газетчик
+    for (const [d, x, z] of [
+      [glazier, TUG_X - 1.5, 2.75],
+      [dandy, TUG_X + 2.3, 2.9],
+      [gazet, TUG_X + 1.7, 3.15],
+    ] as const) {
+      d.root.visible = true
+      d.place(x, z)
+      d.v.turn = turnTo(x, z, TUG_X + 0.65, FYO_STOP[1])
+    }
+  }
+
+  k.flagHooks.push((f) => {
+    const changed = { i: false, o: false, f: false, s: false }
+    const s = I9.includes(f.ipp) ? f.ipp : ''
+    ipp.root.visible = s !== ''
+    if (s !== iSt) {
+      iSt = s
+      changed.i = true
+      if (s) enterIpp(s)
+    }
+    const o = O9.includes(f.ostap) ? f.ostap : ''
+    ostap.root.visible = o !== ''
+    if (o !== oSt) {
+      oSt = o
+      changed.o = true
+      if (o) enterOstap(o)
+    }
+    const fs = F9.includes(f.fyodor) ? f.fyodor : ''
+    fyo.root.visible = fs !== ''
+    chair.group.visible = fs !== ''
+    if (fs !== fSt) {
+      fSt = fs
+      changed.f = true
+      if (fs) enterFyo(fs)
+      if (fs === 'go') {
+        t9 = 0
+        fyoSpeed = 1.25
+        ippSpeed = 1.25
+      }
+    }
+    shiner.root.visible = f.shine === '1'
+    const cries = f.cries === '1'
+    for (const d of [tochil, ludil, gazet, police]) d.root.visible = cries
+    grind.visible = cries
+    braz.visible = cries
+    const st = ['glazier', 'dandy', 'kids'].includes(f.street) ? f.street : ''
+    if (st !== sSt) {
+      sSt = st
+      changed.s = true
+      enterStreet(st)
+    }
+    const c3 = f.crowd3 === '1'
+    if (c3 && !crowd3) {
+      onlookers()
+      changed.s = true
+    }
+    crowd3 = c3
+    if (f.police === 'whistle') void police.pose({ turn: 10, armR: [150, -26, 140, 0], head: [0, -4, 0] }, 0.3)
+    if (f.truck === 'go' && truckT === -1) truckT = now > 0 ? now : -2
+    if (f.truck !== 'go') truckT = -1
+    const a = f.army === 'cross'
+    if (a !== armyOn) {
+      armyOn = a
+      army.forEach((d, i) => {
+        d.root.visible = a
+        if (!a) return
+        const x = 1.2 + (i % 2) * 1.6
+        const z = 6.6 + Math.floor(i / 2) * 1.0
+        d.place(x, z, 180)
+        void d.walkTo(x, z - 42, 1.15)
+      })
+    }
+    const p = f.pioneers === 'march'
+    if (p !== pioOn) {
+      pioOn = p
+      pioneers.forEach((d, i) => {
+        d.root.visible = p
+        if (!p) return
+        const row = i < 2 ? 0 : Math.floor((i - 2) / 2) + 1
+        const x = 9 - row * 1.0
+        const z = i < 2 ? 4.7 + i * 0.8 : 4.6 + ((i - 2) % 2) * 0.9
+        d.place(x, z, 90)
+        void d.walkTo(x + 60, z, 1.05)
+      })
+    }
+    const c = f.crowd === '1'
+    if (c !== crowdOn) {
+      crowdOn = c
+      passers.forEach((d, i) => {
+        d.root.visible = c
+        if (!c) return
+        const z = i % 2 ? 1.0 : 1.85
+        const x0 = 18 + i * 5
+        d.place(x0, z, i % 2 ? 90 : -90)
+        const go = async () => {
+          let dir = i % 2 ? 1 : -1
+          while (crowdOn) {
+            await d.walkTo(clamp(x0 + dir * 11, 8, 50), z, 0.8 + (i % 3) * 0.12)
+            await d.wait(1 + (i % 3))
+            dir = -dir
+          }
+        }
+        void go()
+      })
+    }
+    const ln = f.ipp === 'lane'
+    laneG.visible = ln
+    if (ln && laneT === -1) laneT = now > 0 ? now : -2
+    if (!ln) laneT = -1
+    const on = f.alive === '1'
+    if (aliveOn && !on) {
+      fig.tigers.forEach((m, i) => (m.rotation.y = (i ? -22 : 22) * D2R))
+      fig.cobras.forEach((m) => m.scale.setScalar(0.8))
+    }
+    aliveOn = on
+    // камера может переключиться на этой же строке — виды тех, кого переставили, ставятся сразу, а не в
+    // следующем кадре (у остальных вид уже следует за ними с упреждением — его не трогаем)
+    if (!changed.i && !changed.o && !changed.f && !changed.s) return
+    tick(now, 0)
+    if (changed.i || changed.f) fIpp.snap(now, ippSpeed)
+    if (changed.o) fOst.snap(now, ostSpeed)
+    if (changed.f || changed.i) fFyo.snap(now, fyoSpeed)
+    if (changed.s) for (const fw of fStreet) fw.snap(now)
+  })
+
+  // ── живая игра ──
+  const P = new THREE.Vector3()
+  const Q = new THREE.Vector3()
+  const CQ = new THREE.Quaternion()
+  const tick = (t: number, dt: number) => {
+    now = t
+    t9 += dt
+    // флаги, выставленные до первого кадра, отсчитывают время с первого кадра
+    if (truckT === -2 && t > 0) truckT = t
+    if (laneT === -2 && t > 0) laneT = t
+    // икота: короткий вздрог плечами и головой
+    if (iSt === 'hiccup') {
+      const q = (t * 0.9) % 1
+      const j = q < 0.08 ? Math.sin((q / 0.08) * Math.PI) : 0
+      ipp.root.position.y = j * 0.05
+      ipp.v.headX = -j * 10
+    }
+    if (iSt === 'sleeves') {
+      ipp.v.armR0 = 40 + Math.sin(t * 5) * 16
+      ipp.v.armR2 = 92 + Math.sin(t * 5) * 20
+    }
+    if (iSt === 'stroll') ipp.v.headY = Math.sin(t * 0.6) * 36
+    if (oSt === 'shine') {
+      // мурлычет «Шимми»: голова в такт
+      ostap.v.headZ = 4 + Math.sin(t * 4.4) * 7
+      ostap.v.headY = -14 + Math.sin(t * 0.7) * 10
+    }
+    if (shiner.root.visible) {
+      const b = Math.sin(t * 9)
+      shiner.v.armL0 = 70 + b * 10
+      shiner.v.armR0 = 70 - b * 10
+    }
+    if (gazet.root.visible && !crowd3) gazet.v.armR0 = 150 + Math.sin(t * 2.2) * 14
+    // пара со стулом на улице: рвут стул; уходят, вцепившись в него
+    if (fSt === 'grab' || fSt === 'tug' || fSt === 'go') {
+      let cx = TUG_X + 0.65
+      let cz = FYO_STOP[1]
+      if (fSt === 'go') {
+        cx = Math.min(D_END - 2, TUG_X + 0.65 + t9 * 1.25)
+        cz = FYO_STOP[1] + 0.1
+        ipp.v.turn = 90
+        fyo.v.turn = 90
+        // идут рядом: батюшка ближе к домам, Ипполит Матвеевич — к мостовой (ближе к зрителю)
+        ipp.place(cx, cz + 0.62)
+        fyo.place(cx, cz - 0.62)
+        ipp.root.position.y = Math.abs(Math.sin(t * 6)) * 0.03
+        fyo.root.position.y = Math.abs(Math.cos(t * 6)) * 0.03
+        chair.group.position.set(cx, 0.42, cz)
+        chair.group.rotation.set(0.1, Math.PI / 2, 0)
+      } else {
+        const pull = fSt === 'tug' ? Math.sin(t * 3.1) * 0.13 + Math.sin(t * 7.3) * 0.03 : 0
+        cx += pull
+        ipp.place(cx - 0.66, cz, 90)
+        fyo.place(cx + 0.66, cz, -90)
+        ipp.root.rotation.x = -Math.max(0, -pull) * 1.6
+        fyo.root.rotation.x = -Math.max(0, pull) * 1.6
+        chair.group.position.set(cx, 0.52, cz)
+        chair.group.rotation.set(0.18 + pull * 0.6, 0, 0)
+      }
+    } else {
+      ipp.root.rotation.x = 0
+      fyo.root.rotation.x = 0
+    }
+    // грузовик: въезжает слева, «потрясая город», проходит перекрёсток и скрывается
+    if (truckT >= 0) {
+      const x = 94 + (t - truckT) * 5.2
+      truck.visible = x < 142
+      truck.position.set(x, Math.sin(t * 31) * 0.012, 6.6)
+      puffs.forEach((p, i) => {
+        const q = (t * 1.6 + i / 3) % 1
+        p.visible = truck.visible
+        p.position.set(x - 2.8 - q * 1.6, 0.4 + q * 0.6, 6.95)
+        p.material.opacity = 0.35 * (1 - q)
+        p.scale.setScalar(0.4 + q * 0.9)
+      })
+    } else {
+      truck.visible = false
+      for (const p of puffs) p.visible = false
+    }
+    // битюг в переулке
+    if (laneT >= 0) laneG.position.x = -146.5 + (t - laneT) * 1.3
+    // барабан и знамя пионеров
+    if (pioOn) {
+      const beat = Math.sin(t * 9)
+      drummer.v.armL0 = 46 + Math.max(0, beat) * 24
+      drummer.v.armR0 = 46 + Math.max(0, -beat) * 24
+      const pos = cloth.attributes.position
+      for (let i = 0; i < pos.count; i++) {
+        const x = base[i * 3]
+        const y = base[i * 3 + 1]
+        pos.setXYZ(i, x, y, Math.sin(x * 4 - t * 3.4 + y) * 0.06 * (x / 0.9))
+      }
+      pos.needsUpdate = true
+      cloth.computeVertexNormals()
+    }
+    // «Тигры ласково размахивали хвостами, кобры радостно сокращались»
+    if (aliveOn) {
+      fig.tigers.forEach((m, i) => (m.rotation.y = (i ? -22 : 22) * D2R + Math.sin(t * 2.2 + i) * 0.1))
+      fig.cobras.forEach((m, i) => m.scale.set(0.8, 0.8 * (1 + Math.sin(t * 3 + i * 1.3) * 0.07), 0.8))
+    }
+    // виды, следующие за предметами и парами
+    if (chair.group.visible) {
+      chair.group.updateMatrixWorld(true)
+      chair.group.getWorldPosition(P)
+      Q.set(0, 0.5, 0).applyQuaternion(chair.group.getWorldQuaternion(CQ))
+      views.chair.at = [P.x + Q.x, P.y + Q.y, P.z + Q.z]
+    }
+    if (ipp.root.visible && (fSt === 'grab' || fSt === 'tug' || fSt === 'go')) {
+      const lead = fSt === 'go' ? 1.25 * 1.7 : 0
+      const mx = (ipp.root.position.x + fyo.root.position.x) / 2 + lead
+      const mz = (ipp.root.position.z + fyo.root.position.z) / 2
+      views.grab.at = [mx, 1.15, mz]
+      views.crowd3.at = [mx, 1.1, mz + 0.6]
+    }
+    if (oSt === 'arm' || oSt === 'home') {
+      const lead = 0.85 * 1.7 * (oSt === 'arm' ? 1 : -1)
+      views.arm.at = [(ipp.root.position.x + ostap.root.position.x) / 2 + lead, 1.25, (ipp.root.position.z + ostap.root.position.z) / 2]
+    }
+    if (pioOn) views.pioneers.at = [pioneers[4].root.position.x + 1.2, 1.0, 5.0]
+    // отец Федор со стулом идёт к Ипполиту Матвеевичу и останавливается перед ним — кадр там, где он встанет
+    if (fSt === 'carry') views.neznak.at = [FYO_STOP[0] - 0.2, 1.4, FYO_STOP[1]]
+  }
+  k.anim(tick)
+}
+
+
 // ───────────── свет ─────────────
 
 const times: Record<string, TimePreset> = {
@@ -1745,13 +2918,49 @@ const views: Record<string, View3D> = {
   plate1: { at: [PLATE1[0] + 3.5, PLATE1[1] - 0.6, 1.0], w: 9, h: 4.5, yaw: 0 },
   plate2: { at: [PLATE2[0] - 0.3, 2.3, 1.6], w: 4.6, h: 3.4, yaw: -12 },
   lenskih: { at: [PLATE3[0] + 1.5, 2.6, 0], w: 12, h: 6.2, yaw: 8 },
-  corner: { at: [SIDE3.x1 + 1.2, 1.3, 1.6], w: 6, h: 3.4 },
+  corner: { at: [SIDE3.x1 + 0.6, 1.3, 1.6], w: 6, h: 3.4 },
   gubplan: { at: [GUB.x0 + GUB.w / 2, 7.0, 0], w: 30, h: 15 },
   tigers: { at: [GUB.x0 + GUB.w / 2, 11.6, 0.6], w: 15.5, h: 5.2, pitch: -2 },
   tram: { at: [2, 3.5, -8], w: 14, h: 8, yaw: 0 },
   stargiko: { at: [6, 2.5, 2.2], w: 20, h: 8 },
   balcony: { at: [44, 4.5, 0.5], w: 18, h: 9 },
   pivnaya: { at: [75.5, 2.4, 1.2], w: 12, h: 5.4 },
+  // ── гл. IX ── (виды на кукол следуют за ними)
+  ipp: { at: [55, 1.6, 1], w: 1.7, h: 1.25 },
+  water: { at: [17, 0.1, CURB_Z + 0.3], w: 3.2, h: 1.5, pitch: 18, yaw: -52 },
+  capel: { at: [43.5, 6.3, 1.4], w: 5.2, h: 3.6, pitch: -4 },
+  sparrows: { at: [24.6, 0.06, 5.35], w: 1.05, h: 0.62, pitch: 14 },
+  roofs: { at: [14, 8.5, -8], w: 40, h: 15, pitch: 12 },
+  bityug: { at: [0, 1.3, 7.4], w: 10, h: 4.4 },
+  notices: { at: [21.0, 1.85, CURB_Z - 0.2], w: 1.25, h: 1.05 },
+  army: { at: [2.2, 1.4, 4.4], w: 14, h: 6.2 },
+  passers: { at: [31, 1.5, 2.4], w: 15, h: 6 },
+  lane: { at: [-138, 1.5, 3.0], w: 13, h: 6, yaw: 8 },
+  ice: { at: [-132.4, 0.25, 3.2], w: 4.4, h: 2.4, pitch: 28 },
+  colors: { at: [26, 3.8, 0.5], w: 30, h: 10 },
+  kalancha: { at: [16, 21, -38], w: 12, h: 17, pitch: 6 },
+  rails: { at: [2, 0.3, -2.2], w: 4.4, h: 2.5, pitch: 22 },
+  marx: { at: [110.5, 2.6, 0.5], w: 18, h: 7.6, yaw: 10 },
+  glazier: { at: [ROUND[1][0], 1.4, ROUND[1][1]], w: 1.9, h: 1.4 },
+  dandy: { at: [ROUND[1][0], 1.5, ROUND[1][1]], w: 1.7, h: 1.25 },
+  kids: { at: [ROUND[1][0], 1.0, ROUND[1][1]], w: 2.6, h: 1.6 },
+  neznak: { at: [FYO_STOP[0], 1.5, FYO_STOP[1]], w: 1.7, h: 1.25 },
+  chair: { at: [FYO_STOP[0] - 0.36, 0.8, FYO_STOP[1]], w: 1.4, h: 1.1, yaw: -20 },
+  tochil: { at: [TOCHIL_AT[0], 1.5, TOCHIL_AT[1]], w: 2.2, h: 1.6 },
+  ludil: { at: [LUDIL_AT[0], 1.3, LUDIL_AT[1]], w: 2.0, h: 1.5 },
+  gazet: { at: [GAZET_AT[0], 1.2, GAZET_AT[1]], w: 1.6, h: 1.2 },
+  window: { at: [BAL2.x0 + 10.1, 5.0, 0.6], w: 4.4, h: 3.3, pitch: -6 },
+  truck: { at: [111, 1.8, 6], w: 18, h: 7 },
+  police: { at: [POLICE_AT[0], 1.5, POLICE_AT[1]], w: 1.8, h: 1.3 },
+  grab: { at: [TUG_X + 0.65, 1.1, FYO_STOP[1]], w: 3.4, h: 2.3 },
+  crowd3: { at: [TUG_X + 0.65, 1.1, FYO_STOP[1] + 0.6], w: 7, h: 3.8 },
+  go: { at: [109.5, 1.3, 1.6], w: 12, h: 5.4 },
+  shoes: { at: [SHINE[0] + 0.12, 0.2, SHINE[1] + 0.2], w: 1.3, h: 0.85, pitch: 16 },
+  arm: { at: [SHINE[0] + 2, 1.3, 1.5], w: 2.6, h: 1.8 },
+  phoenix: { at: [PHX.x0 + PHX.w / 2, 3.4, 0.8], w: 17, h: 7.4 },
+  pioneers: { at: [12, 1.0, 5], w: 12, h: 5 },
+  gubhome: { at: [GUB.x0 + GUB.w / 2, 2.0, 2.4], w: 11, h: 6 },
+  victory: { at: [VICTORY[0], VICTORY[1], VICTORY[2]], w: 3.4, h: 3.8, pitch: -22 },
 }
 
 export const stargorod3d: Scene3D = {
@@ -1759,14 +2968,18 @@ export const stargorod3d: Scene3D = {
   title: 'Старгород',
   fov: 30,
   shadow: { center: [-147, 0, 1], size: 26 },
-  cast: [OSTAP, BESPRIZORNY, AGENT, SLESAR, TRADER_OLD, TRADER_WOMAN, TRADER_BYVSHY, TRADER_BOOTS, STALLMAN, ...HOUSEWIVES, MUZHIK, TOWNSMAN, TOWNSWOMAN],
+  cast: [
+    OSTAP, BESPRIZORNY, AGENT, SLESAR, TRADER_OLD, TRADER_WOMAN, TRADER_BYVSHY, TRADER_BOOTS, STALLMAN, ...HOUSEWIVES, MUZHIK, TOWNSMAN, TOWNSWOMAN,
+    // гл. IX
+    IPPOLIT_BALD_COAT, FYODOR_COAT, OSTAP_VEST, GLAZIER, DANDY, SCHOOLBOY, PIONEER_GIRL, PIONEER_BOY, KRASNOARMEETS, MILITSIONER, TOCHILSHCHIK, LUDILSHCHIK, GAZETCHIK, CHISTILSHCHIK,
+  ],
   beasts: [BITYUG, { kind: 'horse', coat: '#7a5a3a', mane: '#2a1e14' }, { kind: 'horse', coat: '#c8b89a', mane: '#6a5a44' }],
   defaultTime: 'day',
   times,
   build(k) {
     placeA(k)
     placeB(k)
-    placeC(k)
+    const fig = placeC(k)
     people(k, views)
     // капель со стрех: губплан, Старгико, столовая, дом с балконом, деревянные дома окраины
     const spots: V3[] = []
@@ -1778,6 +2991,9 @@ export const stargorod3d: Scene3D = {
     for (let i = 0; i < 6; i++) spots.push([-152 + i * 1.1, 3.0, 0.6])
     for (let i = 0; i < 7; i++) spots.push([-142.2 + i * 1.15, 3.0, 0.6])
     capel(k, spots, WALK_H + 0.01)
+    // гл. IX — после всего прежнего
+    placeD(k)
+    chapter9(k, views, fig)
     cameraRig(k, times, { refDist: 30, refZ: 2, shadowCenter: [-147, 0, 1], follow: true, followZ: -2 })
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(stargorod3d.hotspots)) k.ball(0.03, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
@@ -1791,6 +3007,12 @@ export const stargorod3d: Scene3D = {
     plate1: [PLATE1[0], PLATE1[1], PLATE1[2] + 0.05],
     plate2: [PLATE2[0], PLATE2[1], PLATE2[2] + 0.05],
     stalls: [STALL_X[1], 2.2, STALL_Z + 1.0],
+    // гл. IX
+    notices: [21.0, 1.85, CURB_Z - 0.2],
+    gubplan: [GUB.x0 + GUB.w / 2, GUB.plinth + GUB.h1 + GUB.h2 + 1.0, 1.3],
+    rails: [2.76, 0.04, 0.4],
+    chair: [FYO_STOP[0] - 0.36, 0.85, FYO_STOP[1] + 0.05],
+    shoes: [SHINE[0] + 0.05, 0.08, SHINE[1] + 0.12],
   },
 }
 
