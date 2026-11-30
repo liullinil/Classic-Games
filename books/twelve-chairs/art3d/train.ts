@@ -16,15 +16,28 @@
 //   tell   = velvet («бархатный голос» рассказывает) | teller («новый исполнитель», толкаясь локтями)
 //   out    = fields (поля, по умолчанию) | bridge (фермы моста, внизу река) | town (дома и огороды)
 //   stop   = 1 — поезд стоит (за окном ничего не движется, искр нет)
+// Подход к Москве (глава XVI; мир за окном — parts/approach.ts):
+//   out    = dacha (дачи, хвоя, коровы на насыпи, платформа «МАЛАХОВКА») | yard (шлак, пути, стрелки с фонарями-
+//            «топориками», семафоры «разевают рты», маневровый паровоз, стрелочник с рожком) | corridor (коридор
+//            порожних составов у самого окна) | depot (поворотный круг, паровоз, стойла, деповцы) | perron (асфальтовый
+//            перрон Рязанского вокзала, «МОСКВА»; поезд стоит); скорость поезда — по участку, плавно
+//   pass   = moscow — пассажиры смотрят в окна «с видом знатоков» (средний отсек свободен)
+//   pair   = window (Ипполит Матвеевич и Остап у открытого окна среднего отсека, «напирая друг на друга») |
+//            talk (вполоборота друг к другу) | ache («царство зубной боли»)
+//   win    = open — окно среднего отсека опущено;   eaten = 1 — на столиках объедки и «Старгородская правда»
+//   dream  = museum — мечта о музее мебели: «многоверстный коридор» со стульями (вид dream; время dream)
 // Эффекты: laugh — «весь вагон надсаживается от смеха», чайники бряцают, цыплята летают на верхних полках;
-//          switch — поезд «прорезает стрелку»: толчок, чайники бряцают, кульки подпрыгивают.
+//          switch — поезд «прорезает стрелку»: толчок, чайники бряцают, кульки подпрыгивают;
+//          brake — «От резкого торможения хрустнули поездные суставы»: вагон бросает вперёд, всё бряцает.
 
 import * as THREE from 'three'
 import type { Scene3D, TimePreset } from '../../../src/stage3d/diorama'
 import { ARMS, doll, type Doll, type DollLook, type Pose } from '../../../src/stage3d/doll'
 import { wall, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { canvasTex, planks, roofTin, softDisc, speckle, stains } from '../../../src/stage3d/textures'
-import { FYODOR_COAT_SHORT, PASS_BABA, PASS_LAD, PASS_MUZHIK, PASS_NEPMAN, PASS_WOMAN, PASS_WORKER, TELLER, VELVET } from './cast/ch04'
+import { IPPOLIT_BALD_HAT, OSTAP_DANDY } from './cast'
+import { CONDUCTOR, FYODOR_COAT_SHORT, PASS_BABA, PASS_LAD, PASS_MUZHIK, PASS_NEPMAN, PASS_WOMAN, PASS_WORKER, PORTER, TELLER, VELVET } from './cast/ch04'
+import { approachWorld, COW, COW2, dreamCorridor, pair, remains, rollApproach, setLocoPlace, walkDream, type Approach } from './parts/approach'
 import { basket, bundle, chickenCone, egg, kettle, newsTex, seatLegs, suitcase, tintDoll } from './parts/luggage'
 import { CAR_FLOOR } from './parts/rail'
 
@@ -264,6 +277,10 @@ interface Car {
   lanterns: { glass: THREE.Mesh[]; light: THREE.PointLight }[]
   wheels: THREE.Group[]
   ballast: THREE.Texture
+  /** Стёкла окон по отсекам, перемычки и опущенная рама (видна, когда окно открыто). */
+  panes: THREE.Mesh[]
+  bars: THREE.Mesh[]
+  lowered: THREE.Object3D[]
 }
 
 function car(k: Kit): Car {
@@ -295,6 +312,7 @@ function car(k: Kit): Car {
   k.box(L - 1.0, 0.08, 1.5, roofM, 0, H + 0.62, -0.1, { parent: g })
   k.box(L + 1.0, 0.24, 1.9, k.mat('#1e1c1a', { rough: 0.7, metal: 0.2 }), 0, -0.4, 0, { parent: g })
   for (const bx of [-4.6, 4.6]) k.box(2.6, 0.3, 1.7, k.mat('#1e1c1a', { rough: 0.7, metal: 0.2 }), bx, -0.86, 0, { parent: g })
+  k.box(L, 0.44, 0.08, dark, 0, H, ZW - 0.04, { parent: g })
 
   // отсеки
   const bench = k.mat('#7a5634', { rough: 0.55 })
@@ -333,7 +351,6 @@ function car(k: Kit): Car {
     k.box(WIN.w + 0.12, 0.06, 0.1, winFrame, xc, WIN.y0 - 0.06, ZW + 0.03, { parent: g })
     k.box(WIN.w + 0.12, 0.06, 0.08, winFrame, xc, WIN.y0 + WIN.h, ZW + 0.02, { parent: g })
     for (const s of [-1, 1]) k.box(0.06, WIN.h, 0.08, winFrame, xc + s * (WIN.w / 2 + 0.03), WIN.y0, ZW + 0.02, { parent: g })
-    k.box(WIN.w, 0.04, 0.05, winFrame, xc, WIN.y0 + WIN.h * 0.55, ZW + 0.01, { parent: g })
     k.box(WIN.w + 0.02, 0.18, 0.04, blind, xc, WIN.y0 + WIN.h - 0.18, ZW + 0.05, { parent: g })
   }
   // торцевой закуток: схема дорог на дальней стене, бачок с водой
@@ -344,9 +361,17 @@ function car(k: Kit): Car {
   k.cyl(0.02, 0.02, 0.1, k.mat('#c9a24a', { rough: 0.3, metal: 0.8 }), -5.75, 1.05, -1.15, { parent: g, rz: 90 })
   k.bake(g)
 
-  // стёкла окон
+  // стёкла окон; у каждого — опущенная рама (верхний брусок у подоконника), видна, когда окно открыто
   const glass = k.mat('#a8b6ba', { rough: 0.05, metal: 0.3, transparent: true, opacity: 0.14 })
-  for (const xc of BAYS) k.plane(WIN.w, WIN.h, glass, xc, WIN.y0 + WIN.h / 2, ZW - 0.04, { parent: rock })
+  const panes = BAYS.map((xc) => k.plane(WIN.w, WIN.h, glass, xc, WIN.y0 + WIN.h / 2, ZW - 0.04, { parent: rock }))
+  const lowered = BAYS.map((xc) => {
+    const b = k.box(WIN.w, 0.05, 0.035, winFrame, xc, WIN.y0 + 0.01, ZW - 0.05, { parent: rock })
+    b.visible = false
+    return b
+  })
+  // перемычка окна — отдельно (у опущенного окна её нет)
+  const winBar = k.mat('#5a3e26', { rough: 0.55 })
+  const bars = BAYS.map((xc) => k.box(WIN.w, 0.04, 0.05, winBar, xc, WIN.y0 + WIN.h * 0.55, ZW + 0.01, { parent: rock }))
 
   // свечные фонари на перегородках у прохода
   const lanterns: Car['lanterns'] = []
@@ -387,12 +412,14 @@ function car(k: Kit): Car {
   k.plane(60, 3.0, k.mat('#ffffff', { map: ballast, rough: 1 }), 0, RAIL - 0.16, 0, { rx: -90 })
   const railM = k.mat('#8a867e', { rough: 0.3, metal: 0.85 })
   for (const s of [-1, 1]) k.box(60, 0.12, 0.07, railM, 0, RAIL - 0.12, s * 0.76, {})
-  return { rock, lanterns, wheels, ballast }
+  return { rock, lanterns, wheels, ballast, panes, bars, lowered }
 }
 
 // ───────────── мир за окном ─────────────
 
 interface Outside {
+  /** Поле — равнина вровень с путём (на подходе к Москве его заменяют луг под насыпью, шлак, асфальт). */
+  groundPlane: THREE.Mesh
   groundM: THREE.MeshStandardMaterial
   ground: { night: THREE.Texture; day: THREE.Texture }
   farM: THREE.MeshBasicMaterial
@@ -410,7 +437,7 @@ function outside(k: Kit): Outside {
   // поле: длинная плоскость, фактура едет
   const ground = { night: scroller(fieldTex('night'), 24, 6), day: scroller(fieldTex('day'), 24, 6) }
   const groundM = k.mat('#ffffff', { map: ground.night, rough: 1 })
-  k.plane(400, 140, groundM, 0, GROUND, -72, { rx: -90, receive: true })
+  const groundPlane = k.plane(400, 140, groundM, 0, GROUND, -72, { rx: -90, receive: true })
   // даль: лес и деревня на заднике
   const far = { night: scroller(farTex('night'), 2, 1), day: scroller(farTex('day'), 2, 1) }
   const farM = k.glow('#ffffff', 1, far.night)
@@ -493,7 +520,7 @@ function outside(k: Kit): Outside {
     k.root.add(s)
     sparks.push({ s, ph: (i * 0.618) % 1, z: -1.9 - (i % 5) * 0.45 })
   }
-  return { groundM, ground, farM, far, movers, semLamps, sparks, bridge, town, fields, river: riverT }
+  return { groundPlane, groundM, ground, farM, far, movers, semLamps, sparks, bridge, town, fields, river: riverT }
 }
 
 // ───────────── скарб на полках и столиках ─────────────
@@ -502,12 +529,17 @@ interface Stuff {
   kettles: THREE.Group[]
   cones: THREE.Group[]
   rest: { o: THREE.Object3D; y: number }[]
+  /** Снедь на столиках (яйца, маслины, цыплёнок) и объедки трёх дней пути (гл. XVI). */
+  food: THREE.Group
+  remains: THREE.Group
 }
 
 function stuff(k: Kit, rock: THREE.Group): Stuff {
   const kettles: THREE.Group[] = []
   // неподвижное (узлы, чемоданы, снедь на столиках) — запекается одним куском
   const still = k.group(0, 0, 0, { parent: rock })
+  const food = k.group(0, 0, 0, { parent: rock })
+  const left = k.group(0, 0, 0, { parent: rock })
   const cones: THREE.Group[] = []
   const shelfY = SHELF3 + 0.04
   const kc = ['#b87a3a', '#3a5a7a', '#d8d2c0', '#b87a3a', '#5a6a4a', '#d8d2c0']
@@ -525,19 +557,24 @@ function stuff(k: Kit, rock: THREE.Group): Stuff {
     }
     // на столике: яйца, маслины на газете, бутылка, кружка
     const tz = ZW + 0.22
-    const paper = k.plane(0.34, 0.26, k.mat('#ffffff', { map: newsTex(), rough: 1 }), xc - 0.06, TABLE + 0.037, tz + 0.02, { parent: still, rx: -90, rz: 8 + i * 13, cast: false })
+    const paper = k.plane(0.34, 0.26, k.mat('#ffffff', { map: newsTex(), rough: 1 }), xc - 0.06, TABLE + 0.037, tz + 0.02, { parent: food, rx: -90, rz: 8 + i * 13, cast: false })
     void paper
-    for (let j = 0; j < 3; j++) egg(k, still, xc - 0.12 + j * 0.06, TABLE + 0.035, tz + 0.05 + (j % 2) * 0.04, j === 1)
-    for (let j = 0; j < 7; j++) k.ball(0.012, k.mat('#2a2a1c', { rough: 0.3 }), xc + 0.02 + (j % 4) * 0.025, TABLE + 0.05, tz - 0.04 + Math.floor(j / 4) * 0.025, { parent: still, cast: false, scale: [1, 0.8, 1.3] })
+    for (let j = 0; j < 3; j++) egg(k, food, xc - 0.12 + j * 0.06, TABLE + 0.035, tz + 0.05 + (j % 2) * 0.04, j === 1)
+    for (let j = 0; j < 7; j++) k.ball(0.012, k.mat('#2a2a1c', { rough: 0.3 }), xc + 0.02 + (j % 4) * 0.025, TABLE + 0.05, tz - 0.04 + Math.floor(j / 4) * 0.025, { parent: food, cast: false, scale: [1, 0.8, 1.3] })
     if (i % 2 === 0) k.cyl(0.03, 0.03, 0.22, k.mat('#2a3a24', { rough: 0.15, metal: 0.2 }), xc + 0.2, TABLE + 0.035, tz - 0.06, { parent: still, seg: 8 })
     else k.cyl(0.035, 0.03, 0.09, k.mat('#d8e2de', { rough: 0.05, transparent: true, opacity: 0.45 }), xc + 0.18, TABLE + 0.035, tz - 0.05, { parent: rock })
     // жареный цыплёнок на газете — у среднего отсека
-    if (i === 1) k.ball(0.07, k.mat('#8a6440', { rough: 0.5 }), xc - 0.02, TABLE + 0.08, tz + 0.02, { parent: still, scale: [1.2, 0.8, 1] })
+    if (i === 1) k.ball(0.07, k.mat('#8a6440', { rough: 0.5 }), xc - 0.02, TABLE + 0.08, tz + 0.02, { parent: food, scale: [1.2, 0.8, 1] })
+    // «Все цыплята, яйца и маслины съедены»; у среднего отсека — «Старгородская правда» в масляных пятнах
+    remains(k, left, xc + 0.1, TABLE + 0.037, tz + 0.02, i === 2)
   })
   k.bake(still)
+  k.bake(food)
+  k.bake(left)
+  left.visible = false
   for (const c of cones) c.scale.setScalar(1.25)
   const rest = [...kettles, ...cones].map((o) => ({ o, y: o.position.y }))
-  return { kettles, cones, rest }
+  return { kettles, cones, rest, food, remains: left }
 }
 
 // ───────────── люди ─────────────
@@ -576,7 +613,7 @@ interface Person {
   chicken?: THREE.Object3D
 }
 
-function people(k: Kit, C: Car, S: Stuff): void {
+function people(k: Kit, C: Car, S: Stuff): Person[] {
   let clock = 0
   let stopped = false
   k.anim((t) => (clock = t))
@@ -636,25 +673,28 @@ function people(k: Kit, C: Car, S: Stuff): void {
   let tell = ''
   const show = (mode: string) => {
     const on = mode !== ''
-    for (const p of persons) p.d.root.visible = on && (mode !== 'day' || p.seat.role !== 'eater')
+    const daylike = mode === 'day' || mode === 'moscow'
+    // «moscow» (гл. XVI): средний отсек свободен — там у окна концессионеры; остальные смотрят в окна
+    for (const p of persons) p.d.root.visible = on && (!daylike || p.seat.role !== 'eater') && !(mode === 'moscow' && p.seat.bay === 2)
     for (const d of extra) d.root.visible = on
     for (const d of sleepers) d.root.visible = mode === 'night' || mode === 'sleep'
     for (const p of persons) {
       p.d.set(p.base)
       p.d.life = mode === 'sleep' ? 0.2 : 1
       if (mode === 'sleep') p.d.set({ bow: 22, head: [0, 30, 10] })
+      if (mode === 'moscow') p.d.set({ head: [p.seat.side > 0 ? -50 : 50, -4, 0] })
       if (p.chicken) p.chicken.visible = mode === 'night'
     }
   }
   k.flagHooks.push((f) => {
-    const mode = ['night', 'day', 'sleep'].includes(f.pass) ? f.pass : ''
+    const mode = ['night', 'day', 'sleep', 'moscow'].includes(f.pass) ? f.pass : ''
     if (mode !== pass) {
       pass = mode
       show(mode)
     }
     fy.root.visible = f.fyodor === '1'
     tell = ['velvet', 'teller'].includes(f.tell) ? f.tell : ''
-    const out = ['bridge', 'town'].includes(f.out) ? f.out : 'fields'
+    const out = ['bridge', 'town', 'dacha', 'yard', 'corridor', 'depot', 'perron'].includes(f.out) ? f.out : 'fields'
     O.fields.visible = out === 'fields'
     O.bridge.visible = out === 'bridge'
     O.town.visible = out === 'town'
@@ -670,6 +710,10 @@ function people(k: Kit, C: Car, S: Stuff): void {
   k.fx('switch', 1.4, (p) => {
     if (p < 0.03) jolt = clock
   })
+  let brakeAt = -10
+  k.fx('brake', 2.2, (p) => {
+    if (p < 0.03) brakeAt = clock
+  })
 
   // ── живая игра ──
   const rockRest = rock.position.clone()
@@ -677,7 +721,9 @@ function people(k: Kit, C: Car, S: Stuff): void {
     const lg = t - laughAt
     const laugh = lg >= 0 && lg < 2.6 ? Math.pow(Math.sin((lg / 2.6) * Math.PI), 0.6) : 0
     const jg = t - jolt
-    const jk = jg >= 0 && jg < 1.4 ? Math.exp(-jg * 3) * Math.sin(jg * 26) : 0
+    const bg = t - brakeAt
+    // торможение: вагон бросает вперёд и трясёт сильнее, чем на стрелке
+    const jk = (jg >= 0 && jg < 1.4 ? Math.exp(-jg * 3) * Math.sin(jg * 26) : 0) + (bg >= 0 && bg < 2.2 ? 2.2 * Math.exp(-bg * 2) * Math.sin(bg * 18) : 0)
     // вагон качается; на стрелке — толчок
     const moving = stopped ? 0 : 1
     rock.rotation.z = moving * (Math.sin(t * 1.3) * 0.004 + Math.sin(t * 3.1) * 0.0015) + jk * 0.012
@@ -756,6 +802,7 @@ function people(k: Kit, C: Car, S: Stuff): void {
       fy.v.headX = 6 - laugh * 14
     }
   })
+  return persons
 }
 
 // ───────────── свет ─────────────
@@ -809,6 +856,37 @@ const times: Record<string, TimePreset> = {
     clouds: { color: '#fffaf0', opacity: 0.5 },
     vignette: 0.36,
   },
+  // гл. XVI: утро последнего часа перед Москвой — солнце сбоку-спереди, дачи освещены
+  forenoon: {
+    sky: ['#9eb0ba', '#d2d6ca', '#eee6ce'],
+    sun: { dir: [0.5, 0.7, 0.5], color: '#fff2d8', power: 3.0 },
+    hemi: { sky: '#e2e6e2', ground: '#7d6c56', power: 1.45 },
+    fog: { color: '#dcd6c4', density: 0.005 },
+    exposure: 1.26,
+    sat: 0.44,
+    clouds: { color: '#fffaf0', opacity: 0.5 },
+    vignette: 0.36,
+  },
+  // «коридор между порожними составами»: солнце заслонено
+  shade: {
+    sky: ['#7e8a90', '#a6a8a0', '#c4bea8'],
+    sun: { dir: [0.5, 0.7, 0.5], color: '#d8d4c8', power: 0.9 },
+    hemi: { sky: '#c4c6c0', ground: '#7a705c', power: 2.4 },
+    fog: { color: '#9a9890', density: 0.02 },
+    exposure: 1.6,
+    sat: 0.38,
+    vignette: 0.45,
+  },
+  // мечта о музее мебели (гл. XVI): светлая дымка, «многоверстный» коридор тает вдали
+  dream: {
+    sky: ['#e8dcc4', '#efe4cc', '#f4ead4'],
+    sun: { dir: [-0.3, 0.8, 0.5], color: '#fff6e4', power: 1.6 },
+    hemi: { sky: '#f6eedc', ground: '#a89070', power: 1.6 },
+    fog: { color: '#efe4cc', density: 0.022 },
+    exposure: 1.3,
+    sat: 0.38,
+    vignette: 0.62,
+  },
 }
 
 let O: Outside
@@ -818,14 +896,49 @@ export const train3d: Scene3D = {
   title: 'Бесплацкартный вагон',
   fov: 32,
   shadow: { center: [0, 1.0, -0.6], size: 8 },
-  cast: [FYODOR_COAT_SHORT, VELVET, TELLER, PASS_BABA, PASS_LAD, PASS_MUZHIK, PASS_WOMAN, PASS_WORKER, PASS_NEPMAN],
+  cast: [FYODOR_COAT_SHORT, VELVET, TELLER, PASS_BABA, PASS_LAD, PASS_MUZHIK, PASS_WOMAN, PASS_WORKER, PASS_NEPMAN, OSTAP_DANDY, IPPOLIT_BALD_HAT, CONDUCTOR, PORTER],
+  beasts: [COW, COW2],
   defaultTime: 'night',
   times,
   build(k) {
     const C = car(k)
     O = outside(k)
     const S = stuff(k, C.rock)
-    people(k, C, S)
+    const persons = people(k, C, S)
+    void persons
+    // ── глава XVI: подход к Москве ──
+    const D = { ZW, BAYS, BW, WIN, TABLE, RAIL, GROUND, XE, H }
+    const A: Approach = approachWorld(k, D)
+    const P2 = pair(k, C.rock, D)
+    const DR = dreamCorridor(k)
+    let speedTo = SPEED
+    let outMode = ''
+    k.flagHooks.push((f) => {
+      outMode = f.out ?? ''
+      A.dacha.visible = outMode === 'dacha'
+      // после коридора порожних составов — и пути узла, и депо с поворотным кругом; паровоз — на круге
+      A.yard.visible = outMode === 'yard' || outMode === 'depot'
+      setLocoPlace(A, outMode === 'depot')
+      A.corridor.visible = outMode === 'corridor'
+      A.depot.visible = outMode === 'depot'
+      A.perron.visible = outMode === 'perron'
+      O.groundPlane.visible = !['dacha', 'yard', 'depot', 'perron', 'corridor'].includes(outMode)
+      // скорость: на дачах — ходко, у узла — тише, у перрона — стоп
+      speedTo = f.stop === '1' || outMode === 'perron' ? 0 : ({ dacha: 6, yard: 5, corridor: 5, depot: 3.5 } as Record<string, number>)[outMode] ?? SPEED
+      P2.set(['window', 'talk', 'ache'].includes(f.pair ?? '') ? f.pair! : '')
+      const open = f.win === 'open'
+      C.panes[2].visible = C.bars[2].visible = !open
+      C.lowered[2].visible = open
+      const eaten = f.eaten === '1'
+      S.food.visible = !eaten
+      S.remains.visible = eaten
+      const dream = f.dream === 'museum'
+      DR.group.visible = DR.walker.root.visible = dream
+    })
+    k.anim((t) => {
+      if (DR.group.visible) walkDream(DR, t)
+    })
+    void outMode
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(train3d.hotspots)) k.ball(0.025, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
     const fill = point(k, [0, 1.9, 3.4], '#ffd6a8', 2.6, 12, 1.1)
@@ -849,9 +962,13 @@ export const train3d: Scene3D = {
       O.farM.needsUpdate = true
       for (const l of O.semLamps) l.visible = kind === 'night'
     })
-    k.anim((t) => {
-      const v = stopped ? 0 : SPEED
-      const dist = v * t
+    let dist = 0
+    let speed = SPEED
+    k.anim((t, dt) => {
+      const target = stopped ? 0 : speedTo
+      speed += (target - speed) * Math.min(1, dt * 0.8)
+      dist += speed * dt
+      rollApproach(A, dist, t)
       // поле и даль едут; ближе — быстрее
       // мир едет вправо: узор смещается к +X, значит сдвиг фактуры убывает
       O.ground.night.offset.x = O.ground.day.offset.x = -(dist / (400 / 24)) % 1
@@ -861,7 +978,7 @@ export const train3d: Scene3D = {
       for (const m of O.movers) m.o.position.x = wrap(m.x0 + dist, -m.span / 2, m.span / 2)
       for (const w of C.wheels) w.rotation.z = dist / 0.45
       // искры: «из паровозной трубы вылетают вертлявые искры»
-      const sp = night && !stopped
+      const sp = night && !stopped && speed > 1
       for (const s of O.sparks) {
         const q = (t * 0.9 + s.ph) % 1
         s.s.visible = sp && q < 0.85
@@ -888,6 +1005,20 @@ export const train3d: Scene3D = {
     window: { at: [BAYS[2], WIN.y0 + WIN.h / 2, ZW], w: 1.5, h: 1.5, pitch: -9 },
     map: { at: [MAP.x, MAP.y, ZW], w: 1.1, h: 1.0, pitch: 0 },
     basket: { at: [BAYS[2] - BW + 0.42, 0.72, -0.3], w: 1.2, h: 1.0, yaw: 24 },
+    // глава XVI: у открытого окна; лица — снаружи, через окно
+    pair: { at: [BAYS[2], 1.3, ZW + 0.5], w: 2.3, h: 2.1, pitch: 6 },
+    ostap: { at: [BAYS[2] + 0.05, 1.32, ZW + 0.5], w: 1.4, h: 1.2, yaw: 180, pitch: 2 },
+    ipp: { at: [BAYS[2] - 0.05, 1.32, ZW + 0.5], w: 1.4, h: 1.2, yaw: 180, pitch: 2 },
+    paper: { at: [BAYS[2] + 0.06, TABLE + 0.04, ZW + 0.24], w: 0.62, h: 0.5, yaw: -18, pitch: 58 },
+    pass: { at: [BAYS[3], 1.05, -0.55], w: 2.7, h: 2.2, pitch: 6 },
+    land: { at: [0, -1.6, -26], w: 14, h: 8.5, pitch: 3 },
+    junction: { at: [0, -0.4, -22], w: 12, h: 7.5, pitch: 3 },
+    // коридор между порожними составами — из открытого окна вдоль поезда: слева свой вагон и соседние,
+    // справа «щелкают» теплушки
+    teplushki: { at: [-2.0, 1.15, -2.19], w: 1.6, h: 1.4, yaw: 90, pitch: 3 },
+    depot: { at: [0, 0.4, -24], w: 15, h: 9, pitch: 5 },
+    perron: { at: [0.6, 0.17, -8.0], w: 5.0, h: 3.6, pitch: 5 },
+    dream: { at: [0, 1.6, 134], w: 3.0, h: 2.6, pitch: 3 },
   },
   hotspots: {
     kettles: [BAYS[2] + BW - 0.3, SHELF3 + 0.12, -0.95],
@@ -896,5 +1027,6 @@ export const train3d: Scene3D = {
     window: [BAYS[2], WIN.y0 + 0.6, ZW - 0.05],
     map: [MAP.x, MAP.y, ZW + 0.03],
     basket: [BAYS[2] - BW + 0.5, 0.66, -0.3],
+    paper: [BAYS[2] + 0.06, TABLE + 0.05, ZW + 0.24],
   },
 }
