@@ -54,6 +54,11 @@
 //           фигура»); liza = meet20 (в шапочке — спустилась к кассе); ostap = stare20 («рассматривал… но ничего не
 //           сказал»); pfefer = walk | ask | crawl — «искатель Пфеферкорнов»; passers = 1 — жильцы идут по коридору;
 //           gram = 1 — граммофоны в пеналах; vision = spain (серенада) | kasha (рисовая кашица и сено) — время dream.
+//   гл. XXIII и дальше: ix = lawn — Ипполит Матвеевич с «серебряным газончиком» (IPPOLIT_LAWN_HAT) вместо бритого;
+//   гл. XXV (комната Иванопуло; куклы стоят лицом к зрителю): chairs = 4 — четвёртый стул, гарнитур расставлен по стенам;
+//           ostap = by25 (стоит у нового стула) | sit25 (сидит на новом стуле) | squint25 («склонил голову набок и сощурил глаза») | scold25 (распекает);
+//           ipp = in25 (входит) | stand25 (стоит перед Остапом) | report25 (сбивчивый доклад) | bow25 («стоял понурясь») |
+//           shake25 («решительно замотал головой»); виды room25, chair4; метка chair4.
 //   гл. XXI (parts/shvarts21.ts, время evening): spring = 1 (весна: створки, горшки, керосиновые лампочки) | singer = 1 |
 //           kot = 1 | ivwin = open | agents = whistle | 4 | 6 | pay | bloknot = 1 | zapas = 1;
 //           ostap = walk21 | egg21 | window21 | shout21 | room21 | boys21 | pay21 | comb21; ipp = walk21 | greet21 | hit21 |
@@ -76,7 +81,7 @@ import type { Scene3D, TimePreset, View3D } from '../../../src/stage3d/diorama'
 import { ARMS, doll, type Doll, type Pose } from '../../../src/stage3d/doll'
 import { type Flags, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { canvasTex, mud, planks, plaster, roofTin, signTex, softDisc, speckle, stains, wallpaper } from '../../../src/stage3d/textures'
-import { IPPOLIT_BALD_HAT, KOLYA, LIZA, LIZA_CAP, OSTAP_DANDY } from './cast'
+import { IPPOLIT_BALD_HAT, IPPOLIT_LAWN_HAT, KOLYA, LIZA, LIZA_CAP, OSTAP_DANDY } from './cast'
 import { BEREMENNAYA, EKSHIMICHKA, EKSHIMIK, IVAN_ANDREEVICH, IZVOZCHIK16, MILITSIONER, NOVICHOK, SONYA, SOSEDKA, SPLETNIK, SPLETNITSA, TENNIS1, TENNIS2, ZVEREV, ZVEREVA } from './cast/ch16'
 import { TOLSTOY } from './cast/ch17'
 import { CAB_HORSE, cab, rollCab, type Cab } from './parts/cab'
@@ -1126,6 +1131,20 @@ function mezzanine(k: Kit, M: Mats): Mez {
 
 // ───────────── комната Иванопуло: газеты на полу, стулья (дальние главы) ─────────────
 
+/** Стулья концессионеров (гл. XXIII–XL): у окна, посередине, у двери; x, z, поворот. */
+const IV_HOME: [number, number, number][] = [
+  [IV_MID - 0.1, -3.7, 180],
+  [IV_MID + 0.05, -2.2, 160],
+  [IV_MID - 0.1, -0.6, 200],
+]
+/** Гл. XXV: четыре стула — три по стенам, четвёртый (на нём сидит Остап) — посередине, лицом к двору. */
+const IV_LAYOUT4: [number, number, number][] = [
+  [IV0 + 0.28, -4.15, 90],
+  [IV0 + 0.28, -3.45, 90],
+  [XR - 0.3, -1.0, -90],
+  [IV_MID + 0.2, -3.0, -26],
+]
+
 interface Iv {
   beds: THREE.Group
   cushion: THREE.Object3D
@@ -1170,11 +1189,7 @@ function ivanopulo(k: Kit, M: Mats): Iv {
   for (const s of [-1, 1]) for (const t of [-1, 1]) k.ball(0.02, k.mat(RED, { rough: 1 }), s * 0.2, 0.065, t * 0.14, { parent: cushion, seg: 6, cast: false })
   // стулья концессионеров (гл. XXIII–XL): у окна, посередине, у двери
   const CM = chairMats(k)
-  const spots: [number, number, number][] = [
-    [IV_MID - 0.1, -3.7, 180],
-    [IV_MID + 0.05, -2.2, 160],
-    [IV_MID - 0.1, -0.6, 200],
-  ]
+  const spots: [number, number, number][] = [...IV_HOME, IV_LAYOUT4[3]]
   const chairs = spots.map(([x, z, t]) => gambsChair(k, x, z, t, { mats: CM, ripped: true, y: F2 }))
   return { beds, cushion, chairs }
 }
@@ -1799,6 +1814,25 @@ Object.assign(OSTAP_AT, S21.ostap)
 Object.assign(IPP_AT, S21.ipp)
 Object.assign(KOLYA_AT, S21.kolya)
 
+// гл. XXV: Остап на новом стуле, Ипполит Матвеевич перед ним — оба лицом к зрителю (кадры — со двора, в разрез)
+const ROOM25: View3D = { at: [IV_MID - 0.05, F2 + 1.05, -2.3], w: 2.2, h: 2.3, yaw: -6, pitch: 8 }
+const OSTAP25: View3D = { at: [IV_MID + 0.16, F2 + 1.12, -2.9], w: 1.6, h: 1.65, yaw: 6, pitch: 6 }
+const IPP25: View3D = { at: [IV0 + 0.36, F2 + 1.3, -1.75], w: 1.5, h: 1.55, yaw: 9, pitch: 5 }
+const SIT25: Pose = { sit: true, seat: 0.5, armL: ARMS.lap, armR: [40, -10, 70, -30], head: [-6, 0, 0] }
+Object.assign(OSTAP_AT, {
+  by25: sp(IV0 + 0.36, -2.95, F2, 64, { armL: ARMS.back, armR: [44, -16, 60, -30], head: [0, 12, 0] }, { frame: ROOM25 }),
+  sit25: sp(IV_MID + 0.2, -3.0, F2, -26, SIT25, { legs: 72, frame: OSTAP25 }),
+  squint25: sp(IV_MID + 0.2, -3.0, F2, -26, { ...SIT25, armL: ARMS.crossed, armR: ARMS.crossedB, head: [-10, 4, 22] }, { legs: 72, frame: OSTAP25 }),
+  scold25: sp(IV_MID + 0.2, -3.0, F2, -26, { ...SIT25, bow: -6, armR: [96, -16, 50, -20], head: [-12, -6, 0] }, { legs: 72, frame: OSTAP25 }),
+})
+Object.assign(IPP_AT, {
+  in25: sp(IV0 + 0.33, -1.75, F2, 24, { armL: ARMS.down, armR: ARMS.down, head: [0, 10, 0] }, { from: [IV0 + 0.3, 0.85], frame: ROOM25, hat: true }),
+  stand25: sp(IV0 + 0.33, -1.75, F2, 24, { bow: 4, armL: ARMS.down, armR: [30, -6, 60, -20], head: [0, 16, 0] }, { frame: IPP25 }),
+  report25: sp(IV0 + 0.33, -1.75, F2, 30, { armL: [40, -14, 70, -30], armR: [70, 10, 50, -20], head: [-10, 4, 0] }, { frame: IPP25 }),
+  bow25: sp(IV0 + 0.33, -1.75, F2, 24, { bow: 16, armL: ARMS.down, armR: [30, -6, 60, -20], head: [0, 36, 0] }, { frame: IPP25 }),
+  shake25: sp(IV0 + 0.33, -1.75, F2, 24, { bow: 2, armL: ARMS.down, armR: [30, -6, 60, -20], head: [0, 4, 0] }, { frame: IPP25 }),
+})
+
 /** Кадры соседей-говорящих: камера — в их пенале. */
 const NEIGHBOR_FRAMES: Record<string, View3D> = {
   levaya: PEN_FRAME(0, -3.0),
@@ -1809,17 +1843,21 @@ const NEIGHBOR_FRAMES: Record<string, View3D> = {
 
 function people(k: Kit, P: { views: Record<string, View3D>; mez: Mez; sec: Second; iv: Iv; cab: Cab; gate: THREE.Group; v17: Visions17 }): { ostap: Doll; ipp: Doll; kolya: Doll } {
   const ostap = doll(k, OSTAP_DANDY, 0, 0, { ...STAND })
-  const ipp = doll(k, IPPOLIT_BALD_HAT, 0, 0, { ...STAND })
+  // бритый (гл. XVI–XXI) и с «серебряным газончиком» (флаг ix = lawn, с гл. XXIII)
+  const ippBald = doll(k, IPPOLIT_BALD_HAT, 0, 0, { ...STAND })
+  const ippLawn = doll(k, IPPOLIT_LAWN_HAT, 0, 0, { ...STAND })
+  let ipp = ippBald
   const kolya = doll(k, KOLYA, 0, 0, { ...STAND })
   const liza = doll(k, LIZA, 0, 0, { ...STAND })
   // гл. XVII: Лиза «поспешно с затылка на лоб натягивала голубую вязаную шапочку»
   const lizaCap = doll(k, LIZA_CAP, 0, 0, { ...STAND })
   k.talker('ostap', ostap)
-  k.talker('ipp', ipp)
+  k.talker('ipp', ippBald)
+  k.talker('ipp', ippLawn)
   k.talker('kolya', kolya)
   k.talker('liza', liza)
   k.talker('liza', lizaCap)
-  for (const d of [ostap, ipp, kolya, liza, lizaCap]) d.root.visible = false
+  for (const d of [ostap, ippBald, ippLawn, kolya, liza, lizaCap]) d.root.visible = false
 
   // в пролётке: Остап ближе к зрителю (смотрим от посольства), Ипполит Матвеевич — дальше
   const C = P.cab
@@ -1902,7 +1940,7 @@ function people(k: Kit, P: { views: Record<string, View3D>; mez: Mez; sec: Secon
   type St = { cur: string; seq: number }
   const S = new Map<Doll, St>()
   const cur = new Map<Doll, Spot | null>()
-  for (const d of [ostap, ipp, kolya, liza, lizaCap]) S.set(d, { cur: '?', seq: 0 })
+  for (const d of [ostap, ippBald, ippLawn, kolya, liza, lizaCap]) S.set(d, { cur: '?', seq: 0 })
   const floorOf = (s: Spot) => (s.y < F1 - 0.1 ? 'lane' : s.y < F2 - 0.4 ? 'g' : s.y < FM - 0.4 ? '2' : 'm')
   const go = (d: Doll, table: Record<string, Spot>, key: string | undefined) => {
     const st = S.get(d)!
@@ -1979,6 +2017,16 @@ function people(k: Kit, P: { views: Record<string, View3D>; mez: Mez; sec: Secon
   void matchHalo
 
   k.flagHooks.push((f: Flags) => {
+    // внешность Ипполита Матвеевича: прежняя кукла прячется и забывает место
+    const want = f.ix === 'lawn' ? ippLawn : ippBald
+    if (want !== ipp) {
+      ipp.root.visible = false
+      S.get(ipp)!.cur = '?'
+      cur.set(ipp, null)
+      ipp = want
+      S.get(ipp)!.cur = '?'
+      ipp.armL.c.add(flameMatch)
+    }
     const inCab = f.ostap === 'cab' || f.ipp === 'cab'
     go(ostap, OSTAP_AT, f.ostap)
     go(ipp, IPP_AT, f.ipp)
@@ -2086,6 +2134,11 @@ function people(k: Kit, P: { views: Record<string, View3D>; mez: Mez; sec: Secon
     const ripped = f.ripped === '1'
     P.iv.chairs.forEach((c, i) => {
       c.group.visible = i < n
+      const at4 = n >= 4 ? IV_LAYOUT4[i] : IV_HOME[i]
+      if (at4) {
+        c.group.position.set(at4[0], F2, at4[1])
+        c.group.rotation.y = at4[2] * D2R
+      }
       if (c.ripped) c.ripped.visible = ripped
       c.cushion.visible = !ripped
     })
@@ -2238,7 +2291,26 @@ function people(k: Kit, P: { views: Record<string, View3D>; mez: Mez; sec: Secon
     // флаг посольства колышется
     lan.flag.rotation.y = Math.sin(t * 1.3) * 0.25
   })
-  return { ostap, ipp, kolya }
+  // гл. XXV: Ипполит Матвеевич мотает головой, докладывает, тяжело дышит; Остап распекает
+  k.anim((t) => {
+    const ik = S.get(ipp)?.cur ?? ''
+    if (ik === 'shake25') ipp.v.headY = Math.sin(t * 9) * 26
+    if (ik === 'report25') {
+      ipp.v.armR0 = 70 + Math.sin(t * 2.6) * 22
+      ipp.v.armL0 = 40 + Math.sin(t * 1.7 + 1) * 14
+      ipp.v.headY = Math.sin(t * 1.1) * 12
+      if (Math.sin(t * 3.3) > 0) ipp.say(0.2)
+    }
+    if (ik === 'stand25') ipp.v.bow = 4 + Math.max(0, Math.sin(t * 1.4)) * 5
+    if (S.get(ostap)?.cur === 'scold25') ostap.v.armR0 = 96 + Math.sin(t * 3.1) * 18
+  })
+  return {
+    ostap,
+    get ipp() {
+      return ipp
+    },
+    kolya,
+  }
 }
 
 let lan: Lane
@@ -2317,7 +2389,7 @@ export const shvarts3d: Scene3D = {
   title: 'Общежитие имени монаха Бертольда Шварца',
   fov: 30,
   shadow: { center: [0, 4.2, -2.4], size: 13 },
-  cast: [OSTAP_DANDY, IPPOLIT_BALD_HAT, KOLYA, LIZA, LIZA_CAP, TOLSTOY, SOSEDKA, IVAN_ANDREEVICH, SONYA, SPLETNITSA, SPLETNIK, ZVEREV, ZVEREVA, EKSHIMIK, EKSHIMICHKA, NOVICHOK, BEREMENNAYA, MILITSIONER, TENNIS1, TENNIS2, IZVOZCHIK16, ...SHVARTS20_CAST, ...SHVARTS21_CAST],
+  cast: [OSTAP_DANDY, IPPOLIT_BALD_HAT, IPPOLIT_LAWN_HAT, KOLYA, LIZA, LIZA_CAP, TOLSTOY, SOSEDKA, IVAN_ANDREEVICH, SONYA, SPLETNITSA, SPLETNIK, ZVEREV, ZVEREVA, EKSHIMIK, EKSHIMICHKA, NOVICHOK, BEREMENNAYA, MILITSIONER, TENNIS1, TENNIS2, IZVOZCHIK16, ...SHVARTS20_CAST, ...SHVARTS21_CAST],
   beasts: [CAB_HORSE],
   defaultTime: 'day',
   times,
@@ -2402,6 +2474,9 @@ export const shvarts3d: Scene3D = {
     sleep: { at: [IV_MID, F2 + 0.35, -2.3], w: 2.0, h: 1.8, pitch: 20 },
     cushion: { at: [IV_MID - 0.08, F2 + 0.1, -4.0], w: 0.9, h: 0.7, pitch: 38 },
     chairs: { at: [IV_MID, F2 + 0.7, -2.2], w: 2.0, h: 2.0, pitch: 12 },
+    // гл. XXV
+    room25: ROOM25,
+    chair4: { at: [IV_MID + 0.18, F2 + 0.55, -3.0], w: 1.4, h: 1.3, yaw: 8, pitch: 16 },
     // гл. XVII
     quarrel: { at: [penMid(3) + 0.08, FM + 0.6, -2.15], w: 1.9, h: 2.5, pitch: 52 },
     cap: CAP_FRAME,
@@ -2444,6 +2519,7 @@ export const shvarts3d: Scene3D = {
     embassy: [(TOWER.x0 + TOWER.x1) / 2, 5.0, TOWER.z0],
     spiral: [SP.x, F2 + 1.4, SP.z + 0.3],
     chairs: [IV_MID, F2 + 0.6, -2.2],
+    chair4: [IV_MID + 0.18, F2 + 0.5, -3.0],
     cap: [PEN_X[3] + 0.1, FM + 1.52, -1.5],
     budget: [V17.bureau[0] - 1.25, V17.bureau[1] + 1.75, V17.bureau[2] - 1.48],
     menu: [V17.canteen[0] + 1.55, V17.canteen[1] + 1.7, V17.canteen[2] - 1.48],
