@@ -58,6 +58,21 @@
 //   persick = room (пишет) | ask (сидя, поднял голову) | read (склонился над заметкой) | up (встал у стола);
 //   stepa   = enter | run (убегает коридором, посмеиваясь);  gritsa = enter | stand | paper (протягивает
 //             бумажку) | ask (просит).  Виды: newton, vyrezka, botinki (желтые ботинки Персицкого), stepa, gritsa.
+// Глава XXIX («Автор «Гаврилиады»»): утро у подъезда и день в редакции.
+//   potok   = 1 — к Дому народов стекаются служащие (курьер, барышни, телефонистки, помощник счетовода,
+//             бронеподросток): идут тротуаром к главному подъезду, поднимаются по ступеням и скрываются в дверях;
+//   gritsa  = uhod — вдова выходит из главного подъезда и уходит тротуаром;
+//   lyapis  = ulica (идёт тротуаром среди служащих) | amb (скрывается за дверью амбулатории) |
+//             sekr | ask | boast | defend | shout | drag (Персицкий тащит его в соседнюю комнату) | rep | rep_in (сразу
+//             в хронике — монтажный стык) | rep_tom (лицом к столу с Брокгаузом) | rep_ask | rep_shout | stul;
+//   persick = l_meet | l_mock | l_go (уходит за сотрудниками) | l_back | l_ask | l_drag | l_rep_in | l_kajma |
+//             l_tom_go | l_tom (с томом Брокгауза) | l_read | l_face («закрывая лицо руками») | l_rep;
+//   beat    = l_0 (секретариат за работой) | l_sek | l_rep — «десяток сотрудников «Станка»» в секретариате / в соседней
+//             комнате (хроника);
+//   kajma   = 1 — на стене хроники «большая газетная вырезка, обведенная траурной каймой»;
+//   tom     = open — двадцать первый том Брокгауза раскрыт на столе.
+//   Виды: ulica, potok, vhod, sredi, ambulat, okna5 (улица); sekr2, para, sosed, para2, kajma, tom; говорящие —
+//   lyapis, prisut («закричали присутствующие в один голос»).
 // Первая расстановка после появления сцены (или подъёма сохранения) — сразу на местах, без хождения.
 // (Разработка: ?hotdbg — красные бусины на местах меток; window.__stk — куклы и виды; window.__stkNoWalk = true —
 //  все перестановки мгновенно, для снимков.)
@@ -99,6 +114,7 @@ import {
   ZAVKHOZ,
 } from './cast/ch24'
 import { GRITSA, STEPA } from './cast/ch28'
+import { BARYSHNYA, BRONEPOD, KURIER, LYAPIS, POMSCHET, TELEFONISTKA } from './cast/ch29'
 import { arch, hole, picture, rep, room as cutRoom, sashZ as cutSashZ, slab, tm, turnTo, wallX, wallZ } from './parts/cutaway'
 import { chairMats, gambsChair, type GambsParts } from './parts/gambs'
 import {
@@ -654,6 +670,9 @@ function facade(k: Kit, M: Mats): void {
   k.box(1.0, 2.35, 0.06, doorM, AMB_X, YG + 0.2, ZF - 0.32, { parent: g })
   k.box(1.2, 0.1, 0.5, M.granite, AMB_X, YG, ZF + 0.1, { parent: g })
   k.plane(1.1, 0.21, k.mat('#ffffff', { map: ambulatoryTex(), rough: 0.7 }), AMB_X, YG + 2.85, ZF + 0.006, { parent: g })
+  const gloom = k.mat('#161412', { rough: 1 })
+  k.plane(1.3, 2.7, gloom, AMB_X, YG + 1.45, ZF - 0.45, { parent: g })
+  k.plane(2.2, 3.9, gloom, ENTR_X, YG + 2.2, ZF - 0.45, { parent: g })
   k.bake(g)
   // крыша и трубы
   const r = k.group()
@@ -971,6 +990,10 @@ interface Props {
   newton: THREE.Group
   clipDesk: THREE.Mesh
   clipM: THREE.MeshStandardMaterial
+  /** Гл. XXIX: вырезка в траурной кайме на стене хроники, раскрытый том Брокгауза на столе, переплёт тома. */
+  kajma: THREE.Group
+  tom: THREE.Group
+  tomCover: THREE.MeshStandardMaterial
 }
 
 function rooms(k: Kit, M: Mats, O: OfficeMats): Props {
@@ -1289,7 +1312,166 @@ function rooms(k: Kit, M: Mats, O: OfficeMats): Props {
     newton,
     clipDesk,
     clipM,
+    ...brokgauz(k, M),
   }
+}
+
+/** Где на стене хроники висит вырезка и где на столе раскрыт том. */
+const KAJMA: V3 = [0.95, 1.95, ZB + 0.05]
+const TOM: V3 = [0.38, 0.765, -2.52]
+
+/**
+ * Гл. XXIX: «большая газетная вырезка, обведенная траурной каймой» — очерк Ляписа в «Капитанском мостике»
+ * («Волны перекатывались через мол и падали вниз стремительным домкратом…»; строка обведена красным карандашом);
+ * «двадцать первый том Брокгауза, от Домиций до Евреинова», раскрытый на статье «Домкрат».
+ */
+function brokgauz(k: Kit, M: Mats): { kajma: THREE.Group; tom: THREE.Group; tomCover: THREE.MeshStandardMaterial } {
+  const kajma = picture(k, kajmaTex(), 0.62, 0.86, KAJMA[0], KAJMA[1], KAJMA[2], k.mat('#141210', { rough: 0.6 }), k.root)
+  // том: раскрытый разворот на столе, переплёт под ним
+  const tomCover = k.mat('#ffffff', { map: tomCoverTex(), rough: 0.6 })
+  const tom = k.group(TOM[0], TOM[1], TOM[2])
+  const boardM = k.mat('#3a2418', { rough: 0.55 })
+  k.box(0.52, 0.012, 0.36, boardM, 0, 0, 0, { parent: tom })
+  for (const s of [-1, 1]) {
+    const blk = k.box(0.24, 0.035, 0.33, k.mat('#e6dcc2', { rough: 0.9 }), s * 0.125, 0.012, 0, { parent: tom })
+    blk.rotation.z = s * -0.05
+  }
+  const pages = k.plane(0.5, 0.33, k.mat('#ffffff', { map: tomPagesTex(), rough: 0.9 }), 0, 0.05, 0, { parent: tom, rx: -90 })
+  pages.receiveShadow = true
+  void M
+  return { kajma, tom, tomCover }
+}
+
+/** Вырезка из «Капитанского мостика» в траурной кайме. */
+function kajmaTex(): THREE.CanvasTexture {
+  return textTex('stk-kajma', 384, 532, (ctx, w, h) => {
+    ctx.fillStyle = '#141210'
+    ctx.fillRect(0, 0, w, h)
+    ctx.fillStyle = '#e2d8bc'
+    ctx.fillRect(26, 26, w - 52, h - 52)
+    ctx.strokeStyle = '#141210'
+    ctx.lineWidth = 2
+    ctx.strokeRect(34, 34, w - 68, h - 68)
+    say(ctx, '«КАПИТАНСКИЙ МОСТИК»', w / 2, 58, 22, w - 90, { color: '#1d1813' })
+    ctx.fillStyle = '#1d1813'
+    ctx.fillRect(44, 74, w - 88, 2)
+    say(ctx, 'ОЧЕРК', w / 2, 96, 18, w - 100, { color: '#1d1813', font: SERIF })
+    say(ctx, 'Н. Трубецкой', w / 2, 118, 16, w - 100, { color: '#1d1813', font: SERIF, italic: true, weight: 400 })
+    // колонки набора
+    ctx.fillStyle = 'rgba(40,34,28,0.5)'
+    for (let col = 0; col < 2; col++)
+      for (let y = 140; y < h - 60; y += 9) {
+        if (y > 300 && y < 352) continue
+        const x0 = 46 + col * ((w - 92) / 2 + 4)
+        const ww = (w - 92) / 2 - 8 - ((y * 7 + col * 13) % 5 === 0 ? 40 : 0)
+        ctx.fillRect(x0, y, ww, 3.6)
+      }
+    // та самая фраза — набрана жирно и обведена красным карандашом
+    ctx.fillStyle = '#1d1813'
+    ctx.font = `italic 400 15px ${SERIF}`
+    ctx.textAlign = 'center'
+    ctx.fillText('…Волны перекатывались через мол', w / 2, 316)
+    ctx.fillText('и падали вниз стремительным', w / 2, 334)
+    ctx.fillText('домкратом…', w / 2, 352)
+    ctx.strokeStyle = '#c8321f'
+    ctx.lineWidth = 3
+    ctx.beginPath()
+    ctx.ellipse(w / 2, 334, 150, 34, -0.03, 0, Math.PI * 2)
+    ctx.stroke()
+    say(ctx, '!!', w - 56, 300, 30, 40, { color: '#c8321f' })
+  })
+}
+
+/** Переплёт тома: тёмная кожа, золотое тиснение. */
+function tomCoverTex(): THREE.CanvasTexture {
+  return textTex('stk-tom-cover', 128, 192, (ctx, w, h) => {
+    ctx.fillStyle = '#3a2418'
+    ctx.fillRect(0, 0, w, h)
+    ctx.strokeStyle = '#c9a24a'
+    ctx.lineWidth = 2
+    ctx.strokeRect(8, 8, w - 16, h - 16)
+    say(ctx, 'БРОКГАУЗ', w / 2, 40, 15, w - 24, { color: '#d8b45a' })
+    say(ctx, 'и ЕФРОН', w / 2, 58, 13, w - 24, { color: '#d8b45a' })
+    say(ctx, 'XXI', w / 2, 100, 30, w - 30, { color: '#d8b45a', font: SERIF })
+    say(ctx, 'Домиций —', w / 2, 140, 13, w - 24, { color: '#d8b45a', font: SERIF, italic: true, weight: 400 })
+    say(ctx, 'Евреинов', w / 2, 156, 13, w - 24, { color: '#d8b45a', font: SERIF, italic: true, weight: 400 })
+  })
+}
+
+/** Разворот тома: статьи «Домиций», «Домкрат» (с гравюрой — зубчатая полоса, шестерня, рукоятка), «Доммель». */
+function tomPagesTex(): THREE.CanvasTexture {
+  return textTex('stk-tom-pages', 768, 512, (ctx, w, h) => {
+    ctx.fillStyle = '#ece4cc'
+    ctx.fillRect(0, 0, w, h)
+    const g = ctx.createLinearGradient(w / 2 - 30, 0, w / 2 + 30, 0)
+    g.addColorStop(0, 'rgba(0,0,0,0)')
+    g.addColorStop(0.5, 'rgba(60,44,28,0.35)')
+    g.addColorStop(1, 'rgba(0,0,0,0)')
+    ctx.fillStyle = g
+    ctx.fillRect(w / 2 - 30, 0, 60, h)
+    const ink = '#1d1813'
+    const grey = (x: number, y: number, ww: number, n: number) => {
+      ctx.fillStyle = 'rgba(40,34,28,0.55)'
+      for (let i = 0; i < n; i++) ctx.fillRect(x, y + i * 9, ww - (i % 6 === 5 ? 50 : 0), 3.4)
+    }
+    // колонтитулы
+    say(ctx, 'Домиций — Домкрат', w * 0.25, 24, 16, 300, { color: ink, font: SERIF, italic: true, weight: 400 })
+    say(ctx, 'Домкрат — Доммель', w * 0.75, 24, 16, 300, { color: ink, font: SERIF, italic: true, weight: 400 })
+    // левая страница: «Домиций, крепость в великом герцогстве Мекленбург-Шверинском…»
+    ctx.textAlign = 'left'
+    ctx.fillStyle = ink
+    ctx.font = `700 15px ${SERIF}`
+    ctx.fillText('Домиций', 34, 56)
+    ctx.font = `400 13px ${SERIF}`
+    ctx.fillText('— крепость в великом герцогстве', 106, 56)
+    ctx.fillText('Мекленбург-Шверинском…', 34, 72)
+    grey(34, 84, 320, 10)
+    // «Домкрат (нем. Daumkraft) — одна из машин для поднятия значительных тяжестей…»
+    ctx.fillStyle = ink
+    ctx.font = `700 17px ${SERIF}`
+    ctx.fillText('Домкрат', 34, 192)
+    ctx.font = `400 13px ${SERIF}`
+    ctx.fillText('(нем. Daumkraft) — одна из машин', 112, 192)
+    ctx.fillText('для поднятия значительных тяжестей.', 34, 208)
+    ctx.fillText('Обыкновенный простой Д., употребляемый', 34, 224)
+    ctx.fillText('для поднятия экипажей и т. п., состоит', 34, 240)
+    ctx.fillText('из подвижной зубчатой полосы…', 34, 256)
+    grey(34, 268, 320, 22)
+    // правая страница: гравюра — домкрат
+    ctx.strokeStyle = ink
+    ctx.lineWidth = 3
+    const gx = 470
+    ctx.strokeRect(gx, 60, 70, 210)
+    ctx.fillStyle = 'rgba(29,24,19,0.15)'
+    ctx.fillRect(gx, 60, 70, 210)
+    ctx.fillStyle = ink
+    ctx.fillRect(gx + 30, 24, 14, 236)
+    for (let y = 30; y < 250; y += 10) ctx.fillRect(gx + 44, y, 6, 5)
+    ctx.beginPath()
+    ctx.arc(gx + 62, 150, 16, 0, Math.PI * 2)
+    ctx.stroke()
+    for (let i = 0; i < 12; i++) {
+      const a = (i / 12) * Math.PI * 2
+      ctx.fillRect(gx + 62 + Math.cos(a) * 17 - 2, 150 + Math.sin(a) * 17 - 2, 4, 4)
+    }
+    ctx.beginPath()
+    ctx.moveTo(gx + 62, 150)
+    ctx.lineTo(gx + 130, 118)
+    ctx.lineTo(gx + 146, 128)
+    ctx.stroke()
+    ctx.fillRect(gx - 10, 270, 90, 10)
+    ctx.font = `italic 400 13px ${SERIF}`
+    ctx.textAlign = 'center'
+    ctx.fillText('Фиг. 1. Простой домкрат.', gx + 50, 304)
+    ctx.textAlign = 'left'
+    grey(410, 322, 320, 10)
+    ctx.fillStyle = ink
+    ctx.font = `700 15px ${SERIF}`
+    ctx.fillText('Доммель', 410, 434)
+    ctx.font = `400 13px ${SERIF}`
+    ctx.fillText('— река в Бельгии и Нидерландах…', 482, 434)
+    grey(410, 446, 320, 5)
+  })
 }
 
 /** Портрет Исаака Ньютона: парик, кафтан, шейный платок; подпись — годы к двухсотлетию. */
@@ -1503,7 +1685,7 @@ function bigPen(k: Kit): THREE.Group {
 // ───────────── люди ─────────────
 
 type Act = '' | 'read' | 'write' | 'type' | 'draw' | 'scrape' | 'nod' | 'laugh' | 'shout' | 'dictate' | 'tie' | 'abacus' | 'phone' | 'talk' | 'wander'
-type Hold = 'chair' | 'sheet' | 'receiver' | 'clip'
+type Hold = 'chair' | 'sheet' | 'receiver' | 'clip' | 'book'
 
 /** Место куклы: точка, поворот, поза; from — откуда войти; act — чем занята; hold — что в руках; frame — кадр говорящего. */
 interface Spot {
@@ -1521,6 +1703,10 @@ interface Spot {
   out?: P2
   /** Оказаться на месте сразу, без хождения (пока в тексте проходит время). */
   snap?: boolean
+  /** Путь сюда через эти точки (мимо маршрута по коридору). */
+  via?: P2[]
+  /** По приходе — скрыться (за дверью подъезда, в конце коридора). */
+  vanish?: boolean
 }
 
 interface Actor {
@@ -1563,6 +1749,18 @@ const PEN_LOOK = (x: number, z: number, turn: number): [number, number, number] 
   return [Math.max(-70, Math.min(70, a)), -14, 0]
 }
 
+/** Гл. XXIX. Кадры: Ляпис с Персицким в секретариате и в хронике; толпа сотрудников. */
+const L_PARA: View3D = { at: [-5.95, 1.2, -1.75], w: 3.0, h: 2.3, pitch: 6 }
+const L_PARA2: View3D = { at: [0.65, 1.35, -4.3], w: 3.0, h: 2.6, pitch: 24 }
+const SEK_CROWD: View3D = { at: [-6.0, 1.4, -2.0], w: 6.0, h: 3.8, pitch: 8 }
+const REP_CROWD: View3D = { at: [-0.45, 1.5, -2.4], w: 5.4, h: 4.0, pitch: 12 }
+/** Тротуар у подъезда: уровень, высота ступеней главного подъезда и порога амбулатории. */
+function stepY(x: number, z: number): number {
+  if (Math.abs(x - ENTR_X) < 1.75) return z < 2.6 ? 0.36 : z < 2.9 ? 0.24 : z < 3.2 ? 0.12 : 0
+  if (Math.abs(x - AMB_X) < 0.6) return z < 2.0 ? 0.2 : z < 2.35 ? 0.1 : 0
+  return 0
+}
+
 const ACTORS: Actor[] = [
   {
     id: 'sek',
@@ -1572,6 +1770,8 @@ const ACTORS: Actor[] = [
     spots: {
       desk: sit(SX, SZ, 0, AT_DESK, { act: 'read', out: [SX - 1.0, SZ] }),
       up: sit(SX, SZ, 0, { ...AT_DESK, bow: 2, head: [0, -2, 0] }, { act: 'talk', out: [SX - 1.0, SZ] }),
+      // гл. XXIX: смеётся за своим столом, глядя на Ляписа
+      l_laugh: sit(SX, SZ, 0, { ...AT_DESK, bow: 0, head: [-14, -6, 0] }, { act: 'laugh', out: [SX - 1.0, SZ] }),
       shout: st(SX, SZ + 0.15, 0, { armL: [30, -10, 40, -10], armR: [70, -20, 30, 0] }, { act: 'shout', out: [SX - 1.0, SZ] }),
       run: st(-13.25, 0.55, 90, { armL: [30, 10, 40, 0], armR: GESTURE, head: [0, 2, 0] }, { from: [SX, -2.4], speed: 1.8, frame: RUN_FRAME, act: 'talk' }),
       corridor: st(-4.05, 0.75, -90, { armL: ARMS.down, armR: [20, -8, 40, -10], head: [0, -2, 0] }, { from: [-1.4, 0.7], speed: 0.8 }),
@@ -1586,6 +1786,9 @@ const ACTORS: Actor[] = [
       ask: { ...LEFT_OF_DESK, from: [-7.6, 0.6], act: 'talk' },
       pushed: st(-8.2, -2.75, 60, { armL: ARMS.back, armR: ARMS.back, head: [0, 10, 0] }),
       fight: st(-6.95, -2.62, 160, { bow: 18, armL: [56, -10, 40, -10], armR: [60, -10, 50, -10] }, { act: 'talk' }),
+      // гл. XXIX — «десяток сотрудников «Станка»»
+      l_sek: st(-7.55, -2.5, 115, { armL: ARMS.back, armR: ARMS.back, head: [0, 6, 0] }, { from: [-4.4, 0.6], act: 'laugh' }),
+      l_rep: st(-1.9, -2.9, 115, { armL: ARMS.back, armR: ARMS.back, head: [0, 8, 0] }, { speed: 1.4, act: 'laugh' }),
     },
   },
   {
@@ -1607,6 +1810,20 @@ const ACTORS: Actor[] = [
       ask: atDesk(D1, 0.62, { bow: 0, head: [30, -6, 0], armL: DESK_ARM, armR: [40, -8, 70, -30] }, { act: 'talk', out: [D1.x + 0.95, D1.z - 0.62] }),
       read: atDesk(D1, 0.62, { bow: 18, head: [-6, 32, 0], armL: [44, -10, 62, -26], armR: [44, -10, 62, -26] }, { out: [D1.x + 0.95, D1.z - 0.62] }),
       up: st(-0.82, -3.12, 66, { armL: ARMS.down, armR: [62, 30, 40, -10] }, { act: 'talk' }),
+      // гл. XXIX — экзамен Ляпису
+      l_meet: st(-5.3, -1.6, -95, { armL: ARMS.down, armR: [40, -10, 40, -10], head: [0, -2, 0] }, { snap: true, frame: L_PARA }),
+      l_mock: st(-5.3, -1.6, -95, { armL: [44, 30, 70, 0], armR: [44, 30, 70, 0], head: [0, -6, 0] }, { act: 'laugh', frame: L_PARA }),
+      l_go: st(3.2, 0.72, 90, {}, { speed: 1.5, vanish: true }),
+      l_back: st(-5.3, -1.6, -95, { armL: ARMS.back, armR: [56, -14, 44, -12] }, { from: [-1.6, 0.7], speed: 1.3, act: 'talk', frame: L_PARA }),
+      l_ask: st(-5.3, -1.6, -100, { armL: ARMS.back, armR: [64, -20, 36, -14], head: [0, 4, 0] }, { act: 'talk', frame: L_PARA }),
+      l_drag: st(1.2, -4.0, -140, { armR: [62, 26, 20, 0], armL: ARMS.down, head: [0, 4, 0] }, { speed: 1.6, frame: L_PARA2 }),
+      l_kajma: st(1.2, -4.0, -165, { armR: [104, 34, 18, 0], armL: ARMS.back, head: [-10, -8, 0] }, { act: 'talk', frame: L_PARA2 }),
+      l_rep: st(1.2, -4.0, -130, { armL: ARMS.back, armR: [64, -20, 36, -14] }, { act: 'talk', frame: L_PARA2 }),
+      l_rep_in: st(1.2, -4.0, -130, { armL: ARMS.back, armR: [64, -20, 36, -14] }, { snap: true, act: 'talk', frame: L_PARA2 }),
+      l_tom_go: st(2.3, 0.85, 90, {}, { speed: 1.7, vanish: true }),
+      l_tom: st(-0.18, -2.52, 90, { armL: [50, -10, 70, -30], armR: [50, -10, 70, -30], head: [0, 12, 0] }, { from: [2.3, 0.85], via: [[-0.3, 0.75], [-0.3, -1.4]], speed: 1.5, hold: 'book', frame: L_PARA2 }),
+      l_read: st(-0.18, -2.52, 90, { bow: 22, head: [0, 30, 0], armL: [44, -4, 40, -16], armR: [60, -10, 50, -20] }, { act: 'read', frame: { at: [0.2, 1.1, -2.55], w: 2.6, h: 2.0, pitch: 12 } }),
+      l_face: st(1.2, -4.0, -130, { bow: 12, armL: [118, -36, 150, -30], armR: [118, -36, 150, -30], head: [0, 14, 0] }, { act: 'laugh', frame: L_PARA2 }),
     },
   },
   {
@@ -1615,6 +1832,8 @@ const ACTORS: Actor[] = [
     talk: 'reklama',
     spots: {
       run: st(-10.55, 0.4, -90, { armL: [116, 20, 40, 0], armR: [104, -20, 40, 0], head: [0, -6, 0] }, { from: [-3.0, 0.6], speed: 1.5, frame: RUN_FRAME, act: 'talk' }),
+      l_sek: st(-7.85, -1.3, 95, { armL: ARMS.crossed, armR: ARMS.crossedB, head: [0, 4, 0] }, { from: [-9.6, 0.75] }),
+      l_rep: st(-2.12, -1.75, 120, { armL: ARMS.crossed, armR: ARMS.crossedB, head: [0, 6, 0] }, { speed: 1.4 }),
     },
   },
   {
@@ -1633,6 +1852,8 @@ const ACTORS: Actor[] = [
     spots: {
       board: sit(DRAFT.x, DRAFT.z - 0.75, 0, { bow: 24, head: [0, 30, 0], armL: [44, -6, 50, -20], armR: [58, -16, 66, -30] }, { act: 'draw', out: [DRAFT.x - 0.8, DRAFT.z - 0.75] }),
       sek: { ...RIGHT_OF_DESK, from: [-4.4, 0.6], act: 'talk' },
+      l_sek: st(-7.85, -3.3, 125, { armL: ARMS.back, armR: [30, -10, 40, -10] }, { from: [-9.6, 0.75], act: 'laugh' }),
+      l_rep: st(-0.85, -1.0, 165, { armL: ARMS.back, armR: ARMS.back }, { speed: 1.4, act: 'laugh' }),
     },
   },
   ...[KHUD2, KHUD3, KHUD2, KHUD3].map(
@@ -1692,6 +1913,8 @@ const ACTORS: Actor[] = [
       approach: { ...LEFT_OF_DESK, from: [-7.6, 0.6], act: 'talk' },
       other: { ...RIGHT_OF_DESK, act: 'talk' },
       sill: sit(SILL_X, ZB - 0.2, 0, { seat: 0.92, legL: [72, 8, 64, 0], legR: [78, 2, 74, 0], armL: [16, 12, 30, 0], armR: ARMS.lap, head: [-18, -4, 0] }, { snap: true }),
+      l_sek: st(-6.95, -2.62, 160, { armL: ARMS.back, armR: ARMS.back, head: [0, 6, 0] }, { from: [-4.4, 0.6], act: 'laugh' }),
+      l_rep: st(-1.05, -2.45, 150, { armL: ARMS.back, armR: ARMS.back, head: [0, 6, 0] }, { speed: 1.4, act: 'laugh' }),
     },
   },
   {
@@ -1700,6 +1923,7 @@ const ACTORS: Actor[] = [
     spots: {
       table: atDesk(PASHA_T, 0.57, {}, { act: 'write', out: [PASHA_T.x - 0.7, PASHA_T.z - 0.57] }),
       go: st(-3.6, 0.55, 90, {}, { speed: 1.2 }),
+      l_rep: st(-1.0, 0.45, 175, { armL: ARMS.front, armR: ARMS.front }, { out: [PASHA_T.x - 0.7, PASHA_T.z - 0.57], speed: 1.4 }),
     },
   },
   {
@@ -1745,6 +1969,8 @@ const ACTORS: Actor[] = [
       exped: st(8.85, -2.15, -150, { armR: [58, -6, 18, 30] }),
       kontora: st(5.55, -1.3, -95, { armL: ARMS.chest, armR: [58, -6, 18, 30] }),
       flee: st(13.5, 1.2, 90, {}, { speed: 3.2 }),
+      l_sek: st(-4.55, -2.3, -125, { armL: ARMS.back, armR: [30, -10, 40, -10] }, { from: [-4.4, 0.6], act: 'laugh' }),
+      l_rep: st(-2.25, -0.8, 145, { armL: ARMS.back, armR: ARMS.back }, { speed: 1.4, act: 'laugh' }),
     },
   },
   {
@@ -1781,6 +2007,8 @@ const ACTORS: Actor[] = [
       deskB: st(-4.62, -1.3, 118, { armR: [80, 10, 40, -10], armL: [40, -10, 56, -20] }, { act: 'talk', hold: 'sheet' }),
       tour: st(0.05, -3.35, 40, { armL: [40, -10, 60, -20], armR: ARMS.down }, { from: [-1.6, 0.6] }),
       full: st(-0.7, -2.25, 105, { armR: GESTURE }, { act: 'talk' }),
+      l_sek: st(-4.95, -2.78, -165, { armL: [30, -10, 40, -10], armR: [30, -10, 40, -10] }, { from: [-4.4, 0.6], act: 'laugh' }),
+      l_rep: st(1.42, -2.85, -150, { armL: ARMS.back, armR: [30, -10, 40, -10] }, { speed: 1.4, act: 'laugh' }),
     },
   },
   {
@@ -1791,6 +2019,7 @@ const ACTORS: Actor[] = [
       desk: atDesk(DESK_A, 0.62, {}, { act: 'write', out: [DESK_A.x - 0.62, DESK_A.z + 0.95] }),
       up: atDesk(DESK_A, 0.62, { bow: 0, head: [-30, -2, 0], armR: GESTURE }, { act: 'talk', out: [DESK_A.x - 0.62, DESK_A.z + 0.95] }),
       five: st(18.92, -4.55, -95, { armR: [50, -10, 40, -10], armL: ARMS.back }, { act: 'dictate', from: [18.9, -1.2] }),
+      l_rep: st(-1.9, 0.35, 160, { armL: ARMS.back, armR: ARMS.back }, { speed: 1.4, act: 'laugh' }),
     },
   },
   {
@@ -1801,13 +2030,18 @@ const ACTORS: Actor[] = [
       desk: atDesk(DESK_B, 0.62, {}, { act: 'write', out: [DESK_B.x + 0.62, DESK_B.z + 0.95] }),
       up: atDesk(DESK_B, 0.62, { bow: 0, head: [30, -2, 0], armL: GESTURE }, { act: 'talk', out: [DESK_B.x + 0.62, DESK_B.z + 0.95] }),
       five: st(17.08, -1.02, -112, { armR: [60, -10, 30, -10], bow: 12, head: [0, 10, 0] }, { from: [17.6, 0.4] }),
+      l_rep: st(2.15, 0.5, -150, { armL: ARMS.back, armR: ARMS.back }, { speed: 1.4, act: 'laugh' }),
     },
   },
   {
     id: 'yunosha',
     look: YUNOSHA,
     talk: 'yunosha',
-    spots: { desk: atDesk(D2, 0.62, { bow: 2, head: [0, -4, 0], armL: DESK_ARM, armR: DESK_ARM }, { act: 'talk' }) },
+    spots: {
+      desk: atDesk(D2, 0.62, { bow: 2, head: [0, -4, 0], armL: DESK_ARM, armR: DESK_ARM }, { act: 'talk' }),
+      l_sek: st(-4.35, -1.05, -105, { armL: ARMS.back, armR: ARMS.back }, { from: [-4.4, 0.6], act: 'laugh' }),
+      l_rep: st(-1.45, -1.35, 140, { armL: ARMS.back, armR: ARMS.back }, { speed: 1.4, act: 'laugh' }),
+    },
   },
   {
     id: 'stepa',
@@ -1827,8 +2061,49 @@ const ACTORS: Actor[] = [
       stand: st(0.1, -2.75, -137, { armL: ARMS.front, armR: ARMS.front }, { speed: 1.1 }),
       paper: st(0.1, -2.75, -137, { armL: ARMS.front, armR: [72, -8, 14, 0], head: [0, -4, 0] }, { hold: 'clip' }),
       ask: st(0.1, -2.75, -137, { armL: [44, -16, 70, -40], armR: [44, -16, 70, -40], head: [0, -6, 0] }, { act: 'talk' }),
+      // гл. XXIX: «покидала негостеприимный стан канцелярий» — из главного подъезда тротуаром направо
+      uhod: st(12.5, 4.6, 90, { armL: ARMS.front, armR: ARMS.front }, { y: YG, from: [ENTR_X, 1.85], via: [[ENTR_X + 0.4, 3.5]], speed: 0.7, vanish: true }),
     },
   },
+  // ── гл. XXIX: Никифор Ляпис-Трубецкой ──
+  {
+    id: 'lyapis',
+    look: LYAPIS,
+    talk: 'lyapis',
+    spots: {
+      ulica: st(-24.7, 4.1, 70, { armL: ARMS.down, armR: [20, -6, 30, 0], head: [0, -6, 0] }, { y: YG, from: [-30.2, 4.45], speed: 0.9, act: 'talk' }),
+      amb: st(AMB_X, 1.78, 180, {}, { y: YG, via: [[AMB_X - 0.3, 3.1]], speed: 0.9, vanish: true }),
+      sekr: st(-6.65, -1.7, 78, { armL: ARMS.down, armR: [20, -6, 30, 0] }, { from: [-9.6, 0.75], speed: 1.0, frame: L_PARA }),
+      ask: st(-6.65, -1.7, 82, { bow: 14, head: [0, 12, 0], armL: ARMS.down, armR: [52, -10, 66, -30] }, { act: 'talk', frame: L_PARA }),
+      boast: st(-6.65, -1.7, 80, { bow: -10, head: [0, -14, 0], armL: ARMS.chest, armR: [112, 18, 26, 0] }, { act: 'talk', frame: L_PARA }),
+      defend: st(-6.65, -1.7, 80, { armL: [60, 30, 60, 0], armR: [60, 30, 60, 0], head: [0, -4, 0] }, { act: 'shout', frame: L_PARA }),
+      shout: st(-6.65, -1.7, 84, { armL: [150, 20, 30, 0], armR: [90, -20, 30, 0], head: [0, -10, 0] }, { act: 'shout', frame: L_PARA }),
+      drag: st(0.42, -4.48, 150, { lean: -6, bow: -8, armL: [40, 30, 30, 0], armR: [60, -10, 20, 0], head: [0, -6, 0] }, { speed: 1.55, frame: L_PARA2 }),
+      rep: st(0.42, -4.48, 125, { armL: ARMS.down, armR: [30, -10, 40, -10], head: [0, 4, 0] }, { frame: L_PARA2 }),
+      rep_in: st(0.42, -4.48, 125, { armL: ARMS.down, armR: [30, -10, 40, -10], head: [0, 4, 0] }, { snap: true, frame: L_PARA2 }),
+      rep_tom: st(0.42, -4.48, -25, { armL: ARMS.down, armR: [30, -10, 40, -10], head: [0, 6, 0] }, { frame: L_PARA2 }),
+      rep_ask: st(0.42, -4.48, 120, { armL: [44, 20, 60, 0], armR: [50, -20, 60, -10], head: [0, -4, 0] }, { act: 'talk', frame: L_PARA2 }),
+      rep_shout: st(0.42, -4.48, 118, { armL: [150, 20, 30, 0], armR: [90, -20, 30, 0], head: [0, -10, 0] }, { act: 'shout', frame: L_PARA2 }),
+      stul: st(0.42, -4.48, 112, { bow: 8, head: [0, 6, 0], armL: [56, 10, 70, -10], armR: [70, -14, 50, -20] }, { act: 'talk', frame: L_PARA2 }),
+    },
+  },
+  // утренний поток служащих — к главному подъезду (идут по кругу, см. potokLoop)
+  ...([
+    [POMSCHET, -36.0, 4.6, 1.25, ''],
+    [BARYSHNYA, -40.0, 3.95, 1.05, ''],
+    [KURIER, 22.0, 4.2, 1.6, ''],
+    [BRONEPOD, -31.0, 5.4, 1.45, ''],
+    [TELEFONISTKA, 26.0, 3.85, 1.0, ''],
+    [BARYSHNYA, 19.0, 5.0, 1.1, '#c8c0d0'],
+    [TELEFONISTKA, -44.0, 4.9, 0.95, '#d8c8b8'],
+  ] as [DollLook, number, number, number, string][]).map(
+    ([look, x, z, speed, tintC], i): Actor => ({
+      id: `potok${i + 1}`,
+      look,
+      tint: tintC || undefined,
+      spots: { go: st(x, z, x < ENTR_X ? 90 : -90, {}, { y: YG, snap: true, speed }) },
+    }),
+  ),
   {
     id: 'ostap',
     look: OSTAP_DANDY,
@@ -1868,7 +2143,13 @@ const BEATS: Record<string, Record<string, string>> = {
   tour: { persick: 'tour', avd: 'tour', yunosha: 'desk', star1: 'desk', star2: 'desk', schet: '0', gor1: '0', gor2: '0' },
   full: { persick: 'full', avd: 'full', yunosha: 'desk', sek: 'rep', star1: 'desk', star2: 'desk', schet: '0', gor1: '0', gor2: '0' },
   ostap: { sek: 'corridor', ostap: 'corridor' },
+  // гл. XXIX: секретариат за работой; «десяток сотрудников «Станка»» — в секретариате и в соседней комнате (хроника)
+  l_0: { sek: 'desk', star1: 'desk', star2: 'desk', pasha: 'table', gor1: '0', gor2: '0' },
+  l_sek: { sud: 'l_sek', sudbyt: 'l_sek', reklama: 'l_sek', khud: 'l_sek', poet: 'l_sek', avd: 'l_sek', yunosha: 'l_sek', sek: 'l_laugh', star1: 'up', star2: 'up', pasha: 'table', gor1: '0', gor2: '0' },
+  l_rep: { sud: 'l_rep', sudbyt: 'l_rep', reklama: 'l_rep', khud: 'l_rep', poet: 'l_rep', avd: 'l_rep', yunosha: 'l_rep', star1: 'l_rep', star2: 'l_rep', pasha: 'l_rep', sek: 'desk', gor1: '0', gor2: '0' },
 }
+/** Кто из толпы кричит «в один голос» (говорящий prisut). */
+const CROWD = ['sud', 'sudbyt', 'reklama', 'khud', 'poet', 'avd', 'yunosha', 'star1', 'star2', 'pasha']
 
 /** Комната, где стоит точка (для ходьбы коридором). */
 function roomAt(x: number, z: number): string {
@@ -1934,6 +2215,19 @@ function people(k: Kit, P: Props, G: Garden, C: Corridor, views: Record<string, 
     sheets.set(l, m)
   }
   const persick = byId.get('persick')!
+  for (const id of CROWD) k.talker('prisut', byId.get(id)!.d)
+  // гл. XXIX: том Брокгауза в руках Персицкого
+  const bookHand = new THREE.Group()
+  {
+    const s = persick.d.h / 1.75
+    const blk = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.06, 0.18), [P.tomCover, P.tomCover, k.mat('#3a2418', { rough: 0.55 }), k.mat('#3a2418', { rough: 0.55 }), k.mat('#e6dcc2', { rough: 0.9 }), k.mat('#3a2418', { rough: 0.55 })])
+    blk.castShadow = true
+    bookHand.add(blk)
+    bookHand.position.set(0.0, -0.1 * s, 0.1 * s)
+    bookHand.rotation.set(-1.0, 0, 0.2)
+    bookHand.visible = false
+    persick.d.armR.c.add(bookHand)
+  }
   // гл. XXVIII: бумажка в руке вдовы
   const clipHand = new THREE.Mesh(new THREE.PlaneGeometry(0.17, 0.13), P.clipM)
   {
@@ -2016,7 +2310,10 @@ function people(k: Kit, P: Props, G: Garden, C: Corridor, views: Record<string, 
     const sh = sheets.get(l)
     if (sh) sh.visible = sp?.hold === 'sheet'
     if (l.a.id === 'gritsa') clipHand.visible = sp?.hold === 'clip'
-    if (l === persick) recvHand.visible = sp?.hold === 'receiver'
+    if (l === persick) {
+      recvHand.visible = sp?.hold === 'receiver'
+      bookHand.visible = sp?.hold === 'book'
+    }
     if (!sp) {
       d.root.visible = false
       return
@@ -2024,6 +2321,10 @@ function people(k: Kit, P: Props, G: Garden, C: Corridor, views: Record<string, 
     const pose = { ...STAND, ...(sp.pose ?? {}) }
     const arrive = () => {
       if (l.seq !== my) return
+      if (sp.vanish) {
+        d.root.visible = false
+        return
+      }
       void d.pose({ ...pose, turn: sp.turn }, 0.45).then(() => {
         if (l.seq !== my) return
         l.rest = { ...d.v }
@@ -2038,6 +2339,10 @@ function people(k: Kit, P: Props, G: Garden, C: Corridor, views: Record<string, 
     const start: P2 | null = instant || sp.snap ? null : wasVisible ? [d.root.position.x, d.root.position.z] : sp.from ?? null
     if (!start) {
       // сразу на место
+      if (sp.vanish) {
+        d.root.visible = false
+        return
+      }
       d.place(sp.x, sp.z, sp.turn)
       d.set({ ...pose, turn: sp.turn })
       l.rest = { ...d.v }
@@ -2045,14 +2350,14 @@ function people(k: Kit, P: Props, G: Garden, C: Corridor, views: Record<string, 
       l.ready = true
       return
     }
-    if (Math.hypot(start[0] - sp.x, start[1] - sp.z) < 0.3) {
+    if (Math.hypot(start[0] - sp.x, start[1] - sp.z) < 0.3 && !sp.via) {
       // на том же месте — только сменить позу (сидящий не встаёт)
       d.place(sp.x, sp.z)
       arrive()
       return
     }
     const out = wasVisible ? prev?.out : undefined
-    const path = out ? [out, ...route(out[0], out[1], sp.x, sp.z)] : route(start[0], start[1], sp.x, sp.z)
+    const path = sp.via ? [...(out ? [out] : []), ...sp.via, [sp.x, sp.z] as P2] : out ? [out, ...route(out[0], out[1], sp.x, sp.z)] : route(start[0], start[1], sp.x, sp.z)
     if (!wasVisible) d.place(start[0], start[1], turnTo(start[0], start[1], path[0][0], path[0][1]))
     d.set({ ...walkPose, turn: d.v.turn })
     const speed = sp.speed ?? 1.0
@@ -2093,9 +2398,10 @@ function people(k: Kit, P: Props, G: Garden, C: Corridor, views: Record<string, 
       const span = Math.max(x1 - x0, (z1 - z0) * 0.5)
       const seated = sps.every((s) => s.pose?.sit)
       const w = Math.max(2.1, span * 1.25 + 1.3)
-      views[id] = { at: [cx, seated ? 0.95 : 1.2, cz + 0.15], w, h: w * 0.72, pitch: seated ? 9 : 5 }
+      views[id] = { at: [cx, (sps[0].y ?? 0) + (seated ? 0.95 : 1.2), cz + 0.15], w, h: w * 0.72, pitch: seated ? 9 : 5 }
     }
-    void f
+    // «закричали присутствующие в один голос» — вся толпа сотрудников
+    views.prisut = f.beat === 'l_rep' ? REP_CROWD : SEK_CROWD
   }
 
   // первая расстановка (сцена только что появилась, поднято сохранение) — все сразу на местах
@@ -2107,7 +2413,7 @@ function people(k: Kit, P: Props, G: Garden, C: Corridor, views: Record<string, 
     first = false
     for (const l of live) {
       const id = l.a.id
-      const key = f[id] ?? beat[id] ?? (staff && l.a.base ? l.a.base : '')
+      const key = id.startsWith('potok') ? (f.potok === '1' ? 'go' : '') : (f[id] ?? beat[id] ?? (staff && l.a.base ? l.a.base : ''))
       go(l, key, instant)
     }
     // стул с аукциона
@@ -2126,6 +2432,8 @@ function people(k: Kit, P: Props, G: Garden, C: Corridor, views: Record<string, 
     P.receiver.visible = !recvHand.visible
     P.newton.visible = f.newton === '1'
     P.clipDesk.visible = f.vyrezka === 'desk'
+    P.kajma.visible = f.kajma === '1'
+    P.tom.visible = f.tom === 'open'
     const setState = <T>(tex: THREE.CanvasTexture, v: T, draw: (v: T) => (ctx: CanvasRenderingContext2D, w: number, h: number) => void) => {
       const s = tex.userData.state as { v: T }
       if (s.v === v) return
@@ -2152,8 +2460,83 @@ function people(k: Kit, P: Props, G: Garden, C: Corridor, views: Record<string, 
     dayTime = time !== 'evening'
   })
 
+  // ── гл. XXIX: утренний поток служащих — тротуаром к главному подъезду, по ступеням, в двери ──
+  const potok = live.filter((l) => l.a.id.startsWith('potok'))
+  const busy = new Map<Live, number>()
+  const potokLoop = (l: Live, i: number) => {
+    if (busy.get(l) === l.seq || !l.ready || !l.d.root.visible || l.cur !== 'go') return
+    busy.set(l, l.seq)
+    const my = l.seq
+    const sp = l.spot!
+    const side = sp.x < ENTR_X ? -1 : 1
+    const lane = sp.z
+    const path: P2[] = [
+      [ENTR_X + side * (1.3 + (i % 3) * 0.25), lane - 0.3],
+      [ENTR_X + side * 0.35, 2.4],
+      [ENTR_X + side * 0.12, 1.78],
+    ]
+    const speed = sp.speed ?? 1.2
+    const run = async () => {
+      for (const p of path) {
+        if (l.seq !== my) return
+        await l.d.walkTo(p[0], p[1], p === path[2] ? 0.7 : speed)
+      }
+      if (l.seq !== my) return
+      l.d.root.visible = false
+      await l.d.wait(1.5 + (i % 4) * 0.9)
+      if (l.seq !== my) return
+      l.d.place(sp.x, lane, sp.turn)
+      l.d.root.visible = true
+      busy.delete(l)
+    }
+    void run()
+  }
+  /** «Среди них двигался Никифор Ляпис»: двое-трое служащих идут тротуаром рядом с ним. */
+  const escort = () => {
+    const near: [string, number, number][] = [
+      ['potok2', -29.0, 3.85],
+      ['potok7', -31.2, 5.0],
+      ['potok4', -27.4, 5.35],
+    ]
+    for (const [id, x, z] of near) {
+      const l = byId.get(id)!
+      if (!l.d.root.visible || l.cur !== 'go') continue
+      l.seq++
+      l.d.place(x, z, 90)
+    }
+  }
+  let lastLy = ''
+  k.flagHooks.push((f: Flags) => {
+    const ly = f.lyapis ?? ''
+    if (ly === 'ulica' && lastLy !== 'ulica') escort()
+    lastLy = ly
+  })
+  /** Первая расстановка потока: каждый — уже на полпути, чтобы поток шёл сразу. */
+  let potokSeeded = false
+  const seedPotok = () => {
+    potok.forEach((l, i) => {
+      const sp = l.spot
+      if (!sp) return
+      const frac = [0.55, 0.3, 0.6, 0.75, 0.25, 0.45, 0.15][i % 7]
+      l.d.place(sp.x + (ENTR_X - sp.x) * frac, sp.z, sp.turn)
+    })
+  }
+
   // ── живая игра: занятия кукол, дымок, городки, воробьи ──
   k.anim((t, dt) => {
+    if (potok.some((l) => l.ready && l.d.root.visible)) {
+      if (!potokSeeded) {
+        potokSeeded = true
+        seedPotok()
+      }
+      potok.forEach((l, i) => potokLoop(l, i))
+    } else potokSeeded = false
+    // на улице: ступени главного подъезда и порог амбулатории
+    for (const l of live) {
+      if (!l.d.root.visible || !l.spot || l.spot.y !== YG) continue
+      const p = l.d.root.position
+      p.y = YG + stepY(p.x, p.z)
+    }
     for (const l of live) {
       if (!l.ready || !l.d.root.visible) continue
       const v = l.d.v
@@ -2407,6 +2790,22 @@ const views: Record<string, View3D> = {
   stariki: { at: [SEK_DESK.x, 1.1, -2.0], w: 6.4, h: 3.0, pitch: 6 },
   yunosha: { at: [0.6, 1.0, -2.4], w: 2.4, h: 1.7, pitch: 8 },
   ostap: { at: [-4.7, 1.25, 0.8], w: 2.6, h: 1.9 },
+  // гл. XXIX: утро у подъезда
+  ulica: { at: [-12.6, YG + 3.6, 3.0], w: 25, h: 11, pitch: 3 },
+  potok: { at: [-5.6, YG + 1.55, 4.1], w: 11, h: 5.6, pitch: 3 },
+  vhod: { at: [ENTR_X, YG + 2.3, 3.5], w: 7.8, h: 5.6, pitch: 3 },
+  sredi: { at: [-26.3, YG + 1.35, 4.0], w: 7.4, h: 4.2, pitch: 3 },
+  ambulat: { at: [AMB_X + 0.35, YG + 1.65, 3.3], w: 4.4, h: 3.6, pitch: 3 },
+  okna5: { at: [-12.6, 3 * FL + 1.6, ZF], w: 19, h: 11, pitch: -9 },
+  // гл. XXIX: секретариат и соседняя комната
+  sekr2: { at: [-6.0, 1.45, -2.25], w: 6.4, h: 4.2, pitch: 8 },
+  para: L_PARA,
+  sosed: { at: [-0.45, 1.55, -2.7], w: 5.4, h: 4.2, pitch: 12 },
+  para2: L_PARA2,
+  kajma: { at: [KAJMA[0], KAJMA[1], KAJMA[2] + 0.1], w: 1.0, h: 1.15, pitch: 2 },
+  tom: { at: [TOM[0], TOM[1] + 0.06, TOM[2]], w: 0.66, h: 0.5, pitch: 60 },
+  lyapis: L_PARA,
+  prisut: SEK_CROWD,
   // гл. XXVIII
   newton: { at: [-1.62, 1.55, -4.2], w: 2.5, h: 2.4, pitch: 6 },
   vyrezka: { at: [D1.x - 0.2, 0.79, D1.z - 0.18], w: 0.46, h: 0.38, pitch: 58 },
@@ -2452,6 +2851,12 @@ export const stanok3d: Scene3D = {
     STEPA,
     GRITSA,
     GORODOSHNIK,
+    LYAPIS,
+    POMSCHET,
+    BARYSHNYA,
+    KURIER,
+    BRONEPOD,
+    TELEFONISTKA,
   ],
   defaultTime: 'day',
   times,
@@ -2509,5 +2914,8 @@ export const stanok3d: Scene3D = {
     door: [ED_DOOR.x0 + 0.11, 1.0, ZR + 0.02],
     vyrezka: [D1.x - 0.2, 0.8, D1.z - 0.18],
     botinki: [-0.82, 0.06, -3.12],
+    ambulat: [AMB_X, YG + 2.85, ZF + 0.03],
+    kajma: [KAJMA[0], KAJMA[1], KAJMA[2] + 0.03],
+    tom: [TOM[0], TOM[1] + 0.06, TOM[2]],
   },
 }
