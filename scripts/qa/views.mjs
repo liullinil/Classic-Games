@@ -1,6 +1,6 @@
 // Все виды камеры объёмной сцены — по кадру на вид и одним листом. С --zf ещё и поиск мерцания (z-fighting).
 //
-//   node scripts/qa/views.mjs <сцена> [--time evening] [--f "k=v,k2=v2"] [--only a,b,c] [--size 800x720] [--name имя] [--zf]
+//   node scripts/qa/views.mjs <сцена> [--time evening] [--f "k=v,k2=v2"] [--only a,b,c] [--size 800x720] [--name имя] [--zf] [--warp 6]
 //
 // Кадры: .qa/views/<имя>/<вид>.jpg, лист: .qa/views/<имя>-1.jpg
 // --zf:  .qa/views/<имя>/zf-<вид>.png и лист .qa/views/<имя>-zf-1.jpg; в выводе — «рябь» по видам:
@@ -14,7 +14,7 @@ import { OUT, READY, args, flagsQuery, makeSheets, openPage, saveDataUrl, sleep 
 const { pos, opt } = args()
 const scene = pos[0]
 if (!scene) {
-  console.log('node scripts/qa/views.mjs <сцена> [--time t] [--f "k=v"] [--only a,b] [--size 800x720] [--name имя] [--zf]')
+  console.log('node scripts/qa/views.mjs <сцена> [--time t] [--f "k=v"] [--only a,b] [--size 800x720] [--name имя] [--zf] [--warp 6]')
   process.exit(1)
 }
 const [w, h] = String(opt.size ?? '800x720').split('x').map(Number)
@@ -25,6 +25,9 @@ const page = await openPage({ width: w, height: h })
 const q = new URLSearchParams({ s3d: scene, cam: 'wide' })
 if (opt.time) q.set('time', opt.time)
 if (opt.f) q.set('f', flagsQuery(opt.f))
+// куклы, идущие на свои места по флагам, «проматываются» на первом кадре (--warp 0 — снимать как есть)
+const warp = Number(opt.warp ?? 6)
+if (warp > 0) q.set('warp', String(warp))
 await page.go(q.toString())
 if (!(await page.waitFor(READY, 180000))) {
   console.log('сцена не подготовилась за 3 минуты', page.errors)
