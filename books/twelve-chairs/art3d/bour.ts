@@ -29,6 +29,28 @@
 //   samovar=table — самовар на большом столе (без флага — на кухонной лавке).
 // Говорящие (виды bour, gritsa, polesov) — камера сама наводится туда, где герой сейчас стоит или сидит.
 // Попугай — тоже «говорящий» (parrot): клюв шевелится (пригодится в гл. XXVII).
+//
+// Глава XIV «Союз меча и орала» (ночь; свои куклы — флаги главы X их не трогают):
+//   ipp     = enter (входит из кухни, «сжимая веки от света») | hugged | stand | memo | pie («держа в руке сладкий
+//             пирожок») | rise («встал во весь свой прекрасный рост») | sit | talk | count | veal (ест холодную
+//             телятину) | shake (Чарушников трясёт ему руку) | cheeks («надувая щеки») | nod («надулся и наклонил
+//             голову») | wink («отчаянно подмаргивал Остапу глазом») — бритый, в пенсне
+//   ostap   = enter | elbow («нажимая на локоть») | leave (уходит с Полесовым во двор) | back | talk | hand («взял
+//             Полесова за руку») | roar | pace («прошелся по комнате, как барс») | samovar (перенимает самовар и ставит
+//             на стол) | madam | secret | point | ask | alone | tea | charush | youth | aside | kisl | show | whisper |
+//             speech (речь о детях) | book (квитанционная книжка) | frolic («начал резвиться») | bye | go
+//   b14     = meet | hug («бросилась ему на шею») | invite | memo | kitchen | samovar (тащит самовар из кухни) |
+//             fear | listen | out | host | sit | sad («пригорюнилась») | reticule (с ридикюлем) | soft («размякла»)
+//   p14     = meet | joy | leave | back | hand | pray | string | march | explain | run | youth | shooed | stand |
+//             puzzled | money | bye | go — Полесов главы XIV
+//   charush = shake | talk | puff | sit | balls | pay | go;  dyadyev = enter | aside | think | sit | pleased | pay | go
+//   kisl    = enter | sad | tremble | marble | sit | happy | pay | bye | go;  youth = enter | corner | stare | pay |
+//             blush | go — Никеша и Владя (на диванчике «в уголке»)
+//   pies=1 (блюдо пирожков) · tea=1 (стаканы, телятина, хлеб) · balls=1 (хлебные шарики) · cash=30|38|88|288|488|500
+//   (пачки «в пользу деток») · reticule=1 (ридикюль на столе) · samovar=table — как прежде.
+// Виды гл. XIV: meet, union (заседание), tea, samovar, cash, veal, balls, pies, youth, pair, receipts, reticule;
+// говорящие ipp, ostap, charush, dyadyev, kisl (наводятся на место героя). Дверь во двор отворяется сама,
+// когда кто-то проходит.
 // (Разработка: ?hotdbg — красные бусины на местах меток.)
 
 import * as THREE from 'three'
@@ -37,7 +59,7 @@ import { ARMS, doll, type Arm, type Doll, type Pose } from '../../../src/stage3d
 import { wall, type Flags, type Kit, type MatOpt, type V3 } from '../../../src/stage3d/kit'
 import { canvasTex, cloth, planks, plaster, softDisc, speckle, stains, wallpaper } from '../../../src/stage3d/textures'
 import { drape, rect, soft, taper } from './parts/shapes'
-import { BOUR, GRITSA, POLESOV } from './cast'
+import { BOUR, CHARUSH, DYADYEV, GRITSA, IPPOLIT_BALD, KISL, NIKESHA, OSTAP_DANDY, POLESOV, VLADYA } from './cast'
 
 type P2 = [number, number]
 
@@ -2686,6 +2708,752 @@ function people(k: Kit, P: Props): void {
   })
 }
 
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+//  Глава XIV «Союз меча и орала»: ночь на 2 мая — свидание стариков, ужин, «гигант мысли, отец русской
+//  демократии», гости и заседание с взносами «в пользу деток». Всё ниже строится после прежнего и видно
+//  только по флагам главы (свои куклы гадалки и Полесова — прежние, главы X, этими флагами не трогаются).
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+
+/** Стулья у большого стола (их ставит salonTable): A, B — за дальним краем, E, F — с торцов. */
+const SEAT_A: Spot = { x: -1.05, z: -1.49, turn: 0 }
+const SEAT_B: Spot = { x: -0.05, z: -1.49, turn: 0 }
+const SEAT_E: Spot = { x: -1.72, z: -0.7, turn: 90 }
+const SEAT_F: Spot = { x: 0.62, z: -0.7, turn: -90 }
+/** Лишний стул, принесённый к столу для гостей, — между «гигантом мысли» и правым торцом. */
+const SEAT_G: Spot = { x: 0.64, z: -1.36, turn: -44 }
+/** Диванчик в уголке: «Они засели в уголке». */
+const COUCH_N: Spot = { x: COUCH.x0 + 0.4, z: -0.42, turn: 90 }
+const COUCH_V: Spot = { x: COUCH.x0 + 0.4, z: 0.36, turn: 90 }
+const COUCH_SEAT = 0.44
+/** Остап-докладчик стоит за столом, позади «гиганта мысли»: все — лицом к нему и к зрителю. */
+const O_SPEECH: Spot = { x: -0.55, z: -2.16, turn: 0 }
+/** Проход из кухни в комнату (дверь в перегородке) и из кухни во двор. */
+const K_SIDE: P2 = [XK - 0.45, -1.52]
+const S_SIDE: P2 = [XK + 0.45, -1.48]
+const YARD_IN: P2 = [-4.15, -2.55]
+const YARD_OUT: P2 = [-4.15, -4.15]
+/** Где лежат деньги «в пользу деток»: на столе, перед «гигантом мысли». */
+const CASH: V3 = [0.06, TABLE.h + 0.006, -0.42]
+
+const PIE: Arm = [64, -18, 112, -40]
+const HUG: Arm = [118, -18, 70, -30]
+const SHADE: Arm = [126, -12, 132, -40]
+const PRAY: Arm = [36, -20, 118, -82]
+const RAISE: Arm = [150, 14, 30, 0]
+const GIVE: Arm = [74, -6, 20, -10]
+const CHEEK: Arm = [40, -26, 150, -70]
+const ROLL: Arm = [40, -8, 60, -26]
+const BOOK: Arm = [46, -18, 92, -52]
+const PEN: Arm = [52, -6, 78, -36]
+const HOLD: Arm = [48, -26, 70, -34]
+const BELLY: Arm = [20, -12, 100, -64]
+
+interface Act {
+  /** Место и поворот. */
+  at: Spot
+  /** Высота сиденья (сидит) — иначе стоит. */
+  seat?: number
+  pose?: Pose
+  /** Дойти туда пешком, если кукла уже в кадре (с этой скоростью). */
+  walk?: number
+  /** Уйти и скрыться: дойти до двора и исчезнуть. */
+  exit?: boolean
+  /** Вид на героя в этом положении: поворот камеры и ширина кадра (иначе — по повороту куклы), наклон. */
+  vy?: number
+  vw?: number
+  vp?: number
+}
+
+type Room = 'y' | 'k' | 's' | 'b'
+const roomOf = (x: number, z: number): Room => (z < ZB - 0.2 ? 'y' : x < XK ? 'k' : x > XS ? 'b' : 's')
+
+/** Тропа по квартире: через двери перегородок; в комнате — в обход большого стола по ближней стороне. */
+function route(from: P2, to: P2): P2[] {
+  const out: P2[] = []
+  let at: P2 = from
+  const push = (p: P2) => {
+    out.push(p)
+    at = p
+  }
+  const ra = roomOf(...from)
+  const rb = roomOf(...to)
+  if (ra === 'y' && rb !== 'y') push(YARD_IN)
+  if ((ra === 's' || ra === 'b') && (rb === 'k' || rb === 'y')) {
+    if (ra === 'b') {
+      push([XS + 0.45, -0.52])
+      push([XS - 0.45, -0.52])
+    }
+    if (at[0] > -2.3 && at[1] > -1.3) push([-2.35, Math.max(-1.0, Math.min(0.6, at[1]))])
+    push(S_SIDE)
+    push(K_SIDE)
+  }
+  if ((ra === 'k' || ra === 'y') && (rb === 's' || rb === 'b')) {
+    push(K_SIDE)
+    push(S_SIDE)
+    push([-2.45, -1.0])
+  }
+  if (rb === 'y' && ra !== 'y') {
+    push(YARD_IN)
+    push(YARD_OUT)
+    return out
+  }
+  if (ra === 's' && rb === 'b') {
+    push([XS - 0.45, -0.52])
+    push([XS + 0.45, -0.52])
+  }
+  // большой стол: в обход по ближней стороне (между столом и срезом комнаты)
+  const inside = (p: P2) => ((p[0] - TABLE.x) / (TABLE.rx + 0.5)) ** 2 + ((p[1] - TABLE.z) / (TABLE.rz + 0.5)) ** 2 < 1
+  const cross = () => {
+    for (let i = 1; i < 10; i++) {
+      const t = i / 10
+      if (inside([lerp(at[0], to[0], t), lerp(at[1], to[1], t)])) return true
+    }
+    return false
+  }
+  if (rb === 's' && cross()) {
+    const fz = 0.62
+    const left = Math.min(at[0], to[0]) < TABLE.x
+    if (at[1] < fz - 0.2) push([at[0] < TABLE.x ? Math.min(at[0], -2.3) : Math.max(at[0], 1.25), fz])
+    if (to[1] < fz - 0.2) push([to[0] < TABLE.x ? Math.min(to[0], -2.3) : Math.max(to[0], 1.25), fz])
+    void left
+  }
+  out.push(to)
+  return out
+}
+
+interface Rig14 {
+  views: Record<string, View3D>
+  samK: THREE.Group
+  samT: THREE.Group
+  yardDoor: THREE.Group
+}
+
+function chapter14(k: Kit, R: Rig14): void {
+  const V = R.views
+  let clock = 0
+  let ticked = false
+  k.anim((t) => {
+    clock = t
+    ticked = true
+  })
+
+  // ── реквизит ──
+  // лишний стул для гостей (у стола — только когда за ним кто-то сидит)
+  const chairG = viennaChair(k, SEAT_G.x, SEAT_G.z, SEAT_G.turn)
+  chairG.visible = false
+  // чайный стол: стаканы в подстаканниках, блюдце с пирожками, холодная телятина, хлеб, сахарница
+  const tea = k.group(TABLE.x, TABLE.h + 0.004, TABLE.z)
+  const pies = k.group(TABLE.x, TABLE.h + 0.004, TABLE.z)
+  {
+    const glassM = k.mat('#c8d4d0', { rough: 0.05, metal: 0.1, transparent: true, opacity: 0.45 })
+    const teaM = k.mat('#7a3a14', { rough: 0.2, transparent: true, opacity: 0.85 })
+    const holder = k.mat('#b8a26a', { rough: 0.3, metal: 0.8 })
+    const china = k.mat('#ece6da', { rough: 0.28 })
+    const spots: P2[] = [
+      [-0.55, -0.42],
+      [0.42, -0.44],
+      [-0.9, 0.0],
+      [0.88, 0.02],
+      [0.62, -0.3],
+      [-0.25, 0.3],
+    ]
+    for (const [x, z] of spots) {
+      k.cyl(0.07, 0.065, 0.008, china, x, 0, z, { parent: tea, seg: 14 })
+      k.cyl(0.032, 0.03, 0.1, glassM, x, 0.008, z, { parent: tea, seg: 10, cast: false })
+      k.cyl(0.03, 0.028, 0.075, teaM, x, 0.01, z, { parent: tea, seg: 10, cast: false })
+      k.cyl(0.035, 0.034, 0.05, holder, x, 0.008, z, { parent: tea, seg: 10 })
+      ring(0.022, 0.005, holder, tea, x + 0.04, 0.05, z, [0, 0, 90], Math.PI * 2, false)
+      k.box(0.004, 0.13, 0.004, k.mat('#c9c6bc', { rough: 0.25, metal: 0.9 }), x - 0.01, 0.03, z + 0.005, { parent: tea, rz: 12, cast: false })
+    }
+    // холодная телятина — перед «гигантом мысли»
+    k.cyl(0.12, 0.1, 0.012, china, 0.5, 0, -0.62, { parent: tea, seg: 18 })
+    for (let i = 0; i < 4; i++) k.box(0.09, 0.012, 0.05, k.mat('#b88a7a', { rough: 0.6 }), 0.47 + i * 0.012, 0.014 + i * 0.006, -0.66 + i * 0.03, { parent: tea, ry: 20 + i * 14, cast: false })
+    k.box(0.006, 0.004, 0.16, k.mat('#c9c6bc', { rough: 0.25, metal: 0.9 }), 0.66, 0.006, -0.6, { parent: tea, ry: -10, cast: false })
+    // хлеб на тарелке — у левого торца (хлебные шарики катает Чарушников)
+    k.cyl(0.1, 0.09, 0.01, china, -0.86, 0, -0.34, { parent: tea, seg: 16 })
+    for (let i = 0; i < 3; i++) k.box(0.1, 0.025, 0.06, k.mat('#c8a070', { rough: 0.9 }), -0.86 + (i - 1) * 0.02, 0.012 + i * 0.02, -0.34, { parent: tea, ry: 15 * i })
+    // сахарница
+    k.lathe(
+      [
+        [0.001, 0],
+        [0.04, 0],
+        [0.05, 0.04],
+        [0.045, 0.07],
+        [0.02, 0.08],
+        [0.008, 0.1],
+      ],
+      china,
+      -0.2,
+      0,
+      0.05,
+      { parent: tea },
+    )
+    k.bake(tea)
+    // блюдо со сладкими пирожками
+    k.cyl(0.15, 0.13, 0.012, china, 0.12, 0, 0.15, { parent: pies, seg: 20 })
+    const crust = k.mat('#b07a3a', { rough: 0.6 })
+    for (let i = 0; i < 7; i++) {
+      const a = i * 0.9
+      const p = k.ball(0.035, crust, 0.12 + Math.cos(a) * 0.07 * (i ? 1 : 0), 0.026, 0.15 + Math.sin(a) * 0.06 * (i ? 1 : 0), { parent: pies, scale: [1.5, 0.6, 0.8], seg: 8 })
+      p.rotation.y = a
+    }
+    k.bake(pies)
+  }
+  tea.visible = pies.visible = false
+  // деньги «в пользу деток»: пачки кредиток и горстка серебра
+  const cashG = k.group(CASH[0], CASH[1], CASH[2])
+  const bundles: THREE.Object3D[] = []
+  {
+    const notes = ['#b8a87a', '#9ab08a', '#c49a7a', '#a8b4c4', '#c8b48a', '#d0c0a0']
+    const sizes = [3, 2, 4, 7, 7, 2]
+    sizes.forEach((n, i) => {
+      const b = k.group((i % 3) * 0.1 - 0.1, 0, Math.floor(i / 3) * 0.08 - 0.04, { parent: cashG, ry: (i * 37) % 30 - 15 })
+      const m = k.mat(notes[i], { rough: 0.9 })
+      if (i === 1) {
+        // восемь рублей Никеши с Владей — серебром
+        for (let j = 0; j < 8; j++) k.cyl(0.011, 0.011, 0.003, k.mat('#c8c4bc', { rough: 0.3, metal: 0.9 }), (j % 4) * 0.022, Math.floor(j / 4) * 0.003, (j % 3) * 0.012, { parent: b, seg: 10, cast: false })
+      } else for (let j = 0; j < n; j++) k.box(0.085, 0.0025, 0.045, m, (j % 2) * 0.004, j * 0.0028, 0, { parent: b, ry: (j % 3) * 4 - 4, cast: false })
+      b.visible = false
+      bundles.push(b)
+    })
+  }
+  // квитанционная книжка и карандаш — в руках Остапа
+  const book = k.group()
+  {
+    k.box(0.08, 0.012, 0.13, k.mat('#5a3a2a', { rough: 0.8 }), 0, 0, 0, { parent: book })
+    k.box(0.072, 0.014, 0.12, k.mat('#ece4d0', { rough: 0.95 }), 0.003, 0.0, 0, { parent: book, cast: false })
+    k.box(0.04, 0.002, 0.004, k.mat('#c8321f', { rough: 0.7 }), 0, 0.009, -0.03, { parent: book, cast: false })
+  }
+  const pencil = k.group()
+  k.cyl(0.004, 0.004, 0.12, k.mat('#2a4a7a', { rough: 0.5 }), 0, 0, 0, { parent: pencil, seg: 6, cast: false })
+  // сладкий пирожок — в руке «гиганта мысли»
+  const pie = k.group()
+  k.ball(0.03, k.mat('#b07a3a', { rough: 0.6 }), 0, 0, 0, { parent: pie, scale: [1.5, 0.65, 0.85], seg: 8 })
+  // ридикюль гадалки
+  const reticule = k.group()
+  {
+    const velvet = k.mat('#6a1e1a', { rough: 0.95 })
+    k.ball(0.075, velvet, 0, -0.1, 0, { parent: reticule, scale: [1, 1.15, 0.7], seg: 12 })
+    for (const s of [-1, 1]) taper(k, [[s * 0.03, -0.03, 0], [s * 0.015, 0.02, 0], [0, 0.04, 0]], 0.003, k.mat('#c8a050', { rough: 0.5, metal: 0.6 }), { parent: reticule, cast: false })
+    k.cyl(0.06, 0.05, 0.02, k.mat('#c8a050', { rough: 0.4, metal: 0.7 }), 0, -0.035, 0, { parent: reticule, seg: 12, cast: false })
+  }
+  // пятьдесят рублей Полесова — пачка в руке
+  const fifty = k.group()
+  k.box(0.085, 0.012, 0.045, k.mat('#c49a7a', { rough: 0.9 }), 0, 0, 0, { parent: fifty, cast: false })
+  // самовар, который гадалка «с трудом тащила из кухни», а Остап «перенял на ходу»
+  const carried = samovarMesh(k)
+  carried.visible = false
+  // хлебные шарики Чарушникова
+  const balls = k.group(TABLE.x - 0.78, TABLE.h + 0.004, TABLE.z - 0.12)
+  const ballList: THREE.Mesh[] = []
+  for (let i = 0; i < 9; i++) {
+    const b = k.ball(0.008 + (i % 3) * 0.0015, k.mat('#e2d2b0', { rough: 0.95 }), Math.cos(i * 2.1) * 0.06, 0.008, Math.sin(i * 2.1) * 0.05, { parent: balls, seg: 6, cast: false })
+    ballList.push(b)
+  }
+  balls.visible = false
+
+  const hold = (obj: THREE.Object3D, d: Doll, side: 'L' | 'R', at: V3, rot: V3 = [0, 0, 0]) => {
+    const hand = side === 'L' ? d.armL.c : d.armR.c
+    hand.add(obj)
+    const s = d.h / 1.75
+    obj.position.set(at[0] * s, at[1] * s, at[2] * s)
+    obj.rotation.set(rot[0] * D2R, rot[1] * D2R, rot[2] * D2R)
+  }
+
+  // ── люди ──
+  const ipp = doll(k, IPPOLIT_BALD, 0, 0, { ...STAND })
+  const ost = doll(k, OSTAP_DANDY, 0, 0, { ...STAND })
+  const bur = doll(k, BOUR, 0, 0, { ...STAND })
+  const pol = doll(k, POLESOV, 0, 0, { ...STAND })
+  const cha = doll(k, CHARUSH, 0, 0, { ...STAND })
+  const dya = doll(k, DYADYEV, 0, 0, { ...STAND })
+  const kis = doll(k, KISL, 0, 0, { ...STAND })
+  const nik = doll(k, NIKESHA, 0, 0, { ...STAND })
+  const vla = doll(k, VLADYA, 0, 0, { ...STAND })
+  const ALL = [ipp, ost, bur, pol, cha, dya, kis, nik, vla]
+  for (const d of ALL) d.root.visible = false
+  /** Масштаб головы в этой манере — от него «надуваются щеки». */
+  const HEAD_X = ipp.head.scale.x
+  k.talker('ipp', ipp)
+  k.talker('ostap', ost)
+  k.talker('bour', bur)
+  k.talker('polesov', pol)
+  k.talker('charush', cha)
+  k.talker('kisl', kis)
+
+  const sitP = (extra: Pose = {}): Pose => ({ sit: true, seat: CHAIR_SEAT, lean: 0, twist: 0, bow: 6, head: [0, 6, 0], armL: ARMS.lap, armR: ARMS.lap, ...extra })
+  const stP = (extra: Pose = {}): Pose => ({ ...STAND, bow: 2, head: [0, 0, 0], armL: ARMS.down, armR: ARMS.down, ...extra })
+  const at = (x: number, z: number, turn: number): Spot => ({ x, z, turn })
+
+  // места встречи: Ипполит Матвеевич входит из кухни, «сжимая веки от света»
+  const MEET_I = at(-2.05, 0.5, 80)
+  const MEET_B = at(-1.35, 0.6, -100)
+  const MEET_O = at(-2.6, 0.02, 70)
+  const MEET_P = at(-3.2, -1.5, 60)
+
+  const IPP: Record<string, Act> = {
+    enter: { at: MEET_I, pose: stP({ armR: SHADE, head: [8, 8, 0], bow: 6 }), walk: 0.6, vy: -8, vw: 2.0 },
+    hugged: { at: MEET_I, pose: stP({ armL: [30, 10, 40, 0], armR: [30, -10, 40, 0], bow: -6, head: [0, -10, 0] }), vy: -8, vw: 2.0 },
+    stand: { at: MEET_I, pose: stP({ head: [10, 4, 0] }), vy: -8, vw: 2.0 },
+    memo: { at: SEAT_B, seat: CHAIR_SEAT, pose: sitP({ head: [-40, 4, 6], armR: [44, -10, 70, -30] }) },
+    pie: { at: SEAT_B, seat: CHAIR_SEAT, pose: sitP({ head: [24, 4, 0], armR: PIE }) },
+    rise: { at: { ...SEAT_B, z: SEAT_B.z - 0.22 }, pose: stP({ bow: -6, head: [0, -6, 0] }) },
+    sit: { at: SEAT_B, seat: CHAIR_SEAT, pose: sitP() },
+    talk: { at: SEAT_B, seat: CHAIR_SEAT, pose: sitP({ head: [24, 2, 0], armR: [50, -10, 60, -20] }) },
+    count: { at: SEAT_B, seat: CHAIR_SEAT, pose: sitP({ head: [10, 22, 0], armR: [56, -10, 70, -30], armL: [56, -6, 70, -30], bow: 14 }) },
+    veal: { at: SEAT_B, seat: CHAIR_SEAT, pose: sitP({ bow: 14, head: [0, 14, 0], armR: EAT, armL: [40, -6, 50, -20] }) },
+    shake: { at: SEAT_B, seat: CHAIR_SEAT, pose: sitP({ head: [-50, -6, 0], armR: [72, 30, 20, 0], twist: -14 }) },
+    cheeks: { at: SEAT_B, seat: CHAIR_SEAT, pose: sitP({ bow: -2, head: [0, -4, 0], armL: ARMS.lap, armR: ARMS.lap }) },
+    nod: { at: SEAT_B, seat: CHAIR_SEAT, pose: sitP({ bow: 4, head: [0, 26, 0] }) },
+    wink: { at: SEAT_B, seat: CHAIR_SEAT, pose: sitP({ head: [-58, 6, 14], twist: -10, armL: [50, 10, 40, 0] }) },
+  }
+  const OST: Record<string, Act> = {
+    enter: { at: MEET_O, pose: stP({ head: [10, 0, 0] }), walk: 0.7, vy: 24, vw: 1.8 },
+    elbow: { at: { ...MEET_O, x: MEET_O.x + 0.2, z: MEET_O.z + 0.16 }, pose: stP({ armL: [44, -30, 50, -40], head: [-14, 4, 0], bow: 4 }), vy: 24, vw: 1.8 },
+    leave: { at: at(-4.3, -2.3, 0), pose: stP(), walk: 1.1, exit: true },
+    // вернулся — стоит сбоку стола, лицом к старикам; потом отводит Полесова к срезу комнаты
+    back: { at: at(1.0, -0.25, -104), pose: stP({ head: [-10, 0, 0] }), walk: 0.9, vy: -30 },
+    talk: { at: at(1.0, -0.25, -104), pose: stP({ armR: [60, -10, 60, -30], head: [-6, 0, 0] }), vy: -30 },
+    hand: { at: at(0.3, 0.45, 107), pose: stP({ armL: [56, -14, 30, 0], bow: 6, head: [0, 8, 0] }), vy: 40 },
+    roar: { at: at(0.3, 0.45, 107), pose: stP({ armR: RAISE, armL: [30, 10, 40, 0], bow: -8, head: [0, -12, 0] }), vy: 40 },
+    pace: { at: at(-2.0, 0.78, 90), pose: stP({ armL: ARMS.back, armR: ARMS.back, bow: 10, head: [0, 10, 0] }) },
+    samovar: { at: at(-1.68, 0.3, -96), pose: stP({ armL: HOLD, armR: HOLD, bow: 16 }) },
+    // за столом, позади «гиганта мысли» — лицом к гадалке, к Полесову и к зрителю
+    madam: { at: at(O_SPEECH.x, O_SPEECH.z, -36), pose: stP({ bow: 22, armR: [40, -10, 30, 0], armL: [-10, 10, 20, 0], head: [0, 8, 0] }) },
+    secret: { at: O_SPEECH, pose: stP({ armR: [118, -10, 130, -40], head: [0, -4, 0] }) },
+    point: { at: at(O_SPEECH.x, O_SPEECH.z, 14), pose: stP({ armR: [66, 26, 6, 0], head: [16, 14, 0], bow: 6 }) },
+    ask: { at: O_SPEECH, pose: stP({ armR: [70, -10, 50, -20], head: [0, 0, 0] }) },
+    alone: { at: SEAT_G, seat: CHAIR_SEAT, pose: sitP({ head: [-34, 4, 0], armR: [60, -10, 70, -30] }) },
+    tea: { at: SEAT_G, seat: CHAIR_SEAT, pose: sitP({ head: [-30, 4, 0], armR: [50, -8, 70, -30] }) },
+    charush: { at: at(-2.3, -1.2, 56), pose: stP({ armR: [62, -10, 50, -20], bow: 8, head: [0, 10, 0] }) },
+    youth: { at: at(-2.25, -0.05, -96), pose: stP({ armR: [70, -14, 40, -10], bow: 4, head: [0, 10, 0] }) },
+    aside: { at: at(1.12, 0.62, 84), pose: stP({ armL: [40, -20, 60, -30], armR: [60, -10, 40, -20], bow: 6, head: [0, 8, 0] }), walk: 0.9 },
+    kisl: { at: at(-1.48, 0.7, -98), pose: stP({ armR: [60, -14, 40, -20], bow: 6 }) },
+    show: { at: at(-1.48, 0.7, -98), pose: stP({ armL: [96, 40, 8, 0], head: [30, 0, 0] }) },
+    whisper: { at: at(-1.6, 0.66, -102), pose: stP({ bow: 22, head: [0, 14, 0], armR: [50, -20, 90, -40] }) },
+    speech: { at: O_SPEECH, pose: stP({ armR: RAISE, head: [0, -4, 0] }) },
+    book: { at: O_SPEECH, pose: stP({ armL: BOOK, armR: PEN, bow: 8, head: [0, 16, 0] }) },
+    frolic: { at: at(-0.9, 0.72, 0), pose: stP({ armR: RAISE, armL: [150, -20, 30, 0] }) },
+    bye: { at: at(-2.55, -0.75, -60), pose: stP({ armR: [70, -10, 30, 0], bow: 10 }), vy: -10 },
+    go: { at: at(-4.3, -2.3, 0), pose: stP(), walk: 1.1, exit: true },
+  }
+  const BUR: Record<string, Act> = {
+    meet: { at: MEET_B, pose: stP({ armL: CHEST, armR: CHEST, head: [0, -6, 0] }), vy: 8, vw: 2.0 },
+    hug: { at: { ...MEET_B, x: MEET_I.x + 0.36, z: MEET_I.z + 0.06 }, pose: stP({ armL: HUG, armR: HUG, bow: -4, head: [0, -24, 0] }), vy: 4, vw: 2.0 },
+    invite: { at: MEET_B, pose: stP({ armR: [70, 30, 20, 0], armL: [30, -10, 60, -20], head: [-20, 0, 0] }), vy: 8, vw: 2.0 },
+    memo: { at: SEAT_A, seat: CHAIR_SEAT, pose: sitP({ head: [40, 4, -6], armL: CHEST, armR: ARMS.lap }) },
+    kitchen: { at: at(-5.1, -0.55, -90), pose: stP({ bow: 14 }), walk: 0.5 },
+    samovar: { at: at(-2.18, 0.2, 110), pose: stP({ armL: HOLD, armR: HOLD, bow: 18, head: [0, 10, 0] }) },
+    fear: { at: SEAT_A, seat: CHAIR_SEAT, pose: sitP({ bow: -8, head: [24, -6, 0], armL: CHEST, armR: CHEST }) },
+    listen: { at: SEAT_A, seat: CHAIR_SEAT, pose: sitP({ head: [30, 0, 0] }) },
+    out: { at: at(-4.3, -2.3, 0), pose: stP(), walk: 0.7, exit: true },
+    host: { at: at(-2.45, -0.95, 60), pose: stP({ armR: [64, 30, 20, 0], head: [20, 0, 0] }) },
+    sit: { at: SEAT_A, seat: CHAIR_SEAT, pose: sitP() },
+    sad: { at: SEAT_A, seat: CHAIR_SEAT, pose: sitP({ bow: 12, head: [0, 16, 18], armR: CHEEK }) },
+    reticule: { at: at(1.75, -0.35, -110), pose: stP({ armR: [40, -10, 60, -20], bow: 6 }), vy: -40 },
+    soft: { at: SEAT_A, seat: CHAIR_SEAT, pose: sitP({ bow: 2, head: [24, -10, -14], armL: CHEST, armR: ARMS.lap }) },
+  }
+  const POL: Record<string, Act> = {
+    meet: { at: MEET_P, pose: stP({ armL: ARMS.back, armR: ARMS.back, head: [10, 0, 0] }), vy: 10, vw: 1.8 },
+    // «Слесарь задрожал от радости» — камера повыше, поверх кепки Остапа
+    joy: { at: MEET_P, pose: stP({ armL: CHEST, armR: CHEST, bow: 8, head: [0, 8, 0] }), vy: 10, vw: 1.8, vp: 24 },
+    leave: { at: at(-4.3, -2.3, 0), pose: stP(), walk: 1.1, exit: true },
+    back: { at: at(1.45, 0.45, -100), pose: stP(), walk: 0.9 },
+    // лицом к Остапу и вполоборота к зрителю
+    hand: { at: at(1.1, 0.2, -73), pose: stP({ armR: [56, 14, 30, 0], bow: 4 }), vy: -40 },
+    pray: { at: at(1.1, 0.2, -73), pose: stP({ armL: PRAY, armR: PRAY, bow: 10, head: [0, 10, 0] }), vy: -40 },
+    string: { at: at(1.1, 0.2, -73), pose: stP({ armL: ARMS.down, armR: ARMS.down, bow: -10, head: [0, -16, 0] }), vy: -40 },
+    march: { at: at(1.1, 0.2, -73), pose: stP({ armL: [4, 6, 6, 0], armR: [4, -6, 6, 0], bow: -12, head: [0, -32, 0] }), vy: -40 },
+    explain: { at: at(1.1, 0.2, -73), pose: stP({ armR: [80, -10, 50, -10], armL: [60, 20, 40, 0] }), vy: -40 },
+    run: { at: at(-4.3, -2.3, 0), pose: stP(), walk: 1.6, exit: true },
+    youth: { at: at(-2.42, 0.08, -96), pose: stP({ armR: [60, -14, 50, -20], head: [0, 6, 0] }) },
+    shooed: { at: at(-1.75, 0.86, 120), pose: stP({ head: [-40, 0, 0] }), walk: 0.9 },
+    // у стола, под лампой
+    stand: { at: at(1.08, -0.08, -112), pose: stP({ armL: ARMS.back, armR: ARMS.back, head: [-10, 0, 0] }), vy: -36 },
+    puzzled: { at: at(1.08, -0.08, -112), pose: stP({ armR: [70, 10, 130, -30], head: [-20, -6, 16] }), vy: -36 },
+    money: { at: at(1.0, 0.02, -122), pose: stP({ armR: GIVE, bow: 8 }), vy: -36 },
+    bye: { at: at(-2.4, -0.9, -40), pose: stP({ armR: [70, 0, 30, 0] }) },
+    go: { at: at(-4.3, -2.3, 0), pose: stP(), walk: 1.1, exit: true },
+  }
+  const CHA: Record<string, Act> = {
+    shake: { at: at(-0.52, -2.08, 90), pose: stP({ armR: [76, -16, 20, -10], bow: 24, head: [0, 20, 0] }) },
+    talk: { at: SEAT_E, seat: CHAIR_SEAT, pose: sitP({ head: [-30, 0, 0] }) },
+    puff: { at: SEAT_E, seat: CHAIR_SEAT, pose: sitP({ head: [-40, -10, 0], bow: -6, armL: BELLY, armR: BELLY }) },
+    sit: { at: SEAT_E, seat: CHAIR_SEAT, pose: sitP({ head: [10, 0, 0] }) },
+    balls: { at: SEAT_E, seat: CHAIR_SEAT, pose: sitP({ armR: ROLL, armL: ROLL, bow: 14, head: [-30, 10, 0] }) },
+    pay: { at: SEAT_E, seat: CHAIR_SEAT, pose: sitP({ armR: GIVE, bow: 10, head: [0, 6, 0] }) },
+    go: { at: at(-4.3, -2.3, 0), pose: stP(), walk: 0.8, exit: true },
+  }
+  const DYA: Record<string, Act> = {
+    enter: { at: at(-2.78, -1.3, 60), pose: stP({ armL: ARMS.down, armR: ARMS.down }) },
+    // Остап отвёл его в сторону — к срезу комнаты, справа; лицом друг к другу
+    aside: { at: at(1.72, 0.66, -96), pose: stP({ armL: ARMS.back, armR: ARMS.back, head: [0, -4, 0] }), walk: 0.8, vy: -30, vw: 2.4 },
+    think: { at: at(1.72, 0.66, -96), pose: stP({ armR: [70, -20, 130, -60], head: [10, 10, 10] }), vy: -30 },
+    sit: { at: SEAT_F, seat: CHAIR_SEAT, pose: sitP({ head: [-20, 0, 0] }) },
+    pleased: { at: SEAT_F, seat: CHAIR_SEAT, pose: sitP({ bow: -8, armL: BELLY, armR: BELLY, head: [10, -10, 0] }) },
+    pay: { at: SEAT_F, seat: CHAIR_SEAT, pose: sitP({ armR: GIVE, bow: 10 }) },
+    go: { at: at(-4.3, -2.3, 0), pose: stP(), walk: 0.8, exit: true },
+  }
+  const KIS: Record<string, Act> = {
+    enter: { at: at(-2.12, 0.72, 84), pose: stP({ armL: ARMS.front, armR: ARMS.front }) },
+    sad: { at: at(-2.12, 0.72, 84), pose: stP({ armL: ARMS.front, armR: ARMS.front, bow: 12, head: [0, 20, 10] }) },
+    tremble: { at: at(-2.12, 0.72, 84), pose: stP({ armL: CHEST, armR: CHEST, bow: -4, head: [30, -6, 0] }) },
+    marble: { at: at(-2.12, 0.72, 84), pose: stP({ armL: ARMS.down, armR: ARMS.down, bow: -2, head: [0, -2, 0] }) },
+    sit: { at: SEAT_G, seat: CHAIR_SEAT, pose: sitP({ head: [24, -4, 0] }) },
+    happy: { at: SEAT_G, seat: CHAIR_SEAT, pose: sitP({ bow: -6, head: [30, -18, 0], armL: CHEST, armR: CHEST }) },
+    pay: { at: SEAT_G, seat: CHAIR_SEAT, pose: sitP({ armR: GIVE, bow: 10 }) },
+    bye: { at: at(-2.1, -0.4, -60), pose: stP({ armL: ARMS.front, armR: ARMS.front, bow: 12 }), walk: 0.8 },
+    go: { at: at(-4.3, -2.3, 0), pose: stP(), walk: 1.0, exit: true },
+  }
+  const couch = (s: Spot, extra: Pose): Act => ({ at: s, seat: COUCH_SEAT, pose: sitP({ armL: ARMS.lap, armR: ARMS.lap, ...extra }) })
+  const NIK: Record<string, Act> = {
+    enter: { at: at(-2.45, -1.0, 80), pose: stP() },
+    corner: couch(COUCH_N, { head: [30, 6, 0] }),
+    stare: couch(COUCH_N, { head: [44, -12, 0], bow: -2 }),
+    pay: { at: at(-2.55, -0.42, 108), pose: stP({ armR: GIVE, bow: 10 }) },
+    blush: couch(COUCH_N, { head: [0, 30, 0], bow: 16 }),
+    go: { at: at(-4.3, -2.3, 0), pose: stP(), walk: 1.0, exit: true },
+  }
+  const VLA: Record<string, Act> = {
+    enter: { at: at(-2.22, -0.62, 80), pose: stP() },
+    corner: couch(COUCH_V, { head: [40, 6, 0] }),
+    stare: couch(COUCH_V, { head: [52, -12, 0], bow: -2 }),
+    pay: { at: at(-2.5, 0.32, 96), pose: stP({ armR: GIVE, bow: 10 }) },
+    blush: couch(COUCH_V, { head: [0, 30, 0], bow: 16 }),
+    go: { at: at(-4.3, -2.3, 0), pose: stP(), walk: 1.0, exit: true },
+  }
+
+  /** Кукла и её состояния: переход — пешком (если уже в кадре) или сразу; уход — во двор. */
+  interface Actor {
+    d: Doll
+    acts: Record<string, Act>
+    flag: string
+    st: string
+    cue: Cue
+    seatAt: Spot | null
+  }
+  const actors: Actor[] = [
+    { d: ipp, acts: IPP, flag: 'ipp', st: '', cue: new Cue(), seatAt: null },
+    { d: ost, acts: OST, flag: 'ostap', st: '', cue: new Cue(), seatAt: null },
+    { d: bur, acts: BUR, flag: 'b14', st: '', cue: new Cue(), seatAt: null },
+    { d: pol, acts: POL, flag: 'p14', st: '', cue: new Cue(), seatAt: null },
+    { d: cha, acts: CHA, flag: 'charush', st: '', cue: new Cue(), seatAt: null },
+    { d: dya, acts: DYA, flag: 'dyadyev', st: '', cue: new Cue(), seatAt: null },
+    { d: kis, acts: KIS, flag: 'kisl', st: '', cue: new Cue(), seatAt: null },
+    { d: nik, acts: NIK, flag: 'youth', st: '', cue: new Cue(), seatAt: null },
+    { d: vla, acts: VLA, flag: 'youth', st: '', cue: new Cue(), seatAt: null },
+  ]
+  const settle = (a: Actor, act: Act) => {
+    const { x, z, turn } = act.at
+    a.d.place(x, z, turn).set({ ...(act.seat ? { sit: true, seat: act.seat } : { ...STAND }), ...act.pose, turn })
+  }
+  const enter = (a: Actor, name: string) => {
+    const act = a.acts[name]
+    const my = a.cue.next()
+    const alive = () => a.cue.live(my)
+    const d = a.d
+    const was = d.root.visible
+    d.root.visible = true
+    a.seatAt = act.seat ? act.at : null
+    const from: P2 = [d.root.position.x, d.root.position.z]
+    const far = Math.hypot(from[0] - act.at.x, from[1] - act.at.z) > 0.25
+    if (!act.walk || !was || !ticked || !far) {
+      if (act.exit) {
+        d.root.visible = false
+        return
+      }
+      settle(a, act)
+      return
+    }
+    // пешком: встать, пройти по тропе, принять позу
+    const path = route(from, [act.at.x, act.at.z])
+    void (async () => {
+      await d.pose({ ...STAND, armL: ARMS.down, armR: ARMS.down, bow: 4, head: [0, 0, 0] }, 0.45)
+      for (const [px, pz] of path) {
+        if (!alive()) return
+        const want = turnTo(d.root.position.x, d.root.position.z, px, pz)
+        let dt = want - d.v.turn
+        while (dt > 180) dt -= 360
+        while (dt < -180) dt += 360
+        if (Math.abs(dt) > 30) await d.pose({ turn: d.v.turn + dt }, Math.min(0.5, Math.abs(dt) / 300))
+        if (!alive()) return
+        await d.walkTo(px, pz, act.walk)
+      }
+      if (!alive()) return
+      if (act.exit) {
+        d.root.visible = false
+        return
+      }
+      await d.pose({ ...(act.seat ? { sit: true, seat: act.seat } : {}), ...act.pose, turn: act.at.turn }, 0.6)
+    })()
+  }
+
+  /** Вид на героя — на место, куда он идёт (движок читает вид в момент показа строки). */
+  const aimAt = (name: string, a: Actor, o: { w?: number; h?: number; yaw?: number; dy?: number } = {}) => {
+    const act = a.acts[a.st]
+    if (!act || act.exit) return
+    const { x, z, turn } = act.at
+    const head = act.seat ? act.seat + a.d.h * 0.44 : a.d.h * 0.9
+    let tr = turn
+    while (tr > 180) tr -= 360
+    while (tr < -180) tr += 360
+    const w = act.vw ?? o.w ?? 1.45
+    aim(V, name, { at: [x, head - 0.1 + (o.dy ?? 0), z], w, h: o.h ?? w * 0.76, yaw: act.vy ?? o.yaw ?? Math.max(-40, Math.min(40, tr * 0.5)), pitch: act.vp ?? 6 })
+  }
+
+  // ── пары и группы (виды) ──
+  V.meet = { at: [-1.95, 1.2, 0.35], w: 2.8, h: 2.0, pitch: 6 }
+  V.union = { at: [-0.68, 1.2, -1.0], w: 4.7, h: 2.7, pitch: 9 }
+  V.tea = { at: [-0.55, 0.98, -0.75], w: 3.0, h: 1.9, pitch: 24 }
+  V.samovar = { at: [-0.45, 1.05, -0.78], w: 1.15, h: 0.95, pitch: 14 }
+  V.cash = { at: [CASH[0], CASH[1] + 0.06, CASH[2]], w: 0.8, h: 0.6, pitch: 42 }
+  V.veal = { at: [TABLE.x + 0.5, TABLE.h + 0.06, TABLE.z - 0.62], w: 0.9, h: 0.68, pitch: 36, yaw: 8 }
+  V.balls = { at: [TABLE.x - 0.78, TABLE.h + 0.04, TABLE.z - 0.12], w: 0.85, h: 0.64, pitch: 40, yaw: -10 }
+  V.pies = { at: [TABLE.x + 0.12, TABLE.h + 0.05, TABLE.z + 0.15], w: 0.8, h: 0.6, pitch: 36 }
+  V.youth = { at: [COUCH.x0 + 0.45, 0.95, -0.03], w: 2.2, h: 1.7, yaw: 40, pitch: 8 }
+  V.pair = { at: [0.76, 1.32, 0.64], w: 2.4, h: 1.8, pitch: 5 }
+  V.receipts = { at: [O_SPEECH.x, 1.25, O_SPEECH.z], w: 1.0, h: 0.8, pitch: 10 }
+  V.reticule = { at: [1.62, 0.95, -0.3], w: 1.4, h: 1.15, yaw: -20, pitch: 6 }
+  V.ipp = { at: [SEAT_B.x, 1.15, SEAT_B.z], w: 1.45, h: 1.1 }
+  V.ostap = { at: [O_SPEECH.x, 1.55, O_SPEECH.z], w: 1.45, h: 1.1 }
+  V.charush = { at: [SEAT_E.x, 1.15, SEAT_E.z], w: 1.45, h: 1.1, yaw: 40 }
+  V.dyadyev = { at: [SEAT_F.x, 1.15, SEAT_F.z], w: 1.45, h: 1.1, yaw: -40 }
+  V.kisl = { at: [SEAT_G.x, 1.15, SEAT_G.z], w: 1.45, h: 1.1, yaw: -30 }
+
+  let samSt = ''
+  let samCue = 0
+  let cheeks = 0
+  let cheeksTo = 0
+  let pieOn = false
+  k.flagHooks.push((f) => {
+    for (const a of actors) {
+      const want = a.acts[f[a.flag] ?? ''] ? f[a.flag] : ''
+      if (want === a.st) continue
+      a.st = want
+      if (!want) {
+        a.cue.next()
+        a.d.root.visible = false
+        a.seatAt = null
+        continue
+      }
+      enter(a, want)
+    }
+    // лишний стул — когда за ним сидят
+    chairG.visible = actors.some((a) => a.d.root.visible && a.seatAt === SEAT_G) || ['sit', 'happy', 'pay'].includes(f.kisl ?? '')
+    // чай, пирожки, телятина; деньги; хлебные шарики
+    tea.visible = f.tea === '1'
+    pies.visible = f.tea === '1' || f.pies === '1'
+    const cash = Number(f.cash ?? 0)
+    const steps = [30, 38, 88, 288, 488, 500]
+    bundles.forEach((b, i) => (b.visible = cash >= steps[i]))
+    balls.visible = f.balls === '1' || f.charush === 'balls'
+    // предметы в руках
+    if (f.ostap === 'book') {
+      hold(book, ost, 'L', [0, -0.07, 0.04], [70, 0, 0])
+      hold(pencil, ost, 'R', [0, -0.07, 0.03], [0, 0, 60])
+      book.visible = pencil.visible = true
+    } else book.visible = pencil.visible = false
+    pieOn = f.ipp === 'pie'
+    if (pieOn) hold(pie, ipp, 'R', [0, -0.08, 0.04])
+    pie.visible = pieOn
+    if (f.b14 === 'reticule') {
+      hold(reticule, bur, 'R', [0, -0.06, 0.03])
+      reticule.visible = true
+    } else if (cash >= 500 && f.reticule === '1') {
+      k.root.add(reticule)
+      reticule.position.set(CASH[0] - 0.28, TABLE.h + 0.08, CASH[2] + 0.12)
+      reticule.rotation.set(0, 0.4, 0)
+      reticule.visible = true
+    } else reticule.visible = false
+    if (f.p14 === 'money') {
+      hold(fifty, pol, 'R', [0, -0.08, 0.04], [0, 0, 80])
+      fifty.visible = true
+    } else fifty.visible = false
+    // «надувайте щеки»
+    cheeksTo = f.ipp === 'cheeks' || f.ipp === 'nod' ? 1 : 0
+    // самовар: несёт гадалка, перенимает Остап и ставит на стол (samovar=table — уже стоит)
+    const s = f.samovar === 'table' ? '' : f.ostap === 'samovar' ? 'ostap' : f.b14 === 'samovar' ? 'bour' : ''
+    if (s !== samSt) {
+      samSt = s
+      samCue++
+      const my = samCue
+      if (s === 'bour') {
+        bur.torso.add(carried)
+        carried.position.set(0, -0.34, 0.3)
+        carried.rotation.set(0, 0, 0)
+        carried.visible = true
+      } else if (s === 'ostap') {
+        carried.visible = true
+        void (async () => {
+          // перенял на ходу — и к столу
+          if (ticked && bur.root.visible) {
+            await ost.wait(0.5)
+            if (my !== samCue) return
+          }
+          ost.torso.add(carried)
+          carried.position.set(0, -0.32, 0.32)
+          carried.rotation.set(0, 0, 0)
+          if (bur.root.visible) void bur.pose({ armL: ARMS.down, armR: ARMS.down, bow: 4 }, 0.5)
+          if (ticked) {
+            await ost.pose({ turn: 70 }, 0.4)
+            if (my !== samCue) return
+            await ost.walkTo(-0.52, 0.42, 0.9)
+            if (my !== samCue) return
+            await ost.pose({ turn: 180 }, 0.4)
+          } else ost.place(-0.52, 0.42, 180)
+          if (my !== samCue) return
+          await ost.pose({ bow: 34, armL: [70, -20, 40, -20], armR: [70, -20, 40, -20] }, 0.5)
+          if (my !== samCue) return
+          carried.visible = false
+          R.samT.visible = true
+          await ost.pose({ bow: 4, armL: ARMS.down, armR: ARMS.down }, 0.5)
+        })()
+      } else carried.visible = false
+    }
+    if (samSt === 'bour' || (samSt === 'ostap' && carried.visible)) R.samK.visible = false
+    if (samSt) R.samK.visible = false
+
+    // виды на говорящих и на героев
+    const A = (d: Doll) => actors.find((a) => a.d === d)!
+    aimAt('ipp', A(ipp))
+    aimAt('ostap', A(ost))
+    aimAt('bour', A(bur))
+    aimAt('polesov', A(pol))
+    aimAt('charush', A(cha), { yaw: f.charush === 'shake' ? 10 : 55 })
+    aimAt('dyadyev', A(dya), { yaw: ['enter', 'aside', 'think'].includes(f.dyadyev ?? '') ? 0 : -40 })
+    aimAt('kisl', A(kis), { yaw: ['sit', 'happy', 'pay'].includes(f.kisl ?? '') ? -28 : 20 })
+    if (f.ostap === 'book') V.receipts = { at: [O_SPEECH.x + 0.05, 1.2, O_SPEECH.z + 0.1], w: 0.95, h: 0.75, pitch: 14, yaw: -8 }
+    // пара Остап — Полесов: середина между ними
+    if (ost.root.visible && pol.root.visible) {
+      const oa = A(ost).acts[A(ost).st]?.at
+      const pa = A(pol).acts[A(pol).st]?.at
+      if (oa && pa) V.pair = { at: [(oa.x + pa.x) / 2, 1.3, (oa.z + pa.z) / 2], w: Math.max(2.2, Math.abs(oa.x - pa.x) + 1.4), h: 1.8, pitch: 5 }
+    }
+    // гадалка уходит во двор / гости уходят: дверь во двор открывается
+    if (!ticked) for (const a of actors) if (a.d.root.visible) a.d.update(clock, 0)
+  })
+
+  // гл. XIV: вечером в комнате много народу — мягкий тёплый отсвет спереди: справа (где Остап толкует
+  // с Полесовым) и слева, у диванчика и у входа из кухни, чтобы лица не тонули
+  const fill14 = point(k, [0.35, 1.8, 1.2], '#ffc890', 0, 6, 1.4)
+  const fill14b = point(k, [-2.6, 1.9, -0.55], '#ffc890', 0, 5, 1.4)
+  // Полесов — «черное лицо» и тёмный пиджак: у него свой тёплый подсвет спереди (идёт за ним),
+  // иначе в полутени комнаты от него остаётся один силуэт
+  const polKey = point(k, [0, 1.5, 0], '#ffd6a8', 0, 2.2, 1.6)
+  // Этот свет есть в сцене только в вечер главы XIV: невидимый свет не утяжеляет шейдеры главы X.
+  // Появившись (до «проявки» сцены), он остаётся до её смены — иначе шейдеры пересобирались бы посреди сцены.
+  let eve14 = false
+  let lit14 = false
+  const latch14 = () => {
+    if (!lit14 && eve14 && actors.some((a) => a.d.root.visible)) lit14 = true
+    fill14.visible = fill14b.visible = polKey.visible = lit14
+  }
+  latch14()
+  k.timed.push((time) => {
+    eve14 = time === 'evening'
+    latch14()
+  })
+  k.flagHooks.push(() => latch14())
+  // дверь во двор: открыта, пока кто-то проходит
+  let doorA = 0
+  const tmp = new THREE.Vector3()
+  k.anim((t, dt) => {
+    let near = false
+    for (const a of actors) {
+      if (!a.d.root.visible) continue
+      const p = a.d.root.position
+      if (p.z < -2.2 && p.x < -3.7 && p.x > -4.6) near = true
+    }
+    const any = actors.some((a) => a.d.root.visible)
+    fill14.intensity = any && eve14 ? 1.3 : 0
+    fill14b.intensity = any && eve14 ? 1.1 : 0
+    if (lit14 && pol.root.visible) {
+      const r = pol.root.rotation.y
+      polKey.position.set(pol.root.position.x + Math.sin(r) * 0.85, 1.5, pol.root.position.z + Math.cos(r) * 0.85)
+      polKey.intensity = eve14 ? 0.9 : 0
+    } else polKey.intensity = 0
+    const want = near ? 80 : 0
+    if (near || doorA > 0.5) {
+      doorA += (want - doorA) * (1 - Math.exp(-dt * 4))
+      R.yardDoor.rotation.y = doorA * D2R
+    }
+    // щёки «гиганта мысли»
+    cheeks += (cheeksTo - cheeks) * (1 - Math.exp(-dt * 3))
+    ipp.head.scale.x = HEAD_X * (1 + cheeks * 0.16)
+    ipp.head.scale.z = HEAD_X * (1 + cheeks * 0.05)
+    // игра кукол
+    const ostSt = actors[1].st
+    if (ost.root.visible) {
+      const v = ost.v
+      if (ostSt === 'speech') {
+        v.armR0 = 120 + Math.sin(t * 1.6) * 30
+        v.armR2 = 30 + Math.max(0, Math.sin(t * 2.1)) * 50
+        v.headY = Math.sin(t * 0.7) * 22
+        if (Math.sin(t * 1.3) > -0.4) ost.say(0.4)
+      } else if (ostSt === 'pace') {
+        // «Он прошелся по комнате, как барс»: от окна к окну
+        const p = ost.root.position
+        const goal = (Math.floor(t / 3.2) % 2) * 3.4 - 2.0
+        if (Math.abs(p.x - goal) > 0.05 && ticked) {
+          const dir = Math.sign(goal - p.x)
+          p.x += dir * Math.min(Math.abs(goal - p.x), dt * 1.15)
+          v.turn = dir > 0 ? 90 : -90
+          v.legL0 = Math.sin(t * 8) * 22
+          v.legR0 = -Math.sin(t * 8) * 22
+        } else {
+          v.legL0 = v.legR0 = 0
+        }
+      } else if (ostSt === 'frolic') {
+        v.armR0 = 150 + Math.sin(t * 5) * 20
+        v.armL0 = 150 + Math.sin(t * 5 + 2) * 20
+        v.twist = Math.sin(t * 3) * 20
+        v.lean = Math.sin(t * 3) * 6
+      } else if (ostSt === 'talk' || ostSt === 'alone' || ostSt === 'charush' || ostSt === 'youth' || ostSt === 'aside' || ostSt === 'kisl') {
+        v.armR0 = (ostSt === 'alone' ? 60 : 62) + Math.sin(t * 2.2) * 14
+      }
+    }
+    // Полесов дрожит; объясняет путано
+    const polSt = actors[3].st
+    if (pol.root.visible) {
+      if (polSt === 'explain') {
+        pol.v.armR0 = 80 + Math.sin(t * 4.2) * 30
+        pol.v.armL0 = 60 + Math.sin(t * 3.1 + 1) * 30
+        pol.v.headY = Math.sin(t * 1.7) * 20
+        pol.say(0.3)
+      } else if (polSt === 'march' || polSt === 'string') pol.v.lean = Math.sin(t * 23) * 0.6
+      else if (polSt === 'joy') pol.v.bow = 8 + Math.sin(t * 11) * 2
+    }
+    // Кислярский дрожит
+    if (kis.root.visible) {
+      const ks = actors[6].st
+      kis.life = ks === 'marble' ? 0 : 1
+      if (ks === 'tremble') {
+        kis.v.lean = Math.sin(t * 31) * 1.6
+        kis.v.headZ = Math.sin(t * 27) * 3
+      } else if (ks === 'happy') kis.v.bow = -6 + Math.sin(t * 1.8) * 4
+    }
+    // Чарушников катает по столу хлебные шарики
+    if (cha.root.visible && actors[4].st === 'balls') {
+      cha.v.armR2 = ROLL[2] + Math.sin(t * 4) * 10
+      cha.v.armL2 = ROLL[2] + Math.sin(t * 4 + 1.6) * 10
+      ballList.forEach((b, i) => (b.rotation.x = t * (2 + i * 0.3)))
+    }
+    // «гигант мысли» ест холодную телятину; растерянно смотрит по сторонам
+    const ist = actors[0].st
+    if (ipp.root.visible) {
+      if (ist === 'veal') {
+        const q = (t * 0.35) % 1
+        const up = smooth(0.1, 0.3, q) * (1 - smooth(0.55, 0.8, q))
+        for (let c = 0; c < 4; c++) ipp.v['armR' + c] = lerp(EAT[c] ?? 0, MOUTH[c] ?? 0, up)
+      } else if (ist === 'rise') ipp.v.headY = Math.sin(t * 0.9) * 40
+      else if (ist === 'wink') ipp.v.headZ = 14 + Math.max(0, Math.sin(t * 6)) * 8
+    }
+    // гадалка в объятиях: прижимается
+    if (bur.root.visible && actors[2].st === 'hug') bur.v.bow = -4 + Math.sin(t * 2) * 2
+    void tmp
+  })
+}
+
 // ───────────── время суток ─────────────
 
 const times: Record<string, TimePreset> = {
@@ -2744,7 +3512,7 @@ export const bour3d: Scene3D = {
   title: 'Квартира гадалки',
   fov: 30,
   shadow: { center: [0, 1.3, -1.0], size: 7.2 },
-  cast: [BOUR, GRITSA, POLESOV],
+  cast: [BOUR, GRITSA, POLESOV, IPPOLIT_BALD, OSTAP_DANDY, CHARUSH, DYADYEV, KISL, NIKESHA, VLADYA],
   defaultTime: 'day',
   times,
   build(k) {
@@ -2775,6 +3543,8 @@ export const bour3d: Scene3D = {
     k.when((f) => f.samovar !== 'table', samK)
     k.when((f) => f.samovar === 'table', samT)
     people(k, { views: VIEWS, yardDoor: yd, drawer: t8.drawer, t8top: t8.top, kit, dish: cmp.dish, parrot: par, cageDoor: cg.door })
+    // гл. XIV — после всего прежнего
+    chapter14(k, { views: VIEWS, samK, samT, yardDoor: yd })
     // (разработка) ?hotdbg — красные бусины на местах меток
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(bour3d.hotspots)) k.ball(0.025, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
@@ -2843,5 +3613,13 @@ export const bour3d: Scene3D = {
     pail: [PAIL[0], 0.3, PAIL[1]],
     compote: [P_SEAT.x - 0.46, TABLE.h + 0.04, P_SEAT.z],
     table: [TABLE.x - 0.4, TABLE.h + 0.02, TABLE.z + 0.2],
+    // гл. XIV
+    samovar: [TABLE.x + 0.1, TABLE.h + 0.32, TABLE.z - 0.05],
+    pies: [TABLE.x + 0.12, TABLE.h + 0.04, TABLE.z + 0.15],
+    veal: [TABLE.x + 0.5, TABLE.h + 0.03, TABLE.z - 0.62],
+    balls: [TABLE.x - 0.78, TABLE.h + 0.02, TABLE.z - 0.12],
+    receipts: [O_SPEECH.x - 0.14, 1.16, O_SPEECH.z + 0.3],
+    cash: [CASH[0], CASH[1] + 0.02, CASH[2]],
+    reticule: [CASH[0] - 0.28, TABLE.h + 0.08, CASH[2] + 0.12],
   },
 }

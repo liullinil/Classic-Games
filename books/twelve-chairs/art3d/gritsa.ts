@@ -31,6 +31,10 @@
 //   chair = gone — стула в столовой нет (унесён); note=1 — записка «Твой Суслик» на столе
 //   out   = ostap | pair — на мостках у калитки: Остап (со стулом в руках при chair=gone) / оба концессионера;
 //           перекрывает ostap и ipp
+// Гл. XIV: ipp = gorko («неистово начинал кричать «горько»»); drunk=1 — Остап «элегантен и пьян» (покачивается);
+//   guests = go — гости встают и уходят через переднюю («гости стали расходиться»); при guests — ещё кум с кумой;
+//   rest14=1 — на заре Остап сидит на гамбсовском стуле на мостках у калитки («отдыхал на стуле по пути»).
+//   Виды гл. XIV: note (записка «Твой Суслик» на столе), rest14; предмет note.
 // Говорящие: ostap, ipp, gritsa — вдова под тем же id, что в гл. X (виды следуют за куклами).
 // Предметы: chair, portrait, stove, plate, shop.
 // Виды: дом — wide, room, chair, table, hall, bedroom, portrait, stove, icon, buffet; улица — house, street, gate,
@@ -43,6 +47,7 @@ import { fence, roof, tree, windowUnit, type Kit, type V3 } from '../../../src/s
 import { canvasTex, chintz, planks, plaster, roofTin, signTex, speckle, stains, wallpaper } from '../../../src/stage3d/textures'
 import { GRITSA, IPPOLIT_BALD, OSTAP_DANDY } from './cast'
 import { GUESTS } from './cast/ch12'
+import { WEDDING_MORE } from './cast/ch14'
 import { cat, catIdle } from './parts/critters'
 import { picture, room, wallX, wallZ } from './parts/cutaway'
 import { gambsChair } from './parts/gambs'
@@ -190,21 +195,21 @@ function dishesTex(): THREE.CanvasTexture {
 
 /** Записка: «Выезжаю с докладом в Новохоперск. К обеду не жди. Твой Суслик» (гл. XIV) — каракулями. */
 function noteTex(): THREE.CanvasTexture {
-  return canvasTex('gr-note', 256, 192, (ctx, w, h, rnd) => {
+  return canvasTex('gr-note', 512, 384, (ctx, w, h, rnd) => {
     ctx.fillStyle = '#ece4cc'
     ctx.fillRect(0, 0, w, h)
-    ctx.strokeStyle = 'rgba(40,40,70,0.8)'
-    ctx.lineWidth = 2.2
-    for (let i = 0; i < 4; i++) {
-      ctx.beginPath()
-      let x = 16
-      ctx.moveTo(x, 34 + i * 34)
-      while (x < w - 30 - (i === 3 ? 110 : 0)) {
-        x += 5 + rnd() * 9
-        ctx.lineTo(x, 34 + i * 34 + (rnd() - 0.5) * 10)
-      }
-      ctx.stroke()
-    }
+    // карандашом, наискосок, размашисто
+    ctx.fillStyle = 'rgba(40,40,70,0.88)'
+    ctx.font = "italic 400 52px 'Old Standard TT', Georgia, serif"
+    ctx.textBaseline = 'middle'
+    const lines = ['Выезжаю с докладом', 'в Новохоперск.', 'К обеду не жди.', 'Твой Суслик']
+    lines.forEach((t, i) => {
+      ctx.save()
+      ctx.translate(26 + (i === 3 ? 150 : 0), 62 + i * 82)
+      ctx.rotate(-0.04 + rnd() * 0.03)
+      ctx.fillText(t, 0, 0)
+      ctx.restore()
+    })
     stains(ctx, w, h, rnd, 4, 0.2, 0.3)
   })
 }
@@ -656,6 +661,8 @@ function people(k: Kit, Hs: House, views: Record<string, View3D>): void {
   let is = ''
   let ws = ''
   let gs = ''
+  let goCue = 0
+  let drunk = false
   let clock = 0
   const sitAt = (d: Doll, x: number, z: number, turn: number, extra: Pose = {}) =>
     d.place(x, z, turn).set({ sit: true, seat: SEAT, bow: 4, armL: ARMS.lap, armR: ARMS.lap, head: [0, 6, 0], ...extra })
@@ -714,6 +721,10 @@ function people(k: Kit, Hs: House, views: Record<string, View3D>): void {
       case 'bounce':
         sitAt(ipp, CHAIR[0] + 0.02, CHAIR[2], 76, { bow: 10, armL: [40, 16, 40, 0], armR: [40, -16, 40, 0], head: [0, 20, 0] })
         break
+      case 'gorko':
+        // гл. XIV: «неистово начинал кричать «горько»»
+        sitAt(ipp, CHAIR[0] + 0.02, CHAIR[2], 76, { bow: -6, armL: [150, 24, 30, 0], armR: [150, -24, 30, 0], head: [0, -18, 0] })
+        break
       case 'hall':
         ipp.place(XH - 0.35, -1.25, -110).set({ ...STAND, bow: 10, armL: ARMS.down, armR: [40, -10, 90, -30], head: [0, 12, 0] })
         break
@@ -763,7 +774,7 @@ function people(k: Kit, Hs: House, views: Record<string, View3D>): void {
       carry.group.rotation.set(0, Math.PI, 0)
       if (o === 'out') ostap.set({ armL: [60, 20, 60, -20], armR: [60, -20, 60, -20] })
     }
-    const i = out === 'pair' ? 'out' : ['chair', 'bounce', 'hall'].includes(f.ipp ?? '') ? f.ipp : ''
+    const i = out === 'pair' ? 'out' : ['chair', 'bounce', 'hall', 'gorko'].includes(f.ipp ?? '') ? f.ipp : ''
     ipp.root.visible = i !== ''
     if (i !== is) {
       is = i
@@ -784,16 +795,39 @@ function people(k: Kit, Hs: House, views: Record<string, View3D>): void {
         if (w) enterW(w)
       }
     }
-    const gst = f.guests === '1' ? '1' : ''
-    if (gst !== gs) {
+    const gst = f.guests === '1' ? '1' : f.guests === 'go' ? 'go' : ''
+    drunk = f.drunk === '1'
+    if (gst === 'go' && gs === '1') {
+      // гл. XIV: «После этого гости стали расходиться» — встают и уходят через переднюю
       gs = gst
+      const id = ++goCue
+      guests.forEach((d, n) => {
+        void (async () => {
+          await d.wait(n * 0.7)
+          if (id !== goCue) return
+          await d.pose({ ...STAND, head: [0, 0, 0], armL: ARMS.down, armR: ARMS.down }, 0.5)
+          for (const [x, z] of [
+            [d.root.position.x, -0.25],
+            [XH + 0.3, -0.3],
+            [XH - 0.8, -0.6],
+            [X0 + 0.6, -0.6],
+          ] as const) {
+            if (id !== goCue) return
+            await d.walkTo(x, z, 0.8)
+          }
+          if (id === goCue) d.root.visible = false
+        })()
+      })
+    } else if (gst !== gs) {
+      gs = gst
+      goCue++
       const spots: [number, number, number][] = [
         [TABLE[0] - 0.3, TABLE[2] - 0.72, 10],
         [TABLE[0] + 0.3, TABLE[2] - 0.75, -6],
         [TABLE[0] - 0.4, TABLE[2] + 0.78, 170],
       ]
       guests.forEach((d, n) => {
-        d.root.visible = gst === '1'
+        d.root.visible = gst === '1' || gst === 'go'
         if (gst) sitAt(d, spots[n][0], spots[n][1], spots[n][2], { armL: n % 2 ? ARMS.lap : [40, 10, 60, -20], head: [0, -6 + n * 4, 0] })
       })
     }
@@ -822,9 +856,138 @@ function people(k: Kit, Hs: House, views: Record<string, View3D>): void {
     if (is === 'bounce') ipp.root.position.y = FL + Math.max(0, Math.sin(t * 6)) * 0.06
     if (os === 'talk') ostap.v.armR1 = -20 + Math.sin(t * 1.4) * 16
     if (os === 'toast') ostap.v.armR0 = 118 + Math.sin(t * 2) * 6
+    // гл. XIV: «Он был элегантен и пьян»; «Гости шумели»; «кричать «горько»»
+    ostap.sway = drunk ? 4 : 0
+    if (gs === '1')
+      guests.forEach((d, n) => {
+        d.v.headY = Math.sin(t * 1.1 + n * 2.1) * 34
+        d.v.armR0 = 40 + Math.max(0, Math.sin(t * 1.7 + n)) * 50
+        if (Math.sin(t * 2.3 + n * 1.7) > 0.2) d.say(0.3)
+      })
+    if (is === 'gorko') {
+      ipp.v.armL0 = 150 + Math.sin(t * 6) * 14
+      ipp.v.armR0 = 150 + Math.sin(t * 6 + 1) * 14
+      ipp.root.position.y = FL + Math.max(0, Math.sin(t * 6)) * 0.05
+      ipp.say(0.3)
+    }
     if (kitty.root.visible) catIdle(kitty, t, 0.4)
     aimAll()
   })
+}
+
+// ───────────── глава XIV: ещё гости; «отдыхал на стуле по пути» ─────────────
+
+/**
+ * Ещё двое гостей за свадебным столом (кум с кумой — «Гости шумели»), и на заре — Остап со стулом на мостках
+ * у калитки: «Трамвая в эти утренние часы нет — отдыхал на стуле по пути» (флаг rest14=1). Свои куклы.
+ */
+function chapter14(k: Kit, views: Record<string, View3D>): void {
+  let clock = 0
+  k.anim((t) => (clock = t))
+  // кум — за столом с ближней стороны; кума стоит у буфета и бьёт в ладоши
+  const kum = doll(k, WEDDING_MORE[0], TABLE[0] + 0.12, TABLE[2] + 0.82, { ...STAND })
+  const kuma = doll(k, WEDDING_MORE[1], XH + 0.95, -0.75, { ...STAND })
+  const more = [kum, kuma]
+  const sitKum = () => kum.place(TABLE[0] + 0.12, TABLE[2] + 0.82, 186).set({ sit: true, seat: SEAT, bow: 4, armL: ARMS.lap, armR: [40, -10, 60, -20], head: [0, 6, 0] })
+  const standKuma = () => kuma.place(XH + 0.95, -0.75, 78).set({ ...STAND, armL: [50, -16, 80, -40], armR: [50, -16, 80, -40], head: [0, -6, 0] })
+  for (const d of more) {
+    d.root.visible = false
+    d.root.position.y = FL
+  }
+  sitKum()
+  standKuma()
+  // в передней — свеча на вешалке (провожают гостей)
+  const hallLight = new THREE.PointLight('#ffc070', 0, 5, 1.5)
+  hallLight.position.set(XH - 1.4, FL + 2.0, -0.6)
+  // этот свет есть в сцене только на свадьбе главы XIV (невидимый свет не утяжеляет шейдеры главы XII);
+  // появившись до «проявки» сцены, он остаётся до её смены — без пересборки шейдеров посреди сцены
+  hallLight.visible = false
+  k.root.add(hallLight)
+  let hallOn = false
+  // Остап на заре: сидит на гамбсовском стуле на мостках у калитки
+  const rest = doll(k, OSTAP_DANDY, GATE_X + 4.4, 1.3, { ...STAND })
+  const chair = gambsChair(k, GATE_X + 4.4, 1.3, -70)
+  chair.group.position.y = WALK_Y
+  rest.root.position.y = WALK_Y
+  rest.place(GATE_X + 4.4, 1.3, -70).set({ sit: true, seat: 0.48, bow: 18, head: [0, 20, 0], armL: ARMS.lap, armR: [30, -10, 70, -40] })
+  rest.root.visible = chair.group.visible = false
+  k.talker('ostap', rest)
+  let gs = ''
+  let goCue = 0
+  k.flagHooks.push((f) => {
+    const g = f.guests === '1' ? '1' : f.guests === 'go' ? 'go' : ''
+    if (g === 'go' && gs === '1') {
+      gs = g
+      const id = ++goCue
+      more.forEach((d, n) => {
+        void (async () => {
+          await d.wait(0.4 + n * 0.8)
+          if (id !== goCue) return
+          await d.pose({ ...STAND, head: [0, 0, 0], armL: ARMS.down, armR: ARMS.down }, 0.5)
+          for (const [x, z] of [
+            [d.root.position.x, -0.25],
+            [XH + 0.3, -0.3],
+            [XH - 0.8, -0.6],
+            [X0 + 0.6, -0.6],
+          ] as const) {
+            if (id !== goCue) return
+            await d.walkTo(x, z, 0.8)
+          }
+          if (id === goCue) d.root.visible = false
+        })()
+      })
+    } else if (g !== gs) {
+      gs = g
+      goCue++
+      for (const d of more) {
+        d.root.visible = !!g
+        d.root.position.y = FL
+      }
+      sitKum()
+      standKuma()
+    }
+    hallOn = f.ostap === 'hall' || f.ipp === 'hall'
+    if (f.table === 'wedding' || f.guests || f.drunk || hallOn) hallLight.visible = true
+    hallLight.intensity = hallOn ? 1.8 : 0
+    const r = f.rest14 === '1'
+    rest.root.visible = chair.group.visible = r
+    if (r) {
+      rest.update(clock, 0)
+      rest.root.updateMatrixWorld(true)
+      const p = new THREE.Vector3()
+      rest.head.getWorldPosition(p)
+      views.ostap.at = [p.x, p.y - 0.1, p.z]
+      views.ostap.w = 1.6
+      views.ostap.h = 1.2
+      views.ostap.yaw = -30
+      views.ostap.pitch = 6
+    }
+  })
+  k.anim((t) => {
+    if (gs === '1') {
+      kum.v.headY = Math.sin(t * 1.3) * 36
+      kum.v.armR0 = 40 + Math.max(0, Math.sin(t * 1.9)) * 60
+      if (Math.sin(t * 2.1) > 0.1) kum.say(0.3)
+      // кума бьёт в ладоши
+      const c = Math.abs(Math.sin(t * 5))
+      kuma.v.armL1 = -16 - c * 18
+      kuma.v.armR1 = -16 - c * 18
+      kuma.v.headY = Math.sin(t * 0.8) * 20
+      kuma.say(0.3)
+    }
+    // в передней: оба в профиль, лицом друг к другу — камера спереди, чтобы один не заслонял другого
+    if (hallOn) {
+      views.ipp.yaw = 6
+      views.ostap.yaw = -6
+    }
+    // отдыхает: дышит тяжело, поглядывает по сторонам
+    if (rest.root.visible) {
+      rest.v.headY = Math.sin(t * 0.4) * 30
+      rest.v.bow = 18 + Math.sin(t * 1.6) * 3
+    }
+  })
+  views.note = { at: [TABLE[0] + 0.4, FL + 0.8, TABLE[2] + 0.15], w: 0.5, h: 0.38, pitch: 58 }
+  views.rest14 = { at: [GATE_X + 3.0, 1.35, 1.5], w: 6.2, h: 3.7, yaw: -4, pitch: 5 }
 }
 
 // ───────────── свет ─────────────
@@ -905,13 +1068,15 @@ export const gritsa3d: Scene3D = {
   fov: 30,
   shadow: { center: [0, 1.2, -1.2], size: 8 },
   liveViews: true,
-  cast: [OSTAP_DANDY, IPPOLIT_BALD, GRITSA, ...GUESTS],
+  cast: [OSTAP_DANDY, IPPOLIT_BALD, GRITSA, ...GUESTS, ...WEDDING_MORE],
   defaultTime: 'day',
   times,
   build(k) {
     const Hs = house(k)
     const streetLamp = street(k)
     people(k, Hs, views)
+    // гл. XIV — после всего прежнего
+    chapter14(k, views)
     // свет: лампа под абажуром (вечер, ночь), отсвет окон днём
     const lampL = new THREE.PointLight('#ffc878', 0, 7, 1.4)
     lampL.position.set(TABLE[0], FL + H - 0.95, TABLE[2])
@@ -945,5 +1110,7 @@ export const gritsa3d: Scene3D = {
     stove: [XB - 0.5, FL + 0.5, -0.52],
     plate: [HOUSE.x0 - 0.1, 2.47, 0.2],
     shop: [HOUSE.x0 + 1.15, 2.9, 0.2],
+    // гл. XIV
+    note: [TABLE[0] + 0.4, FL + 0.81, TABLE[2] + 0.15],
   },
 }

@@ -12,6 +12,8 @@ export const sorbonne = stub(
     // гл. XII
     'yard', 'sparrows', 'hen', 'sky', 'bin', 'eaves', 'cats', 'run', 'passers', 'lineyka', 'sunny', 'shutters', 'sovr', 'melstroy', 'polesov', 'spring',
     'basin', 'boots', 'bed1', 'receipt', 'carve', 'orders', 'dandy', 'heels', 'shoes', 'fyodor', 'meet', 'tease', 'peek', 'cutaway', 'pencil', 'tugwin', 'room13',
+    // гл. XIV
+    'chair14', 'loot14',
   ],
-  ['sign', 'livadia', 'mebel', 'carpet', 'pics', 'mattress', 'table', 'rules', 'bin', 'lineyka', 'spring', 'boots', 'receipt', 'door13', 'keyhole', 'pencil', 'orders', 'dandy', 'shoes'],
+  ['sign', 'livadia', 'mebel', 'carpet', 'pics', 'mattress', 'table', 'rules', 'bin', 'lineyka', 'spring', 'boots', 'receipt', 'door13', 'keyhole', 'pencil', 'orders', 'dandy', 'shoes', 'pliers', 'loot14'],
 )
