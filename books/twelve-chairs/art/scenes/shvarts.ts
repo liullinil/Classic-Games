@@ -52,6 +52,17 @@ export const shvarts = stub(
     'levaya',
     'pen2',
     'pen3',
+    // гл. XVII
+    'quarrel',
+    'cap',
+    'lanerun',
+    'bureau',
+    'budget',
+    'canteen',
+    'menu',
+    'cutlet',
+    'tolstoy',
+    'ivan',
   ],
-  ['sign', 'safe', 'key', 'skeleton', 'mattress', 'primus', 'door', 'note', 'wall', 'window', 'cushion', 'tennis', 'embassy', 'spiral', 'chairs'],
+  ['sign', 'safe', 'key', 'skeleton', 'mattress', 'primus', 'door', 'note', 'wall', 'window', 'cushion', 'tennis', 'embassy', 'spiral', 'chairs', 'cap', 'budget', 'menu', 'cutlet'],
 )

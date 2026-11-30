@@ -5,6 +5,6 @@ import { stub } from './_stub'
 export const moscow = stub(
   'moscow',
   'Москва',
-  ['bridge', 'panorama', 'ohotny', 'lotki', 'mil', 'chan', 'arbat', 'praga', 'cinema', 'boulevard', 'gogol', 'hram', 'cab', 'ostap', 'ipp'],
-  ['chan', 'gogol', 'praga', 'hram', 'panorama'],
+  ['bridge', 'panorama', 'ohotny', 'lotki', 'mil', 'chan', 'arbat', 'praga', 'cinema', 'boulevard', 'gogol', 'hram', 'cab', 'ostap', 'ipp', 'lizawalk', 'torgovka', 'buterbrod', 'liza'],
+  ['chan', 'gogol', 'praga', 'hram', 'panorama', 'buterbrod'],
 )
