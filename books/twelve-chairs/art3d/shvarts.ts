@@ -91,6 +91,7 @@ import { newsTex, seatLegs, suitcaseInHand } from './parts/luggage'
 import { drape, rod, soft, taper, type P2 } from './parts/shapes'
 import { SHVARTS20_CAST, SHVARTS20_VIEWS, shvarts20 } from './parts/shvarts20'
 import { SHVARTS21_CAST, SHVARTS21_VIEWS, shvarts21, spots21 } from './parts/shvarts21'
+import { SHVARTS30_CAST, hot30, shvarts30, spots30, views30, type Shvarts30At } from './parts/shvarts30'
 
 const D2R = Math.PI / 180
 const INK = '#1c1915'
@@ -1814,6 +1815,10 @@ Object.assign(OSTAP_AT, S21.ostap)
 Object.assign(IPP_AT, S21.ipp)
 Object.assign(KOLYA_AT, S21.kolya)
 
+// гл. XXX: жара у Иванопуло, карета под окном, спина Остапа (parts/shvarts30.ts)
+const AT30: Shvarts30At = { YG, F2, iv0: IV0, ivMid: IV_MID, xr: XR, zb: ZB, ivWin: IV_WIN }
+Object.assign(IPP_AT, spots30(AT30).ipp)
+
 // гл. XXV: Остап на новом стуле, Ипполит Матвеевич перед ним — оба лицом к зрителю (кадры — со двора, в разрез)
 const ROOM25: View3D = { at: [IV_MID - 0.05, F2 + 1.05, -2.3], w: 2.2, h: 2.3, yaw: -6, pitch: 8 }
 const OSTAP25: View3D = { at: [IV_MID + 0.16, F2 + 1.12, -2.9], w: 1.6, h: 1.65, yaw: 6, pitch: 6 }
@@ -2331,6 +2336,19 @@ const times: Record<string, TimePreset> = {
     paper: '#f2e2c0',
     vignette: 0.44,
   },
+  // гл. XXX: «В комнате Иванопуло было так жарко…» — белое полуденное солнце, марево над переулком
+  heat: {
+    sky: ['#b4c0c2', '#e4dcc6', '#f6e8c8'],
+    sun: { dir: [0.3, 0.82, -0.48], color: '#fff2d2', power: 3.9 },
+    hemi: { sky: '#f4ead2', ground: '#7a6448', power: 1.4 },
+    fog: { color: '#efe2c4', density: 0.007 },
+    exposure: 1.26,
+    sat: 0.44,
+    clouds: { color: '#fffaf0', opacity: 0.25 },
+    ink: '#24180e',
+    paper: '#f6e4c0',
+    vignette: 0.46,
+  },
   // видения гл. XVII: светлая дымка, солнце спереди — над двором, где висят «студии» видений
   dream: {
     sky: ['#e8dcc4', '#efe4cc', '#f4ead4'],
@@ -2389,7 +2407,7 @@ export const shvarts3d: Scene3D = {
   title: 'Общежитие имени монаха Бертольда Шварца',
   fov: 30,
   shadow: { center: [0, 4.2, -2.4], size: 13 },
-  cast: [OSTAP_DANDY, IPPOLIT_BALD_HAT, IPPOLIT_LAWN_HAT, KOLYA, LIZA, LIZA_CAP, TOLSTOY, SOSEDKA, IVAN_ANDREEVICH, SONYA, SPLETNITSA, SPLETNIK, ZVEREV, ZVEREVA, EKSHIMIK, EKSHIMICHKA, NOVICHOK, BEREMENNAYA, MILITSIONER, TENNIS1, TENNIS2, IZVOZCHIK16, ...SHVARTS20_CAST, ...SHVARTS21_CAST],
+  cast: [OSTAP_DANDY, IPPOLIT_BALD_HAT, IPPOLIT_LAWN_HAT, KOLYA, LIZA, LIZA_CAP, TOLSTOY, SOSEDKA, IVAN_ANDREEVICH, SONYA, SPLETNITSA, SPLETNIK, ZVEREV, ZVEREVA, EKSHIMIK, EKSHIMICHKA, NOVICHOK, BEREMENNAYA, MILITSIONER, TENNIS1, TENNIS2, IZVOZCHIK16, ...SHVARTS20_CAST, ...SHVARTS21_CAST, ...SHVARTS30_CAST],
   beasts: [CAB_HORSE],
   defaultTime: 'day',
   times,
@@ -2414,6 +2432,10 @@ export const shvarts3d: Scene3D = {
     k.flagHooks.push(s21.flags)
     k.anim(s21.tick)
     s21.attach(dolls)
+    // гл. XXX: свой Остап главы, карета в переулке, стулья у стен, эффект crack30
+    const s30 = shvarts30(k, AT30, shvarts3d.views, iv.chairs)
+    k.flagHooks.push(s30.flags)
+    k.anim(s30.tick)
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(shvarts3d.hotspots)) k.ball(0.03, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
     // подсветка разреза со двора: этажи, мезонин; свет с лестницы в тёмном коридоре
@@ -2494,6 +2516,8 @@ export const shvarts3d: Scene3D = {
     ...SHVARTS20_VIEWS,
     // гл. XXI (остальные дописывает parts/shvarts21.ts)
     ...SHVARTS21_VIEWS,
+    // гл. XXX
+    ...views30(AT30),
     // говорящие — пересчитываются по флагам
     ostap: { at: [0, FM + 1.1, 0.8], w: 2.4, h: 2.0 },
     ipp: { at: [0, FM + 1.1, 0.8], w: 2.4, h: 2.0 },
@@ -2529,5 +2553,7 @@ export const shvarts3d: Scene3D = {
     zapas: [XR - 0.14, F2 + 0.4, -3.0],
     ograda: [1.25, YG + 1.2, LANE.fence],
     okna21: [WIN1[4], 0.9, ZB - T - 0.12],
+    // гл. XXX
+    ...hot30(AT30),
   },
 }
