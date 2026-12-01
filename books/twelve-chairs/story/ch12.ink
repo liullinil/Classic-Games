@@ -509,7 +509,7 @@
 
 // ─────────── Гусар ───────────
 = petersburg
-# scene: hussar day; Петербург
+# scene: hussar day; Рассказ о гусаре-схимнике
 # clock: Петербург · девяностые годы
 # set: count=walk, folk=1
 # cam: hussar

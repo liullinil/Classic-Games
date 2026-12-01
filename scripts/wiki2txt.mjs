@@ -26,9 +26,14 @@ function fromRoman(s) {
 
 // Шаблоны, от которых остаётся первый аргумент.
 const FIRST_ARG = new Set(['так в тексте', 'abbr', 'razr', 'razr2', 'nobr', 'lang', 'акут', 'перенос'])
-// Шаблоны, которые исчезают целиком.
-const DROP = new Set(['gap', 'рамка2', 'конец рамки2', 'рамка', 'конец рамки', '---', 'nop', 'примечания', 'heading'])
+// Шаблоны, которые исчезают целиком (рамки, отбивки, колонки — оформление без текста).
+const DROP = new Set([
+  'gap', 'рамка2', 'конец рамки2', 'рамка', 'конец рамки', '---', 'nop', 'примечания', '^', 'noindent',
+  'block center/s', 'block center/e', 'multicol', 'multicol-break', 'multicol-end',
+])
 const unknown = new Map()
+/** Именованный аргумент шаблона (width=75%, style=…, stretch=8) — оформление, не текст. */
+const NAMED = /^\s*[A-Za-z][\w-]*\s*=/
 
 function stripTemplates(text) {
   // Сворачиваем шаблоны изнутри наружу.
@@ -37,17 +42,37 @@ function stripTemplates(text) {
     const m = re.exec(text)
     if (!m) break
     const parts = m[1].split('|')
-    const name = parts[0].trim().toLowerCase()
+    const name = parts[0].trim().toLowerCase().replace(/\s+/g, ' ')
+    // позиционные аргументы: именованные (оформление) в текст не идут
+    const pos = parts.slice(1).filter((p) => !NAMED.test(p))
+    const isNum = (p) => /^\s*-?[\d.]+\s*(em|px|%)?\s*$/.test(p)
     let out
     if (name === '=') out = '='
     else if (name === '!') out = '|'
     else if (DROP.has(name)) out = ' '
     else if (FIRST_ARG.has(name)) out = parts[1] ?? ''
+    // надпись в рамке, заголовок вставки (вывеска, табличка, афиша, «Письмо отца Федора…»): размер, затем текст —
+    // текст остаётся отдельной строкой
+    else if (name === 'heading') {
+      const text = pos.filter((p, i) => !(i === 0 && isNum(p))).join('').replace(/\s*\*+\s*$/, '')
+      out = '\n\n' + text + '\n\n'
+    }
+    // перевёрнутый текст (визитная карточка вверх ногами): текст — первый аргумент, дальше — угол
+    else if (name === 'rotate') out = pos[0] ?? ''
+    // разрядка: шаг, затем текст (и неразряженный хвост)
+    else if (name === 'межбуквенный интервал') out = pos.slice(1).join('')
+    // опечатка в издании: как напечатано | как следует читать | пояснение — берём исправленное чтение
+    else if (name === 'опечатка2') out = pos.length > 1 ? pos[1] : (pos[0] ?? '')
+    else if (name === 'uc') out = (pos[pos.length - 1] ?? '').toUpperCase()
+    // знак ударения над буквой — без него (и без пробела)
+    else if (name === 'гравис') out = ''
+    // отступ: одно число — только оформление
+    else if (name === 'indent') out = pos.filter((p) => !isNum(p)).pop() ?? ' '
     else {
-      // Прочие обёртки (fs, bss, right, center, poemx1 …): берём последний непустой аргумент.
-      const args = parts.slice(1).filter((p) => p.trim() !== '')
+      // Прочие обёртки (fs, bss, right, center, poemx1 …): берём последний непустой позиционный аргумент.
+      const args = pos.filter((p) => p.trim() !== '')
       out = args.length ? args[args.length - 1] : ''
-      if (!['fs', 'bss', 'right', 'center', 'poemx1', 'poemx', 'left', 'indent', 'emsp', 'iq'].includes(name)) {
+      if (!['fs', 'bs', 'bss', 'right', 'center', 'центр', 'poemx1', 'poemx', 'left', 'emsp', 'iq', 'fine'].includes(name)) {
         unknown.set(name, (unknown.get(name) ?? 0) + 1)
       }
     }
@@ -72,6 +97,23 @@ function convert(wiki) {
   t = t.replace(/<\/?[a-zA-Z][^>]*>/g, '')
   t = t.replace(/'''?/g, '')
   t = t.replace(/&nbsp;/g, ' ').replace(/ /g, ' ')
+  t = t.replace(/&(emsp|ensp|thinsp);/g, ' ')
+  // Таблицы (пригласительный билет): разметка строк и ячеек уходит, содержимое ячеек остаётся.
+  t = t.replace(/^(\{\||\|\}|\|-).*$/gm, '')
+  t = t.replace(/^\|\s*(?:[^|\n]*=[^|\n]*\|)?\s*/gm, '')
+  // Нумерованные списки (программа вечера): «:::# пункт» → «1. пункт» — иначе строка выглядела бы заголовком.
+  {
+    let n = 0
+    t = t
+      .split('\n')
+      .map((l) => {
+        const m = /^[:;*]*#+\s*(.*)$/.exec(l)
+        if (m) return `${++n}. ${m[1]}`
+        if (l.trim() !== '') n = 0
+        return l
+      })
+      .join('\n')
+  }
   t = t.replace(/^===?\s*(.*?)\s*===?\s*$/gm, '# $1')
   t = t.replace(/^[;:]+\s*/gm, '')
   const lines = t.split('\n').map((l) => l.replace(/[ \t]+/g, ' ').trim())
