@@ -28,17 +28,41 @@
 // Говорящие: ostap, ipp, balalaechnik (виды следуют за куклами — liveViews).
 // Предметы: belt (пробочный пояс), sofa (кожаный диван), piano, chairs (четыре стула в каюте режиссёра).
 //
-// Для глав XXXII–XXXIII (пустое место для их кукол и вещей): верхняя палуба на корме (x от SK.U0 до −11, без скамей
-// посредине — полоса кумача, спрятанный стул); коридор первого класса с зеркалом — вид corr (двери: «РЕЖИССЁР
-// ТЕАТРА «КОЛУМБА»» — ROOMS.dir; каюта Остапа — ROOMS.ostap); рубка рулевого — вид wheelhouse; капитанский мостик
-// с передними поручнями во всю ширину (транспарант привязывают к ним, x = SK.BRIDGE.x1) — вид bridge; пассажирская
-// палуба на носу — вид bow; корма главной палубы с кормовой скамьёй — вид stern; виды updeck, upstern, port (левый
-// борт целиком), paddle (кожух с именем).
+// Глава XXXII (флаги дописаны к прежним; сцену дальше дописывает глава XXXIII):
+//   shore = barmino — «Скрябин» у пристани «Бармино» (берег, дебаркадер, село за левым бортом; вместе с moving = 0)
+//   office = 1 — служба «аккуратно в девять»: конторщики за столами личного стола на корме, опоздавший бежит по
+//           галерее, курьер метёт салон, уборщица несёт чай, другая бегает с бумажками из регистратуры (стол на носу,
+//           у передней стены зала) в личный стол, «перед капитанской рубкой кого-то распекали» (капитан и вахтенный)
+//   captain = off (капитана нет на мостике: «В стеклянной рубке не было никого»); без флага — на крыле мостика
+//   kumach = lay | bad («надпись поползла вниз») | flip (наизнанку, чистая) | lines (две меловые линии) |
+//           letters (буквы пишутся) — полоса кумача на верхней палубе у правого борта, x −20,4…−11,2, z ≈ 2,3
+//   slogan = hung — готовый лозунг на поручнях левой галереи (x −18,6…−9,4)
+//   ostap = (кукла OSTAP_BAREFOOT) paint | flip | lines | letters | peek (у двери зала) | whisper | corr | read (у двери
+//           режиссёра) | dir (в каюте режиссёра) | chair (со стулом по коридору) | out | ladder | bridge | stern |
+//           cover | worry (вечером у листа картона) | leave (ночью выходит из каюты) | sneak | open | rip | hand | found
+//   ipp   = help | fawn | water | glue | powder | whisper | guard (у выхода из коридора на галерею) | stern | cover |
+//           fever | night | sneak | shake
+//   chair = hand (в руке у Остапа) | stern (на корме верхней палубы, x −20,3, z −1,6) | covered (лежит под фанерой
+//           и кумачом) | bare | up | ripped. При любом значении в каюте режиссёра остаются три стула из четырёх.
+//   mirror = 1 — зеркало в конце коридора отражает по-настоящему (Reflector; включать только на эти строки)
+//   tirazh = 1 — тиражный зал полон: барминцы на скамьях, комиссия на эстраде, барабаны по очереди вертятся
+//   cardboard = 1 — лист картона в раме недоделанного транспаранта прислонён к световому люку салона (левый борт)
+//   zavkhoz = warn — толстяк у Остапа на верхней палубе
+//   sleep = 1 — «тиражный ковчег уснул»: машинистки спят у ундервудов, звуковое оформление — на кормовой скамье,
+//           конторщик — за столом личного стола; капитана нет · wind = 1 — ветер, качка сильнее ·
+//   nobanks = 1 — «Берегов не было видно»
+// Виды главы XXXII: office, late, sterndesks, sweep, teatray, runner, regist, raschety, scold, kumach, paper, strip,
+//   pair, string, bucket, wheels, whisper, mirror, plate, ladder, cover, cardboard, zavkhoz, stars, lions, lambs,
+//   goats, rabbits, hyenas, doves, cabindoor, sneak, rip, wind, black, found. Говорящий zavkhoz. Предметы: paper,
+//   string, bucket, wheels, chair, cover, cardboard, pliers.
+// Свободно для главы XXXIII: передние поручни мостика (транспарант, x = SK.BRIDGE.x1), кормовая скамья (звуковое
+//   оформление и духовой оркестр), верхняя палуба от трубы до мостика; стул на корме верхней палубы — флаг chair.
 
 import * as THREE from 'three'
 import type { Scene3D, TimePreset, View3D } from '../../../src/stage3d/diorama'
 import { ARMS, doll, type Doll, type Pose } from '../../../src/stage3d/doll'
 import type { Flags, Kit, V3 } from '../../../src/stage3d/kit'
+import { Reflector } from 'three/examples/jsm/objects/Reflector.js'
 import { canvasTex } from '../../../src/stage3d/textures'
 import {
   BALALAECHNIK,
@@ -56,9 +80,21 @@ import {
   TYPIST_A,
   TYPIST_B,
   ZVUK,
+  ESPANOLKA,
+  VAKHTA,
+  ZAVKHOZ,
 } from './cast/ch31'
+import { LATECOMER, OSTAP_BAREFOOT, PREDKOM, UBORKA } from './cast/ch32'
+import { barminoShore, sloganTex, STRIP, SZ as BARMINO_SZ } from './parts/barmino'
+import { chairShow } from './parts/cutaway'
+import { BABY, DETI, Folk, MUZHIKI, PARNI, type FolkSpec } from './parts/folk'
+import { gambsChair } from './parts/gambs'
+import { kettle } from './parts/luggage'
+import { bentChairTpl, deskTpl, officeMats, stackTpl, stamp } from './parts/office'
+import { rod } from './parts/shapes'
+import { plateTex } from './parts/town'
 import { brass } from './parts/parade'
-import { churn, puffSmoke, puffSteam, ROOMS, shipRig, SK, skryabin } from './parts/skryabin'
+import { churn, puffSmoke, puffSteam, ROOMS, shipRig, SK, skryabin, type Skryabin } from './parts/skryabin'
 import { lieGroup } from './parts/summer'
 import { inHand } from './parts/town'
 import { river } from './parts/volga'
@@ -128,7 +164,7 @@ interface Act {
   t0: number
 }
 
-function people(k: Kit, views: Record<string, View3D>): void {
+function people(k: Kit, views: Record<string, View3D>): { ipp: Act; ostap: Act } {
   let clock = 0
   const mk = (look: Parameters<typeof doll>[1], parent?: THREE.Object3D): Act => {
     const d = doll(k, look, 0, 0, STAND, parent ? { parent } : {})
@@ -239,10 +275,12 @@ function people(k: Kit, views: Record<string, View3D>): void {
 
   let f: Flags = {}
   const apply = () => {
-    const tSt = f.typ === '1' ? 'type' : 'x'
+    const tSt = f.typ === '1' ? 'type' : f.sleep === '1' ? 'sleep' : 'x'
     typ.forEach((a, i) => {
       if (!enter(a, tSt)) return
       if (tSt === 'type') at(a, [tx + (i ? 0.73 : -0.73), DECK + 0.02, 1.6], 180, sitP(0.49, typing))
+      // «голубицы из машинного бюро» спят, уронив голову на руки у ундервудов
+      else if (tSt === 'sleep') at(a, [tx + (i ? 0.73 : -0.73), DECK + 0.02, 1.6], 180, sitP(0.49, { bow: 40, armL: [70, -20, 120, -60], armR: [70, 20, 120, -60], head: [i ? 20 : -20, 30, i ? 12 : -12] }))
       else hide(a)
     })
     const teaSt = f.tea === '1' ? 'tea' : 'x'
@@ -313,10 +351,14 @@ function people(k: Kit, views: Record<string, View3D>): void {
       else if (sSt === 'calm') at(simb, p, 200, { ...STAND, armL: [60, 20, 40, 0], armR: ARMS.back, head: [0, -10, 0] })
       else hide(simb)
     }
-    const zSt = f.zvuk ?? ''
+    const zSt = f.zvuk ?? (f.sleep === '1' ? 'sleep' : '')
     zvuk.forEach((a, i) => {
       if (!enter(a, zSt || 'x')) return
-      if (zSt) {
+      if (zSt === 'sleep') {
+        // «гиены и шакалы звукового оформления» спят вповалку на кормовой скамье
+        const [x, z, turn] = bench(i + 2)
+        at(a, [x, DECK, z], turn, sitP(0.46, { bow: 26, lean: (i % 2 ? 1 : -1) * 12, armR: ARMS.lap, armL: ARMS.lap, head: [(i % 2 ? 1 : -1) * 20, 34, (i % 2 ? 1 : -1) * 18] }))
+      } else if (zSt) {
         const [x, z, turn] = bench(i + 2)
         at(a, [x, DECK, z], turn, sitP(0.46, { armR: [70, -10, 60, -20], armL: [50, 10, 60, -20] }))
       } else hide(a)
@@ -342,7 +384,13 @@ function people(k: Kit, views: Record<string, View3D>): void {
         sestrin.d.set({ ...STAND, armL: [10, 10, 60, -40], armR: [20, -10, 100, -60], head: [20, 0, 0] })
       } else hide(sestrin)
     }
-    if (enter(cap, 'bridge')) at(cap, [15.8, UP, 5.2], 90, { ...STAND, armL: ARMS.back, armR: ARMS.back })
+    // капитан: на крыле мостика; «перед капитанской рубкой кого-то распекали» — у рубки; ночью и на тираже — нет
+    const cSt = f.captain === 'off' || f.sleep === '1' ? 'off' : f.office === '1' ? 'scold' : 'bridge'
+    if (enter(cap, cSt)) {
+      if (cSt === 'bridge') at(cap, [15.8, UP, 5.2], 90, { ...STAND, armL: ARMS.back, armR: ARMS.back })
+      else if (cSt === 'scold') at(cap, [11.0, UP, 0.6], -135, { ...STAND, bow: -4, armR: [100, -20, 40, 0], armL: ARMS.back, head: [0, -6, 0] })
+      else hide(cap)
+    }
   }
   k.flagHooks.push((fl) => {
     f = fl
@@ -393,11 +441,639 @@ function people(k: Kit, views: Record<string, View3D>): void {
         a.d.v.armR0 = 80 + Math.max(0, Math.sin(t * 7 + i * 1.3)) * 50
         a.d.v.armL0 = 60 + Math.max(0, Math.sin(t * 6 + i)) * 30
       })
+    // капитан распекает — рука ходит
+    if (cap.st === 'scold') {
+      cap.d.v.armR0 = 90 + Math.sin(t * 3.1) * 30
+      if (Math.sin(t * 4.3) > -0.3) cap.d.say(0.2)
+    }
     // виртуоз бормочет
     if (bal.st === 'walk' && Math.sin(t * 1.7) > 0) bal.d.say(0.2)
     frame(bal.d, 'balalaechnik', { w: 3.2, h: 2.6, yaw: 30, pitch: 4 })
     frame(mura.d, 'mura', { w: 5.6, h: 3.8, yaw: 30, pitch: 10 })
-    frame(ipp.d, 'ipp', { w: 2.4, h: 2.0, yaw: -24, pitch: 8 })
+    if (ipp.st === 'cabin') frame(ipp.d, 'ipp', { w: 2.4, h: 2.0, yaw: -24, pitch: 8 })
+  })
+  return { ipp, ostap }
+}
+
+// ───────────── глава XXXII: служба, лозунг, кража стула, ночь ─────────────
+
+/** Бумажка с текстом лозунга, по которой Остап «поминутно сверялся». */
+function noteTex(): THREE.CanvasTexture {
+  return canvasTex('stm32-note', 256, 180, (ctx, w, h, rnd) => {
+    ctx.fillStyle = '#ece4cc'
+    ctx.fillRect(0, 0, w, h)
+    ctx.strokeStyle = 'rgba(90,110,160,0.35)'
+    for (let y = 30; y < h; y += 22) {
+      ctx.beginPath()
+      ctx.moveTo(8, y)
+      ctx.lineTo(w - 8, y)
+      ctx.stroke()
+    }
+    ctx.fillStyle = '#2a2a3a'
+    ctx.font = "italic 600 19px 'Old Standard TT', Georgia, serif"
+    const lines = ['Все — на тираж!', 'Каждый трудящийся', 'должен иметь в кармане', 'облигацию госзайма']
+    lines.forEach((l, i) => ctx.fillText(l, 14 + (i % 2) * 6, 46 + i * 34))
+    for (let i = 0; i < 5; i++) {
+      ctx.fillStyle = `rgba(120,90,40,${0.06 + rnd() * 0.08})`
+      ctx.beginPath()
+      ctx.ellipse(rnd() * w, rnd() * h, 10 + rnd() * 30, 6 + rnd() * 18, rnd() * 3, 0, Math.PI * 2)
+      ctx.fill()
+    }
+  })
+}
+
+/** Плоская табличка-эмаль на стене (лицом к +Z группы). */
+function wallPlate(k: Kit, label: string, w: number, h: number, x: number, y: number, z: number, ry: number, parent?: THREE.Object3D): THREE.Group {
+  const g = k.group(x, y, z, { parent, ry })
+  k.box(w + 0.02, h + 0.02, 0.008, k.mat('#141a24', { rough: 0.5, metal: 0.3 }), 0, -h / 2 - 0.01, 0.004, { parent: g, cast: false })
+  k.plane(w, h, k.mat('#ffffff', { map: plateTex(`stm32-${label}`, label, w, h), rough: 0.35, metal: 0.1 }), 0, 0, 0.013, { parent: g })
+  return g
+}
+
+function people32(k: Kit, S: Skryabin, views: Record<string, View3D>): void {
+  let clock = 0
+  const mk = (look: Parameters<typeof doll>[1], parent?: THREE.Object3D): Act => {
+    const d = doll(k, look, 0, 0, STAND, parent ? { parent } : {})
+    d.root.visible = false
+    return { d, w: new Walker(d), st: '?', t0: 0 }
+  }
+  const at = (a: Act, p: V3, turn: number, pose: Pose) => {
+    a.w.active = false
+    a.d.root.visible = true
+    a.d.root.position.set(p[0], p[1], p[2])
+    a.d.root.rotation.set(0, 0, 0)
+    a.d.v.turn = turn
+    a.d.set(pose)
+  }
+  const go = (a: Act, path: V3[], speed: number, end: { turn?: number; pose?: Pose; hide?: boolean } = {}, pose: Pose = STAND, o: { hop?: number; delay?: number } = {}) => {
+    a.d.root.visible = true
+    a.d.set(pose)
+    a.w.start(path, speed, o.delay ?? 0, { hop: o.hop ?? 0.03, roll: 0.06 })
+    a.w.done = () => {
+      if (end.turn !== undefined) a.d.v.turn = end.turn
+      a.d.set(end.pose ?? STAND)
+      if (end.hide) a.d.root.visible = false
+    }
+  }
+  const hide = (a: Act) => {
+    a.w.active = false
+    a.d.root.visible = false
+  }
+  const enter = (a: Act, st: string): boolean => {
+    if (a.st === st) return false
+    a.st = st
+    a.t0 = clock
+    return true
+  }
+  const RUNP: Pose = { ...STAND, bow: 12, armL: [40, 12, 70, 0], armR: [-20, 12, 70, 0] }
+  const BENT: Pose = { ...STAND, bow: 44, armR: [70, -6, 30, -10], armL: [30, 10, 60, -20], head: [0, 20, 0] }
+
+  // ── концессионеры ──
+  const ostap = mk(OSTAP_BAREFOOT)
+  const ipp = mk(IPPOLIT_LAWN)
+  k.talker('ostap', ostap.d)
+  k.talker('ipp', ipp.d)
+  // кисть с белилами — у Остапа в правой руке; плоскогубцы — в левой
+  const brush = inHand(k, ostap.d, 'R', 0, -0.05, 0.05, [-30, 0, 0])
+  k.cyl(0.012, 0.012, 0.3, k.mat('#8a6a46', { rough: 0.6 }), 0, -0.05, 0, { parent: brush, seg: 6, cast: false })
+  k.box(0.05, 0.08, 0.02, k.mat('#ece6d8', { rough: 0.9 }), 0, -0.13, 0, { parent: brush, cast: false })
+  const pliers = inHand(k, ostap.d, 'L', 0, -0.05, 0.04, [-40, 0, 0])
+  const steel = k.mat('#6a6c70', { rough: 0.35, metal: 0.8 })
+  for (const s of [-1, 1]) rod(k, [s * 0.012, 0.06, 0], [s * 0.004, -0.12, 0.01], 0.007, steel, pliers, 5)
+  // стул в руке (держит за спинку)
+  const carrier = inHand(k, ostap.d, 'R', 0, -0.02, 0.0)
+  const handChair = gambsChair(k, 0, 0, 0, { parent: carrier })
+  handChair.group.position.set(0.0, -0.98, -0.12)
+  handChair.group.rotation.set(0, Math.PI / 2, 0.12)
+  k.bake(handChair.group)
+  carrier.visible = false
+  // чайник с горячей водой у Кисы, бумажный кулёк с краской
+  const kettleHand = inHand(k, ipp.d, 'R', 0, -0.02, 0.04)
+  kettle(k, kettleHand, 0, -0.18, 0.02, '#b87a3a')
+  const bag = inHand(k, ipp.d, 'R', 0, -0.04, 0.05, [-60, 0, 0])
+  k.box(0.1, 0.14, 0.07, k.mat('#c8b890', { rough: 0.95 }), 0, -0.07, 0, { parent: bag, cast: false })
+  kettleHand.visible = bag.visible = false
+
+  // ── плавучая канцелярия ──
+  const OM = officeMats(k)
+  const clerkA = mk(MESTKOMETS[0])
+  const clerkB = mk(TYPIST_B)
+  const late = mk(LATECOMER)
+  const folio = inHand(k, late.d, 'L', 0, -0.06, 0.04)
+  k.box(0.36, 0.26, 0.05, k.mat('#5a3e2a', { rough: 0.6 }), 0, -0.13, 0, { parent: folio })
+  const courier = mk(MESTKOMETS[1])
+  const broom = inHand(k, courier.d, 'R', 0, -0.03, 0.03, [-20, 0, 0])
+  k.cyl(0.014, 0.014, 1.2, k.mat('#a8906a', { rough: 0.7 }), 0, -0.85, 0, { parent: broom, seg: 6, cast: false })
+  k.box(0.32, 0.12, 0.06, k.mat('#7a5a34', { rough: 0.95 }), 0, -0.95, 0, { parent: broom, cast: false })
+  const teaW = mk(UBORKA)
+  const tray = k.group(0, 0, 0, { parent: teaW.d.torso })
+  tray.position.set(0, 0.06, 0.3)
+  k.box(0.42, 0.015, 0.3, k.mat('#8a8478', { rough: 0.3, metal: 0.6 }), 0, 0, 0, { parent: tray, cast: false })
+  for (const [x, z] of [
+    [-0.12, -0.07],
+    [0.0, 0.07],
+    [0.12, -0.06],
+    [0.12, 0.08],
+  ]) {
+    k.cyl(0.03, 0.027, 0.09, k.mat('#c8d8d8', { rough: 0.05, transparent: true, opacity: 0.6 }), x, 0.015, z, { parent: tray, seg: 10, cast: false })
+    k.cyl(0.034, 0.03, 0.05, k.mat('#b8b0a0', { rough: 0.3, metal: 0.8 }), x, 0.015, z, { parent: tray, seg: 10, cast: false })
+  }
+  const runW = mk(UBORKA)
+  const sheaf = inHand(k, runW.d, 'R', 0, -0.05, 0.05)
+  k.box(0.22, 0.012, 0.3, k.mat('#efe8d6', { rough: 0.9 }), 0, -0.02, 0.04, { parent: sheaf, cast: false })
+  const registrar = mk(ESPANOLKA)
+  const sailor = mk(VAKHTA)
+  // регистратура — стол у передней стены зала, на носу; эмалированная табличка над ним
+  const regG = k.group(0, 0, 0)
+  stamp(k, 'stm32-desk', deskTpl(OM, 1.3, 0.7), [{ x: 17.0, z: 0, y: DECK, turn: 90 }], regG)
+  stamp(k, 'stm32-bent', bentChairTpl(OM), [{ x: 16.45, z: 0.0, y: DECK, turn: 90 }], regG)
+  stamp(k, 'stm32-stack', stackTpl(OM, 0.3, 0.22, 7), [{ x: 17.05, z: -0.35, y: DECK + 0.77, turn: 80 }], regG)
+  // «ВСЕ СПРАВКИ В РЕГИСТРАТУРЕ» — табличка из тех, что навешивал гражданин с эспаньолкой (гл. XXXI)
+  wallPlate(k, 'ВСЕ СПРАВКИ В РЕГИСТРАТУРЕ', 1.2, 0.2, SK.T1 + 0.112, DECK + 2.1, 0, 90, regG)
+  // табличка на двери режиссёра: «Ник. Сестрин / Режиссёр театра «Колумба»» — имя над должностью
+  wallPlate(k, 'НИК. СЕСТРИН', 0.5, 0.12, -10.75 + 0.038 + 0.004 + 0.052, DECK + 0.02 + 1.86, 1.6, 90)
+
+  // ── тиражный зал: барминцы на скамьях, комиссия на эстраде ──
+  const hallFolk = new Folk(k, 34, S.root)
+  const villagers: FolkSpec[] = [...MUZHIKI, ...BABY, ...DETI, ...PARNI]
+  let vi = 0
+  for (const xb of [12.45, 11.5, 10.55])
+    for (const zb of [-1.6, 1.2])
+      for (const dz of [-0.78, -0.26, 0.26, 0.78]) hallFolk.add(villagers[(vi++ * 5) % villagers.length], xb + 0.02, DECK + 0.02, zb + dz, 90 + Math.sin(vi) * 6, 0.47)
+  for (let i = 0; i < 8; i++) hallFolk.add(villagers[(vi++ * 3) % villagers.length], 9.95 + (i % 2) * 0.25, DECK + 0.02, -2.6 + i * 0.74, 90 + Math.sin(i * 2) * 10)
+  hallFolk.visible = false
+  const kom = [mk(CHLENKOM), mk(CHLENKOM_2), mk(PREDKOM)]
+  const token = inHand(k, kom[0].d, 'R', 0, -0.05, 0.05)
+  k.cyl(0.035, 0.035, 0.012, k.mat('#e8dcc0', { rough: 0.6 }), 0, 0, 0, { parent: token, rx: 90, seg: 10, cast: false })
+
+  // ── полоса кумача на верхней палубе, бумажка, ведерко, клей на примусе, чайник ──
+  const stripMats = new Map<string, THREE.Material>()
+  const smat = (st: 'bad' | 'flip' | 'lines' | 'letters' | 'done') => {
+    let m = stripMats.get(st)
+    if (!m) stripMats.set(st, (m = k.mat('#ffffff', { map: sloganTex(st), rough: 0.92 })))
+    return m
+  }
+  const SX0 = -15.8
+  const SZ0 = 2.3
+  const strip = k.plane(STRIP.w, STRIP.h, smat('bad'), SX0, UP + 0.006, SZ0, { rx: -90 })
+  strip.receiveShadow = true
+  const kit = k.group(0, UP, 0)
+  k.plane(0.21, 0.15, k.mat('#ffffff', { map: noteTex(), rough: 0.9 }), -12.3, 0.005, 1.25, { parent: kit, rx: -90, rz: 12 })
+  const zinc = k.mat('#8a8e8e', { rough: 0.4, metal: 0.6 })
+  const bucket = k.group(-12.9, 0, 1.0, { parent: kit })
+  k.cyl(0.13, 0.11, 0.26, zinc, 0, 0, 0, { parent: bucket, seg: 16 })
+  k.cyl(0.118, 0.118, 0.01, k.mat('#efe8dc', { rough: 0.6 }), 0, 0.2, 0, { parent: bucket, seg: 16, cast: false })
+  const handle = new THREE.Mesh(new THREE.TorusGeometry(0.13, 0.006, 4, 16, Math.PI), zinc)
+  handle.position.y = 0.26
+  bucket.add(handle)
+  // примус с банкой клея
+  const primus = k.group(-13.45, 0, 0.72, { parent: kit })
+  k.cyl(0.09, 0.1, 0.12, k.mat('#c9a24a', { rough: 0.3, metal: 0.8 }), 0, 0, 0, { parent: primus, seg: 12 })
+  for (let i = 0; i < 3; i++) rod(k, [Math.cos(i * 2.1) * 0.08, 0.12, Math.sin(i * 2.1) * 0.08], [Math.cos(i * 2.1) * 0.06, 0.3, Math.sin(i * 2.1) * 0.06], 0.006, k.mat('#2a2826', { metal: 0.6 }), primus, 4)
+  k.cyl(0.075, 0.07, 0.11, k.mat('#5a4a3a', { rough: 0.5, metal: 0.3 }), 0, 0.3, 0, { parent: primus, seg: 12 })
+  kettle(k, kit, -13.8, 0, 1.25, '#b87a3a', 30)
+  // кисти и банка с белилами у полосы
+  k.cyl(0.07, 0.07, 0.14, k.mat('#d8d4c8', { rough: 0.4, metal: 0.5 }), -14.1, 0, 1.55, { parent: kit, seg: 12 })
+  k.bake(kit)
+  kit.visible = false
+  // вымеленная веревочка: две линии вдоль полосы (её держат за концы)
+  const cordM = k.mat('#f2ece0', { rough: 0.8 })
+  const cords = [0, 1].map((i) => rod(k, [SX0 - STRIP.w / 2 - 0.3, UP + 0.03, SZ0 + (i ? 0.2 : -0.2)], [SX0 + STRIP.w / 2 + 0.3, UP + 0.03, SZ0 + (i ? 0.2 : -0.2)], 0.004, cordM, undefined, 4))
+  for (const c of cords) c.visible = false
+  // чих: облачко сухой краски над ведерком
+  const sneeze = k.puff('#efe8dc', 0.5, -12.9, UP + 0.45, 1.0, 0)
+  sneeze.material.depthWrite = false
+
+  // ── стул на корме: фанера и кумач ──
+  const CH: V3 = [-20.3, UP, -1.6]
+  const deckChair = gambsChair(k, CH[0], CH[2], 90, { ripped: true })
+  deckChair.group.position.y = UP
+  const ply = k.mat('#c8b48a', { rough: 0.85 })
+  const red = k.mat('#b8281c', { rough: 0.85, side: THREE.DoubleSide })
+  const tent = k.group(CH[0], UP, CH[2])
+  for (const sd of [-1, 1]) {
+    const sh = k.box(1.3, 0.012, 0.95, ply, 0, 0, 0, { parent: tent })
+    sh.geometry.translate(0, 0, (sd * 0.95) / 2)
+    sh.position.set(0, 0.76, 0)
+    sh.rotation.x = sd * 0.9
+  }
+  const endSheet = k.box(0.012, 0.8, 0.9, ply, 0.68, 0, 0, { parent: tent })
+  endSheet.rotation.z = 0.12
+  const drape = new THREE.PlaneGeometry(1.4, 0.7, 12, 4)
+  const drapeM = new THREE.Mesh(drape, red)
+  drapeM.position.set(0.1, 0.62, 0.18)
+  drapeM.rotation.set(-0.95, 0.15, 0)
+  drapeM.castShadow = true
+  tent.add(drapeM)
+  const drape0 = Float32Array.from(drape.attributes.position.array as Float32Array)
+  const stack = k.group(-19.0, UP, -2.95, { ry: 14 })
+  for (let i = 0; i < 4; i++) k.box(1.25, 0.012, 0.95, ply, 0, i * 0.014, 0, { parent: stack, ry: i * 4 })
+  k.plane(1.0, 0.5, red, 0.1, 0.07, 0.1, { parent: stack, rx: -90, rz: 20 })
+
+  // ── недоделанный транспарант: рама и чистый лист картона у светового люка салона ──
+  const tg = k.group(-18.6, UP, -3.28)
+  tg.rotation.x = -0.6
+  const lath = k.mat('#8a6a46', { rough: 0.8 })
+  k.plane(2.0, 1.22, k.mat('#cfc2a4', { rough: 0.95 }), 0, 0.67, 0.0, { parent: tg })
+  for (const [w, h, x, y] of [
+    [2.12, 0.06, 0, 0.03],
+    [2.12, 0.06, 0, 1.28],
+    [0.06, 1.31, -1.03, 0.03],
+    [0.06, 1.31, 1.03, 0.03],
+    [0.04, 1.26, 0, 0.06],
+  ] as const)
+    k.box(w, h, 0.04, lath, x, y, -0.03, { parent: tg })
+  tg.visible = false
+
+  // ── берег Бармина за левым бортом (строится, когда понадобится) ──
+  let shoreG: THREE.Group | null = null
+
+  // ── зеркало в конце коридора — настоящее (только на строках коридора) ──
+  const mirror = new Reflector(new THREE.PlaneGeometry(0.86, 2.1), { textureWidth: 384, textureHeight: 896, color: 0x8a8478, clipBias: 0.003, multisample: 0 })
+  mirror.position.set(-10.2, DECK + 0.45 + 1.12, -3.2 + 0.038 + 0.004 + 0.022 + 0.004)
+  S.root.add(mirror)
+  mirror.visible = false
+
+  // ── лозунг на поручнях левой галереи ──
+  const slogan = k.group(0, 0, 0, { parent: S.root })
+  k.plane(STRIP.w, STRIP.h, k.mat('#ffffff', { map: sloganTex('done'), rough: 0.9, side: THREE.DoubleSide }), -14, DECK + 0.62, -(SK.HB + 0.03), { parent: slogan, ry: 180 })
+  slogan.visible = false
+
+  const RUN_PATH: V3[] = [
+    [17.3, DECK, 1.0],
+    [17.4, DECK, -2.6],
+    [15.8, DECK, -3.76],
+    [-18.7, DECK, -3.76],
+    [-19.4, DECK, -3.6],
+    [-19.4, DECK, -2.7],
+  ]
+  // толстяк-завхоз
+  const zav = mk(ZAVKHOZ)
+  k.talker('zavkhoz', zav.d)
+
+  let f: Flags = {}
+  const apply = () => {
+    // Остап
+    const o = f.ostap ?? ''
+    const ostap32 = o && o !== 'sofa'
+    brush.visible = ['paint', 'flip', 'lines', 'letters'].includes(o)
+    pliers.visible = ['rip', 'hand', 'found'].includes(o)
+    carrier.visible = (f.chair ?? '') === 'hand'
+    if (enter(ostap, ostap32 ? o : 'x')) {
+      switch (o) {
+        case 'paint':
+          ostap.d.root.visible = true
+          ostap.d.set(BENT)
+          ostap.w.start(
+            [
+              [-11.0, UP, 1.72],
+              [-20.5, UP, 1.72],
+              [-20.6, UP, 2.95],
+              [-11.0, UP, 2.95],
+              [-10.9, UP, 1.8],
+            ],
+            0.45,
+            0,
+            { hop: 0.0, roll: 0.03 },
+          )
+          break
+        case 'flip':
+          at(ostap, [SX0 - STRIP.w / 2 - 0.35, UP, SZ0], 90, { ...STAND, bow: 40, armL: [70, -10, 30, 0], armR: [70, 10, 30, 0], head: [0, 14, 0] })
+          break
+        case 'lines':
+          at(ostap, [SX0 - STRIP.w / 2 - 0.35, UP, SZ0], 90, { ...STAND, bow: 52, armL: [70, 20, 20, 0], armR: [70, -20, 20, 0], head: [0, 20, 0] })
+          break
+        case 'letters':
+          at(ostap, [-17.6, UP, SZ0 - 0.62], 10, { ...STAND, bow: 56, armR: [76, -8, 26, -10], armL: [20, 14, 60, -20], head: [0, 30, 0] })
+          break
+        case 'peek':
+          at(ostap, [10.3, DECK, 3.72], 200, { ...STAND, bow: 8, armL: [40, 10, 70, -20], armR: ARMS.down, head: [-14, 6, 0] })
+          break
+        case 'whisper':
+          at(ostap, [-9.85, DECK, 3.72], -90, { ...STAND, bow: 16, armR: [50, -10, 60, -20], head: [0, 10, 0] })
+          break
+        case 'corr':
+          go(ostap, [
+            [-10.2, DECK, 3.9],
+            [-10.2, DECK, 2.6],
+            [-10.15, DECK, 1.6],
+          ], 1.6, { turn: -90, pose: { ...STAND, bow: 6, head: [0, -6, 0] } }, RUNP, { hop: 0.05 })
+          break
+        case 'read':
+          at(ostap, [-10.15, DECK, 1.6], -90, { ...STAND, bow: 10, armL: ARMS.back, armR: ARMS.back, head: [0, -8, 0] })
+          break
+        case 'dir':
+          at(ostap, [-12.1, DECK + 0.02, 2.15], 180, { ...STAND, bow: 36, armR: [60, -10, 40, 0], armL: [60, 10, 40, 0] })
+          break
+        case 'chair':
+          go(ostap, [
+            [-10.2, DECK, 1.2],
+            [-10.2, DECK, 2.9],
+            [-10.2, DECK, 3.95],
+          ], 1.5, { turn: 0 }, { ...RUNP, armR: [6, 10, 10, 0] }, { hop: 0.05 })
+          break
+        case 'out':
+          go(ostap, [
+            [-10.2, DECK, 3.78],
+            [13.8, DECK, 3.78],
+          ], 3.2, { turn: 90 }, { ...RUNP, armR: [6, 10, 10, 0] }, { hop: 0.06, delay: 0.6 })
+          break
+        case 'ladder':
+          go(ostap, [
+            [14.6, DECK, 3.78],
+            [17.6, DECK, 2.9],
+            [18.9, DECK, 2.7],
+            [16.4, UP, 2.7],
+          ], 1.6, { turn: -90 }, { ...RUNP, armR: [6, 10, 10, 0] }, { hop: 0.04 })
+          break
+        case 'bridge':
+          go(ostap, [
+            [16.3, UP, 2.7],
+            [15.4, UP, 2.4],
+            [11.2, UP, 2.5],
+          ], 1.6, { turn: -90 }, { ...RUNP, armR: [6, 10, 10, 0] }, { hop: 0.04 })
+          break
+        case 'stern':
+          at(ostap, [-19.2, UP, -0.9], -110, { ...STAND, armL: [30, 10, 60, -20], armR: [90, -20, 40, 0], head: [0, -4, 0] })
+          break
+        case 'cover':
+          at(ostap, [-19.55, UP, -0.95], -120, { ...STAND, bow: 40, armL: [70, -10, 30, 0], armR: [80, 10, 30, 0], head: [0, 16, 0] })
+          break
+        case 'worry':
+          at(ostap, [-17.1, UP, -2.55], -118, { ...STAND, armL: ARMS.crossed, armR: ARMS.crossedB, head: [0, 14, 0] })
+          break
+        case 'leave':
+          at(ostap, [-9.15, DECK + 0.02, 1.6], -90, { ...STAND, bow: 6, armR: [50, -10, 50, 0], head: [-20, 0, 0] })
+          break
+        case 'sneak':
+          go(ostap, [
+            [-17.0, UP, -0.4],
+            [-19.35, UP, -1.15],
+          ], 0.5, { turn: -110, pose: { ...STAND, bow: 22, armL: [30, 10, 40, 0], armR: [30, -10, 40, 0] } }, { ...STAND, bow: 22, armL: [30, 10, 40, 0], armR: [30, -10, 40, 0] })
+          break
+        case 'open':
+          at(ostap, [-19.45, UP, -1.15], -110, { ...STAND, bow: 46, armL: [70, -10, 30, 0], armR: [80, 10, 30, 0], head: [0, 20, 0] })
+          break
+        case 'rip':
+          at(ostap, [-19.55, UP, -1.25], -100, { ...STAND, squat: true, bow: 30, armL: [80, -20, 40, -20], armR: [60, 10, 50, -20], head: [0, 30, 0] })
+          break
+        case 'hand':
+          at(ostap, [-19.55, UP, -1.25], -100, { ...STAND, squat: true, bow: 38, armL: [40, -10, 40, -20], armR: [70, -20, 6, 0], head: [0, 24, 0] })
+          break
+        case 'found':
+          at(ostap, [-19.55, UP, -1.25], -100, { ...STAND, squat: true, bow: 26, armL: [40, -10, 40, -20], armR: [66, -20, 6, 0], head: [30, 0, 0] })
+          break
+        default:
+          hide(ostap)
+      }
+    }
+    // Ипполит Матвеевич
+    const ip = f.ipp ?? ''
+    const ipp32 = ip && ip !== 'cabin'
+    kettleHand.visible = ip === 'water'
+    bag.visible = ip === 'powder'
+    if (enter(ipp, ipp32 ? ip : 'x')) {
+      switch (ip) {
+        case 'help':
+          at(ipp, [SX0 + STRIP.w / 2 + 0.35, UP, SZ0], -90, { ...STAND, bow: 40, armL: [70, -10, 30, 0], armR: [70, 10, 30, 0], head: [0, 14, 0] })
+          break
+        case 'fawn':
+          at(ipp, [-12.4, UP, 0.75], -60, { ...STAND, bow: 14, armL: ARMS.front, armR: ARMS.front, head: [-12, 6, 10] })
+          break
+        case 'water':
+          go(ipp, [
+            [-20.6, UP, 2.7],
+            [-19.6, UP, 0.8],
+            [-14.0, UP, 0.7],
+          ], 1.4, { turn: 0, pose: { ...STAND, armR: [30, 10, 30, 0] } }, { ...RUNP, armR: [30, 10, 30, 0] }, { hop: 0.05 })
+          break
+        case 'glue':
+          at(ipp, [-13.45, UP, 0.25], 0, { ...STAND, squat: true, bow: 20, armL: [60, -10, 40, 0], armR: [60, 10, 40, 0], head: [0, 26, 0] })
+          break
+        case 'powder':
+          at(ipp, [-12.55, UP, 0.55], -30, { ...STAND, bow: 28, armR: [80, -10, 30, 0], armL: [40, 10, 50, -20], head: [0, 20, 0] })
+          break
+        case 'whisper':
+          at(ipp, [-10.8, DECK, 3.72], 90, { ...STAND, bow: 6, armL: ARMS.front, armR: ARMS.front, head: [0, 4, 0] })
+          break
+        case 'guard':
+          at(ipp, [-10.95, DECK, 3.8], -70, { ...STAND, armL: ARMS.back, armR: ARMS.back, head: [-24, 0, 0] })
+          break
+        case 'stern':
+        case 'cover':
+          at(ipp, [-18.55, UP, -2.15], -80, ip === 'cover' ? { ...STAND, bow: 30, armL: [70, -10, 30, 0], armR: [70, 10, 30, 0] } : { ...STAND, armL: ARMS.front, armR: ARMS.front, head: [0, 6, 0] })
+          break
+        case 'fever':
+          at(ipp, [-18.6, UP, -2.0], -95, { ...STAND, bow: 12, armL: ARMS.chest, armR: [60, -10, 70, -30], head: [0, 4, 0] })
+          break
+        case 'night':
+          at(ipp, [-8.35, DECK + 0.02, 1.95], -100, { ...STAND, bow: 8, armL: ARMS.front, armR: ARMS.front, head: [0, 6, 0] })
+          break
+        case 'sneak':
+          go(ipp, [
+            [-16.0, UP, -0.2],
+            [-18.5, UP, -1.85],
+          ], 0.45, { turn: -95 }, { ...STAND, bow: 26, armL: ARMS.front, armR: ARMS.front })
+          break
+        case 'shake':
+          at(ipp, [-18.6, UP, -2.0], -100, { ...STAND, bow: 10, armL: ARMS.chest, armR: ARMS.chest, head: [0, 12, 0] })
+          break
+        default:
+          hide(ipp)
+      }
+    }
+    // полоса кумача, принадлежности
+    const km = f.kumach ?? ''
+    strip.visible = !!km
+    if (km) strip.material = smat(km === 'lay' ? 'bad' : (km as 'bad' | 'flip' | 'lines' | 'letters'))
+    kit.visible = !!km
+    for (const c of cords) c.visible = o === 'lines'
+    // стул
+    const ch = f.chair ?? ''
+    if (S.chairs) chairShow(S.chairs, 3, !ch)
+    deckChair.group.visible = !!ch && ch !== 'hand'
+    tent.visible = ch === 'covered'
+    stack.visible = ch === 'stern' || ch === 'bare' || ch === 'up' || ch === 'ripped'
+    const lying = ch === 'covered' || ch === 'bare'
+    deckChair.group.position.set(CH[0], UP + (lying ? 0.2 : 0), CH[2])
+    deckChair.group.rotation.set(0, (90 * Math.PI) / 180, lying ? Math.PI / 2 : 0)
+    deckChair.cushion.visible = ch !== 'ripped'
+    if (deckChair.ripped) deckChair.ripped.visible = ch === 'ripped'
+    tg.visible = f.cardboard === '1'
+    mirror.visible = f.mirror === '1'
+    slogan.visible = f.slogan === 'hung'
+    // служба
+    const off = f.office === '1'
+    const offSt = off ? 'office' : f.sleep === '1' ? 'sleep' : 'x'
+    if (enter(clerkA, offSt)) {
+      if (offSt === 'office') at(clerkA, [-19.55, DECK, -2.0], -90, sitP(0.46, { bow: 22, armR: ARMS.reach, armL: [40, 10, 60, -20], head: [0, 20, 0] }))
+      // «ягнята из личного стола» — уснул над бумагами
+      else if (offSt === 'sleep') at(clerkA, [-19.55, DECK, -2.0], -90, sitP(0.46, { bow: 44, armL: [70, -20, 120, -60], armR: [70, 20, 120, -60], head: [16, 34, 10] }))
+      else hide(clerkA)
+    }
+    if (enter(clerkB, off ? 'office' : 'x')) off ? at(clerkB, [-19.55, DECK, 2.0], -90, sitP(0.46, { bow: 20, armR: ARMS.reach, armL: ARMS.lap, head: [0, 18, 0] })) : hide(clerkB)
+    if (enter(late, off ? 'office' : 'x')) {
+      if (off)
+        go(late, [
+          [4.6, DECK, -3.76],
+          [-18.7, DECK, -3.76],
+          [-19.45, DECK, -3.6],
+          [-19.55, DECK, -1.0],
+          [-19.55, DECK, 0.0],
+        ], 2.1, { turn: -90, pose: sitP(0.46, { bow: 16, armR: ARMS.reach, armL: ARMS.lap }) }, { ...RUNP, armL: [20, 10, 30, 0] }, { hop: 0.05 })
+      else hide(late)
+    }
+    if (enter(courier, off ? 'office' : 'x')) off ? at(courier, [-16.6, DECK + 0.02, 1.4], -60, { ...STAND, bow: 24, armR: [40, -10, 40, 0], armL: [50, 10, 40, 0], head: [0, 20, 0] }) : hide(courier)
+    if (enter(teaW, off ? 'office' : 'x')) {
+      if (off) go(teaW, [
+        [12.2, DECK, -3.76],
+        [7.0, DECK, -3.76],
+        [5.0, DECK, -3.72],
+      ], 0.7, { turn: 180, pose: { ...STAND, armL: [60, -14, 80, -40], armR: [60, 14, 80, -40] } }, { ...STAND, armL: [60, -14, 80, -40], armR: [60, 14, 80, -40] })
+      else hide(teaW)
+    }
+    if (enter(runW, off ? 'office' : 'x')) {
+      if (off) {
+        runW.d.root.visible = true
+        runW.d.set(RUNP)
+        runW.w.start(RUN_PATH, 2.6, 0, { hop: 0.05, roll: 0.08 })
+      } else hide(runW)
+    }
+    if (enter(registrar, off ? 'office' : 'x')) off ? at(registrar, [16.45, DECK, 0.0], 90, sitP(0.46, { bow: 18, armR: ARMS.reach, armL: ARMS.lap, head: [0, 16, 0] })) : hide(registrar)
+    regG.visible = off || f.tirazh === '1' || f.shore === 'barmino'
+    if (enter(sailor, off ? 'office' : 'x')) off ? at(sailor, [10.0, UP, -0.4], 45, { ...STAND, armL: ARMS.back, armR: ARMS.back, head: [0, 22, 0] }) : hide(sailor)
+    // тираж
+    const tz = f.tirazh === '1'
+    hallFolk.visible = tz
+    kom.forEach((a, i) => {
+      if (!enter(a, tz ? 'tirazh' : 'x')) return
+      const y = DECK + 0.44
+      if (!tz) hide(a)
+      else if (i === 0) at(a, [14.9, y, 1.75], -90, { ...STAND, armR: [140, -10, 30, 0], armL: ARMS.down, head: [0, -6, 0] })
+      else if (i === 1) at(a, [13.78, y, -0.9], 90, { ...STAND, bow: 10, armR: [70, -10, 30, 0], armL: ARMS.down, head: [0, 10, 0] })
+      else at(a, [15.0, y, 2.6], -90, { ...STAND, armL: ARMS.back, armR: ARMS.back })
+    })
+    // «— Так имейте в виду, — предостерегал толстяк»
+    if (enter(zav, f.zavkhoz === 'warn' ? 'warn' : 'x')) f.zavkhoz === 'warn' ? at(zav, [-17.0, UP, -1.95], -105, { ...STAND, bow: 6, armR: [90, -20, 40, 0], armL: ARMS.down, head: [0, -6, 0] }) : hide(zav)
+    // берег Бармина
+    if (f.shore === 'barmino' && !shoreG) {
+      shoreG = k.group(0, 0, -BARMINO_SZ)
+      barminoShore(k, { parent: shoreG, lite: true })
+    }
+    if (shoreG) shoreG.visible = f.shore === 'barmino'
+  }
+  k.flagHooks.push((fl) => {
+    f = fl
+    apply()
+  })
+
+  // ── кадры, следующие за куклами ──
+  const hp = new THREE.Vector3()
+  const frame = (d: Doll, id: string, o: { w?: number; h?: number; yaw?: number; dy?: number; pitch?: number } = {}) => {
+    if (!d.root.visible) return false
+    d.head.getWorldPosition(hp)
+    const v = views[id]
+    v.at = [hp.x, hp.y - (o.dy ?? 0.35), hp.z]
+    v.w = o.w ?? 2.8
+    v.h = o.h ?? 2.4
+    v.yaw = o.yaw ?? 0
+    v.pitch = o.pitch ?? 6
+    return true
+  }
+  const OSTAP_FRAME: Record<string, { w?: number; h?: number; yaw?: number; pitch?: number; dy?: number }> = {
+    paint: { w: 4.2, h: 3.2, yaw: -40, pitch: 32 },
+    flip: { w: 4.0, h: 3.0, yaw: 75, pitch: 26 },
+    lines: { w: 4.0, h: 3.0, yaw: 75, pitch: 26 },
+    letters: { w: 3.4, h: 2.6, yaw: -30, pitch: 34 },
+    peek: { w: 3.0, h: 2.5, yaw: 24, pitch: 6 },
+    whisper: { w: 3.0, h: 2.4, yaw: 12, pitch: 6 },
+    corr: { w: 2.2, h: 2.6, yaw: 180, pitch: 6 },
+    read: { w: 2.2, h: 2.6, yaw: 180, pitch: 6 },
+    stern: { w: 3.2, h: 2.6, yaw: -150, pitch: 10 },
+    cover: { w: 3.2, h: 2.6, yaw: -150, pitch: 14 },
+    open: { w: 2.8, h: 2.2, yaw: -120, pitch: 24 },
+    rip: { w: 2.6, h: 2.1, yaw: -120, pitch: 26 },
+    hand: { w: 2.6, h: 2.1, yaw: -120, pitch: 24 },
+    worry: { w: 3.2, h: 2.6, yaw: -150, pitch: 8 },
+    found: { w: 2.8, h: 2.2, yaw: -120, pitch: 16 },
+  }
+  const IPP_FRAME: Record<string, { w?: number; h?: number; yaw?: number; pitch?: number }> = {
+    help: { w: 3.2, h: 2.6, yaw: -64, pitch: 26 },
+    fawn: { w: 3.0, h: 2.4, yaw: -40, pitch: 30 },
+    water: { w: 3.4, h: 2.8, yaw: -30, pitch: 32 },
+    glue: { w: 2.6, h: 2.0, yaw: 20, pitch: 34 },
+    powder: { w: 2.6, h: 2.0, yaw: 30, pitch: 34 },
+    whisper: { w: 3.0, h: 2.4, yaw: 20, pitch: 6 },
+    guard: { w: 3.0, h: 2.4, yaw: 16, pitch: 6 },
+    stern: { w: 3.0, h: 2.4, yaw: -70, pitch: 12 },
+    fever: { w: 3.0, h: 2.4, yaw: -70, pitch: 12 },
+    shake: { w: 2.8, h: 2.3, yaw: -76, pitch: 12 },
+    night: { w: 3.0, h: 2.4, yaw: 8, pitch: 8 },
+  }
+
+  let wind = false
+  k.flagHooks.push((fl) => (wind = fl.wind === '1'))
+  const pos = drape.attributes.position as THREE.BufferAttribute
+  k.anim((t, dt) => {
+    clock = t
+    for (const a of [ostap, ipp, late, teaW, runW]) a.w.update(dt)
+    // Остап обходит полосу и малюет
+    if (ostap.st === 'paint') {
+      if (!ostap.w.active) ostap.w.start(ostap.w.path, 0.45, 0.4, { hop: 0, roll: 0.03 })
+      ostap.d.v.armR0 = 70 + Math.sin(t * 3) * 12
+    } else if (ostap.st === 'letters') {
+      ostap.d.v.armR0 = 74 + Math.sin(t * 2.6) * 8
+      ostap.d.v.armR1 = -8 + Math.sin(t * 1.3) * 10
+    } else if (ostap.st === 'rip') ostap.d.v.armL0 = 80 + Math.sin(t * 9) * 6
+    // уборщица бегает туда и обратно
+    if (runW.st === 'office' && !runW.w.active) runW.w.start(runW.w.path === RUN_PATH ? [...RUN_PATH].reverse() : RUN_PATH, 2.6, 0.8, { hop: 0.05, roll: 0.08 })
+    // курьер метёт
+    if (courier.st === 'office') courier.d.v.armR1 = -10 + Math.sin(t * 2.4) * 26
+    // конторщики пишут
+    if (clerkA.st === 'office') clerkA.d.v.armR1 = -6 + Math.sin(t * 5) * 6
+    if (clerkB.st === 'office') clerkB.d.v.armR1 = -6 + Math.sin(t * 4.3 + 1) * 6
+    if (registrar.st === 'office') registrar.d.v.armR1 = -6 + Math.sin(t * 3.7) * 8
+    // чих над ведерком
+    if (ipp.st === 'powder') {
+      const q = (t * 0.6) % 1
+      sneeze.material.opacity = q < 0.5 ? Math.sin((q / 0.5) * Math.PI) * 0.7 : 0
+      sneeze.scale.setScalar(0.3 + q * 1.2)
+      ipp.d.v.bow = 28 + (q > 0.05 && q < 0.15 ? 18 : 0)
+    } else sneeze.material.opacity = 0
+    // Ипполита Матвеевича трясёт
+    if (ipp.st === 'shake') {
+      ipp.d.root.position.x = -18.6 + Math.sin(t * 40) * 0.012
+      ipp.d.v.headZ = Math.sin(t * 33) * 4
+    }
+    // тираж: барабаны вертятся по очереди, номер оглашают
+    if (S.lottery && kom[0].st === 'tirazh') {
+      const n = Math.floor(t / 1.8) % 6
+      S.lottery.drums.forEach((d, i) => {
+        if (i === n) d.rotation.x += dt * 5
+      })
+      kom[1].d.v.armR0 = 70 + Math.sin(t * 5) * 30
+      kom[0].d.v.armR0 = 120 + Math.max(0, Math.sin(t * 1.4)) * 30
+      if (Math.sin(t * 3.5) > 0) kom[0].d.say(0.2)
+    }
+    // ветер треплет кумач на фанере
+    if (tent.visible) {
+      const a = wind ? 1 : 0.25
+      for (let i = 0; i < pos.count; i++) {
+        const x = drape0[i * 3]
+        const u = x / 1.4 + 0.5
+        pos.setZ(i, drape0[i * 3 + 2] + Math.sin(u * 8 - t * 6 + drape0[i * 3 + 1] * 3) * 0.05 * a * u)
+      }
+      pos.needsUpdate = true
+    }
+    // кадры
+    if (ostap.d.root.visible) frame(ostap.d, 'ostap', OSTAP_FRAME[ostap.st] ?? { w: 3.0, h: 2.5, yaw: 40, pitch: 10 })
+    else Object.assign(views.ostap, OSTAP_VIEW)
+    if (ipp.d.root.visible) frame(ipp.d, 'ipp', IPP_FRAME[ipp.st] ?? { w: 3.0, h: 2.4, yaw: 30, pitch: 10 })
+    else if (f.ipp !== 'cabin') Object.assign(views.ipp, IPP_VIEW)
+    frame(zav.d, 'zavkhoz', { w: 3.0, h: 2.5, yaw: -96, pitch: 8 })
+    frame(late.d, 'late', { w: 4.0, h: 3.0, yaw: 196, pitch: 8 })
+    frame(teaW.d, 'teatray', { w: 3.0, h: 2.6, yaw: 206, pitch: 8 })
+    frame(runW.d, 'runner', { w: 5.4, h: 3.6, yaw: 200, pitch: 26 })
   })
 }
 
@@ -455,6 +1131,10 @@ const times: Record<string, TimePreset> = {
 
 // ───────────── виды ─────────────
 
+/** Исходные виды говорящих главы XXXI (глава XXXII водит их за куклами и, уходя, возвращает). */
+const OSTAP_VIEW: View3D = { at: [(R.ostap.x0 + R.ostap.x1) / 2 - 0.4, DECK + 0.75, 0.5], w: 2.4, h: 2.0, yaw: 10, pitch: 14 }
+const IPP_VIEW: View3D = { at: [R.ostap.x1 - 0.55, DECK + 1.1, 1.75], w: 2.4, h: 2.0, yaw: -20, pitch: 8 }
+
 const views: Record<string, View3D> = {
   wide: { at: [0, 4.5, 0], w: 44, h: 26, yaw: 32, pitch: 16 },
   port: { at: [0, 4.5, 0], w: 44, h: 26, yaw: 212, pitch: 12 },
@@ -491,10 +1171,55 @@ const views: Record<string, View3D> = {
   village: { at: [-40, 5, 110], w: 34, h: 24, yaw: 170, pitch: 2 },
   dark: { at: [-2, 6, -4], w: 22, h: 14, yaw: 200, pitch: 10 },
   // говорящие (живые)
-  ostap: { at: [(R.ostap.x0 + R.ostap.x1) / 2 - 0.4, DECK + 0.75, 0.5], w: 2.4, h: 2.0, yaw: 10, pitch: 14 },
-  ipp: { at: [R.ostap.x1 - 0.55, DECK + 1.1, 1.75], w: 2.4, h: 2.0, yaw: -20, pitch: 8 },
+  ostap: { ...OSTAP_VIEW },
+  ipp: { ...IPP_VIEW },
   balalaechnik: { at: [0, UP + 1.3, 3.0], w: 3.2, h: 2.6, yaw: 30, pitch: 4 },
   mura: { at: [0, UP + 1.2, 3.0], w: 5.6, h: 3.8, yaw: 30, pitch: 10 },
+  // ── глава XXXII ──
+  // служба в девять
+  office: { at: [-20.3, DECK + 1.1, 0], w: 5.8, h: 3.8, yaw: -72, pitch: 8 },
+  late: { at: [-6, DECK + 1.2, -3.76], w: 4.0, h: 3.0, yaw: 196, pitch: 8 },
+  sterndesks: { at: [-20.0, DECK + 1.0, 0.5], w: 4.6, h: 3.0, yaw: -78, pitch: 10 },
+  sweep: { at: [(R.salon.x0 + R.salon.x1) / 2, DECK + 1.2, 0.8], w: 5.4, h: 3.2, yaw: 6, pitch: 8 },
+  teatray: { at: [8, DECK + 1.2, -3.76], w: 3.0, h: 2.6, yaw: 206, pitch: 8 },
+  runner: { at: [4, DECK + 1.2, -3.76], w: 4.6, h: 3.2, yaw: 200, pitch: 8 },
+  regist: { at: [17.0, DECK + 1.15, 0], w: 3.6, h: 2.8, yaw: 78, pitch: 8 },
+  raschety: { at: [-6.0, DECK + 1.45, 3.4], w: 2.6, h: 2.3, yaw: 18, pitch: 4 },
+  scold: { at: [10.5, UP + 1.15, 0.1], w: 4.4, h: 3.2, yaw: 24, pitch: 10 },
+  // лозунг на верхней палубе
+  kumach: { at: [-15.8, UP + 0.4, 2.3], w: 11, h: 6.4, yaw: -48, pitch: 42 },
+  paper: { at: [-12.3, UP + 0.04, 1.25], w: 0.62, h: 0.5, yaw: 10, pitch: 64 },
+  strip: { at: [-17.4, UP + 0.05, 2.3], w: 3.4, h: 1.9, yaw: 0, pitch: 56 },
+  pair: { at: [-15.8, UP + 0.8, 2.0], w: 10, h: 5.4, yaw: -66, pitch: 30 },
+  string: { at: [-16.4, UP + 0.2, 2.2], w: 5.4, h: 2.8, yaw: -40, pitch: 44 },
+  bucket: { at: [-13.0, UP + 0.3, 0.95], w: 1.7, h: 1.3, yaw: 24, pitch: 38 },
+  // тираж и кража стула
+  wheels: { at: [14.45, DECK + 1.05, -0.25], w: 2.8, h: 1.9, yaw: -62, pitch: 6 },
+  whisper: { at: [-10.3, DECK + 1.25, 3.75], w: 3.4, h: 2.6, yaw: 8, pitch: 6 },
+  mirror: { at: [-10.2, DECK + 1.5, -3.1], w: 1.3, h: 2.4, yaw: 0, pitch: 2 },
+  // коридор с дальнего конца (от зеркала) — Остап вбегает с галереи
+  koridor: { at: [-10.2, DECK + 1.25, 2.0], w: 1.8, h: 2.6, yaw: 180, pitch: 4 },
+  // тиражный зал главы XXXII: скамьи с барминцами, эстрада, колёса
+  tirazh: { at: [12.4, DECK + 1.15, 0.2], w: 5.6, h: 3.2, yaw: -14, pitch: 8 },
+  plate: { at: [-10.7, DECK + 1.72, 1.6], w: 0.7, h: 0.5, yaw: 64, pitch: 4 },
+  ladder: { at: [17.4, DECK + 1.6, 2.8], w: 6, h: 4.4, yaw: 50, pitch: 8 },
+  cover: { at: [-20.2, UP + 0.5, -1.6], w: 2.8, h: 2.1, yaw: 40, pitch: 24 },
+  // вечер и ночь
+  cardboard: { at: [-18.6, UP + 0.75, -3.4], w: 2.8, h: 2.0, yaw: 4, pitch: 14 },
+  zavkhoz: { at: [-17.0, UP + 1.2, -1.95], w: 3.0, h: 2.5, yaw: -96, pitch: 8 },
+  stars: { at: [-2, 12, 0], w: 20, h: 16, yaw: 210, pitch: -12 },
+  lions: { at: [5.0, DECK + 1.4, -3.5], w: 2.4, h: 2.2, yaw: 180, pitch: 4 },
+  goats: { at: [7.9, DECK + 1.4, -3.5], w: 2.4, h: 2.2, yaw: 180, pitch: 4 },
+  rabbits: { at: [-6.0, DECK + 1.4, 3.5], w: 2.4, h: 2.2, yaw: 0, pitch: 4 },
+  hyenas: { at: [-22.6, DECK + 1.0, 0], w: 6.2, h: 4.6, yaw: -44, pitch: 16 },
+  doves: { at: [(R.typ.x0 + R.typ.x1) / 2, DECK + 1.1, 1.3], w: 3.2, h: 2.4, yaw: 6, pitch: 10 },
+  lambs: { at: [-19.8, DECK + 1.0, -2.0], w: 2.6, h: 2.0, yaw: -70, pitch: 10 },
+  cabindoor: { at: [-8.7, DECK + 1.1, 1.6], w: 3.0, h: 2.5, yaw: 8, pitch: 8 },
+  sneak: { at: [-18.6, UP + 0.9, -1.4], w: 5.0, h: 3.4, yaw: 60, pitch: 16 },
+  rip: { at: [-20.0, UP + 0.5, -1.4], w: 2.2, h: 1.8, yaw: -120, pitch: 30 },
+  wind: { at: [-17, UP + 1.2, -1.0], w: 7, h: 4.6, yaw: 120, pitch: 14 },
+  black: { at: [-21.8, 0.3, -3.6], w: 4, h: 3.2, yaw: 200, pitch: 62 },
+  found: { at: [-19.9, UP + 0.9, -1.4], w: 2.8, h: 2.2, yaw: -120, pitch: 16 },
 }
 
 export const steamer3d: Scene3D = {
@@ -502,7 +1227,7 @@ export const steamer3d: Scene3D = {
   title: 'Пароход «Скрябин»',
   fov: 30,
   shadow: { center: [0, DECK, 0], size: 16 },
-  cast: [TYPIST_A, TYPIST_B, CHLENKOM, CHLENKOM_2, MESTKOM, ...MESTKOMETS, IVANOV, MURA, BALALAECHNIK, SIMBIEVICH, ...ZVUK, OSTAP_DANDY, IPPOLIT_LAWN, SESTRIN, CAPTAIN],
+  cast: [TYPIST_A, TYPIST_B, CHLENKOM, CHLENKOM_2, MESTKOM, ...MESTKOMETS, IVANOV, MURA, BALALAECHNIK, SIMBIEVICH, ...ZVUK, OSTAP_DANDY, IPPOLIT_LAWN, SESTRIN, CAPTAIN, OSTAP_BAREFOOT, ZAVKHOZ, LATECOMER, UBORKA, ESPANOLKA, VAKHTA, PREDKOM],
   defaultTime: 'night',
   times,
   liveViews: true,
@@ -520,8 +1245,7 @@ export const steamer3d: Scene3D = {
       return { tex, p }
     })
     // низкий тёмный берег под силуэтами
-    k.plane(1400, 40, k.mat('#141614', { rough: 1 }), 0, 0.3, 132, { rx: -90 })
-    k.plane(1400, 40, k.mat('#141614', { rough: 1 }), 0, 0.3, -138, { rx: -90 })
+    const grounds = [k.plane(1400, 40, k.mat('#141614', { rough: 1 }), 0, 0.3, 132, { rx: -90 }), k.plane(1400, 40, k.mat('#141614', { rough: 1 }), 0, 0.3, -138, { rx: -90 })]
     // свет палубных ламп ночью (кроме кают — у парохода свои)
     const deckLamps = [k.lamp(21.0, UP - 0.4, 0, '#ffd9a0', 5, 9, ['evening', 'night']), k.lamp(-22, UP - 0.35, 0, '#ffd9a0', 4, 9, ['evening', 'night']), k.lamp(-13.75, UP + 2.0, -3.4, '#ffd9a0', 3.5, 7, ['evening', 'night'])]
     k.cyl(0.03, 0.035, 2.12, k.mat('#2a2826', { rough: 0.5, metal: 0.5 }), -13.75, UP, -3.62, { seg: 8 })
@@ -536,12 +1260,31 @@ export const steamer3d: Scene3D = {
       k.timed.push((time) => (b.visible = time === 'evening' || time === 'night'))
     }
     people(k, steamer3d.views)
+    people32(k, S, steamer3d.views)
+    // ночью в каюте машинисток — забытая лампа: видно, как «голубицы из машинного бюро» спят
+    k.lamp((R.typ.x0 + R.typ.x1) / 2, SK.CEIL - 0.7, 1.4, '#ffd9a0', 1.6, 4, ['night'])
     shipRig(k, { ships: [S], presets: times, refDist: 30, shadowY: DECK, shadowBox: [-30, 30, -8, 8] })
     let moving = true
-    k.flagHooks.push((f) => (moving = f.moving !== '0'))
+    let wind = false
+    k.flagHooks.push((f) => {
+      moving = f.moving !== '0'
+      wind = f.wind === '1'
+      // у Бармина за левым бортом — свой берег; ночью «берегов не было видно»
+      const noBanks = f.nobanks === '1' || f.shore === 'barmino'
+      for (const b of banks) b.p.visible = !noBanks
+      for (const g of grounds) g.visible = !noBanks
+    })
     k.fx('gudok', 6, (p) => puffSteam(S, p))
+    let sleeping = false
+    k.flagHooks.push((f) => {
+      sleeping = f.sleep === '1'
+      S.lights.visible = !sleeping && litNow
+    })
+    let litNow = false
+    k.lamp(-6.0, SK.CEIL - 0.3, 3.75, '#ffd9a0', 2.2, 5, ['evening', 'night'])
     k.timed.push((time, lit) => {
-      S.lights.visible = lit
+      litNow = lit
+      S.lights.visible = lit && !sleeping
       water.path.visible = false
       for (const b of banks) (b.p.material as THREE.MeshBasicMaterial).color.set(time === 'day' || time === 'morning' ? '#7a8068' : '#ffffff')
     })
@@ -551,9 +1294,11 @@ export const steamer3d: Scene3D = {
       for (const b of banks) b.tex.offset.x = (t * 0.012 * sp) % 1
       puffSmoke(S, t, moving ? 1 : 0.35)
       churn(S, t, moving ? 0.75 : 0)
-      // лёгкая качка
-      S.root.rotation.x = Math.sin(t * 0.7) * 0.006 * sp
-      S.root.position.y = Math.sin(t * 0.9) * 0.03 * sp
+      // лёгкая качка; ночью на ветру — сильнее
+      const sw = wind ? 2.6 : 1
+      S.root.rotation.x = Math.sin(t * 0.7) * 0.006 * sp * sw
+      S.root.rotation.z = wind ? Math.sin(t * 0.53) * 0.006 : 0
+      S.root.position.y = Math.sin(t * 0.9) * 0.03 * sp * sw
     })
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(steamer3d.hotspots)) k.ball(0.05, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
@@ -564,6 +1309,15 @@ export const steamer3d: Scene3D = {
     sofa: [(R.ostap.x0 + R.ostap.x1) / 2 - 0.1, DECK + 0.7, 0.5],
     piano: [R.hall.x0 + 0.4, DECK + 1.2, 2.35],
     chairs: [R.dir.x0 + 0.5, DECK + 1.1, 1.6],
+    // глава XXXII
+    paper: [-12.3, UP + 0.02, 1.25],
+    string: [-15.0, UP + 0.05, 2.1],
+    bucket: [-12.9, UP + 0.24, 1.0],
+    wheels: [14.45, DECK + 1.06, -0.25],
+    chair: [-10.25, DECK + 1.25, -3.12],
+    cover: [-20.3, UP + 0.6, -1.5],
+    cardboard: [-18.6, UP + 0.65, -3.5],
+    pliers: [-19.9, UP + 0.5, -1.35],
   },
 }
 

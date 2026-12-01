@@ -15,19 +15,30 @@
 //   в темноту, огни позади) | far (огни — «ракетный порошок»); без флага — города нет (река в пути).
 //   band = play — оркестр на корме играет марш · moving = 0 — пароход стоит.
 // Эффекты: shake (пароход дрогнул), gudok (пар из гудка).
-// Говорящих нет. Для главы XXXII (утро на реке): время morning, без флага leg; плоты, буксир «Повелитель бурь»,
-//   почтовик и землечерпательный караван ставить в группу flow сцены — она бежит назад вместе с водой (flowX).
+// Говорящих нет.
+// Глава XXXII — утро на реке (время morning, без флага leg): «Шли плоты — огромные поля бревен с избами на них.
+//   Маленький злой буксир, на колесном кожухе которого дугой было выписано его имя — «Повелитель бурь», тащил за
+//   собой три нефтяных баржи, связанные в ряд. Пробежал снизу быстрый почтовик «Красная Латвия». «Скрябин» обогнал
+//   землечерпательный караван и, промеряя глубину полосатеньким шестом, стал описывать дугу, заворачивая против
+//   течения». Утром видны берега: справа (+Z) — высокий, лесистый, с деревней; слева (−Z) — луговой, с песками.
+//   traffic = 1 — на реке плоты (справа), буксир с баржами (слева, вверх по течению), землечерпательный караван
+//     (справа впереди); каждый идёт мимо «Скрябина» своим ходом, виды rafts, raft, tug, tugname, dredge — за ними.
+//   latvia = pass — снизу пробегает почтовик «Красная Латвия» (вид latvia — за ним) · pole = 1 — матрос на баке
+//     меряет глубину полосатой наметкой (вид pole) · turn = 1 — «Скрябин» описывает дугу, разворачиваясь против
+//     течения (вид turn). Общий вид утра — dawn. Предметы: raft (изба на плоту), tugname (имя на кожухе), pole.
 
 import * as THREE from 'three'
 import type { Scene3D, TimePreset, View3D } from '../../../src/stage3d/diorama'
 import { ARMS, doll, type Doll, type Pose } from '../../../src/stage3d/doll'
 import type { V3 } from '../../../src/stage3d/kit'
 import { canvasTex, softDisc } from '../../../src/stage3d/textures'
-import { CAPTAIN, MUSICIAN, MUSICIAN_2 } from './cast/ch31'
+import { CAPTAIN, MUSICIAN, MUSICIAN_2, VAKHTA } from './cast/ch31'
+import { dredgeTick, dredger, hopper, oilBarge, poleTex, raft, raftSmoke, tug, tugTick } from './parts/rivercraft'
 import { brass, helicon, trumpet } from './parts/parade'
 import { churn, puffSmoke, puffSteam, SK, skryabin } from './parts/skryabin'
 import { inHand } from './parts/town'
-import { river } from './parts/volga'
+import { river, steamer } from './parts/volga'
+import { grassTex, slopeTex } from './parts/summer'
 
 const D2R = Math.PI / 180
 const { DECK, UP } = SK
@@ -126,10 +137,10 @@ const times: Record<string, TimePreset> = {
   },
   morning: {
     sky: ['#7a96b8', '#d8c8b8', '#f0dcc0'],
-    sun: { dir: [0.8, 0.35, 0.4], color: '#ffe0b8', power: 2.3 },
-    hemi: { sky: '#d8d8d8', ground: '#5a5446', power: 1.1 },
-    fog: { color: '#e0d8cc', density: 0.003 },
-    exposure: 1.15,
+    sun: { dir: [0.8, 0.35, 0.4], color: '#ffe0b8', power: 2.5 },
+    hemi: { sky: '#d8d8d8', ground: '#5a5446', power: 1.25 },
+    fog: { color: '#e0d8cc', density: 0.0016 },
+    exposure: 1.3,
     sat: 0.42,
     clouds: { color: '#ffffff', opacity: 0.4 },
   },
@@ -147,6 +158,16 @@ const views: Record<string, View3D> = {
   city: { at: [-60, 10, -100], w: 90, h: 50, yaw: 150, pitch: -2 },
   behind: { at: [-170, 10, -60], w: 110, h: 60, yaw: 110, pitch: -2 },
   powder: { at: [-460, 8, -20], w: 260, h: 150, yaw: 92, pitch: 0 },
+  // утро главы XXXII (живые виды — за судами)
+  dawn: { at: [40, 2, 46], w: 40, h: 22, yaw: 228, pitch: 9 },
+  rafts: { at: [20, 2, 70], w: 30, h: 16, yaw: 190, pitch: 18 },
+  raft: { at: [0, 2.5, 70], w: 8, h: 5.5, yaw: 196, pitch: 9 },
+  tug: { at: [0, 3, -75], w: 34, h: 18, yaw: -40, pitch: 7 },
+  tugname: { at: [0, 1.4, -72], w: 5, h: 3.4, yaw: 0, pitch: 4 },
+  latvia: { at: [0, 4, -110], w: 46, h: 24, yaw: 10, pitch: 5 },
+  dredge: { at: [40, 5, 60], w: 40, h: 22, yaw: 196, pitch: 7 },
+  pole: { at: [24.0, DECK + 0.6, -1.2], w: 3.6, h: 3.0, yaw: 196, pitch: 4 },
+  turn: { at: [0, 2, 0], w: 70, h: 42, yaw: 24, pitch: 48 },
 }
 
 export const volga3d: Scene3D = {
@@ -154,7 +175,7 @@ export const volga3d: Scene3D = {
   title: 'Волга',
   fov: 30,
   shadow: { center: [-10, DECK, 0], size: 18 },
-  cast: [MUSICIAN, MUSICIAN_2, CAPTAIN],
+  cast: [MUSICIAN, MUSICIAN_2, CAPTAIN, VAKHTA],
   defaultTime: 'dusk',
   times,
   liveViews: true,
@@ -163,8 +184,50 @@ export const volga3d: Scene3D = {
     // «Черно-зеленая пена»
     for (const fm of S.foam) fm.material.color.set('#7e9488')
     const water = river(k, -460, 460, -460, 460, { color: '#b0bcc2' })
-    // берега — далёкие тёмные полосы
-    for (const z of [-220, 200]) k.plane(1200, 40, k.mat('#121414', { rough: 1 }), 0, 0.2, z, { rx: -90 })
+    // берега — далёкие тёмные полосы (вечер, ночь)
+    const darkBanks = [-220, 200].map((z) => k.plane(1200, 40, k.mat('#121414', { rough: 1 }), 0, 0.2, z, { rx: -90 }))
+    // утром — видны: справа высокий лесистый берег с деревней, слева луговой с песками
+    const dayBanks = k.group()
+    {
+      const hi = new THREE.PlaneGeometry(1400, 90, 70, 9)
+      hi.rotateX(-Math.PI / 2)
+      const hp = hi.attributes.position as THREE.BufferAttribute
+      for (let i = 0; i < hp.count; i++) {
+        const x = hp.getX(i)
+        const u = (hp.getZ(i) + 45) / 90
+        hp.setY(i, Math.max(0, u * u * (3 - 2 * u)) * (30 + Math.sin(x * 0.012) * 8 + Math.sin(x * 0.041) * 3) - 0.5)
+      }
+      hi.computeVertexNormals()
+      const hm = new THREE.Mesh(hi, k.tex(slopeTex('vlg-hi', '#5e6a3e'), [40, 40], { rough: 1 }))
+      hm.position.z = 205
+      hm.receiveShadow = true
+      dayBanks.add(hm)
+      const lo = k.plane(1400, 160, k.tex(grassTex('vlg-meadow', '#7a8250'), [30, 30], { rough: 1 }), 0, 0.5, -300, { rx: -90, parent: dayBanks })
+      lo.receiveShadow = true
+      k.plane(1400, 22, k.mat('#c8b890', { rough: 1 }), 0, 0.35, -212, { rx: -90, parent: dayBanks })
+      // ивняк по лугу и деревенька на горе
+      const bushG = new THREE.IcosahedronGeometry(1, 1)
+      const bushes = new THREE.InstancedMesh(bushG, k.mat('#56663a', { rough: 1 }), 120)
+      const hutG = new THREE.BoxGeometry(5, 4, 5)
+      hutG.translate(0, 2, 0)
+      const huts = new THREE.InstancedMesh(hutG, k.mat('#6a5a46', { rough: 1 }), 30)
+      const m4 = new THREE.Matrix4()
+      for (let i = 0; i < 120; i++) {
+        const x = -650 + ((i * 97) % 1300)
+        const z = -228 - ((i * 37) % 60)
+        const sc = 2 + ((i * 13) % 5)
+        bushes.setMatrixAt(i, m4.compose(new THREE.Vector3(x, 0.5, z), new THREE.Quaternion(), new THREE.Vector3(sc * 1.4, sc, sc * 1.2)))
+      }
+      for (let i = 0; i < 30; i++) {
+        const x = -120 + i * 9 + Math.sin(i) * 3
+        huts.setMatrixAt(i, m4.makeTranslation(x, 28 + Math.sin(x * 0.012) * 8 + Math.sin(x * 0.041) * 3 - 1.5, 238 + (i % 3) * 6))
+      }
+      for (const im of [bushes, huts]) {
+        im.instanceMatrix.needsUpdate = true
+        im.computeBoundingSphere()
+        dayBanks.add(im)
+      }
+    }
     // всё, что плывёт назад (для главы XXXII — плоты, буксир)
     const flow = k.group()
     flow.name = 'flow'
@@ -241,12 +304,116 @@ export const volga3d: Scene3D = {
     })
     k.fx('shake', 1.6, (p) => (shake = p < 1 ? 1 - p : 0))
     k.fx('gudok', 6, (p) => puffSteam(S, p))
-    k.timed.push((_time, lit) => {
+    k.timed.push((time, lit) => {
       S.lights.visible = lit
       water.path.visible = false
+      const day = time === 'morning' || time === 'day'
+      dayBanks.visible = day
+      for (const b of darkBanks) b.visible = !day
     })
+    // ── утро главы XXXII: суда на реке ──
+    const traffic = k.group()
+    traffic.visible = false
+    const rafts = [raft(k, { parent: traffic, huts: 2 }), raft(k, { parent: traffic, len: 37, huts: 1 })]
+    const tg = tug(k, 'ПОВЕЛИТЕЛЬ БУРЬ', { parent: traffic })
+    tg.root.rotation.y = Math.PI
+    const barges = [0, 1, 2].map(() => oilBarge(k, { parent: traffic }))
+    const tow = new THREE.Line(new THREE.BufferGeometry().setFromPoints(Array.from({ length: 6 }, () => new THREE.Vector3())), new THREE.LineBasicMaterial({ color: 0x2a2622 }))
+    traffic.add(tow)
+    const latvia = steamer(k, 'КРАСНАЯ ЛАТВИЯ', { parent: traffic })
+    latvia.root.rotation.y = Math.PI
+    const dr = dredger(k, { parent: traffic })
+    const hops = [hopper(k, { parent: traffic }), hopper(k, { parent: traffic })]
+    const smallTug = tug(k, '', { parent: traffic, s: 0.8 })
+    // наметчик на баке
+    const sailor = doll(k, VAKHTA, 24.0, -0.55, { ...STAND, turn: 180 }, { parent: S.root })
+    sailor.root.position.y = DECK
+    const poleG = k.group(0, 0, 0, { parent: sailor.armR.c })
+    const pm = k.tex(poleTex(), null, { rough: 0.6 })
+    k.cyl(0.022, 0.022, 3.6, pm, 0, -1.8, 0.04, { parent: poleG, seg: 8 })
+    let traf = false
+    let lat = -1e9
+    let turnT = -1
+    let clockV = 0
+    k.flagHooks.push((f) => {
+      traf = f.traffic === '1'
+      traffic.visible = traf
+      if (f.latvia === 'pass' && lat < -1e8) lat = clockV
+      if (f.latvia !== 'pass') lat = -1e9
+      if (f.turn === '1' && turnT < 0) turnT = clockV
+      if (f.turn !== '1') turnT = -1
+      sailor.root.visible = f.pole === '1'
+    })
+    /** Где судно при относительном ходе v (м/с) из x0, с разворотом в окне [−L, L]. */
+    const along = (x0: number, v: number, t: number, L: number) => {
+      const x = x0 - v * t
+      return ((((x + L) % (2 * L)) + 2 * L) % (2 * L)) - L
+    }
+    const vw = (id: string, at: [number, number, number]) => {
+      const v = volga3d.views[id]
+      v.at = at
+    }
     const camAt: V3 = [-21.5, UP + 2.4, 0]
     k.anim((t, dt) => {
+      clockV = t
+      if (traf) {
+        // плоты — справа, медленно назад (по течению, но тише парохода)
+        const rx = along(80, 1.4, t, 260)
+        rafts[0].root.position.set(rx, 0, 70)
+        rafts[1].root.position.set(rx + 52, 0, 72)
+        raftSmoke(rafts[0], t, rx - 23 + 8.1, 70 - 1.5)
+        vw('rafts', [rx + 22, 2, 70])
+        vw('raft', [rx - 14, 2.4, 68.8])
+        const hr = volga3d.hotspots.raft
+        hr[0] = rx - 14
+        hr[2] = 68.8
+        // буксир с баржами — слева, вверх по течению (навстречу)
+        const tx = along(60, 3.2, t, 320)
+        tg.root.position.set(tx, 0, -75)
+        tugTick(tg, t)
+        barges.forEach((b, i) => b.position.set(tx + 32 + i * 40, 0, -75))
+        const tp = tow.geometry.attributes.position as THREE.BufferAttribute
+        for (let i = 0; i < 6; i++) tp.setXYZ(i, tx + 11 + (i / 5) * 3, 1.2 - Math.sin((i / 5) * Math.PI) * 0.4, -75)
+        tp.needsUpdate = true
+        tow.geometry.computeBoundingSphere()
+        vw('tug', [tx + 10, 3, -75])
+        vw('tugname', [tx, 1.3, -72.1])
+        volga3d.hotspots.tugname[0] = tx
+        // землечерпательный караван — справа впереди, стоит; «Скрябин» его обгоняет
+        const dx = along(260, 4.2, t, 300)
+        dr.root.position.set(dx, 0, 58)
+        hops[0].position.set(dx + 2, 0, 67)
+        hops[1].position.set(dx - 26, 0, 60)
+        smallTug.root.position.set(dx - 44, 0, 62)
+        dredgeTick(dr, t)
+        vw('dredge', [dx - 6, 5, 60])
+      }
+      // почтовик пробегает снизу
+      if (lat > -1e8) {
+        const lx = 260 - (t - lat) * 9
+        latvia.root.position.set(lx, 0, -110)
+        latvia.root.visible = lx > -400
+        vw('latvia', [lx, 4, -110])
+      } else latvia.root.position.set(9999, 0, -110)
+      // наметчик: шест уходит в воду и выходит
+      if (sailor.root.visible) {
+        const q = (t * 0.32) % 1
+        const dip = q < 0.5 ? Math.sin(q * 2 * Math.PI) : 0
+        sailor.v.armR0 = 40 + dip * 50
+        sailor.v.bow = 10 + dip * 18
+        poleG.rotation.x = -0.4 - dip * 0.4
+      }
+      // «стал описывать дугу, заворачивая против течения»
+      if (turnT >= 0) {
+        const q = Math.min(1, (t - turnT) / 16)
+        const e = q * q * (3 - 2 * q)
+        S.root.rotation.y = e * Math.PI
+        S.root.position.x = Math.sin(e * Math.PI) * 14
+        S.root.position.z = -(1 - Math.cos(e * Math.PI)) * 9
+      } else if (leg === '') {
+        S.root.rotation.y = 0
+        S.root.position.set(0, 0, 0)
+      }
       const sp = moving ? 1 : 0
       water.tex.offset.x = t * 0.07 * sp
       flow.position.x = -((t * 4.5 * sp) % 800)
@@ -303,5 +470,9 @@ export const volga3d: Scene3D = {
     })
   },
   views,
-  hotspots: {},
+  hotspots: {
+    raft: [0, 2.6, 68.8],
+    tugname: [0, 1.4, -72.4],
+    pole: [24.2, DECK + 0.9, -1.4],
+  },
 }
