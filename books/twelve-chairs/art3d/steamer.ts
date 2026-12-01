@@ -55,12 +55,38 @@
 //   pair, string, bucket, wheels, whisper, mirror, plate, ladder, cover, cardboard, zavkhoz, stars, lions, lambs,
 //   goats, rabbits, hyenas, doves, cabindoor, sneak, rip, wind, black, found. Говорящий zavkhoz. Предметы: paper,
 //   string, bucket, wheels, chair, cover, cardboard, pliers.
-// Свободно для главы XXXIII: передние поручни мостика (транспарант, x = SK.BRIDGE.x1), кормовая скамья (звуковое
-//   оформление и духовой оркестр), верхняя палуба от трубы до мостика; стул на корме верхней палубы — флаг chair.
+//
+// Глава XXXIII «Изгнание из рая» (всё её — в parts/skr33.ts; строится один раз, когда сцене приходит флаг ch33 = 1):
+//   ch33 = 1 — постановка главы (ставить на каждой строке «# scene: steamer» этой главы)
+//   ix = regrown — внешность Ипполита Матвеевича: «отросшие слегка усы» (кукла IPPOLIT_REGROWN повторяет место и позу
+//           безусой; действует и на состояния глав XXXI–XXXII — можно включить в ночной сцене главы XXXII)
+//   pimple = 1 — «вулканический прыщ» на щеке (на усатой кукле)
+//   ostap = give («Держите!») | dig (роется в стуле) | empty | watch | throw (поднял стул) | thrown | off (уходят
+//           с палубы) | cab (на диване в каюте) | hurry | open | cool | cheer | cabm (утром) | cut (режет картон) — босой;
+//           done | drag | tie | side (у «скрижали») | look (смотрит вниз, на толпу) | hush | brazen | game — в башмаках
+//   ipp   = take | box (ящичек в трепещущих руках) | stammer | kneel («пал на колени») | up | off | cab | boxlook |
+//           lean | ask | despair | seams («руки по вытертым швам») | cabm | rod («как удочка, пошел за красками») |
+//           paints | done | drag | tie | side | fear
+//   box   = give (в руке Остапа) | ipp (в руках Ипполита Матвеевича) | open (открыт на диване: медная пластинка)
+//   chair = fly (летит за борт: к значениям главы XXXII) | gone (стула на палубе нет)
+//   beacon = 1 — береговой маячок и «золотой столбик» на воде (эффект beacon — блеснул)
+//   trans = make (в работе, лежит у светового люка салона) | done (готов) | drag (тащат к мостику: Остап, Ипполит
+//           Матвеевич и завхоз впереди — при ostap = drag, ipp = drag, zavkhoz = lead) | tied (привязан к поручням
+//           мостика, тёмный) | lit (светится: розовый свет на палубе)
+//   zavkhoz = lead | tie | call | cmd («Давай!») | beam | down (кинулся вниз) | scold | up («как ястреб») | shout
+//   elektrik = wire (провода и три лампочки) | switch (у выключателя) · town = ahead — огоньки Васюков справа по носу
+//   crowd = 1 | laugh | hush | order — население парохода на пассажирской палубе (нос), начальник тиража — у мачты
+//   duel = come | sit | run | face | taunt | insult | play | stop — стычка на корме: духовой оркестр (кларнет,
+//           геликон, валторна, два тромбона) против Галкина, Палкина, Малкина, Чалкина и Залкинда
+//   Эффекты: beacon, dust (пыль из стула), splash (всплеск за бортом).
+//   Виды: box, beacon, column, kneel, spring, throw, splash, shiver, boxopen, gambs, pimple, make, drag,
+//     mount, screen, wires, switch, vasyuki, crowd, sides, shine, faces, golos, duel, come, galkin, klarnet, zalkind,
+//     duhoviki, helicon, valtorna, trombones, mugs, sax, predkom. Говорящие: ostap, ipp, zavkhoz, galkin, zalkind,
+//     zvuk, klarnet, duhoviki, golos. Предметы: box, spring, gambs, pimple, helicon, mugs, switch.
 
 import * as THREE from 'three'
 import type { Scene3D, TimePreset, View3D } from '../../../src/stage3d/diorama'
-import { ARMS, doll, type Doll, type Pose } from '../../../src/stage3d/doll'
+import { ARMS, doll, type Doll, type DollLook, type Pose } from '../../../src/stage3d/doll'
 import type { Flags, Kit, V3 } from '../../../src/stage3d/kit'
 import { Reflector } from 'three/examples/jsm/objects/Reflector.js'
 import { canvasTex } from '../../../src/stage3d/textures'
@@ -85,6 +111,7 @@ import {
   ZAVKHOZ,
 } from './cast/ch31'
 import { LATECOMER, OSTAP_BAREFOOT, PREDKOM, UBORKA } from './cast/ch32'
+import { ELEKTRIK, GELIKON, IPPOLIT_REGROWN, KLARNET, MUSICIAN, MUSICIAN_2, NACHALNIK } from './cast/ch33'
 import { barminoShore, sloganTex, STRIP, SZ as BARMINO_SZ } from './parts/barmino'
 import { chairShow } from './parts/cutaway'
 import { BABY, DETI, Folk, MUZHIKI, PARNI, type FolkSpec } from './parts/folk'
@@ -92,6 +119,7 @@ import { gambsChair } from './parts/gambs'
 import { kettle } from './parts/luggage'
 import { bentChairTpl, deskTpl, officeMats, stackTpl, stamp } from './parts/office'
 import { rod } from './parts/shapes'
+import { chapter33, type Crew33 } from './parts/skr33'
 import { plateTex } from './parts/town'
 import { brass } from './parts/parade'
 import { churn, puffSmoke, puffSteam, ROOMS, shipRig, SK, skryabin, type Skryabin } from './parts/skryabin'
@@ -164,7 +192,46 @@ interface Act {
   t0: number
 }
 
-function people(k: Kit, views: Record<string, View3D>): { ipp: Act; ostap: Act } {
+/**
+ * Двойник куклы с другой внешностью (флаг ix): пока on() — показывается вместо неё и каждый кадр повторяет её место
+ * и позу; вещи из её рук переходят к нему. Сама кукла остаётся «на месте» для всей постановки (кадры, ходьба) —
+ * у неё лишь спрятано тело.
+ */
+function lookTwin(k: Kit, src: Doll, look: DollLook, on: () => boolean): Doll {
+  const d = doll(k, look, 0, 0, STAND)
+  d.root.visible = false
+  const hands = (from: Doll, to: Doll) => {
+    for (const s of ['armL', 'armR'] as const) for (const c of [...from[s].c.children]) if (!(c instanceof THREE.LOD)) to[s].c.add(c)
+  }
+  k.anim((t) => {
+    const use = on()
+    src.pelvis.visible = !use
+    hands(use ? src : d, use ? d : src)
+    d.root.visible = use && src.root.visible
+    if (!d.root.visible) return
+    if (d.root.parent !== src.root.parent && src.root.parent) src.root.parent.add(d.root)
+    d.root.position.copy(src.root.position)
+    d.root.rotation.copy(src.root.rotation)
+    Object.assign(d.v, src.v)
+    d.sway = src.sway
+    d.life = src.life
+    d.update(t, 0)
+  })
+  return d
+}
+
+interface People31 {
+  ipp: Act
+  ostap: Act
+  typ: Act[]
+  tea: Act[]
+  simb: Act
+  mura: Act
+  bal: Act
+  zvuk: Act[]
+}
+
+function people(k: Kit, views: Record<string, View3D>, regrown: () => boolean): People31 {
   let clock = 0
   const mk = (look: Parameters<typeof doll>[1], parent?: THREE.Object3D): Act => {
     const d = doll(k, look, 0, 0, STAND, parent ? { parent } : {})
@@ -260,6 +327,7 @@ function people(k: Kit, views: Record<string, View3D>): { ipp: Act; ostap: Act }
   const ipp = mk(IPPOLIT_LAWN)
   k.talker('ostap', ostap.d)
   k.talker('ipp', ipp.d)
+  k.talker('ipp', lookTwin(k, ipp.d, IPPOLIT_REGROWN, regrown))
   const sofaBed = lieGroup(k, (O.x0 + O.x1) / 2 + 0.78, DECK + 0.02 + 0.44 + 0.13, O.z0 + 0.5, 90)
   const sestrin = mk(SESTRIN)
   const bunkBed = lieGroup(k, R.dir.x0 + 0.12, DECK + 0.02 + 0.56 + 0.13, R.dir.z0 + 0.43, -90)
@@ -452,7 +520,7 @@ function people(k: Kit, views: Record<string, View3D>): { ipp: Act; ostap: Act }
     frame(mura.d, 'mura', { w: 5.6, h: 3.8, yaw: 30, pitch: 10 })
     if (ipp.st === 'cabin') frame(ipp.d, 'ipp', { w: 2.4, h: 2.0, yaw: -24, pitch: 8 })
   })
-  return { ipp, ostap }
+  return { ipp, ostap, typ, tea, simb, mura, bal, zvuk }
 }
 
 // ───────────── глава XXXII: служба, лозунг, кража стула, ночь ─────────────
@@ -490,7 +558,20 @@ function wallPlate(k: Kit, label: string, w: number, h: number, x: number, y: nu
   return g
 }
 
-function people32(k: Kit, S: Skryabin, views: Record<string, View3D>): void {
+interface People32 {
+  ostap: Act
+  ipp: Act
+  ippTwin: Doll
+  courier: Act
+  teaW: Act
+  late: Act
+  runW: Act
+  sailor: Act
+  predkom: Act
+  zav: Act
+}
+
+function people32(k: Kit, S: Skryabin, views: Record<string, View3D>, regrown: () => boolean): People32 {
   let clock = 0
   const mk = (look: Parameters<typeof doll>[1], parent?: THREE.Object3D): Act => {
     const d = doll(k, look, 0, 0, STAND, parent ? { parent } : {})
@@ -533,6 +614,8 @@ function people32(k: Kit, S: Skryabin, views: Record<string, View3D>): void {
   const ipp = mk(IPPOLIT_LAWN)
   k.talker('ostap', ostap.d)
   k.talker('ipp', ipp.d)
+  const ippTwin = lookTwin(k, ipp.d, IPPOLIT_REGROWN, regrown)
+  k.talker('ipp', ippTwin)
   // кисть с белилами — у Остапа в правой руке; плоскогубцы — в левой
   const brush = inHand(k, ostap.d, 'R', 0, -0.05, 0.05, [-30, 0, 0])
   k.cyl(0.012, 0.012, 0.3, k.mat('#8a6a46', { rough: 0.6 }), 0, -0.05, 0, { parent: brush, seg: 6, cast: false })
@@ -891,9 +974,10 @@ function people32(k: Kit, S: Skryabin, views: Record<string, View3D>): void {
     // стул
     const ch = f.chair ?? ''
     if (S.chairs) chairShow(S.chairs, 3, !ch)
-    deckChair.group.visible = !!ch && ch !== 'hand'
+    // fly, gone — глава XXXIII: стул летит за борт (его ведёт parts/skr33.ts), потом его на палубе нет
+    deckChair.group.visible = !!ch && ch !== 'hand' && ch !== 'fly' && ch !== 'gone'
     tent.visible = ch === 'covered'
-    stack.visible = ch === 'stern' || ch === 'bare' || ch === 'up' || ch === 'ripped'
+    stack.visible = ch === 'stern' || ch === 'bare' || ch === 'up' || ch === 'ripped' || ch === 'fly' || ch === 'gone'
     const lying = ch === 'covered' || ch === 'bare'
     deckChair.group.position.set(CH[0], UP + (lying ? 0.2 : 0), CH[2])
     deckChair.group.rotation.set(0, (90 * Math.PI) / 180, lying ? Math.PI / 2 : 0)
@@ -1075,6 +1159,7 @@ function people32(k: Kit, S: Skryabin, views: Record<string, View3D>): void {
     frame(teaW.d, 'teatray', { w: 3.0, h: 2.6, yaw: 206, pitch: 8 })
     frame(runW.d, 'runner', { w: 5.4, h: 3.6, yaw: 200, pitch: 26 })
   })
+  return { ostap, ipp, ippTwin, courier, teaW, late, runW, sailor, predkom: kom[2], zav }
 }
 
 // ───────────── свет ─────────────
@@ -1220,6 +1305,46 @@ const views: Record<string, View3D> = {
   wind: { at: [-17, UP + 1.2, -1.0], w: 7, h: 4.6, yaw: 120, pitch: 14 },
   black: { at: [-21.8, 0.3, -3.6], w: 4, h: 3.2, yaw: 200, pitch: 62 },
   found: { at: [-19.9, UP + 0.9, -1.4], w: 2.8, h: 2.2, yaw: -120, pitch: 16 },
+  // ── глава XXXIII (живые виды ведёт parts/skr33.ts) ──
+  // ночь на корме верхней палубы: ящичек, маячок, стул за борт
+  box: { at: [-18.8, UP + 1.05, -2.0], w: 1.5, h: 1.25, yaw: -84, pitch: 16 },
+  beacon: { at: [-30, 2, -60], w: 37, h: 33, yaw: 10, pitch: 4 },
+  column: { at: [-24, 0.4, -36], w: 30, h: 20, yaw: 12, pitch: 14 },
+  kneel: { at: [-19.95, UP + 0.55, -1.8], w: 2.8, h: 2.2, yaw: -124, pitch: 28 },
+  spring: { at: [-20.28, UP + 0.5, -1.6], w: 1.15, h: 0.95, yaw: -128, pitch: 40 },
+  throw: { at: [-20.5, UP + 1.0, -4.9], w: 7.2, h: 5.0, yaw: -68, pitch: 8 },
+  splash: { at: [-21.4, 0.3, -9.8], w: 7, h: 5, yaw: 196, pitch: 52 },
+  shiver: { at: [-20.4, UP + 0.9, 0.9], w: 6, h: 4.4, yaw: -34, pitch: 20 },
+  // каюта: открытый ящичек, медная пластинка, прыщ
+  boxopen: { at: [-8.35, DECK + 0.95, 0.75], w: 2.3, h: 1.8, yaw: 4, pitch: 26 },
+  gambs: { at: [-8.12, DECK + 0.47, 0.5], w: 0.36, h: 0.3, yaw: 0, pitch: 66 },
+  pimple: { at: [-7.5, DECK + 1.3, 1.75], w: 0.56, h: 0.48, yaw: -6, pitch: 2 },
+  // транспарант: мастерская, дорога к мостику, мостик
+  make: { at: [-16.2, UP + 0.35, 2.2], w: 5.6, h: 3.9, yaw: -38, pitch: 40 },
+  drag: { at: [-14, UP + 0.95, 2], w: 7.6, h: 4.6, yaw: -62, pitch: 14 },
+  mount: { at: [SK.BRIDGE.x1, UP + 1.5, 0], w: 6.0, h: 4.0, yaw: 62, pitch: -4 },
+  screen: { at: [SK.BRIDGE.x1, UP + 1.2, 0], w: 6, h: 5, yaw: 81, pitch: -16 },
+  wires: { at: [SK.BRIDGE.x1 - 0.45, UP + 1.35, -0.4], w: 3.4, h: 2.8, yaw: -146, pitch: 8 },
+  switch: { at: [SK.BRIDGE.x1 - 0.2, UP + 0.86, -2.4], w: 1.5, h: 1.25, yaw: -124, pitch: 12 },
+  vasyuki: { at: [87.5, 13.3, 42.8], w: 64, h: 58, yaw: -118, pitch: -0.4, near: 2 },
+  crowd: { at: [18.6, DECK + 2.4, 0.4], w: 10.5, h: 8.2, yaw: 80, pitch: 8 },
+  sides: { at: [SK.BRIDGE.x1 - 0.3, UP + 1.5, 0], w: 5.0, h: 3.4, yaw: 60, pitch: -2 },
+  shine: { at: [SK.BRIDGE.x1, UP + 1.7, 0], w: 4.2, h: 3.2, yaw: 66, pitch: -6 },
+  faces: { at: [20.2, DECK + 1.3, 0], w: 8, h: 6, yaw: -104, pitch: 52 },
+  golos: { at: [21.35, DECK + 1.35, 0.7], w: 4.4, h: 3.6, yaw: -112, pitch: 34 },
+  // стычка на корме
+  duel: { at: [-22.9, DECK + 1.05, -0.2], w: 6.6, h: 4.6, yaw: -50, pitch: 15 },
+  come: { at: [-22.0, DECK + 0.9, 0], w: 8.6, h: 5.8, yaw: -72, pitch: 30 },
+  duhoviki: { at: [-22.4, DECK + 1.3, -1.5], w: 4.6, h: 3.6, yaw: -50, pitch: 20 },
+  galkin: { at: [-24.85, DECK + 1.0, 0], w: 2.6, h: 2.2, yaw: 62, pitch: 8 },
+  klarnet: { at: [-23.45, DECK + 1.3, -0.5], w: 2.6, h: 2.3, yaw: -112, pitch: 6 },
+  zalkind: { at: [-21.75, DECK + 1.3, 1.25], w: 2.6, h: 2.3, yaw: 196, pitch: 6 },
+  helicon: { at: [-22.45, DECK + 1.3, -1.75], w: 2.2, h: 2.5, yaw: 24, pitch: 4 },
+  valtorna: { at: [-23.4, DECK + 1.1, -1.95], w: 1.9, h: 1.9, yaw: 30, pitch: 8 },
+  trombones: { at: [-21.6, DECK + 1.3, -1.5], w: 2.8, h: 2.3, yaw: 36, pitch: 8 },
+  mugs: { at: [-23.7, DECK + 1.0, 1.8], w: 2.2, h: 1.8, yaw: 150, pitch: 14 },
+  sax: { at: [-24.85, DECK + 0.9, 0], w: 1.3, h: 1.1, yaw: 66, pitch: 12 },
+  predkom: { at: [-22.0, DECK + 1.3, 0.1], w: 3.4, h: 2.8, yaw: -70, pitch: 10 },
 }
 
 export const steamer3d: Scene3D = {
@@ -1227,7 +1352,7 @@ export const steamer3d: Scene3D = {
   title: 'Пароход «Скрябин»',
   fov: 30,
   shadow: { center: [0, DECK, 0], size: 16 },
-  cast: [TYPIST_A, TYPIST_B, CHLENKOM, CHLENKOM_2, MESTKOM, ...MESTKOMETS, IVANOV, MURA, BALALAECHNIK, SIMBIEVICH, ...ZVUK, OSTAP_DANDY, IPPOLIT_LAWN, SESTRIN, CAPTAIN, OSTAP_BAREFOOT, ZAVKHOZ, LATECOMER, UBORKA, ESPANOLKA, VAKHTA, PREDKOM],
+  cast: [TYPIST_A, TYPIST_B, CHLENKOM, CHLENKOM_2, MESTKOM, ...MESTKOMETS, IVANOV, MURA, BALALAECHNIK, SIMBIEVICH, ...ZVUK, OSTAP_DANDY, IPPOLIT_LAWN, SESTRIN, CAPTAIN, OSTAP_BAREFOOT, ZAVKHOZ, LATECOMER, UBORKA, ESPANOLKA, VAKHTA, PREDKOM, IPPOLIT_REGROWN, KLARNET, GELIKON, MUSICIAN, MUSICIAN_2, ELEKTRIK, NACHALNIK],
   defaultTime: 'night',
   times,
   liveViews: true,
@@ -1259,8 +1384,46 @@ export const steamer3d: Scene3D = {
       const b = k.ball(0.1, k.glow('#ffe2b0'), x, y, z, { cast: false })
       k.timed.push((time) => (b.visible = time === 'evening' || time === 'night'))
     }
-    people(k, steamer3d.views)
-    people32(k, S, steamer3d.views)
+    // внешность Ипполита Матвеевича (ix = regrown — «отросшие слегка усы») и время суток — для главы XXXIII
+    let regrown = false
+    let timeNow = steamer3d.defaultTime
+    k.flagHooks.push((f) => (regrown = f.ix === 'regrown'))
+    k.timed.push((time) => (timeNow = time))
+    const P31 = people(k, steamer3d.views, () => regrown)
+    const P32 = people32(k, S, steamer3d.views, () => regrown)
+    // глава XXXIII: строится, когда сцене впервые приходит флаг ch33 = 1
+    let ch33: { apply(f: Flags): void } | null = null
+    k.flagHooks.push((f) => {
+      if (!ch33 && f.ch33 === '1') {
+        const office = (fl: Flags) => fl.office === '1'
+        const crew: Crew33 = {
+          ship: S.root,
+          ostapB: P32.ostap,
+          ostapD: P31.ostap,
+          ipp: P32.ipp,
+          ippTwin: P32.ippTwin,
+          zvuk: P31.zvuk,
+          zav: P32.zav,
+          predkom: P32.predkom,
+          crowd: [
+            { a: P31.typ[0], busy: (fl) => fl.typ === '1' || fl.sleep === '1' },
+            { a: P31.typ[1], busy: (fl) => fl.typ === '1' || fl.sleep === '1' },
+            { a: P31.tea[0], busy: (fl) => fl.tea === '1' },
+            { a: P31.tea[1], busy: (fl) => fl.tea === '1' },
+            { a: P32.courier, busy: office },
+            { a: P32.sailor, busy: office },
+            { a: P31.simb, busy: (fl) => !!fl.simb },
+            { a: P31.mura, busy: (fl) => fl.mura === 'walk' },
+            { a: P31.bal, busy: (fl) => !!fl.mura },
+            { a: P32.teaW, busy: office },
+          ],
+          driven: new Set([P32.ostap, P32.ipp, P32.late, P32.teaW, P32.runW, P31.mura, P31.bal]),
+          time: () => timeNow,
+        }
+        ch33 = chapter33(k, steamer3d.views, steamer3d.hotspots, crew)
+      }
+      ch33?.apply(f)
+    })
     // ночью в каюте машинисток — забытая лампа: видно, как «голубицы из машинного бюро» спят
     k.lamp((R.typ.x0 + R.typ.x1) / 2, SK.CEIL - 0.7, 1.4, '#ffd9a0', 1.6, 4, ['night'])
     shipRig(k, { ships: [S], presets: times, refDist: 30, shadowY: DECK, shadowBox: [-30, 30, -8, 8] })
@@ -1318,6 +1481,14 @@ export const steamer3d: Scene3D = {
     cover: [-20.3, UP + 0.6, -1.5],
     cardboard: [-18.6, UP + 0.65, -3.5],
     pliers: [-19.9, UP + 0.5, -1.35],
+    // глава XXXIII (метки на куклах — живые: их ведёт parts/skr33.ts)
+    box: [-19.15, UP + 1.02, -1.6],
+    spring: [-20.3, UP + 0.52, -1.6],
+    gambs: [-8.12, DECK + 0.46, 0.5],
+    pimple: [-7.5, DECK + 1.3, 1.75],
+    helicon: [-22.45, DECK + 1.3, -1.75],
+    mugs: [-23.9, DECK + 0.9, 2.1],
+    switch: [SK.BRIDGE.x1 - 0.13, UP + 0.78, -2.55],
   },
 }
 

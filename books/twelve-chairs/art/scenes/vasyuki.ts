@@ -35,6 +35,17 @@ export const vasyuki = stub(
     'odnoglazy',
     'vasyuk',
     'chase',
+    // глава XXXIII: пристань в полночь
+    'benches',
+    'gape',
+    'gang',
+    'look',
+    'shine',
+    'figure',
+    'glow',
+    'guide',
+    'away', 'mrak',
+    'simbievich',
   ],
-  ['poster', 'shutters', 'stairs'],
+  ['poster', 'shutters', 'stairs', 'transparant', 'guide', 'lantern'],
 )
