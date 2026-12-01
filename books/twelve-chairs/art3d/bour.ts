@@ -80,6 +80,20 @@
 // Виды гл. XIX: talk19, salon19, kisl19, vote19, saharnica, sapogi, supper19, vodka, three19, spisok, corner19, kiss19,
 //   left19, glaz19, night19, vision, vispol, visfire, viscrack, vistheater; говорящие dyadyev, nikesha, vladya, nikvla.
 //   Предметы гл. XIX: saharnica, sapogi, vodka.
+//
+// Глава XXVII «Замечательная допровская корзинка» (гадалка — кукла главы XIV, новые состояния в её таблице; вдова
+// и двое агентов — свои куклы; они, расклад и перо строятся, когда сцене впервые приходят флаги главы: m27=1):
+//   b14  = cards27 («метала карты с возмутительной небрежностью» — на кровати за восьмиугольным столиком) |
+//          led27 (агенты уводят «прорицательницу» через кухню во двор)
+//   g27  = sit (вдова перед гадалкой) | up («в смятении собралась было уходить») | pass (у клетки) | rush («в страхе
+//          кинулась к дверям») | frozen («застывшей у двери вдове») | moan («— Мать моя!») | flee (бегство во двор)
+//   ag27 = in (агенты — «пиковые короли» — в спальне) | take (уводят гадалку)
+//   pp27 = peck («ударил клювом в клетку») | talk | wing («накрыл голову крылом и выдернул из подмышки перышко») |
+//          wink (вниз головой — вместе с parrot=flip — подмигивает) | preen («оправил на себе манишку») | fool
+//          («— Попка дурак!»); вместе с pp27 ставится parrot=doze (не плюёт шелухой)
+//   karty27=1 — карты, разметанные по столику и по полу; сверху — пиковый король.
+// Виды гл. XXVII: gadanie27, karty27, agenty27, uvod27, odna27, kletka27, pero27, dver27, migaet27, vdova27, manishka27;
+//   говорящие parrot, gritsa (вид на вдову — туда, где она стоит). Предмет гл. XXVII: karty.
 // (Разработка: ?hotdbg — красные бусины на местах меток.)
 
 import * as THREE from 'three'
@@ -90,6 +104,9 @@ import { canvasTex, cloth, planks, plaster, softDisc, speckle, stains, wallpaper
 import { drape, rect, rod, soft, taper } from './parts/shapes'
 import { BOUR, CHARUSH, DYADYEV, FIREMAN, GRITSA, IPPOLIT_BALD, KISL, NIKESHA, OSTAP_DANDY, POLESOV, VLADYA } from './cast'
 import { POLESOV_HELMET } from './cast/ch19'
+import { AGENT } from './cast/ch05'
+import { AGENT_B } from './cast/ch27'
+import { Actor as Actor27, Stage as Stage27 } from './parts/acts'
 import { beast, type BeastLook } from '../../../src/stage3d/beast'
 
 type P2 = [number, number]
@@ -4494,6 +4511,229 @@ function vision(k: Kit, V: Record<string, View3D>): Vision {
   }
 }
 
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+//  Глава XXVII «Замечательная допровская корзинка»: «Визит к гадалке не внес успокоения»; гадалка «метала карты
+//  с возмутительной небрежностью»; «Пришли агенты — пиковые короли — и увели прорицательницу в казенный дом, к прокурору.
+//  Оставшись наедине с попугаем, вдовица в смятении собралась было уходить, как вдруг попугай ударил клювом в клетку
+//  и первый раз в жизни заговорил человечьим голосом»; «И, повернувшись на жердочке вниз головой, подмигнула глазом
+//  застывшей у двери вдове»; «попугай оправил на себе манишку». Гадалка — кукла главы XIV (новые состояния в её
+//  таблице); вдова и двое агентов — свои куклы; они, расклад и перо строятся, когда сцене впервые приходят флаги главы
+//  (m27=1), — прежние главы за них не платят.
+// ═══════════════════════════════════════════════════════════════════════════════════════════════
+
+interface Rig27 {
+  views: Record<string, View3D>
+  parrot: ParrotRig
+  t8top: THREE.Group
+}
+
+function chapter27(k: Kit, C: Cast14, R: Rig27): void {
+  const V = R.views
+  const par = R.parrot
+  const aBur = C.actors.find((a) => a.d === C.bur)!
+  // гадалка мечет карты на кровати за восьмиугольным столиком; её уводят агенты — во двор
+  Object.assign(aBur.acts, {
+    cards27: { at: { ...B_BED }, seat: BED_SEAT, pose: { sit: true, seat: BED_SEAT, lean: 0, twist: 0, bow: 18, head: [0, 20, 0], armL: HOLD_DECK, armR: DEAL } },
+    led27: { at: { x: -4.3, z: -2.3, turn: 0 }, pose: C.stP({ bow: 12, head: [0, 16, 0] }), walk: 1.0, exit: true },
+  } satisfies Record<string, Act>)
+  // свои виды
+  const PC = { x: CAGE.x, y: CAGE.stand + 0.36, z: CAGE.z }
+  V.gadanie27 = { at: [T8.x + 0.15, 1.0, T8.z + 0.1], w: 2.7, h: 2.0, yaw: -6, pitch: 9 }
+  V.karty27 = { at: [T8.x, T8.h + 0.02, T8.z + 0.02], w: 0.95, h: 0.72, pitch: 50 }
+  V.agenty27 = { at: [3.9, 1.3, -1.1], w: 3.8, h: 2.6, yaw: -6, pitch: 6 }
+  V.uvod27 = { at: [0.3, 1.3, -0.3], w: 6.2, h: 3.4, pitch: 6 }
+  V.odna27 = { at: [3.5, 1.3, -1.25], w: 3.0, h: 2.2, yaw: -10, pitch: 6 }
+  V.kletka27 = { at: [(PC.x + 1.3) / 2, 1.3, (PC.z - 1.05) / 2], w: 2.3, h: 1.7, yaw: -24, pitch: 6 }
+  V.pero27 = { at: [PC.x, PC.y, PC.z], w: 0.62, h: 0.52, yaw: -18, pitch: 4 }
+  V.dver27 = { at: [-2.2, 1.3, -1.1], w: 3.6, h: 2.6, yaw: 12, pitch: 5 }
+  V.migaet27 = { at: [PC.x, PC.y - 0.06, PC.z], w: 0.5, h: 0.42, yaw: -14, pitch: 2 }
+  V.vdova27 = { at: [-2.95, 1.42, -1.45], w: 1.8, h: 1.4, yaw: 36, pitch: 5 }
+  V.manishka27 = { at: [PC.x, PC.y, PC.z], w: 0.7, h: 0.58, yaw: -10, pitch: 6 }
+
+  const S = new Stage27(k)
+  let built = false
+  let wid: Doll | null = null
+  let aWid: Actor27 | null = null
+  let aAg: Actor27[] = []
+  let spread: THREE.Group | null = null
+  let feather: THREE.Mesh | null = null
+  let featherT0 = -9
+  let eye: THREE.Object3D | null = null
+  const build = () => {
+    built = true
+    // вдова — «в пушистой шали»
+    wid = doll(k, GRITSA, 0, 0, { ...STAND })
+    k.talker('gritsa', wid)
+    const P = (x: number, z: number, turn: number) => ({ x, z, turn })
+    aWid = new Actor27(
+      wid,
+      {
+        sit: { at: { ...G_CHAIR }, seat: CHAIR_SEAT, pose: { bow: 12, head: [0, 10, 0], armL: ARMS.lap, armR: ARMS.lap } },
+        up: { at: P(3.25, -1.15, -128), pose: { armL: CHEST, armR: [30, -10, 90, -50], bow: 4, head: [0, 6, 6] }, walk: 0.5 },
+        pass: { at: P(1.3, -1.05, 152), pose: { armL: CHEST, armR: CHEST, bow: -10, head: [0, -12, 0] }, walk: 0.6, path: [[XS + 0.45, -0.52], [XS - 0.45, -0.52]] },
+        rush: { at: P(-2.95, -1.45, -90), pose: { bow: 12, armL: [60, 20, 40, 0], armR: [60, -20, 40, 0] }, walk: 1.4, path: [[1.15, 0.6], [-1.6, 0.64], [-2.42, -0.6]] },
+        frozen: { at: P(-2.95, -1.45, 80), pose: { bow: -6, head: [0, -6, 0], armL: CHEST, armR: [40, -10, 60, -20] } },
+        moan: { at: P(-2.95, -1.45, 80), pose: { bow: 6, head: [0, 10, 10], armL: [96, -22, 150, -54], armR: [96, 22, 150, -54] } },
+        flee: { at: P(-4.15, -4.1, 180), walk: 1.5, exit: true, path: [[XK, -1.52], [-4.15, -2.05], [-4.15, -3.0]] },
+      },
+      S,
+    )
+    // агенты — «пиковые короли»: в чёрных кожанках, из двора через кухню — в спальню; уводят гадалку во двор
+    const IN: P2[] = [
+      [-4.15, -3.0],
+      [-4.15, -2.05],
+      [XK, -1.52],
+      [-2.58, -1.48],
+      [-2.42, -0.6],
+      [-1.6, 0.64],
+      [1.15, 0.6],
+      [XS - 0.45, -0.52],
+      [XS + 0.45, -0.52],
+    ]
+    const OUT: P2[] = [...IN].reverse()
+    aAg = [AGENT, AGENT_B].map(
+      (L, i) =>
+        new Actor27(
+          doll(k, L, 0, 0, { ...STAND }),
+          {
+            in: { at: P(i ? 3.05 : 3.6, i ? -0.85 : -0.45, i ? 110 : 150), pose: { armL: ARMS.back, armR: i ? [40, -10, 30, 0] : ARMS.back, head: [0, 4, 0] } },
+            take: { at: P(-4.15, -4.1, 180), walk: 1.05 - i * 0.05, exit: true, path: OUT.slice(i ? 0 : 1) },
+          },
+          S,
+        ),
+    )
+    // карты, разметанные «с возмутительной небрежностью»: на столике вкривь и вкось, несколько — на полу;
+    // сверху — пиковый король
+    const W = 0.062
+    const Hc = 0.092
+    spread = k.group(0, 0.008, 0, { parent: R.t8top })
+    const back = pic(k, cardTex('back', '', ''), 0.6)
+    const face = (key: string, rank: string, suit: '♣' | '♦' | '♥' | '♠', court = false) => pic(k, cardTex(key, rank, suit, court), 0.6)
+    const defs: [number, number, number, number, THREE.Material][] = [
+      [-0.12, -0.08, 30, 0, face('9s27', '9', '♠')],
+      [0.1, 0.12, -50, 0.001, face('as27', 'Т', '♠')],
+      [-0.02, 0.15, 75, 0.002, face('8c27', '8', '♣')],
+      [0.16, -0.1, 12, 0.003, back],
+      [-0.18, 0.1, -20, 0.004, face('10d27', '10', '♦')],
+      [0.02, -0.16, 110, 0.005, face('qh27', 'Д', '♥', true)],
+      [0.04, 0.0, -8, 0.007, face('ks27', 'К', '♠', true)],
+      [-0.1, 0.02, 60, 0.006, back],
+    ]
+    for (const [x, z, a, y, m] of defs) {
+      const c = new THREE.Mesh(new THREE.PlaneGeometry(W, Hc), m)
+      c.rotation.set(-Math.PI / 2, 0, a * D2R)
+      c.position.set(x, y, z)
+      c.receiveShadow = true
+      spread.add(c)
+    }
+    // упавшие на пол
+    for (const [x, z, a, m] of [
+      [T8.x - 0.55, T8.z + 0.4, 40, face('6h27', '6', '♥')],
+      [T8.x + 0.1, T8.z + 0.62, -70, back],
+      [T8.x - 0.3, T8.z + 0.75, 15, face('js27', 'В', '♠', true)],
+    ] as [number, number, number, THREE.Material][]) {
+      const c = new THREE.Mesh(new THREE.PlaneGeometry(W, Hc), m)
+      c.rotation.set(-Math.PI / 2, 0, a * D2R)
+      c.position.set(x, 0.012, z)
+      spread.add(c)
+      spread.updateWorldMatrix(true, false)
+      spread.worldToLocal(c.position.set(x, 0.012, z))
+    }
+    spread.visible = false
+    // перышко из-под крыла
+    feather = k.ball(0.012, k.mat('#f4f2ec', { rough: 0.6 }), 0, 0, 0, { scale: [0.6, 0.25, 2.2], cast: false })
+    feather.visible = false
+    // глаз, которым подмигивает (на голове попугая — две чёрные бусины)
+    eye = par.head.children.find((c) => c instanceof THREE.Mesh && (c.geometry as THREE.SphereGeometry).parameters?.radius === 0.0055 && c.position.x > 0) ?? null
+  }
+
+  let pp = ''
+  let gst = ''
+  k.flagHooks.push((f) => {
+    if (!built && f.m27 === '1') build()
+    if (!built) return
+    aWid!.go(f.g27)
+    for (const a of aAg) a.go(f.ag27)
+    gst = aWid!.st
+    spread!.visible = f.karty27 === '1'
+    const was = pp
+    pp = f.pp27 ?? ''
+    if (pp === 'wing' && was !== 'wing') featherT0 = S.ticked ? S.clock : -9
+    // вид на вдову — на её место (когда она идёт — туда, куда идёт)
+    const act = aWid!.act
+    if (act && !act.exit) {
+      const head = act.seat ? act.seat + 0.78 : 1.45
+      const fr = act.at.x < -2 ? 36 : act.at.x > 2.6 ? -10 : -20
+      V.gritsa = { at: [act.at.x, head - 0.08, act.at.z], w: 1.75, h: 1.35, yaw: fr, pitch: 6 }
+    }
+  })
+
+  const fp = new THREE.Vector3()
+  k.anim((t) => {
+    if (!built) return
+    // гадалка мечет карты: рука с картой — широким махом
+    if (C.bur.root.visible && aBur.st === 'cards27') {
+      const q = (t * 0.8) % 1
+      C.bur.v.armR0 = DEAL[0] + Math.sin(q * Math.PI) * 30
+      C.bur.v.armR1 = DEAL[1] - Math.sin(q * Math.PI) * 30
+      C.bur.v.headY = Math.sin(t * 0.7) * 14
+    }
+    // вдова в смятении: озирается; «Мать моя!» — раскачивается
+    if (wid && wid.root.visible) {
+      if (gst === 'sit') wid.v.headY = Math.sin(t * 0.5) * 8
+      else if (gst === 'frozen') wid.v.lean = Math.sin(t * 19) * 0.8
+      else if (gst === 'moan') wid.v.bow = 6 + Math.sin(t * 2.2) * 6
+      else if (gst === 'up') wid.v.headY = Math.sin(t * 1.1) * 40
+    }
+    // попугай главы XXVII — поверх прежних движений
+    if (!pp) return
+    if (pp === 'peck') {
+      // «ударил клювом в клетку»: нырок вперёд — удар о прутья
+      const q = (t * 1.6) % 1
+      const hit = Math.sin(Math.min(1, q * 2.2) * Math.PI)
+      par.body.rotation.x = hit * 0.55
+      par.head.rotation.set(hit * 0.5, 0.5, 0)
+      par.root.position.z = CAGE.z + hit * 0.05
+      par.crest.rotation.x = -0.4 + hit * 0.3
+    } else if (pp === 'talk' || pp === 'fool') {
+      par.root.position.z = CAGE.z
+      par.body.rotation.x = Math.sin(t * 3) * 0.08
+      par.head.rotation.set(Math.sin(t * 2.4) * 0.15, 0.55 + Math.sin(t * 0.9) * 0.4, Math.sin(t * 1.7) * 0.2)
+      par.crest.rotation.x = -0.5 + Math.sin(t * 6) * 0.2
+    } else if (pp === 'wing') {
+      // «накрыл голову крылом и выдернул из подмышки перышко»
+      par.root.position.z = CAGE.z
+      par.wingR.rotation.z = -1.5
+      par.head.rotation.set(0.6, -0.9, -0.4 + Math.sin(t * 9) * 0.1)
+      par.body.rotation.x = 0.1
+      const a = S.clock - featherT0
+      feather!.visible = a > 1.2 && a < 4.5
+      if (feather!.visible) {
+        par.head.getWorldPosition(fp)
+        const s = a - 1.2
+        feather!.position.set(fp.x - 0.05 + Math.sin(s * 3) * 0.04, Math.max(CAGE.stand + 0.09, fp.y - 0.05 - s * 0.12), fp.z + 0.03)
+        feather!.rotation.set(Math.sin(s * 4) * 0.6, s, Math.cos(s * 3) * 0.5)
+      }
+    } else if (pp === 'wink') {
+      // вниз головой (флаг parrot=flip) — и подмигивает
+      par.head.rotation.set(0, 0.3, 0)
+      if (eye) eye.scale.y = (t * 1.1) % 1 < 0.22 ? 0.12 : 1
+    } else if (pp === 'preen') {
+      // «оправил на себе манишку»: клювом — по груди
+      par.root.position.z = CAGE.z
+      const q = Math.sin(t * 5)
+      par.head.rotation.set(1.1 + q * 0.15, q * 0.3, 0)
+      par.body.rotation.x = -0.12
+      par.crest.rotation.x = 0.3
+    }
+    if (pp !== 'wing') {
+      par.wingR.rotation.z = -0.1
+      if (feather) feather.visible = false
+    }
+    if (pp !== 'wink' && eye) eye.scale.y = 1
+  })
+}
+
 // ───────────── время суток ─────────────
 
 const times: Record<string, TimePreset> = {
@@ -4565,7 +4805,7 @@ export const bour3d: Scene3D = {
   title: 'Квартира гадалки',
   fov: 30,
   shadow: { center: [0, 1.3, -1.0], size: 7.2 },
-  cast: [BOUR, GRITSA, POLESOV, IPPOLIT_BALD, OSTAP_DANDY, CHARUSH, DYADYEV, KISL, NIKESHA, VLADYA, POLESOV_HELMET, FIREMAN],
+  cast: [BOUR, GRITSA, POLESOV, IPPOLIT_BALD, OSTAP_DANDY, CHARUSH, DYADYEV, KISL, NIKESHA, VLADYA, POLESOV_HELMET, FIREMAN, AGENT, AGENT_B],
   beasts: [BLACK_HORSE],
   defaultTime: 'day',
   times,
@@ -4601,6 +4841,8 @@ export const bour3d: Scene3D = {
     const c14 = chapter14(k, { views: VIEWS, samK, samT, yardDoor: yd })
     // гл. XIX — после всего прежнего (строится, когда сцене впервые приходят флаги главы)
     chapter19(k, c14, { views: VIEWS, parrot: par, lamp })
+    // гл. XXVII — после всего прежнего (куклы и реквизит — когда сцене впервые приходят флаги главы)
+    chapter27(k, c14, { views: VIEWS, parrot: par, t8top: t8.top })
     // (разработка) ?hotdbg — красные бусины на местах меток
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(bour3d.hotspots)) k.ball(0.025, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })

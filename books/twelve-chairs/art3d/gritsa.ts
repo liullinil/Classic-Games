@@ -43,6 +43,17 @@
 //   gaz19=1 — три номера «Старгородской правды» с обведённым объявлением; m19=1 при chair=gone — следы стула на полу.
 //   # fx: raketa — «муж мелькнул, как ракета». Виды: sov19, svet19, zapiska, propazha, gazety19, vorota19, gorizont19,
 //   lavka19, raketa19. Предметы: zapiska, propazha, gazety.
+// Гл. XXVII (свои куклы — вдова, Варфоломеич, Остап видения; они, запасы и видение строятся, когда сцене впервые
+// приходят флаги главы: m27=1):
+//   zap27=1 — запасы «по меньшей мере на четыре месяца»: мешки муки под оконцем передней, кули по полу, ящики, сахар
+//   w27  = stock | sad (в столовой: «снова загрустила») | run (бежит по мосткам и голосит) | in | heart («Тяжелое копыто
+//          предчувствия…») | oh | fall («упала на мешки с мукой») | wail | up | ask | attack («Попирая ногами кули…») |
+//          stand | faint | listen | pay | cry;  flour27=1 — «замарана мукой» (кукла бледнеет)
+//   v27  = wait (сидит на мешке: «два часа жду») | rise | talk | sweet | dry | lower | back | read (две вырезки в руках) |
+//          take | go | gate (уходит по мосткам) — Варфоломеич («вертлявый старичок»)
+//   vis27=1 — видение (время vision): площадь Свердлова, Остап навзничь, огнедышащая лошадь извозчика № 8974;
+//   # fx: kopyto — удар копытом. Виды: zapasy27, begom27, zhdet27, meshki27, kuli27, vyrezki27, dengi27, loshad27,
+//   ushel27; говорящий korob. Предметы: zapasy, vyrezki.
 // Говорящие: ostap, ipp, gritsa — вдова под тем же id, что в гл. X (виды следуют за куклами).
 // Предметы: chair, portrait, stove, plate, shop.
 // Виды: дом — wide, room, chair, table, hall, bedroom, portrait, stove, icon, buffet; улица — house, street, gate,
@@ -53,7 +64,11 @@ import type { Scene3D, TimePreset, View3D } from '../../../src/stage3d/diorama'
 import { ARMS, doll, type Doll, type Pose } from '../../../src/stage3d/doll'
 import { fence, roof, tree, windowUnit, type Kit, type V3 } from '../../../src/stage3d/kit'
 import { canvasTex, chintz, planks, plaster, roofTin, signTex, softDisc, speckle, stains, wallpaper } from '../../../src/stage3d/textures'
-import { GRITSA, IPPOLIT_BALD, OSTAP_DANDY } from './cast'
+import { GRITSA, IPPOLIT_BALD, KOROB, OSTAP_DANDY, OSTAP_VEST } from './cast'
+import { beast, type Beast } from '../../../src/stage3d/beast'
+import { Actor as Actor27, Stage as Stage27 } from './parts/acts'
+import { CAB_HORSE } from './parts/cab'
+import { dollMaterial } from '../../../src/stage3d/doll'
 import { GUESTS } from './cast/ch12'
 import { WEDDING_MORE } from './cast/ch14'
 import { SOSEDKI } from './cast/ch19'
@@ -1264,9 +1279,380 @@ function chapter19(k: Kit, views: Record<string, View3D>): void {
   views.raketa19 = { at: [SX + 3, 8.5, -1], w: 20, h: 14, pitch: 6 }
 }
 
+// ───────────── глава XXVII: запасы, Варфоломеич, «огнедышащая извозчичья лошадь» ─────────────
+
+/**
+ * Глава XXVII «Замечательная допровская корзинка»: «Мадам Грицацуева-Бендер за время кризиса успела запастись пищевыми
+ * продуктами и товарами для своей лавчонки по меньшей мере на четыре месяца»; «Вдова бежала по улице и голосила. А дома
+ * ее ждал вертлявый старичок. Это был Варфоломеич»; «Вдова упала на мешки с мукой»; «Вдова поднялась с мешков. Она была
+ * замарана мукой»; «Попирая ногами кули, вдова наступала на старичка»; «Варфоломеич достал из записной книжечки две
+ * газетных вырезки»; «Муж, ее милый муж в желтых ботинках лежал на далекой московской земле, и огнедышащая
+ * извозчичья лошадь била копытом по его голубой гарусной груди». Свои куклы (вдова, Варфоломеич, Остап видения),
+ * запасы, вырезки и видение строятся, когда сцене впервые приходят флаги главы (m27=1).
+ */
+/** Видение — далеко влево от дома: Москва, площадь Свердлова. */
+const VX27 = -64
+/** Куча мешков в передней (под оконцем), где сидит, дожидаясь, Варфоломеич; куда падает вдова. */
+const PILE = { x: -4.55, z: -2.55 }
+const VSEAT = { x: -3.62, z: -1.55 }
+
+/** Две газетные вырезки Варфоломеича: объявление вдовы и заметка «Станка» «Попал под лошадь». */
+function clipTex(kind: 'ad' | 'stanok'): THREE.CanvasTexture {
+  return canvasTex('gr-clip27-' + kind, 256, 320, (ctx, w, h, rnd) => {
+    ctx.fillStyle = '#e6dcc0'
+    ctx.fillRect(0, 0, w, h)
+    ctx.fillStyle = '#1c1915'
+    ctx.textAlign = 'left'
+    ctx.textBaseline = 'top'
+    const lines =
+      kind === 'ad'
+        ? ['«Старгородская правда»', '', 'Ушел из дому т. Бендер,', 'лет 25—30. Одет в зеленый', 'костюм, желтые ботинки', 'и голубой жилет. Брюнет.', 'Указавш. прошу сообщ.', 'за приличн. вознагражд.', 'Ул. Плеханова, 15,', 'Грицацуевой.']
+        : ['«СТАНОК»', 'ПОПАЛ ПОД ЛОШАДЬ', '', 'Вчера на площади', 'Свердлова попал под', 'лошадь извозчика № 8974', 'гражданин О. Бендер.', 'Пострадавший отделался', 'легким испугом.', '                     Пров.']
+    lines.forEach((t, i) => {
+      ctx.font = `${i === 0 || (kind === 'stanok' && i === 1) ? 700 : 500} ${i === 0 ? 24 : 22}px 'Old Standard TT', Georgia, serif`
+      ctx.fillText(t, 14, 14 + i * 29)
+    })
+    // рваный край вырезки
+    ctx.fillStyle = 'rgba(0,0,0,0)'
+    ctx.globalCompositeOperation = 'destination-out'
+    for (let x = 0; x < w; x += 8) ctx.fillRect(x, h - 4 - rnd() * 6, 8, 12)
+    ctx.globalCompositeOperation = 'source-over'
+    stains(ctx, w, h, rnd, 4, 0.15, 0.3)
+  })
+}
+
+/** Москва, площадь Свердлова — расписной задник: колоннада Большого театра, квадрига, фонари. */
+function moscowTex(): THREE.CanvasTexture {
+  return canvasTex('gr-moscow27', 1024, 640, (ctx, w, h, rnd) => {
+    const g = ctx.createLinearGradient(0, 0, 0, h * 0.7)
+    g.addColorStop(0, '#2a0a06')
+    g.addColorStop(1, '#a8401a')
+    ctx.fillStyle = g
+    ctx.fillRect(0, 0, w, h)
+    // театр: портик с колоннами и квадрига
+    ctx.fillStyle = '#5a2a18'
+    ctx.fillRect(w * 0.18, h * 0.32, w * 0.64, h * 0.42)
+    ctx.beginPath()
+    ctx.moveTo(w * 0.28, h * 0.32)
+    ctx.lineTo(w * 0.5, h * 0.18)
+    ctx.lineTo(w * 0.72, h * 0.32)
+    ctx.fill()
+    ctx.fillStyle = '#c87a4a'
+    for (let i = 0; i < 8; i++) ctx.fillRect(w * 0.3 + i * w * 0.056, h * 0.34, w * 0.022, h * 0.38)
+    ctx.fillStyle = '#2a120a'
+    ctx.fillRect(w * 0.46, h * 0.1, w * 0.08, h * 0.08)
+    // фонари и дымные клубы
+    for (let i = 0; i < 5; i++) {
+      ctx.fillStyle = 'rgba(255,200,120,0.8)'
+      ctx.beginPath()
+      ctx.arc(w * (0.08 + i * 0.21), h * 0.58, 6, 0, Math.PI * 2)
+      ctx.fill()
+    }
+    for (let i = 0; i < 9; i++) {
+      ctx.fillStyle = `rgba(30,10,6,${0.25 + rnd() * 0.25})`
+      ctx.beginPath()
+      ctx.ellipse(rnd() * w, h * 0.1 + rnd() * h * 0.2, 90, 30, 0, 0, Math.PI * 2)
+      ctx.fill()
+    }
+    ctx.fillStyle = '#3a2418'
+    ctx.fillRect(0, h * 0.74, w, h)
+  })
+}
+
+/** «Она была замарана мукой. Запорошенные ресницы усиленно моргали» — вся кукла бледнеет, как в муке. */
+function flourDoll(d: Doll): void {
+  const base = dollMaterial()
+  const m = base.clone()
+  m.onBeforeCompile = base.onBeforeCompile
+  m.customProgramCacheKey = base.customProgramCacheKey
+  m.color.set('#f4f0e8')
+  m.emissive = new THREE.Color('#8a8478')
+  m.emissiveIntensity = 0.55
+  d.root.traverse((o) => {
+    if (o instanceof THREE.Mesh && o.material === base) o.material = m
+  })
+}
+
+function chapter27(k: Kit, views: Record<string, View3D>): void {
+  const S = new Stage27(k)
+  let built = false
+  let wid: Doll | null = null
+  let aWid: Actor27 | null = null
+  let aKor: Actor27 | null = null
+  let kor: Doll | null = null
+  let goods: THREE.Group | null = null
+  let clips: THREE.Group | null = null
+  let money: THREE.Group | null = null
+  let vis: THREE.Group | null = null
+  let horse: Beast | null = null
+  let flames: THREE.Sprite[] = []
+  let floured = false
+  let wSt = ''
+  let runT0 = 0
+  // свои виды (без кукол — сразу)
+  views.zapasy27 = { at: [PILE.x + 0.4, FL + 0.75, PILE.z + 0.3], w: 3.0, h: 2.2, yaw: 6, pitch: 12 }
+  views.begom27 = { at: [GATE_X + 4.5, 1.5, 1.3], w: 12, h: 6, pitch: 4 }
+  views.zhdet27 = { at: [-4.3, FL + 1.15, -1.5], w: 3.6, h: 2.6, yaw: 8, pitch: 7 }
+  views.meshki27 = { at: [PILE.x, FL + 0.85, PILE.z + 0.35], w: 2.4, h: 1.8, yaw: 4, pitch: 12 }
+  views.kuli27 = { at: [-4.0, FL + 1.0, -1.2], w: 3.4, h: 2.4, yaw: 6, pitch: 8 }
+  views.vyrezki27 = { at: [-3.5, FL + 1.25, -0.85], w: 0.8, h: 0.62, yaw: -20, pitch: 6 }
+  views.dengi27 = { at: [-3.95, FL + 1.1, -1.0], w: 1.6, h: 1.25, yaw: 8, pitch: 6 }
+  views.loshad27 = { at: [VX27 + 0.1, 1.1, 0.2], w: 5.2, h: 3.6, yaw: 6, pitch: 10 }
+  views.ushel27 = { at: [GATE_X + 3.2, 1.45, 1.2], w: 7.5, h: 4.4, pitch: 4 }
+  views.korob = { at: [VSEAT.x, FL + 1.05, VSEAT.z], w: 1.6, h: 1.2 }
+
+  const build = () => {
+    built = true
+    // ── запасы «по меньшей мере на четыре месяца»: мешки муки под оконцем, кули по полу, ящики с чаем, сахарные
+    //    головы, мыло, спички — и в столовой у буфета ──
+    goods = k.group()
+    const burlap = k.mat('#c8b894', { rough: 1 })
+    const sackGeo = new THREE.SphereGeometry(0.3, 10, 8)
+    sackGeo.scale(1, 0.46, 0.7)
+    const sacks: V3[] = []
+    for (let l = 0; l < 3; l++)
+      for (let i = 0; i < 4 - l; i++) for (let j = 0; j < 2; j++) sacks.push([PILE.x - 0.75 + i * 0.5 + l * 0.25, FL + l * 0.26, PILE.z - 0.25 + j * 0.5])
+    // кули на полу — их «попирает» вдова; и пара у столовой
+    for (const p of [
+      [-5.3, -1.45],
+      [-4.85, -0.95],
+      [-4.2, -1.75],
+      [-3.75, -0.55],
+      [-5.0, -0.2],
+      [-2.6, -2.6],
+      [-2.2, -2.75],
+    ] as const)
+      sacks.push([p[0], FL, p[1]])
+    const sim = new THREE.InstancedMesh(sackGeo, burlap, sacks.length)
+    const m4 = new THREE.Matrix4()
+    const q = new THREE.Quaternion()
+    sacks.forEach((p, i) => {
+      q.setFromEuler(new THREE.Euler(0, ((i * 0.618) % 1) * 1.2 - 0.6, ((i * 0.37) % 1) * 0.12 - 0.06))
+      const s = i >= sacks.length - 7 ? 0.7 : 1
+      sim.setMatrixAt(i, m4.compose(new THREE.Vector3(p[0], p[1] + 0.14 * s, p[2]), q, new THREE.Vector3(s, s, s)))
+    })
+    sim.castShadow = sim.receiveShadow = true
+    sim.computeBoundingSphere()
+    goods.add(sim)
+    // ящики с чаем, сахарные головы в синей бумаге, бруски мыла, коробки спичек — у перегородки
+    const box = k.mat('#8a6a44', { rough: 0.9 })
+    for (let i = 0; i < 5; i++) k.box(0.42, 0.3, 0.32, box, XH - 0.35, FL + (i % 3) * 0.3, -2.2 + Math.floor(i / 3) * 0.4, { parent: goods, ry: i * 7 })
+    for (let i = 0; i < 4; i++) {
+      k.cyl(0.0, 0.11, 0.34, k.mat('#efeae0', { rough: 0.6 }), XH - 0.55 + (i % 2) * 0.22, FL + 0.6, -2.3 + Math.floor(i / 2) * 0.3, { parent: goods, seg: 10 })
+      k.cyl(0.112, 0.112, 0.12, k.mat('#2a4a7a', { rough: 0.6 }), XH - 0.55 + (i % 2) * 0.22, FL + 0.6, -2.3 + Math.floor(i / 2) * 0.3, { parent: goods, seg: 10 })
+    }
+    for (let i = 0; i < 6; i++) k.box(0.14, 0.06, 0.08, k.mat('#c8b880', { rough: 0.6 }), XH - 1.25 + (i % 3) * 0.15, FL + Math.floor(i / 3) * 0.06, -0.15, { parent: goods, cast: false })
+    k.bake(goods)
+    goods.add(sim)
+    goods.visible = false
+    // ── вдова и Варфоломеич ──
+    wid = doll(k, GRITSA, 0, 0, { ...STAND })
+    kor = doll(k, KOROB, 0, 0, { ...STAND })
+    k.talker('gritsa', wid)
+    k.talker('korob', kor)
+    const P = (x: number, z: number, turn: number, y = FL) => ({ x, z, turn, y })
+    aWid = new Actor27(
+      wid,
+      {
+        stock: { at: P(-4.2, -1.35, 30), pose: { armL: ARMS.front, armR: [40, -20, 60, -20], head: [-20, 6, 0] } },
+        sad: { at: P(-0.9, -0.55, 20), pose: { armR: [64, -22, 142, -60], armL: ARMS.front, bow: 10, head: [0, 22, 18] } },
+        // на улице — бежит по мосткам (сама сцена ведёт её от края к калитке)
+        run: { at: P(GATE_X + 8.5, 1.1, -90, WALK_Y), pose: { armL: [150, 20, 60, 0], armR: [150, -20, 60, 0], bow: 6, head: [0, -16, 0] } },
+        in: { at: P(-5.35, -0.55, 80), pose: { armL: ARMS.chest, armR: [40, -10, 60, -20], head: [0, -6, 0] } },
+        heart: { at: P(-5.35, -0.55, 80), pose: { armL: ARMS.chest, armR: ARMS.chest, bow: 12, head: [0, 14, 0] } },
+        oh: { at: P(-5.25, -0.6, 70), pose: { armL: [150, 20, 60, 0], armR: [150, -20, 60, 0], bow: -8, head: [0, -18, 0] } },
+        fall: { at: P(PILE.x, PILE.z + 0.35, 12), seat: 0.66, pose: { bow: -30, head: [0, -20, 0], armL: [30, 70, 20, 0], armR: [30, -70, 20, 0] } },
+        wail: { at: P(PILE.x, PILE.z + 0.35, 12), seat: 0.66, pose: { bow: -14, head: [0, -24, 0], armL: [150, 20, 60, 0], armR: [150, -20, 60, 0] } },
+        up: { at: P(PILE.x + 0.15, PILE.z + 1.0, 50), pose: { armL: ARMS.down, armR: ARMS.down, bow: 4, head: [0, 4, 0] } },
+        ask: { at: P(PILE.x + 0.15, PILE.z + 1.0, 64), pose: { armL: [40, 20, 60, -20], armR: [40, -20, 60, -20], head: [10, -6, 10] } },
+        attack: { at: P(-4.15, -1.3, 72), pose: { armL: [160, 10, 30, 0], armR: [150, -26, 40, 0], bow: -6, head: [0, -20, 0] }, walk: 0.5 },
+        stand: { at: P(-4.15, -1.3, 72), pose: { armL: ARMS.lap, armR: ARMS.lap, bow: 4 } },
+        faint: { at: P(-4.15, -1.3, 72), pose: { armR: [110, -20, 150, -40], armL: ARMS.down, bow: -8, lean: -4, head: [0, -16, 8] } },
+        listen: { at: P(-4.15, -1.3, 72), pose: { armL: ARMS.chest, armR: ARMS.chest, bow: 10, head: [0, 10, 0] } },
+        pay: { at: P(-4.1, -1.25, 76), pose: { armR: [74, -6, 20, -10], armL: [64, -22, 142, -60], bow: 6, head: [0, 10, 14] } },
+        cry: { at: P(-4.3, -1.4, 40), pose: { armL: [64, -22, 142, -60], armR: [64, 22, 142, -60], bow: 16, head: [0, 22, 0] } },
+      },
+      S,
+    )
+    aKor = new Actor27(
+      kor,
+      {
+        // «два часа жду» — сидит на мешке у перегородки
+        wait: { at: P(VSEAT.x, VSEAT.z, -60), seat: 0.42, pose: { bow: 6, armL: ARMS.lap, armR: ARMS.lap, head: [-10, 8, 0] } },
+        // «вертлявый старичок» — вскочил, кланяется
+        rise: { at: P(-3.65, -1.15, -96), pose: { bow: 28, armL: [30, 20, 40, -10], armR: [40, -20, 60, -20], head: [0, -14, 0] } },
+        talk: { at: P(-3.65, -1.15, -100), pose: { bow: 12, armR: [70, -10, 40, -20], armL: ARMS.back, head: [0, -4, 0] } },
+        sweet: { at: P(-3.65, -1.15, -100), pose: { bow: 18, armL: [50, 20, 70, -40], armR: [50, -20, 70, -40], head: [0, 0, 12] } },
+        dry: { at: P(-3.65, -1.15, -100), pose: { bow: -4, armL: ARMS.back, armR: ARMS.back, head: [0, -8, 0] } },
+        lower: { at: P(-3.65, -1.15, -100), pose: { bow: 10, armR: [80, -20, 30, 0], head: [0, 0, 10] } },
+        back: { at: P(-3.3, -0.85, -120), pose: { bow: -10, armL: [70, 20, 40, 0], armR: [70, -20, 40, 0], head: [0, -10, 0] }, walk: 0.4 },
+        read: { at: P(-3.45, -0.95, -108), pose: { bow: 10, armL: [64, 10, 70, -30], armR: [64, -10, 70, -30], head: [0, 20, 0] } },
+        take: { at: P(-3.55, -1.0, -104), pose: { bow: 14, armR: [76, -6, 20, -10], armL: ARMS.back, head: [0, 6, 0] } },
+        go: { at: P(-5.6, -0.45, -90), pose: { bow: 8, armL: ARMS.down, armR: ARMS.down }, walk: 0.6 },
+        // уходит по мосткам улицы Плеханова
+        gate: { at: P(GATE_X + 3.6, 1.15, 90, WALK_Y), pose: { bow: 6, armL: ARMS.back, armR: ARMS.down } },
+      },
+      S,
+    )
+    // две вырезки в руках Варфоломеича — «не выпуская их из рук»
+    clips = k.group()
+    const cm = (kind: 'ad' | 'stanok') => k.mat('#ffffff', { map: clipTex(kind), rough: 0.9, transparent: true, side: THREE.DoubleSide })
+    k.plane(0.21, 0.26, cm('ad'), -0.12, 0, 0, { parent: clips, rz: 4 })
+    k.plane(0.21, 0.26, cm('stanok'), 0.12, 0, 0.004, { parent: clips, rz: -3 })
+    clips.visible = false
+    // пять рублей — в руке вдовы, потом у Варфоломеича
+    money = k.group()
+    k.plane(0.13, 0.065, k.mat('#b8a87a', { rough: 0.9, side: THREE.DoubleSide }), 0, 0, 0, { parent: money })
+    money.visible = false
+    // ── видение: площадь Свердлова, Остап под копытами огнедышащей лошади ──
+    vis = k.group(VX27, 0, 0)
+    k.box(14, 0.1, 9, k.mat('#5a4a3a', { rough: 0.9 }), 0, -0.1, -1.5, { parent: vis })
+    k.plane(16, 10, k.mat('#ffffff', { map: moscowTex(), rough: 1 }), 0, 4.2, -5.5, { parent: vis })
+    // Остап навзничь, голубой гарусный жилет кверху
+    const cradle = k.group(-1.2, 0.16, 0.3, { parent: vis })
+    cradle.rotation.set(-62 * D2R, 0, -Math.PI / 2)
+    const ost = doll(k, OSTAP_VEST, 0, 0, { turn: 0, armL: [100, 30, 20, 0], armR: [60, -40, 30, 0], head: [20, -10, 0] }, { parent: cradle })
+    ost.life = 0.4
+    // лошадь встаёт на дыбы — поворот вокруг задних копыт
+    const pivot = k.group(1.0, 0, 0.1, { parent: vis })
+    horse = beast(k, CAB_HORSE, -0.5, 0, { parent: pivot })
+    pivot.rotation.z = -0.42
+    // номер извозчика на дуге
+    board(k, canvasTex('gr-8974', 192, 96, (ctx, w, h) => {
+      ctx.fillStyle = '#e8dcc0'
+      ctx.fillRect(0, 0, w, h)
+      ctx.fillStyle = '#1c1915'
+      ctx.font = "700 52px 'Old Standard TT', Georgia, serif"
+      ctx.textAlign = 'center'
+      ctx.textBaseline = 'middle'
+      ctx.fillText('№ 8974', w / 2, h / 2 + 2)
+    }), 0.34, 0.17, 1.9, 1.15, 0.42, { parent: vis, frame: '#2a1e16' })
+    // огонь из ноздрей
+    const fm = new THREE.SpriteMaterial({ map: softDisc('#ff8a3a', 'gr-flame27'), transparent: true, opacity: 0.9, depthWrite: false, blending: THREE.AdditiveBlending, fog: false })
+    flames = Array.from({ length: 8 }, () => {
+      const s = new THREE.Sprite(fm.clone())
+      s.scale.setScalar(0.3)
+      vis!.add(s)
+      return s
+    })
+    const fireL = new THREE.PointLight('#ff7a2a', 3.0, 6, 1.4)
+    fireL.position.set(-0.6, 2.2, 0.8)
+    vis.add(fireL)
+    vis.visible = false
+  }
+
+  const hp = new THREE.Vector3()
+  const np = new THREE.Vector3()
+  k.flagHooks.push((f) => {
+    if (!built && f.m27 === '1') build()
+    if (!built) return
+    goods!.visible = f.zap27 === '1'
+    const w = f.w27 ?? ''
+    if (w === 'run' && wSt !== 'run') runT0 = S.clock
+    wSt = w
+    aWid!.go(w)
+    aKor!.go(f.v27)
+    // «Она была замарана мукой»
+    if (f.flour27 === '1' && !floured) {
+      flourDoll(wid!)
+      floured = true
+    }
+    clips!.visible = f.v27 === 'read'
+    money!.visible = f.w27 === 'pay' || f.v27 === 'take'
+    vis!.visible = f.vis27 === '1'
+    aim()
+  })
+  const aim = () => {
+    if (wid?.root.visible) {
+      const a = aWid!.act
+      if (a && wSt !== 'run') {
+        const head = (a.seat ? a.seat + 0.8 : 1.5) + (a.at.y ?? 0)
+        views.gritsa = { at: [a.at.x, head - 0.1, a.at.z], w: 1.7, h: 1.3, yaw: a.at.x < -4.6 ? 26 : 8, pitch: 6 }
+      } else if (wSt === 'run') {
+        wid.head.getWorldPosition(hp)
+        views.gritsa = { at: [hp.x, hp.y - 0.1, hp.z], w: 2.4, h: 1.8, yaw: -10, pitch: 5 }
+      }
+    }
+    if (kor?.root.visible) {
+      const a = aKor!.act
+      if (a) views.korob = { at: [a.at.x, (a.seat ? a.seat + 0.72 : 1.32) + (a.at.y ?? 0) - 0.08, a.at.z], w: 1.6, h: 1.2, yaw: a.at.x > GATE_X ? 0 : -26, pitch: 6 }
+    }
+    if (clips?.visible) {
+      clips.getWorldPosition(hp)
+      views.vyrezki27 = { at: [hp.x, hp.y, hp.z], w: 0.62, h: 0.5, yaw: -24, pitch: 4 }
+    }
+  }
+  k.anim((t) => {
+    if (!built) return
+    // бежит по мосткам и голосит
+    if (wid && wid.root.visible && wSt === 'run') {
+      const p = Math.min(1, (S.clock - runT0) / 7)
+      wid.root.position.set(GATE_X + 8.5 - p * 7.0, WALK_Y, 1.1)
+      wid.v.turn = -90
+      wid.v.armL0 = 150 + Math.sin(t * 7) * 15
+      wid.v.armR0 = 150 + Math.sin(t * 7 + 1) * 15
+      wid.v.bow = 6 + Math.abs(Math.sin(t * 7)) * 4
+      wid.say(0.3)
+    }
+    if (wid && wid.root.visible && (wSt === 'wail' || wSt === 'oh')) wid.say(0.3)
+    if (kor && kor.root.visible) {
+      // «вертлявый»: всё время вертится
+      kor.v.twist = Math.sin(t * 2.6) * 12
+      kor.v.headY = Math.sin(t * 1.9) * 18
+    }
+    // вырезки — в руках Варфоломеича; деньги — у руки вдовы или у него
+    if (clips?.visible && kor) {
+      kor.armL.c.getWorldPosition(hp)
+      kor.armR.c.getWorldPosition(np)
+      clips.position.set((hp.x + np.x) / 2, (hp.y + np.y) / 2 + 0.04, (hp.z + np.z) / 2 + 0.06)
+      clips.rotation.set(-0.2, 0.35, 0)
+    }
+    if (money?.visible) {
+      const from = aKor!.st === 'take' && kor ? kor : wid
+      if (from) {
+        from.armR.c.getWorldPosition(hp)
+        money.position.set(hp.x, hp.y - 0.03, hp.z + 0.03)
+        money.rotation.set(-0.6, from.root.rotation.y, 0.2)
+      }
+    }
+    // огнедышащая лошадь бьёт копытом
+    if (vis?.visible && horse) {
+      const q = Math.sin(t * 5)
+      horse.legs[0].rotation.z = -0.9 + q * 0.5
+      horse.legs[1].rotation.z = -0.6 - q * 0.5
+      horse.head.rotation.z = 0.35 + Math.sin(t * 3) * 0.08
+      horse.head.getWorldPosition(np)
+      flames.forEach((s, i) => {
+        const a = (t * 1.8 + i / flames.length) % 1
+        s.position.set(np.x - 0.25 - a * 0.9 - VX27, np.y - 0.05 - a * 0.35, np.z + Math.sin(i * 2.3) * 0.08)
+        s.scale.setScalar(0.18 + a * 0.5)
+        ;(s.material as THREE.SpriteMaterial).opacity = 0.9 * (1 - a)
+      })
+    }
+  })
+  k.fx('kopyto', 1.4, (p) => {
+    if (!horse) return
+    // удар копытом — резкий мах передних ног
+    const hit = Math.sin(Math.min(1, p * 2) * Math.PI)
+    horse.legs[0].rotation.z = -1.3 + hit * 1.1
+  })
+}
+
 // ───────────── свет ─────────────
 
 const times: Record<string, TimePreset> = {
+  // гл. XXVII: видение вдовы — «огнедышащая извозчичья лошадь»
+  vision: {
+    sky: ['#0a0406', '#3a1208', '#8a3414'],
+    sun: { dir: [-0.5, 0.4, 0.75], color: '#ff9a5a', power: 2.2 },
+    hemi: { sky: '#7a3018', ground: '#1a0c08', power: 0.95 },
+    fog: { color: '#2a1008', density: 0.008 },
+    exposure: 1.45,
+    sat: 0.6,
+    ink: '#140604',
+    paper: '#f2d6b2',
+    vignette: 0.75,
+  },
   day: {
     sky: ['#9fb0bc', '#cfd3cc', '#ece4cc'],
     sun: { dir: [0.5, 0.7, 0.55], color: '#fff0d4', power: 2.3 },
@@ -1342,7 +1728,8 @@ export const gritsa3d: Scene3D = {
   fov: 30,
   shadow: { center: [0, 1.2, -1.2], size: 8 },
   liveViews: true,
-  cast: [OSTAP_DANDY, IPPOLIT_BALD, GRITSA, ...GUESTS, ...WEDDING_MORE, ...SOSEDKI],
+  cast: [OSTAP_DANDY, IPPOLIT_BALD, GRITSA, ...GUESTS, ...WEDDING_MORE, ...SOSEDKI, KOROB, OSTAP_VEST],
+  beasts: [CAB_HORSE],
   defaultTime: 'day',
   times,
   build(k) {
@@ -1353,6 +1740,8 @@ export const gritsa3d: Scene3D = {
     chapter14(k, views)
     // гл. XIX
     chapter19(k, views)
+    // гл. XXVII (куклы, запасы и видение — когда сцене впервые приходят флаги главы)
+    chapter27(k, views)
     // свет: лампа под абажуром (вечер, ночь), отсвет окон днём
     const lampL = new THREE.PointLight('#ffc878', 0, 7, 1.4)
     lampL.position.set(TABLE[0], FL + H - 0.95, TABLE[2])
