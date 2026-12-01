@@ -189,6 +189,10 @@ async function checkBook(vite, bookId) {
       for (const p of game.problems) fail(`глава ${ch.num}: ${p}`)
       decisionsMax = Math.max(decisionsMax, game.decisions.filter((d) => d.ch === ch.id).length)
       notesMax = Math.max(notesMax, Object.values(game.notes).filter((n) => n.ch === ch.id).length)
+      // Записная книжка — словами авторов: запись, в которую попал только текст игры (#g), осталась бы пустой.
+      for (const [key, n] of Object.entries(game.notes)) {
+        if (n.ch === ch.id && !n.text.length) fail(`глава ${ch.num}: запись «${key}» пуста — в ней нет ни строки романа`)
+      }
       if (run === 0) {
         const wrong = game.decisions.filter((d) => d.ch === ch.id && !d.ok)
         for (const d of wrong) fail(`глава ${ch.num}: прохождение «по роману» разошлось с романом: «${d.canon}»`)

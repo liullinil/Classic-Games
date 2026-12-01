@@ -53,6 +53,18 @@ for (let step = 0; step < Number(opt.max ?? 900); step++) {
   if (st.end) {
     log(`КОНЕЦ ГЛАВЫ на шаге ${step}`)
     ended = true
+    // итог главы («сверка с романом», а после последней главы — «Конец романа») — последним кадром
+    try {
+      await sleep(900)
+      const file = join(dir, `${String(files.length + 1).padStart(3, '0')}-itog.jpg`)
+      await page.shot(file, { quality: 70 })
+      const tail = await page.ev(`(document.querySelector('.tbc')?.innerText ?? '').replace(/\\s+/g, ' ').trim()`)
+      files.push(file)
+      caps.set(file, `${files.length}. итог главы${tail ? ' — ' + tail : ''}`)
+      log(`итог главы: ${tail || 'есть следующая глава'}`)
+    } catch (e) {
+      log(`итог главы не снят: ${e?.message ?? e}`)
+    }
     break
   }
   const key = `${st.scene}/${st.cam}/${st.time}`
