@@ -76,8 +76,9 @@ function ticketTex(): THREE.CanvasTexture {
     ctx.fillText('в 9 ч.', 117, 240)
     ctx.fillText('вечера', 117, 285)
     ctx.fillStyle = RED
-    ctx.font = `700 40px ${serif}`
-    ctx.fillText('СЕМЕЙНЫЙ ВЕЧЕР', 490, 80)
+    // заглавие билета — как в романе (с запятой: «ТОРЖЕСТВЕННЫЙ ВЕЧЕР, имеющий быть…»)
+    ctx.font = `700 34px ${serif}`
+    ctx.fillText('ТОРЖЕСТВЕННЫЙ ВЕЧЕР,', 490, 80)
     ctx.fillStyle = INK
     ctx.font = `italic 400 26px ${serif}`
     ctx.fillText('имеющий быть', 490, 122)
