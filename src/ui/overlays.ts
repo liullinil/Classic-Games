@@ -150,12 +150,10 @@ export function chapterSummary(
     metersBlock(book, game),
     s.hasNext
       ? null
-      : h(
-          'div',
-          { class: 'tbc' },
-          h('b', null, 'Продолжение следует'),
-          upcoming ? h('span', null, `Глава ${upcoming.num}. ${upcoming.title} — в работе.`) : null,
-        ),
+      : upcoming
+        ? h('div', { class: 'tbc' }, h('b', null, 'Продолжение следует'), h('span', null, `Глава ${upcoming.num}. ${upcoming.title} — в работе.`))
+        : // последняя глава книги: продолжения нет
+          h('div', { class: 'tbc' }, h('b', null, 'Конец романа'), h('span', null, `«${book.title}» прочитаны до последней строки.`)),
     h(
       'div',
       { class: 'sheet-actions' },
