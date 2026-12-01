@@ -3,6 +3,7 @@
 // рисованная заливка с контуром, пиксели, гравюра, плакат, театр теней.
 
 import * as THREE from 'three'
+import { nextFrame } from '../frame'
 import type { BeastLook } from './beast-parts'
 import type { DollLook } from './doll-parts'
 import { Kit, type Flags, type V3 } from './kit'
@@ -448,7 +449,7 @@ export class Diorama {
    */
   async warm(onProgress: (done: number, total: number) => void, alive: () => boolean = () => true): Promise<void> {
     const r = this.renderer
-    const frame = () => new Promise<void>((res) => requestAnimationFrame(() => res()))
+    const frame = nextFrame
     const texKeys = ['map', 'normalMap', 'bumpMap', 'roughnessMap', 'metalnessMap', 'alphaMap', 'emissiveMap', 'aoMap'] as const
     const textures = new Set<THREE.Texture>()
     /** Материал → предмет, на котором он стоит (от предмета зависит вариант шейдера). */

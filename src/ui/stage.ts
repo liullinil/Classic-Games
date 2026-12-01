@@ -4,6 +4,7 @@
 import type { BookDef, SceneDef, UIChoice, ViewState } from '../engine/types'
 import type { Diorama, Scene3D, Style3D } from '../stage3d/diorama'
 import type { V3 } from '../stage3d/kit'
+import { frames } from '../frame'
 import { clamp, faces, h, portraitHtml } from './dom'
 
 interface Cam {
@@ -81,11 +82,6 @@ export function warmup(book: BookDef, ids: string[]): void {
   void Promise.all([import('../stage3d/diorama'), import('../stage3d/doll')]).then(() => prefetch3d(book, ids))
 }
 
-const frames = (n = 1) =>
-  new Promise<void>((res) => {
-    const step = () => (--n <= 0 ? res() : requestAnimationFrame(step))
-    requestAnimationFrame(step)
-  })
 
 export class Stage {
   readonly el: HTMLElement

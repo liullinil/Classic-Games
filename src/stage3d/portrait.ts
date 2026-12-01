@@ -2,6 +2,7 @@
 // тонированной фотографии, что и у сцен. Получаются картинки для медальона говорящего.
 
 import * as THREE from 'three'
+import { nextFrame } from '../frame'
 import { Diorama, type Scene3D, type View3D } from './diorama'
 import { doll, prepareLooks } from './doll'
 import type { DollLook } from './doll-parts'
@@ -65,7 +66,7 @@ export async function renderFaces(looks: Record<string, DollLook>, size = 256): 
       views,
       hotspots: {},
     }
-    const frame = () => new Promise<void>((res) => requestAnimationFrame(() => res()))
+    const frame = nextFrame
     dio.hold(true)
     dio.load(scene)
     dio.setTime('studio', true)
