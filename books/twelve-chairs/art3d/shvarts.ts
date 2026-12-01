@@ -65,6 +65,9 @@
 //           elbow21 | fence21 | room21 | duel21 | sit21; kolya = pace21 | greet21 | hit21 | slap21 | neck21 | pocket21 | away21;
 //           эффекты punch21, slap21, neck21, whistle; виды vrazhek21, okna21, singer, kot, stall21, ograda, window21, room21,
 //           whistle21, boys21, ag0…ag5, bloknot, zapas; говорящие besp, malch, gonets.
+//   гл. XL (parts/shvarts40.ts, время rain40 · night · dark): ix = vest | final — Ипполит Матвеевич последней главы;
+//           iv40 = set — комната Иванопуло «на площадке» (в разрезе вдоль каменной стены); флаги, места, виды и
+//           эффекты (…40) — в шапке parts/shvarts40.ts.
 // Эффекты: shake — «Все фанерное сооружение затряслось»; clang — удар о кассу (касса вздрагивает).
 // Виды говорящих (ostap, ipp, kolya, liza, levaya, pen2, pen3) следуют за куклой: при смене флагов кадр пересчитывается.
 // Виды мест: wide, yard, chem, gate, facade, sign, cab, lane, fence, embassy, tennis, lamp, stairs, corridor, snore, safe,
@@ -91,6 +94,7 @@ import { newsTex, seatLegs, suitcaseInHand } from './parts/luggage'
 import { drape, rod, soft, taper, type P2 } from './parts/shapes'
 import { SHVARTS20_CAST, SHVARTS20_VIEWS, shvarts20 } from './parts/shvarts20'
 import { SHVARTS21_CAST, SHVARTS21_VIEWS, shvarts21, spots21 } from './parts/shvarts21'
+import { SHVARTS40_CAST, SHVARTS40_VIEWS, shvarts40 } from './parts/shvarts40'
 
 const D2R = Math.PI / 180
 const INK = '#1c1915'
@@ -2389,7 +2393,7 @@ export const shvarts3d: Scene3D = {
   title: 'Общежитие имени монаха Бертольда Шварца',
   fov: 30,
   shadow: { center: [0, 4.2, -2.4], size: 13 },
-  cast: [OSTAP_DANDY, IPPOLIT_BALD_HAT, IPPOLIT_LAWN_HAT, KOLYA, LIZA, LIZA_CAP, TOLSTOY, SOSEDKA, IVAN_ANDREEVICH, SONYA, SPLETNITSA, SPLETNIK, ZVEREV, ZVEREVA, EKSHIMIK, EKSHIMICHKA, NOVICHOK, BEREMENNAYA, MILITSIONER, TENNIS1, TENNIS2, IZVOZCHIK16, ...SHVARTS20_CAST, ...SHVARTS21_CAST],
+  cast: [OSTAP_DANDY, IPPOLIT_BALD_HAT, IPPOLIT_LAWN_HAT, KOLYA, LIZA, LIZA_CAP, TOLSTOY, SOSEDKA, IVAN_ANDREEVICH, SONYA, SPLETNITSA, SPLETNIK, ZVEREV, ZVEREVA, EKSHIMIK, EKSHIMICHKA, NOVICHOK, BEREMENNAYA, MILITSIONER, TENNIS1, TENNIS2, IZVOZCHIK16, ...SHVARTS20_CAST, ...SHVARTS21_CAST, ...SHVARTS40_CAST],
   beasts: [CAB_HORSE],
   defaultTime: 'day',
   times,
@@ -2414,6 +2418,11 @@ export const shvarts3d: Scene3D = {
     k.flagHooks.push(s21.flags)
     k.anim(s21.tick)
     s21.attach(dolls)
+    // гл. XL: последний день и последняя ночь у Иванопуло — комната «на площадке», переулок в дождь и ночью (parts/shvarts40.ts)
+    const s40 = shvarts40(k, { YG, F2, C2, ZB, ZF, T, XR, iv0: IV0, ivMid: IV_MID, ivWin: IV_WIN, ivDoor: IV_DOOR, lamp: LAMP, fenceZ: LANE.fence, doorSt: DOOR_ST, safeX: SAFE.x, stairX: ST.x1, M, ivLit: sh.ivLit, litWindows: sh.litWindows }, shvarts3d)
+    k.flagHooks.push(s40.flags)
+    k.anim(s40.tick)
+    s40.attach(dolls)
     if (import.meta.env.DEV && new URLSearchParams(location.search).has('hotdbg'))
       for (const p of Object.values(shvarts3d.hotspots)) k.ball(0.03, k.glow('#ff2a10'), p[0], p[1], p[2], { cast: false })
     // подсветка разреза со двора: этажи, мезонин; свет с лестницы в тёмном коридоре
@@ -2494,6 +2503,8 @@ export const shvarts3d: Scene3D = {
     ...SHVARTS20_VIEWS,
     // гл. XXI (остальные дописывает parts/shvarts21.ts)
     ...SHVARTS21_VIEWS,
+    // гл. XL (остальные дописывает parts/shvarts40.ts)
+    ...SHVARTS40_VIEWS,
     // говорящие — пересчитываются по флагам
     ostap: { at: [0, FM + 1.1, 0.8], w: 2.4, h: 2.0 },
     ipp: { at: [0, FM + 1.1, 0.8], w: 2.4, h: 2.0 },
