@@ -30,9 +30,22 @@
 //   scouts = wait (двое любителей на шестой площадке) | fall (перевалились за перила и катятся по склону)
 //   steamer = libknecht — у пристани пароход «Карл Либкнехт»
 //   town   = dark — окна погашены (глухая ночь)
-// Для главы XXXIII (пристань в полночь): время midnight, виды pier (дебаркадер с лавками и фонарём), bench, lantern,
-//   bank (вверх, на тёмный высокий берег), steamer (пароход у пристани: шаблон — steamer() из parts/volga.ts с другим
-//   названием, флагом steamer = …); куклы концессионеров можно поставить на пристанские лавки (PIER.benches).
+// Глава XXXIII «Изгнание из рая» — пристань в полночь (время midnight; всё её строится один раз, когда сцене приходит
+// флаг ch33 = 1: настоящий «Скрябин» из parts/skryabin.ts без кают, причальный понтон под его носом, вторая лавка):
+//   ch33 = 1 — постановка главы (ставить на каждой строке «# scene: vasyuki» этой главы)
+//   steamer = skryabin — «Скрябин» у пристани: левым бортом к дебаркадеру, носом вверх по течению; окна горят,
+//             на поручнях мостика сияет транспарант, розовый свет на понтоне | away — уходит вниз по реке
+//   folk = gape — васюкинцы столпились на причальном понтоне и смотрят на транспарант
+//   simb = rail — Симбиевич-Синдиевич у поручней над сходнями
+//   o33 = gang (сходит по сходням) | look (стоит на понтоне, смотрит вверх) | sum («Резюмирую положение») |
+//         guide (достал путеводитель) | sit (на лавке) | read (читает при фонаре) | pace (разгуливает вдоль лавок) |
+//         lie (улёгся на лавке)
+//   i33 = gang | look | stand | sit | curl («свернулся, как старый худой кот») · pimple = 1 — прыщ на щеке
+//   Виды: pier, bench, benches, lantern, bank, steamer (пароход у пристани с реки), gape (васюкинцы — с парохода),
+//     gang (сходни), look, shine (транспарант в чёрных небесах), figure (он же крупно), glow (пароход за спинами),
+//     guide (путеводитель), away (уходящий пароход), mrak (огни пристани под тёмной горой: «мрак уездной полночи»).
+//     Говорящие: ostap, ipp, simbievich.
+//     Предметы: transparant, guide, lantern.
 // Говорящие: ostap, ipp, odnoglazy, vasyuk (виды следуют за куклами — liveViews).
 // Предметы: poster (рукописная афиша), shutters (наружные ставни), stairs (лестница в четыреста ступенек).
 
@@ -54,9 +67,14 @@ import {
   V_TOLSTYAK,
   V_UCHITEL,
 } from './cast/ch34'
+import { SIMBIEVICH, VASYUKI_FOLK } from './cast/ch33'
 import { afishaTex, oneEye } from './parts/chess'
+import { Folk } from './parts/folk'
 import { seatLegs } from './parts/luggage'
-import { fitText, woodHouse } from './parts/town'
+import { TR, transparant } from './parts/skr33'
+import { SK, churn, puffSmoke, skryabin } from './parts/skryabin'
+import { lieGroup } from './parts/summer'
+import { fitText, inHand, woodHouse } from './parts/town'
 import { lanternPost, river, rowboat, sandTex, shipOars, steamer } from './parts/volga'
 import { Walker } from './parts/walker'
 
@@ -830,6 +848,393 @@ function people(k: Kit, W: World, views: Record<string, View3D>): void {
   })
 }
 
+// ───────────── глава XXXIII: пристань в полночь ─────────────
+
+/** «Скрябин» у пристани: середина корпуса (нос — вверх по течению, к +X; левый борт — к дебаркадеру). */
+const SKR: [number, number] = [22.4, PIER.z1 + SK.PZ + 0.2]
+/** Причальный понтон ниже дебаркадера, под носом парохода: отсюда виден транспарант. */
+const PONT = { x0: PIER.x1 + 0.1, x1: 56, z0: 4.2, z1: PIER.z1, y: 0.78 }
+/** Середина листа транспаранта на поручнях мостика (в осях сцены). */
+const TRANS: V3 = [SKR[0] + SK.BRIDGE.x1, SK.UP + 1.075 + TR.h / 2, SKR[1]]
+/** Лавки у фонаря: первая — из PIER.benches, вторая — рядом (строится с главой). */
+const B1 = PIER.benches[0]
+const B2: [number, number] = [32.05, 6.6]
+const BENCH_Y = 1.27
+
+/** «Путеводитель по Волге издания тысяча девятьсот двадцать шестого года». */
+function guideTex(): THREE.CanvasTexture {
+  return canvasTex('vas33-guide', 256, 360, (ctx, w, h, rnd) => {
+    ctx.fillStyle = '#5a7a8a'
+    ctx.fillRect(0, 0, w, h)
+    ctx.strokeStyle = '#e8dcc0'
+    ctx.lineWidth = 4
+    ctx.strokeRect(14, 14, w - 28, h - 28)
+    fitText(ctx, 'ПУТЕВОДИТЕЛЬ', w / 2, 76, 30, w - 50, { font: SANS, weight: 700, color: '#f2e8cc', ls: 0.06 })
+    fitText(ctx, 'ПО ВОЛГЕ', w / 2, 150, 50, w - 50, { font: SANS, weight: 700, color: '#f2e8cc', ls: 0.08 })
+    // волна и пароходик
+    ctx.strokeStyle = '#e8dcc0'
+    ctx.lineWidth = 3
+    ctx.beginPath()
+    for (let x = 30; x <= w - 30; x += 4) ctx.lineTo(x, 236 + Math.sin(x * 0.11) * 7)
+    ctx.stroke()
+    ctx.fillStyle = '#e8dcc0'
+    ctx.fillRect(96, 204, 64, 18)
+    ctx.fillRect(120, 180, 12, 24)
+    fitText(ctx, '1926', w / 2, 300, 34, w - 80, { font: SANS, weight: 700, color: '#f2e8cc', ls: 0.2 })
+    stains(ctx, w, h, rnd, 6, 0.2, 0.3)
+  })
+}
+
+const SIT33 = (o: Pose = {}): Pose => ({ sit: true, seat: BENCH_Y - 0.78, bow: 6, armL: ARMS.lap, armR: ARMS.lap, head: [0, 0, 0], ...o })
+
+function pier33(k: Kit, W: World, views: Record<string, View3D>, hot: Record<string, V3>, time: () => string): { apply(f: Flags): void } {
+  let f: Flags = {}
+  let clock = 0
+  const was: Record<string, string> = {}
+  const changed = (key: string, v: string): boolean => {
+    if (was[key] === v) return false
+    was[key] = v
+    return true
+  }
+  const turnTo = (fx: number, fz: number, tx: number, tz: number) => Math.atan2(tx - fx, tz - fz) / D2R
+
+  // ── «Скрябин» ──
+  const S = skryabin(k, { x: SKR[0], z: SKR[1] })
+  S.lights.visible = true
+  const T = transparant(k, S.root)
+  T.root.position.set(SK.BRIDGE.x1 - 0.01, SK.UP + 1.075, 0)
+  T.root.rotation.y = Math.PI / 2
+  T.set('lit')
+  const lathM = k.mat('#8a6a46', { rough: 0.8 })
+  for (const z of [-0.8, 0.8]) {
+    const strut = k.box(0.045, 2.3, 0.045, lathM, SK.BRIDGE.x1 - 1.04, SK.UP + 0.02, z * 1.2, { parent: S.root, cast: false })
+    strut.rotation.z = -0.32
+  }
+  // розовый свет транспаранта и огни палуб
+  const pink = new THREE.PointLight(new THREE.Color('#ff8a94'), 0, 24, 1.4)
+  pink.position.set(SK.BRIDGE.x1 + 1.8, SK.UP + 1.4, -0.6)
+  S.root.add(pink)
+  const deckLamps = (
+    [
+      [8.6, SK.DECK + 2.3, -4.9],
+      [20.8, SK.UP - 0.3, 0],
+    ] as V3[]
+  ).map(([x, y, z]) => {
+    const l = new THREE.PointLight(new THREE.Color('#ffd9a0'), 0, 12, 1.5)
+    l.position.set(x, y, z)
+    S.root.add(l)
+    const b = k.ball(0.09, k.glow('#ffe2b0'), x, y, z, { parent: S.root, cast: false })
+    void b
+    return l
+  })
+  // огни парохода дрожат в воде — вдоль правого (речного) борта
+  const glimTex = canvasTex('vas33-glim', 512, 128, (ctx, w, h, rnd) => {
+    ctx.clearRect(0, 0, w, h)
+    for (let i = 0; i < 420; i++) {
+      const x = rnd() * w
+      const v = rnd()
+      ctx.fillStyle = `rgba(255,206,120,${(0.25 + rnd() * 0.55) * (1 - v * 0.8)})`
+      ctx.fillRect(x, v * h, 2 + rnd() * 7, 1 + rnd() * 1.4)
+    }
+  })
+  const glim = new THREE.Mesh(new THREE.PlaneGeometry(40, 8), new THREE.MeshBasicMaterial({ map: glimTex, transparent: true, opacity: 0.7, depthWrite: false, fog: false, blending: THREE.AdditiveBlending }))
+  glim.rotation.x = -Math.PI / 2
+  glim.position.set(-1, 0.03, SK.HB + 4.4)
+  glim.renderOrder = 2
+  S.root.add(glim)
+  // сходни с левой галереи на дебаркадер
+  const GX = SKR[0] + (SK.GANG.x0 + SK.GANG.x1) / 2
+  const GZ0 = PIER.z1 - 0.12
+  const GZ1 = SKR[1] - SK.HB + 0.05
+  const gangY = (z: number) => 0.8 + ((z - GZ0) / (GZ1 - GZ0)) * (SK.DECK - 0.78)
+  const gang = k.group(GX, 0, 0)
+  const plankM = k.mat('#7a6448', { rough: 0.9 })
+  const glen = Math.hypot(GZ1 - GZ0, SK.DECK - 0.78)
+  const board = k.box(0.95, 0.05, glen, plankM, 0, (0.8 + SK.DECK) / 2 - 0.03, (GZ0 + GZ1) / 2, { parent: gang })
+  board.rotation.x = -Math.atan2(SK.DECK - 0.78, GZ1 - GZ0)
+  for (let i = 1; i < 7; i++) {
+    const z = GZ0 + ((GZ1 - GZ0) * i) / 7
+    k.box(0.95, 0.03, 0.05, k.mat('#4a3a2a', { rough: 1 }), 0, gangY(z) + 0.005, z, { parent: gang, cast: false })
+  }
+  k.bake(gang)
+
+  // ── причальный понтон под носом парохода: кнехты, груз из путеводителя («смола, лыко, рогожи») ──
+  const P = PONT
+  const pg = k.group()
+  k.box(P.x1 - P.x0, 1.1, P.z1 - P.z0, k.mat('#2a2622', { rough: 0.7 }), (P.x0 + P.x1) / 2, -0.4, (P.z0 + P.z1) / 2, { parent: pg })
+  k.box(P.x1 - P.x0 + 0.1, 0.08, P.z1 - P.z0 + 0.16, k.mat('#84705a', { rough: 0.9 }), (P.x0 + P.x1) / 2, 0.7, (P.z0 + P.z1) / 2, { parent: pg })
+  const railM = k.mat('#dcd6c6', { rough: 0.7 })
+  for (let x = P.x0 + 0.4; x <= P.x1; x += 1.6) k.box(0.05, 1.0, 0.05, railM, x, P.y, P.z0 + 0.05, { parent: pg })
+  k.box(P.x1 - P.x0 - 0.4, 0.05, 0.05, railM, (P.x0 + P.x1) / 2 + 0.2, P.y + 0.97, P.z0 + 0.05, { parent: pg })
+  for (const x of [P.x0 + 1.2, P.x1 - 1.0]) k.cyl(0.12, 0.12, 0.5, k.mat('#1a1816', { metal: 0.6 }), x, P.y, P.z1 - 0.3, { parent: pg })
+  const tar = k.mat('#1e1a16', { rough: 0.5 })
+  const hoop = k.mat('#4a4640', { rough: 0.5, metal: 0.5 })
+  for (const [x, z] of [
+    [53.4, 4.95],
+    [54.15, 4.9],
+    [54.9, 5.0],
+    [53.8, 5.6],
+  ]) {
+    k.cyl(0.26, 0.26, 0.8, tar, x, P.y, z, { parent: pg, seg: 12 })
+    for (const y of [0.14, 0.62]) k.cyl(0.268, 0.268, 0.04, hoop, x, P.y + y, z, { parent: pg, seg: 12, cast: false })
+  }
+  const mat = k.mat('#a8956a', { rough: 1 })
+  for (let i = 0; i < 6; i++) k.box(0.95, 0.34, 0.6, mat, 54.6 + (i % 2) * 0.12, P.y + Math.floor(i / 2) * 0.35, 7.0 + (i % 2) * 0.66 - 0.3, { parent: pg, ry: (i * 7) % 5 })
+  for (let i = 0; i < 5; i++) k.box(3.4, 0.05, 0.22, plankM, 50.2 + (i % 2) * 0.1, P.y + i * 0.052, 4.72, { parent: pg, cast: false })
+  // вторая пристанская лавка — рядом с первой, у фонаря
+  k.box(1.8, 0.05, 0.42, k.mat('#6a5640', { rough: 0.8 }), B2[0], 1.22, B2[1], { parent: pg })
+  for (const dx of [-0.75, 0.75]) k.box(0.06, 0.44, 0.38, k.mat('#3a2e22'), B2[0] + dx, 0.78, B2[1], { parent: pg })
+  k.bake(pg)
+
+  // ── васюкинцы на понтоне: копиями и трое вблизи ──
+  const folk = new Folk(k, 30)
+  let n = 0
+  for (let x = P.x0 + 1.0; x < 52.6; x += 0.74)
+    for (let z = 4.95; z < 8.2; z += 0.64) {
+      const jx = x + Math.sin(n * 2.7) * 0.16
+      const jz = z + Math.cos(n * 1.9) * 0.14
+      n++
+      // место концессионеров и трёх кукол у кромки
+      if (jx < 47.6 && jz > 6.2) continue
+      if (jz > 7.7 && jx > 47.3 && jx < 51) continue
+      if ((n * 7) % 5 === 0) continue
+      folk.add(VASYUKI_FOLK[(n * 5 + 2) % VASYUKI_FOLK.length], jx, P.y, jz, turnTo(jx, jz, TRANS[0], TRANS[2]) + Math.sin(n) * 8)
+    }
+  folk.visible = false
+  const GAPE: Pose = { ...STAND, bow: -6, head: [0, -30, 0] }
+  const gapers = [V_STARIK, V_TOLSTYAK, V_PAREN].map((look, i) => {
+    const x = 48.0 + i * 1.15
+    const z = 8.05 - (i % 2) * 0.12
+    const d = doll(k, look, x, z, { ...GAPE, turn: turnTo(x, z, TRANS[0], TRANS[2]), armR: i === 2 ? [128, -10, 16, 0] : ARMS.down, armL: i === 0 ? ARMS.chest : ARMS.down })
+    d.root.position.y = P.y
+    d.root.visible = false
+    return d
+  })
+
+  // ── концессионеры и Симбиевич-Синдиевич ──
+  const ostap = doll(k, OSTAP_DANDY, 0, 0, { ...STAND })
+  const ipp = doll(k, IPPOLIT_REGROWN, 0, 0, { ...STAND })
+  const simb = doll(k, SIMBIEVICH, (SK.GANG.x0 + SK.GANG.x1) / 2 - 1.5, -(SK.HB - 0.42), { ...STAND, turn: 172, bow: 12, armL: [50, 14, 30, 0], armR: [50, -14, 30, 0], head: [-26, 10, 0] }, { parent: S.root })
+  simb.root.position.y = SK.DECK
+  ostap.root.visible = ipp.root.visible = simb.root.visible = false
+  k.talker('ostap', ostap)
+  k.talker('ipp', ipp)
+  k.talker('simbievich', simb)
+  const wOstap = new Walker(ostap)
+  // прыщ на щеке Ипполита Матвеевича
+  const s0 = IPPOLIT_REGROWN.h / 1.75
+  const pimple = k.group(0.078 * s0, -0.012 * s0, 0.083 * s0, { parent: ipp.head })
+  k.ball(0.015 * s0, k.mat('#3e5a9a', { rough: 0.5 }), 0, 0, -0.004 * s0, { parent: pimple, scale: [1.25, 1.25, 0.6], seg: 10, cast: false })
+  k.ball(0.0125 * s0, k.mat('#b0223a', { rough: 0.3 }), 0, 0, 0.002 * s0, { parent: pimple, seg: 10, cast: false })
+  pimple.visible = false
+  // путеводитель — в руках у Остапа
+  const book = inHand(k, ostap, 'R', 0.07, -0.05, 0.08, [244, 0, 0])
+  k.box(0.14, 0.022, 0.2, k.mat('#e8e0cc', { rough: 0.9 }), 0, 0, 0, { parent: book, cast: false })
+  // (обложка чуть светится сама: фонарь у Остапа за спиной, а название надо прочесть)
+  const gTex = guideTex()
+  const coverM = new THREE.MeshStandardMaterial({ map: gTex, roughness: 0.8, metalness: 0, emissive: new THREE.Color('#ffffff'), emissiveMap: gTex, emissiveIntensity: 0.2 })
+  k.plane(0.142, 0.202, coverM, 0, 0.0265, 0, { parent: book, rx: -90 })
+  book.visible = false
+  // лёжа на лавке
+  const bed = lieGroup(k, B1[0] + 0.72, BENCH_Y + 0.15, B1[1], 90)
+
+  const place = (d: Doll, x: number, y: number, z: number, turn: number, pose: Pose) => {
+    if (d.root.parent !== k.root) k.root.add(d.root)
+    d.root.visible = true
+    d.root.position.set(x, y, z)
+    d.root.rotation.set(0, 0, 0)
+    d.v.turn = turn
+    d.set({ ...STAND, ...pose })
+  }
+  const upTo = (x: number, z: number) => turnTo(x, z, TRANS[0], TRANS[2])
+
+  let awayT0 = 0
+  const apply = () => {
+    // пароход
+    const st = f.steamer ?? ''
+    const here = st === 'skryabin'
+    if (changed('steamer', st)) {
+      S.root.visible = here || st === 'away'
+      gang.visible = here
+      if (here) {
+        S.root.position.set(SKR[0], 0, SKR[1])
+        S.root.rotation.y = 0
+      }
+      awayT0 = clock
+    }
+    pink.intensity = here ? 20 : 0
+    deckLamps.forEach((l, i) => (l.intensity = here ? (i ? 6 : 7) : 0))
+    simb.root.visible = here && f.simb === 'rail'
+    // васюкинцы
+    const fk = f.folk === 'gape'
+    folk.visible = fk
+    for (const d of gapers) d.root.visible = fk
+    pimple.visible = f.pimple === '1'
+    // Остап
+    const o = f.o33 ?? ''
+    if (changed('o33', o)) {
+      wOstap.active = false
+      book.visible = o === 'guide' || o === 'read'
+      switch (o) {
+        case 'gang':
+          place(ostap, GX, gangY(9.25), 9.25, 180, { bow: 6, armL: ARMS.down, armR: ARMS.down, head: [0, 6, 0] })
+          break
+        case 'look':
+          place(ostap, 45.7, P.y, 7.5, upTo(45.7, 7.5), { bow: -6, armL: ARMS.back, armR: ARMS.back, head: [0, -28, 0] })
+          break
+        case 'sum':
+          place(ostap, B1[0] - 0.25, 0.78, 5.0, 176, { bow: 0, armR: [84, -24, 46, 0], armL: [50, 16, 96, -20], head: [0, -2, 0] })
+          break
+        case 'guide':
+          place(ostap, B1[0] - 0.25, 0.78, 5.0, 176, { bow: 4, armR: [70, -8, 66, -10], armL: ARMS.down, head: [0, 8, 0] })
+          break
+        case 'sit':
+          place(ostap, B1[0] - 0.25, 0.78, B1[1], 6, SIT33({ armL: ARMS.lap, armR: ARMS.lap, head: [10, 0, 0] }))
+          break
+        case 'read':
+          place(ostap, B1[0] - 0.25, 0.78, B1[1], -8, SIT33({ bow: 12, armR: [66, -8, 78, -10], armL: [60, 14, 80, -30], head: [0, 16, 0] }))
+          break
+        case 'think':
+          place(ostap, B1[0] - 0.25, 0.78, B1[1], 10, SIT33({ bow: 14, armR: [50, -10, 120, -40], armL: ARMS.lap, head: [8, 10, 0] }))
+          break
+        case 'pace':
+          ostap.root.visible = true
+          if (ostap.root.parent !== k.root) k.root.add(ostap.root)
+          ostap.root.rotation.set(0, 0, 0)
+          ostap.set({ ...STAND, bow: 8, armL: ARMS.back, armR: ARMS.back, head: [0, 12, 0] })
+          wOstap.start(
+            [
+              [B1[0] - 1.2, 0.78, 7.55],
+              [B2[0] + 1.0, 0.78, 7.55],
+            ],
+            0.75,
+            0,
+            { hop: 0.02, roll: 0.04 },
+          )
+          break
+        case 'lie':
+          bed.add(ostap.root)
+          ostap.root.visible = true
+          ostap.root.position.set(0, 0, 0)
+          ostap.root.rotation.set(0, 0, 0)
+          ostap.v.turn = 0
+          ostap.set({ ...STAND, armL: [10, -20, 120, -60], armR: [20, 20, 110, -50], head: [10, 20, 0] })
+          break
+        default:
+          ostap.root.visible = false
+      }
+    }
+    // Ипполит Матвеевич
+    const i = f.i33 ?? ''
+    if (changed('i33', i)) {
+      switch (i) {
+        case 'gang':
+          place(ipp, GX, gangY(10.35), 10.35, 180, { bow: 10, armL: ARMS.front, armR: ARMS.front, head: [0, 12, 0] })
+          break
+        case 'look':
+          place(ipp, 46.65, P.y, 6.95, upTo(46.65, 6.95), { bow: -2, armL: ARMS.down, armR: ARMS.down, head: [0, -26, 0] })
+          break
+        case 'stand':
+          place(ipp, B1[0] + 0.85, 0.78, 5.25, 190, { bow: 12, armL: ARMS.down, armR: ARMS.down, head: [0, 16, 0] })
+          break
+        case 'sit':
+          place(ipp, B2[0], 0.78, B2[1], -6, SIT33({ bow: 18, armL: ARMS.lap, armR: ARMS.lap, head: [0, 18, 0] }))
+          break
+        case 'curl':
+          // «свернулся, как старый худой кот»: на боку, спиной к реке, колени к подбородку
+          place(ipp, B2[0] + 0.62, BENCH_Y + 0.16, B2[1] + 0.12, 180, { sit: true, seat: 0.26, lean: 90, bow: 62, armL: [70, -10, 120, -60], armR: [70, 10, 120, -60], head: [0, 34, 0] })
+          break
+        default:
+          ipp.root.visible = false
+      }
+    }
+  }
+
+  // ── кадры ──
+  const hp = new THREE.Vector3()
+  const frame = (d: Doll, id: string, o: { w?: number; h?: number; yaw?: number; pitch?: number; dy?: number } = {}) => {
+    if (!d.root.visible) return
+    d.head.getWorldPosition(hp)
+    const v = views[id]
+    v.at = [hp.x, hp.y - (o.dy ?? 0.35), hp.z]
+    v.w = o.w ?? 3.0
+    v.h = o.h ?? 2.5
+    v.yaw = o.yaw ?? 0
+    v.pitch = o.pitch ?? 8
+  }
+  const O_FR: Record<string, { w?: number; h?: number; yaw?: number; pitch?: number; dy?: number }> = {
+    gang: { w: 3.4, h: 2.8, yaw: 140, pitch: 4 },
+    look: { w: 3.0, h: 2.5, yaw: -50, pitch: 14 },
+    sum: { w: 3.2, h: 2.7, yaw: 186, pitch: 4 },
+    guide: { w: 2.8, h: 2.4, yaw: 186, pitch: 6 },
+    sit: { w: 3.0, h: 2.4, yaw: -10, pitch: 8 },
+    read: { w: 2.8, h: 2.3, yaw: -14, pitch: 10 },
+    think: { w: 2.8, h: 2.3, yaw: -10, pitch: 8 },
+    pace: { w: 4.6, h: 3.4, yaw: -6, pitch: 10 },
+    lie: { w: 3.4, h: 2.4, yaw: -4, pitch: 24, dy: 0.1 },
+  }
+  const I_FR: Record<string, { w?: number; h?: number; yaw?: number; pitch?: number; dy?: number }> = {
+    gang: { w: 3.4, h: 2.8, yaw: 140, pitch: 4 },
+    look: { w: 3.0, h: 2.5, yaw: -50, pitch: 14 },
+    stand: { w: 3.0, h: 2.6, yaw: 176, pitch: 4 },
+    sit: { w: 2.8, h: 2.3, yaw: 6, pitch: 8 },
+    curl: { w: 2.8, h: 2.0, yaw: 8, pitch: 22, dy: 0.05 },
+  }
+  const tmp = new THREE.Vector3()
+  k.anim((t, dt) => {
+    clock = t
+    // в глухую полночь луны нет — нет и лунной дорожки
+    if (time() === 'midnight') W.river.path.visible = false
+    const st = f.steamer ?? ''
+    if (st === 'skryabin') puffSmoke(S, t, 0.4)
+    else if (st === 'away') {
+      // «три стула уезжают вниз по реке»: развернулся и бежит по течению — к −X
+      const e = t - awayT0
+      const x = -34 - Math.min(150, e * 2.6)
+      S.root.position.set(x, 0, 46 + Math.min(150, e * 2.6) * 0.16)
+      S.root.rotation.y = Math.PI - 0.1
+      puffSmoke(S, t, 1)
+      churn(S, t, 0.75)
+    }
+    if (st !== 'away') churn(S, t, 0)
+    // зеваки качают головами, показывают пальцем
+    if (gapers[0].root.visible) {
+      gapers.forEach((d, i) => {
+        d.v.headY = Math.sin(t * 0.7 + i * 2.1) * 10
+        if (i === 2) d.v.armR0 = 128 + Math.sin(t * 2.1) * 8
+      })
+    }
+    // Остап: разгуливает вдоль лавок, «соображая и комбинируя»
+    const o = f.o33 ?? ''
+    wOstap.update(dt)
+    if (o === 'pace' && !wOstap.active) wOstap.start([...wOstap.path].reverse(), 0.75, 0.6, { hop: 0.02, roll: 0.04 })
+    if (o === 'sum') {
+      ostap.v.armR0 = 84 + Math.sin(t * 2.8) * 14
+      ostap.v.armL2 = 96 + Math.sin(t * 2.8 + 1) * 12
+    }
+    if (ostap.root.visible) frame(ostap, 'ostap', O_FR[o] ?? {})
+    const i = f.i33 ?? ''
+    if (ipp.root.visible) frame(ipp, 'ipp', I_FR[i] ?? {})
+    if (simb.root.visible) frame(simb, 'simbievich', { w: 3.0, h: 2.6, yaw: 196, pitch: -6 })
+    // путеводитель: кадр и метка — за книгой
+    if (book.visible) {
+      book.getWorldPosition(tmp)
+      views.guide.at = [tmp.x, tmp.y + 0.02, tmp.z]
+      views.guide.yaw = o === 'read' ? -10 : 180
+      const m = hot.guide
+      m[0] = tmp.x
+      m[1] = tmp.y + 0.03
+      m[2] = tmp.z
+    }
+  })
+  return {
+    apply(flags: Flags) {
+      f = flags
+      apply()
+    },
+  }
+}
+
 // ───────────── свет ─────────────
 
 const times: Record<string, TimePreset> = {
@@ -883,7 +1288,7 @@ const times: Record<string, TimePreset> = {
   },
   // «мрак уездной полночи» (гл. XXXIII)
   midnight: {
-    sky: ['#020306', '#060a12', '#101824'],
+    sky: ['#020306', '#0b1220', '#26344a'],
     sun: { dir: [-0.3, 0.6, 0.4], color: '#8090b0', power: 0.9 },
     hemi: { sky: '#4a5670', ground: '#0e0e12', power: 0.6 },
     fog: { color: '#05070c', density: 0.005 },
@@ -925,7 +1330,19 @@ const views: Record<string, View3D> = {
   bench: { at: [PIER.benches[0][0], 1.6, PIER.benches[0][1]], w: 4, h: 3, yaw: -8, pitch: 8 },
   lantern: { at: [PIER.x0 + 2.2, 2.6, PIER.z0 + 0.5], w: 3.2, h: 3.6, yaw: -20, pitch: 4 },
   bank: { at: [16, 20, -26], w: 34, h: 46, pitch: -6 },
-  steamer: { at: [36, 5, 14], w: 40, h: 22, yaw: -12, pitch: 8 },
+  steamer: { at: [34, 4.6, 13], w: 30, h: 17, yaw: 26, pitch: 7 },
+  // глава XXXIII (живые — за куклами и книгой)
+  benches: { at: [(B1[0] + B2[0]) / 2, 1.75, B1[1]], w: 6.4, h: 3.8, yaw: -8, pitch: 8 },
+  gape: { at: [48.7, 1.75, 6.7], w: 6.4, h: 5.2, yaw: -47, pitch: 21.6, near: 4 },
+  gang: { at: [SKR[0] + (SK.GANG.x0 + SK.GANG.x1) / 2, 1.9, 9.8], w: 6, h: 4.6, yaw: 90, pitch: 6 },
+  look: { at: [46.1, 2.1, 7.3], w: 4.4, h: 3.4, yaw: -48, pitch: 14 },
+  shine: { at: TRANS, w: 4.6, h: 3.6, yaw: 128, pitch: -14 },
+  figure: { at: TRANS, w: 2.6, h: 1.7, yaw: 106, pitch: -4 },
+  glow: { at: [B1[0] + 0.4, 2.7, 6.2], w: 10, h: 7, yaw: 184, pitch: 2 },
+  guide: { at: [B1[0], 1.9, 5], w: 0.6, h: 0.5, yaw: 180, pitch: 8 },
+  away: { at: [-62, 4, 50], w: 44, h: 40, yaw: 117, pitch: 2 },
+  mrak: { at: [30, 17.5, -6], w: 50, h: 48, yaw: 4, pitch: -5 },
+  simbievich: { at: [SKR[0] + 4.6, SK.DECK + 1.3, SKR[1] - 3.8], w: 3.0, h: 2.6, yaw: 196, pitch: -6 },
   // живые: говорящие и бегущие
   ostap: { at: [CLUB.x0 + 4.4, TOP + 1.2, Z_NORTH + 1.3], w: 3.2, h: 2.8, pitch: 8 },
   run: { at: [CLUB.x0 + 6, TOP + 1.2, Z_NORTH + 1.2], w: 6.5, h: 5.2, pitch: 8 },
@@ -941,7 +1358,7 @@ export const vasyuki3d: Scene3D = {
   title: 'Васюки',
   fov: 30,
   shadow: { center: [0, TOP, ZS], size: 30 },
-  cast: [OSTAP_DANDY, IPPOLIT_REGROWN, ODNOGLAZY, V_STARIK, V_KONTORSHCHIK, V_TOLSTYAK, V_UCHITEL, V_KOMSOMOLETS, V_SCHETOVOD, V_PAREN, V_LODOCHNIK],
+  cast: [OSTAP_DANDY, IPPOLIT_REGROWN, ODNOGLAZY, V_STARIK, V_KONTORSHCHIK, V_TOLSTYAK, V_UCHITEL, V_KOMSOMOLETS, V_SCHETOVOD, V_PAREN, V_LODOCHNIK, SIMBIEVICH],
   defaultTime: 'morning',
   times,
   liveViews: true,
@@ -957,6 +1374,14 @@ export const vasyuki3d: Scene3D = {
     const sh = shore(k, { litPanes })
     const W: World = { ...sh, posterPaste, litPanes }
     people(k, W, vasyuki3d.views)
+    let timeNow = vasyuki3d.defaultTime
+    k.timed.push((time) => (timeNow = time))
+    // глава XXXIII: пристань в полночь — строится, когда сцене впервые приходит флаг ch33 = 1
+    let ch33: { apply(f: Flags): void } | null = null
+    k.flagHooks.push((f) => {
+      if (!ch33 && f.ch33 === '1') ch33 = pier33(k, W, vasyuki3d.views, vasyuki3d.hotspots, () => timeNow)
+      ch33?.apply(f)
+    })
     // ночью: лунная дорожка, фонарь пристани; окна гаснут по флагу town = dark
     k.timed.push((time) => {
       const night = time === 'night' || time === 'midnight'
@@ -982,5 +1407,9 @@ export const vasyuki3d: Scene3D = {
     poster: [-49.4, TOP + 1.8, Z_NORTH + 0.1],
     shutters: [-19.0, TOP + 1.9, Z_NORTH + 0.1],
     stairs: [XR - 3, TOP - 5, zf(1)],
+    // глава XXXIII
+    transparant: [TRANS[0] + 0.02, TRANS[1], TRANS[2]],
+    guide: [B1[0], 1.9, 5],
+    lantern: [PIER.x0 + 2.2, 0.78 + 2.58, PIER.z0 + 0.5],
   },
 }
