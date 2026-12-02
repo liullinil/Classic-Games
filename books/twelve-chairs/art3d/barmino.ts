@@ -43,7 +43,7 @@ import type { Scene3D, TimePreset, View3D } from '../../../src/stage3d/diorama'
 import { ARMS, doll, type Doll, type Pose } from '../../../src/stage3d/doll'
 import type { Flags, Kit, V3 } from '../../../src/stage3d/kit'
 import { BALALAECHNIK, CAPTAIN, CHLENKOM, CHLENKOM_2, GEORGETTE, KINO, MURA, MUSICIAN, MUSICIAN_2, SIMBIEVICH, ZAVKHOZ, ZVUK } from './cast/ch31'
-import { IPPOLIT_LAWN, OSTAP_BAREFOOT, PAREN, PAREN_2, PREDKOM, PRISTAN, SARAFAN, SARAFAN_2, VAVILA, VAVILA_FRANT } from './cast/ch32'
+import { IPPOLIT_REGROWN, OSTAP_BAREFOOT, PAREN, PAREN_2, PREDKOM, PRISTAN, SARAFAN, SARAFAN_2, VAVILA, VAVILA_FRANT } from './cast/ch32'
 import { barminoShore, BEACH, BRIDGE_X, G_LOW, G_TOP, groundY, PIER, sloganTex, STAGE, STRIP, SX, SZ, TEA } from './parts/barmino'
 import { BABY, DETI, DEVKI, Folk, MUZHIKI, PARNI, type FolkSpec } from './parts/folk'
 import { brass, drum, helicon, trumpet } from './parts/parade'
@@ -135,7 +135,7 @@ function people(k: Kit, S: Skryabin, views: Record<string, View3D>): (t: number,
 
   // ── концессионеры, толстячок ──
   const ostap = mk(OSTAP_BAREFOOT, S.root)
-  const ipp = mk(IPPOLIT_LAWN, S.root)
+  const ipp = mk(IPPOLIT_REGROWN, S.root)
   k.talker('ostap', ostap.d)
   k.talker('ipp', ipp.d)
   const zav = mk(ZAVKHOZ)
@@ -820,7 +820,7 @@ export const barmino3d: Scene3D = {
   fov: 30,
   shadow: { center: [0, 1, 0], size: 22 },
   shadowFollow: true,
-  cast: [OSTAP_BAREFOOT, IPPOLIT_LAWN, ZAVKHOZ, PRISTAN, MUSICIAN, MUSICIAN_2, CHLENKOM, CHLENKOM_2, PREDKOM, SIMBIEVICH, MURA, BALALAECHNIK, GEORGETTE, ...ZVUK, VAVILA, VAVILA_FRANT, SARAFAN, SARAFAN_2, PAREN, PAREN_2, KINO, CAPTAIN],
+  cast: [OSTAP_BAREFOOT, IPPOLIT_REGROWN, ZAVKHOZ, PRISTAN, MUSICIAN, MUSICIAN_2, CHLENKOM, CHLENKOM_2, PREDKOM, SIMBIEVICH, MURA, BALALAECHNIK, GEORGETTE, ...ZVUK, VAVILA, VAVILA_FRANT, SARAFAN, SARAFAN_2, PAREN, PAREN_2, KINO, CAPTAIN],
   defaultTime: 'day',
   times,
   liveViews: true,

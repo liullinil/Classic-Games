@@ -511,7 +511,7 @@
 // ─────────── Волшебная ночь ───────────
 = nega
 # scene: steamer evening; Пароход «Скрябин»
-# set: typ=1, tea=1, mestkom=speech, piano=1, mura=walk, simb=sky, zvuk=sit
+# set: ix=regrown, typ=1, tea=1, mestkom=speech, piano=1, mura=walk, simb=sky, zvuk=sit
 # cam: typ cut
 Еще слышался ропот работающих ундервудов, а природа и Волга брали свое.
 # cam: wide

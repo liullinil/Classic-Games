@@ -574,6 +574,8 @@ export const IPPOLIT_LAWN: DollLook = { ...IPPOLIT, id: 'ipp-lawn', hair: { colo
 export const IPPOLIT_LAWN_HAT: DollLook = { ...IPPOLIT_LAWN, id: 'ipp-lawn-hat', hat: IPPOLIT_BALD_HAT.hat }
 /** Гл. XXXIII: «Отросшие слегка усы». */
 export const IPPOLIT_REGROWN: DollLook = { ...IPPOLIT_LAWN, id: 'ipp-regrown', stache: { color: '#c3c6c3', style: 'brush', size: 0.85 } }
+/** Он же на берегу, в касторовой шляпе (гл. XXXI: пристань в Нижнем). */
+export const IPPOLIT_REGROWN_HAT: DollLook = { ...IPPOLIT_REGROWN, id: 'ipp-regrown-hat', hat: IPPOLIT_BALD_HAT.hat }
 /** Гл. XXXV–XXXVI: «рваный люстриновый пиджак» — нищий у Провала. */
 export const IPPOLIT_RAGGED: DollLook = {
   ...IPPOLIT_REGROWN,

@@ -59,7 +59,7 @@ import {
   CHLENKOM,
   ESPANOLKA,
   GEORGETTE,
-  IPPOLIT_LAWN_HAT,
+  IPPOLIT_REGROWN_HAT,
   KINO,
   KRYUCHNIK,
   MECHNIKOV,
@@ -871,7 +871,7 @@ function people(k: Kit, W: World, S: Skryabin, views: Record<string, View3D>): v
 
   // ── концессионеры ──
   const ostap = mk(OSTAP_DANDY)
-  const ipp = mk(IPPOLIT_LAWN_HAT)
+  const ipp = mk(IPPOLIT_REGROWN_HAT)
   k.talker('ostap', ostap.d)
   const key = inHand(k, ostap.d, 'R', 0, -0.07, 0.03)
   k.box(0.012, 0.07, 0.004, k.mat('#c9a24a', { rough: 0.3, metal: 0.8 }), 0, -0.04, 0, { parent: key, cast: false })
@@ -1520,7 +1520,7 @@ export const nizhny3d: Scene3D = {
   shadow: { center: [0, QUAY, 0], size: 18 },
   cast: [
     OSTAP_DANDY,
-    IPPOLIT_LAWN_HAT,
+    IPPOLIT_REGROWN_HAT,
     TYPIST_A,
     TYPIST_B,
     ESPANOLKA,

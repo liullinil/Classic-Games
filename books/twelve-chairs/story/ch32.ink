@@ -92,7 +92,7 @@
 = sluzhba
 # scene: steamer day; Пароход «Скрябин» у Бармина
 # clock: Бармино · девять часов утра
-# set: moving=0, shore=barmino, office=1
+# set: ix=regrown, moving=0, shore=barmino, office=1
 # cam: office
 # note: места/Плавучая канцелярия
 Служба на «Скрябине» начиналась, словно бы и на суше, аккуратно в девять.
@@ -282,7 +282,7 @@
 // ─────────── Тираж ───────────
 = tirazh
 # scene: steamer day; Тиражный зал «Скрябина»
-# set: moving=0, shore=barmino, slogan=hung, tirazh=1, captain=off
+# set: ix=regrown, moving=0, shore=barmino, slogan=hung, tirazh=1, captain=off
 # cam: wheels
 # note: вещи/Тиражные колеса
 Тиражный аппарат методически выбрасывал комбинации цифр.
@@ -557,7 +557,7 @@
 = transparant
 # scene: steamer evening; Пароход «Скрябин»
 # clock: «Скрябин» · вторая ночь
-# set: chair=covered, cardboard=1, ostap=worry
+# set: ix=regrown, chair=covered, cardboard=1, ostap=worry
 # cam: ostap
 # note: люди/Великий комбинатор
 Остап со страхом помышлял о завтрашнем утре.
