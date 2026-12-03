@@ -9,8 +9,9 @@
     "ink": "node scripts/ink-compile.mjs",
     "check": "node scripts/ink-compile.mjs && node scripts/check-story.mjs",
     "typecheck": "tsc --noEmit",
-    "build": "node scripts/ink-compile.mjs && node scripts/check-story.mjs && tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "build": "node scripts/ink-compile.mjs && node scripts/check-story.mjs && node scripts/i18n.mjs build && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "i18n": "node scripts/i18n.mjs"
   },
   "dependencies": {
     "inkjs": "^2.4.0",
@@ -18,6 +19,8 @@
   },
   "devDependencies": {
     "@fontsource-variable/oswald": "^5.3.0",
+    "@fontsource-variable/roboto-condensed": "^5.3.0",
+    "@fontsource/gfs-didot": "^5.3.0",
     "@fontsource/old-standard-tt": "^5.3.0",
     "@types/three": "^0.187.0",
     "typescript": "^7.0.2",

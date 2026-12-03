@@ -2,6 +2,7 @@
 
 import type { BookDef } from '../engine/types'
 import { h } from './dom'
+import { langControls } from './overlays'
 
 export interface TitleActions {
   resume(): void
@@ -43,6 +44,8 @@ export class TitleScreen {
         h('h1', { class: 't-title' }, book.titleLines.map((l) => h('span', null, l))),
         h('p', { class: 't-sub' }, book.tagline),
         this.menu,
+        // язык текста: русский подлинник или греческий перевод с подсказками (для изучения языка)
+        langControls(undefined, true),
         h('div', { class: 't-foot' }, book.scope),
       ),
     )

@@ -3,7 +3,15 @@
 import type { Game } from '../engine/game'
 import { exportSave, importSave, loadSettings, saveSettings, type Settings } from '../engine/store'
 import type { BookDef, ChapterDef, ChapterSummary, NoteData } from '../engine/types'
+import { elNodes, lingua, markPara } from '../i18n/lingua'
 import { h, portraitHtml, typo } from './dom'
+
+/** Строка по-гречески (слова с подсказками) с мелким русским подлинником под ней — или по-русски. */
+function bi(ru: string, cls = 'bi-ru'): Node[] {
+  const t = lingua.tr(ru)
+  if (!t) return [document.createTextNode(typo(ru))]
+  return [h('span', { lang: 'el' }, elNodes(t)), h('span', { class: cls, lang: 'ru' }, typo(ru))]
+}
 
 export class Overlays {
   readonly el = h('div', { class: 'overlays' })
@@ -73,7 +81,10 @@ export function chapterCard(ov: Overlays, ch: ChapterDef, onBegin: () => void): 
       'div',
       { class: 'card-text' },
       h('div', { class: 'card-kicker' }, `Глава ${ch.num}`),
-      h('h1', { class: 'card-title' }, typo(ch.title)),
+      h('h1', { class: 'card-title' }, bi(ch.title, 'card-ru')),
+      lingua.el && !lingua.hasChapter(ch.id)
+        ? h('p', { class: 'card-note' }, 'Эта глава ещё не переведена на греческий — текст будет по-русски.')
+        : null,
       h('button', { class: 'btn btn-red', type: 'button', autofocus: true }, 'Читать'),
     ),
   )
@@ -102,7 +113,7 @@ export function chapterSummary(
   for (const d of s.decisions) {
     list.append(
       d.ok
-        ? h('li', { class: 'ok' }, h('span', { class: 'mark' }, '✓'), h('div', null, h('p', { class: 'v-book' }, typo(d.canon))))
+        ? h('li', { class: 'ok' }, h('span', { class: 'mark' }, '✓'), h('div', null, h('p', { class: 'v-book' }, bi(d.canon))))
         : h(
             'li',
             { class: 'no' },
@@ -110,8 +121,8 @@ export function chapterSummary(
             h(
               'div',
               null,
-              h('p', { class: 'v-you' }, h('b', null, 'Вы: '), typo(d.pick)),
-              h('p', { class: 'v-book' }, h('b', null, 'В романе: '), typo(d.canon)),
+              h('p', { class: 'v-you' }, h('b', null, 'Вы: '), bi(d.pick)),
+              h('p', { class: 'v-book' }, h('b', null, 'В романе: '), bi(d.canon)),
             ),
           ),
     )
@@ -120,7 +131,7 @@ export function chapterSummary(
   const body = sheet(
     'summary',
     h('div', { class: 'kicker' }, `Глава ${ch.num} прочитана`),
-    h('h2', null, typo(ch.title)),
+    h('h2', null, bi(ch.title, 'card-ru')),
     h(
       'div',
       { class: 'score' },
@@ -204,8 +215,11 @@ export function notebook(ov: Overlays, book: BookDef, game: Game): void {
     h(
       'article',
       { class: 'note' },
-      h('h3', null, typo(n.title)),
-      n.text.map((t) => h('p', null, typo(t))),
+      h('h3', null, bi(n.title)),
+      n.text.map((t) => {
+        const tr = lingua.nodes(t)
+        return markPara(h('p', null, tr.nodes), t, tr.el)
+      }),
       h('div', { class: 'note-src' }, chapterName(n.ch)),
     )
   const draw = () => {
@@ -234,13 +248,16 @@ export function notebook(ov: Overlays, book: BookDef, game: Game): void {
     if (!mine.length) {
       list.append(h('p', { class: 'empty' }, 'Здесь пока пусто. Осматривайтесь по сторонам: всё, что описано в романе, можно найти и записать.'))
     } else if (active === 'фразы') {
-      list.append(h('ul', { class: 'phrases' }, mine.map((n) => h('li', null, h('b', null, typo(n.title)), h('span', null, chapterName(n.ch))))))
+      list.append(h('ul', { class: 'phrases' }, mine.map((n) => h('li', null, h('b', null, bi(n.title)), h('span', null, chapterName(n.ch))))))
     } else {
       for (const n of mine) list.append(renderNote(n))
     }
     list.scrollTop = 0
   }
   draw()
+  // по-гречески: перевод записей из прошлых глав подгружается — перерисовать, когда придёт
+  const off = lingua.subscribe(draw)
+  void lingua.want([...new Set(notes.map((n) => n.ch))])
 
   const hero = book.speakers.ipp
   ov.show(
@@ -263,7 +280,7 @@ export function notebook(ov: Overlays, book: BookDef, game: Game): void {
       tabs,
       list,
     ),
-    { cls: 'ovl-notebook' },
+    { cls: 'ovl-notebook', onClose: off },
   )
 }
 
@@ -291,7 +308,12 @@ export function chapters(
           'button',
           { class: 'toc-item' + (ch.id === info.current ? ' cur' : ''), type: 'button', onclick: () => onPick(ch) },
           h('span', { class: 'toc-num' }, ch.num),
-          h('span', { class: 'toc-main' }, h('span', { class: 'toc-title' }, typo(ch.title)), ch.desc ? h('span', { class: 'toc-desc' }, typo(ch.desc)) : null),
+          h(
+            'span',
+            { class: 'toc-main' },
+            h('span', { class: 'toc-title' }, typo(ch.title), lingua.el && lingua.hasChapter(ch.id) ? h('span', { class: 'toc-el', title: 'Переведена на греческий' }, 'ελ') : null),
+            ch.desc ? h('span', { class: 'toc-desc' }, typo(ch.desc)) : null,
+          ),
           h('span', { class: 'toc-state' }, done ? 'прочитана' : ch.id === info.current ? 'читается' : 'читать'),
         ),
       ),
@@ -329,6 +351,63 @@ export interface MenuActions {
 
 export function applySettings(s: Settings): void {
   document.documentElement.dataset.text = s.textSize
+  lingua.set(s.lang, s.ruUnder)
+}
+
+/** Переключатель «Русский / Ελληνικά» и «подлинник под абзацами» (для меню и заставки). */
+export function langControls(onChange?: () => void, compact = false): HTMLElement | null {
+  if (!lingua.offered) return null
+  const settings = loadSettings()
+  const box = h('div', { class: 'lang-set' })
+  const draw = () => {
+    box.innerHTML = ''
+    const seg = h('div', { class: 'seg', role: 'group', 'aria-label': 'Язык текста' })
+    for (const [id, label] of [
+      ['ru', 'Русский'],
+      ['el', 'Ελληνικά'],
+    ] as const) {
+      seg.append(
+        h(
+          'button',
+          {
+            class: 'seg-b seg-w' + (settings.lang === id ? ' on' : ''),
+            type: 'button',
+            lang: id,
+            'aria-pressed': settings.lang === id ? 'true' : 'false',
+            onclick: () => {
+              settings.lang = id
+              saveSettings(settings)
+              applySettings(settings)
+              draw()
+              onChange?.()
+            },
+          },
+          label,
+        ),
+      )
+    }
+    box.append(h('div', { class: 'set-row' }, h('span', null, 'Язык текста'), seg))
+    if (settings.lang === 'el' && !compact) {
+      const cb = h('input', { type: 'checkbox' }) as HTMLInputElement
+      cb.checked = settings.ruUnder
+      cb.addEventListener('change', () => {
+        settings.ruUnder = cb.checked
+        saveSettings(settings)
+        applySettings(settings)
+      })
+      box.append(
+        h('label', { class: 'set-chk' }, cb, h('span', null, 'Русский подлинник под каждым абзацем')),
+        h(
+          'p',
+          { class: 'set-hint' },
+          'Для изучения греческого: наведите мышь на слово — появится перевод; на телефоне коснитесь слова. ' +
+            'В подсказке — словарная форма, «Абзац по-русски» и, если в системе есть греческий голос, «Произнести».',
+        ),
+      )
+    }
+  }
+  draw()
+  return box
 }
 
 export function menu(ov: Overlays, book: BookDef, act: MenuActions): void {
@@ -383,6 +462,7 @@ export function menu(ov: Overlays, book: BookDef, act: MenuActions): void {
         item('На заставку', act.toTitle),
       ),
       h('div', { class: 'set-row' }, h('span', null, 'Размер текста'), sizeRow),
+      langControls(),
     ),
     { cls: 'ovl-menu' },
   )
@@ -499,6 +579,17 @@ export function about(ov: Overlays, book: BookDef): void {
           '(электронная публикация — Викитека). Роман находится в общественном достоянии. ' +
           'Каждая строка сценария автоматически сверяется с этим текстом при сборке игры.',
       ),
+      lingua.offered ? h('h3', null, 'Греческий язык') : null,
+      lingua.offered
+        ? h(
+            'p',
+            null,
+            'В меню можно переключить текст на новогреческий — для тех, кто учит язык. Наведите мышь на слово (на телефоне — коснитесь), ' +
+              'и появится его перевод в этом месте и словарная форма; щелчок закрепляет подсказку, в ней — подлинник абзаца по-русски и, ' +
+              'если в системе есть греческий голос, произношение. Перевод на греческий сделан для этой игры — это не издательский перевод; ' +
+              'дословно сверяется с романом только русский текст.',
+          )
+        : null,
       h('h3', null, 'Управление'),
       h('p', null, 'Пробел или касание — дальше. Цифры — варианты ответа. N — записная книжка, S — сохранить, Esc — меню. Картинку можно двигать.'),
       h('h3', null, 'Сохранение'),

@@ -32,9 +32,13 @@ export const browserStore: SaveStore = {
 
 export interface Settings {
   textSize: 's' | 'm' | 'l'
+  /** Язык текста: русский подлинник или греческий перевод с подсказками (для изучения языка). */
+  lang: 'ru' | 'el'
+  /** В греческом режиме — русский подлинник под каждым абзацем. */
+  ruUnder: boolean
 }
 
-const defaults: Settings = { textSize: 'm' }
+const defaults: Settings = { textSize: 'm', lang: 'ru', ruUnder: false }
 
 export function loadSettings(): Settings {
   try {

@@ -2,6 +2,7 @@
 // Два способа показа: объёмная декорация (WebGL) и — запасной — плоская иллюстрация (SVG).
 
 import type { BookDef, SceneDef, UIChoice, ViewState } from '../engine/types'
+import { lingua } from '../i18n/lingua'
 import type { Diorama, Scene3D, Style3D } from '../stage3d/diorama'
 import type { V3 } from '../stage3d/kit'
 import { frames } from '../frame'
@@ -184,7 +185,7 @@ export class Stage {
     this.camName = view.cam || 'wide'
     this.tempName = null
     this.clockEl.hidden = !view.clock
-    this.clockEl.textContent = view.clock ?? ''
+    this.clockEl.textContent = view.clock ? lingua.text(view.clock) : ''
     this.holder.classList.toggle('blurred', view.flags.blur === '1')
 
     if (def3) {
@@ -555,7 +556,7 @@ export class Stage {
       'button',
       { class: 'hot', type: 'button', 'aria-label': `Осмотреть: ${c.text}`, onclick: () => this.onHot?.(c.index) },
       h('i'),
-      h('span', { class: 'lbl' }, c.text),
+      h('span', { class: 'lbl', lang: lingua.tr(c.text) ? 'el' : null }, lingua.text(c.text)),
     )
   }
 
@@ -635,10 +636,20 @@ export class Stage {
     this.speakerEl.innerHTML = ''
     if (!faces[id!]) this.wantFaces([id!])
     if (sp.portrait || faces[id!]) this.speakerEl.append(h('div', { class: 'pic', html: portraitHtml(id!, sp.portrait) }))
-    this.speakerEl.append(h('div', { class: 'name' }, sp.name))
+    this.speakerEl.append(h('div', { class: 'name' }, lingua.name(sp.name)))
     this.speakerEl.classList.remove('pop')
     void this.speakerEl.offsetWidth
     this.speakerEl.classList.add('pop')
+  }
+
+  /** Сменился язык текста: переписать подписи на картинке (часы, имя говорящего, метки предметов). */
+  relabel(): void {
+    const v = this.lastView
+    if (v) this.clockEl.textContent = v.clock ? lingua.text(v.clock) : ''
+    const id = this.speaker
+    this.speaker = null
+    this.setSpeaker(id)
+    this.setHotspots(this.lastHots)
   }
 
   toast(kind: 'note' | 'meter' | 'unlock', title: string, text: string): void {

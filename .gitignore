@@ -7,3 +7,4 @@ Thumbs.db
 *.log
 .qa/
 .claude/worktrees/
+books/*/i18n/*.generated/

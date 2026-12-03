@@ -1,0 +1,491 @@
+// Перевод «живой книги» на новогреческий (режим «Ελληνικά»): строки сценария → перевод с подсказками к словам.
+//
+//   node scripts/i18n.mjs extract [ch1 ch2 …]  — создать/обновить заготовки i18n/el/chNN.txt (новые строки — с пустым «el:»)
+//   node scripts/i18n.mjs check [ch1 …]        — проверить переводы: строки переведены, разметка цела, у каждого слова есть подсказка
+//   node scripts/i18n.mjs missing chN           — слова главы без подсказки — заготовка для словаря lex/chNN.txt
+//   node scripts/i18n.mjs build [--dev]         — собрать данные для игры: books/<книга>/i18n/el.generated/*.json
+//                                                 (без --dev — только главы из i18n/el/ready.txt, и у них не должно быть дыр)
+//
+// Файлы перевода (books/<книга>/i18n/el/):
+//   README.md   — правила перевода и формат (для переводчика)
+//   book.txt    — имена говорящих и заголовки глав (ru: / el:)
+//   chNN.txt    — строки главы: «ru:» — ключ, как в игре (не менять), «el:» — перевод; {слова|подсказка} — подсказка к месту
+//   lex/*.txt   — словарь форм: «форма = перевод формы | лемма = перевод леммы» (лемма — если форма от неё отличается)
+//   ready.txt   — главы, перевод которых вышел (по одной на строке: ch1)
+
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, rmSync } from 'node:fs'
+import { join } from 'node:path'
+import { createServer } from 'vite'
+import { ROOT, listBooks } from './ink-compile.mjs'
+
+const LANG = 'el'
+const [cmd = 'check', ...args] = process.argv.slice(2)
+const DEV = args.includes('--dev')
+const only = args.filter((a) => !a.startsWith('--'))
+
+const nn = (id) => String(Number(id.replace(/\D/g, ''))).padStart(2, '0')
+const norm = (s) => s.replace(/\s+/g, ' ').trim()
+
+// ───────────── строки сценария главы (из скомпилированного ink) ─────────────
+
+/**
+ * Все строки, которые игрок может увидеть в главе: текст, реплики, вывески, выборы, подписи мест и часов,
+ * заголовки записей и крылатые фразы. Порядок — как в файле сценария.
+ */
+function chapterStrings(json, knot, book, inkSource) {
+  const root = json.root
+  const named = root[root.length - 1] ?? {}
+  const top = named[knot]
+  if (!top) return []
+  const out = []
+  const seen = new Map()
+  const add = (key, info) => {
+    key = norm(key)
+    if (!key) return
+    const prev = seen.get(key)
+    if (prev) {
+      // одна и та же строка и как выбор, и как текст — подсказываем полнее
+      if (!prev.kinds.includes(info.kind)) prev.kinds.push(info.kind)
+      return
+    }
+    const e = { key, kinds: [info.kind], who: info.who, g: info.g, order: out.length }
+    seen.set(key, e)
+    out.push(e)
+  }
+
+  let buf = ''
+  let lineTags = []
+  let inTag = false
+  let tagBuf = ''
+  let inStr = false
+  let strBuf = ''
+  let strParts = []
+  let strTags = []
+
+  const onTag = (raw, inChoice) => {
+    const t = raw.trim()
+    if (inChoice) {
+      strTags.push(t)
+      return
+    }
+    lineTags.push(t)
+    const m = /^(scene|clock|note|quote):\s*(.*)$/.exec(t)
+    if (!m) return
+    const [, k, v] = m
+    if (k === 'scene') {
+      const semi = v.indexOf(';')
+      const id = (semi < 0 ? v : v.slice(0, semi)).trim().split(/\s+/)[0]
+      const cap = semi < 0 ? '' : v.slice(semi + 1).trim()
+      const title = cap || book.scenes[id]?.title || ''
+      if (title && title !== '-') add(title, { kind: 'scene' })
+    } else if (k === 'clock') add(v, { kind: 'clock' })
+    else if (k === 'note') {
+      const slash = v.indexOf('/')
+      add(slash < 0 ? v : v.slice(slash + 1), { kind: 'note' })
+    } else add(v, { kind: 'quote' })
+  }
+  const flush = () => {
+    let text = buf.trim()
+    buf = ''
+    const tags = lineTags
+    lineTags = []
+    if (!text) return
+    let who
+    const m = /^@([a-z0-9_]+):\s*/i.exec(text)
+    if (m) {
+      who = m[1]
+      text = text.slice(m[0].length)
+    }
+    const kind = tags.includes('sign') ? 'sign' : tags.includes('verse') ? 'verse' : who ? 's' : 'n'
+    add(text, { kind, who, g: tags.includes('g') })
+  }
+  const visit = (arr) => {
+    for (const x of arr) {
+      if (typeof x === 'string') {
+        if (x === '#') {
+          inTag = true
+          tagBuf = ''
+        } else if (x === '/#') {
+          inTag = false
+          onTag(tagBuf, inStr)
+        } else if (x.startsWith('^')) {
+          if (inTag) tagBuf += x.slice(1)
+          else if (inStr) strBuf += x.slice(1)
+          else buf += x.slice(1)
+        } else if (x === 'str') {
+          inStr = true
+          strBuf = ''
+        } else if (x === '/str') {
+          inStr = false
+          strParts.push(strBuf)
+        } else if (x === '\n') flush()
+        else if (x === 'ev' || x === '/ev') {
+          if (x === 'ev') {
+            strParts = []
+            strTags = []
+          }
+        } else {
+          // любая другая команда (сравнение, логика): строки до неё — не подпись выбора
+          strParts = []
+          strTags = []
+        }
+      } else if (Array.isArray(x)) visit(x)
+      else if (x && typeof x === 'object') {
+        if ('*' in x) {
+          const label = strParts.join('').trim()
+          if (label) {
+            const kind = strTags.some((t) => t.startsWith('hot:')) ? 'hot' : strTags.includes('next') ? 'next' : strTags.includes('think') ? 'think' : 'choice'
+            add(label, { kind })
+          }
+          strParts = []
+          strTags = []
+        } else if ('VAR=' in x || 'temp=' in x || 'VAR?' in x || 'CNT?' in x) {
+          strParts = []
+          strTags = []
+        } else {
+          for (const v of Object.values(x)) if (Array.isArray(v)) visit(v)
+        }
+      }
+    }
+  }
+  visit(top)
+  flush()
+
+  // порядок — как в файле сценария (по первому появлению); чего в файле нет — рядом с соседом по дереву
+  let last = 0
+  for (const e of out) {
+    const at = inkSource.indexOf(e.key)
+    e.pos = at >= 0 ? at : last + 0.5
+    if (at >= 0) last = at
+  }
+  out.sort((a, b) => a.pos - b.pos || a.order - b.order)
+  return out
+}
+
+// ───────────── файлы перевода ─────────────
+
+const OBSOLETE = '# ── больше нет в игре (перевод можно взять отсюда) ──'
+
+/** ru → el из файла «ru: … / el: …»; после строки OBSOLETE — старое (в игру не идёт). */
+function readPairs(file) {
+  const pairs = new Map()
+  const old = new Map()
+  if (!existsSync(file)) return { pairs, old, exists: false, errors: [] }
+  const errors = []
+  let ru = null
+  let target = pairs
+  readFileSync(file, 'utf8')
+    .split(/\r?\n/)
+    .forEach((line, i) => {
+      if (line.startsWith(OBSOLETE)) target = old
+      if (line.startsWith('ru:')) {
+        if (ru !== null) errors.push(`${i + 1}: «ru:» без «el:»`)
+        ru = norm(line.slice(3))
+      } else if (line.startsWith('el:')) {
+        if (ru === null) errors.push(`${i + 1}: «el:» без «ru:»`)
+        else {
+          if (target.has(ru) && target === pairs) errors.push(`${i + 1}: строка повторяется: «${ru.slice(0, 60)}»`)
+          target.set(ru, line.slice(3).trim())
+        }
+        ru = null
+      } else if (line.trim() && !line.startsWith('#')) errors.push(`${i + 1}: строка не начинается с «ru:», «el:» или «#»`)
+    })
+  if (ru !== null) errors.push('в конце файла «ru:» без «el:»')
+  return { pairs, old, exists: true, errors }
+}
+
+const KIND_NOTE = {
+  choice: 'выбор игрока',
+  think: 'выбор: мысль',
+  hot: 'предмет для осмотра',
+  next: 'кнопка «дальше»',
+  scene: 'подпись места',
+  clock: 'дата и время',
+  note: 'заголовок записи в книжке',
+  quote: 'крылатая фраза (кусок строки)',
+  sign: 'вывеска/табличка: строки через « / »',
+  verse: 'стихи: строки через « / »',
+}
+
+function writeTemplate(file, title, entries, speakers, prev) {
+  const lines = [
+    `# ${title} — перевод на новогреческий для режима «Ελληνικά».`,
+    '# Правила — README.md рядом. «ru:» — строка, как в игре (не менять!), «el:» — перевод; {слова|подсказка} — подсказка к месту.',
+    '',
+  ]
+  for (const e of entries) {
+    const notes = []
+    if (e.kinds.includes('s') && e.who) notes.push(`говорит: ${speakers[e.who]?.name ?? e.who}`)
+    for (const k of e.kinds) if (KIND_NOTE[k]) notes.push(KIND_NOTE[k])
+    if (e.g) notes.push('дописано для игры (не из романа)')
+    if (notes.length) lines.push(`# ${notes.join(' · ')}`)
+    lines.push(`ru: ${e.key}`, `el: ${prev.pairs.get(e.key) ?? prev.old.get(e.key) ?? ''}`, '')
+  }
+  const keys = new Set(entries.map((e) => e.key))
+  const gone = [...prev.pairs, ...prev.old].filter(([k, v]) => !keys.has(k) && v)
+  if (gone.length) {
+    lines.push(OBSOLETE, '')
+    const done = new Set()
+    for (const [k, v] of gone) {
+      if (done.has(k)) continue
+      done.add(k)
+      lines.push(`ru: ${k}`, `el: ${v}`, '')
+    }
+  }
+  writeFileSync(file, lines.join('\n'), 'utf8')
+}
+
+/** Словарь форм: все lex/*.txt (сначала lex/names.txt, затем главы по порядку; первая запись слова — главная). */
+function readLexicon(dir, T) {
+  const lex = {}
+  const where = {}
+  const errors = []
+  const ldir = join(dir, 'lex')
+  if (!existsSync(ldir)) return { lex, where, errors }
+  const files = readdirSync(ldir)
+    .filter((f) => f.endsWith('.txt'))
+    .sort((a, b) => (a === 'names.txt' ? -1 : b === 'names.txt' ? 1 : a.localeCompare(b)))
+  for (const f of files) {
+    readFileSync(join(ldir, f), 'utf8')
+      .split(/\r?\n/)
+      .forEach((line, i) => {
+        const s = line.trim()
+        if (!s || s.startsWith('#')) return
+        const eq = s.indexOf(' = ')
+        if (eq < 0) {
+          errors.push(`lex/${f}:${i + 1}: нет « = »: ${s.slice(0, 60)}`)
+          return
+        }
+        const form = T.lexKey(s.slice(0, eq).trim())
+        const rest = s.slice(eq + 3)
+        const bar = rest.indexOf(' | ')
+        const gloss = (bar < 0 ? rest : rest.slice(0, bar)).trim()
+        let lemma = ''
+        let lemmaGloss = ''
+        if (bar >= 0) {
+          const lp = rest.slice(bar + 3)
+          const leq = lp.indexOf(' = ')
+          if (leq < 0) errors.push(`lex/${f}:${i + 1}: после « | » нужно «лемма = перевод»`)
+          else {
+            lemma = lp.slice(0, leq).trim()
+            lemmaGloss = lp.slice(leq + 3).trim()
+          }
+        }
+        if (!gloss) errors.push(`lex/${f}:${i + 1}: пустой перевод у «${form}»`)
+        if (/\|/.test(gloss) || /\|/.test(lemmaGloss)) errors.push(`lex/${f}:${i + 1}: лишняя «|»`)
+        if (lex[form]) return
+        lex[form] = [gloss, lemma && T.lexKey(lemma) !== form ? lemma : '', lemma && T.lexKey(lemma) !== form ? lemmaGloss : ''].join('|').replace(/\|+$/, '')
+        where[form] = f
+      })
+  }
+  return { lex, where, errors }
+}
+
+// ───────────── проверка главы ─────────────
+
+function checkChapter(T, ch, entries, file, lexicon, deacc) {
+  const { pairs, exists, errors } = readPairs(file)
+  const problems = [...errors.map((e) => `${file.split(/[\\/]/).pop()}:${e}`)]
+  const missingLines = []
+  const words = new Map() // форма без подсказки → пример
+  let done = 0
+  if (!exists) return { exists, done, total: entries.length, problems, missingLines, words }
+  for (const e of entries) {
+    const el = pairs.get(e.key)
+    if (!el) {
+      missingLines.push(e.key)
+      continue
+    }
+    done++
+    for (const err of T.markupErrors(el)) problems.push(`«${e.key.slice(0, 50)}…»: ${err}`)
+    const text = T.plain(el)
+    if (/[А-Яа-яЁё]/.test(text)) problems.push(`в переводе остались русские буквы: «${text.slice(0, 70)}»`)
+    if (e.kinds.includes('sign') || e.kinds.includes('verse')) {
+      const a = e.key.split(' / ').length
+      const b = text.split(' / ').length
+      if (a !== b) problems.push(`вывеска/стихи: в оригинале ${a} строк через « / », в переводе ${b}: «${e.key.slice(0, 40)}»`)
+    }
+    for (const seg of T.parseMarkup(el)) {
+      if (seg.g) continue
+      for (const tok of T.tokens(seg.t)) {
+        if (!tok.word || !T.isGreek(tok.t)) continue
+        if (T.lookup(lexicon, deacc, tok.t)) continue
+        const k = T.lexKey(tok.t)
+        if (!words.has(k)) words.set(k, text)
+      }
+    }
+  }
+  return { exists, done, total: entries.length, problems, missingLines, words }
+}
+
+// ───────────── сборка данных для игры ─────────────
+
+function packFor(T, plainTexts, lexicon, deacc, lines) {
+  const lex = {}
+  for (const s of plainTexts) {
+    for (const tok of T.tokens(s)) {
+      if (!tok.word || !T.isGreek(tok.t)) continue
+      const k = T.lexKey(tok.t)
+      if (lex[k]) continue
+      let v = lexicon[k]
+      if (!v && T.isCaps(tok.t)) {
+        const kk = deacc.get(T.deaccent(k))
+        if (kk) v = lexicon[kk]
+      }
+      if (v) lex[k] = v
+    }
+  }
+  return { lines, lex }
+}
+
+// ───────────── главное ─────────────
+
+async function run(vite, bookId) {
+  const T = await vite.ssrLoadModule('/src/i18n/eltext.ts')
+  const { book } = await vite.ssrLoadModule(`/books/${bookId}/book.ts`)
+  const json = JSON.parse(readFileSync(join(ROOT, 'books', bookId, 'story.generated.json'), 'utf8')).ink
+  const dir = join(ROOT, 'books', bookId, 'i18n', LANG)
+  const genDir = join(ROOT, 'books', bookId, 'i18n', `${LANG}.generated`)
+  const chapters = [...book.chapters, ...(book.drafts ?? [])].filter((c, i, a) => a.findIndex((x) => x.id === c.id) === i)
+  const onlyCh = only.filter((id) => id !== 'book')
+  const pick = onlyCh.length ? chapters.filter((c) => onlyCh.includes(c.id)) : only.length ? [] : chapters
+  const withBook = !only.length || only.includes('book')
+  if (onlyCh.length && pick.length !== onlyCh.length) {
+    console.error(`нет таких глав: ${onlyCh.filter((id) => !chapters.some((c) => c.id === id)).join(', ')}`)
+    return false
+  }
+  const inkFile = (ch) => join(ROOT, 'books', bookId, 'story', `ch${nn(ch.id)}.ink`)
+  const entriesOf = (ch) => chapterStrings(json, ch.knot, book, existsSync(inkFile(ch)) ? readFileSync(inkFile(ch), 'utf8') : '')
+  const chFile = (ch) => join(dir, `ch${nn(ch.id)}.txt`)
+  const readyFile = join(dir, 'ready.txt')
+  const ready = existsSync(readyFile)
+    ? readFileSync(readyFile, 'utf8')
+        .split(/\r?\n/)
+        .map((s) => s.trim())
+        .filter((s) => s && !s.startsWith('#'))
+    : []
+
+  // книга: имена говорящих и заголовки глав
+  const bookEntries = () => {
+    const names = [...new Set(Object.values(book.speakers).map((s) => s.name).filter(Boolean))].map((n) => ({ key: n, kinds: ['name'] }))
+    const titles = chapters.flatMap((c) => [{ key: c.title, kinds: ['title'] }])
+    const parts = [...new Set(chapters.map((c) => c.part))].map((p) => ({ key: p, kinds: ['part'] }))
+    const seen = new Set()
+    return [...titles, ...parts, ...names].filter((e) => (seen.has(e.key) ? false : (seen.add(e.key), true)))
+  }
+
+  if (cmd === 'extract') {
+    mkdirSync(join(dir, 'lex'), { recursive: true })
+    for (const ch of pick) {
+      const file = chFile(ch)
+      const entries = entriesOf(ch)
+      writeTemplate(file, `Глава ${ch.num}. ${ch.title}`, entries, book.speakers, readPairs(file))
+      const prev = readPairs(file)
+      const empty = entries.filter((e) => !prev.pairs.get(e.key)).length
+      console.log(`  ${ch.id}: строк ${entries.length}, без перевода ${empty} → ${file.slice(ROOT.length + 1)}`)
+    }
+    if (withBook) {
+      const file = join(dir, 'book.txt')
+      const prev = readPairs(file)
+      const ents = bookEntries()
+      const lines = ['# Имена говорящих (на ярлыке над репликой), заголовки глав и частей. Правила — README.md.', '']
+      for (const e of ents) {
+        lines.push(`# ${e.kinds[0] === 'name' ? 'имя говорящего' : e.kinds[0] === 'part' ? 'часть романа' : 'заголовок главы'}`)
+        lines.push(`ru: ${e.key}`, `el: ${prev.pairs.get(e.key) ?? ''}`, '')
+      }
+      writeFileSync(file, lines.join('\n'), 'utf8')
+      console.log(`  книга: строк ${ents.length} → ${file.slice(ROOT.length + 1)}`)
+    }
+    return true
+  }
+
+  const { lex: lexicon, errors: lexErrors } = readLexicon(dir, T)
+  const deacc = T.deaccentIndex(lexicon)
+  let ok = true
+  for (const e of lexErrors) {
+    console.log(`  ✗ ${e}`)
+    ok = false
+  }
+
+  const bookFile = join(dir, 'book.txt')
+  const bookCheck = () => checkChapter(T, { num: 'книга' }, bookEntries(), bookFile, lexicon, deacc)
+
+  if (cmd === 'missing') {
+    const show = (title, r) => {
+      console.log(`# ${title}: слов без подсказки ${r.words.size}. Формат: «форма = перевод формы | лемма = перевод леммы» (лемма — если форма другая)`)
+      for (const [w, ex] of r.words) console.log(`${w} =                # ${ex.length > 90 ? ex.slice(0, 90) + '…' : ex}`)
+      if (r.missingLines.length) console.log(`# без перевода строк: ${r.missingLines.length}`)
+    }
+    for (const ch of pick) show(`Глава ${ch.num}`, checkChapter(T, ch, entriesOf(ch), chFile(ch), lexicon, deacc))
+    if (only.includes('book')) show('Книга (имена и заголовки)', bookCheck())
+    return true
+  }
+
+  if (cmd === 'check' || cmd === 'build') {
+    if (cmd === 'build') {
+      rmSync(genDir, { recursive: true, force: true })
+      mkdirSync(genDir, { recursive: true })
+    }
+    const shipped = []
+    for (const ch of pick) {
+      const r = checkChapter(T, ch, entriesOf(ch), chFile(ch), lexicon, deacc)
+      if (!r.exists) continue
+      const isReady = ready.includes(ch.id)
+      const complete = !r.problems.length && !r.missingLines.length && !r.words.size
+      const state = complete ? 'готова' : isReady ? 'ВЫШЛА, НО С ДЫРАМИ' : 'в работе'
+      console.log(`  Глава ${ch.num}: переведено строк ${r.done} из ${r.total} · слов без подсказки ${r.words.size} · замечаний ${r.problems.length} — ${state}`)
+      for (const p of r.problems.slice(0, 30)) console.log(`      ✗ ${p}`)
+      if (r.problems.length > 30) console.log(`      … и ещё ${r.problems.length - 30}`)
+      if (r.missingLines.length && (isReady || cmd === 'check')) for (const m of r.missingLines.slice(0, 8)) console.log(`      нет перевода: «${m.slice(0, 80)}»`)
+      if (r.words.size && (isReady || cmd === 'check')) console.log(`      без подсказки: ${[...r.words.keys()].slice(0, 20).join(', ')}${r.words.size > 20 ? ' …' : ''}`)
+      if (isReady && !complete) ok = false
+      if (r.problems.length) ok = ok && !isReady
+      if (cmd === 'build' && (isReady || DEV)) {
+        const { pairs } = readPairs(chFile(ch))
+        const lines = {}
+        for (const [k, v] of pairs) if (v) lines[k] = v
+        const pack = packFor(T, Object.values(lines).map((v) => T.plain(v)), lexicon, deacc, lines)
+        writeFileSync(join(genDir, `${ch.id}.json`), JSON.stringify(pack), 'utf8')
+        shipped.push(ch.id)
+      }
+    }
+    for (const id of ready) if (!chapters.some((c) => c.id === id)) console.log(`  ✗ ready.txt: нет главы «${id}»`)
+    // книга: имена и заголовки
+    const bfile = bookFile
+    if (existsSync(bfile) && withBook) {
+      const { pairs, errors } = readPairs(bfile)
+      for (const e of errors) console.log(`  ✗ book.txt:${e}`)
+      const r = bookCheck()
+      console.log(`  Книга (имена и заголовки): переведено ${r.done} из ${r.total} · слов без подсказки ${r.words.size} · замечаний ${r.problems.length}`)
+      if (cmd === 'check') for (const p of r.problems.slice(0, 20)) console.log(`      ✗ ${p}`)
+      if (cmd === 'build') {
+        const lines = {}
+        for (const [k, v] of pairs) if (v) lines[k] = v
+        writeFileSync(join(genDir, 'book.json'), JSON.stringify(packFor(T, Object.values(lines).map((v) => T.plain(v)), lexicon, deacc, lines)), 'utf8')
+      }
+    }
+    if (cmd === 'build') console.log(`  в игру: ${shipped.length ? shipped.join(', ') : 'ни одной главы'} → ${genDir.slice(ROOT.length + 1)}`)
+    return ok
+  }
+
+  console.error(`неизвестная команда «${cmd}»: extract | check | missing | build`)
+  return false
+}
+
+const vite = await createServer({
+  root: ROOT,
+  logLevel: 'error',
+  appType: 'custom',
+  server: { middlewareMode: true, hmr: false, watch: null, ws: false },
+  optimizeDeps: { noDiscovery: true, include: [] },
+})
+let ok = true
+try {
+  for (const bookId of listBooks()) {
+    if (!existsSync(join(ROOT, 'books', bookId, 'i18n', LANG)) && cmd !== 'extract') continue
+    ok = (await run(vite, bookId)) && ok
+  }
+} finally {
+  await vite.close()
+}
+process.exit(ok ? 0 : 1)

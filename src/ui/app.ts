@@ -3,6 +3,7 @@
 import { Game } from '../engine/game'
 import { browserStore, loadSettings } from '../engine/store'
 import type { BookDef, ChapterDef, StoryData } from '../engine/types'
+import { glossEscape, initGloss, lingua } from '../i18n/lingua'
 import { h } from './dom'
 import * as ovl from './overlays'
 import { PlayScreen, type PlayHost } from './play'
@@ -10,7 +11,9 @@ import { warmup } from './stage'
 import { TitleScreen } from './title'
 
 export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
+  lingua.setBook(book)
   ovl.applySettings(loadSettings())
+  initGloss()
   let data: StoryData
   try {
     const res = await fetch(book.storyUrl)
@@ -33,7 +36,8 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
     openMenu: () => openMenu(),
     openNotebook,
     openSave: () => openSave(),
-    chapterCard: (ch, onBegin) => ovl.chapterCard(ov, ch, onBegin),
+    // заставка главы — когда подгрузился её перевод (греческий режим): заголовок уже по-гречески
+    chapterCard: (ch, onBegin) => void lingua.want([ch.id]).then(() => ovl.chapterCard(ov, ch, onBegin)),
     chapterSummary: (ch, s) =>
       ovl.chapterSummary(ov, book, game, ch, s, {
         next: () => {
@@ -171,6 +175,7 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
 
   window.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
+      if (glossEscape()) return
       if (!ov.escape() && screen === 'play') openMenu()
       return
     }

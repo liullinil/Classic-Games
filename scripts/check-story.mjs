@@ -86,6 +86,8 @@ async function checkBook(vite, bookId) {
     let notesMax = 0
     /** прохождение «по роману»: сколько знаков из книги и сколько дописано */
     const byBook = { book: 0, game: 0 }
+    /** всё, что игрок видит на экране (для сверки с файлом перевода i18n/el) */
+    const shown = new Set()
 
     for (let run = 0; run < RUNS; run++) {
       const rnd = prng(run * 7919 + chNum * 104729 + 17)
@@ -100,6 +102,7 @@ async function checkBook(vite, bookId) {
           scene = view.scene
         },
         line(e) {
+          shown.add(e.t)
           if (['n', 's', 'sign', 'verse'].includes(e.k)) {
             if (run === 0) byBook[e.g ? 'game' : 'book'] += e.t.length
             const prev = seen.get(e.t)
@@ -109,11 +112,13 @@ async function checkBook(vite, bookId) {
         },
         view(view) {
           scene = view.scene
+          if (view.clock) shown.add(view.clock)
         },
         fx() {},
         choices(list) {
           pending = list
           waiting = false
+          for (const c of list) shown.add(c.text)
           const def = scene ? book.scenes[scene] : null
           for (const c of list) {
             if (c.kind === 'hot' && !def?.hotspots[c.hot]) fail(`в сцене «${scene}» нет предмета «${c.hot}» (выбор «${c.text}»)`)
@@ -124,7 +129,9 @@ async function checkBook(vite, bookId) {
           waiting = true
           pending = null
         },
-        note() {},
+        note(n) {
+          shown.add(n.title)
+        },
         meter() {},
         unlock() {},
         chapterStart() {},
@@ -197,6 +204,18 @@ async function checkBook(vite, bookId) {
         const wrong = game.decisions.filter((d) => d.ch === ch.id && !d.ok)
         for (const d of wrong) fail(`глава ${ch.num}: прохождение «по роману» разошлось с романом: «${d.canon}»`)
       }
+    }
+
+    // ── перевод (i18n/el): всё, что игрок видит, должно быть в файле перевода главы ──
+    const elFile = join(ROOT, 'books', bookId, 'i18n', 'el', `ch${String(chNum).padStart(2, '0')}.txt`)
+    if (existsSync(elFile)) {
+      const keys = new Set()
+      for (const l of readFileSync(elFile, 'utf8').split(/\r?\n/)) {
+        if (l.startsWith('# ── больше нет в игре')) break
+        if (l.startsWith('ru:')) keys.add(norm(l.slice(3)))
+      }
+      const lost = [...shown].filter((t) => !keys.has(norm(t)))
+      if (lost.length) fail(`глава ${ch.num}: в переводе (i18n/el) нет строк: ${lost.length}, напр. «${lost[0].slice(0, 60)}» — обновите: node scripts/i18n.mjs extract ${ch.id}`)
     }
 
     // ── сверка с оригиналом ──

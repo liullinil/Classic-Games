@@ -78,6 +78,21 @@ export interface BookDef {
   speakers: Record<string, SpeakerDef>
   meters: MeterDef[]
   noteCategories: { id: string; name: string }[]
+  /** Переводы для изучения языка (режим «Ελληνικά»): по главам и для книги в целом (имена, заголовки). */
+  i18n?: { el?: TranslationSource }
+}
+
+/** Перевод главы: строки (русский текст как в игре → перевод с разметкой подсказок) и словарь форм. */
+export interface ElPack {
+  lines: Record<string, string>
+  /** Форма (строчными) → «перевод формы|лемма|перевод леммы». */
+  lex: Record<string, string>
+}
+
+export interface TranslationSource {
+  /** Есть ли перевод (id главы или 'book' — имена и заголовки). */
+  has(id: string): boolean
+  load(id: string): Promise<ElPack | null>
 }
 
 /** Скомпилированный сценарий (см. scripts/ink-compile.mjs). */

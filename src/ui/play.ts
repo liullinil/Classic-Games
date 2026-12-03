@@ -11,6 +11,7 @@ import type {
   UIChoice,
   ViewState,
 } from '../engine/types'
+import { elNodes, hideGloss, lingua, markPara } from '../i18n/lingua'
 import { h, typo } from './dom'
 import { Stage } from './stage'
 
@@ -96,6 +97,8 @@ export class PlayScreen implements GameListener {
       this.logEl,
     )
     this.el = h('div', { class: 'screen play' }, this.stage.el, page)
+    // греческий режим: подгрузился перевод или сменился язык — перерисовать
+    lingua.subscribe(() => this.rerender())
   }
 
   bind(game: Game): void {
@@ -171,6 +174,8 @@ export class PlayScreen implements GameListener {
   // ───────────── GameListener ─────────────
 
   restore(view: ViewState, log: LogEntry[]): void {
+    void lingua.want([this.game?.chapter?.id])
+    hideGloss()
     if (this.game) this.stage.setChapter(this.game.chapterInfo())
     this.stage.apply(view, { instant: true, sceneChanged: true })
     this.stage.setHotspots([])
@@ -227,6 +232,7 @@ export class PlayScreen implements GameListener {
   choices(list: UIChoice[]): void {
     this.waitingTap = false
     this.current = list
+    hideGloss()
     this.actsEl.innerHTML = ''
     const opts = list.filter((c) => c.kind === 'opt')
     const hots = list.filter((c) => c.kind === 'hot')
@@ -247,8 +253,9 @@ export class PlayScreen implements GameListener {
               onpointerleave: () => this.stage.highlightHot(c.hot, false),
               onfocus: () => this.stage.highlightHot(c.hot, true),
               onblur: () => this.stage.highlightHot(c.hot, false),
+              title: lingua.tr(c.text) ? c.text : null,
             },
-            typo(c.text),
+            this.label(c.text),
           ),
         )
       }
@@ -258,9 +265,9 @@ export class PlayScreen implements GameListener {
       this.actsEl.append(
         h(
           'button',
-          { class: 'next', type: 'button', onclick: () => this.pick(c.index) },
+          { class: 'next', type: 'button', title: lingua.tr(c.text) ? c.text : null, onclick: () => this.pick(c.index) },
           h('span', { class: 'n' }, String(++n)),
-          h('span', { class: 'next-t' }, typo(c.text)),
+          h('span', { class: 'next-t' }, this.label(c.text)),
           h('span', { class: 'arrow', 'aria-hidden': 'true' }, '→'),
         ),
       )
@@ -286,7 +293,7 @@ export class PlayScreen implements GameListener {
   note(note: NoteData, isNew: boolean): void {
     if (!isNew) return
     const cat = this.book.noteCategories.find((c) => c.id === note.cat)?.name ?? 'Записная книжка'
-    this.stage.toast('note', `В книжку · ${cat}`, note.title)
+    this.stage.toast('note', `В книжку · ${cat}`, lingua.text(note.title))
     this.noteBtn.classList.remove('ping')
     void this.noteBtn.offsetWidth
     this.noteBtn.classList.add('ping')
@@ -305,6 +312,7 @@ export class PlayScreen implements GameListener {
   }
 
   chapterStart(ch: ChapterDef): void {
+    void lingua.want([ch.id])
     this.setHead(ch)
     this.stage.setChapter(this.game.chapterInfo(ch))
     this.host.chapterCard(ch, () => this.game.begin())
@@ -321,7 +329,35 @@ export class PlayScreen implements GameListener {
 
   private setHead(ch: ChapterDef | null): void {
     this.chapNum.textContent = ch ? `Глава ${ch.num}` : ''
-    this.chapTitle.textContent = ch ? ch.title : ''
+    this.chapTitle.textContent = ch ? lingua.text(ch.title) : ''
+  }
+
+  /** Подпись выбора: по-гречески (слова с подсказками) или по-русски. */
+  private label(ru: string): Node[] {
+    const t = lingua.tr(ru)
+    return t ? [h('span', { lang: 'el' }, elNodes(t))] : [document.createTextNode(typo(ru))]
+  }
+
+  /** Язык сменился или подгрузился перевод: перерисовать журнал, варианты и подписи на сцене. */
+  rerender(): void {
+    if (!this.game) return
+    hideGloss()
+    const log = this.game.log
+    const freshN = this.fresh.length
+    const atBottom = this.logEl.scrollTop + this.logEl.clientHeight >= this.logEl.scrollHeight - 30
+    this.linesEl.innerHTML = ''
+    this.fresh = []
+    log.forEach((entry, i) => {
+      const el = this.render(entry)
+      if (i < log.length - Math.max(1, freshN)) el.classList.add('old')
+      else this.fresh.push(el)
+      this.linesEl.append(el)
+    })
+    if (this.current.length) this.choices(this.current)
+    else if (this.waitingTap) this.waiting()
+    this.setHead(this.game.chapter)
+    this.stage.relabel()
+    if (atBottom) this.logEl.scrollTop = this.logEl.scrollHeight
   }
 
   private optButton(c: UIChoice, n: number): HTMLElement {
@@ -330,34 +366,52 @@ export class PlayScreen implements GameListener {
       'button',
       { class: 'opt' + (c.think ? ' think' : ''), type: 'button', onclick: () => this.pick(c.index) },
       h('span', { class: 'n' }, String(n)),
-      h('span', { class: 'opt-t' }, voice ? h('span', { class: 'voice' }, voice) : null, typo(c.text)),
+      h(
+        'span',
+        { class: 'opt-t' },
+        voice ? h('span', { class: 'voice' }, voice) : null,
+        this.label(c.text),
+        // по-гречески — под вариантом мелко по-русски: решение должно быть осознанным
+        lingua.tr(c.text) ? h('span', { class: 'opt-ru', lang: 'ru' }, typo(c.text)) : null,
+      ),
     )
   }
 
   private render(e: LogEntry): HTMLElement {
     const g = e.g ? ' g' : ''
+    const tr = lingua.nodes(e.t)
     switch (e.k) {
       case 'scene':
-        return h('div', { class: 'ln ln-scene' }, h('span', null, e.t))
+        return markPara(h('div', { class: 'ln ln-scene' }, h('span', null, tr.nodes)), e.t, tr.el)
       case 'look':
-        return h('div', { class: 'ln ln-look' }, typo(e.t))
+        return markPara(h('div', { class: 'ln ln-look' }, tr.nodes), e.t, tr.el)
       case 'pick': {
-        const el = h('div', { class: 'ln ln-pick' + (e.think ? ' think' : '') }, h('span', { class: 'pick-t' }, typo(e.t)))
+        const el = h('div', { class: 'ln ln-pick' + (e.think ? ' think' : '') }, h('span', { class: 'pick-t', lang: tr.el ? 'el' : null }, tr.nodes))
         if (e.canon !== undefined) {
           el.append(h('span', { class: 'stamp ' + (e.canon ? 'ok' : 'no') }, e.canon ? 'как в романе' : 'иначе, чем в романе'))
         }
         return el
       }
-      case 'sign':
-        return h('div', { class: 'ln ln-sign' }, h('div', { class: 'sign-in' }, e.t.split(' / ').map((l) => h('div', null, l))))
-      case 'verse':
-        return h('div', { class: 'ln ln-verse' }, e.t.split(' / ').map((l) => h('div', null, typo(l))))
+      case 'sign': {
+        const el = lingua.tr(e.t)
+        const rows = el ? el.split(' / ').map((l) => h('div', null, elNodes(l))) : e.t.split(' / ').map((l) => h('div', null, l))
+        return markPara(h('div', { class: 'ln ln-sign' }, h('div', { class: 'sign-in' }, rows)), e.t, tr.el)
+      }
+      case 'verse': {
+        const el = lingua.tr(e.t)
+        const rows = el ? el.split(' / ').map((l) => h('div', null, elNodes(l))) : e.t.split(' / ').map((l) => h('div', null, typo(l)))
+        return markPara(h('div', { class: 'ln ln-verse' }, rows), e.t, tr.el)
+      }
       case 's': {
         const name = (e.who && this.book.speakers[e.who]?.name) || ''
-        return h('div', { class: 'ln ln-s' + g }, name ? h('span', { class: 'who' }, name) : null, h('p', null, typo(e.t)))
+        return markPara(
+          h('div', { class: 'ln ln-s' + g }, name ? h('span', { class: 'who' }, lingua.name(name)) : null, h('p', null, tr.nodes)),
+          e.t,
+          tr.el,
+        )
       }
       default:
-        return h('p', { class: 'ln ln-n' + g }, typo(e.t))
+        return markPara(h('p', { class: 'ln ln-n' + g }, tr.nodes), e.t, tr.el)
     }
   }
 

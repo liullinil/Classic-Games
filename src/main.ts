@@ -2,6 +2,9 @@ import '@fontsource/old-standard-tt/400.css'
 import '@fontsource/old-standard-tt/400-italic.css'
 import '@fontsource/old-standard-tt/700.css'
 import '@fontsource-variable/oswald'
+// греческий режим: шрифты с греческими буквами (браузер скачивает их, только когда на странице есть греческий текст)
+import '@fontsource/gfs-didot/greek-400.css'
+import '@fontsource-variable/roboto-condensed/index.css'
 import './styles/app.css'
 
 import { book } from '../books/twelve-chairs/book'
