@@ -37,9 +37,12 @@ function inkStories(): Plugin {
     buildStart() {
       const ok = compileAll((m: string) => console.log(m))
       if (!ok && this.meta.watchMode === false) this.error('Сценарий ink не скомпилирован')
-      if (this.meta.watchMode) rebuildI18n((m) => console.log(m))
     },
     configureServer(server) {
+      // только живой сервер разработки (не проверочные скрипты: у них нет http-сервера), иначе пересборка
+      // перевода бежит параллельно со сборкой сайта и та не находит файлов
+      if (!server.httpServer || server.config.server.middlewareMode) return
+      server.httpServer.once('listening', () => rebuildI18n((m) => server.config.logger.info(m)))
       server.watcher.add('books/**/*.ink')
       server.watcher.add('books/**/i18n/**/*.txt')
       server.watcher.on('change', (file) => {
