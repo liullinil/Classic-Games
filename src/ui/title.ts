@@ -1,14 +1,15 @@
 // Заставка книги — афиша.
 
 import type { BookDef } from '../engine/types'
+import { lingua } from '../i18n/lingua'
 import { h } from './dom'
-import { langControls } from './overlays'
 
 export interface TitleActions {
   resume(): void
   newGame(): void
   load(): void
   chapters(): void
+  settings(): void
   about(): void
 }
 
@@ -44,8 +45,6 @@ export class TitleScreen {
         h('h1', { class: 't-title' }, book.titleLines.map((l) => h('span', null, l))),
         h('p', { class: 't-sub' }, book.tagline),
         this.menu,
-        // язык текста: русский подлинник или греческий перевод с подсказками (для изучения языка)
-        langControls(undefined, true),
         h('div', { class: 't-foot' }, book.scope),
       ),
     )
@@ -60,6 +59,8 @@ export class TitleScreen {
     this.menu.append(btn('Загрузить', this.act.load))
     this.menu.append(btn('Выбрать главу', this.act.chapters))
     if (info.hasSave) this.menu.append(btn('Начать заново', this.act.newGame))
+    // язык текста (Ελληνικά — для изучения греческого) и размер — в настройках
+    this.menu.append(btn('Настройки', this.act.settings, '', lingua.offered ? 'Ελληνικά'.toLocaleUpperCase('el') : ''))
     this.menu.append(btn('Об игре', this.act.about))
   }
 }

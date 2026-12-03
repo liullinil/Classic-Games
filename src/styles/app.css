@@ -2260,3 +2260,8 @@ button .w {
 .title .lang-set .seg {
   background: var(--paper);
 }
+/* заставка главы по-гречески: заголовок шире (Roboto Condensed) и с подлинником под ним — мельче, чтобы не уходил под ленту */
+.card-title:has(.card-ru) {
+  font-size: clamp(32px, 7vmin, 88px);
+  margin-bottom: 22px;
+}

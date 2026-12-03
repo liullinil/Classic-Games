@@ -427,9 +427,15 @@ async function run(vite, bookId) {
       mkdirSync(genDir, { recursive: true })
     }
     const shipped = []
+    const bookPairs = readPairs(bookFile).pairs
     for (const ch of pick) {
       const r = checkChapter(T, ch, entriesOf(ch), chFile(ch), lexicon, deacc)
       if (!r.exists) continue
+      // одна и та же строка в главе и в book.txt (имя говорящего, заголовок) — переведена одинаково
+      for (const [ru, el] of readPairs(chFile(ch)).pairs) {
+        const b = bookPairs.get(ru)
+        if (el && b && T.plain(el) !== T.plain(b)) r.problems.push(`«${ru}»: в главе «${T.plain(el)}», в book.txt «${T.plain(b)}» — нужно одинаково`)
+      }
       const isReady = ready.includes(ch.id)
       const complete = !r.problems.length && !r.missingLines.length && !r.words.size
       const state = complete ? 'готова' : isReady ? 'ВЫШЛА, НО С ДЫРАМИ' : 'в работе'

@@ -31,6 +31,7 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
 
   const openNotebook = () => ovl.notebook(ov, book, game)
   const openAbout = () => ovl.about(ov, book)
+  const openSettings = () => ovl.settingsSheet(ov)
 
   const host: PlayHost = {
     openMenu: () => openMenu(),
@@ -118,6 +119,7 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
     },
     load: openLoad,
     chapters: openChapters,
+    settings: openSettings,
     about: openAbout,
   })
 
@@ -131,6 +133,7 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
         load: openLoad,
         chapters: openChapters,
         notebook: openNotebook,
+        settings: openSettings,
         about: openAbout,
         toTitle: () => {
           ov.closeAll()

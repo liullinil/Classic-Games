@@ -75,7 +75,7 @@ export function chapterCard(ov: Overlays, ch: ChapterDef, onBegin: () => void): 
     'div',
     { class: 'card', onclick: go },
     h('div', { class: 'card-disc' }),
-    h('div', { class: 'card-band' }, h('span', null, ch.part)),
+    h('div', { class: 'card-band' }, h('span', { lang: lingua.tr(ch.part) ? 'el' : null }, lingua.text(ch.part))),
     h('div', { class: 'card-num', 'aria-hidden': 'true' }, ch.num),
     h(
       'div',
@@ -345,6 +345,7 @@ export interface MenuActions {
   load(): void
   chapters(): void
   notebook(): void
+  settings(): void
   about(): void
   toTitle(): void
 }
@@ -355,7 +356,7 @@ export function applySettings(s: Settings): void {
 }
 
 /** Переключатель «Русский / Ελληνικά» и «подлинник под абзацами» (для меню и заставки). */
-export function langControls(onChange?: () => void, compact = false): HTMLElement | null {
+export function langControls(onChange?: () => void): HTMLElement | null {
   if (!lingua.offered) return null
   const settings = loadSettings()
   const box = h('div', { class: 'lang-set' })
@@ -387,7 +388,10 @@ export function langControls(onChange?: () => void, compact = false): HTMLElemen
       )
     }
     box.append(h('div', { class: 'set-row' }, h('span', null, 'Язык текста'), seg))
-    if (settings.lang === 'el' && !compact) {
+    if (settings.lang === 'ru') {
+      box.append(h('p', { class: 'set-hint' }, 'Ελληνικά — текст романа на новогреческом с подсказками к каждому слову: для тех, кто учит греческий.'))
+    }
+    if (settings.lang === 'el') {
       const cb = h('input', { type: 'checkbox' }) as HTMLInputElement
       cb.checked = settings.ruUnder
       cb.addEventListener('change', () => {
@@ -411,6 +415,35 @@ export function langControls(onChange?: () => void, compact = false): HTMLElemen
 }
 
 export function menu(ov: Overlays, book: BookDef, act: MenuActions): void {
+  const item = (label: string, fn: () => void, cls = '') =>
+    h('button', { class: `menu-item ${cls}`, type: 'button', onclick: fn }, label)
+
+  ov.show(
+    sheet(
+      'menu',
+      closeBtn(ov),
+      h('div', { class: 'kicker' }, 'Меню'),
+      h('h2', null, book.title),
+      h(
+        'nav',
+        { class: 'menu-list' },
+        item('Продолжить чтение', act.resume, 'main'),
+        item('Сохранить', act.save),
+        item('Загрузить', act.load),
+        item('Выбрать главу', act.chapters),
+        item('Записная книжка', act.notebook),
+        item(lingua.offered ? 'Настройки · ' + 'Ελληνικά'.toLocaleUpperCase('el') : 'Настройки', act.settings),
+        item('Об игре', act.about),
+        item('На заставку', act.toTitle),
+      ),
+    ),
+    { cls: 'ovl-menu' },
+  )
+}
+
+// ───────────── настройки: размер текста, язык ─────────────
+
+export function settingsSheet(ov: Overlays): void {
   const settings = loadSettings()
   const sizes: [Settings['textSize'], string][] = [
     ['s', 'А'],
@@ -441,28 +474,15 @@ export function menu(ov: Overlays, book: BookDef, act: MenuActions): void {
   }
   drawSizes()
 
-  const item = (label: string, fn: () => void, cls = '') =>
-    h('button', { class: `menu-item ${cls}`, type: 'button', onclick: fn }, label)
-
   ov.show(
     sheet(
-      'menu',
+      'settings',
       closeBtn(ov),
-      h('div', { class: 'kicker' }, 'Меню'),
-      h('h2', null, book.title),
-      h(
-        'nav',
-        { class: 'menu-list' },
-        item('Продолжить чтение', act.resume, 'main'),
-        item('Сохранить', act.save),
-        item('Загрузить', act.load),
-        item('Выбрать главу', act.chapters),
-        item('Записная книжка', act.notebook),
-        item('Об игре', act.about),
-        item('На заставку', act.toTitle),
-      ),
+      h('div', { class: 'kicker' }, 'Настройки'),
+      h('h2', null, 'Как читать'),
       h('div', { class: 'set-row' }, h('span', null, 'Размер текста'), sizeRow),
       langControls(),
+      h('div', { class: 'sheet-actions' }, h('button', { class: 'btn btn-red', type: 'button', onclick: () => ov.close() }, 'Готово')),
     ),
     { cls: 'ovl-menu' },
   )
@@ -584,7 +604,7 @@ export function about(ov: Overlays, book: BookDef): void {
         ? h(
             'p',
             null,
-            'В меню можно переключить текст на новогреческий — для тех, кто учит язык. Наведите мышь на слово (на телефоне — коснитесь), ' +
+            'В настройках («Меню» → «Настройки» или кнопка «Настройки» на заставке) текст можно переключить на новогреческий — для тех, кто учит язык. Наведите мышь на слово (на телефоне — коснитесь), ' +
               'и появится его перевод в этом месте и словарная форма; щелчок закрепляет подсказку, в ней — подлинник абзаца по-русски и, ' +
               'если в системе есть греческий голос, произношение. Перевод на греческий сделан для этой игры — это не издательский перевод; ' +
               'дословно сверяется с романом только русский текст.',
