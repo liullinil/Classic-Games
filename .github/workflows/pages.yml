@@ -12,7 +12,8 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  # новая выкладка ждёт, пока доработает идущая (иначе при частых коммитах сайт не обновляется вовсе)
+  cancel-in-progress: false
 
 jobs:
   build:
