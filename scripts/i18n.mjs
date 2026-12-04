@@ -5,12 +5,15 @@
 //   node scripts/i18n.mjs missing chN           — слова главы без подсказки — заготовка для словаря lex/chNN.txt
 //   node scripts/i18n.mjs build [--dev]         — собрать данные для игры: books/<книга>/i18n/el.generated/*.json
 //                                                 (без --dev — только главы из i18n/el/ready.txt, и у них не должно быть дыр)
+//   node scripts/i18n.mjs lexstat               — по файлам словаря: сколько форм, сколько с разбором, сколько заметок
 //
 // Файлы перевода (books/<книга>/i18n/el/):
 //   README.md   — правила перевода и формат (для переводчика)
 //   book.txt    — имена говорящих и заголовки глав (ru: / el:)
 //   chNN.txt    — строки главы: «ru:» — ключ, как в игре (не менять), «el:» — перевод; {слова|подсказка} — подсказка к месту
-//   lex/*.txt   — словарь форм: «форма = перевод формы | лемма = перевод леммы» (лемма — если форма от неё отличается)
+//   lex/*.txt   — словарь форм: «форма = [разбор] перевод формы | лемма = перевод леммы»
+//                 (разбор — часть речи, время, лицо, падеж…; лемма — словарная форма, если форма от неё отличается)
+//   notes/*.txt — «как запомнить»: «лемма = заметка» (этимология, русские слова того же корня, Кипр)
 //   ready.txt   — главы, перевод которых вышел (по одной на строке: ch1)
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, rmSync } from 'node:fs'
@@ -235,17 +238,22 @@ function writeTemplate(file, title, entries, speakers, prev) {
   writeFileSync(file, lines.join('\n'), 'utf8')
 }
 
+/** Порядок файлов словаря и заметок: сначала names.txt, затем по алфавиту (book.txt, ch01…). */
+const lexOrder = (a, b) => (a === 'names.txt' ? -1 : b === 'names.txt' ? 1 : a.localeCompare(b))
+
 /** Словарь форм: все lex/*.txt (сначала lex/names.txt, затем главы по порядку; первая запись слова — главная). */
 function readLexicon(dir, T) {
   const lex = {}
   const where = {}
   const errors = []
+  const stats = {} // файл → { forms, gram, dead }
   const ldir = join(dir, 'lex')
-  if (!existsSync(ldir)) return { lex, where, errors }
+  if (!existsSync(ldir)) return { lex, where, errors, stats }
   const files = readdirSync(ldir)
     .filter((f) => f.endsWith('.txt'))
-    .sort((a, b) => (a === 'names.txt' ? -1 : b === 'names.txt' ? 1 : a.localeCompare(b)))
+    .sort(lexOrder)
   for (const f of files) {
+    const st = (stats[f] = { forms: 0, gram: 0, dead: 0 })
     readFileSync(join(ldir, f), 'utf8')
       .split(/\r?\n/)
       .forEach((line, i) => {
@@ -259,7 +267,9 @@ function readLexicon(dir, T) {
         const form = T.lexKey(s.slice(0, eq).trim())
         const rest = s.slice(eq + 3)
         const bar = rest.indexOf(' | ')
-        const gloss = (bar < 0 ? rest : rest.slice(0, bar)).trim()
+        const raw = (bar < 0 ? rest : rest.slice(0, bar)).trim()
+        if (raw.startsWith('[') && !/^\[[^[\]]+\]/.test(raw)) errors.push(`lex/${f}:${i + 1}: разбор у «${form}» — «[…]» не закрыт`)
+        const { gram, gloss } = T.splitGram(raw)
         let lemma = ''
         let lemmaGloss = ''
         if (bar >= 0) {
@@ -273,12 +283,51 @@ function readLexicon(dir, T) {
         }
         if (!gloss) errors.push(`lex/${f}:${i + 1}: пустой перевод у «${form}»`)
         if (/\|/.test(gloss) || /\|/.test(lemmaGloss)) errors.push(`lex/${f}:${i + 1}: лишняя «|»`)
-        if (lex[form]) return
-        lex[form] = [gloss, lemma && T.lexKey(lemma) !== form ? lemma : '', lemma && T.lexKey(lemma) !== form ? lemmaGloss : ''].join('|').replace(/\|+$/, '')
+        st.forms++
+        if (gram) st.gram++
+        if (lex[form]) {
+          st.dead++
+          return
+        }
+        const own = lemma && T.lexKey(lemma) !== form
+        lex[form] = [gloss, own ? lemma : '', own ? lemmaGloss : '', gram].join('|').replace(/\|+$/, '')
         where[form] = f
       })
   }
-  return { lex, where, errors }
+  return { lex, where, errors, stats }
+}
+
+/** Заметки «как запомнить»: notes/*.txt — «словарная форма = заметка» (порядок как у словаря; первая запись — главная). */
+function readNotes(dir, T) {
+  const notes = {}
+  const errors = []
+  const stats = {}
+  const ndir = join(dir, 'notes')
+  if (!existsSync(ndir)) return { notes, errors, stats }
+  for (const f of readdirSync(ndir)
+    .filter((f) => f.endsWith('.txt'))
+    .sort(lexOrder)) {
+    stats[f] = 0
+    readFileSync(join(ndir, f), 'utf8')
+      .split(/\r?\n/)
+      .forEach((line, i) => {
+        const s = line.trim()
+        if (!s || s.startsWith('#')) return
+        const eq = s.indexOf(' = ')
+        if (eq < 0) {
+          errors.push(`notes/${f}:${i + 1}: нет « = »: ${s.slice(0, 60)}`)
+          return
+        }
+        const key = T.lexKey(s.slice(0, eq).trim())
+        const text = s.slice(eq + 3).trim()
+        if (!text) errors.push(`notes/${f}:${i + 1}: пустая заметка у «${key}»`)
+        if (/\|/.test(text)) errors.push(`notes/${f}:${i + 1}: «|» в заметке у «${key}»`)
+        if (notes[key]) return
+        notes[key] = text
+        stats[f]++
+      })
+  }
+  return { notes, errors, stats }
 }
 
 // ───────────── проверка главы ─────────────
@@ -320,22 +369,32 @@ function checkChapter(T, ch, entries, file, lexicon, deacc) {
 
 // ───────────── сборка данных для игры ─────────────
 
-function packFor(T, plainTexts, lexicon, deacc, lines) {
+function packFor(T, plainTexts, lexicon, deacc, lines, notes) {
   const lex = {}
+  const nts = {}
   for (const s of plainTexts) {
     for (const tok of T.tokens(s)) {
       if (!tok.word || !T.isGreek(tok.t)) continue
       const k = T.lexKey(tok.t)
       if (lex[k]) continue
       let v = lexicon[k]
+      let src = k
       if (!v && T.isCaps(tok.t)) {
         const kk = deacc.get(T.deaccent(k))
-        if (kk) v = lexicon[kk]
+        if (kk) {
+          v = lexicon[kk]
+          src = kk
+        }
       }
-      if (v) lex[k] = v
+      if (!v) continue
+      lex[k] = v
+      // заметка — к словарной форме; у формы без леммы — к самой форме (для прописных — под ключом без ударений)
+      const e = T.unpackLex(v)
+      const nk = e.lemma ? T.lexKey(e.lemma) : src
+      if (notes[nk]) nts[e.lemma ? nk : k] = notes[nk]
     }
   }
-  return { lines, lex }
+  return Object.keys(nts).length ? { lines, lex, notes: nts } : { lines, lex }
 }
 
 // ───────────── главное ─────────────
@@ -399,12 +458,32 @@ async function run(vite, bookId) {
     return true
   }
 
-  const { lex: lexicon, errors: lexErrors } = readLexicon(dir, T)
+  const { lex: lexicon, errors: lexErrors, stats: lexStats } = readLexicon(dir, T)
+  const { notes, errors: noteErrors, stats: noteStats } = readNotes(dir, T)
   const deacc = T.deaccentIndex(lexicon)
   let ok = true
-  for (const e of lexErrors) {
+  for (const e of [...lexErrors, ...noteErrors]) {
     console.log(`  ✗ ${e}`)
     ok = false
+  }
+  // словарные формы, к которым могут быть заметки: леммы и формы без леммы
+  const lemmaKeys = new Set()
+  for (const [k, v] of Object.entries(lexicon)) {
+    const lem = v.split('|')[1]
+    lemmaKeys.add(lem ? T.lexKey(lem) : k)
+  }
+  const strayNotes = Object.keys(notes).filter((k) => !lemmaKeys.has(k) && !(k in lexicon))
+
+  if (cmd === 'lexstat') {
+    const forms = Object.keys(lexicon).length
+    const withGram = Object.values(lexicon).filter((v) => v.split('|')[3]).length
+    console.log(`  Словарь: форм ${forms} · с разбором ${withGram} (${Math.round((100 * withGram) / Math.max(1, forms))}%) · словарных форм ${lemmaKeys.size} · заметок «как запомнить» ${Object.keys(notes).length}`)
+    for (const [f, st] of Object.entries(lexStats)) {
+      const n = noteStats[f] ?? 0
+      console.log(`    lex/${f}: записей ${st.forms}, с разбором ${st.gram}${st.dead ? `, мёртвых дублей ${st.dead}` : ''}${n ? ` · notes/${f}: ${n}` : ''}`)
+    }
+    if (strayNotes.length) console.log(`  заметки без такой словарной формы в словаре: ${strayNotes.slice(0, 20).join(', ')}${strayNotes.length > 20 ? ' …' : ''}`)
+    return ok
   }
 
   const bookFile = join(dir, 'book.txt')
@@ -412,7 +491,7 @@ async function run(vite, bookId) {
 
   if (cmd === 'missing') {
     const show = (title, r) => {
-      console.log(`# ${title}: слов без подсказки ${r.words.size}. Формат: «форма = перевод формы | лемма = перевод леммы» (лемма — если форма другая)`)
+      console.log(`# ${title}: слов без подсказки ${r.words.size}. Формат: «форма = [разбор] перевод формы | лемма = перевод леммы» (лемма — если форма другая)`)
       for (const [w, ex] of r.words) console.log(`${w} =                # ${ex.length > 90 ? ex.slice(0, 90) + '…' : ex}`)
       if (r.missingLines.length) console.log(`# без перевода строк: ${r.missingLines.length}`)
     }
@@ -450,7 +529,7 @@ async function run(vite, bookId) {
         const { pairs } = readPairs(chFile(ch))
         const lines = {}
         for (const [k, v] of pairs) if (v) lines[k] = v
-        const pack = packFor(T, Object.values(lines).map((v) => T.plain(v)), lexicon, deacc, lines)
+        const pack = packFor(T, Object.values(lines).map((v) => T.plain(v)), lexicon, deacc, lines, notes)
         writeFileSync(join(genDir, `${ch.id}.json`), JSON.stringify(pack), 'utf8')
         shipped.push(ch.id)
       }
@@ -467,14 +546,15 @@ async function run(vite, bookId) {
       if (cmd === 'build') {
         const lines = {}
         for (const [k, v] of pairs) if (v) lines[k] = v
-        writeFileSync(join(genDir, 'book.json'), JSON.stringify(packFor(T, Object.values(lines).map((v) => T.plain(v)), lexicon, deacc, lines)), 'utf8')
+        writeFileSync(join(genDir, 'book.json'), JSON.stringify(packFor(T, Object.values(lines).map((v) => T.plain(v)), lexicon, deacc, lines, notes)), 'utf8')
       }
     }
+    if (cmd === 'check' && strayNotes.length) console.log(`  ! заметки к словам, которых нет в словаре: ${strayNotes.slice(0, 12).join(', ')}${strayNotes.length > 12 ? ' …' : ''}`)
     if (cmd === 'build') console.log(`  в игру: ${shipped.length ? shipped.join(', ') : 'ни одной главы'} → ${genDir.slice(ROOT.length + 1)}`)
     return ok
   }
 
-  console.error(`неизвестная команда «${cmd}»: extract | check | missing | build`)
+  console.error(`неизвестная команда «${cmd}»: extract | check | missing | build | lexstat`)
   return false
 }
 

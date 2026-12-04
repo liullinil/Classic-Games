@@ -80,23 +80,43 @@ export function deaccent(w: string): string {
 /** Слово набрано прописными (ΚΑΦΕΝΕΙΟ). */
 export const isCaps = (w: string): boolean => w.length > 1 && w === w.toLocaleUpperCase('el') && w !== w.toLocaleLowerCase('el')
 
-/** Запись словаря: «перевод формы|лемма|перевод леммы» (лемма — если форма от неё отличается). */
+/** Запись словаря: «перевод формы|лемма|перевод леммы|разбор» (лемма — если форма от неё отличается). */
 export interface LexEntry {
   gloss: string
   lemma?: string
   lemmaGloss?: string
+  /** Грамматический разбор формы, как она стоит в тексте: «гл., аорист, 3 л. ед. ч.». */
+  gram?: string
 }
 
 export function unpackLex(v: string): LexEntry {
-  const [gloss, lemma, lemmaGloss] = v.split('|')
-  return { gloss, lemma: lemma || undefined, lemmaGloss: lemmaGloss || undefined }
+  const [gloss, lemma, lemmaGloss, gram] = v.split('|')
+  return { gloss, lemma: lemma || undefined, lemmaGloss: lemmaGloss || undefined, gram: gram || undefined }
+}
+
+/** Перевод формы в файле словаря может начинаться с разбора в квадратных скобках: «[гл., аорист, 3 л. ед. ч.] написал(а)». */
+export function splitGram(gloss: string): { gram: string; gloss: string } {
+  const m = /^\[([^[\]]+)\]\s*(.*)$/.exec(gloss)
+  return m ? { gram: m[1].trim(), gloss: m[2].trim() } : { gram: '', gloss }
+}
+
+/** Ключ формы в словаре: точная форма, затем (для прописных) — без ударений. */
+export function lexFind(lex: Record<string, string>, deacc: Map<string, string> | null, word: string): string | null {
+  const k = lexKey(word)
+  if (k in lex) return k
+  const kk = deacc && isCaps(word) ? deacc.get(deaccent(k)) : undefined
+  return kk && kk in lex ? kk : null
 }
 
 /** Найти слово в словаре: точная форма, затем (для прописных) — без ударений. */
 export function lookup(lex: Record<string, string>, deacc: Map<string, string> | null, word: string): LexEntry | null {
-  const k = lexKey(word)
-  const v = lex[k] ?? (deacc && isCaps(word) ? lex[deacc.get(deaccent(k)) ?? ''] : undefined)
-  return v ? unpackLex(v) : null
+  const k = lexFind(lex, deacc, word)
+  return k ? unpackLex(lex[k]) : null
+}
+
+/** Ключ заметки «как запомнить»: заметки пишутся к словарной форме (лемме), а если её нет — к самой форме. */
+export function noteKey(formKey: string, entry: LexEntry): string {
+  return entry.lemma ? lexKey(entry.lemma) : formKey
 }
 
 /** Указатель «форма без ударений → форма в словаре» для поиска прописных слов. */

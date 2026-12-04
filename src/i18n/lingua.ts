@@ -7,7 +7,7 @@
 
 import type { BookDef, ElPack } from '../engine/types'
 import { clamp, h, typo } from '../ui/dom'
-import { deaccentIndex, isGreek, lookup, parseMarkup, plain, tokens, type LexEntry } from './eltext'
+import { deaccentIndex, isGreek, lexFind, noteKey, parseMarkup, plain, tokens, unpackLex, type LexEntry } from './eltext'
 
 export type Lang = 'ru' | 'el'
 
@@ -23,6 +23,7 @@ export class Lingua {
   private readonly pending = new Map<string, Promise<void>>()
   private readonly lines = new Map<string, string>()
   private lex: Record<string, string> = {}
+  private notes: Record<string, string> = {}
   private deacc: Map<string, string> | null = null
 
   setBook(book: BookDef): void {
@@ -96,6 +97,7 @@ export class Lingua {
   private merge(pack: ElPack): void {
     for (const [k, v] of Object.entries(pack.lines)) if (!this.lines.has(k)) this.lines.set(k, v)
     for (const [k, v] of Object.entries(pack.lex)) if (!(k in this.lex)) this.lex[k] = v
+    for (const [k, v] of Object.entries(pack.notes ?? {})) if (!(k in this.notes)) this.notes[k] = v
     this.deacc = deaccentIndex(this.lex)
   }
 
@@ -116,8 +118,13 @@ export class Lingua {
     return t ? plain(t).toLocaleUpperCase('el') : ru
   }
 
-  lookup(word: string): LexEntry | null {
-    return lookup(this.lex, this.deacc, word)
+  /** Подсказка к слову: запись словаря и заметка «как запомнить» (к словарной форме). */
+  lookup(word: string): (LexEntry & { note?: string }) | null {
+    const k = lexFind(this.lex, this.deacc, word)
+    if (!k) return null
+    const ent = unpackLex(this.lex[k])
+    const note = this.notes[noteKey(k, ent)]
+    return note ? { ...ent, note } : ent
   }
 
   /**
@@ -266,10 +273,21 @@ class Gloss {
     const ph = w.closest('.ph') as HTMLElement | null
     const para = w.closest('[data-ru]') as HTMLElement | null
     this.pop.innerHTML = ''
+    // слово как в тексте и его перевод → разбор формы → словарная форма → оборот → «как запомнить»
     const rows = [
       h('div', { class: 'gl-head' }, h('b', { lang: 'el' }, word), ent ? h('span', { class: 'gl-t' }, ent.gloss) : null),
-      ent?.lemma ? h('div', { class: 'gl-lem' }, h('span', { lang: 'el' }, ent.lemma), ent.lemmaGloss ? ` — ${ent.lemmaGloss}` : '') : null,
+      ent?.gram ? h('div', { class: 'gl-gram' }, ent.gram) : null,
+      ent?.lemma
+        ? h(
+            'div',
+            { class: 'gl-lem' },
+            h('span', { class: 'gl-k' }, 'словарная форма'),
+            h('span', { lang: 'el' }, ent.lemma),
+            ent.lemmaGloss ? ` — ${ent.lemmaGloss}` : '',
+          )
+        : null,
       ph ? h('div', { class: 'gl-ph' }, h('span', { lang: 'el' }, `«${ph.textContent ?? ''}»`), ` — ${ph.dataset.g ?? ''}`) : null,
+      ent?.note ? h('div', { class: 'gl-note' }, h('span', { class: 'gl-k' }, 'как запомнить'), ent.note) : null,
       !ent && !ph ? h('div', { class: 'gl-lem' }, 'в словаре нет') : null,
     ]
     for (const r of rows) if (r) this.pop.append(r)
