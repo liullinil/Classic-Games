@@ -16,8 +16,8 @@
   --red: #c8321f;
   --red-2: #a12617;
   --ochre: #d7a03a;
-  /* греческие буквы — из GFS Didot и Roboto Condensed (в Old Standard TT и Oswald их нет) */
-  --font-text: 'Old Standard TT', 'GFS Didot', 'PT Serif', Georgia, 'Times New Roman', serif;
+  /* греческие буквы — из Literata и Roboto Condensed (в Old Standard TT и Oswald их нет) */
+  --font-text: 'Old Standard TT', 'Literata Variable', 'PT Serif', Georgia, 'Times New Roman', serif;
   --font-ui: 'Oswald Variable', 'Oswald', 'Roboto Condensed Variable', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
   --fs: 19.5px;
   --grain: none;

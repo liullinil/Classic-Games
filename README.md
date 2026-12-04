@@ -115,5 +115,5 @@ npm run build    # проверка + сборка в dist/
 (электронная публикация — [Викитека](https://ru.wikisource.org/wiki/Двенадцать_стульев_(Ильф_и_Петров))).
 Роман находится в общественном достоянии.
 
-Используются [inkjs](https://github.com/y-lohse/inkjs) (MIT) и шрифты Old Standard TT и Oswald
-(SIL Open Font License).
+Используются [inkjs](https://github.com/y-lohse/inkjs) (MIT) и шрифты Old Standard TT, Oswald, Literata
+и Roboto Condensed (последние два — для греческих букв; все — SIL Open Font License).
