@@ -4,7 +4,7 @@ import { Game } from '../engine/game'
 import { browserStore, loadSettings, saveSettings } from '../engine/store'
 import { decodeTransfer, encodeTransfer, payloadFrom, prepareTransfer, replay, transferLink } from '../engine/transfer'
 import type { BookDef, ChapterDef, StoryData } from '../engine/types'
-import { glossEscape, initGloss, lingua } from '../i18n/lingua'
+import { glossEscape, initGloss, lingua, t } from '../i18n/lingua'
 import { h } from './dom'
 import * as ovl from './overlays'
 import { PlayScreen, type PlayHost } from './play'
@@ -15,14 +15,17 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
   lingua.setBook(book)
   ovl.applySettings(loadSettings())
   initGloss()
+  // греческий интерфейс: надписи книги (заглавие, подзаголовок…) грузятся вместе со сценарием — без мелькания русских
+  const elReady = lingua.want([])
   let data: StoryData
   try {
     const res = await fetch(book.storyUrl)
     if (!res.ok) throw new Error(String(res.status))
     data = (await res.json()) as StoryData
+    await elReady
   } catch (e) {
     root.innerHTML = ''
-    root.append(h('div', { class: 'boot-error' }, 'Не удалось загрузить книгу. Обновите страницу.'))
+    root.append(h('div', { class: 'boot-error' }, t('Не удалось загрузить книгу. Обновите страницу.')))
     console.error(e)
     return
   }
@@ -79,9 +82,9 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
   }
   /** «Сохранить»: QR-код и ссылка с путём игрока и настройками — для другого устройства. */
   const openSave = () => {
-    game.saveNow()
-    ovl.saveDialog(ov, async () => {
-      if (!ensureLoaded()) return null
+    if (game.phase !== 'idle') game.saveNow()
+    ovl.saveDialog(ov, book.title, async () => {
+      if (!game.hasSave() || !ensureLoaded()) return null
       const prep = await prepareTransfer(game, data, loadSettings())
       return { link: transferLink(await encodeTransfer(prep.transfer, book)), restart: prep.restart }
     })
@@ -94,25 +97,25 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
 
   /** Открыта ссылка с прогрессом (камерой по QR-коду или вставлена в «Загрузить»): спросить и перенести. */
   const takeTransfer = async (payload: string) => {
-    const t = await decodeTransfer(payload, book)
-    if (!t) {
+    const tr = await decodeTransfer(payload, book)
+    if (!tr) {
       clearLink()
-      ovl.confirm(ov, 'Ссылка не подошла', 'В ссылке нет прогресса этой книги — возможно, она скопирована не целиком.', 'Понятно', () => {})
+      ovl.confirm(ov, t('Ссылка не подошла'), t('В ссылке нет прогресса этой книги — возможно, она скопирована не целиком.'), t('Понятно'), () => {})
       return
     }
-    const last = t.path[t.path.length - 1]
+    const last = tr.path[tr.path.length - 1]
     const ch = book.chapters.find((c) => c.id === last.ch)
-    const read = new Set(t.path.slice(0, -1).map((e) => e.ch)).size + (t.phase === 'end' ? 1 : 0)
-    const where = ch ? `Глава ${ch.num} «${ch.title}»${t.phase === 'end' ? ' — прочитана' : ''}` : 'Прогресс'
+    const read = new Set(tr.path.slice(0, -1).map((e) => e.ch)).size + (tr.phase === 'end' ? 1 : 0)
+    const where = ch ? t('Глава {n} «{title}»', { n: ch.num, title: lingua.text(ch.title) }) + (tr.phase === 'end' ? ' — ' + t('прочитана') : '') : t('Прогресс')
     ovl.incomingDialog(
       ov,
-      { where, read, settings: t.settings },
+      { where, read, settings: tr.settings },
       game.hasSave(),
       async (progress) => {
-        const res = await replay(book, data, t.path, { phase: t.phase, tail: t.tail }, [], progress)
+        const res = await replay(book, data, tr.path, { phase: tr.phase, tail: tr.tail }, [], progress)
         browserStore.write(book.id, res.save)
-        saveSettings(t.settings)
-        ovl.applySettings(t.settings)
+        saveSettings(tr.settings)
+        ovl.applySettings(tr.settings)
       },
       () => {
         clearLink()
@@ -144,9 +147,9 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
       }
       const cur = progress().current
       if (cur && cur !== ch.id) {
-        ovl.confirm(ov, `Глава ${ch.num}`, 'Открыть эту главу с начала? Место, на котором вы остановились в текущей главе, не сохранится.', 'Открыть', start)
+        ovl.confirm(ov, t('Глава {n}', { n: ch.num }), t('Открыть эту главу с начала? Место, на котором вы остановились в текущей главе, не сохранится.'), t('Открыть'), start)
       } else if (cur === ch.id && screen === 'play') {
-        ovl.confirm(ov, `Глава ${ch.num}`, 'Начать главу сначала?', 'Сначала', start)
+        ovl.confirm(ov, t('Глава {n}', { n: ch.num }), t('Начать главу сначала?'), t('Сначала'), start)
       } else start()
     })
 
@@ -166,10 +169,11 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
         game.newGame()
       }
       if (game.hasSave()) {
-        ovl.confirm(ov, 'Начать заново?', 'Прогресс и записная книжка будут стёрты. Книга начнётся с первой главы.', 'Начать заново', go)
+        ovl.confirm(ov, t('Начать заново?'), t('Прогресс и записная книжка будут стёрты. Книга начнётся с первой главы.'), t('Начать заново'), go)
       } else go()
     },
     load: openLoad,
+    transfer: openSave,
     chapters: openChapters,
     settings: openSettings,
     about: openAbout,
@@ -203,13 +207,17 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
       const info = game.saveInfo()
       title.refresh({
         hasSave: !!info,
-        where: info ? `Глава ${info.chapter.num}${info.phase === 'end' ? ' · прочитана' : ''}` : '',
+        where: info ? t('Глава {n}', { n: info.chapter.num }) + (info.phase === 'end' ? ' · ' + t('прочитана') : '') : '',
       })
     }
   }
 
   root.innerHTML = ''
   root.append(title.el, play.el, ov.el)
+  // язык интерфейса сменился: подпись «на какой главе остановились» — тоже на новом языке
+  lingua.subscribe(() => {
+    if (screen === 'title') show('title')
+  })
   show('title')
 
   // (разработка) ?chapter=ch5 — открыть и главу в работе

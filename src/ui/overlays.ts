@@ -5,15 +5,20 @@ import { importSave, loadSettings, updateSettings, type Settings } from '../engi
 import { payloadFrom } from '../engine/transfer'
 import { qrSvg } from './qr'
 import type { BookDef, ChapterDef, ChapterSummary, NoteData } from '../engine/types'
-import { elNodes, lingua, markPara } from '../i18n/lingua'
+import { elNodes, lingua, markPara, t } from '../i18n/lingua'
 import { h, portraitHtml, typo } from './dom'
 
 /** Строка по-гречески (слова с подсказками) с мелким русским подлинником под ней — или по-русски. */
 function bi(ru: string, cls = 'bi-ru'): Node[] {
-  const t = lingua.tr(ru)
-  if (!t) return [document.createTextNode(typo(ru))]
-  return [h('span', { lang: 'el' }, elNodes(t)), h('span', { class: cls, lang: 'ru' }, typo(ru))]
+  const tr = lingua.tr(ru)
+  if (!tr) return [document.createTextNode(typo(ru))]
+  const el = h('span', { lang: 'el' }, elNodes(tr))
+  // русский подлинник мелко — только если он включён в настройках; иначе всё по-гречески
+  return lingua.ruUnder ? [el, h('span', { class: cls, lang: 'ru' }, typo(ru))] : [el]
 }
+
+/** Надпись книги (описание главы и т. п.): по-гречески — как есть, по-русски — с неразрывными пробелами. */
+const ui = (ru: string) => (lingua.el ? t(ru) : typo(ru))
 
 export class Overlays {
   readonly el = h('div', { class: 'overlays' })
@@ -61,7 +66,7 @@ export class Overlays {
 const sheet = (cls: string, ...kids: (Node | string | null | false)[]) => h('div', { class: `sheet ${cls}` }, ...kids)
 
 const closeBtn = (ov: Overlays) =>
-  h('button', { class: 'x', type: 'button', 'aria-label': 'Закрыть', onclick: () => ov.close() }, '×')
+  h('button', { class: 'x', type: 'button', 'aria-label': t('Закрыть'), onclick: () => ov.close() }, '×')
 
 // ───────────── заставка главы ─────────────
 
@@ -82,12 +87,12 @@ export function chapterCard(ov: Overlays, ch: ChapterDef, onBegin: () => void): 
     h(
       'div',
       { class: 'card-text' },
-      h('div', { class: 'card-kicker' }, `Глава ${ch.num}`),
+      h('div', { class: 'card-kicker' }, t('Глава {n}', { n: ch.num })),
       h('h1', { class: 'card-title' }, bi(ch.title, 'card-ru')),
       lingua.el && !lingua.hasChapter(ch.id)
-        ? h('p', { class: 'card-note' }, 'Эта глава ещё не переведена на греческий — текст будет по-русски.')
+        ? h('p', { class: 'card-note' }, t('Эта глава ещё не переведена на греческий — текст будет по-русски.'))
         : null,
-      h('button', { class: 'btn btn-red', type: 'button', autofocus: true }, 'Читать'),
+      h('button', { class: 'btn btn-red', type: 'button', autofocus: true }, t('Читать')),
     ),
   )
   ov.show(card, { dismissable: false, cls: 'ovl-card' })
@@ -123,8 +128,8 @@ export function chapterSummary(
             h(
               'div',
               null,
-              h('p', { class: 'v-you' }, h('b', null, 'Вы: '), bi(d.pick)),
-              h('p', { class: 'v-book' }, h('b', null, 'В романе: '), bi(d.canon)),
+              h('p', { class: 'v-you' }, h('b', null, t('Вы:') + ' '), bi(d.pick)),
+              h('p', { class: 'v-book' }, h('b', null, t('В романе:') + ' '), bi(d.canon)),
             ),
           ),
     )
@@ -132,7 +137,7 @@ export function chapterSummary(
   const upcoming = book.upcoming[0]
   const body = sheet(
     'summary',
-    h('div', { class: 'kicker' }, `Глава ${ch.num} прочитана`),
+    h('div', { class: 'kicker' }, t('Глава {n} прочитана', { n: ch.num })),
     h('h2', null, bi(ch.title, 'card-ru')),
     h(
       'div',
@@ -141,15 +146,15 @@ export function chapterSummary(
       h(
         'div',
         { class: 'score-t' },
-        h('b', null, 'Сверка с романом'),
+        h('b', null, t('Сверка с романом')),
         h(
           'span',
           null,
           total === 0
-            ? 'В этой главе решений не было.'
+            ? t('В этой главе решений не было.')
             : ok === total
-              ? 'Слово в слово: вы вели героя точно так, как написано у Ильфа и Петрова.'
-              : 'Столько раз вы поступили в точности как герой книги. Ниже — где и как разошлись.',
+              ? t('Слово в слово: вы вели героя точно так, как написано у Ильфа и Петрова.')
+              : t('Столько раз вы поступили в точности как герой книги. Ниже — где и как разошлись.'),
         ),
       ),
     ),
@@ -157,23 +162,23 @@ export function chapterSummary(
     h(
       'div',
       { class: 'sum-row' },
-      h('div', { class: 'sum-notes' }, h('b', null, `${s.notesFound} из ${s.notesTotal}`), ' записей главы — в записной книжке'),
-      h('button', { class: 'btn btn-line', type: 'button', onclick: () => act.notebook() }, 'Открыть книжку'),
+      h('div', { class: 'sum-notes' }, h('b', null, t('{a} из {b}', { a: s.notesFound, b: s.notesTotal })), ' ' + t('записей главы — в записной книжке')),
+      h('button', { class: 'btn btn-line', type: 'button', onclick: () => act.notebook() }, t('Открыть книжку')),
     ),
     metersBlock(book, game),
     s.hasNext
       ? null
       : upcoming
-        ? h('div', { class: 'tbc' }, h('b', null, 'Продолжение следует'), h('span', null, `Глава ${upcoming.num}. ${upcoming.title} — в работе.`))
+        ? h('div', { class: 'tbc' }, h('b', null, t('Продолжение следует')), h('span', null, t('Глава {n}. {title} — в работе.', { n: upcoming.num, title: lingua.text(upcoming.title) })))
         : // последняя глава книги: продолжения нет
-          h('div', { class: 'tbc' }, h('b', null, 'Конец романа'), h('span', null, `«${book.title}» прочитаны до последней строки.`)),
+          h('div', { class: 'tbc' }, h('b', null, t('Конец романа')), h('span', null, t('«{title}» прочитаны до последней строки.', { title: t(book.title) }))),
     h(
       'div',
       { class: 'sheet-actions' },
       s.hasNext
-        ? h('button', { class: 'btn btn-red', type: 'button', autofocus: true, onclick: () => act.next() }, 'Следующая глава →')
+        ? h('button', { class: 'btn btn-red', type: 'button', autofocus: true, onclick: () => act.next() }, t('Следующая глава →'))
         : null,
-      h('button', { class: 'btn', type: 'button', onclick: () => act.toTitle() }, 'На заставку'),
+      h('button', { class: 'btn', type: 'button', onclick: () => act.toTitle() }, t('На заставку')),
     ),
   )
   ov.show(body, { dismissable: false, cls: 'ovl-summary' })
@@ -185,16 +190,16 @@ function metersBlock(book: BookDef, game: Game): HTMLElement | null {
   return h(
     'div',
     { class: 'meters' },
-    h('div', { class: 'meters-h' }, 'Три лица Ипполита Матвеевича'),
+    h('div', { class: 'meters-h' }, t('Три лица Ипполита Матвеевича')),
     book.meters.map((m) => {
       const locked = !!m.hidden && !game.unlocked.includes(m.id)
       const v = game.meterValue(m.id)
       return h(
         'div',
         { class: 'meter' + (locked ? ' locked' : '') },
-        h('div', { class: 'meter-name' }, locked ? '? ? ?' : m.name),
+        h('div', { class: 'meter-name' }, locked ? '? ? ?' : t(m.name)),
         h('div', { class: 'meter-bar' }, h('i', { style: `width:${locked ? 0 : Math.round((v / max) * 100)}%` })),
-        h('div', { class: 'meter-hint' }, locked ? 'Ещё не проснулось.' : m.hint),
+        h('div', { class: 'meter-hint' }, locked ? t('Ещё не проснулось.') : t(m.hint)),
       )
     }),
   )
@@ -211,16 +216,16 @@ export function notebook(ov: Overlays, book: BookDef, game: Game): void {
 
   const chapterName = (id: string) => {
     const ch = book.chapters.find((c) => c.id === id)
-    return ch ? `Глава ${ch.num}` : ''
+    return ch ? t('Глава {n}', { n: ch.num }) : ''
   }
   const renderNote = (n: NoteData) =>
     h(
       'article',
       { class: 'note' },
       h('h3', null, bi(n.title)),
-      n.text.map((t) => {
-        const tr = lingua.nodes(t)
-        return markPara(h('p', null, tr.nodes), t, tr.el)
+      n.text.map((line) => {
+        const tr = lingua.nodes(line)
+        return markPara(h('p', null, tr.nodes), line, tr.el)
       }),
       h('div', { class: 'note-src' }, chapterName(n.ch)),
     )
@@ -240,7 +245,7 @@ export function notebook(ov: Overlays, book: BookDef, game: Game): void {
               draw()
             },
           },
-          c.name,
+          t(c.name),
           h('sup', null, String(count)),
         ),
       )
@@ -248,7 +253,7 @@ export function notebook(ov: Overlays, book: BookDef, game: Game): void {
     list.innerHTML = ''
     const mine = notes.filter((n) => n.cat === active)
     if (!mine.length) {
-      list.append(h('p', { class: 'empty' }, 'Здесь пока пусто. Осматривайтесь по сторонам: всё, что описано в романе, можно найти и записать.'))
+      list.append(h('p', { class: 'empty' }, t('Здесь пока пусто. Осматривайтесь по сторонам: всё, что описано в романе, можно найти и записать.')))
     } else if (active === 'фразы') {
       list.append(h('ul', { class: 'phrases' }, mine.map((n) => h('li', null, h('b', null, bi(n.title)), h('span', null, chapterName(n.ch))))))
     } else {
@@ -273,9 +278,9 @@ export function notebook(ov: Overlays, book: BookDef, game: Game): void {
         h(
           'div',
           null,
-          h('div', { class: 'kicker' }, 'Записная книжка'),
-          h('h2', null, `Собрано ${notes.length} из ${total}`),
-          h('p', { class: 'nb-sub' }, 'Люди, места и вещи — словами Ильфа и Петрова.'),
+          h('div', { class: 'kicker' }, t('Записная книжка')),
+          h('h2', null, t('Собрано {n} из {total}', { n: notes.length, total })),
+          h('p', { class: 'nb-sub' }, t('Люди, места и вещи — словами Ильфа и Петрова.')),
         ),
       ),
       metersBlock(book, game),
@@ -299,7 +304,7 @@ export function chapters(
   book.chapters.forEach((ch) => {
     if (ch.part !== part) {
       part = ch.part
-      items.push(h('li', { class: 'toc-part' }, part))
+      items.push(h('li', { class: 'toc-part' }, lingua.text(part)))
     }
     const done = info.done.includes(ch.id)
     items.push(
@@ -313,10 +318,10 @@ export function chapters(
           h(
             'span',
             { class: 'toc-main' },
-            h('span', { class: 'toc-title' }, typo(ch.title), lingua.el && lingua.hasChapter(ch.id) ? h('span', { class: 'toc-el', title: 'Переведена на греческий' }, 'ελ') : null),
-            ch.desc ? h('span', { class: 'toc-desc' }, typo(ch.desc)) : null,
+            h('span', { class: 'toc-title', lang: lingua.tr(ch.title) ? 'el' : null }, lingua.tr(ch.title) ? lingua.text(ch.title) : typo(ch.title)),
+            ch.desc ? h('span', { class: 'toc-desc' }, ui(ch.desc)) : null,
           ),
-          h('span', { class: 'toc-state' }, done ? 'прочитана' : ch.id === info.current ? 'читается' : 'читать'),
+          h('span', { class: 'toc-state' }, done ? t('прочитана') : ch.id === info.current ? t('читается') : t('читать')),
         ),
       ),
     )
@@ -330,13 +335,13 @@ export function chapters(
           'button',
           { class: 'toc-item soon', type: 'button', disabled: true },
           h('span', { class: 'toc-num' }, u.num),
-          h('span', { class: 'toc-main' }, h('span', { class: 'toc-title' }, typo(u.title)), u.desc ? h('span', { class: 'toc-desc' }, typo(u.desc)) : null),
-          h('span', { class: 'toc-state' }, 'скоро'),
+          h('span', { class: 'toc-main' }, h('span', { class: 'toc-title' }, lingua.tr(u.title) ? lingua.text(u.title) : typo(u.title)), u.desc ? h('span', { class: 'toc-desc' }, ui(u.desc)) : null),
+          h('span', { class: 'toc-state' }, t('скоро')),
         ),
       ),
     )
   }
-  ov.show(sheet('toc', closeBtn(ov), h('div', { class: 'kicker' }, book.title), h('h2', null, 'Выбрать главу'), h('ul', { class: 'toc-list' }, items)))
+  ov.show(sheet('toc', closeBtn(ov), h('div', { class: 'kicker' }, t(book.title)), h('h2', null, t('Выбрать главу')), h('ul', { class: 'toc-list' }, items)))
 }
 
 // ───────────── меню и настройки ─────────────
@@ -365,7 +370,7 @@ export function langControls(onChange?: () => void): HTMLElement | null {
     // всегда то, что записано сейчас: размер текста мог поменяться в том же окне
     const settings = loadSettings()
     box.innerHTML = ''
-    const seg = h('div', { class: 'seg', role: 'group', 'aria-label': 'Язык текста' })
+    const seg = h('div', { class: 'seg', role: 'group', 'aria-label': t('Язык текста') })
     for (const [id, label] of [
       ['ru', 'Русский'],
       ['el', 'Ελληνικά'],
@@ -388,7 +393,7 @@ export function langControls(onChange?: () => void): HTMLElement | null {
         ),
       )
     }
-    box.append(h('div', { class: 'set-row' }, h('span', null, 'Язык текста'), seg))
+    box.append(h('div', { class: 'set-row' }, h('span', null, t('Язык текста')), seg))
     if (settings.lang === 'ru') {
       box.append(h('p', { class: 'set-hint' }, 'Ελληνικά — текст романа на новогреческом с подсказками к каждому слову: для тех, кто учит греческий.'))
     }
@@ -397,12 +402,15 @@ export function langControls(onChange?: () => void): HTMLElement | null {
       cb.checked = settings.ruUnder
       cb.addEventListener('change', () => applySettings(updateSettings({ ruUnder: cb.checked })))
       box.append(
-        h('label', { class: 'set-chk' }, cb, h('span', null, 'Русский подлинник под каждым абзацем')),
+        h('label', { class: 'set-chk' }, cb, h('span', null, t('Русский подлинник под каждым абзацем'))),
         h(
           'p',
           { class: 'set-hint' },
-          'Для изучения греческого: наведите мышь на слово — появится перевод; на телефоне коснитесь слова. ' +
-            'В подсказке — словарная форма, «Абзац по-русски» и, если в системе есть греческий голос, «Произнести».',
+          t(
+            'Для изучения греческого: наведите мышь на слово — появится перевод; на телефоне коснитесь слова. ' +
+              'В подсказке — разбор формы, словарная форма, «как запомнить», «Абзац по-русски» и, если в системе есть греческий голос, «Произнести». ' +
+              'Дальше — кнопкой под текстом: касания текста — только для перевода.',
+          ),
         ),
       )
     }
@@ -419,19 +427,19 @@ export function menu(ov: Overlays, book: BookDef, act: MenuActions): void {
     sheet(
       'menu',
       closeBtn(ov),
-      h('div', { class: 'kicker' }, 'Меню'),
-      h('h2', null, book.title),
+      h('div', { class: 'kicker' }, t('Меню')),
+      h('h2', null, t(book.title)),
       h(
         'nav',
         { class: 'menu-list' },
-        item('Продолжить чтение', act.resume, 'main'),
-        item('Сохранить', act.save),
-        item('Загрузить', act.load),
-        item('Выбрать главу', act.chapters),
-        item('Записная книжка', act.notebook),
-        item(lingua.offered ? 'Настройки · ' + 'Ελληνικά'.toLocaleUpperCase('el') : 'Настройки', act.settings),
-        item('Об игре', act.about),
-        item('На заставку', act.toTitle),
+        item(t('Продолжить чтение'), act.resume, 'main'),
+        item(t('Перенос прогресса'), act.save),
+        item(t('Загрузить'), act.load),
+        item(t('Выбрать главу'), act.chapters),
+        item(t('Записная книжка'), act.notebook),
+        item(lingua.offered && !lingua.el ? 'Настройки · ' + 'Ελληνικά'.toLocaleUpperCase('el') : t('Настройки'), act.settings),
+        item(t('Об игре'), act.about),
+        item(t('На заставку'), act.toTitle),
       ),
     ),
     { cls: 'ovl-menu' },
@@ -446,7 +454,7 @@ export function settingsSheet(ov: Overlays): void {
     ['m', 'А'],
     ['l', 'А'],
   ]
-  const sizeRow = h('div', { class: 'seg', role: 'group', 'aria-label': 'Размер текста' })
+  const sizeRow = h('div', { class: 'seg', role: 'group', 'aria-label': t('Размер текста') })
   const drawSizes = () => {
     const current = loadSettings().textSize
     sizeRow.innerHTML = ''
@@ -463,7 +471,7 @@ export function settingsSheet(ov: Overlays): void {
               drawSizes()
             },
           },
-          label,
+          lingua.el ? 'Α' : label,
         ),
       )
     }
@@ -474,89 +482,106 @@ export function settingsSheet(ov: Overlays): void {
     sheet(
       'settings',
       closeBtn(ov),
-      h('div', { class: 'kicker' }, 'Настройки'),
-      h('h2', null, 'Как читать'),
-      h('div', { class: 'set-row' }, h('span', null, 'Размер текста'), sizeRow),
-      langControls(),
-      h('div', { class: 'sheet-actions' }, h('button', { class: 'btn btn-red', type: 'button', onclick: () => ov.close() }, 'Готово')),
+      h('div', { class: 'kicker' }, t('Настройки')),
+      h('h2', null, t('Как читать')),
+      h('div', { class: 'set-row' }, h('span', null, t('Размер текста')), sizeRow),
+      // язык сменился — окно перерисовывается на новом языке
+      langControls(() => {
+        ov.close()
+        settingsSheet(ov)
+      }),
+      h('div', { class: 'sheet-actions' }, h('button', { class: 'btn btn-red', type: 'button', onclick: () => ov.close() }, t('Готово'))),
     ),
     { cls: 'ovl-menu' },
   )
 }
 
-// ───────────── сохранить и загрузить: перенос по QR-коду и ссылке ─────────────
+// ───────────── перенос прогресса: QR-код и ссылка ─────────────
 
 const SIZE_NAMES: Record<Settings['textSize'], string> = { s: 'мелкий', m: 'средний', l: 'крупный' }
 
 /**
- * Сохранить и перенести на другое устройство: QR-код — главный путь, ссылка — запасной.
- * `make` готовит ссылку (для старой игры — с переигрыванием по решениям, поэтому асинхронно).
+ * Перенос прогресса на другое устройство: QR-код — главный путь, ссылка — запасной.
+ * `make` готовит ссылку (для старой игры — с переигрыванием по решениям, поэтому асинхронно); null — прогресса нет.
  */
-export function saveDialog(ov: Overlays, make: () => Promise<{ link: string; restart: boolean } | null>): void {
-  const qrBox = h('div', { class: 'qr-box' }, h('div', { class: 'qr-wait' }, 'Готовим код…'))
-  const field = h('input', { class: 'link', type: 'text', readonly: true, spellcheck: 'false', 'aria-label': 'Ссылка с прогрессом' }) as HTMLInputElement
+export function saveDialog(ov: Overlays, bookTitle: string, make: () => Promise<{ link: string; restart: boolean } | null>): void {
+  const qrBox = h('div', { class: 'qr-box' }, h('div', { class: 'qr-wait' }, t('Готовим код…')))
+  const field = h('input', { class: 'link', type: 'text', readonly: true, spellcheck: 'false', 'aria-label': t('Ссылка с прогрессом') }) as HTMLInputElement
   const status = h('div', { class: 'code-status', 'aria-live': 'polite' })
   const note = h('p', { class: 'fine' })
+  const sendPart = h('div', { class: 'send' })
   let link = ''
   const copy = async () => {
     if (!link) return
     try {
       await navigator.clipboard.writeText(link)
-      status.textContent = 'Ссылка скопирована — отправьте её себе.'
+      status.textContent = t('Ссылка скопирована — отправьте её себе.')
     } catch {
       field.focus()
       field.select()
-      status.textContent = 'Выделите ссылку и скопируйте её.'
+      status.textContent = t('Выделите ссылку и скопируйте её.')
     }
   }
   const share = async () => {
     if (!link) return
     try {
-      await navigator.share({ title: 'Двенадцать стульев — мой прогресс', url: link })
+      await navigator.share({ title: t('{title} — мой прогресс', { title: t(bookTitle) }), url: link })
     } catch {
       /* отменили */
     }
   }
   field.addEventListener('focus', () => field.select())
+  sendPart.append(
+    h('p', { class: 'link-label' }, t('Или отправьте себе ссылку:')),
+    field,
+    h(
+      'div',
+      { class: 'sheet-actions' },
+      h('button', { class: 'btn btn-red', type: 'button', onclick: () => void copy() }, t('Скопировать ссылку')),
+      typeof navigator.share === 'function' ? h('button', { class: 'btn', type: 'button', onclick: () => void share() }, t('Поделиться')) : null,
+      h('button', { class: 'btn', type: 'button', onclick: () => ov.close() }, t('Готово')),
+    ),
+  )
+  const lead = h('p', null, t('Прогресс и так сохраняется сам — в этом браузере. Чтобы читать дальше на телефоне или другом компьютере, наведите на код его камеру:'))
+  const fine = h('p', { class: 'fine' }, t('Откроется игра и спросит, перенести ли прогресс: прочитанные главы, место в тексте, записную книжку, решения и настройки — язык и размер текста.'))
   void make()
     .then((r) => {
       qrBox.innerHTML = ''
       if (!r) {
-        qrBox.append(h('div', { class: 'qr-wait' }, 'Сохранения пока нет — сначала начните читать.'))
+        // на этом устройстве прогресса нет: объяснить, как перенести его сюда
+        qrBox.remove()
+        fine.remove()
+        sendPart.remove()
+        lead.textContent = t('На этом устройстве прогресса пока нет.')
+        note.textContent = t('Чтобы перенести его сюда с другого устройства, откройте там «Перенос прогресса» и наведите на QR-код камеру этого устройства — или вставьте ссылку в «Загрузить».')
+        note.after(h('div', { class: 'sheet-actions' }, h('button', { class: 'btn btn-red', type: 'button', onclick: () => ov.close() }, t('Готово'))))
         return
       }
       link = r.link
       field.value = link
-      qrBox.append(qrSvg(link, 'QR-код: ссылка на игру с вашим прогрессом'))
+      qrBox.append(qrSvg(link, t('QR-код: ссылка на игру с вашим прогрессом')))
       if (r.restart) {
-        note.textContent =
-          'Текущая глава на другом устройстве начнётся сначала: эта игра начата до обновления, в котором выборы внутри главы стали записываться. Прочитанные главы, записная книжка и решения перенесутся.'
+        note.textContent = t(
+          'Текущая глава на другом устройстве начнётся сначала: эта игра начата до обновления, в котором выборы внутри главы стали записываться. Прочитанные главы, записная книжка и решения перенесутся.',
+        )
       }
     })
     .catch((e) => {
       console.warn('[перенос]', e)
       qrBox.innerHTML = ''
-      qrBox.append(h('div', { class: 'qr-wait' }, 'Не получилось подготовить перенос.'))
+      qrBox.append(h('div', { class: 'qr-wait' }, t('Не получилось подготовить перенос.')))
     })
   ov.show(
     sheet(
       'save',
       closeBtn(ov),
-      h('div', { class: 'kicker' }, 'Сохранение'),
-      h('h2', null, 'Перенести на другое устройство'),
-      h('p', null, 'Прогресс и так сохраняется сам — в этом браузере. Чтобы читать дальше на телефоне или другом компьютере, наведите на код его камеру:'),
+      h('div', { class: 'kicker' }, t('Перенос прогресса')),
+      h('h2', null, t('Перенести на другое устройство')),
+      lead,
       qrBox,
-      h('p', { class: 'fine' }, 'Откроется игра и спросит, перенести ли прогресс: прочитанные главы, место в тексте, записную книжку, решения и настройки — язык и размер текста.'),
+      fine,
       note,
-      h('p', { class: 'link-label' }, 'Или отправьте себе ссылку:'),
-      field,
-      h(
-        'div',
-        { class: 'sheet-actions' },
-        h('button', { class: 'btn btn-red', type: 'button', onclick: () => void copy() }, 'Скопировать ссылку'),
-        typeof navigator.share === 'function' ? h('button', { class: 'btn', type: 'button', onclick: () => void share() }, 'Поделиться') : null,
-        h('button', { class: 'btn', type: 'button', onclick: () => ov.close() }, 'Готово'),
-      ),
+      sendPart,
       status,
     ),
     { cls: 'ovl-save' },
@@ -573,13 +598,13 @@ export function loadDialog(ov: Overlays, book: BookDef, hasSave: boolean, onLink
     spellcheck: 'false',
     autocomplete: 'off',
     autofocus: true,
-    'aria-label': 'Ссылка с прогрессом',
+    'aria-label': t('Ссылка с прогрессом'),
   }) as HTMLInputElement
   const status = h('div', { class: 'code-status', 'aria-live': 'polite' })
   const go = async () => {
     const text = field.value.trim()
     if (!text) {
-      status.textContent = 'Сначала вставьте ссылку.'
+      status.textContent = t('Сначала вставьте ссылку.')
       return
     }
     const payload = payloadFrom(text)
@@ -588,11 +613,11 @@ export function loadDialog(ov: Overlays, book: BookDef, hasSave: boolean, onLink
       return
     }
     // старый ключ сохранения (до переноса по ссылке)
-    status.textContent = 'Загружаем…'
+    status.textContent = t('Загружаем…')
     if (await importSave(book.id, text)) {
-      status.textContent = 'Прогресс загружен.'
+      status.textContent = t('Прогресс загружен.')
       onLoaded()
-    } else status.textContent = 'Ссылка не подошла: проверьте, что она скопирована целиком.'
+    } else status.textContent = t('Ссылка не подошла: проверьте, что она скопирована целиком.')
   }
   field.addEventListener('keydown', (e) => {
     if (e.key === 'Enter') void go()
@@ -601,17 +626,17 @@ export function loadDialog(ov: Overlays, book: BookDef, hasSave: boolean, onLink
     sheet(
       'load',
       closeBtn(ov),
-      h('div', { class: 'kicker' }, 'Загрузка'),
-      h('h2', null, 'Загрузить прогресс'),
-      h('p', null, 'На другом устройстве откройте «Меню» → «Сохранить» и наведите на QR-код камеру этого устройства: откроется игра с вашим прогрессом.'),
-      h('p', { class: 'link-label' }, 'Или вставьте ссылку, которую там показала кнопка «Сохранить»:'),
+      h('div', { class: 'kicker' }, t('Загрузка')),
+      h('h2', null, t('Загрузить прогресс')),
+      h('p', null, t('На другом устройстве откройте «Перенос прогресса» и наведите на QR-код камеру этого устройства: откроется игра с вашим прогрессом.')),
+      h('p', { class: 'link-label' }, t('Или вставьте ссылку, которую там показал «Перенос прогресса»:')),
       field,
-      hasSave ? h('p', { class: 'fine' }, 'Прогресс, сохранённый в этом браузере, будет заменён.') : null,
+      hasSave ? h('p', { class: 'fine' }, t('Прогресс, сохранённый в этом браузере, будет заменён.')) : null,
       h(
         'div',
         { class: 'sheet-actions' },
-        h('button', { class: 'btn btn-red', type: 'button', onclick: () => void go() }, 'Загрузить'),
-        h('button', { class: 'btn', type: 'button', onclick: () => ov.close() }, 'Отмена'),
+        h('button', { class: 'btn btn-red', type: 'button', onclick: () => void go() }, t('Загрузить')),
+        h('button', { class: 'btn', type: 'button', onclick: () => ov.close() }, t('Отмена')),
       ),
       status,
     ),
@@ -634,23 +659,23 @@ export function incomingDialog(
   const status = h('div', { class: 'code-status', 'aria-live': 'polite' })
   const fill = h('i')
   const bar = h('div', { class: 'xfer-bar', 'aria-hidden': 'true' }, fill)
-  const yes = h('button', { class: 'btn btn-red', type: 'button', autofocus: true }, 'Перенести') as HTMLButtonElement
-  const no = h('button', { class: 'btn', type: 'button' }, 'Не сейчас') as HTMLButtonElement
+  const yes = h('button', { class: 'btn btn-red', type: 'button', autofocus: true }, t('Перенести')) as HTMLButtonElement
+  const no = h('button', { class: 'btn', type: 'button' }, t('Не сейчас')) as HTMLButtonElement
   let busy = false
   yes.addEventListener('click', () => {
     if (busy) return
     busy = true
     yes.disabled = no.disabled = true
     bar.classList.add('on')
-    status.textContent = 'Переигрываем главы по вашим выборам…'
+    status.textContent = t('Переигрываем главы по вашим выборам…')
     run((done, total) => {
-      status.textContent = `Переигрываем главы по вашим выборам: ${done} из ${total}…`
+      status.textContent = t('Переигрываем главы по вашим выборам: {done} из {total}…', { done, total })
       fill.style.width = `${Math.round((100 * done) / Math.max(1, total))}%`
     })
       .then(onDone)
       .catch((e) => {
         console.warn('[перенос]', e)
-        status.textContent = 'Не получилось перенести прогресс: возможно, ссылка обрезана.'
+        status.textContent = t('Не получилось перенести прогресс: возможно, ссылка обрезана.')
         busy = false
         yes.disabled = no.disabled = false
       })
@@ -660,14 +685,15 @@ export function incomingDialog(
     onCancel()
   })
   const s = info.settings
+  const lang = s.lang === 'el' ? t('по-гречески (Ελληνικά)') + (s.ruUnder ? ' ' + t('с русским подлинником под абзацами') : '') : t('по-русски')
   ov.show(
     sheet(
       'incoming',
-      h('div', { class: 'kicker' }, 'Перенос'),
-      h('h2', null, 'Прогресс с другого устройства'),
-      h('p', null, `${info.where}. Прочитано глав: ${info.read}.`),
-      h('p', null, `Настройки: текст ${s.lang === 'el' ? 'по-гречески (Ελληνικά)' + (s.ruUnder ? ' с русским подлинником под абзацами' : '') : 'по-русски'}, размер — ${SIZE_NAMES[s.textSize]}.`),
-      hasSave ? h('p', { class: 'fine' }, 'Прогресс, сохранённый в этом браузере, будет заменён.') : null,
+      h('div', { class: 'kicker' }, t('Перенос прогресса')),
+      h('h2', null, t('Прогресс с другого устройства')),
+      h('p', null, t('{where}. Прочитано глав: {read}.', { where: info.where, read: info.read })),
+      h('p', null, t('Настройки: текст {lang}, размер — {size}.', { lang, size: t(SIZE_NAMES[s.textSize]) })),
+      hasSave ? h('p', { class: 'fine' }, t('Прогресс, сохранённый в этом браузере, будет заменён.')) : null,
       bar,
       h('div', { class: 'sheet-actions' }, yes, no),
       status,
@@ -676,65 +702,72 @@ export function incomingDialog(
   )
 }
 
+// ───────────── об игре ─────────────
 
 export function about(ov: Overlays, book: BookDef): void {
+  const li = (mark: HTMLElement, text: string) => h('li', null, mark, ' — ' + t(text))
   ov.show(
     sheet(
       'about',
       closeBtn(ov),
-      h('div', { class: 'kicker' }, 'Об игре'),
-      h('h2', null, `${book.title} — живая книга`),
+      h('div', { class: 'kicker' }, t('Об игре')),
+      h('h2', null, t('{title} — живая книга', { title: t(book.title) })),
       h(
         'p',
         null,
-        `Это роман ${book.authorsGen} (${book.year}), который можно не только читать, но и проживать: отвечать за героя, ` +
-          'осматривать его комнату, улицу и службу, расспрашивать встречных.',
+        t('Это роман {authors} ({year}), который можно не только читать, но и проживать: отвечать за героя, осматривать его комнату, улицу и службу, расспрашивать встречных.', {
+          authors: t(book.authorsGen),
+          year: book.year,
+        }),
       ),
-      h('h3', null, 'Как читать'),
+      h('h3', null, t('Как читать')),
       h(
         'ul',
         { class: 'legend' },
-        h('li', null, h('span', { class: 'lg lg-book' }, 'Прямой чёрный текст'), ' — дословные цитаты из романа. Таких здесь подавляющее большинство.'),
-        h('li', null, h('span', { class: 'lg lg-game' }, 'Курсив с отбивкой'), ' — короткие связки, дописанные для игры там, где вы свернули с книжной дороги.'),
-        h('li', null, h('span', { class: 'lg lg-stamp' }, 'как в романе'), ' — штамп на ваших решениях. В конце главы — полная сверка с книгой.'),
-        h('li', null, h('span', { class: 'lg lg-hot' }), ' — предмет на картинке, который можно осмотреть. Всё осмотренное попадает в записную книжку.'),
+        li(h('span', { class: 'lg lg-book' }, t('Прямой чёрный текст')), 'дословные цитаты из романа. Таких здесь подавляющее большинство.'),
+        li(h('span', { class: 'lg lg-game' }, t('Курсив с отбивкой')), 'короткие связки, дописанные для игры там, где вы свернули с книжной дороги.'),
+        li(h('span', { class: 'lg lg-stamp' }, t('как в романе')), 'штамп на ваших решениях. В конце главы — полная сверка с книгой.'),
+        li(h('span', { class: 'lg lg-hot' }), 'предмет на картинке, который можно осмотреть. Всё осмотренное попадает в записную книжку.'),
       ),
-      h('h3', null, 'Текст'),
+      h('h3', null, t('Текст')),
       h(
         'p',
         null,
-        'Текст печатается по изданию: И. Ильф, Е. Петров. Собрание сочинений, т. 1. М.: ГИХЛ, 1961 ' +
-          '(электронная публикация — Викитека). Роман находится в общественном достоянии. ' +
-          'Каждая строка сценария автоматически сверяется с этим текстом при сборке игры.',
+        t(
+          'Текст печатается по изданию: И. Ильф, Е. Петров. Собрание сочинений, т. 1. М.: ГИХЛ, 1961 (электронная публикация — Викитека). Роман находится в общественном достоянии. Каждая строка сценария автоматически сверяется с этим текстом при сборке игры.',
+        ),
       ),
-      lingua.offered ? h('h3', null, 'Греческий язык') : null,
+      lingua.offered ? h('h3', null, t('Греческий язык')) : null,
       lingua.offered
         ? h(
             'p',
             null,
-            'В настройках («Меню» → «Настройки» или кнопка «Настройки» на заставке) текст можно переключить на новогреческий — для тех, кто учит язык. Наведите мышь на слово (на телефоне — коснитесь), ' +
-              'и появится его перевод в этом месте, разбор формы (время, лицо, падеж, род, число), словарная форма (у глагола — 1-е лицо: ' +
-              'инфинитива в греческом нет) и «как запомнить» — русские слова того же корня, этимология, Кипр. Щелчок закрепляет подсказку, в ней — подлинник абзаца по-русски и, ' +
-              'если в системе есть греческий голос, произношение. Перевод на греческий сделан для этой игры — это не издательский перевод; ' +
-              'дословно сверяется с романом только русский текст.',
+            t(
+              'В настройках («Меню» → «Настройки» или кнопка «Настройки» на заставке) текст можно переключить на новогреческий — для тех, кто учит язык. Тогда по-гречески и весь интерфейс. Наведите мышь на слово (на телефоне — коснитесь), и появится его перевод в этом месте, разбор формы (время, лицо, падеж, род, число), словарная форма (у глагола — 1-е лицо: инфинитива в греческом нет) и «как запомнить» — русские слова того же корня, этимология, Кипр. Щелчок закрепляет подсказку, в ней — подлинник абзаца по-русски и, если в системе есть греческий голос, произношение. Перевод на греческий сделан для этой игры — это не издательский перевод; дословно сверяется с романом только русский текст.',
+            ),
           )
         : null,
-      h('h3', null, 'Управление'),
-      h('p', null, 'Пробел или касание — дальше. Цифры — варианты ответа. N — записная книжка, S — сохранить, Esc — меню. Картинку можно двигать.'),
-      h('h3', null, 'Сохранение'),
+      h('h3', null, t('Управление')),
       h(
         'p',
         null,
-        'Игра сохраняется сама на каждом шаге — в этом браузере. Чтобы читать дальше на другом устройстве, откройте «Меню» → «Сохранить»: наведите на QR-код камеру телефона — откроется игра с вашим прогрессом, записной книжкой и настройками. Там же ссылка, которую можно отправить себе. Любую вышедшую главу можно открыть через «Выбрать главу».',
+        t(
+          'Кнопка «Дальше» под текстом, пробел или Enter — дальше; по-русски можно и коснуться текста, по-гречески касания — для перевода слов. Цифры — варианты ответа. N — записная книжка, S — перенос прогресса, Esc — меню. Картинку можно двигать.',
+        ),
       ),
+      h('h3', null, t('Сохранение')),
       h(
         'p',
-        { class: 'fine' },
-        'Сделано на ink (inkle) и inkjs. Шрифты — Old Standard TT и Oswald (SIL Open Font License). Прогресс хранится в вашем браузере.',
+        null,
+        t(
+          'Игра сохраняется сама на каждом шаге — в этом браузере. Чтобы читать дальше на другом устройстве, откройте «Перенос прогресса» (на заставке или в меню) и наведите на QR-код камеру телефона — откроется игра с вашим прогрессом, записной книжкой и настройками. Там же ссылка, которую можно отправить себе. Любую вышедшую главу можно открыть через «Выбрать главу».',
+        ),
       ),
+      h('p', { class: 'fine' }, t('Сделано на ink (inkle) и inkjs. Шрифты — Old Standard TT и Oswald (SIL Open Font License). Прогресс хранится в вашем браузере.')),
     ),
   )
 }
+
 
 export function confirm(ov: Overlays, title: string, text: string, yes: string, onYes: () => void): void {
   ov.show(
@@ -757,7 +790,7 @@ export function confirm(ov: Overlays, title: string, text: string, yes: string, 
           },
           yes,
         ),
-        h('button', { class: 'btn', type: 'button', autofocus: true, onclick: () => ov.close() }, 'Отмена'),
+        h('button', { class: 'btn', type: 'button', autofocus: true, onclick: () => ov.close() }, t('Отмена')),
       ),
     ),
     { cls: 'ovl-confirm' },

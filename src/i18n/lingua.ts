@@ -8,6 +8,7 @@
 import type { BookDef, ElPack } from '../engine/types'
 import { clamp, h, typo } from '../ui/dom'
 import { deaccentIndex, isGreek, lexFind, noteKey, parseMarkup, plain, tokens, unpackLex, type LexEntry } from './eltext'
+import { UI_EL } from './ui-el'
 
 export type Lang = 'ru' | 'el'
 
@@ -24,6 +25,7 @@ export class Lingua {
   private readonly lines = new Map<string, string>()
   private lex: Record<string, string> = {}
   private notes: Record<string, string> = {}
+  private uiMap: Record<string, string> = {}
   private deacc: Map<string, string> | null = null
 
   setBook(book: BookDef): void {
@@ -46,7 +48,16 @@ export class Lingua {
     this.lang = lang
     this.ruUnder = ruUnder
     document.documentElement.dataset.lang = this.el ? 'el' : 'ru'
+    // язык страницы: греческие прописные без ударений, переносы, чтение с экрана
+    document.documentElement.lang = this.el ? 'el' : 'ru'
     if (`${lang}/${ruUnder}` !== was) this.changed()
+    // надписи книги (заглавие, подзаголовок, оглавление) — в данных книги: подгрузить сразу
+    if (this.el) void this.want([])
+  }
+
+  /** Надпись книги по-гречески (заглавие, «три лица», описания глав…) или null. */
+  uiText(ru: string): string | null {
+    return this.uiMap[ru] ?? null
   }
 
   /** Книга предлагает греческий режим: переведена хотя бы одна глава. */
@@ -98,6 +109,7 @@ export class Lingua {
     for (const [k, v] of Object.entries(pack.lines)) if (!this.lines.has(k)) this.lines.set(k, v)
     for (const [k, v] of Object.entries(pack.lex)) if (!(k in this.lex)) this.lex[k] = v
     for (const [k, v] of Object.entries(pack.notes ?? {})) if (!(k in this.notes)) this.notes[k] = v
+    for (const [k, v] of Object.entries(pack.ui ?? {})) if (!(norm(k) in this.uiMap)) this.uiMap[norm(k)] = v
     this.deacc = deaccentIndex(this.lex)
   }
 
@@ -139,6 +151,25 @@ export class Lingua {
 }
 
 export const lingua = new Lingua()
+
+const missing = new Set<string>()
+
+/**
+ * Надпись интерфейса: в режиме «Ελληνικά» — по-гречески (словарь приложения ui-el.ts, затем надписи книги
+ * из её перевода), иначе как есть. `{имя}` в строке — подстановки: t('Глава {n}', { n: 'IV' }).
+ */
+export function t(ru: string, vars?: Record<string, string | number>): string {
+  let s = ru
+  if (lingua.el) {
+    const el = UI_EL[ru] ?? lingua.uiText(norm(ru))
+    if (el) s = el
+    else if (import.meta.env.DEV && !missing.has(ru)) {
+      missing.add(ru)
+      console.warn('[el] нет перевода надписи:', ru)
+    }
+  }
+  return vars ? s.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? '')) : s
+}
 
 /** Греческая строка с разметкой → узлы: слова — <span class="w">, обороты с подсказкой — <span class="ph">. */
 export function elNodes(markup: string): Node[] {
@@ -281,21 +312,21 @@ class Gloss {
         ? h(
             'div',
             { class: 'gl-lem' },
-            h('span', { class: 'gl-k' }, 'словарная форма'),
+            h('span', { class: 'gl-k' }, t('словарная форма')),
             h('span', { lang: 'el' }, ent.lemma),
             ent.lemmaGloss ? ` — ${ent.lemmaGloss}` : '',
           )
         : null,
       ph ? h('div', { class: 'gl-ph' }, h('span', { lang: 'el' }, `«${ph.textContent ?? ''}»`), ` — ${ph.dataset.g ?? ''}`) : null,
-      ent?.note ? h('div', { class: 'gl-note' }, h('span', { class: 'gl-k' }, 'как запомнить'), ent.note) : null,
-      !ent && !ph ? h('div', { class: 'gl-lem' }, 'в словаре нет') : null,
+      ent?.note ? h('div', { class: 'gl-note' }, h('span', { class: 'gl-k' }, t('как запомнить')), ent.note) : null,
+      !ent && !ph ? h('div', { class: 'gl-lem' }, t('в словаре нет')) : null,
     ]
     for (const r of rows) if (r) this.pop.append(r)
     if (pin) {
       const acts = h('div', { class: 'gl-acts' })
       if (this.voice) {
-        acts.append(h('button', { class: 'gl-b', type: 'button', onclick: () => this.say(ph?.textContent || word) }, '▶ Слово'))
-        if (para?.dataset.el) acts.append(h('button', { class: 'gl-b', type: 'button', onclick: () => this.say(para.dataset.el ?? '') }, '▶ Абзац'))
+        acts.append(h('button', { class: 'gl-b', type: 'button', onclick: () => this.say(ph?.textContent || word) }, '▶ ' + t('Слово')))
+        if (para?.dataset.el) acts.append(h('button', { class: 'gl-b', type: 'button', onclick: () => this.say(para.dataset.el ?? '') }, '▶ ' + t('Абзац')))
       }
       if (para) {
         const shown = !!para.querySelector(':scope > .ru-under')
@@ -310,7 +341,7 @@ class Gloss {
                 this.hide()
               },
             },
-            shown ? 'Скрыть русский' : 'Абзац по-русски',
+            shown ? t('Скрыть русский') : t('Абзац по-русски'),
           ),
         )
       }

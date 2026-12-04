@@ -89,6 +89,8 @@ export interface ElPack {
   lex: Record<string, string>
   /** Словарная форма (или сама форма) → заметка «как запомнить»: этимология, русские слова того же корня, Кипр. */
   notes?: Record<string, string>
+  /** Надписи книги по-гречески (заглавие, подзаголовок, «три лица», разделы книжки, описания глав) — без подсказок к словам. */
+  ui?: Record<string, string>
 }
 
 export interface TranslationSource {

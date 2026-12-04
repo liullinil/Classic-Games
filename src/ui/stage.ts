@@ -2,7 +2,7 @@
 // Два способа показа: объёмная декорация (WebGL) и — запасной — плоская иллюстрация (SVG).
 
 import type { BookDef, SceneDef, UIChoice, ViewState } from '../engine/types'
-import { lingua } from '../i18n/lingua'
+import { lingua, t } from '../i18n/lingua'
 import type { Diorama, Scene3D, Style3D } from '../stage3d/diorama'
 import type { V3 } from '../stage3d/kit'
 import { frames } from '../frame'
@@ -146,11 +146,11 @@ export class Stage {
     this.loadBar = h('i')
     this.loadEl = h(
       'div',
-      { class: 'stage-load', hidden: true, role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-label': 'Сцена готовится' },
+      { class: 'stage-load', hidden: true, role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-label': t('Сцена готовится') },
       h(
         'div',
         { class: 'load-box' },
-        h('div', { class: 'load-head' }, h('div', { class: 'load-title' }, 'Готовим сцену'), this.loadPct),
+        h('div', { class: 'load-head' }, h('div', { class: 'load-title' }, t('Готовим сцену')), this.loadPct),
         h('div', { class: 'load-bar' }, this.loadBar),
         this.loadCap,
       ),
@@ -208,7 +208,7 @@ export class Stage {
       // объёмная сцена ещё грузится по сети: играть дальше рано — поверх кадра полоса
       if (this.preparing) this.cancelPrepare()
       this.setBusy(true)
-      this.showLoad('Загружаем декорации', null)
+      this.showLoad(t('Загружаем декорации'), null)
       // прежняя объёмная сцена остаётся на экране; если её нет — пока видна плоская картинка
       if (this.def3) return
     } else if (this.preparing) {
@@ -248,18 +248,18 @@ export class Stage {
     // доли шагов: лепка — самая долгая; постройка и проявка — поровну
     const W = needDolls ? { dolls: 0.6, build: 0.25, warm: 0.15 } : { dolls: 0, build: 0.6, warm: 0.4 }
     if (needDolls) {
-      this.showLoad('Лепим кукол', 0)
+      this.showLoad(t('Лепим кукол'), 0)
       await three.prepare(cast, {
         beasts,
         urgent: true,
         onProgress: (d, n) => {
-          if (alive()) this.showLoad(`Лепим кукол · ${d} из ${n}`, (W.dolls * d) / Math.max(1, n))
+          if (alive()) this.showLoad(t('Лепим кукол · {d} из {n}', { d, n }), (W.dolls * d) / Math.max(1, n))
         },
       })
       if (!alive()) return
     }
     T.dolls = performance.now()
-    this.showLoad('Строим декорации', W.dolls)
+    this.showLoad(t('Строим декорации'), W.dolls)
     // дать полосе прорисоваться: постройка займёт поток целиком
     await frames(2)
     if (!alive()) return
@@ -276,16 +276,16 @@ export class Stage {
     this.dio.setTime(v?.time ?? null, true)
     this.dio.setView(this.camName, true)
     T.build = performance.now()
-    this.showLoad('Проявляем снимок', W.dolls + W.build)
+    this.showLoad(t('Проявляем снимок'), W.dolls + W.build)
     await frames(1)
     if (!alive()) return
     await this.dio.warm((d, n) => {
-      if (alive()) this.showLoad(`Проявляем снимок · ${d} из ${n}`, W.dolls + W.build + (W.warm * d) / Math.max(1, n))
+      if (alive()) this.showLoad(t('Проявляем снимок · {d} из {n}', { d, n }), W.dolls + W.build + (W.warm * d) / Math.max(1, n))
     }, alive)
     if (!alive()) return
     T.warm = performance.now()
     // первый кадр: тени собирают свои шейдеры — последний шаг, тоже на полосе
-    this.showLoad('Печатаем кадр', 0.98)
+    this.showLoad(t('Печатаем кадр'), 0.98)
     await frames(1)
     if (!alive()) return
     this.dio.hold(false)
@@ -331,6 +331,10 @@ export class Stage {
     this.loadEl.hidden = false
     this.loadEl.classList.toggle('unknown', part === null)
     this.loadCap.textContent = caption
+    // язык интерфейса мог смениться с прошлого раза
+    const title = this.loadEl.querySelector('.load-title')
+    if (title) title.textContent = t('Готовим сцену')
+    this.loadEl.setAttribute('aria-label', t('Сцена готовится'))
     const pct = part === null ? '' : String(Math.round(Math.min(1, Math.max(0, part)) * 100))
     this.loadPct.textContent = pct ? pct + ' %' : ''
     this.loadBar.style.width = part === null ? '' : pct + '%'
@@ -554,7 +558,7 @@ export class Stage {
   private hotButton(c: UIChoice): HTMLButtonElement {
     return h(
       'button',
-      { class: 'hot', type: 'button', 'aria-label': `Осмотреть: ${c.text}`, onclick: () => this.onHot?.(c.index) },
+      { class: 'hot', type: 'button', 'aria-label': `${t('Осмотреть')}: ${lingua.text(c.text)}`, onclick: () => this.onHot?.(c.index) },
       h('i'),
       h('span', { class: 'lbl', lang: lingua.tr(c.text) ? 'el' : null }, lingua.text(c.text)),
     )

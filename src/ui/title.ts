@@ -1,13 +1,14 @@
 // Заставка книги — афиша.
 
 import type { BookDef } from '../engine/types'
-import { lingua } from '../i18n/lingua'
+import { lingua, t } from '../i18n/lingua'
 import { h } from './dom'
 
 export interface TitleActions {
   resume(): void
   newGame(): void
   load(): void
+  transfer(): void
   chapters(): void
   settings(): void
   about(): void
@@ -21,13 +22,14 @@ export interface TitleInfo {
 
 export class TitleScreen {
   readonly el: HTMLElement
-  private readonly menu: HTMLElement
+  private readonly body: HTMLElement
+  private info: TitleInfo = { hasSave: false, where: '' }
 
   constructor(
     private readonly book: BookDef,
     private readonly act: TitleActions,
   ) {
-    this.menu = h('nav', { class: 't-menu' })
+    this.body = h('div', { class: 't-body' })
     this.el = h(
       'div',
       { class: 'screen title' },
@@ -37,30 +39,41 @@ export class TitleScreen {
         class: 't-art',
         html: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" aria-hidden="true">${book.cover}</svg>`,
       }),
-      h(
-        'div',
-        { class: 't-body' },
-        h('div', { class: 't-series' }, 'Классика', h('i', null), 'игры по книгам'),
-        h('div', { class: 't-authors' }, book.authors),
-        h('h1', { class: 't-title' }, book.titleLines.map((l) => h('span', null, l))),
-        h('p', { class: 't-sub' }, book.tagline),
-        this.menu,
-        h('div', { class: 't-foot' }, book.scope),
-      ),
+      this.body,
     )
+    // греческий режим: все надписи заставки — по-гречески (и сразу, как подгрузились надписи книги)
+    lingua.subscribe(() => this.draw())
   }
 
   refresh(info: TitleInfo): void {
-    this.menu.innerHTML = ''
+    this.info = info
+    this.draw()
+  }
+
+  private draw(): void {
+    const b = this.book
+    const info = this.info
+    const menu = h('nav', { class: 't-menu' })
     const btn = (label: string, fn: () => void, cls = '', note = '') =>
       h('button', { class: `t-btn ${cls}`, type: 'button', onclick: fn }, h('span', null, label), note ? h('small', null, note) : null)
-    if (info.hasSave) this.menu.append(btn('Продолжить', this.act.resume, 'primary', info.where))
-    else this.menu.append(btn('Читать', this.act.newGame, 'primary', `Глава ${this.book.chapters[0].num}`))
-    this.menu.append(btn('Загрузить', this.act.load))
-    this.menu.append(btn('Выбрать главу', this.act.chapters))
-    if (info.hasSave) this.menu.append(btn('Начать заново', this.act.newGame))
+    if (info.hasSave) menu.append(btn(t('Продолжить'), this.act.resume, 'primary', info.where))
+    else menu.append(btn(t('Читать'), this.act.newGame, 'primary', t('Глава {n}', { n: b.chapters[0].num })))
+    menu.append(btn(t('Перенос прогресса'), this.act.transfer))
+    menu.append(btn(t('Загрузить'), this.act.load))
+    menu.append(btn(t('Выбрать главу'), this.act.chapters))
+    if (info.hasSave) menu.append(btn(t('Начать заново'), this.act.newGame))
     // язык текста (Ελληνικά — для изучения греческого) и размер — в настройках
-    this.menu.append(btn('Настройки', this.act.settings, '', lingua.offered ? 'Ελληνικά'.toLocaleUpperCase('el') : ''))
-    this.menu.append(btn('Об игре', this.act.about))
+    menu.append(btn(t('Настройки'), this.act.settings, '', lingua.offered && !lingua.el ? 'Ελληνικά'.toLocaleUpperCase('el') : ''))
+    menu.append(btn(t('Об игре'), this.act.about))
+    this.body.innerHTML = ''
+    this.body.append(
+      h('div', { class: 't-series' }, t('Классика'), h('i', null), t('игры по книгам')),
+      h('div', { class: 't-authors' }, t(b.authors)),
+      h('h1', { class: 't-title' }, b.titleLines.map((l) => h('span', null, t(l)))),
+      h('p', { class: 't-sub' }, t(b.tagline)),
+      menu,
+      h('div', { class: 't-foot' }, t(b.scope)),
+    )
+    document.title = t('{title} — живая книга', { title: t(b.title) })
   }
 }

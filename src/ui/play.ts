@@ -11,7 +11,7 @@ import type {
   UIChoice,
   ViewState,
 } from '../engine/types'
-import { elNodes, hideGloss, lingua, markPara } from '../i18n/lingua'
+import { elNodes, hideGloss, lingua, markPara, t } from '../i18n/lingua'
 import { h, typo } from './dom'
 import { Stage } from './stage'
 
@@ -41,6 +41,12 @@ export class PlayScreen implements GameListener {
   private readonly chapNum: HTMLElement
   private readonly chapTitle: HTMLElement
   private readonly noteBtn: HTMLButtonElement
+  private readonly saveBtn: HTMLButtonElement
+  private readonly menuBtn: HTMLButtonElement
+  private readonly page: HTMLElement
+  /** Полоса под текстом с кнопкой «Дальше»: видна, пока игра ждёт перехода, — без прокрутки к концу текста. */
+  private readonly contBar: HTMLElement
+  private readonly contBtn: HTMLButtonElement
   private fresh: HTMLElement[] = []
   private current: UIChoice[] = []
   private waitingTap = false
@@ -53,9 +59,10 @@ export class PlayScreen implements GameListener {
   ) {
     // До выбора стиля игра идёт в бумажной манере; объёмные сцены — в «лаборатории стилей» (?lab).
     this.stage = new Stage(book)
-    // Касание картинки: «дальше», а если ждать нечего — вернуть камеру к общему виду.
+    // Касание картинки: «дальше» (по-русски), а если ждать нечего — вернуть камеру к общему виду.
+    // По-гречески касаются слов, чтобы узнать перевод: дальше — только кнопкой, промах мимо слова не листает.
     this.stage.onTap = () => {
-      if (this.waitingTap) this.advance()
+      if (this.waitingTap && !lingua.el) this.advance()
       else this.stage.release()
     }
     this.stage.onHot = (index) => this.pick(index)
@@ -66,43 +73,55 @@ export class PlayScreen implements GameListener {
 
     this.chapNum = h('span', { class: 'chap-num' })
     this.chapTitle = h('span', { class: 'chap-title' })
-    this.noteBtn = h(
-      'button',
-      { class: 'icon-btn', type: 'button', title: 'Записная книжка (N)', 'aria-label': 'Записная книжка', onclick: () => host.openNotebook() },
-      h('span', { html: ICON_BOOK }),
-    )
-    const saveBtn = h(
-      'button',
-      { class: 'icon-btn', type: 'button', title: 'Сохранить (S)', 'aria-label': 'Сохранить', onclick: () => host.openSave() },
-      h('span', { html: ICON_SAVE }),
-    )
-    const menuBtn = h(
-      'button',
-      { class: 'icon-btn', type: 'button', title: 'Меню (Esc)', 'aria-label': 'Меню', onclick: () => host.openMenu() },
-      h('span', { html: ICON_MENU }),
-    )
+    this.noteBtn = h('button', { class: 'icon-btn', type: 'button', onclick: () => host.openNotebook() }, h('span', { html: ICON_BOOK })) as HTMLButtonElement
+    this.saveBtn = h('button', { class: 'icon-btn', type: 'button', onclick: () => host.openSave() }, h('span', { html: ICON_SAVE })) as HTMLButtonElement
+    this.menuBtn = h('button', { class: 'icon-btn', type: 'button', onclick: () => host.openMenu() }, h('span', { html: ICON_MENU })) as HTMLButtonElement
     this.linesEl = h('div', { class: 'lines' })
     this.actsEl = h('div', { class: 'acts' })
     this.logEl = h('div', { class: 'log', tabindex: '-1' }, this.linesEl, this.actsEl)
+    // Касание текста — «дальше» только по-русски; по-гречески текст касаются, чтобы узнать перевод слова.
     this.logEl.addEventListener('click', (e) => {
+      if (lingua.el) return
       if ((e.target as Element).closest('button, a')) return
       if (window.getSelection()?.toString()) return
       this.advance()
     })
+    this.contBtn = h('button', { class: 'cont', type: 'button', onclick: () => this.advance() }) as HTMLButtonElement
+    this.contBar = h('div', { class: 'cont-bar', hidden: true }, this.contBtn)
 
-    const page = h(
+    this.page = h(
       'section',
-      { class: 'page', 'aria-label': 'Текст' },
-      h('header', { class: 'page-head' }, h('div', { class: 'chap' }, this.chapNum, this.chapTitle), this.noteBtn, saveBtn, menuBtn),
+      { class: 'page' },
+      h('header', { class: 'page-head' }, h('div', { class: 'chap' }, this.chapNum, this.chapTitle), this.noteBtn, this.saveBtn, this.menuBtn),
       this.logEl,
+      this.contBar,
     )
-    this.el = h('div', { class: 'screen play' }, this.stage.el, page)
+    this.el = h('div', { class: 'screen play' }, this.stage.el, this.page)
+    this.labels()
     // греческий режим: подгрузился перевод или сменился язык — перерисовать
     lingua.subscribe(() => this.rerender())
   }
 
   bind(game: Game): void {
     this.game = game
+  }
+
+  /** Подписи кнопок шапки и «Дальше» — на языке интерфейса (по-гречески в режиме «Ελληνικά»). */
+  private labels(): void {
+    const set = (b: HTMLElement, label: string, key: string) => {
+      b.title = `${label} (${key})`
+      b.setAttribute('aria-label', label)
+    }
+    set(this.noteBtn, t('Записная книжка'), 'N')
+    set(this.saveBtn, t('Перенос прогресса'), 'S')
+    set(this.menuBtn, t('Меню'), 'Esc')
+    this.page.setAttribute('aria-label', t('Текст'))
+    this.contBtn.innerHTML = ''
+    this.contBtn.append(h('span', null, t('Дальше')), h('i', { 'aria-hidden': 'true' }, '→'))
+  }
+
+  private showCont(on: boolean): void {
+    this.contBar.hidden = !on
   }
 
   // ───────────── действия игрока ─────────────
@@ -116,6 +135,7 @@ export class PlayScreen implements GameListener {
     if (!this.waitingTap || this.busy) return
     this.waitingTap = false
     this.actsEl.innerHTML = ''
+    this.showCont(false)
     this.beginAction()
     this.game.next()
   }
@@ -184,6 +204,7 @@ export class PlayScreen implements GameListener {
     this.fresh = []
     this.current = []
     this.waitingTap = false
+    this.showCont(false)
     log.forEach((entry, i) => {
       const el = this.render(entry)
       if (i < log.length - 1) el.classList.add('old')
@@ -233,6 +254,7 @@ export class PlayScreen implements GameListener {
     this.waitingTap = false
     this.current = list
     hideGloss()
+    this.showCont(false)
     this.actsEl.innerHTML = ''
     const opts = list.filter((c) => c.kind === 'opt')
     const hots = list.filter((c) => c.kind === 'hot')
@@ -253,19 +275,19 @@ export class PlayScreen implements GameListener {
               onpointerleave: () => this.stage.highlightHot(c.hot, false),
               onfocus: () => this.stage.highlightHot(c.hot, true),
               onblur: () => this.stage.highlightHot(c.hot, false),
-              title: lingua.tr(c.text) ? c.text : null,
+              title: lingua.ruUnder && lingua.tr(c.text) ? c.text : null,
             },
             this.label(c.text),
           ),
         )
       }
-      this.actsEl.append(h('div', { class: 'acts-label' }, 'Осмотреть'), row)
+      this.actsEl.append(h('div', { class: 'acts-label' }, t('Осмотреть')), row)
     }
     for (const c of nexts) {
       this.actsEl.append(
         h(
           'button',
-          { class: 'next', type: 'button', title: lingua.tr(c.text) ? c.text : null, onclick: () => this.pick(c.index) },
+          { class: 'next', type: 'button', title: lingua.ruUnder && lingua.tr(c.text) ? c.text : null, onclick: () => this.pick(c.index) },
           h('span', { class: 'n' }, String(++n)),
           h('span', { class: 'next-t' }, this.label(c.text)),
           h('span', { class: 'arrow', 'aria-hidden': 'true' }, '→'),
@@ -276,24 +298,18 @@ export class PlayScreen implements GameListener {
     this.scrollToFresh()
   }
 
+  /** Игра ждёт перехода: явная кнопка «Дальше» под текстом (касания текста — для перевода слов). */
   waiting(): void {
     this.waitingTap = true
     this.current = []
     this.actsEl.innerHTML = ''
-    this.actsEl.append(
-      h(
-        'button',
-        { class: 'cont', type: 'button', 'aria-label': 'Дальше', onclick: () => this.advance() },
-        h('span', null, 'дальше'),
-        h('i', { 'aria-hidden': 'true' }),
-      ),
-    )
+    this.showCont(true)
   }
 
   note(note: NoteData, isNew: boolean): void {
     if (!isNew) return
-    const cat = this.book.noteCategories.find((c) => c.id === note.cat)?.name ?? 'Записная книжка'
-    this.stage.toast('note', `В книжку · ${cat}`, lingua.text(note.title))
+    const cat = t(this.book.noteCategories.find((c) => c.id === note.cat)?.name ?? 'Записная книжка')
+    this.stage.toast('note', t('В книжку · {cat}', { cat }), lingua.text(note.title))
     this.noteBtn.classList.remove('ping')
     void this.noteBtn.offsetWidth
     this.noteBtn.classList.add('ping')
@@ -303,12 +319,12 @@ export class PlayScreen implements GameListener {
     if (this.game.phase !== 'play' || delta <= 0) return
     const m = this.book.meters.find((x) => x.id === id)
     if (!m || (m.hidden && !this.game.unlocked.includes(id))) return
-    this.stage.toast('meter', m.name, `+${delta}`)
+    this.stage.toast('meter', t(m.name), `+${delta}`)
   }
 
   unlock(id: string): void {
     const m = this.book.meters.find((x) => x.id === id)
-    if (m) this.stage.toast('unlock', m.name, m.hint)
+    if (m) this.stage.toast('unlock', t(m.name), t(m.hint))
   }
 
   chapterStart(ch: ChapterDef): void {
@@ -321,6 +337,7 @@ export class PlayScreen implements GameListener {
   chapterEnd(ch: ChapterDef, summary: ChapterSummary): void {
     this.waitingTap = false
     this.actsEl.innerHTML = ''
+    this.showCont(false)
     this.stage.setSpeaker(null)
     this.host.chapterSummary(ch, summary)
   }
@@ -328,7 +345,7 @@ export class PlayScreen implements GameListener {
   // ───────────── отрисовка ─────────────
 
   private setHead(ch: ChapterDef | null): void {
-    this.chapNum.textContent = ch ? `Глава ${ch.num}` : ''
+    this.chapNum.textContent = ch ? t('Глава {n}', { n: ch.num }) : ''
     this.chapTitle.textContent = ch ? lingua.text(ch.title) : ''
   }
 
@@ -355,13 +372,15 @@ export class PlayScreen implements GameListener {
     })
     if (this.current.length) this.choices(this.current)
     else if (this.waitingTap) this.waiting()
+    this.labels()
     this.setHead(this.game.chapter)
     this.stage.relabel()
     if (atBottom) this.logEl.scrollTop = this.logEl.scrollHeight
   }
 
   private optButton(c: UIChoice, n: number): HTMLElement {
-    const voice = c.meter ? this.book.meters.find((m) => m.id === c.meter)?.name : null
+    const meter = c.meter ? this.book.meters.find((m) => m.id === c.meter)?.name : null
+    const voice = meter ? t(meter) : null
     return h(
       'button',
       { class: 'opt' + (c.think ? ' think' : ''), type: 'button', onclick: () => this.pick(c.index) },
@@ -371,8 +390,8 @@ export class PlayScreen implements GameListener {
         { class: 'opt-t' },
         voice ? h('span', { class: 'voice' }, voice) : null,
         this.label(c.text),
-        // по-гречески — под вариантом мелко по-русски: решение должно быть осознанным
-        lingua.tr(c.text) ? h('span', { class: 'opt-ru', lang: 'ru' }, typo(c.text)) : null,
+        // по-гречески с «русским подлинником» — под вариантом мелко по-русски; без него всё по-гречески
+        lingua.ruUnder && lingua.tr(c.text) ? h('span', { class: 'opt-ru', lang: 'ru' }, typo(c.text)) : null,
       ),
     )
   }
@@ -388,7 +407,7 @@ export class PlayScreen implements GameListener {
       case 'pick': {
         const el = h('div', { class: 'ln ln-pick' + (e.think ? ' think' : '') }, h('span', { class: 'pick-t', lang: tr.el ? 'el' : null }, tr.nodes))
         if (e.canon !== undefined) {
-          el.append(h('span', { class: 'stamp ' + (e.canon ? 'ok' : 'no') }, e.canon ? 'как в романе' : 'иначе, чем в романе'))
+          el.append(h('span', { class: 'stamp ' + (e.canon ? 'ok' : 'no') }, e.canon ? t('как в романе') : t('иначе, чем в романе')))
         }
         return el
       }

@@ -433,6 +433,47 @@ async function run(vite, bookId) {
     return [...titles, ...parts, ...names].filter((e) => (seen.has(e.key) ? false : (seen.add(e.key), true)))
   }
 
+  /**
+   * Надписи книги для греческого интерфейса (ui.txt): заглавие, подзаголовок, «три лица», разделы записной книжки,
+   * описания глав в оглавлении. Показываются без подсказок к словам — это интерфейс, а не текст романа.
+   */
+  const uiEntries = () => {
+    const list = [
+      [book.title, 'заглавие'],
+      ...book.titleLines.map((l) => [l, 'строка заглавия на заставке']),
+      [book.authors, 'авторы (заставка)'],
+      [book.authorsGen, 'авторы, род. п. («роман Ильи Ильфа и Евгения Петрова»)'],
+      [book.tagline, 'подзаголовок на заставке'],
+      [book.scope, 'подпись внизу заставки'],
+      ...book.meters.flatMap((m) => [
+        [m.name, '«лицо» героя (шкала)'],
+        [m.hint, `пояснение к «${m.name}»`],
+      ]),
+      ...book.noteCategories.map((c) => [c.name, 'раздел записной книжки']),
+      ...chapters.filter((c) => c.desc).map((c) => [c.desc, `описание главы ${c.num} в оглавлении`]),
+    ]
+    const seen = new Set()
+    return list.filter(([k]) => k && !seen.has(k) && seen.add(k))
+  }
+  const uiFile = join(dir, 'ui.txt')
+  const writeUiTemplate = () => {
+    const prev = readPairs(uiFile).pairs
+    const lines = ['# Надписи книги для греческого интерфейса: заглавие, «три лица», разделы книжки, описания глав.', '# Без подсказок к словам. Правила перевода — README.md.', '']
+    for (const [key, what] of uiEntries()) lines.push(`# ${what}`, `ru: ${key}`, `el: ${prev.get(key) ?? ''}`, '')
+    writeFileSync(uiFile, lines.join('\n'), 'utf8')
+    return uiEntries().length
+  }
+  /** Надписи книги: переведено, нет перевода, кириллица в переводе. */
+  const uiCheck = () => {
+    const { pairs } = readPairs(uiFile)
+    const ents = uiEntries()
+    const missing = ents.filter(([k]) => !pairs.get(k)).map(([k]) => k)
+    const cyr = ents.filter(([k]) => /[А-Яа-яЁё]/.test(pairs.get(k) ?? '')).map(([k]) => k)
+    const map = {}
+    for (const [k] of ents) if (pairs.get(k)) map[k] = pairs.get(k)
+    return { total: ents.length, missing, cyr, map }
+  }
+
   if (cmd === 'extract') {
     mkdirSync(join(dir, 'lex'), { recursive: true })
     for (const ch of pick) {
@@ -454,6 +495,7 @@ async function run(vite, bookId) {
       }
       writeFileSync(file, lines.join('\n'), 'utf8')
       console.log(`  книга: строк ${ents.length} → ${file.slice(ROOT.length + 1)}`)
+      console.log(`  надписи книги: строк ${writeUiTemplate()} → ${uiFile.slice(ROOT.length + 1)}`)
     }
     return true
   }
@@ -543,10 +585,19 @@ async function run(vite, bookId) {
       const r = bookCheck()
       console.log(`  Книга (имена и заголовки): переведено ${r.done} из ${r.total} · слов без подсказки ${r.words.size} · замечаний ${r.problems.length}`)
       if (cmd === 'check') for (const p of r.problems.slice(0, 20)) console.log(`      ✗ ${p}`)
+      // надписи книги для греческого интерфейса (ui.txt)
+      const u = uiCheck()
+      console.log(`  Надписи книги (интерфейс): переведено ${u.total - u.missing.length} из ${u.total}`)
+      if (cmd === 'check') for (const k of u.missing.slice(0, 8)) console.log(`      нет перевода: «${k.slice(0, 70)}»`)
+      for (const k of u.cyr) {
+        console.log(`  ✗ ui.txt: в переводе русские буквы: «${k.slice(0, 60)}»`)
+        ok = false
+      }
       if (cmd === 'build') {
         const lines = {}
         for (const [k, v] of pairs) if (v) lines[k] = v
-        writeFileSync(join(genDir, 'book.json'), JSON.stringify(packFor(T, Object.values(lines).map((v) => T.plain(v)), lexicon, deacc, lines, notes)), 'utf8')
+        const pack = packFor(T, Object.values(lines).map((v) => T.plain(v)), lexicon, deacc, lines, notes)
+        writeFileSync(join(genDir, 'book.json'), JSON.stringify({ ...pack, ui: u.map }), 'utf8')
       }
     }
     if (cmd === 'check' && strayNotes.length) console.log(`  ! заметки к словам, которых нет в словаре: ${strayNotes.slice(0, 12).join(', ')}${strayNotes.length > 12 ? ' …' : ''}`)
