@@ -1,7 +1,9 @@
 // Всё, что открывается поверх игры: заставка главы, итоги, записная книжка, меню.
 
 import type { Game } from '../engine/game'
-import { exportSave, importSave, loadSettings, saveSettings, type Settings } from '../engine/store'
+import { importSave, loadSettings, updateSettings, type Settings } from '../engine/store'
+import { payloadFrom } from '../engine/transfer'
+import { qrSvg } from './qr'
 import type { BookDef, ChapterDef, ChapterSummary, NoteData } from '../engine/types'
 import { elNodes, lingua, markPara } from '../i18n/lingua'
 import { h, portraitHtml, typo } from './dom'
@@ -358,9 +360,10 @@ export function applySettings(s: Settings): void {
 /** Переключатель «Русский / Ελληνικά» и «подлинник под абзацами» (для меню и заставки). */
 export function langControls(onChange?: () => void): HTMLElement | null {
   if (!lingua.offered) return null
-  const settings = loadSettings()
   const box = h('div', { class: 'lang-set' })
   const draw = () => {
+    // всегда то, что записано сейчас: размер текста мог поменяться в том же окне
+    const settings = loadSettings()
     box.innerHTML = ''
     const seg = h('div', { class: 'seg', role: 'group', 'aria-label': 'Язык текста' })
     for (const [id, label] of [
@@ -376,9 +379,7 @@ export function langControls(onChange?: () => void): HTMLElement | null {
             lang: id,
             'aria-pressed': settings.lang === id ? 'true' : 'false',
             onclick: () => {
-              settings.lang = id
-              saveSettings(settings)
-              applySettings(settings)
+              applySettings(updateSettings({ lang: id }))
               draw()
               onChange?.()
             },
@@ -394,11 +395,7 @@ export function langControls(onChange?: () => void): HTMLElement | null {
     if (settings.lang === 'el') {
       const cb = h('input', { type: 'checkbox' }) as HTMLInputElement
       cb.checked = settings.ruUnder
-      cb.addEventListener('change', () => {
-        settings.ruUnder = cb.checked
-        saveSettings(settings)
-        applySettings(settings)
-      })
+      cb.addEventListener('change', () => applySettings(updateSettings({ ruUnder: cb.checked })))
       box.append(
         h('label', { class: 'set-chk' }, cb, h('span', null, 'Русский подлинник под каждым абзацем')),
         h(
@@ -444,7 +441,6 @@ export function menu(ov: Overlays, book: BookDef, act: MenuActions): void {
 // ───────────── настройки: размер текста, язык ─────────────
 
 export function settingsSheet(ov: Overlays): void {
-  const settings = loadSettings()
   const sizes: [Settings['textSize'], string][] = [
     ['s', 'А'],
     ['m', 'А'],
@@ -452,18 +448,18 @@ export function settingsSheet(ov: Overlays): void {
   ]
   const sizeRow = h('div', { class: 'seg', role: 'group', 'aria-label': 'Размер текста' })
   const drawSizes = () => {
+    const current = loadSettings().textSize
     sizeRow.innerHTML = ''
     for (const [id, label] of sizes) {
       sizeRow.append(
         h(
           'button',
           {
-            class: `seg-b sz-${id}` + (settings.textSize === id ? ' on' : ''),
+            class: `seg-b sz-${id}` + (current === id ? ' on' : ''),
             type: 'button',
             onclick: () => {
-              settings.textSize = id
-              saveSettings(settings)
-              applySettings(settings)
+              // только размер: язык, выбранный в этом же окне, не затирается
+              applySettings(updateSettings({ textSize: id }))
               drawSizes()
             },
           },
@@ -488,43 +484,77 @@ export function settingsSheet(ov: Overlays): void {
   )
 }
 
-// ───────────── сохранить и загрузить ─────────────
+// ───────────── сохранить и загрузить: перенос по QR-коду и ссылке ─────────────
 
-/** Прогресс сохранён: показать ключ для другого браузера. */
-export function saveDialog(ov: Overlays, book: BookDef): void {
-  const area = h('textarea', { class: 'code', rows: '4', readonly: true, spellcheck: 'false', 'aria-label': 'Ключ сохранения' })
-  area.value = '…'
+const SIZE_NAMES: Record<Settings['textSize'], string> = { s: 'мелкий', m: 'средний', l: 'крупный' }
+
+/**
+ * Сохранить и перенести на другое устройство: QR-код — главный путь, ссылка — запасной.
+ * `make` готовит ссылку (для старой игры — с переигрыванием по решениям, поэтому асинхронно).
+ */
+export function saveDialog(ov: Overlays, make: () => Promise<{ link: string; restart: boolean } | null>): void {
+  const qrBox = h('div', { class: 'qr-box' }, h('div', { class: 'qr-wait' }, 'Готовим код…'))
+  const field = h('input', { class: 'link', type: 'text', readonly: true, spellcheck: 'false', 'aria-label': 'Ссылка с прогрессом' }) as HTMLInputElement
   const status = h('div', { class: 'code-status', 'aria-live': 'polite' })
-  let key = ''
+  const note = h('p', { class: 'fine' })
+  let link = ''
   const copy = async () => {
-    if (!key) return
+    if (!link) return
     try {
-      await navigator.clipboard.writeText(key)
-      status.textContent = 'Ключ скопирован.'
+      await navigator.clipboard.writeText(link)
+      status.textContent = 'Ссылка скопирована — отправьте её себе.'
     } catch {
-      area.focus()
-      area.select()
-      status.textContent = 'Выделите ключ и скопируйте его.'
+      field.focus()
+      field.select()
+      status.textContent = 'Выделите ссылку и скопируйте её.'
     }
   }
-  area.addEventListener('focus', () => area.select())
-  void exportSave(book.id).then((k) => {
-    key = k ?? ''
-    area.value = key || 'Сохранения пока нет — сначала начните читать.'
-  })
+  const share = async () => {
+    if (!link) return
+    try {
+      await navigator.share({ title: 'Двенадцать стульев — мой прогресс', url: link })
+    } catch {
+      /* отменили */
+    }
+  }
+  field.addEventListener('focus', () => field.select())
+  void make()
+    .then((r) => {
+      qrBox.innerHTML = ''
+      if (!r) {
+        qrBox.append(h('div', { class: 'qr-wait' }, 'Сохранения пока нет — сначала начните читать.'))
+        return
+      }
+      link = r.link
+      field.value = link
+      qrBox.append(qrSvg(link, 'QR-код: ссылка на игру с вашим прогрессом'))
+      if (r.restart) {
+        note.textContent =
+          'Текущая глава на другом устройстве начнётся сначала: эта игра начата до обновления, в котором выборы внутри главы стали записываться. Прочитанные главы, записная книжка и решения перенесутся.'
+      }
+    })
+    .catch((e) => {
+      console.warn('[перенос]', e)
+      qrBox.innerHTML = ''
+      qrBox.append(h('div', { class: 'qr-wait' }, 'Не получилось подготовить перенос.'))
+    })
   ov.show(
     sheet(
       'save',
       closeBtn(ov),
       h('div', { class: 'kicker' }, 'Сохранение'),
-      h('h2', null, 'Прогресс сохранён'),
-      h('p', null, 'Прогресс сохранён в этом браузере: вернуться к нему можно кнопкой «Продолжить».'),
-      h('p', null, 'Чтобы открыть его в другом браузере или на другом устройстве, нажмите там на заставке «Загрузить» и вставьте этот ключ:'),
-      area,
+      h('h2', null, 'Перенести на другое устройство'),
+      h('p', null, 'Прогресс и так сохраняется сам — в этом браузере. Чтобы читать дальше на телефоне или другом компьютере, наведите на код его камеру:'),
+      qrBox,
+      h('p', { class: 'fine' }, 'Откроется игра и спросит, перенести ли прогресс: прочитанные главы, место в тексте, записную книжку, решения и настройки — язык и размер текста.'),
+      note,
+      h('p', { class: 'link-label' }, 'Или отправьте себе ссылку:'),
+      field,
       h(
         'div',
         { class: 'sheet-actions' },
-        h('button', { class: 'btn btn-red', type: 'button', autofocus: true, onclick: () => void copy() }, 'Скопировать ключ'),
+        h('button', { class: 'btn btn-red', type: 'button', onclick: () => void copy() }, 'Скопировать ссылку'),
+        typeof navigator.share === 'function' ? h('button', { class: 'btn', type: 'button', onclick: () => void share() }, 'Поделиться') : null,
         h('button', { class: 'btn', type: 'button', onclick: () => ov.close() }, 'Готово'),
       ),
       status,
@@ -533,30 +563,50 @@ export function saveDialog(ov: Overlays, book: BookDef): void {
   )
 }
 
-/** Вставить ключ сохранения из другого браузера. */
-export function loadDialog(ov: Overlays, book: BookDef, hasSave: boolean, onLoaded: () => void): void {
-  const area = h('textarea', { class: 'code', rows: '4', placeholder: 'Вставьте сюда ключ сохранения…', spellcheck: 'false', autofocus: true, 'aria-label': 'Ключ сохранения' })
+/** Загрузить прогресс: подсказка про QR-код и поле для ссылки (принимает и старые ключи сохранения). */
+export function loadDialog(ov: Overlays, book: BookDef, hasSave: boolean, onLink: (payload: string) => void, onLoaded: () => void): void {
+  const field = h('input', {
+    class: 'link',
+    type: 'text',
+    inputmode: 'url',
+    placeholder: 'https://…#p=…',
+    spellcheck: 'false',
+    autocomplete: 'off',
+    autofocus: true,
+    'aria-label': 'Ссылка с прогрессом',
+  }) as HTMLInputElement
   const status = h('div', { class: 'code-status', 'aria-live': 'polite' })
   const go = async () => {
-    if (!area.value.trim()) {
-      status.textContent = 'Сначала вставьте ключ.'
+    const text = field.value.trim()
+    if (!text) {
+      status.textContent = 'Сначала вставьте ссылку.'
       return
     }
+    const payload = payloadFrom(text)
+    if (payload) {
+      onLink(payload)
+      return
+    }
+    // старый ключ сохранения (до переноса по ссылке)
     status.textContent = 'Загружаем…'
-    if (await importSave(book.id, area.value)) {
+    if (await importSave(book.id, text)) {
       status.textContent = 'Прогресс загружен.'
       onLoaded()
-    } else status.textContent = 'Ключ не подошёл: проверьте, что он скопирован целиком.'
+    } else status.textContent = 'Ссылка не подошла: проверьте, что она скопирована целиком.'
   }
+  field.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') void go()
+  })
   ov.show(
     sheet(
       'load',
       closeBtn(ov),
       h('div', { class: 'kicker' }, 'Загрузка'),
       h('h2', null, 'Загрузить прогресс'),
-      h('p', null, 'Вставьте ключ, который показала кнопка «Сохранить» в другом браузере.'),
+      h('p', null, 'На другом устройстве откройте «Меню» → «Сохранить» и наведите на QR-код камеру этого устройства: откроется игра с вашим прогрессом.'),
+      h('p', { class: 'link-label' }, 'Или вставьте ссылку, которую там показала кнопка «Сохранить»:'),
+      field,
       hasSave ? h('p', { class: 'fine' }, 'Прогресс, сохранённый в этом браузере, будет заменён.') : null,
-      area,
       h(
         'div',
         { class: 'sheet-actions' },
@@ -568,6 +618,64 @@ export function loadDialog(ov: Overlays, book: BookDef, hasSave: boolean, onLoad
     { cls: 'ovl-load' },
   )
 }
+
+/**
+ * Открыта ссылка с прогрессом: спросить и перенести. `run` переигрывает книгу по пути
+ * (сообщая, сколько глав готово) и записывает прогресс и настройки.
+ */
+export function incomingDialog(
+  ov: Overlays,
+  info: { where: string; read: number; settings: Settings },
+  hasSave: boolean,
+  run: (progress: (done: number, total: number) => void) => Promise<void>,
+  onDone: () => void,
+  onCancel: () => void,
+): void {
+  const status = h('div', { class: 'code-status', 'aria-live': 'polite' })
+  const fill = h('i')
+  const bar = h('div', { class: 'xfer-bar', 'aria-hidden': 'true' }, fill)
+  const yes = h('button', { class: 'btn btn-red', type: 'button', autofocus: true }, 'Перенести') as HTMLButtonElement
+  const no = h('button', { class: 'btn', type: 'button' }, 'Не сейчас') as HTMLButtonElement
+  let busy = false
+  yes.addEventListener('click', () => {
+    if (busy) return
+    busy = true
+    yes.disabled = no.disabled = true
+    bar.classList.add('on')
+    status.textContent = 'Переигрываем главы по вашим выборам…'
+    run((done, total) => {
+      status.textContent = `Переигрываем главы по вашим выборам: ${done} из ${total}…`
+      fill.style.width = `${Math.round((100 * done) / Math.max(1, total))}%`
+    })
+      .then(onDone)
+      .catch((e) => {
+        console.warn('[перенос]', e)
+        status.textContent = 'Не получилось перенести прогресс: возможно, ссылка обрезана.'
+        busy = false
+        yes.disabled = no.disabled = false
+      })
+  })
+  no.addEventListener('click', () => {
+    ov.close()
+    onCancel()
+  })
+  const s = info.settings
+  ov.show(
+    sheet(
+      'incoming',
+      h('div', { class: 'kicker' }, 'Перенос'),
+      h('h2', null, 'Прогресс с другого устройства'),
+      h('p', null, `${info.where}. Прочитано глав: ${info.read}.`),
+      h('p', null, `Настройки: текст ${s.lang === 'el' ? 'по-гречески (Ελληνικά)' + (s.ruUnder ? ' с русским подлинником под абзацами' : '') : 'по-русски'}, размер — ${SIZE_NAMES[s.textSize]}.`),
+      hasSave ? h('p', { class: 'fine' }, 'Прогресс, сохранённый в этом браузере, будет заменён.') : null,
+      bar,
+      h('div', { class: 'sheet-actions' }, yes, no),
+      status,
+    ),
+    { cls: 'ovl-load', dismissable: false },
+  )
+}
+
 
 export function about(ov: Overlays, book: BookDef): void {
   ov.show(
@@ -617,7 +725,7 @@ export function about(ov: Overlays, book: BookDef): void {
       h(
         'p',
         null,
-        'Игра сохраняется сама на каждом шаге — в этом браузере. Кнопка «Сохранить» показывает ключ: вставьте его через «Загрузить» в другом браузере или на телефоне, и чтение продолжится с того же места. Любую вышедшую главу можно открыть через «Выбрать главу».',
+        'Игра сохраняется сама на каждом шаге — в этом браузере. Чтобы читать дальше на другом устройстве, откройте «Меню» → «Сохранить»: наведите на QR-код камеру телефона — откроется игра с вашим прогрессом, записной книжкой и настройками. Там же ссылка, которую можно отправить себе. Любую вышедшую главу можно открыть через «Выбрать главу».',
       ),
       h(
         'p',

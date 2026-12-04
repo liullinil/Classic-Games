@@ -1,7 +1,8 @@
 // Сборка приложения: заставка, игра, окна, клавиатура.
 
 import { Game } from '../engine/game'
-import { browserStore, loadSettings } from '../engine/store'
+import { browserStore, loadSettings, saveSettings } from '../engine/store'
+import { decodeTransfer, encodeTransfer, payloadFrom, prepareTransfer, replay, transferLink } from '../engine/transfer'
 import type { BookDef, ChapterDef, StoryData } from '../engine/types'
 import { glossEscape, initGloss, lingua } from '../i18n/lingua'
 import { h } from './dom'
@@ -76,11 +77,62 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
       game.present()
     } else show('title')
   }
+  /** «Сохранить»: QR-код и ссылка с путём игрока и настройками — для другого устройства. */
   const openSave = () => {
     game.saveNow()
-    ovl.saveDialog(ov, book)
+    ovl.saveDialog(ov, async () => {
+      if (!ensureLoaded()) return null
+      const prep = await prepareTransfer(game, data, loadSettings())
+      return { link: transferLink(await encodeTransfer(prep.transfer, book)), restart: prep.restart }
+    })
   }
-  const openLoad = () => ovl.loadDialog(ov, book, game.hasSave(), afterLoad)
+
+  /** Убрать перенос из адресной строки (чтобы обновление страницы не предлагало его снова). */
+  const clearLink = () => {
+    if (payloadFrom(location.hash)) history.replaceState(null, '', location.pathname + location.search)
+  }
+
+  /** Открыта ссылка с прогрессом (камерой по QR-коду или вставлена в «Загрузить»): спросить и перенести. */
+  const takeTransfer = async (payload: string) => {
+    const t = await decodeTransfer(payload, book)
+    if (!t) {
+      clearLink()
+      ovl.confirm(ov, 'Ссылка не подошла', 'В ссылке нет прогресса этой книги — возможно, она скопирована не целиком.', 'Понятно', () => {})
+      return
+    }
+    const last = t.path[t.path.length - 1]
+    const ch = book.chapters.find((c) => c.id === last.ch)
+    const read = new Set(t.path.slice(0, -1).map((e) => e.ch)).size + (t.phase === 'end' ? 1 : 0)
+    const where = ch ? `Глава ${ch.num} «${ch.title}»${t.phase === 'end' ? ' — прочитана' : ''}` : 'Прогресс'
+    ovl.incomingDialog(
+      ov,
+      { where, read, settings: t.settings },
+      game.hasSave(),
+      async (progress) => {
+        const res = await replay(book, data, t.path, { phase: t.phase, tail: t.tail }, [], progress)
+        browserStore.write(book.id, res.save)
+        saveSettings(t.settings)
+        ovl.applySettings(t.settings)
+      },
+      () => {
+        clearLink()
+        afterLoad()
+      },
+      clearLink,
+    )
+  }
+
+  const openLoad = () =>
+    ovl.loadDialog(
+      ov,
+      book,
+      game.hasSave(),
+      (payload) => {
+        ov.closeAll()
+        void takeTransfer(payload)
+      },
+      afterLoad,
+    )
 
   const openChapters = () =>
     ovl.chapters(ov, book, progress(), (ch: ChapterDef) => {
@@ -175,6 +227,18 @@ export async function boot(root: HTMLElement, book: BookDef): Promise<void> {
     show('play')
     game.startChapter(devChapter, true)
   }
+
+  // ссылка с прогрессом с другого устройства (QR-код открыл игру с «#p=…»)
+  const incoming = payloadFrom(location.hash)
+  if (incoming) void takeTransfer(incoming)
+  // ссылку вставили в адресную строку уже открытой игры
+  window.addEventListener('hashchange', () => {
+    const p = payloadFrom(location.hash)
+    if (p) {
+      ov.closeAll()
+      void takeTransfer(p)
+    }
+  })
 
   window.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {

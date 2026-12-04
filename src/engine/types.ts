@@ -184,6 +184,19 @@ export interface SaveData {
   chapterVars: Record<string, Vars>
   unlocked: string[]
   at: number
+  /** Путь игрока: главы в порядке прохождения и номера выбранных вариантов (для переноса на другое устройство). */
+  path?: PathEntry[] | null
+  /** Сколько раз нажато «Дальше» после последнего выбора в текущей главе. */
+  tail?: number
+}
+
+/**
+ * Глава в пути игрока. `picks` — номера вариантов по порядку; null — неизвестны
+ * (сохранение сделано до того, как игра стала их записывать).
+ */
+export interface PathEntry {
+  ch: string
+  picks: number[] | null
 }
 
 export interface SaveStore {

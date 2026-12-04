@@ -8,7 +8,8 @@
 // Что проверяется:
 //   1. Ни одно прохождение не зависает, не обрывается и не даёт ошибок ink.
 //   2. Сцены, виды камеры, предметы и персонажи из сценария существуют.
-//   3. Прогресс сохраняется и поднимается посреди главы.
+//   3. Прогресс сохраняется и поднимается посреди главы; перенос по ссылке (путь игрока → переигрывание)
+//      даёт те же записи книжки, решения и журнал.
 //   4. ВСЯКАЯ строка без пометки #g дословно есть в тексте романа (books/<книга>/source).
 
 import { readFileSync, existsSync } from 'node:fs'
@@ -45,6 +46,7 @@ function loadSource(bookId, n) {
 
 async function checkBook(vite, bookId) {
   const { Game } = await vite.ssrLoadModule('/src/engine/game.ts')
+  const T = await vite.ssrLoadModule('/src/engine/transfer.ts')
   const { book } = await vite.ssrLoadModule(`/books/${bookId}/book.ts`)
   const data = JSON.parse(readFileSync(join(ROOT, 'books', bookId, 'story.generated.json'), 'utf8'))
   const errors = new Set()
@@ -193,6 +195,22 @@ async function checkBook(vite, bookId) {
         }
       }
       if (!ended && steps >= MAX_STEPS) fail(`глава ${ch.num}: прохождение ${run} не закончилось за ${MAX_STEPS} шагов`)
+      // перенос на другое устройство: путь главы → ссылка → переигрывание — то же самое
+      if (ended && run < 3) {
+        const entry = game.path[game.path.length - 1]
+        const settings = { textSize: 'm', lang: 'ru', ruUnder: false }
+        const payload = await T.encodeTransfer({ book: book.id, settings, path: [entry], phase: 'end', tail: 0 }, book)
+        const back = await T.decodeTransfer(payload, book)
+        if (!back) fail(`глава ${ch.num}: перенос — ссылка не распаковалась (прохождение ${run})`)
+        else {
+          const r = (await T.replay(book, data, back.path, { phase: back.phase, tail: back.tail })).save
+          const mine = (o) => JSON.stringify(Object.fromEntries(Object.entries(o).filter(([, n]) => n.ch === ch.id)))
+          if (mine(r.notes) !== mine(game.notes)) fail(`глава ${ch.num}: перенос — записи книжки не совпали (прохождение ${run})`)
+          const dec = (list) => JSON.stringify(list.filter((d) => d.ch === ch.id))
+          if (dec(r.decisions) !== dec(game.decisions)) fail(`глава ${ch.num}: перенос — решения не совпали (прохождение ${run})`)
+          if (JSON.stringify(r.log) !== JSON.stringify(game.log.slice(-90))) fail(`глава ${ch.num}: перенос — журнал не совпал (прохождение ${run})`)
+        }
+      }
       for (const p of game.problems) fail(`глава ${ch.num}: ${p}`)
       decisionsMax = Math.max(decisionsMax, game.decisions.filter((d) => d.ch === ch.id).length)
       notesMax = Math.max(notesMax, Object.values(game.notes).filter((n) => n.ch === ch.id).length)

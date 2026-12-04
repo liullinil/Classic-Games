@@ -11,6 +11,7 @@ import type {
   GameListener,
   LogEntry,
   NoteData,
+  PathEntry,
   SaveData,
   SaveStore,
   StoryData,
@@ -53,6 +54,13 @@ export class Game {
   done: string[] = []
   chapterVars: Record<string, Vars> = {}
   unlocked: string[] = []
+  /**
+   * Путь игрока: главы в порядке прохождения и выбранные варианты. По нему другое устройство
+   * переигрывает книгу и получает то же самое (перенос по QR-коду). null — сохранение старое, пути нет.
+   */
+  path: PathEntry[] = []
+  /** Нажатий «Дальше» после последнего выбора в текущей главе (где остановился читатель). */
+  tail = 0
   chapter: ChapterDef | null = null
   phase: 'idle' | 'card' | 'play' | 'end' = 'idle'
   /** Ошибки и предупреждения сценария (для проверки). */
@@ -138,8 +146,16 @@ export class Game {
       chapterVars: this.chapterVars,
       unlocked: this.unlocked,
       at: Date.now(),
+      path: this.path,
+      tail: this.tail,
     }
     this.store.write(this.book.id, data)
+  }
+
+  /** Запись пути текущей главы. */
+  private pathEntry(): PathEntry | null {
+    const id = this.chapter?.id
+    return (id && this.path.find((e) => e.ch === id)) || null
   }
 
   /** Начать книгу заново. Заметки и пройденные главы стираются. */
@@ -150,6 +166,8 @@ export class Game {
     this.done = []
     this.chapterVars = {}
     this.unlocked = []
+    this.path = []
+    this.tail = 0
     this.story.ResetState()
     this.syncMeters()
     this.startChapter(this.book.chapters[0].id, false)
@@ -166,6 +184,9 @@ export class Game {
     this.done = d.done ?? []
     this.chapterVars = d.chapterVars ?? {}
     this.unlocked = d.unlocked ?? []
+    // сохранение до записи пути: прочитанные главы — без выборов (их восстановят по решениям), текущая — тоже
+    this.path = d.path ?? [...d.done, ...(d.done.includes(ch.id) ? [] : [ch.id])].map((id) => ({ ch: id, picks: null }))
+    this.tail = d.tail ?? 0
     this.chapter = ch
 
     let loaded = false
@@ -232,6 +253,11 @@ export class Game {
     this.story.ChoosePathString(ch.knot)
     this.syncMeters()
     this.chapter = ch
+    // путь: глава начинается с чистого листа выборов (и при первом прочтении, и заново)
+    const entry = this.path.find((e) => e.ch === id)
+    if (entry) entry.picks = []
+    else this.path.push({ ch: id, picks: [] })
+    this.tail = 0
     this.view = emptyView()
     this.log = []
     this.pending = null
@@ -248,7 +274,7 @@ export class Game {
   begin(): void {
     if (this.phase !== 'card') return
     this.phase = 'play'
-    this.next()
+    this.advance()
   }
 
   nextChapter(): boolean {
@@ -292,6 +318,12 @@ export class Game {
   /** Показать следующую строку (или выбор, или конец главы). */
   next(): void {
     if (this.phase !== 'play' || this.pending) return
+    this.tail++
+    this.advance()
+  }
+
+  /** Показать следующую строку — сам шаг (без учёта нажатий «Дальше»). */
+  private advance(): void {
     const s = this.story
     while (s.canContinue) {
       const raw = s.Continue() ?? ''
@@ -330,9 +362,11 @@ export class Game {
       this.pushRaw({ k: 'look', t: c.text })
     }
     this.pending = null
+    this.pathEntry()?.picks?.push(index)
+    this.tail = 0
     if (c.meter) this.bumpMeter(c.meter, 1)
     this.story.ChooseChoiceIndex(index)
-    this.next()
+    this.advance()
   }
 
   /** Номер варианта «как в романе» среди предложенных (для автоматической проверки сценария). */

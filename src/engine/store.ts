@@ -56,15 +56,17 @@ export function saveSettings(s: Settings): void {
   }
 }
 
-// ───────────── ключ сохранения: перенести прогресс в другой браузер ─────────────
-// Ключ — сохранение, сжатое и записанное буквами: «C1.» + base64url(deflate(JSON)).
-// Старые коды (просто base64 от JSON) тоже принимаются.
-
-const b64url = (bytes: Uint8Array): string => {
-  let bin = ''
-  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000))
-  return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
+/** Изменить одну настройку, не трогая остальные: всегда от того, что записано сейчас (а не от старой копии окна). */
+export function updateSettings(patch: Partial<Settings>): Settings {
+  const s = { ...loadSettings(), ...patch }
+  saveSettings(s)
+  return s
 }
+
+// ───────────── старый ключ сохранения (до переноса по ссылке и QR-коду) ─────────────
+// Ключ — сохранение, сжатое и записанное буквами: «C1.» + base64url(deflate(JSON)).
+// Теперь перенос — ссылкой (engine/transfer.ts); старые ключи по-прежнему принимаются в «Загрузить».
+
 const unb64 = (s: string): Uint8Array => {
   const norm = s.replace(/-/g, '+').replace(/_/g, '/')
   const bin = atob(norm + '='.repeat((4 - (norm.length % 4)) % 4))
@@ -75,24 +77,7 @@ async function pipe(bytes: Uint8Array, stream: CompressionStream | Decompression
   return new Uint8Array(await new Response(out).arrayBuffer())
 }
 
-/** Ключ сохранения этой книги (null — сохранения нет). */
-export async function exportSave(bookId: string): Promise<string | null> {
-  const d = browserStore.read(bookId)
-  if (!d) return null
-  // журнал на экране не нужен целиком — хватит последних строк, чтобы было видно, где остановились
-  const slim: SaveData = { ...d, log: (d.log ?? []).slice(-24) }
-  const json = new TextEncoder().encode(JSON.stringify(slim))
-  if (typeof CompressionStream === 'function') {
-    try {
-      return 'C1.' + b64url(await pipe(json, new CompressionStream('deflate-raw')))
-    } catch {
-      /* без сжатия */
-    }
-  }
-  return 'P1.' + b64url(json)
-}
-
-/** Принять ключ: true — прогресс записан в этот браузер. */
+/** Принять старый ключ: true — прогресс записан в этот браузер. */
 export async function importSave(bookId: string, code: string): Promise<boolean> {
   try {
     const s = code.replace(/\s+/g, '')
