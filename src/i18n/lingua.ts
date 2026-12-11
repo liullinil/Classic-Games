@@ -154,9 +154,17 @@ export class Lingua {
     return Promise.all(jobs).then(() => undefined)
   }
 
+  /** Глава на экране: её перевод строки берётся первым — одна и та же русская строка в разных главах
+   *  может быть переведена по-разному (по смыслу места), а общий словарь строк хранит первую загруженную. */
+  chapter: string | null = null
+
   /** Перевод строки с разметкой подсказок (или null — показывать по-русски). */
   tr(ru: string): string | null {
-    return this.d?.lines.get(norm(ru)) ?? null
+    const d = this.d
+    if (!d) return null
+    const k = norm(ru)
+    const own = this.chapter ? d.packs.get(this.chapter)?.lines[k] : undefined
+    return own ?? d.lines.get(k) ?? null
   }
 
   /** Перевод без разметки — для подписей без подсказок (часы, ярлыки, уведомления); иначе русский. */

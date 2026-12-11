@@ -194,6 +194,7 @@ export class PlayScreen implements GameListener {
   // ───────────── GameListener ─────────────
 
   restore(view: ViewState, log: LogEntry[]): void {
+    lingua.chapter = this.game?.chapter?.id ?? null
     void lingua.want([this.game?.chapter?.id])
     hideGloss()
     if (this.game) this.stage.setChapter(this.game.chapterInfo())
@@ -328,6 +329,7 @@ export class PlayScreen implements GameListener {
   }
 
   chapterStart(ch: ChapterDef): void {
+    lingua.chapter = ch.id
     void lingua.want([ch.id])
     this.setHead(ch)
     this.stage.setChapter(this.game.chapterInfo(ch))
