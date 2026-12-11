@@ -3,7 +3,7 @@
 
 # заголовок записи в книжке
 ru: Брильянтовый дым
-en: 
+en: Diamond Smoke
 
 # подпись места
 ru: Дворницкая
@@ -15,67 +15,67 @@ en: Monday, 25 April 1927 · evening
 
 # предмет для осмотра
 ru: Шляпа
-en: 
+en: Hat
 
 # заголовок записи в книжке
 ru: Пятнистая касторовая шляпа
-en: 
+en: Spotted {beaver hat|«касторовая шляпа» — из тонкого фетра (лат. castor — «бобр»)}
 
 ru: Ипполит Матвеевич снял с головы пятнистую касторовую шляпу,
-en: 
+en: Ippolit Matveyevich took the spotted {beaver hat|«касторовая шляпа» — из тонкого фетра (лат. castor — «бобр»)} off his head,
 
 # заголовок записи в книжке
 ru: Ипполит Матвеевич Воробьянинов
 en: Ippolit Matveyevich Vorobyaninov
 
 ru: расчесал усы, из которых, при прикосновении гребешка, вылетела дружная стайка электрических искр,
-en: 
+en: combed his moustache, out of which, at the touch of the comb, there flew a friendly little flock of electric sparks,
 
 # выбор игрока
 ru: Рассказать все, что известно о брильянтах
-en: 
+en: Tell everything you know about the diamonds
 
 # выбор игрока
 ru: Сказать только про клад
-en: 
+en: Mention only the treasure
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было сказать только про клад — и не удержался.
-en: 
+en: Ippolit Matveyevich meant to mention only the treasure — and could not hold back.
 
 # заголовок записи в книжке
 ru: Брильянты мадам Петуховой
-en: 
+en: Madame Petukhova’s diamonds
 
 ru: и, решительно откашлявшись, рассказал Остапу Бендеру, первому встреченному им проходимцу, все, что ему было известно о брильянтах со слов умирающей тещи.
-en: 
+en: and, clearing his throat resolutely, told Ostap Bender, the first rogue he had come across, everything he had learnt about the diamonds from his dying {mother-in-law|тёща (мать жены)}.
 
 # предмет для осмотра
 ru: Железная печка
-en: 
+en: Iron stove
 
 # выбор игрока
 ru: Вскакивать от восторга
-en: 
+en: Jump up in delight
 
 # выбор игрока
 ru: Дослушать молча
-en: 
+en: Hear him out in silence
 
 # дописано для игры (не из романа)
 ru: Усидеть Остап не смог.
-en: 
+en: Ostap could not keep his seat.
 
 ru: В продолжение рассказа Остап несколько раз вскакивал и, обращаясь к железной печке, восторженно вскрикивал:
-en: 
+en: In the course of the story Ostap jumped up several times and, addressing the iron stove, cried out rapturously:
 
 # крылатая фраза (кусок строки)
 ru: Лед тронулся, господа присяжные заседатели!
-en: 
+en: {The ice is on the move|«Лёд тронулся»: дело пошло}, gentlemen of the jury!
 
 # говорит: Остап Бендер
 ru: — Лед тронулся, господа присяжные заседатели! Лед тронулся.
-en: 
+en: ‘{The ice is on the move|«Лёд тронулся»: дело пошло}, gentlemen of the jury! {The ice is on the move|«Лёд тронулся»: дело пошло}.’
 
 # заголовок записи в книжке · предмет для осмотра
 ru: Список драгоценностей
@@ -83,158 +83,158 @@ en: The List of Jewels
 
 # дата и время
 ru: Понедельник, 25 апреля 1927 года · вечер, через час
-en: 
+en: Monday, 25 April 1927 · evening, an hour later
 
 ru: А уже через час оба сидели за шатким столиком и, упираясь друг в друга головами, читали длинный список драгоценностей, некогда украшавших тещины пальцы, шею, уши, грудь и волосы.
-en: 
+en: And an hour later the two of them were already sitting at a rickety little table, their heads pressed together, reading a long list of the jewels that had once adorned his {mother-in-law’s|тёщины (тёщи — матери жены)} fingers, neck, ears, bosom and hair.
 
 ru: Ипполит Матвеевич, поминутно поправляя колебавшееся на носу пенсне, с ударением произносил:
-en: 
+en: Ippolit Matveyevich, forever adjusting the {pince-nez|пенсне (франц. pince-nez — «щиплет нос»)} that wobbled on his nose, pronounced with emphasis:
 
 # говорит: Ипполит Матвеевич
 ru: — Три нитки жемчуга… Хорошо помню. Две по сорок бусин, а одна большая — в сто десять. Брильянтовый кулон… Клавдия Ивановна говорила, что четыре тысячи стоит, старинной работы…
-en: 
+en: ‘Three strings of pearls… I remember them well. Two of forty beads each, and one big one — of a hundred and ten. A diamond pendant… Klavdia Ivanovna used to say it was worth four thousand, antique workmanship…’
 
 ru: Дальше шли кольца: не обручальные кольца, толстые, глупые и дешевые, а тонкие, легкие, с впаянными в них чистыми, умытыми брильянтами;
-en: 
+en: Next came the rings: not wedding rings — thick, stupid and cheap — but slender, light ones, with pure, freshly washed diamonds set into them;
 
 ru: тяжелые, ослепительные подвески, кидающие на маленькое женское ухо разноцветный огонь;
-en: 
+en: heavy, dazzling drop earrings, casting multicoloured fire onto a small feminine ear;
 
 ru: браслеты в виде змей с изумрудной чешуей;
-en: 
+en: bracelets in the shape of snakes with emerald scales;
 
 ru: фермуар, на который ушел урожай с пятисот десятин;
-en: 
+en: a {fermoir|фермуар — драгоценная застёжка ожерелья (франц. fermoir — «застёжка»)} on which the harvest from five hundred {dessiatines|десятины — старинная русская мера земли (десятина — чуть больше гектара)} had been spent;
 
 ru: жемчужное колье, которое было бы по плечу только знаменитой опереточной примадонне;
-en: 
+en: a pearl necklace {fit only for the shoulders of|«было бы по плечу» — по силам, по карману; а колье и правда носят на плечах} a famous operetta {prima donna|примадонна — первая певица театра (итал. «первая дама»)};
 
 ru: венцом всему была сорокатысячная диадема.
-en: 
+en: and {crowning it all|«венцом всему» — в завершение всего (венец — и корона, как сама диадема)} was a diadem worth forty thousand.
 
 ru: Ипполит Матвеевич оглянулся.
-en: 
+en: Ippolit Matveyevich looked round.
 
 # выбор: мысль
 ru: Брильянтовый дым…
-en: 
+en: Diamond smoke…
 
 ru: По темным углам зачумленной дворницкой вспыхивал и дрожал изумрудный весенний свет.
-en: 
+en: In the dark corners of the caretaker’s pestilential lodge an emerald spring light flared up and trembled.
 
 ru: Брильянтовый дым держался под потолком.
-en: 
+en: Diamond smoke hung beneath the ceiling.
 
 ru: Жемчужные бусы катились по столу и прыгали по полу.
-en: 
+en: Pearl beads rolled across the table and bounced about the floor.
 
 ru: Драгоценный мираж потрясал комнату.
-en: 
+en: The precious mirage shook the room.
 
 ru: Взволнованный Ипполит Матвеевич очнулся только от звука голоса Остапа.
-en: 
+en: The agitated Ippolit Matveyevich came to himself only at the sound of Ostap’s voice.
 
 # крылатая фраза (кусок строки)
 ru: Сколько вся эта музыка стоила?
-en: 
+en: What did {the whole caboodle|«вся эта музыка» — всё это добро, вся эта штука (разг.)} cost?
 
 # говорит: Остап Бендер
 ru: — Выбор неплохой. Камни, я вижу, подобраны со вкусом. Сколько вся эта музыка стоила?
-en: 
+en: ‘Not a bad selection. The stones, I see, have been chosen with taste. What did {the whole caboodle|«вся эта музыка» — всё это добро, вся эта штука (разг.)} cost?’
 
 # говорит: Ипполит Матвеевич
 ru: — Тысяч семьдесят — семьдесят пять.
-en: 
+en: ‘Some seventy — seventy-five thousand.’
 
 # говорит: Остап Бендер
 ru: — Мгу… Теперь, значит, стоит полтораста тысяч.
-en: 
+en: ‘{Mm-hm|«мгу» — угу, так-так (задумчиво)}… So now it’s worth a hundred and fifty thousand.’
 
 # говорит: Ипполит Матвеевич
 ru: — Неужели так много? — обрадованно спросил Воробьянинов.
-en: 
+en: ‘Is it really as much as that?’ Vorobyaninov asked joyfully.
 
 # выбор игрока
 ru: Охладить пыл компаньона
-en: 
+en: Cool your partner’s ardour
 
 # выбор игрока
 ru: Обнадежить его
-en: 
+en: Raise his hopes
 
 # дописано для игры (не из романа)
 ru: Обнадеживать Остап не стал: дело надо было начинать с правды.
-en: 
+en: Ostap did not raise his hopes: the business had to begin with the truth.
 
 # крылатая фраза (кусок строки)
 ru: Плюньте на все это
-en: 
+en: {Spit on all this|«плюньте на всё это» — бросьте, не думайте об этом (spit — плевать)}
 
 # говорит: Остап Бендер
 ru: — Не меньше. Только вы, дорогой товарищ из Парижа, плюньте на все это.
-en: 
+en: ‘No less. But you, my dear comrade from Paris, just {spit on all this|«плюньте на всё это» — бросьте, не думайте об этом (spit — плевать)}.’
 
 # говорит: Ипполит Матвеевич
 ru: — Как плюнуть?
-en: 
+en: ‘Spit how?’
 
 # крылатая фраза (кусок строки)
 ru: Как плевали до эпохи исторического материализма
-en: 
+en: The way people spat before the era of historical materialism
 
 # говорит: Остап Бендер
 ru: — Слюной, — ответил Остап, — как плевали до эпохи исторического материализма. Ничего не выйдет.
-en: 
+en: ‘With saliva,’ replied Ostap, ‘the way people spat before the era of historical materialism. Nothing will come of it.’
 
 # говорит: Ипполит Матвеевич
 ru: — Как же так?
-en: 
+en: ‘How so?’
 
 # говорит: Остап Бендер
 ru: — А вот как. Сколько было стульев?
-en: 
+en: ‘Here’s how. How many chairs were there?’
 
 # заголовок записи в книжке
 ru: Гостиный гарнитур
-en: 
+en: The {drawing-room|гостиный (drawing room — гостиная)} suite
 
 # говорит: Ипполит Матвеевич
 ru: — Дюжина. Гостиный гарнитур.
-en: 
+en: ‘A dozen. A {drawing-room|гостиный (drawing room — гостиная)} suite.’
 
 # говорит: Остап Бендер
 ru: — Давно, наверно, сгорел ваш гостиный гарнитур в печках.
-en: 
+en: ‘Your {drawing-room|гостиный (drawing room — гостиная)} suite was probably burnt in stoves long ago.’
 
 ru: Воробьянинов так испугался, что даже встал с места.
-en: 
+en: Vorobyaninov was so frightened that he actually rose from his seat.
 
 # крылатая фраза (кусок строки)
 ru: Заседание продолжается
-en: 
+en: The meeting continues
 
 # говорит: Остап Бендер
 ru: — Спокойно, спокойно. За дело берусь я. Заседание продолжается. Кстати, нам с вами нужно заключить небольшой договорчик.
-en: 
+en: ‘Keep calm, keep calm. I’m taking on the case. The meeting continues. By the way, you and I need to conclude a little contract.’
 
 # выбор игрока
 ru: Согласиться на договорчик
-en: 
+en: Agree to the little contract
 
 # выбор игрока
 ru: Отказаться от договорчика
-en: 
+en: Refuse the little contract
 
 # дописано для игры (не из романа)
 ru: Отказаться Ипполит Матвеевич не посмел.
-en: 
+en: Ippolit Matveyevich did not dare to refuse.
 
 ru: Тяжело дышавший Ипполит Матвеевич кивком головы выразил свое согласие.
-en: 
+en: Ippolit Matveyevich, breathing heavily, expressed his consent with a nod of the head.
 
 ru: Тогда Остап Бендер начал вырабатывать условия.
-en: 
+en: Then Ostap Bender began to work out the terms.
 
 # заголовок записи в книжке
 ru: Остап Бендер
@@ -242,270 +242,270 @@ en: Ostap Bender
 
 # выбор игрока
 ru: Потребовать шестьдесят процентов
-en: 
+en: Demand sixty per cent
 
 # выбор игрока
 ru: Предложить делить пополам
-en: 
+en: Propose {going halves|делить пополам (go halves — делиться поровну)}
 
 # дописано для игры (не из романа)
 ru: Пополам Остап решил предложить потом.
-en: 
+en: Ostap decided to propose {going halves|делить пополам (go halves — делиться поровну)} later.
 
 # заголовок записи в книжке
 ru: Концессия
-en: 
+en: The concession
 
 # говорит: Остап Бендер
 ru: — В случае реализации клада я, как непосредственный участник концессии и технический руководитель дела, получаю шестьдесят процентов, а соцстрах можете за меня не платить. Это мне все равно.
-en: 
+en: ‘In the event of the treasure {being realised|«реализация клада» — обращение клада в деньги (realise — и «осознать», и «обратить в деньги»)}, I, as a direct participant in the concession and technical director of the enterprise, receive sixty per cent, and you needn’t pay {social insurance|«соцстрах» — взносы на социальное страхование: их платит за работника наниматель} for me. It’s all the same to me.’
 
 ru: Ипполит Матвеевич посерел.
-en: 
+en: Ippolit Matveyevich turned grey.
 
 # крылатая фраза (кусок строки)
 ru: Это грабеж среди бела дня
-en: 
+en: This is {daylight robbery|грабёж среди бела дня (брит. разг. — и о бессовестно высокой цене)}
 
 # говорит: Ипполит Матвеевич
 ru: — Это грабеж среди бела дня.
-en: 
+en: ‘This is {daylight robbery|грабёж среди бела дня (брит. разг. — и о бессовестно высокой цене)}.’
 
 # говорит: Остап Бендер
 ru: — А сколько же вы думали мне предложить?
-en: 
+en: ‘And how much were you thinking of offering me?’
 
 # выбор игрока
 ru: Предложить пять процентов, ну, десять
-en: 
+en: Offer five per cent — well, ten
 
 # выбор игрока
 ru: Предложить сразу двадцать
-en: 
+en: Offer twenty straight away
 
 # дописано для игры (не из романа)
 ru: — Двадцать… — начал было Ипполит Матвеевич и тут же поправился.
-en: 
+en: ‘Twenty…’ Ippolit Matveyevich began, and at once corrected himself.
 
 # говорит: Ипполит Матвеевич
 ru: — Н-н-ну, пять процентов, ну, десять, наконец. Вы поймите, ведь это же пятнадцать тысяч рублей!
-en: 
+en: ‘{W-w-well|«Н-н-ну» — ну (запинаясь)}, five per cent — well, ten {at a pinch|«наконец» — на худой конец, в крайнем случае}. You must understand, that’s fifteen thousand roubles!’
 
 # говорит: Остап Бендер
 ru: — Больше вы ничего не хотите?
-en: 
+en: ‘Is there anything else you’d like?’
 
 # говорит: Ипполит Матвеевич
 ru: — Н-нет.
-en: 
+en: ‘{N-no|«Н-нет» — нет (запинаясь)}.’
 
 # говорит: Остап Бендер
 ru: — А может быть, вы хотите, чтобы я работал даром, да еще дал вам ключ от квартиры, где деньги лежат?
-en: 
+en: ‘Or perhaps you’d like me to work for nothing and give you the key to the flat where the money is kept {into the bargain|в придачу; вдобавок}?’
 
 # выбор игрока
 ru: Объявить, что справится один
-en: 
+en: Declare that you can cope on your own
 
 # выбор игрока
 ru: Согласиться на шестьдесят
-en: 
+en: Agree to sixty
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич открыл было рот, чтобы согласиться, но гордость взяла свое.
-en: 
+en: Ippolit Matveyevich opened his mouth to agree, but pride {got the better of him|взяла своё (get the better of — одолеть, взять верх)}.
 
 # говорит: Ипполит Матвеевич
 ru: — В таком случае простите, — сказал Воробьянинов в нос. — У меня есть все основания думать, что я и один справлюсь со своим делом.
-en: 
+en: ‘In that case, forgive me,’ said Vorobyaninov through his nose. ‘I have every reason to think that I can cope with my business on my own.’
 
 # заголовок записи в книжке
 ru: Энди Таккер
-en: 
+en: Andy Tucker
 
 # говорит: Остап Бендер
 ru: — Ага! В таком случае, простите, — возразил великолепный Остап, — у меня есть не меньше основания, как говорил Энди Таккер, предполагать, что и я один могу справиться с вашим делом.
-en: 
+en: ‘Aha! In that case, forgive me,’ retorted the magnificent Ostap, ‘but I have no less reason, as Andy Tucker used to say, to suppose that I too can cope with your business on my own.’
 
 # выбор игрока
 ru: Закричать: «Мошенник!»
-en: 
+en: Shout: ‘Swindler!’
 
 # выбор игрока
 ru: Стерпеть молча
-en: 
+en: Bear it in silence
 
 # дописано для игры (не из романа)
 ru: Стерпеть Ипполит Матвеевич не сумел.
-en: 
+en: Ippolit Matveyevich could not bear it.
 
 # говорит: Ипполит Матвеевич
 ru: — Мошенник! — закричал Ипполит Матвеевич, задрожав.
-en: 
+en: ‘Swindler!’ shouted Ippolit Matveyevich, beginning to tremble.
 
 ru: Остап был холоден.
-en: 
+en: Ostap was icy.
 
 # говорит: Остап Бендер
 ru: — Слушайте, господин из Парижа, а знаете ли вы, что ваши брильянты почти что у меня в кармане! И вы меня интересуете лишь постольку, поскольку я хочу обеспечить вашу старость.
-en: 
+en: ‘Listen, Mister from Paris, do you realise that your diamonds are practically in my pocket! And you interest me only insofar as I wish to provide for your old age.’
 
 ru: Тут только Ипполит Матвеевич понял, какие железные лапы схватили его за горло.
-en: 
+en: Only then did Ippolit Matveyevich understand what iron paws had seized him by the throat.
 
 # выбор игрока
 ru: Набавить: двадцать процентов
-en: 
+en: Raise the offer: twenty per cent
 
 # выбор игрока
 ru: Уйти, хлопнув дверью
-en: 
+en: Leave, slamming the door
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич покосился на дверь — и остался сидеть.
-en: 
+en: Ippolit Matveyevich glanced sideways at the door — and remained seated.
 
 # говорит: Ипполит Матвеевич
 ru: — Двадцать процентов, — сказал он угрюмо.
-en: 
+en: ‘Twenty per cent,’ he said sullenly.
 
 # говорит: Остап Бендер
 ru: — И мои харчи? — насмешливо спросил Остап.
-en: 
+en: ‘And my grub?’ Ostap asked mockingly.
 
 # говорит: Ипполит Матвеевич
 ru: — Двадцать пять.
-en: 
+en: ‘Twenty-five.’
 
 # говорит: Остап Бендер
 ru: — И ключ от квартиры?
-en: 
+en: ‘And the key to the flat?’
 
 # говорит: Ипполит Матвеевич
 ru: — Да ведь это тридцать семь с половиной тысяч!
-en: 
+en: ‘But that’s thirty-seven and a half thousand!’
 
 # выбор игрока
 ru: Уступить: пятьдесят процентов
-en: 
+en: Come down: fifty per cent
 
 # выбор игрока
 ru: Стоять на шестидесяти
-en: 
+en: Hold out for sixty
 
 # дописано для игры (не из романа)
 ru: Но стоять на своем Остапу было скучно.
-en: 
+en: But Ostap found it boring to {stand his ground|стоять на своём}.
 
 # говорит: Остап Бендер
 ru: — К чему такая точность? Ну, так и быть — пятьдесят процентов. Половина — ваша, половина — моя.
-en: 
+en: ‘Why such precision? Well, so be it — fifty per cent. Half yours, half mine.’
 
 ru: Торг продолжался. Остап уступил еще. Он, из уважения к личности Воробьянинова, соглашался работать из сорока процентов.
-en: 
+en: The haggling went on. Ostap came down still further. Out of respect for Vorobyaninov’s person, he was willing to work for forty per cent.
 
 # говорит: Ипполит Матвеевич
 ru: — Шестьдесят тысяч! — кричал Воробьянинов.
-en: 
+en: ‘Sixty thousand!’ Vorobyaninov was shouting.
 
 # крылатая фраза (кусок строки)
 ru: Вы любите деньги больше, чем надо
-en: 
+en: You love money more than you should
 
 # говорит: Остап Бендер
 ru: — Вы довольно пошлый человек, — возражал Бендер, — вы любите деньги больше, чем надо.
-en: 
+en: ‘You’re a rather vulgar person,’ Bender retorted, ‘you love money more than you should.’
 
 # говорит: Ипполит Матвеевич
 ru: — А вы не любите денег? — взвыл Ипполит Матвеевич голосом флейты.
-en: 
+en: ‘And you don’t love money?’ howled Ippolit Matveyevich in a voice like a flute.
 
 # говорит: Остап Бендер
 ru: — Не люблю.
-en: 
+en: ‘I don’t.’
 
 # говорит: Ипполит Матвеевич
 ru: — Зачем же вам шестьдесят тысяч?
-en: 
+en: ‘Then why do you want sixty thousand?’
 
 # крылатая фраза (кусок строки)
 ru: Из принципа!
-en: 
+en: On principle!
 
 # говорит: Остап Бендер
 ru: — Из принципа!
-en: 
+en: ‘On principle!’
 
 ru: Ипполит Матвеевич только дух перевел.
-en: 
+en: Ippolit Matveyevich could only catch his breath.
 
 # говорит: Остап Бендер
 ru: — Ну что, тронулся лед? — добивал Остап.
-en: 
+en: ‘Well then, {is the ice on the move|«тронулся лёд?» — пошло дело?}?’ said Ostap, finishing him off.
 
 # выбор игрока
 ru: Покориться
-en: 
+en: Submit
 
 # выбор игрока
 ru: Торговаться дальше
-en: 
+en: Keep haggling
 
 # дописано для игры (не из романа)
 ru: — Не тронулся… — пролепетал было Ипполит Матвеевич и махнул рукой.
-en: 
+en: ‘{It isn’t on the move|«не тронулся» — не пошло дело}…’ Ippolit Matveyevich started to babble, then {gave it up with a wave of his hand|махнул рукой (сдался)}.
 
 ru: Воробьянинов запыхтел и покорно сказал:
-en: 
+en: Vorobyaninov puffed and said meekly:
 
 # говорит: Ипполит Матвеевич
 ru: — Тронулся.
-en: 
+en: ‘{It’s on the move|«тронулся» — да, лёд тронулся: дело пошло}.’
 
 # заголовок записи в книжке
 ru: «Уездный предводитель команчей»
-en: 
+en: ‘District Marshal of the Comanches’
 
 # крылатая фраза (кусок строки)
 ru: Уездный предводитель команчей
-en: 
+en: District Marshal of the Comanches
 
 # говорит: Остап Бендер
 ru: — Ну, по рукам, уездный предводитель команчей! Лед тронулся! Лед тронулся, господа присяжные заседатели!
-en: 
+en: ‘Well, let’s {shake on it|по рукам (shake on it — скрепить уговор рукопожатием)}, District Marshal of the Comanches! {The ice is on the move|«Лёд тронулся»: дело пошло}! {The ice is on the move|«Лёд тронулся»: дело пошло}, gentlemen of the jury!’
 
 # выбор игрока
 ru: Потребовать извинения
-en: 
+en: Demand an apology
 
 # выбор игрока
 ru: Стерпеть «команчей»
-en: 
+en: Put up with the ‘Comanches’
 
 # дописано для игры (не из романа)
 ru: Но стерпеть «команчей» бывший предводитель дворянства не мог.
-en: 
+en: But the former Marshal of the Nobility could not put up with the ‘Comanches’.
 
 ru: После того как Ипполит Матвеевич, обидевшись на прозвище «предводителя команчей», потребовал извинения
-en: 
+en: After Ippolit Matveyevich, offended by the nickname ‘Marshal of the Comanches’, had demanded an apology
 
 # выбор игрока
 ru: Извиниться — и повысить в чине
-en: 
+en: Apologise — and promote him
 
 # выбор игрока
 ru: Не извиняться
-en: 
+en: Don’t apologise
 
 # дописано для игры (не из романа)
 ru: Остап подумал — и решил, что извиниться ничего не стоит.
-en: 
+en: Ostap thought for a moment — and decided that an apology would cost him nothing.
 
 ru: и Остап, произнося извинительную речь, назвал его фельдмаршалом,
-en: 
+en: and Ostap, while making a speech of apology, had called him a {field marshal|фельдмаршал — высший воинский чин (нем. Feldmarschall)},
 
 ru: приступили к выработке диспозиции.
-en: 
+en: they set about drawing up the {dispositions|«диспозиция» — военный план: расположение войск и порядок действий перед боем}.
 
 # подпись места
 ru: Улица Ленских событий
@@ -513,311 +513,311 @@ en: {Lena Events Street|улица Ленских событий — в памя
 
 # дата и время
 ru: Понедельник, 25 апреля 1927 года · полночь
-en: 
+en: Monday, 25 April 1927 · midnight
 
 # заголовок записи в книжке
 ru: Дворник Тихон
 en: Tikhon the Caretaker
 
 ru: В полночь дворник Тихон, хватаясь руками за все попутные палисадники и надолго приникая к столбам,
-en: 
+en: At midnight Tikhon the caretaker, clutching at the fence of every front garden along the way and clinging to the posts for long spells,
 
 ru: тащился в свой подвал.
-en: 
+en: was dragging himself home to his basement.
 
 ru: На его несчастье было новолуние.
-en: 
+en: Unluckily for him, there was a new moon.
 
 # крылатая фраза (кусок строки)
 ru: Пролетарий умственного труда! Работник метлы!
-en: 
+en: A proletarian of mental labour! A worker of the broom!
 
 # говорит: Остап Бендер
 ru: — А! Пролетарий умственного труда! Работник метлы! — воскликнул Остап, завидя согнутого в колесо дворника.
-en: 
+en: ‘Ah! A proletarian of mental labour! A worker of the broom!’ exclaimed Ostap, catching sight of the caretaker, bent into a hoop.
 
 ru: Дворник замычал низким и страстным голосом, каким иногда среди ночной тишины вдруг горячо и хлопотливо начинает бормотать унитаз.
-en: 
+en: The caretaker mooed in a low, passionate voice — the voice in which, amid the silence of the night, a lavatory pan will sometimes suddenly start to mutter, ardently and fussily.
 
 # крылатая фраза (кусок строки)
 ru: Разве можно так напиваться на рубль?
-en: 
+en: Can a man really get so drunk on one rouble?
 
 # говорит: Остап Бендер
 ru: — Это конгениально, — сообщил Остап Ипполиту Матвеевичу, — а ваш дворник довольно-таки большой пошляк. Разве можно так напиваться на рубль?
-en: 
+en: ‘That’s {congenial|«конгениально»: Остап хочет сказать «гениально»; congenial — «близкий по духу, приятный»},’ Ostap informed Ippolit Matveyevich, ‘but your caretaker is quite a considerable vulgarian. Can a man really get so drunk on one rouble?’
 
 # говорит: Дворник Тихон
 ru: — М-можно, — сказал дворник неожиданно.
-en: 
+en: ‘He {c-can|«м-можно» — можно (запинаясь спьяну)},’ said the caretaker unexpectedly.
 
 # выбор игрока
 ru: Спросить Тихона про мебель
-en: 
+en: Ask Tikhon about the furniture
 
 # выбор игрока
 ru: Отложить расспросы до утра
-en: 
+en: Put off the questions until morning
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было отложить расспросы до утра, но не утерпел.
-en: 
+en: Ippolit Matveyevich meant to put off his questions until morning, but could not restrain himself.
 
 # говорит: Ипполит Матвеевич
 ru: — Послушай, Тихон, — начал Ипполит Матвеевич, — не знаешь ли ты, дружок, что с моей мебелью?
-en: 
+en: ‘Listen, Tikhon,’ Ippolit Matveyevich began, ‘you wouldn’t happen to know, my good fellow, what has become of my furniture?’
 
 # выбор игрока
 ru: Поддержать Тихона
-en: 
+en: Hold Tikhon up
 
 # выбор игрока
 ru: Не мешать
-en: 
+en: Don’t interfere
 
 # дописано для игры (не из романа)
 ru: Но Тихон без поддержки валился с ног.
-en: 
+en: But without support Tikhon kept toppling over.
 
 ru: Остап осторожно поддерживал Тихона, чтобы речь могла свободно литься из его широко открытого рта.
-en: 
+en: Ostap carefully held Tikhon up, so that speech could flow freely from his mouth, which hung wide open.
 
 ru: Ипполит Матвеевич в напряжении ждал.
-en: 
+en: Ippolit Matveyevich waited in suspense.
 
 ru: Но из дворницкого рта, в котором зубы росли не подряд, а через один, вырвался оглушительный крик:
-en: 
+en: But out of the caretaker’s mouth, in which the teeth grew not in a row but with a gap after each one, there burst a deafening yell:
 
 # заголовок записи в книжке
 ru: Песня «Бывали дни веселые»
-en: 
+en: The song ‘There Were Merry Days’
 
 # крылатая фраза (кусок строки)
 ru: Бывывывали дни вессселые…
-en: 
+en: {There we-we-were merrry days|«Бывывывали дни вессселые…» — Тихон спьяну тянет начало старой песни «Бывали дни весёлые…»}…
 
 # говорит: Дворник Тихон
 ru: — Бывывывали дни вессселые…
-en: 
+en: ‘{There we-we-were merrry days|«Бывывывали дни вессселые…» — Тихон спьяну тянет начало старой песни «Бывали дни весёлые…»}…’
 
 ru: Дворницкая наполнилась громом и звоном.
-en: 
+en: The caretaker’s lodge filled with thunder and ringing.
 
 ru: Дворник трудолюбиво и старательно исполнял песню, не пропуская ни единого слова.
-en: 
+en: The caretaker performed the song industriously and diligently, without leaving out a single word.
 
 ru: Он ревел, двигаясь по комнате,
-en: 
+en: He bellowed as he moved about the room,
 
 ru: то бессознательно ныряя под стол,
-en: 
+en: now diving unconsciously under the table,
 
 # предмет для осмотра
 ru: Ходики
-en: 
+en: Wall clock
 
 # заголовок записи в книжке
 ru: Ходики с медной гирей
-en: 
+en: Wall clock with a brass weight
 
 ru: то ударяясь картузом о медную цилиндрическую гирю «ходиков»,
-en: 
+en: now bumping his peaked cap against the cylindrical brass weight of the {wall clock|«ходики» — дешёвые настенные часы с маятником и гирей на цепочке},
 
 ru: то становясь на одно колено.
-en: 
+en: now going down on one knee.
 
 ru: Ему было страшно весело.
-en: 
+en: He was terribly merry.
 
 ru: Ипполит Матвеевич совсем потерялся.
-en: 
+en: Ippolit Matveyevich was completely at a loss.
 
 # говорит: Остап Бендер
 ru: — Придется отложить опрос свидетелей до утра, — сказал Остап. — Будем спать.
-en: 
+en: ‘We’ll have to postpone the questioning of witnesses until the morning,’ said Ostap. ‘Let’s get some sleep.’
 
 ru: Дворника, тяжелого во сне, как комод, перенесли на скамью.
-en: 
+en: The caretaker, as heavy in his sleep as a chest of drawers, was carried over to the bench.
 
 # предмет для осмотра
 ru: Голубой жилет
-en: 
+en: Blue waistcoat
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Дворницкая кровать
-en: 
+en: The caretaker’s bed
 
 ru: Воробьянинов и Остап решили лечь вдвоем на дворницкую кровать.
-en: 
+en: Vorobyaninov and Ostap decided to share the caretaker’s bed.
 
 # заголовок записи в книжке
 ru: Рубашка «ковбой»
-en: 
+en: The ‘cowboy’ shirt
 
 ru: У Остапа под пиджаком оказалась рубашка «ковбой» в черную и красную клетку.
-en: 
+en: Under his jacket Ostap turned out to be wearing a ‘cowboy’ shirt with black and red checks.
 
 ru: Под ковбойкой не было уже больше ничего.
-en: 
+en: Under the cowboy shirt there was nothing else at all.
 
 # заголовок записи в книжке
 ru: Гарусный ярко-голубой жилет
-en: 
+en: Bright blue worsted waistcoat
 
 ru: Зато у Ипполита Матвеевича под известным читателю лунным жилетом оказался еще один — гарусный, ярко-голубой.
-en: 
+en: Ippolit Matveyevich, on the other hand, turned out to have yet another one under the lunar waistcoat already familiar to the reader — a worsted one, bright blue.
 
 # говорит: Остап Бендер
 ru: — Жилет прямо на продажу, — завистливо сказал Бендер, — он мне как раз подойдет. Продайте.
-en: 
+en: ‘That waistcoat is simply begging to be sold,’ said Bender enviously. ‘It’ll fit me perfectly. Sell it to me.’
 
 # выбор игрока
 ru: Продать жилет
-en: 
+en: Sell the waistcoat
 
 # выбор игрока
 ru: Отказать компаньону
-en: 
+en: Refuse your partner
 
 # дописано для игры (не из романа)
 ru: Отказать было неловко.
-en: 
+en: It was awkward to refuse.
 
 ru: Ипполиту Матвеевичу неудобно было отказывать своему новому компаньону и непосредственному участнику концессии.
-en: 
+en: Ippolit Matveyevich felt awkward about refusing his new partner and direct participant in the concession.
 
 ru: Он, морщась, согласился продать жилет за свою цену — восемь рублей.
-en: 
+en: Wincing, he agreed to sell the waistcoat {at cost price|«за свою цену» — за столько, сколько заплатил сам, без наценки} — eight roubles.
 
 # говорит: Остап Бендер
 ru: — Деньги — после реализации нашего клада, — заявил Бендер, принимая от Воробьянинова теплый еще жилет.
-en: 
+en: ‘The money — after the {realisation|«реализация» — обращение в деньги (realise — и «осознать», и «обратить в деньги»)} of our treasure,’ declared Bender, taking from Vorobyaninov the waistcoat, which was still warm.
 
 # выбор игрока
 ru: Потребовать жилет обратно
-en: 
+en: Demand the waistcoat back
 
 # выбор игрока
 ru: Махнуть рукой
-en: 
+en: {Let it go|махнуть рукой (let it go — отступиться, не настаивать)}
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич махнул было рукой, но тут же опомнился.
-en: 
+en: Ippolit Matveyevich was about to {give it up with a wave of his hand|махнуть рукой (отступиться)}, but at once {came to his senses|опомнился (come to one’s senses — прийти в себя)}.
 
 # говорит: Ипполит Матвеевич
 ru: — Нет, я так не могу, — сказал Ипполит Матвеевич, краснея. — Позвольте жилет обратно.
-en: 
+en: ‘No, I can’t do it like this,’ said Ippolit Matveyevich, blushing. ‘Kindly let me have the waistcoat back.’
 
 ru: Деликатная натура Остапа возмутилась.
-en: 
+en: Ostap’s delicate nature was outraged.
 
 # крылатая фраза (кусок строки)
 ru: Учитесь жить широко!
-en: 
+en: Learn to live on a grand scale!
 
 # говорит: Остап Бендер
 ru: — Но ведь это же лавочничество! — закричал он. — Начинать полуторастотысячное дело и ссориться из-за восьми рублей! Учитесь жить широко!
-en: 
+en: ‘But this is sheer {shopkeeping|«лавочничество» — мелочность лавочника}!’ he cried. ‘To start a business worth a hundred and fifty thousand and squabble over eight roubles! Learn to live on a grand scale!’
 
 # выбор игрока
 ru: Записать долг в блокнотик
-en: 
+en: Write the debt down in the notebook
 
 # выбор игрока
 ru: Стоять на своем
-en: 
+en: {Stand your ground|стоять на своём}
 
 # дописано для игры (не из романа)
 ru: Стоять на своем Ипполит Матвеевич не решился.
-en: 
+en: Ippolit Matveyevich did not dare to {stand his ground|стоять на своём}.
 
 # заголовок записи в книжке
 ru: Маленький блокнотик
-en: 
+en: The little notebook
 
 ru: Ипполит Матвеевич покраснел еще больше, вынул маленький блокнотик и каллиграфически записал:
-en: 
+en: Ippolit Matveyevich turned redder still, took out a little notebook and wrote in a calligraphic hand:
 
 # предмет для осмотра
 ru: Блокнотик
-en: 
+en: Notebook
 
 # вывеска/табличка: строки через « / »
 ru: 25/IV-27 г. / Выдано т. Бендеру Р.— 8
-en: 
+en: 25/{IV|IV — римская цифра 4: апрель, четвёртый месяц}-27 / Issued to Com. Bender {R.|«Р.» — рублей} — 8
 
 ru: Остап заглянул в книжечку.
-en: 
+en: Ostap peeped into the little book.
 
 # крылатая фраза (кусок строки)
 ru: Сальдо в мою пользу
-en: 
+en: {Balance|«сальдо» — остаток: разница между дебетом и кредитом (итал. saldo)} in my favour
 
 # говорит: Остап Бендер
 ru: — Ого! Если вы уже открываете мне лицевой счет, то хоть ведите его правильно. Заведите дебет, заведите кредит. В дебет не забудьте внести шестьдесят тысяч рублей, которые вы мне должны, а в кредит — жилет. Сальдо в мою пользу. Пятьдесят девять тысяч девятьсот девяносто два рубля. Еще можно жить.
-en: 
+en: ‘Oho! If you’re already opening a personal account for me, then at least keep it properly. Set up a debit side, set up a credit side. On the debit side don’t forget to enter the sixty thousand roubles you owe me, and on the credit side — the waistcoat. {Balance|«сальдо» — остаток: разница между дебетом и кредитом (итал. saldo)} in my favour. Fifty-nine thousand nine hundred and ninety-two roubles. One can still {get by|«ещё можно жить» — прожить можно (get by — перебиться, обойтись)}.’
 
 ru: После этого Остап заснул беззвучным детским сном.
-en: 
+en: After this Ostap fell into the soundless sleep of a child.
 
 # предмет для осмотра
 ru: Баронские сапоги
-en: 
+en: Baronial boots
 
 # заголовок записи в книжке
 ru: Егерское белье
-en: 
+en: Jaeger underwear
 
 ru: А Ипполит Матвеевич снял с себя шерстяные напульсники, баронские сапоги
-en: 
+en: Ippolit Matveyevich, for his part, took off his woollen wristlets, his baronial boots
 
 ru: и, оставшись в заштопанном егерском белье, посапывая, полез под одеяло.
-en: 
+en: and, left in his darned Jaeger underwear, crawled under the blanket, snuffling.
 
 ru: Ему было очень неудобно.
-en: 
+en: He was very uncomfortable.
 
 ru: С внешней стороны, где не хватало одеяла, было холодно, а с другой стороны его жгло молодое, полное трепетных идей тело великого комбинатора.
-en: 
+en: On the outer side, where the blanket did not reach, it was cold, while on the other side he was scorched by the young body of the great schemer, full of quivering ideas.
 
 # выбор: мысль
 ru: Сны…
-en: 
+en: Dreams…
 
 ru: Всем троим снились сны.
-en: 
+en: All three of them had dreams.
 
 # заголовок записи в книжке
 ru: Сны черные
-en: 
+en: Black dreams
 
 ru: Воробьянинову привиделись сны черные: микробы, угрозыск, бархатные толстовки и гробовых дел мастер Безенчук в смокинге, но небритый.
-en: 
+en: Vorobyaninov was visited by black dreams: microbes, the {CID|«угрозыск» — уголовный розыск}, velvet {Tolstoy blouses|«толстовки» — длинные блузы навыпуск с поясом, как у Льва Толстого} and the {master coffin-maker|«гробовых дел мастер» — гробовщик} Bezenchuk in a {dinner jacket|смокинг (брит.; амер. tuxedo)}, but unshaven.
 
 # заголовок записи в книжке
 ru: Сны Остапа
-en: 
+en: Ostap’s dreams
 
 ru: Остап видел вулкан Фудзияму, заведующего Маслотрестом и Тараса Бульбу, продающего открытки с видами Днепростроя.
-en: 
+en: Ostap saw the volcano Fujiyama, the manager of the {Butter Trust|«Маслотрест» — государственный трест маслобойной промышленности} and Taras Bulba selling postcards with views of Dneprostroy.
 
 # заголовок записи в книжке
 ru: Сон дворника
-en: 
+en: The caretaker’s dream
 
 ru: А дворнику снилось, что из конюшни ушла лошадь.
-en: 
+en: And the caretaker dreamt that a horse had wandered out of the stable.
 
 # дата и время
 ru: Вторник, 26 апреля 1927 года · утро
-en: 
+en: Tuesday, 26 April 1927 · morning
 
 ru: Во сне он искал ее до самого утра и, не найдя, проснулся разбитый и мрачный.
-en: 
+en: In his dream he searched for it right up until morning and, not having found it, woke up worn out and gloomy.
 
 ru: Долго, с удивлением, смотрел он на спящих в его постели людей.
-en: 
+en: For a long time, in astonishment, he gazed at the people sleeping in his bed.
 
 ru: Ничего не поняв, он взял метлу и направился на улицу исполнять свои прямые обязанности: подбирать конские яблоки и кричать на богаделок.
-en: 
+en: Having understood nothing, he took his broom and went out into the street to perform his proper duties: picking up {horse apples|«конские яблоки» — шутл. конский навоз} and shouting at the almshouse old women.
