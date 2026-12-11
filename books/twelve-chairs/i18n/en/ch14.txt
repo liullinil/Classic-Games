@@ -29,7 +29,7 @@ ru: Когда женщина стареет, с ней могут произо�
 en: When a woman grows old, many unpleasant things may befall her:
 
 ru: могут выпасть зубы, поседеть и поредеть волосы, развиться одышка, может нагрянуть тучность, может одолеть крайняя худоба,
-en: her teeth may {fall out|выпасть}, her hair may go grey and sparse, she may grow {short of breath|страдающий одышкой (breath — дыхание)}, corpulence may {descend upon her|нагрянуть, обрушиться на неё}, extreme thinness may overcome her,
+en: her teeth may {fall out|выпасть}, her hair may go grey and sparse, she may grow {short of breath|с одышкой (short of breath — запыхавшийся; breath — дыхание)}, corpulence may {descend upon her|нагрянуть, обрушиться на неё}, extreme thinness may overcome her,
 
 ru: но голос у нее не изменится.
 en: but her voice will not change.
@@ -241,7 +241,7 @@ en: ‘Your political credo?’
 
 # говорит: Полесов
 ru: — Всегда! — восторженно ответил Полесов.
-en: ‘{Always|«Всегда!» — Полесов не знает слова «кредо» и отвечает невпопад}!’ Polesov answered rapturously.
+en: ‘{Always|«Всегда!» — ответ невпопад: Полесов, видно, не понял слова «кредо»}!’ Polesov answered rapturously.
 
 # говорит: Остап Бендер
 ru: — Вы, надеюсь, кирилловец?
@@ -309,7 +309,7 @@ ru: Пришлось начать снова.
 en: He had to start again.
 
 ru: Изо всех пышных оборотов царского режима вертелось в голове только какое-то «милостиво повелеть соизволил».
-en: Of all the pompous turns of phrase of the Tsarist regime, the only one going round in his head was something like ‘{has been graciously pleased to command|«милостиво повелеть соизволил» — формула царских указов; ср. британское His Majesty has been graciously pleased — «Его Величество милостиво соизволил»}’.
+en: Of all the pompous turns of phrase of the Tsarist regime, the only one going round in his head was something like ‘{has been graciously pleased to command|«милостиво повелеть соизволил» — оборот царских указов (ср. британское His Majesty has been graciously pleased — «Его Величество милостиво соизволил»)}’.
 
 ru: Но это было не к месту.
 en: But that was {out of place|не к месту}.
@@ -536,11 +536,11 @@ en: ‘Why {get mixed up in|ввязываться (mix up — впутыват�
 
 # крылатая фраза (кусок строки)
 ru: На плохие шансы я не ловлю.
-en: I don’t {play bad odds|«на плохие шансы я не ловлю»: не играю, когда шансы плохи (odds — шансы, ставки)}.
+en: I don’t {take bad odds|«на плохие шансы я не ловлю»: не играю, когда шансы плохи (take odds — принять ставку; odds — шансы)}.
 
 # говорит: Остап Бендер
 ru: — Об этом не беспокойтесь. На плохие шансы я не ловлю.
-en: ‘Don’t worry about that. I don’t {play bad odds|«на плохие шансы я не ловлю»: не играю, когда шансы плохи (odds — шансы, ставки)}.
+en: ‘Don’t worry about that. I don’t {take bad odds|«на плохие шансы я не ловлю»: не играю, когда шансы плохи (take odds — принять ставку; odds — шансы)}.
 
 # говорит: Остап Бендер
 ru: Дело будет поведено так, что никто ничего не поймет. Давайте пить чай.
@@ -930,7 +930,7 @@ en: Polesov ran home and brought fifty.
 
 # говорит: Остап Бендер
 ru: — Браво, гусар! — сказал Остап. — Для гусара-одиночки с мотором этого на первый раз достаточно.
-en: ‘Bravo, hussar!’ said Ostap. ‘For a {lone hussar with a motor|«гусар-одиночка с мотором» — Остап переиначивает «кустарь-одиночка с мотором»} that is enough for a first time.
+en: ‘Bravo, hussar!’ said Ostap. ‘For a {lone hussar with a motor|«гусар-одиночка с мотором» — Остап переиначивает «кустарь-одиночка с мотором»} that will do for a start.
 
 # говорит: Остап Бендер
 ru: Что скажет купечество?
@@ -1144,7 +1144,7 @@ ru: 2 мая 1927 года · рассвет
 en: 2 May 1927 · dawn
 
 ru: Рассвет бледно осветил лицо богатого страдальца, так и не сумевшего развлечься.
-en: Dawn palely lit up the face of the wealthy sufferer, who had never managed to {have a good time|повеселиться, развлечься}.
+en: Dawn palely lit up the face of the wealthy sufferer, who had not managed to {have a good time|повеселиться, развлечься} after all.
 
 # говорит: Остап Бендер
 ru: — Вези в «Сорбонну»! — крикнул он. — Тоже извозчик! Плеханова не знаешь!
