@@ -671,7 +671,7 @@ ru: — Где же мы будем гулять? — спросила Лиза.
 en: ‘Where shall we go for our walk, then?’ asked Liza.
 
 ru: Ипполит Матвеевич поглядел на ее белое светящееся лицо и, вместо того чтобы прямо сказать: «Я здесь, Инезилья, стою под окном», —
-en: Ippolit Matveyevich looked at her white, glowing face and, instead of saying straight out, ‘{I am here, Inesilla, I stand beneath your window|«Я здесь, Инезилья, стою под окном» — из серенады на стихи Пушкина (у Пушкина: «Я здесь, Инезилья, / Я здесь под окном»); романс Глинки}’ —
+en: Ippolit Matveyevich looked at her white, glowing face and, instead of saying straight out, ‘{I am here, Inesilla, I stand beneath your window|«Я здесь, Инезилья, стою под окном» — из серенады на стихи Пушкина (у Пушкина: «Я здесь, Инезилья, я здесь под окном»); романс Глинки}’ —
 
 # выбор игрока
 ru: Заговорить о Москве и Париже
@@ -790,17 +790,17 @@ en: Walk to the cinema
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич шагнул было к бульвару пешком, но демоны уже махали извозчику.
-en: Ippolit Matveyevich took a step towards the boulevard on foot, but the demons were already waving to a cabman.
+en: Ippolit Matveyevich made to set off for the boulevard on foot, but the demons were already waving to a cabman.
 
 ru: Совершенно разошедшиеся демоны, не торгуясь, посадили парочку на извозчика
-en: The demons, now {running riot|разошедшиеся, разбушевавшиеся (run riot — буйствовать)} completely, put the couple into a cab without haggling
+en: The demons, by now {running riot|разошедшиеся, разбушевавшиеся (run riot — буйствовать)} in earnest, put the couple into a cab without haggling
 
 # подпись места · заголовок записи в книжке
 ru: Кино «Арс»
 en: The ‘{Ars|«Арс» — кинотеатр на Арбате (лат. ars — «искусство»)}’ cinema
 
 ru: и повезли в кино «Арс».
-en: and drove them to the ‘{Ars|«Арс» — кинотеатр на Арбате (лат. ars — «искусство»)}’ cinema.
+en: and took them off to the ‘{Ars|«Арс» — кинотеатр на Арбате (лат. ars — «искусство»)}’ cinema.
 
 ru: Ипполит Матвеевич был великолепен.
 en: Ippolit Matveyevich was magnificent.
@@ -825,7 +825,7 @@ ru: Билеты
 en: Tickets
 
 ru: Впрочем, до конца сеанса не дотерпели.
-en: They did not, however, last out to the end of the showing.
+en: They did not, however, have the patience to sit through the whole showing.
 
 ru: Лиза привыкла сидеть на дешевых местах, вблизи, и плохо видела из дорогого тридцать четвертого ряда.
 en: Liza was used to sitting in the cheap seats, up close, and could not see well from the expensive thirty-fourth row.
@@ -1095,7 +1095,7 @@ ru: — Да-а, — протянул Ипполит Матвеевич, выс�
 en: ‘{Ye-es|«Да-а» — протяжное «да»},’ drawled Ippolit Matveyevich, working out the cost of what had been ordered.
 
 ru: «Ничего, — думал он, — выпью водки — разойдусь. А то, в самом деле, неловко как-то».
-en: ‘Never mind,’ he thought, ‘I’ll have some vodka and {loosen up|разойдусь (loosen up — расслабиться, раскрепоститься)}. As it is, it really is somehow awkward.’
+en: ‘Never mind,’ he thought, ‘I’ll have some vodka and {loosen up|разойдусь (loosen up — расслабиться, раскрепоститься)}. Otherwise, really, it’s all rather awkward.’
 
 # выбор игрока
 ru: Выпить водки, чтобы разойтись
