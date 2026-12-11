@@ -3,804 +3,804 @@
 
 # подпись места
 ru: Уездный город N
-en: 
+en: The district town of N
 
 ru: В уездном городе N было так много парикмахерских заведений и бюро похоронных процессий, что казалось, жители города рождаются лишь затем, чтобы побриться, остричься, освежить голову вежеталем и сразу же умереть.
-en: 
+en: In the district town of N there were so many hairdressing establishments and funeral procession bureaux that it seemed the inhabitants of the town were born solely in order to get a shave, have their hair cut, refresh their heads with {vegetal|«вежеталь» — душистая жидкость для волос (франц. végétal — «растительный»)} and die straight away.
 
 ru: А на самом деле в уездном городе N люди рождались, брились и умирали довольно редко. Жизнь города N была тишайшей.
-en: 
+en: But in actual fact people in the district town of N were born, shaved and died rather seldom. Life in the town of N was exceedingly quiet.
 
 ru: Весенние вечера были упоительны, грязь под луною сверкала, как антрацит, и вся молодежь города до такой степени была влюблена в секретаршу месткома коммунальников, что это мешало ей собирать членские взносы.
-en: 
+en: The spring evenings were intoxicating, the mud glittered like anthracite beneath the moon, and all the young people of the town were so much in love with the secretary of the {municipal workers’ trade-union committee|«местком коммунальников» — профсоюзный комитет работников городского хозяйства} that it hampered her in collecting the membership dues.
 
 # заголовок записи в книжке
 ru: Ипполит Матвеевич Воробьянинов
-en: 
+en: Ippolit Matveyevich Vorobyaninov
 
 ru: Вопросы любви и смерти не волновали Ипполита Матвеевича Воробьянинова, хотя этими вопросами по роду своей службы он ведал с девяти утра до пяти вечера ежедневно с получасовым перерывом для завтрака.
-en: 
+en: Questions of love and death did not trouble Ippolit Matveyevich Vorobyaninov, although by the nature of his work he dealt with these very questions every day from nine in the morning until five in the evening, with a half-hour break for lunch.
 
 # подпись места
 ru: Пятница, 15 апреля 1927 года
-en: 
+en: Friday, 15 April 1927
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · половина восьмого
-en: 
+en: Friday, 15 April 1927 · half past seven
 
 # предмет для осмотра
 ru: Пенсне
-en: 
+en: {Pince-nez|пенсне (франц. pince-nez — «щиплет нос»)}
 
 # заголовок записи в книжке
 ru: Пенсне с золотой дужкой
-en: 
+en: {Pince-nez|пенсне (франц. pince-nez — «щиплет нос»)} with a gold bridge
 
 ru: В пятницу 15 апреля 1927 года Ипполит Матвеевич, как обычно, проснулся в половине восьмого и сразу же просунул нос в старомодное пенсне с золотой дужкой.
-en: 
+en: On Friday, 15 April 1927, Ippolit Matveyevich {woke up|проснулся} as usual at half past seven and immediately thrust his nose into an old-fashioned {pince-nez|пенсне (франц. pince-nez — «щиплет нос»)} with a gold bridge.
 
 ru: Очков он не носил. Однажды, решив, что носить пенсне негигиенично, Ипполит Матвеевич направился к оптику и купил очки без оправы, с позолоченными оглоблями.
-en: 
+en: He did not wear spectacles. Once, having decided that wearing a {pince-nez|пенсне} was unhygienic, Ippolit Matveyevich {made his way to|направился к} the optician’s and bought a pair of rimless spectacles with gilded {shafts|«оглобли» — шутливо о дужках очков (оглобли — жерди, между которыми впрягают лошадь)}.
 
 ru: Очки с первого раза ему понравились, но жена (это было незадолго до ее смерти) нашла, что в очках он — вылитый Милюков, и он отдал очки дворнику. Дворник, хотя и не был близорук, к очкам привык и носил их с удовольствием.
-en: 
+en: He liked the spectacles from the very first, but his wife (this was shortly before her death) found that in spectacles he was {the spitting image of|вылитый} Milyukov, and he gave the spectacles to the caretaker. The caretaker, although he was not {short-sighted|близорукий}, {grew used to|привык к} the spectacles and wore them with pleasure.
 
 # выбор игрока
 ru: «Бонжур!»
-en: 
+en: ‘{Bonjour|«бонжур» (франц.) — «добрый день»}!’
 
 # крылатая фраза (кусок строки)
 ru: Бонжур!
-en: 
+en: {Bonjour|«бонжур» (франц.) — «добрый день»}!
 
 # говорит: Ипполит Матвеевич
 ru: — Бонжур! — пропел Ипполит Матвеевич самому себе, спуская ноги с постели.
-en: 
+en: ‘{Bonjour|«бонжур» (франц.) — «добрый день»}!’ sang Ippolit Matveyevich to himself, swinging his legs out of bed.
 
 ru: «Бонжур» указывало на то, что Ипполит Матвеевич проснулся в добром расположении.
-en: 
+en: ‘{Bonjour|«бонжур» (франц.) — «добрый день»}’ indicated that Ippolit Matveyevich had {woken up|проснулся} {in a good humour|в добром расположении духа}.
 
 ru: Сказанное при пробуждении «гут морген» обычно значило, что печень пошаливает, что пятьдесят два года — не шутка и что погода нынче сырая.
-en: 
+en: ‘{Gut Morgen|«гут морген» — «доброе утро» на ломаном немецком (правильно: Guten Morgen)}’, uttered on waking, usually meant that his liver was {playing up|пошаливала (play up — барахлить, капризничать)}, that fifty-two was no joke and that the weather was damp today.
 
 # выбор игрока
 ru: «Гут морген».
-en: 
+en: ‘{Gut Morgen|«гут морген» — «доброе утро» на ломаном немецком (правильно: Guten Morgen)}’.
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — Гут морген, — сказал Ипполит Матвеевич самому себе, спуская ноги с постели.
-en: 
+en: ‘{Gut Morgen|«гут морген» — «доброе утро» (нем. Guten Morgen)},’ Ippolit Matveyevich said to himself, swinging his legs out of bed.
 
 # предмет для осмотра
 ru: Брюки и сапоги
-en: 
+en: Trousers and boots
 
 # заголовок записи в книжке
 ru: Довоенные штучные брюки
-en: 
+en: {Pre-war|довоенные (сшитые ещё до войны 1914 года)} {striped trousers|«штучные брюки» — из отдельной ткани, не от костюма; обычно полосатые}
 
 ru: Ипполит Матвеевич сунул сухощавые ноги в довоенные штучные брюки, завязал их у щиколоток тесемками и погрузился в короткие мягкие сапоги с узкими квадратными носами.
-en: 
+en: Ippolit Matveyevich stuck his lean legs into a pair of {pre-war|довоенные (сшитые ещё до войны 1914 года)} {striped trousers|«штучные брюки» — из отдельной ткани, не от костюма; обычно полосатые}, tied them at the ankles with tapes and sank into a pair of short, soft boots with narrow square toes.
 
 # предмет для осмотра
 ru: Жилет и пиджачок
-en: 
+en: Waistcoat and jacket
 
 # заголовок записи в книжке
 ru: Лунный жилет
-en: 
+en: Lunar waistcoat
 
 ru: Через пять минут на Ипполите Матвеевиче красовался лунный жилет, усыпанный мелкой серебряной звездой, и переливчатый люстриновый пиджачок.
-en: 
+en: Five minutes later Ippolit Matveyevich was sporting a lunar waistcoat strewn with small silver stars and a shimmering little lustrine jacket.
 
 # предмет для осмотра
 ru: Зеркало
-en: 
+en: Mirror
 
 ru: Смахнув со своих седин оставшиеся после умывания росинки, Ипполит Матвеевич зверски пошевелил усами, в нерешительности потрогал рукою шероховатый подбородок, провел щеткой по коротко остриженным алюминиевым волосам и, учтиво улыбаясь, двинулся навстречу входившей в комнату теще — Клавдии Ивановне.
-en: 
+en: Flicking from his grey locks the dewdrops left over from washing, Ippolit Matveyevich twitched his moustache ferociously, felt his rough chin irresolutely, ran a brush over his {close-cropped|коротко остриженные} aluminium hair and, smiling courteously, advanced to meet his {mother-in-law|тёща (мать жены)}, Klavdia Ivanovna, who was coming into the room.
 
 # говорит: Клавдия Ивановна
 ru: — Эпполе-эт, — прогремела она, — сегодня я видела дурной сон.
-en: 
+en: ‘{Eppole-et|«Эпполе-эт» — «Ипполит» на французский лад (франц. Hippolyte), нараспев},’ she thundered, ‘I had a bad dream last night.’
 
 ru: Слово «сон» было произнесено с французским прононсом.
-en: 
+en: The word ‘dream’ was pronounced with a French {nasal twang|«прононс» — носовое произношение на французский манер}.
 
 ru: Ипполит Матвеевич поглядел на тещу сверху вниз. Его рост доходил до ста восьмидесяти пяти сантиметров, и с такой высоты ему легко и удобно было относиться к теще с некоторым пренебрежением.
-en: 
+en: Ippolit Matveyevich {looked down on|поглядел сверху вниз (look down on — и «смотреть сверху вниз», и «смотреть свысока»)} his {mother-in-law|тёща (мать жены)}. He was a hundred and eighty-five centimetres tall, and from such a height it was easy and convenient for him to treat his {mother-in-law|тёща (мать жены)} with a certain disdain.
 
 ru: Клавдия Ивановна продолжала:
-en: 
+en: Klavdia Ivanovna continued:
 
 # говорит: Клавдия Ивановна
 ru: — Я видела покойную Мари с распущенными волосами и в золотом кушаке.
-en: 
+en: ‘I saw the late Marie with her hair hanging loose and wearing a golden sash.’
 
 # заголовок записи в книжке
 ru: Чугунная лампа
-en: 
+en: {Cast-iron|чугунная (cast — литой, iron — железо)} lamp
 
 ru: От пушечных звуков голоса Клавдии Ивановны дрожала чугунная лампа с ядром, дробью и пыльными стеклянными цацками.
-en: 
+en: The {cast-iron|чугунная (cast — литой, iron — железо)} lamp, with its {cannonball|«ядро»: пушечное ядро; здесь — шар-противовес висячей лампы}, its {shot|«дробь» — мелкие свинцовые шарики} and its dusty glass {baubles|«цацки» — побрякушки, безделушки}, trembled at the cannon-like booming of Klavdia Ivanovna’s voice.
 
 # говорит: Клавдия Ивановна
 ru: — Я очень встревожена. Боюсь, не случилось бы чего.
-en: 
+en: ‘I am very much alarmed. I fear something may happen.’
 
 ru: Последние слова были произнесены с такой силой, что каре волос на голове Ипполита Матвеевича колыхнулось в разные стороны.
-en: 
+en: These last words were pronounced with such force that the {square of hair|«каре волос» — волосы, остриженные квадратом (каре — и стрижка, и военный строй)} on Ippolit Matveyevich’s head swayed in all directions.
 
 # выбор игрока
 ru: — Ничего не будет, маман. За воду вы уже вносили?
-en: 
+en: ‘Nothing will happen, {maman|«маман» (франц.) — мама; так Ипполит Матвеевич зовёт тёщу}. Have you paid for the water yet?’
 
 ru: Он сморщил лицо и раздельно сказал:
-en: 
+en: He {screwed up his face|сморщил лицо} and said, pronouncing each word separately:
 
 # выбор игрока
 ru: Спросить, что ей еще снилось.
-en: 
+en: Ask what else she dreamt about.
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — А что вам снилось еще, маман? — спросил Ипполит Матвеевич и тотчас об этом пожалел.
-en: 
+en: ‘And what else did you dream about, {maman|«маман» (франц.) — мама; так Ипполит Матвеевич зовёт тёщу}?’ asked Ippolit Matveyevich, and immediately regretted it.
 
 # заголовок записи в книжке
 ru: Клавдия Ивановна Петухова
-en: 
+en: Klavdia Ivanovna Petukhova
 
 ru: И кроме того, — что было самым ужасным, — Клавдия Ивановна видела сны. Она видела их всегда.
-en: 
+en: And besides that — and this was the most dreadful thing of all — Klavdia Ivanovna had dreams. She always had them.
 
 ru: Ей снились девушки в кушаках, лошади, обшитые желтым драгунским кантом, дворники, играющие на арфах, архангелы в сторожевых тулупах, прогуливающиеся по ночам с колотушками в руках, и вязальные спицы, которые сами собой прыгали по комнате, производя огорчительный звон.
-en: 
+en: She dreamt of girls in sashes, horses trimmed with yellow dragoon piping, caretakers playing harps, archangels in watchmen’s sheepskin coats strolling about at night with {rattles|«колотушки» — деревянные трещотки ночных сторожей} in their hands, and knitting needles which hopped about the room {of their own accord|сами собой}, making a distressing jingle.
 
 # выбор игрока
 ru: Промолчать и пошевелить усами.
-en: 
+en: Say nothing and twitch your moustache.
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич зверски пошевелил усами. Теща ждала ответа.
-en: 
+en: Ippolit Matveyevich twitched his moustache ferociously. His {mother-in-law|тёща (мать жены)} waited for an answer.
 
 ru: Оказывается, что не вносили. Калоши тоже не были помыты.
-en: 
+en: {It turned out|оказывается, оказалось} that she had not. The galoshes had not been washed either.
 
 ru: Ипполит Матвеевич не любил своей тещи. Клавдия Ивановна была глупа, и ее преклонный возраст не позволял надеяться на то, что она когда-нибудь поумнеет.
-en: 
+en: Ippolit Matveyevich did not like his {mother-in-law|тёща (мать жены)}. Klavdia Ivanovna was stupid, and her advanced age gave no grounds for hoping that she would ever grow wiser.
 
 ru: Скупа она была до чрезвычайности, и только бедность Ипполита Матвеевича не давала развернуться этому захватывающему чувству.
-en: 
+en: She was extraordinarily stingy, and only Ippolit Matveyevich’s poverty prevented this absorbing passion from developing to the full.
 
 ru: Голос у нее был такой силы и густоты, что ему позавидовал бы Ричард Львиное Сердце, от крика которого, как известно, приседали кони.
-en: 
+en: Her voice had such power and depth that it would have been the envy of Richard the Lionheart, at whose shout, as is well known, horses sank on their haunches.
 
 ru: Пустая старуха была Клавдия Ивановна. Вдобавок ко всему под носом у нее выросли усы, и каждый ус был похож на кисточку для бритья.
-en: 
+en: Klavdia Ivanovna was an {empty-headed|пустая, пустоголовая} old woman. {On top of everything else|вдобавок ко всему}, a moustache had grown under her nose, and each half of it looked like a shaving brush.
 
 # кнопка «дальше»
 ru: Выйти из дому
-en: 
+en: Leave the house
 
 ru: Ипполит Матвеевич, слегка раздраженный, вышел из дому.
-en: 
+en: Ippolit Matveyevich, slightly irritated, left the house.
 
 # подпись места · заголовок записи в книжке
 ru: Улица имени товарища Губернского
-en: 
+en: Comrade Gubernsky Street
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · утро
-en: 
+en: Friday, 15 April 1927 · morning
 
 ru: По утрам, выпив из морозного, с жилкой, стакана свою порцию горячего молока, поданного Клавдией Ивановной, он выходил из полутемного домика на просторную, полную диковинного весеннего света улицу имени товарища Губернского.
-en: 
+en: In the mornings, having drunk his portion of hot milk, served by Klavdia Ivanovna, from a frosted glass with a thin vein in it, he would step out of the dim little house into the broad Comrade Gubernsky Street, full of wondrous spring light.
 
 ru: Это была приятнейшая из улиц, какие встречаются в уездных городах.
-en: 
+en: It was the most agreeable of all the streets to be found in district towns.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Похоронное бюро «Нимфа»
-en: 
+en: The ‘Nymph’ funeral bureau
 
 ru: По левую руку за волнистыми зеленоватыми стеклами серебрились гробы похоронного бюро «Нимфа».
-en: 
+en: To the left, behind wavy greenish panes, the coffins of the ‘Nymph’ funeral bureau gleamed silver.
 
 # предмет для осмотра
 ru: Заведение Безенчука
-en: 
+en: Bezenchuk’s establishment
 
 # заголовок записи в книжке
 ru: Заведение гробовых дел мастера Безенчука
-en: 
+en: The establishment of the master coffin-maker Bezenchuk
 
 ru: Справа за маленькими, с обвалившейся замазкой окнами угрюмо возлежали дубовые пыльные и скучные гробы гробовых дел мастера Безенчука.
-en: 
+en: To the right, behind small windows whose putty had crumbled away, the dusty and dreary oak coffins of the master coffin-maker Bezenchuk reposed sullenly.
 
 # предмет для осмотра
 ru: Цирульня
-en: 
+en: Barber’s shop
 
 # заголовок записи в книжке
 ru: «Цирульный мастер Пьер и Константин»
-en: 
+en: ‘Master Barber Pierre and Konstantin’
 
 ru: Далее «Цирульный мастер Пьер и Константин» обещал своим потребителям «холю ногтей» и «ондулянсион на дому».
-en: 
+en: Further on, ‘Master Barber Pierre and Konstantin’ promised his consumers ‘{nail pampering|«холя ногтей» — уход за ногтями (старомодно-вычурно)}’ and ‘{ondulansion|«ондулянсион» — исковерканное франц. ondulation: завивка волос} at home’.
 
 # предмет для осмотра
 ru: Пустырь за гостиницей
-en: 
+en: Waste ground behind the hotel
 
 # заголовок записи в книжке
 ru: Пустырь и «Милости просим»
-en: 
+en: The waste ground and ‘{Welcome|«Милости просим» — «добро пожаловать»: так называлась погребальная контора}’
 
 ru: Еще дальше расположилась гостиница с парикмахерской, а за нею на большом пустыре стоял палевый теленок и нежно лизал поржавевшую, прислоненную к одиноко торчащим воротам вывеску:
-en: 
+en: Further still sat a hotel with a hairdresser’s, and behind it, on a large patch of waste ground, stood a fawn-coloured calf, tenderly licking a rusty signboard propped against a lonely, jutting gateway:
 
 # вывеска/табличка: строки через « / »
 ru: ПОГРЕБАЛЬНАЯ КОНТОРА / «МИЛОСТИ ПРОСИМ»
-en: 
+en: BURIAL OFFICE / ‘{WELCOME|«Милости просим» — «добро пожаловать»}’
 
 ru: Хотя похоронных депо было множество, но клиентура у них была небогатая.
-en: 
+en: Although there were a great many funeral depots, their clientele was far from rich.
 
 ru: «Милости просим» лопнуло еще за три года до того, как Ипполит Матвеевич осел в городе N, а мастер Безенчук пил горькую и даже однажды пытался заложить в ломбарде свой лучший выставочный гроб.
-en: 
+en: ‘{Welcome|«Милости просим» — так называлась погребальная контора}’ {had gone bust|«лопнуло» — разорилось} three years before Ippolit Matveyevich settled in the town of N, while Master Bezenchuk {drank hard|«пил горькую» — пьянствовал} and had once even tried to pawn his best display coffin.
 
 # кнопка «дальше»
 ru: Идти на службу
-en: 
+en: Go to work
 
 # заголовок записи в книжке
 ru: Гробовых дел мастер Безенчук
-en: 
+en: Bezenchuk, master coffin-maker
 
 ru: У входа в свое потасканное заведение стоял, прислонясь к дверному косяку и скрестив руки, гробовых дел мастер Безенчук.
-en: 
+en: At the entrance to his seedy establishment, leaning against the doorpost with his arms folded, stood the master coffin-maker Bezenchuk.
 
 ru: От систематических крахов своих коммерческих начинаний и от долговременного употребления внутрь горячительных напитков глаза мастера были ярко-желтыми, как у кота, и горели неугасимым огнем.
-en: 
+en: Owing to the systematic failure of his commercial undertakings and to the prolonged internal use of {ardent spirits|«горячительные напитки» — крепкое спиртное}, the master’s eyes were bright yellow, like a cat’s, and burned with an unquenchable fire.
 
 # крылатая фраза (кусок строки)
 ru: Почет дорогому гостю!
-en: 
+en: Honour to our dear guest!
 
 # говорит: Безенчук
 ru: — Почет дорогому гостю! — прокричал он скороговоркой, завидев Ипполита Матвеевича. — С добрым утром!
-en: 
+en: ‘Honour to our dear guest!’ he shouted in a rapid patter, catching sight of Ippolit Matveyevich. ‘Good morning!’
 
 # выбор игрока
 ru: Вежливо приподнять шляпу.
-en: 
+en: Politely raise your hat.
 
 ru: Ипполит Матвеевич вежливо приподнял запятнанную касторовую шляпу.
-en: 
+en: Ippolit Matveyevich politely raised his stained {beaver hat|«касторовая шляпа» — из тонкого фетра (лат. castor — «бобр»)}.
 
 # выбор игрока
 ru: Пройти мимо, глядя поверх картуза.
-en: 
+en: Walk past, looking over the top of his cap.
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич прошел было мимо, глядя поверх картуза мастера, — рост позволял. Но от Безенчука так просто не уходили.
-en: 
+en: Ippolit Matveyevich started to walk past, looking over the top of the master’s cap — his height allowed it. But people did not {get away from|уйти от; отделаться от} Bezenchuk that easily.
 
 # говорит: Безенчук
 ru: — Как здоровье тещеньки, разрешите узнать?
-en: 
+en: ‘How is your dear {mother-in-law’s|тёщеньки (тёща — мать жены)} health, may I enquire?’
 
 # выбор игрока
 ru: — Мр-мр-мр.
-en: 
+en: ‘{Mrr-mrr-mrr|«мр-мр-мр» — невнятное мычание}.’
 
 # говорит: Ипполит Матвеевич
 ru: — Мр-мр-мр, — неопределенно ответил Ипполит Матвеевич и, пожав прямыми плечами, проследовал дальше.
-en: 
+en: ‘{Mrr-mrr-mrr|«мр-мр-мр» — невнятное мычание},’ Ippolit Matveyevich replied vaguely and, shrugging his straight shoulders, proceeded on his way.
 
 # выбор игрока
 ru: — Благодарю, здорова.
-en: 
+en: ‘Thank you, she’s well.’
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — Благодарю, здорова, — сухо ответил Ипполит Матвеевич и проследовал дальше.
-en: 
+en: ‘Thank you, she’s well,’ Ippolit Matveyevich replied drily, and proceeded on his way.
 
 # выбор игрока
 ru: — А тебе что за печаль?
-en: 
+en: ‘And {what’s it to you|«а тебе что за печаль?» — какое тебе дело?}?’
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — А тебе что за печаль? — спросил Ипполит Матвеевич и, не дожидаясь ответа, проследовал дальше.
-en: 
+en: ‘And {what’s it to you|«а тебе что за печаль?» — какое тебе дело?}?’ asked Ippolit Matveyevich and, without waiting for an answer, proceeded on his way.
 
 # говорит: Безенчук
 ru: — Ну, дай бог здоровьичка, — с горечью сказал Безенчук, — одних убытков сколько несем, туды его в качель!
-en: 
+en: ‘Well, God grant her good health,’ said Bezenchuk bitterly, ‘what losses we bear, {swing it to blazes|«туды его в качель» — присказка-ругательство Безенчука, вроде «пропади оно пропадом»}!’
 
 ru: И снова, скрестив руки на груди, прислонился к двери.
-en: 
+en: And once again, folding his arms across his chest, he leant against the door.
 
 # заголовок записи в книжке
 ru: Три «нимфа»
-en: 
+en: Three ‘{Nymphs|«три нимфа» — нарочно в мужском роде: «нимфами» прозвали трёх владельцев похоронного бюро «Нимфа»}’
 
 ru: У врат похоронного бюро «Нимфа» Ипполита Матвеевича снова попридержали.
-en: 
+en: At the portals of the ‘Nymph’ funeral bureau Ippolit Matveyevich was detained once again.
 
 ru: Владельцев «Нимфы» было трое. Они враз поклонились Ипполиту Матвеевичу и хором осведомились о здоровье тещи.
-en: 
+en: There were three owners of the ‘Nymph’. They bowed to Ippolit Matveyevich in unison and enquired in chorus about his {mother-in-law’s|тёщи (тёща — мать жены)} health.
 
 # выбор игрока
 ru: — Здорова, здорова, что ей делается!
-en: 
+en: ‘She’s well, she’s well, nothing ever ails her!’
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — Мр-мр-мр, — попробовал Ипполит Матвеевич. Но три пары глаз глядели так преданно, что пришлось ответить по-человечески.
-en: 
+en: ‘{Mrr-mrr-mrr|«мр-мр-мр» — невнятное мычание},’ Ippolit Matveyevich tried. But three pairs of eyes gazed at him so devotedly that he had to answer like a human being.
 
 # говорит: Ипполит Матвеевич
 ru: — Здорова, здорова, — ответил Ипполит Матвеевич, — что ей делается! Сегодня золотую девушку видела, распущенную. Такое ей было видение во сне.
-en: 
+en: ‘She’s well, she’s well,’ replied Ippolit Matveyevich, ‘nothing ever ails her! Last night she saw a golden girl, a {loose|«распущенную»: loose hair — распущенные волосы, а loose girl — «распущенная девица»} one. That was the vision she had in her sleep.’
 
 ru: Три «нимфа» переглянулись и громко вздохнули.
-en: 
+en: The three ‘{Nymphs|«три нимфа» — нарочно в мужском роде: «нимфами» прозвали трёх владельцев похоронного бюро «Нимфа»}’ exchanged glances and sighed loudly.
 
 # подпись места · заголовок записи в книжке
 ru: Загс
-en: 
+en: The {registry office|«загс» — отдел записи актов гражданского состояния}
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · пять минут десятого
-en: 
+en: Friday, 15 April 1927 · five past nine
 
 ru: Люди в городе N умирали редко, и Ипполит Матвеевич знал это лучше кого бы то ни было, потому что служил в загсе, где ведал столом регистрации смертей и браков.
-en: 
+en: People in the town of N died rarely, and Ippolit Matveyevich knew this better than anyone, because he worked at the {registry office|«загс» — отдел записи актов гражданского состояния}, where he was in charge of the deaths and marriages registration desk.
 
 ru: Все эти разговоры задержали Ипполита Матвеевича в пути, и он, против обыкновения, пришел на службу тогда, когда часы, висевшие над лозунгом «Сделал свое дело — и уходи», показывали пять минут десятого.
-en: 
+en: All these conversations had delayed Ippolit Matveyevich on his way, and, contrary to his custom, he arrived at work when the clock hanging above the slogan ‘Business done — now leave’ showed five past nine.
 
 ru: Ипполита Матвеевича за большой рост, а особенно за усы, прозвали в учреждении Мацистом, хотя у настоящего Мациста никаких усов не было.
-en: 
+en: Because of his great height, and especially because of his moustache, Ippolit Matveyevich had been nicknamed Maciste at the office, although the real Maciste had no moustache at all.
 
 # предмет для осмотра
 ru: Стол
-en: 
+en: Desk
 
 # заголовок записи в книжке
 ru: Стол регистрации смертей и браков
-en: 
+en: The deaths and marriages registration desk
 
 ru: Стол, за которым работал Ипполит Матвеевич, походил на старую надгробную плиту. Левый угол его был уничтожен крысами.
-en: 
+en: The desk at which Ippolit Matveyevich worked resembled an old tombstone. Its left-hand corner had been destroyed by rats.
 
 ru: Хилые его ножки тряслись под тяжестью пухлых папок табачного цвета с записями, из которых можно было почерпнуть все сведения о родословных жителей города N и о генеалогических древах, произросших на скудной уездной почве.
-en: 
+en: Its feeble legs trembled under the weight of bulging tobacco-coloured folders of records, from which one could glean all the particulars of the pedigrees of the inhabitants of the town of N and of the genealogical trees that had grown in the meagre district soil.
 
 # кнопка «дальше»
 ru: Достать подушечку и сесть
-en: 
+en: Take out the cushion and sit down
 
 # заголовок записи в книжке
 ru: Синяя войлочная подушечка
-en: 
+en: Little blue felt cushion
 
 ru: Вынув из ящика стола синюю войлочную подушечку, Ипполит Матвеевич положил ее на стул, придал усам правильное направление (параллельно линии стола) и сел на подушечку, немного возвышаясь над тремя своими сослуживцами.
-en: 
+en: Taking a little blue felt cushion out of the desk drawer, Ippolit Matveyevich placed it on his chair, gave his moustache the correct direction (parallel to the line of the desk) and sat down on the cushion, towering slightly over his three colleagues.
 
 ru: Ипполит Матвеевич не боялся геморроя, он боялся протереть брюки и потому пользовался синим войлоком.
-en: 
+en: Ippolit Matveyevich was not afraid of haemorrhoids; he was afraid of wearing holes in his trousers, and that was why he used the blue felt.
 
 # заголовок записи в книжке
 ru: Молодые
-en: 
+en: The young couple
 
 ru: За всеми манипуляциями советского служащего застенчиво следили двое молодых людей — мужчина и девица.
-en: 
+en: All the manipulations of the Soviet official were being shyly watched by two young people — a man and a girl.
 
 ru: Мужчина в суконном на вате пиджаке был совершенно подавлен служебной обстановкой, запахом ализариновых чернил, часами, которые часто и тяжело дышали, а в особенности строгим плакатом «Сделал свое дело — и уходи».
-en: 
+en: The man in the wadded woollen jacket was utterly overawed by the official atmosphere, by the smell of alizarin ink, by the clock, which breathed rapidly and heavily, and above all by the stern poster ‘Business done — now leave’.
 
 ru: Хотя дела своего мужчина в пиджаке еще и не начинал, но уйти ему уже хотелось. Ему казалось, что дело, по которому он пришел, настолько незначительно, что из-за него совестно беспокоить такого видного седого гражданина, каким был Ипполит Матвеевич.
-en: 
+en: Although the man in the jacket had not even begun his business yet, he already wanted to leave. It seemed to him that the business he had come about was so trivial that it would be shameful to trouble such an imposing {grey-haired|седой} citizen as Ippolit Matveyevich with it.
 
 # выбор игрока
 ru: Раскрыть скоросшиватель № 2 и углубиться в бумаги.
-en: 
+en: Open binder {No.|№ — номер (сокр. от лат. numero)} 2 and {bury yourself in|углубиться в (bury — хоронить, закапывать)} the papers.
 
 # выбор игрока
 ru: — Слушаю вас, граждане.
-en: 
+en: ‘What can I do for you, citizens?’
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — Слушаю вас… — начал было Ипполит Матвеевич, но спохватился: советский служащий первым не заговаривает.
-en: 
+en: ‘What can I do for you…’ Ippolit Matveyevich began, but checked himself: a Soviet official never speaks first.
 
 # выбор игрока
 ru: Строго посмотреть поверх пенсне.
-en: 
+en: Look sternly over your {pince-nez|пенсне}.
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич строго посмотрел на посетителей поверх пенсне. Посетители не исчезли.
-en: 
+en: Ippolit Matveyevich looked sternly at the visitors over his {pince-nez|пенсне}. The visitors did not vanish.
 
 ru: Ипполит Матвеевич и сам понимал, что у пришедшего дело маленькое, что оно терпит, а потому, раскрыв скоросшиватель № 2 и дернув щечкой, углубился в бумаги.
-en: 
+en: Ippolit Matveyevich himself understood perfectly well that the visitor’s business was a small one and could wait, and so, opening binder {No.|№ — номер (сокр. от лат. numero)} 2 and twitching his cheek, he {buried himself in|углубился в (bury — хоронить, закапывать)} the papers.
 
 ru: Девица, в длинном жакете, обшитом блестящей черной тесьмой, пошепталась с мужчиной и, теплея от стыда, стала медленно подвигаться к Ипполиту Матвеевичу.
-en: 
+en: The girl, in a long jacket trimmed with shiny black braid, exchanged whispers with the man and, growing warm with shame, began slowly edging towards Ippolit Matveyevich.
 
 # говорит: Девица
 ru: — Товарищ, — сказала она, — где тут…
-en: 
+en: ‘Comrade,’ she said, ‘where do we…’
 
 ru: Мужчина в пиджаке радостно вздохнул и неожиданно для самого себя гаркнул:
-en: 
+en: The man in the jacket sighed joyfully and, to his own surprise, barked:
 
 # крылатая фраза (кусок строки)
 ru: Сочетаться!
-en: 
+en: {Get joined|«Сочетаться!» — казённо-торжественное «вступить в брак» (сочетаться браком)}!
 
 # говорит: Мужчина в пиджаке
 ru: — Сочетаться!
-en: 
+en: ‘{Get joined|«сочетаться» — казённо-торжественное «вступить в брак» (сочетаться браком)}!’
 
 ru: Ипполит Матвеевич внимательно поглядел на перильца, за которыми стояла чета.
-en: 
+en: Ippolit Matveyevich looked attentively at the little railing behind which the couple were standing.
 
 # выбор игрока
 ru: — Рождение? Смерть?
-en: 
+en: ‘Birth? Death?’
 
 # выбор игрока
 ru: — Брак?
-en: 
+en: ‘Marriage?’
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — Брак? — хотел было спросить Ипполит Матвеевич. Но порядок есть порядок, и спросил он по порядку.
-en: 
+en: ‘Marriage?’ Ippolit Matveyevich was about to ask. But order is order, and he asked in due order.
 
 # говорит: Мужчина в пиджаке
 ru: — Сочетаться, — повторил мужчина в пиджаке и растерянно оглянулся по сторонам.
-en: 
+en: ‘{Get joined|«сочетаться» — казённо-торжественное «вступить в брак» (сочетаться браком)},’ repeated the man in the jacket, looking about him in bewilderment.
 
 ru: Девица прыснула. Дело было на мази. Ипполит Матвеевич с ловкостью фокусника принялся за работу.
-en: 
+en: The girl spluttered with laughter. The business was {well under way|«дело было на мази» — дело ладилось, шло как по маслу}. Ippolit Matveyevich {set to work|принялся за работу} with the dexterity of a conjuror.
 
 # предмет для осмотра
 ru: Толстые книги
-en: 
+en: Thick books
 
 ru: Записал старушечьим почерком имена новобрачных в толстые книги…
-en: 
+en: He wrote the names of the newlyweds into the thick books in a {hand|почерк} like an old woman’s…
 
 # предмет для осмотра
 ru: Свидетели
-en: 
+en: Witnesses
 
 ru: …строго допросил свидетелей, за которыми невеста сбегала во двор…
-en: 
+en: …sternly questioned the witnesses, whom the bride had run out into the yard to fetch…
 
 # предмет для осмотра
 ru: Квадратные штампы
-en: 
+en: Square stamps
 
 ru: …долго и нежно дышал на квадратные штампы и, привстав, оттискивал их на потрепанных паспортах.
-en: 
+en: …breathed long and tenderly on the square stamps and, half rising, pressed them onto the battered passports.
 
 # крылатая фраза (кусок строки)
 ru: За совершение таинства
-en: 
+en: For performing the sacrament
 
 ru: Приняв от молодоженов два рубля и выдав квитанцию, Ипполит Матвеевич сказал, усмехнувшись: «За совершение таинства», — и поднялся во весь свой прекрасный рост, по привычке выкатив грудь (в свое время он нашивал корсет).
-en: 
+en: Having accepted two roubles from the newlyweds and issued a receipt, Ippolit Matveyevich said with a wry smile, ‘For performing the sacrament,’ and rose to his full, magnificent height, thrusting out his chest from force of habit (in his day he used to wear a corset).
 
 ru: Толстые желтые лучи солнца лежали на его плечах, как эполеты. Вид у него был несколько смешной, но необыкновенно торжественный. Двояковогнутые стекла пенсне лучились белым прожекторным светом. Молодые стояли, как барашки.
-en: 
+en: Thick yellow rays of sunlight lay on his shoulders like epaulettes. He looked somewhat comical, but uncommonly solemn. The biconcave lenses of his {pince-nez|пенсне} shone with a white searchlight glare. The young couple stood there like little lambs.
 
 # выбор игрока
 ru: Поздравить — как говаривалось раньше.
-en: 
+en: Congratulate them — as they used to say.
 
 # выбор игрока
 ru: Молча сесть на подушечку.
-en: 
+en: Sit down on the cushion without a word.
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было сесть. Но грудь была уже выкачена, а выкаченная грудь требует слов.
-en: 
+en: Ippolit Matveyevich was about to sit down. But his chest was already thrust out, and a thrust-out chest demands words.
 
 # говорит: Ипполит Матвеевич
 ru: — Молодые люди, — заявил Ипполит Матвеевич выспренно, — позвольте вас поздравить, как говаривалось раньше, с законным браком. Очень, оч-чень приятно видеть таких молодых людей, как вы, которые, держась за руки, идут к достижению вечных идеалов. Очень, оч-чень приятно!
-en: 
+en: ‘Young people,’ Ippolit Matveyevich declared pompously, ‘allow me to congratulate you, as they used to say, on your lawful marriage. It is very, {ver-ry|оч-чень — протяжно, для важности} pleasant to see young people such as you, who, holding hands, are marching towards the attainment of eternal ideals. Very, {ver-ry|оч-чень — протяжно, для важности} pleasant!’
 
 ru: Произнесши эту тираду, Ипполит Матвеевич пожал новобрачным руки, сел и, весьма довольный собою, продолжал чтение бумаг из скоросшивателя № 2.
-en: 
+en: Having delivered this tirade, Ippolit Matveyevich shook hands with the newlyweds, sat down and, highly pleased with himself, continued reading the papers from binder {No.|№ — номер (сокр. от лат. numero)} 2.
 
 ru: За соседним столом служащие хрюкнули в чернильницы.
-en: 
+en: At the next desk the clerks snorted into their inkwells.
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · служебный день
-en: 
+en: Friday, 15 April 1927 · office hours
 
 ru: Началось спокойное течение служебного дня. Никто не тревожил стол регистрации смертей и браков.
-en: 
+en: The working day began its quiet course. Nobody disturbed the deaths and marriages registration desk.
 
 # предмет для осмотра
 ru: Окно
-en: 
+en: Window
 
 ru: В окно было видно, как граждане, поеживаясь от весеннего холодка, разбредались по своим домам.
-en: 
+en: Through the window one could see citizens, shivering a little in the spring chill, dispersing to their homes.
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · полдень
-en: 
+en: Friday, 15 April 1927 · noon
 
 ru: Ровно в полдень запел петух в кооперативе «Плуг и молот». Никто этому не удивился.
-en: 
+en: At exactly noon a cockerel crowed in the ‘Plough and Hammer’ cooperative. Nobody was surprised by this.
 
 # заголовок записи в книжке
 ru: Автомобиль Гос. № 1
-en: 
+en: Motor car State {No.|№ — номер (сокр. от лат. numero)} 1
 
 ru: Потом раздались металлическое кряканье и клекот мотора. С улицы имени товарища Губернского выкатился плотный клуб фиолетового дыма. Клекот усилился.
-en: 
+en: Then came a metallic quacking and the gurgling of an engine. A dense puff of violet smoke came rolling out of Comrade Gubernsky Street. The gurgling grew louder.
 
 ru: Из-за дыма вскоре появились контуры уисполкомовского автомобиля Гос. № 1 с крохотным радиатором и громоздким кузовом.
-en: 
+en: Soon there emerged from the smoke the outlines of the {District Executive Committee’s|«уисполкомовского» — уездного исполнительного комитета (уисполкома)} motor car State {No.|№ — номер (сокр. от лат. numero)} 1, with a tiny radiator and a cumbersome body.
 
 ru: Автомобиль, барахтаясь в грязи, пересек Старопанскую площадь и, колыхаясь, исчез в ядовитом дыму.
-en: 
+en: Floundering in the mud, the car crossed Staropanskaya Square and, swaying, vanished into the poisonous smoke.
 
 ru: Служащие долго еще стояли у окна, комментируя происшествие и ставя его в связь с возможным сокращением штата.
-en: 
+en: The clerks stood at the window for a long time afterwards, commenting on the incident and linking it with possible staff cuts.
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · после полудня
-en: 
+en: Friday, 15 April 1927 · afternoon
 
 ru: Через некоторое время по деревянным мосткам осторожно прошел мастер Безенчук. Он целыми днями шатался по городу, выпытывая, не умер ли кто.
-en: 
+en: Some time later Master Bezenchuk walked cautiously along the wooden duckboards. He spent whole days roaming about the town, {pumping people|выпытывая (pump — качать насосом; pump somebody — выпытывать у кого-то)} to find out whether anyone had died.
 
 # предмет для осмотра
 ru: Скоросшиватель № 2
-en: 
+en: Binder {No.|№ — номер (сокр. от лат. numero)} 2
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич углубился в скоросшиватель № 2. Ничего нового в скоросшивателе № 2 не оказалось.
-en: 
+en: Ippolit Matveyevich {buried himself in|углубился в (bury — хоронить, закапывать)} binder {No.|№ — номер (сокр. от лат. numero)} 2. {There turned out to be|оказалось} nothing new in binder {No.|№ — номер (сокр. от лат. numero)} 2.
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · пять часов вечера
-en: 
+en: Friday, 15 April 1927 · five o’clock in the evening
 
 ru: Служебный день подходил к концу. На соседней желтенькой с белым колокольне что есть мочи забили в колокола. Дрожали стекла.
-en: 
+en: The working day was drawing to a close. In the neighbouring little yellow-and-white bell tower they began ringing the bells {for all they were worth|что есть мочи}. The windowpanes trembled.
 
 ru: С колокольни посыпались галки, помитинговали над площадью и унеслись. Вечернее небо леденело над опустевшей площадью.
-en: 
+en: Jackdaws came pouring out of the bell tower, held a brief meeting above the square and flew off. The evening sky was growing icy above the deserted square.
 
 ru: Ипполиту Матвеевичу пора было уходить. Все, что имело родиться в этот день, родилось и было записано в толстые книги. Все желающие повенчаться были повенчаны и тоже записаны в толстые книги.
-en: 
+en: It was time for Ippolit Matveyevich to go. Everything that was to be born that day had been born and entered in the thick books. All those wishing to be wed had been wed and likewise entered in the thick books.
 
 ru: И не было лишь, к явному разорению гробовщиков, ни одного смертного случая.
-en: 
+en: Only there had not been, to the obvious ruin of the undertakers, a single death.
 
 # кнопка «дальше»
 ru: Сложить дела
-en: 
+en: Put the papers away
 
 ru: Ипполит Матвеевич сложил дела, спрятал в ящик войлочную подушечку, распушил гребенкой усы и уже было, мечтая об огнедышащем супе, собрался пойти прочь, как дверь канцелярии распахнулась, на пороге ее появился гробовых дел мастер Безенчук.
-en: 
+en: Ippolit Matveyevich put his papers away, hid the felt cushion in the drawer, {fluffed up|распушил} his moustache with a comb and, dreaming of fire-breathing soup, was just about to leave when the office door flew open and the master coffin-maker Bezenchuk appeared on its threshold.
 
 # выбор игрока
 ru: — Почет дорогому гостю. Что скажешь?
-en: 
+en: ‘Honour to our dear guest. What have you got to say?’
 
 # говорит: Ипполит Матвеевич
 ru: — Почет дорогому гостю, — улыбнулся Ипполит Матвеевич. — Что скажешь?
-en: 
+en: ‘Honour to our dear guest,’ said Ippolit Matveyevich with a smile. ‘What have you got to say?’
 
 # выбор игрока
 ru: — Присутствие закрыто.
-en: 
+en: ‘The office is closed.’
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — Присутствие закрыто, — сказал Ипполит Матвеевич. Безенчук не уходил.
-en: 
+en: ‘The office is closed,’ said Ippolit Matveyevich. Bezenchuk did not leave.
 
 ru: Хотя дикая рожа мастера и сияла в наступивших сумерках, но сказать он ничего не смог.
-en: 
+en: Although the master’s wild mug was beaming in the gathering dusk, he {could not get a word out|не мог вымолвить ни слова}.
 
 # говорит: Ипполит Матвеевич
 ru: — Ну? — спросил Ипполит Матвеевич более строго.
-en: 
+en: ‘Well?’ asked Ippolit Matveyevich more sternly.
 
 # крылатая фраза (кусок строки)
 ru: «Нимфа», туды ее в качель, разве товар дает?
-en: 
+en: The ‘Nymph’, {swing her to blazes|«туды ее в качель» — присказка-ругательство Безенчука, вроде «пропади она пропадом»}, is that what you call goods?
 
 # говорит: Безенчук
 ru: — «Нимфа», туды ее в качель, разве товар дает? — смутно молвил гробовой мастер. — Разве ж она может покупателя удовлетворить? Гроб — он одного лесу сколько требует…
-en: 
+en: ‘The “Nymph”, {swing her to blazes|«туды ее в качель» — присказка-ругательство Безенчука, вроде «пропади она пропадом»}, is that what you call goods?’ the coffin master uttered vaguely. ‘How can she possibly satisfy a customer? A coffin, now — the timber alone it takes…’
 
 # говорит: Ипполит Матвеевич
 ru: — Чего? — спросил Ипполит Матвеевич.
-en: 
+en: ‘What?’ asked Ippolit Matveyevich.
 
 # говорит: Безенчук
 ru: — Да вот «Нимфа»… Их три семейства с одной торговлишки живут. Уже у них и матерьял не тот, и отделка похуже, и кисть жидкая, туды ее в качель. А я — фирма старая. Основан в тысяча девятьсот седьмом году. У меня гроб — огурчик, отборный, любительский…
-en: 
+en: ‘Why, the “Nymph”… Three families of them living off one measly little trade. Their material isn’t what it was, and the finish is worse, and the tassels are skimpy, {swing her to blazes|«туды ее в качель» — присказка-ругательство Безенчука, вроде «пропади она пропадом»}. Whereas I’m an old firm. Established in nineteen hundred and seven. With me, a coffin is {a little gherkin|«огурчик» — крепкий, свеженький, как на подбор}, {hand-picked|отборный}, {connoisseur’s grade|«любительский» — сорт для знатоков, как «любительская колбаса»}…’
 
 # выбор игрока
 ru: — Ты что же это, с ума сошел?
-en: 
+en: ‘Have you gone mad, or what?’
 
 # выбор игрока
 ru: — К чему ты клонишь?
-en: 
+en: ‘What are you {driving at|клонишь (drive at — клонить к чему-то)}?’
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — К чему ты клонишь? — спросил Ипполит Матвеевич. Клонил Безенчук все туда же — к гробу, но выговорить этого не мог.
-en: 
+en: ‘What are you {driving at|клонишь (drive at — клонить к чему-то)}?’ asked Ippolit Matveyevich. Bezenchuk was {driving at|клонил (drive at — клонить к чему-то)} the same thing as ever — a coffin — but could not {bring himself to|заставить себя} say it.
 
 # выбор игрока
 ru: Молча взять шляпу.
-en: 
+en: Take your hat without a word.
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич молча взял шляпу. Безенчук смотрел преданно и не уходил.
-en: 
+en: Ippolit Matveyevich took his hat without a word. Bezenchuk gazed at him devotedly and did not leave.
 
 # говорит: Ипполит Матвеевич
 ru: — Ты что же это, с ума сошел? — кротко спросил Ипполит Матвеевич и двинулся к выходу. — Обалдеешь ты среди гробов.
-en: 
+en: ‘Have you gone mad, or what?’ Ippolit Matveyevich asked meekly, moving towards the exit. ‘You’ll go {daft|«обалдеешь» (go daft — одуреть, спятить)} among your coffins.’
 
 ru: Безенчук предупредительно рванул дверь, пропустил Ипполита Матвеевича вперед, а сам увязался за ним, дрожа как бы от нетерпения.
-en: 
+en: Bezenchuk obligingly yanked the door open, let Ippolit Matveyevich go first and {tagged along|увязался (tag along — тащиться следом)} after him, trembling as if with impatience.
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · сумерки
-en: 
+en: Friday, 15 April 1927 · dusk
 
 # говорит: Безенчук
 ru: — Еще когда «Милости просим» было, тогда верно! Против ихнего глазету ни одна фирма, даже в самой Твери, выстоять не могла, — туды ее в качель. А теперь, прямо скажу, лучше моего товара нет. И не ищите даже.
-en: 
+en: ‘Back when “{Welcome|«Милости просим» — так называлась погребальная контора}” was still going — then, I grant you! Not one firm, not even in Tver itself, could {stand up to|выстоять против} that {brocade|«глазет» — парча с золотой или серебряной нитью для обивки гробов} of theirs, {swing her to blazes|«туды ее в качель» — присказка-ругательство Безенчука, вроде «пропади она пропадом»}. But now, I’ll tell you straight, there are no better goods than mine. Don’t even bother looking.’
 
 # выбор игрока
 ru: Гневно обернуться — и зашагать быстрее.
-en: 
+en: Turn round angrily — and walk faster.
 
 # выбор игрока
 ru: — Да говори же толком: что случилось?
-en: 
+en: ‘Come on, {talk sense|говори толком}: what’s happened?’
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — Да говори же толком: что случилось? — потребовал Ипполит Матвеевич. Но толком Безенчук умел говорить только про товар.
-en: 
+en: ‘Come on, {talk sense|говори толком}: what’s happened?’ demanded Ippolit Matveyevich. But Bezenchuk could only {talk sense|говорить толком} about his goods.
 
 ru: Ипполит Матвеевич с гневом обернулся, посмотрел секунду на Безенчука сердито и зашагал несколько быстрее. Хотя никаких неприятностей по службе с ним сегодня не произошло, но почувствовал он себя довольно гадостно.
-en: 
+en: Ippolit Matveyevich turned round in anger, glared at Bezenchuk for a second and strode on somewhat faster. Although nothing unpleasant had happened to him at work that day, he felt rather rotten.
 
 ru: Три владельца «Нимфы» стояли у своего заведения в тех же позах, в каких Ипполит Матвеевич оставил их утром.
-en: 
+en: The three owners of the ‘Nymph’ were standing outside their establishment in the same poses in which Ippolit Matveyevich had left them that morning.
 
 ru: Казалось, что с тех пор они не сказали друг другу ни слова, но разительная перемена в лицах, таинственная удовлетворенность, томно мерцавшая в их глазах, показывала, что им известно кое-что значительное.
-en: 
+en: It seemed that they had not said a single word to one another since then, but the striking change in their faces, the mysterious satisfaction glimmering languidly in their eyes, showed that they knew something of importance.
 
 ru: При виде своих коммерческих врагов Безенчук отчаянно махнул рукой, остановился и зашептал вслед Воробьянинову:
-en: 
+en: At the sight of his commercial enemies Bezenchuk waved his hand in despair, stopped and began whispering after Vorobyaninov:
 
 # крылатая фраза (кусок строки)
 ru: Уступлю за тридцать два рублика.
-en: 
+en: I’ll {let you have it|уступлю (let somebody have something — отдать, продать кому-то)} for thirty-two {little roubles|«рублика» — ласково-уменьшительное}.
 
 # говорит: Безенчук
 ru: — Уступлю за тридцать два рублика.
-en: 
+en: ‘I’ll {let you have it|уступлю (let somebody have something — отдать, продать кому-то)} for thirty-two {little roubles|«рублика» — ласково-уменьшительное}.’
 
 # выбор игрока
 ru: Поморщиться и ускорить шаг.
-en: 
+en: Wince and quicken your pace.
 
 # выбор игрока
 ru: — Что уступишь?
-en: 
+en: ‘{Let me have|уступишь (мне)} what?’
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — Что уступишь? — не понял Ипполит Матвеевич. Он действительно не понял.
-en: 
+en: ‘{Let me have|уступишь (мне)} what?’ said Ippolit Matveyevich, not understanding. And he genuinely did not understand.
 
 ru: Ипполит Матвеевич поморщился и ускорил шаг.
-en: 
+en: Ippolit Matveyevich winced and quickened his pace.
 
 # говорит: Безенчук
 ru: — Можно в кредит, — добавил Безенчук.
-en: 
+en: ‘On credit, if you like,’ added Bezenchuk.
 
 ru: Трое же владельцев «Нимфы» ничего не говорили. Они молча устремились вслед за Воробьяниновым, беспрерывно снимая на ходу картузы и вежливо кланяясь.
-en: 
+en: The three owners of the ‘Nymph’, however, said nothing. They hurried silently after Vorobyaninov, continually doffing their caps as they went and bowing politely.
 
 ru: Рассерженный вконец глупыми приставаниями гробовщиков, Ипполит Матвеевич быстрее обыкновенного взбежал на крыльцо, раздраженно соскреб о ступеньку грязь и, испытывая сильнейшие приступы аппетита, вошел в сени.
-en: 
+en: Thoroughly exasperated by the undertakers’ silly pestering, Ippolit Matveyevich ran up the porch steps faster than usual, irritably scraped the mud off on the step and, feeling the most violent pangs of appetite, went into the entrance hall.
 
 # подпись места
 ru: Дома
-en: 
+en: At home
 
 # заголовок записи в книжке
 ru: Отец Федор
-en: 
+en: Father Fyodor
 
 ru: Навстречу ему из комнаты вышел пышущий жаром священник церкви Фрола и Лавра, отец Федор. Подобрав правой рукой рясу и не обращая внимания на Ипполита Матвеевича, отец Федор пронесся к выходу.
-en: 
+en: Coming out of the room towards him was the priest of the Church of Florus and Laurus, Father Fyodor, glowing with heat. Gathering up his cassock with his right hand and paying no attention to Ippolit Matveyevich, Father Fyodor rushed past to the door.
 
 ru: Тут Ипполит Матвеевич заметил излишнюю чистоту, новый, режущий глаза беспорядок в расстановке немногочисленной мебели и ощутил щекотание в носу, происшедшее от сильного лекарственного запаха.
-en: 
+en: It was then that Ippolit Matveyevich noticed the excessive cleanliness and the new, glaring disorder in the arrangement of the sparse furniture, and felt a tickling in his nose, caused by a strong smell of medicine.
 
 # заголовок записи в книжке
 ru: Мадам Кузнецова
-en: 
+en: Madame Kuznetsova
 
 ru: В первой комнате Ипполита Матвеевича встретила соседка, агрономша Кузнецова. Она зашептала и замахала руками:
-en: 
+en: In the first room Ippolit Matveyevich was met by his neighbour, Kuznetsova, the agronomist’s wife. She began whispering and waving her arms:
 
 # говорит: Мадам Кузнецова
 ru: — Ей хуже, она только что исповедовалась. Не стучите сапогами.
-en: 
+en: ‘She’s worse; she has just made her confession. Don’t stamp about in your boots.’
 
 # выбор игрока
 ru: — Я не стучу. Что же случилось?
-en: 
+en: ‘I’m not stamping. But what’s happened?’
 
 # выбор игрока
 ru: — Позвольте, это мой дом!
-en: 
+en: ‘{I beg your pardon|позвольте; простите}, this is my house!’
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — Позвольте, это мой… — начал Ипполит Матвеевич, но под взглядом агрономши осекся.
-en: 
+en: ‘{I beg your pardon|позвольте; простите}, this is my…’ Ippolit Matveyevich began, but faltered under the gaze of the agronomist’s wife.
 
 # говорит: Ипполит Матвеевич
 ru: — Я не стучу, — покорно ответил Ипполит Матвеевич. — Что же случилось?
-en: 
+en: ‘I’m not stamping,’ Ippolit Matveyevich replied submissively. ‘But what’s happened?’
 
 ru: Мадам Кузнецова подобрала губы и показала рукой на дверь второй комнаты:
-en: 
+en: Madame Kuznetsova pursed her lips and pointed at the door of the second room:
 
 # говорит: Мадам Кузнецова
 ru: — Сильнейший сердечный припадок.
-en: 
+en: ‘A most violent heart attack.’
 
 ru: И, повторяя явно чужие слова, понравившиеся ей своей значительностью, добавила:
-en: 
+en: And, repeating words that were plainly someone else’s and that had appealed to her by their weightiness, she added:
 
 # крылатая фраза (кусок строки)
 ru: Не исключена возможность смертельного исхода.
-en: 
+en: The possibility of a fatal outcome is not to be excluded.
 
 # говорит: Мадам Кузнецова
 ru: — Не исключена возможность смертельного исхода. Я сегодня весь день на ногах. Прихожу утром за мясорубкой, смотрю — дверь открыта, в кухне никого, в этой комнате тоже, ну, я думаю, что Клавдия Ивановна пошла за мукой для куличей. Она давеча собиралась. Мука теперь, сами знаете, если не купишь заранее…
-en: 
+en: ‘The possibility of a fatal outcome is not to be excluded. I’ve been on my feet all day today. I {come round|захожу (come round — заглянуть, зайти к кому-то)} in the morning for the mincer, I look — the door is open, nobody in the kitchen, nobody in this room either, so I think Klavdia Ivanovna must have gone out for flour for the {Easter cakes|«куличи» — пасхальные куличи}. She was meaning to, the other day. Flour these days, as you know yourself, if you don’t buy it in advance…’
 
 ru: Мадам Кузнецова долго еще рассказывала бы про муку, про дороговизну и про то, как она нашла Клавдию Ивановну лежащей у изразцовой печки в совершенно мертвенном состоянии, но стон, раздавшийся из соседней комнаты, больно поразил слух Ипполита Матвеевича.
-en: 
+en: Madame Kuznetsova would have {gone on|продолжала бы (go on — продолжать)} for a long time about the flour, about the high prices and about how she had found Klavdia Ivanovna lying by the tiled stove in an utterly deathlike state, but a groan from the next room struck painfully on Ippolit Matveyevich’s ears.
 
 # выбор игрока
 ru: Перекреститься и войти к теще.
-en: 
+en: Cross yourself and go in to your {mother-in-law|тёща (мать жены)}.
 
 # выбор игрока
 ru: Дослушать про муку.
-en: 
+en: {Hear her out|дослушать её} about the flour.
 
 # дописано для игры (не из романа)
 ru: Дослушать про муку не пришлось: стон повторился.
-en: 
+en: There was no time to hear the rest about the flour: the groan came again.
 
 ru: Он быстро перекрестился слегка онемевшей рукой и прошел в комнату тещи.
-en: 
+en: He quickly crossed himself with a hand that had gone slightly numb and went into his {mother-in-law’s|тёщи (тёща — мать жены)} room.
