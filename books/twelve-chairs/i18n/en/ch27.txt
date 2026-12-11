@@ -7,7 +7,7 @@ en: Alkhen
 
 # заголовок записи в книжке
 ru: Рубенс
-en: 
+en: Rubens
 
 # заголовок записи в книжке
 ru: Варфоломеич
@@ -15,73 +15,73 @@ en: Varfolomeich
 
 # подпись места · заголовок записи в книжке
 ru: Мучной лабаз «Хлебопродукта»
-en: 
+en: The ‘{Grain Products|«Хлебопродукт» — государственное общество хлебной торговли}’ flour store
 
 # дата и время
 ru: Старгород · в дни кризиса
-en: 
+en: Stargorod · in the days of the crisis
 
 # заголовок записи в книжке
 ru: «Союз меча и орала»
 en: ‘The Union of Sword and Plough’
 
 ru: Старгородское отделение эфемерного «Меча и орала» вместе с молодцами из «Быстроупака»
-en: 
+en: The Stargorod branch of the ephemeral ‘Sword and Plough’, together with the strapping lads from ‘Quickpack’,
 
 # предмет для осмотра
 ru: Лабаз «Хлебопродукта»
-en: 
+en: The ‘{Grain Products|«Хлебопродукт» — государственное общество хлебной торговли}’ store
 
 ru: выстроилось в длиннейшую очередь у мучного лабаза «Хлебопродукта».
-en: 
+en: formed up in a tremendously long queue outside the ‘{Grain Products|«Хлебопродукт» — государственное общество хлебной торговли}’ flour store.
 
 ru: Прохожие останавливались.
-en: 
+en: {Passers-by|прохожие} stopped.
 
 # крылатая фраза (кусок строки)
 ru: Куда очередь стоит?
-en: 
+en: What’s this queue for?
 
 # говорит: Граждане
 ru: — Куда очередь стоит? — спрашивали граждане.
-en: 
+en: ‘What’s this queue for?’ citizens would ask.
 
 # заголовок записи в книжке
 ru: Виктор Михайлович Полесов
 en: Viktor Mikhailovich Polesov
 
 ru: В нудной очереди, стоящей у магазина, всегда есть один человек, словоохотливость которого тем больше, чем дальше он стоит от магазинных дверей.
-en: 
+en: In a tedious queue outside a shop there is always one person whose talkativeness is all the greater the further he stands from the shop doors.
 
 ru: А дальше всех стоял Полесов.
-en: 
+en: And furthest away of all stood Polesov.
 
 # выбор игрока
 ru: Пророчествовать о муке
-en: 
+en: Prophesy about flour
 
 # выбор игрока
 ru: Стоять молча, как все
-en: 
+en: Stand in silence like everyone else
 
 # дописано для игры (не из романа)
 ru: Виктор Михайлович постоял было молча, но словоохотливость взяла свое.
-en: 
+en: Viktor Mikhailovich stood in silence for a while, but his talkativeness {got the better of him|взяла своё (get the better of — одолеть)}.
 
 # крылатая фраза (кусок строки)
 ru: Дожили, — говорил брандмейстер, — скоро все на жмых перейдем.
-en: 
+en: ‘{We’ve lived to see the day|«Дожили!» — вот до чего дошло (live to see — дожить до)},’ the fire chief was saying, ‘soon we’ll all be {reduced to|«перейдём на» — придётся перейти на (be reduced to — быть доведённым до)} {oilcake|«жмых» — выжимки семян после отжима масла, корм для скота}.’
 
 # говорит: Полесов
 ru: — Дожили, — говорил брандмейстер, — скоро все на жмых перейдем. В девятнадцатом году и то лучше было. Муки в городе на четыре дня.
-en: 
+en: ‘{We’ve lived to see the day|«Дожили!» — вот до чего дошло (live to see — дожить до)},’ the fire chief was saying, ‘soon we’ll all be {reduced to|«перейдём на» — придётся перейти на (be reduced to — быть доведённым до)} {oilcake|«жмых» — выжимки семян после отжима масла, корм для скота}. Even in 1919 things were better. There’s flour in the town for four days.’
 
 # заголовок записи в книжке
 ru: Старгородские граждане
-en: 
+en: The citizens of Stargorod
 
 ru: Граждане недоверчиво подкручивали усы, вступали с Полесовым в спор и ссылались на «Старгородскую правду».
-en: 
+en: The citizens twirled their moustaches distrustfully, entered into arguments with Polesov and cited ‘The Stargorod Truth’.
 
 # предмет для осмотра
 ru: «Старгородская правда»
@@ -89,246 +89,246 @@ en: ‘The Stargorod Truth’
 
 # крылатая фраза (кусок строки)
 ru: как дважды два — четыре
-en: 
+en: as plainly as two and two make four
 
 ru: Доказав Полесову, как дважды два — четыре, что муки в городе сколько угодно и что нечего устраивать панику,
-en: 
+en: Having proved to Polesov, as plainly as two and two make four, that there was {any amount of|сколько угодно} flour in the town and that there was no reason to {stir up a panic|устраивать панику (stir up — взбудоражить, поднять)},
 
 # выбор игрока
 ru: Бежать домой за деньгами
-en: 
+en: Run home for money
 
 # выбор игрока
 ru: Поверить газете и разойтись
-en: 
+en: Trust the newspaper and disperse
 
 # дописано для игры (не из романа)
 ru: Граждане хотели было разойтись по домам, но слова брандмейстера не шли у них из головы.
-en: 
+en: The citizens were about to disperse to their homes, but the fire chief’s words would not go out of their heads.
 
 ru: граждане бежали домой, брали все наличные деньги и присоединялись к мучной очереди.
-en: 
+en: the citizens ran home, took all the cash they had and joined the flour queue.
 
 # заголовок записи в книжке
 ru: Дядьев, владелец «Быстроупака»
 en: Dyadyev, owner of ‘Quickpack’
 
 ru: Молодцы из «Быстроупака», закупив всю муку в лабазе, перешли на бакалею и образовали чайно-сахарную очередь.
-en: 
+en: The strapping lads from ‘Quickpack’, having {bought up|закупив (buy up — скупить)} all the flour in the store, {moved on to|перешли на (move on to — перейти к)} groceries and formed a tea-and-sugar queue.
 
 # дата и время
 ru: Старгород · три дня спустя
-en: 
+en: Stargorod · three days later
 
 # заголовок записи в книжке
 ru: Продовольственный кризис
-en: 
+en: The food crisis
 
 ru: В три дня Старгород был охвачен продовольственным и товарным кризисом.
-en: 
+en: Within three days Stargorod was in the grip of a food and commodity crisis.
 
 # предмет для осмотра
 ru: Объявление на дверях лабаза
-en: 
+en: The notice on the store doors
 
 ru: Представители кооперации и госторговли предложили, до прибытия находящегося в пути продовольствия, ограничить отпуск товаров в одни руки по фунту сахара и по пять фунтов муки.
-en: 
+en: Representatives of the cooperatives and of state trade proposed that, pending the arrival of the provisions already on their way, sales should be limited to one pound of sugar and five pounds of flour {per customer|«в одни руки» — на одного покупателя}.
 
 # дата и время
 ru: Старгород · на другой день
-en: 
+en: Stargorod · the next day
 
 ru: На другой день было изобретено противоядие.
-en: 
+en: The next day an antidote was invented.
 
 # выбор игрока
 ru: Выстроить в очередь всю богадельню
-en: 
+en: {Line up|выстроить в очередь (line up — выстраивать(ся))} the whole almshouse
 
 # выбор игрока
 ru: Взять свой фунт и уйти
-en: 
+en: Take your pound and go
 
 # дописано для игры (не из романа)
 ru: Альхен застенчиво взял было свой фунт, но тут же вспомнил о пятнадцати старушках.
-en: 
+en: Alkhen shyly took his pound, but at once remembered the fifteen old women.
 
 ru: Первым в очереди за сахаром стоял Альхен.
-en: 
+en: First in the queue for sugar stood Alkhen.
 
 # заголовок записи в книжке
 ru: Старухи-воспитанницы
 en: The elderly pupils
 
 ru: За ним — его жена Сашхен, Паша Эмильевич, четыре Яковлевича и все пятнадцать призреваемых старушек в туальденоровых нарядах.
-en: 
+en: Behind him came his wife Sashkhen, Pasha Emilyevich, the four Yakovleviches and all fifteen of the old women in his care, in their {toile du Nord|«туальденор» — дешёвая хлопчатобумажная ткань (франц. toile du Nord — «северное полотно»)} outfits.
 
 # заголовок записи в книжке
 ru: Паша Эмильевич
 en: Pasha Emilyevich
 
 ru: Выкачав из магазина Старгико полпуда сахару, Альхен увел свою очередь в другой кооператив,
-en: 
+en: Having pumped half a pood of sugar out of the Stargiko shop, Alkhen led his queue off to another cooperative,
 
 ru: кляня по дороге Пашу Эмильевича, который успел слопать отпущенный на его долю фунт сахарного песку.
-en: 
+en: cursing along the way Pasha Emilyevich, who had managed to {gobble up|слопать (gobble up — проглотить, слопать)} the pound of granulated sugar allotted as his share.
 
 # крылатая фраза (кусок строки)
 ru: Паша сыпал сахар горкой на ладонь и отправлял в свою широкую пасть.
-en: 
+en: Pasha would pour the sugar into a little heap on his palm and dispatch it into his wide maw.
 
 ru: Альхен хлопотал целый день.
-en: 
+en: Alkhen bustled about all day.
 
 # выбор игрока
 ru: Изъять Пашу из очереди
-en: 
+en: Withdraw Pasha from the queue
 
 # выбор игрока
 ru: Оставить Пашу в очереди
-en: 
+en: Leave Pasha in the queue
 
 # дописано для игры (не из романа)
 ru: Альхен посмотрел было на Пашу с надеждой, но вспомнил съеденный фунт сахарного песку.
-en: 
+en: Alkhen glanced hopefully at Pasha, but remembered the pound of granulated sugar that had been eaten.
 
 # крылатая фраза (кусок строки)
 ru: Во избежание усушки и раструски
-en: 
+en: To avoid {shrinkage and spillage|«усушка и раструска» (обычно «утруска») — торговый термин: потери товара от высыхания и рассыпания}
 
 ru: Во избежание усушки и раструски он изъял Пашу Эмильевича из очереди и приспособил его для перетаскивания скупленного на привозной рынок.
-en: 
+en: To avoid {shrinkage and spillage|«усушка и раструска» (обычно «утруска») — торговый термин: потери товара от высыхания и рассыпания} he withdrew Pasha Emilyevich from the queue and adapted him for hauling the purchases to the produce market.
 
 ru: Там Альхен застенчиво перепродавал в частные лавочки добытые сахар, муку, чай и маркизет.
-en: 
+en: There Alkhen shyly resold to private shops the sugar, flour, tea and {marquisette|маркизет — тонкая прозрачная ткань} he had obtained.
 
 ru: Полесов стоял в очередях главным образом из принципа.
-en: 
+en: Polesov stood in queues mainly on principle.
 
 ru: Денег у него не было, и купить он все равно ничего не мог.
-en: 
+en: He had no money, and he could not have bought anything anyway.
 
 ru: Он кочевал из очереди в очередь, прислушивался к разговорам, делал едкие замечания, многозначительно задирал брови и пророчествовал.
-en: 
+en: He roamed from queue to queue, {listened in on|прислушивался к (listen in — подслушивать)} conversations, made caustic remarks, raised his eyebrows meaningfully and prophesied.
 
 # крылатая фраза (кусок строки)
 ru: с Мечи и Урала
-en: 
+en: {from the Mecha and the Urals|«с Мечи и Урала» — слухи переиначили «Меча и орала» в географию: Меча — река (Красивая Меча, приток Дона), Урал — горы и река}
 
 ru: Следствием его недомолвок было то, что город наполнили слухи о приезде какой-то с Мечи и Урала подпольной организации.
-en: 
+en: As a result of his insinuations, the town filled with rumours of the arrival of some underground organisation {from the Mecha and the Urals|«с Мечи и Урала» — слухи переиначили «Меча и орала» в географию: Меча — река (Красивая Меча, приток Дона), Урал — горы и река}.
 
 ru: Губернатор Дядьев заработал в один день десять тысяч.
-en: 
+en: Governor Dyadyev {made|заработал (make money — зарабатывать)} ten thousand in a single day.
 
 # заголовок записи в книжке
 ru: Кислярский
 en: Kislyarsky
 
 ru: Сколько заработал председатель биржевого комитета Кислярский, не знала даже его жена.
-en: 
+en: How much Kislyarsky, the chairman of the {Exchange Committee|«биржевой комитет» — выборный совет купцов при товарной бирже}, had {made|заработал (make money — зарабатывать)}, not even his wife knew.
 
 # подпись места
 ru: Дом Кислярского
-en: 
+en: Kislyarsky’s house
 
 # дата и время
 ru: Старгород · ночь
 en: Stargorod · night
 
 ru: Мысль о том, что он принадлежит к тайному обществу, не давала Кислярскому покоя.
-en: 
+en: The thought that he belonged to a secret society gave Kislyarsky no peace.
 
 ru: Шедшие по городу слухи испугали его вконец.
-en: 
+en: The rumours going round the town frightened him {out of his wits|вконец, до полусмерти (out of one’s wits — вне себя от страха)}.
 
 # дата и время
 ru: Старгород · утро после бессонной ночи
-en: 
+en: Stargorod · morning after a sleepless night
 
 # дата и время
 ru: Старгород · утро
 en: Stargorod · morning
 
 ru: Проведя бессонную ночь, председатель биржевого комитета решил,
-en: 
+en: Having spent a sleepless night, the chairman of the {Exchange Committee|«биржевой комитет» — выборный совет купцов при товарной бирже} decided
 
 # выбор игрока
 ru: Сознаться во всем
-en: 
+en: Confess everything
 
 # выбор игрока
 ru: Перенести мануфактуру к шурину и затаиться
-en: 
+en: Take the textiles to your {brother-in-law|шурин (брат жены)} and {lie low|затаиться (lie low — притаиться)}
 
 # дописано для игры (не из романа)
 ru: Кислярский подумал было о том, чтобы затаиться, но слухи о подпольной организации не давали ему покоя.
-en: 
+en: Kislyarsky thought for a moment of {lying low|затаиться (lie low — притаиться)}, but the rumours about the underground organisation gave him no peace.
 
 # крылатая фраза (кусок строки)
 ru: только чистосердечное признание может сократить ему срок
-en: 
+en: only a full and frank confession could shorten his term
 
 ru: что только чистосердечное признание может сократить ему срок пребывания в тюрьме.
-en: 
+en: that only a full and frank confession could shorten his term of residence in prison.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Мануфактура
-en: 
+en: Textiles
 
 # говорит: Кислярский
 ru: — Слушай, Генриетта, — сказал он жене, — пора уже переносить мануфактуру к шурину.
-en: 
+en: ‘Listen, Henrietta,’ he said to his wife, ‘it’s time to move the textiles over to your brother’s.’
 
 # говорит: Генриетта Кислярская
 ru: — А что, разве придут? — спросила Генриетта Кислярская.
-en: 
+en: ‘Why, are they going to come, then?’ asked Henrietta Kislyarskaya.
 
 # заголовок записи в книжке
 ru: Генриетта Кислярская
-en: 
+en: Henrietta Kislyarskaya
 
 # крылатая фраза (кусок строки)
 ru: Раз в стране нет свободы торговли, то должен же я когда-нибудь сесть?
-en: 
+en: Since there is no freedom of trade in the country, I’m bound to {go inside|«сесть» — сесть в тюрьму (go inside — разг. попасть за решётку)} sooner or later, aren’t I?
 
 # говорит: Кислярский
 ru: — Могут прийти. Раз в стране нет свободы торговли, то должен же я когда-нибудь сесть?
-en: 
+en: ‘They might. Since there is no freedom of trade in the country, I’m bound to {go inside|«сесть» — сесть в тюрьму (go inside — разг. попасть за решётку)} sooner or later, aren’t I?’
 
 # крылатая фраза (кусок строки)
 ru: Несчастная моя жизнь! Вечно носить передачу.
-en: 
+en: My wretched life! Forever carrying parcels to prison.
 
 # говорит: Генриетта Кислярская
 ru: — Так что, уже приготовить белье? Несчастная моя жизнь! Вечно носить передачу.
-en: 
+en: ‘So shall I get your linen ready now? My wretched life! Forever carrying parcels to prison.
 
 # говорит: Генриетта Кислярская
 ru: И почему ты не пойдешь в советские служащие? Ведь шурин состоит членом профсоюза, и — ничего!
-en: 
+en: ‘And why don’t you go and become a Soviet employee? After all, my brother is a member of a trade union, and — nothing happens to him!
 
 # крылатая фраза (кусок строки)
 ru: А этому обязательно нужно быть красным купцом!
-en: 
+en: ‘But this one simply has to be a {Red merchant|«красный купец» — нэпман, частный торговец, лояльный советской власти}!’
 
 ru: Генриетта не знала, что судьба возвела ее мужа в председатели биржевого комитета.
-en: 
+en: Henrietta did not know that fate had raised her husband to the rank of chairman of the {Exchange Committee|«биржевой комитет» — выборный совет купцов при товарной бирже}.
 
 ru: Поэтому она была спокойна.
-en: 
+en: That was why she was calm.
 
 # говорит: Кислярский
 ru: — Может быть, я не приду ночевать, — сказал Кислярский, — тогда ты завтра приходи с передачей.
-en: 
+en: ‘Perhaps I shan’t be home tonight,’ said Kislyarsky, ‘in which case you come tomorrow with a parcel.
 
 # крылатая фраза (кусок строки)
 ru: Что мне за удовольствие есть холодные вареники?
-en: 
+en: What pleasure is there for me in eating cold vareniki?
 
 # говорит: Кислярский
 ru: Только, пожалуйста, не приноси вареников. Что мне за удовольствие есть холодные вареники?
-en: 
+en: ‘Only please don’t bring any vareniki. What pleasure is there for me in eating cold vareniki?’
 
 # предмет для осмотра
 ru: Примус
@@ -336,419 +336,419 @@ en: Primus stove
 
 # говорит: Генриетта Кислярская
 ru: — Может быть, возьмешь с собой примус?
-en: 
+en: ‘Perhaps you’ll take the Primus stove with you?’
 
 # выбор игрока
 ru: Отказаться от примуса
-en: 
+en: Refuse the Primus stove
 
 # выбор игрока
 ru: Взять примус в камеру
-en: 
+en: Take the Primus stove into the cell
 
 # дописано для игры (не из романа)
 ru: Кислярский потянулся было к примусу, но вовремя опомнился.
-en: 
+en: Kislyarsky reached for the Primus stove, but {came to his senses|опомнился (come to one’s senses — опомниться)} in time.
 
 # крылатая фраза (кусок строки)
 ru: Так тебе и разрешат держать в камере примус!
-en: 
+en: As if they’d let you keep a Primus stove in a cell!
 
 # говорит: Кислярский
 ru: — Так тебе и разрешат держать в камере примус! Дай мне мою корзинку.
-en: 
+en: ‘As if they’d let you keep a Primus stove in a cell! Give me my basket.’
 
 # заголовок записи в книжке · предмет для осмотра
 ru: Допровская корзинка
-en: 
+en: The prison basket
 
 ru: У Кислярского была специальная допровская корзина.
-en: 
+en: Kislyarsky had a special prison basket.
 
 ru: Сделанная по особому заказу, она была вполне универсальна.
-en: 
+en: Made to special order, it was truly universal.
 
 ru: В развернутом виде она представляла кровать,
-en: 
+en: Unfolded, it formed a bed,
 
 ru: в полуразвернутом — столик;
-en: 
+en: half unfolded — a little table;
 
 ru: кроме того, она заменяла шкаф: в ней были полочки, крючки и ящики.
-en: 
+en: besides that, it served as a wardrobe: it had little shelves, hooks and drawers.
 
 ru: Жена положила в универсальную корзину холодный ужин и свежее белье.
-en: 
+en: His wife put a cold supper and clean linen into the universal basket.
 
 # говорит: Кислярский
 ru: — Можешь меня не провожать, — сказал опытный муж.
-en: 
+en: ‘You needn’t {see me off|провожать (see off — проводить)},’ said the experienced husband.
 
 # крылатая фраза (кусок строки)
 ru: Рубенс может подождать.
-en: 
+en: Rubens can wait.
 
 # говорит: Кислярский
 ru: — Если придет Рубенс за деньгами, скажи, что денег нет. До свиданья! Рубенс может подождать.
-en: 
+en: ‘If Rubens comes for the money, tell him there is no money. Goodbye! Rubens can wait.’
 
 ru: И Кислярский степенно вышел на улицу, держа за ручку допровскую корзинку.
-en: 
+en: And Kislyarsky walked sedately out into the street, holding the prison basket by its handle.
 
 # говорит: Полесов
 ru: — Куда вы, гражданин Кислярский? — окликнул Полесов.
-en: 
+en: ‘Where are you off to, Citizen Kislyarsky?’ Polesov {called out|окликнул (call out — окликнуть)}.
 
 # заголовок записи в книжке
 ru: Рабочий связи
-en: 
+en: The telegraph {linesman|«рабочий связи» — монтёр телеграфной (телефонной) линии}
 
 ru: Он стоял у телеграфного столба и криками подбадривал рабочего связи,
-en: 
+en: He was standing by a telegraph pole, shouting encouragement to a {linesman|«рабочий связи» — монтёр телеграфной (телефонной) линии}
 
 ru: который, цепляясь железными когтями за столб, подбирался к изоляторам.
-en: 
+en: who, clinging to the pole with his {iron claws|«железные когти» — монтёрские «кошки» для лазания по столбам}, {was working his way up to|подбирался к (work one’s way up — пробираться вверх)} the insulators.
 
 # выбор игрока
 ru: Сказать правду
-en: 
+en: Tell the truth
 
 # выбор игрока
 ru: Сказать, что идет в баню
-en: 
+en: Say you are going to the bathhouse
 
 # дописано для игры (не из романа)
 ru: Кислярский хотел было сказать, что идет в баню, но врать брандмейстеру было уже ни к чему.
-en: 
+en: Kislyarsky was about to say he was going to the bathhouse, but there was {no longer any point in|уже ни к чему (there is no point in — нет смысла)} lying to the fire chief.
 
 # крылатая фраза (кусок строки)
 ru: Иду сознаваться
-en: 
+en: I’m going to confess
 
 # говорит: Кислярский
 ru: — Иду сознаваться, — ответил Кислярский.
-en: 
+en: ‘I’m going to confess,’ answered Kislyarsky.
 
 # говорит: Полесов
 ru: — В чем?
-en: 
+en: ‘To what?’
 
 # крылатая фраза (кусок строки)
 ru: В мече и орале.
-en: 
+en: To the Sword and Plough.
 
 # говорит: Кислярский
 ru: — В мече и орале.
-en: 
+en: ‘To the Sword and Plough.’
 
 ru: Виктор Михайлович лишился языка.
-en: 
+en: Viktor Mikhailovich lost the power of speech.
 
 # предмет для осмотра
 ru: Дачный пояс
-en: 
+en: The {dacha belt|«дачный пояс» — широкий летний пояс, какие носили на даче (dacha — дача)}
 
 # заголовок записи в книжке
 ru: Дачный пояс с карманчиком для часов
-en: 
+en: A {dacha belt|«дачный пояс» — широкий летний пояс, какие носили на даче (dacha — дача)} with a little watch pocket
 
 ru: А Кислярский, выставив вперед свой яйцевидный животик, опоясанный широким дачным поясом с накладным карманчиком для часов,
-en: 
+en: And Kislyarsky, thrusting forward his {egg-shaped|яйцевидный} little paunch, girded with a broad {dacha belt|«дачный пояс» — широкий летний пояс, какие носили на даче (dacha — дача)} with a little {patch pocket|накладной карман} for his watch,
 
 ru: неторопливо пошел в губпрокуратуру.
-en: 
+en: set off unhurriedly for the {provincial prosecutor’s office|«губпрокуратура» — губернская прокуратура}.
 
 # крылатая фраза (кусок строки)
 ru: захлопал крыльями
-en: 
+en: flapped his wings
 
 ru: Виктор Михайлович захлопал крыльями и улетел к Дядьеву.
-en: 
+en: Viktor Mikhailovich flapped his wings and flew off to Dyadyev’s.
 
 # крылатая фраза (кусок строки)
 ru: Кислярский — провокатор!
-en: 
+en: Kislyarsky is a {provocateur|провокатор (agent provocateur — франц. «агент-подстрекатель»)}!
 
 # говорит: Полесов
 ru: — Кислярский — провокатор! — закричал брандмейстер. — Только что пошел доносить. Его еще видно.
-en: 
+en: ‘Kislyarsky is a {provocateur|провокатор (agent provocateur — франц. «агент-подстрекатель»)}!’ shouted the fire chief. ‘He’s just gone to {inform|доносить (inform on — донести на)}. You can still see him.’
 
 # крылатая фраза (кусок строки)
 ru: И корзинка при нем?
-en: 
+en: And has he got the basket with him?
 
 # говорит: Дядьев
 ru: — Как? И корзинка при нем? — ужаснулся старгородский губернатор.
-en: 
+en: ‘What? And has he got the basket with him?’ the governor of Stargorod asked in horror.
 
 # говорит: Полесов
 ru: — При нем.
-en: 
+en: ‘He has.’
 
 # выбор игрока
 ru: Бежать сознаваться первым
-en: 
+en: Run to confess first
 
 # выбор игрока
 ru: Бежать из города
-en: 
+en: Flee the town
 
 # дописано для игры (не из романа)
 ru: Дядьев кинулся было в дом собирать вещи, но корзинка Кислярского стояла у него перед глазами.
-en: 
+en: Dyadyev rushed into the house to pack his things, but Kislyarsky’s basket kept standing before his eyes.
 
 ru: Дядьев поцеловал жену, крикнул, что если придет Рубенс, денег ему не давать,
-en: 
+en: Dyadyev kissed his wife, shouted that if Rubens came he was not to be given any money,
 
 ru: и стремглав выбежал на улицу.
-en: 
+en: and dashed headlong out into the street.
 
 # крылатая фраза (кусок строки)
 ru: словно курица, снесшая яйцо
-en: 
+en: like a hen that has laid an egg
 
 ru: Виктор Михайлович завертелся, застонал, словно курица, снесшая яйцо, и побежал к Владе с Никешей.
-en: 
+en: Viktor Mikhailovich spun round, moaned like a hen that has laid an egg, and ran off to Vladya and Nikesha.
 
 # подпись места
 ru: Улица у губпрокуратуры
-en: 
+en: The street outside the {provincial prosecutor’s office|«губпрокуратура» — губернская прокуратура}
 
 ru: Между тем гражданин Кислярский, медленно прогуливаясь, приближался к губпрокуратуре.
-en: 
+en: Meanwhile Citizen Kislyarsky, strolling slowly along, {was drawing near|приближался (draw near — приближаться)} the {provincial prosecutor’s office|«губпрокуратура» — губернская прокуратура}.
 
 ru: По дороге он встретил Рубенса и долго с ним говорил.
-en: 
+en: On the way he met Rubens and talked with him for a long time.
 
 # говорит: Рубенс
 ru: — А как же деньги? — спросил Рубенс.
-en: 
+en: ‘And what about the money?’ asked Rubens.
 
 # говорит: Кислярский
 ru: — За деньгами придете к жене.
-en: 
+en: ‘Come to my wife for the money.’
 
 # крылатая фраза (кусок строки)
 ru: А почему вы с корзинкой?
-en: 
+en: And why have you got a basket?
 
 # говорит: Рубенс
 ru: — А почему вы с корзинкой? — подозрительно осведомился Рубенс.
-en: 
+en: ‘And why have you got a basket?’ Rubens enquired suspiciously.
 
 # выбор игрока
 ru: — Иду в баню.
-en: 
+en: ‘I’m going to the bathhouse.’
 
 # крылатая фраза (кусок строки)
 ru: Иду в баню.
-en: 
+en: I’m going to the bathhouse.
 
 # выбор игрока
 ru: — Иду сознаваться.
-en: 
+en: ‘I’m going to confess.’
 
 # дописано для игры (не из романа)
 ru: Кислярский открыл было рот, чтобы сказать правду, но перед Рубенсом сознаваться не хотелось.
-en: 
+en: Kislyarsky opened his mouth to tell the truth, but he did not feel like confessing in front of Rubens.
 
 # крылатая фраза (кусок строки)
 ru: Ну, желаю вам легкого пара.
-en: 
+en: Well, {I wish you a pleasant steam|«желаю вам лёгкого пара» — обычное пожелание тому, кто идёт в баню («С лёгким паром!»)}.
 
 # говорит: Рубенс
 ru: — Ну, желаю вам легкого пара.
-en: 
+en: ‘Well, {I wish you a pleasant steam|«желаю вам лёгкого пара» — обычное пожелание тому, кто идёт в баню («С лёгким паром!»)}.’
 
 # предмет для осмотра
 ru: Вывеска кондитерской
-en: 
+en: The confectioner’s signboard
 
 # заголовок записи в книжке
 ru: Кондитерская ССПО, бывшая «Бонбон де Варсови»
-en: 
+en: The {SSPO|«ССПО» — сокращение в духе МСПО (Московского союза потребительских обществ): кондитерская потребительской кооперации} confectioner’s, formerly ‘{Bonbon de Varsovie|«Бонбон де Варсови» (франц.) — «варшавская конфета»: дореволюционное название кондитерской}’
 
 ru: Потом Кислярский зашел в кондитерскую ССПО, бывшую «Бонбон де Варсови»,
-en: 
+en: Then Kislyarsky {dropped into|зашёл в (drop into — заглянуть, зайти)} the {SSPO|«ССПО» — сокращение в духе МСПО (Московского союза потребительских обществ): кондитерская потребительской кооперации} confectioner’s, formerly the ‘{Bonbon de Varsovie|«Бонбон де Варсови» (франц.) — «варшавская конфета»: дореволюционное название кондитерской}’,
 
 ru: выкушал стакан кофе и съел слоеный пирожок.
-en: 
+en: {partook of|«выкушал» — откушал (partake of — вкусить, отведать)} a glass of coffee and ate a flaky pastry.
 
 ru: Пора было идти каяться.
-en: 
+en: It was time to go and repent.
 
 # заголовок записи в книжке
 ru: Губпрокуратура
-en: 
+en: The {provincial prosecutor’s office|«губпрокуратура» — губернская прокуратура}
 
 ru: Председатель биржевого комитета вступил в приемную губпрокуратуры.
-en: 
+en: The chairman of the {Exchange Committee|«биржевой комитет» — выборный совет купцов при товарной бирже} entered the waiting room of the {provincial prosecutor’s office|«губпрокуратура» — губернская прокуратура}.
 
 ru: Там было пусто.
-en: 
+en: It was empty.
 
 # предмет для осмотра
 ru: Дверь «Губернский прокурор»
-en: 
+en: The ‘Provincial Prosecutor’ door
 
 # заголовок записи в книжке
 ru: Губернский прокурор
-en: 
+en: Provincial Prosecutor
 
 ru: Кислярский подошел к двери, на которой было написано: «Губернский прокурор»,
-en: 
+en: Kislyarsky went up to a door on which was written: ‘Provincial Prosecutor’,
 
 # выбор игрока
 ru: Вежливо постучать
-en: 
+en: Knock politely
 
 # выбор игрока
 ru: Повернуть назад
-en: 
+en: Turn back
 
 # дописано для игры (не из романа)
 ru: Кислярский повернулся было к выходу, но вспомнил, что только чистосердечное признание сокращает срок.
-en: 
+en: Kislyarsky turned towards the way out, but remembered that only a full and frank confession shortens one’s term.
 
 ru: и вежливо постучал.
-en: 
+en: and knocked politely.
 
 # говорит: Губернский прокурор
 ru: — Можно! — ответил хорошо знакомый Кислярскому голос.
-en: 
+en: ‘Come in!’ answered a voice that Kislyarsky knew well.
 
 ru: Кислярский вошел и в изумлении остановился.
-en: 
+en: Kislyarsky went in and stopped in amazement.
 
 # крылатая фраза (кусок строки)
 ru: сморщился, как финик
-en: 
+en: shrivelled like a {date|финик (date — тж. «дата, число»)}
 
 ru: Его яйцевидный животик сразу же опал и сморщился, как финик.
-en: 
+en: His egg-shaped little paunch at once deflated and shrivelled like a {date|финик (date — тж. «дата, число»)}.
 
 ru: То, что он увидел, было полной для него неожиданностью.
-en: 
+en: What he saw came as a complete surprise to him.
 
 ru: Письменный стол, за которым сидел прокурор, окружали члены могучей организации «Меча и орала».
-en: 
+en: The desk at which the prosecutor sat was surrounded by members of the mighty organisation of the ‘Sword and Plough’.
 
 ru: Судя по их жестам и плаксивым голосам, они сознавались во всем.
-en: 
+en: Judging by their gestures and their whining voices, they were confessing everything.
 
 # крылатая фраза (кусок строки)
 ru: самый главный октябрист!
-en: 
+en: the chief Octobrist of them all!
 
 # говорит: Дядьев
 ru: — Вот он, — воскликнул Дядьев, — самый главный октябрист!
-en: 
+en: ‘There he is,’ exclaimed Dyadyev, ‘the chief Octobrist of them all!’
 
 # выбор игрока
 ru: Свалить все на Чарушникова
-en: 
+en: {Put all the blame on|свалить всё на (put the blame on — обвинить)} Charushnikov
 
 # выбор игрока
 ru: Признать себя главным
-en: 
+en: Admit to being the chief
 
 # дописано для игры (не из романа)
 ru: Кислярский выпрямился было, чтобы признать себя главным, но животик его снова сморщился.
-en: 
+en: Kislyarsky {drew himself up|выпрямился (draw oneself up — выпрямиться)} to admit to being the chief, but his little paunch shrivelled up again.
 
 # говорит: Кислярский
 ru: — Во-первых, — сказал Кислярский, ставя на пол допровскую корзинку и приближаясь к столу,
-en: 
+en: ‘Firstly,’ said Kislyarsky, setting the prison basket down on the floor and approaching the desk,
 
 # крылатая фраза (кусок строки)
 ru: я всегда сочувствовал советской власти
-en: 
+en: I have always sympathised with Soviet power
 
 # говорит: Кислярский
 ru: — во-первых, я не октябрист, затем я всегда сочувствовал советской власти, а в-третьих, главный это не я, а товарищ Чарушников, адрес которого…
-en: 
+en: ‘firstly, I am not an Octobrist, then, I have always sympathised with Soviet power, and thirdly, the chief is not me but Comrade Charushnikov, whose address is…’
 
 # крылатая фраза (кусок строки)
 ru: Красноармейская!
-en: 
+en: Red Army Street!
 
 # говорит: Дядьев
 ru: — Красноармейская! — закричал Дядьев.
-en: 
+en: ‘Red Army Street!’ shouted Dyadyev.
 
 # говорит: Никеша и Владя
 ru: — Номер три! — хором сообщили Владя и Никеша.
-en: 
+en: ‘Number three!’ Vladya and Nikesha announced in chorus.
 
 # крылатая фраза (кусок строки)
 ru: Во двор и налево
-en: 
+en: Through the yard and to the left
 
 # говорит: Полесов
 ru: — Во двор и налево, — добавил Виктор Михайлович, — я могу показать.
-en: 
+en: ‘Through the yard and to the left,’ added Viktor Mikhailovich. ‘I can show you.’
 
 # дата и время
 ru: Губпрокуратура · двадцать минут спустя
-en: 
+en: The {provincial prosecutor’s office|«губпрокуратура» — губернская прокуратура} · twenty minutes later
 
 # заголовок записи в книжке
 ru: Максим Петрович Чарушников
 en: Maxim Petrovich Charushnikov
 
 ru: Через двадцать минут привезли Чарушникова,
-en: 
+en: Twenty minutes later Charushnikov was brought in,
 
 ru: который прежде всего заявил, что никого из присутствующих в кабинете никогда в жизни не видел.
-en: 
+en: who first of all declared that he had never in his life seen any of those present in the room.
 
 # выбор игрока
 ru: Донести на гадалку
-en: 
+en: {Inform on|донести на (inform on — донести)} the {fortune-teller|гадалку}
 
 # выбор игрока
 ru: Стоять на своем
-en: 
+en: {Stand your ground|стоять на своём (stand one’s ground — не сдавать позиций)}
 
 # дописано для игры (не из романа)
 ru: Чарушников стоял было на своем, но опыт бывшего гласного подсказал ему другое.
-en: 
+en: Charushnikov {stood his ground|стоял на своём (stand one’s ground — не сдавать позиций)} for a while, but his experience as a former {member of the town Duma|«гласный» — выборный член городской думы до революции} told him otherwise.
 
 ru: Вслед за этим, не сделав никакого перерыва, Чарушников донес на Елену Станиславовну.
-en: 
+en: Following this, without making any pause whatsoever, Charushnikov {informed on|донёс на (inform on — донести)} Yelena Stanislavovna.
 
 # подпись места
 ru: Старгородский допр
-en: 
+en: The Stargorod {house of correction|«допр» — дом принудительных работ, тюрьма}
 
 # дата и время
 ru: Старгородский допр · вечер
-en: 
+en: The Stargorod {house of correction|«допр» — дом принудительных работ, тюрьма} · evening
 
 # заголовок записи в книжке
 ru: Камера допра
-en: 
+en: A cell in the {house of correction|«допр» — дом принудительных работ, тюрьма}
 
 ru: Только в камере,
-en: 
+en: Only in his cell,
 
 # выбор игрока
 ru: Развернуть корзинку кроватью
-en: 
+en: Unfold the basket into a bed
 
 # выбор игрока
 ru: Поставить корзинку столиком
-en: 
+en: Set the basket up as a little table
 
 # дописано для игры (не из романа)
 ru: Кислярский поставил было корзинку столиком, но усталость взяла свое.
-en: 
+en: Kislyarsky set the basket up as a little table, but weariness {got the better of him|взяла своё (get the better of — одолеть)}.
 
 ru: переменив белье и растянувшись на допровской корзинке,
-en: 
+en: having changed his linen and stretched out on the prison basket,
 
 ru: председатель биржевого комитета почувствовал себя легко и спокойно.
-en: 
+en: did the chairman of the {Exchange Committee|«биржевой комитет» — выборный совет купцов при товарной бирже} feel at ease and at peace.
 
 # подпись места
 ru: Улица Плеханова, 15
@@ -759,17 +759,17 @@ ru: Вдова Грицацуева
 en: The Widow Gritsatsuyeva
 
 ru: Мадам Грицацуева-Бендер за время кризиса успела запастись пищевыми продуктами и товарами для своей лавчонки
-en: 
+en: During the crisis Madame Gritsatsuyeva-Bender had managed to {lay in a stock of|запастись (lay in — запасать)} foodstuffs and of goods for her little shop
 
 # предмет для осмотра
 ru: Мешки и кули
-en: 
+en: Sacks and bags
 
 ru: по меньшей мере на четыре месяца.
-en: 
+en: sufficient for at least four months.
 
 ru: Успокоившись, она снова загрустила о молодом супруге, томящемся на заседаниях Малого Совнаркома.
-en: 
+en: {Her mind at rest|успокоившись (букв. «с успокоенным умом»)}, she once more began to {yearn for|тосковать по} her young spouse, languishing at the sessions of the {Little Sovnarkom|«Малый Совнарком» — комиссия Совета народных комиссаров (правительства) для текущих дел}.
 
 # подпись места
 ru: Квартира гадалки
@@ -777,294 +777,294 @@ en: The {fortune-teller’s|гадалки} flat
 
 # дата и время
 ru: Старгород · тот же день
-en: 
+en: Stargorod · the same day
 
 ru: Визит к гадалке не внес успокоения.
-en: 
+en: A visit to the {fortune-teller|гадалка} brought no peace of mind.
 
 # заголовок записи в книжке
 ru: Елена Станиславовна Боур
 en: Yelena Stanislavovna Bour
 
 ru: Елена Станиславовна, встревоженная исчезновением всего старгородского ареопага, метала карты с возмутительной небрежностью.
-en: 
+en: Yelena Stanislavovna, alarmed by the disappearance of the entire Stargorod {Areopagus|«ареопаг» — высший совет в древних Афинах (по холму Ареса); шутливо — собрание важных особ}, was dealing the cards with outrageous carelessness.
 
 # предмет для осмотра
 ru: Карты
-en: 
+en: Cards
 
 # заголовок записи в книжке
 ru: Карты гадалки
-en: 
+en: The {fortune-teller’s|гадалки} cards
 
 ru: Карты возвещали то конец мира, то прибавку к жалованью, то свидание с мужем в казенном доме и в присутствии недоброжелателя — пикового короля.
-en: 
+en: The cards foretold now the end of the world, now a {rise in salary|прибавка к жалованью}, now a meeting with her husband in a {government house|«казённый дом» — на языке гадалок: тюрьма или казённое учреждение} in the presence of an {ill-wisher|недоброжелатель} — the king of spades.
 
 ru: Да и самое гадание кончилось как-то странно.
-en: 
+en: And the {fortune-telling|гадание} itself came to a rather strange end.
 
 # заголовок записи в книжке
 ru: Агенты — пиковые короли
-en: 
+en: The agents — kings of spades
 
 # крылатая фраза (кусок строки)
 ru: Пришли агенты — пиковые короли
-en: 
+en: Agents arrived — kings of spades
 
 ru: Пришли агенты — пиковые короли —
-en: 
+en: Agents arrived — kings of spades —
 
 ru: и увели прорицательницу в казенный дом, к прокурору.
-en: 
+en: and led the prophetess away to the {government house|«казённый дом» — на языке гадалок: тюрьма или казённое учреждение}, to the prosecutor.
 
 ru: Оставшись наедине с попугаем, вдовица в смятении собралась было уходить,
-en: 
+en: Left alone with the parrot, the little widow, in confusion, was about to leave,
 
 # выбор игрока
 ru: Уйти домой
-en: 
+en: Go home
 
 # выбор игрока
 ru: Дождаться гадалку
-en: 
+en: Wait for the {fortune-teller|гадалка}
 
 # дописано для игры (не из романа)
 ru: Вдова присела было дожидаться гадалку, но в пустой квартире ей стало не по себе.
-en: 
+en: The widow sat down to wait for the {fortune-teller|гадалка}, but in the empty flat she began to feel uneasy.
 
 # заголовок записи в книжке
 ru: Непорочно белый попугай
 en: An immaculately white parrot
 
 ru: как вдруг попугай ударил клювом в клетку и первый раз в жизни заговорил человечьим голосом.
-en: 
+en: when suddenly the parrot rapped his beak against the cage and for the first time in his life spoke in a human voice.
 
 # крылатая фраза (кусок строки)
 ru: Дожились!
-en: 
+en: {Lived to see the day|«Дожились!» — попугай повторяет «Дожили!» Полесова, слегка перевирая}!
 
 # говорит: Попугай
 ru: — Дожились! — сказал он сардонически,
-en: 
+en: ‘{Lived to see the day|«Дожились!» — попугай повторяет «Дожили!» Полесова, слегка перевирая}!’ he said sardonically,
 
 ru: накрыл голову крылом и выдернул из подмышки перышко.
-en: 
+en: covered his head with his wing and plucked a little feather from his armpit.
 
 # выбор игрока
 ru: Бежать без оглядки
-en: 
+en: Run without looking back
 
 # выбор игрока
 ru: Забрать птицу с собой
-en: 
+en: Take the bird with you
 
 # дописано для игры (не из романа)
 ru: Вдова протянула было руку к клетке, но попугай глянул на нее так, что она отдернула руку.
-en: 
+en: The widow reached out towards the cage, but the parrot gave her such a look that she snatched her hand back.
 
 ru: Мадам Грицацуева-Бендер в страхе кинулась к дверям.
-en: 
+en: Madame Gritsatsuyeva-Bender rushed to the door in terror.
 
 ru: Вдогонку ей полилась горячая, сбивчивая речь.
-en: 
+en: A heated, rambling speech poured out after her.
 
 ru: Древняя птица была так поражена визитом агентов и уводом хозяйки в казенный дом, что начала выкрикивать все знакомые ей слова.
-en: 
+en: The ancient bird had been so struck by the agents’ visit and by his {mistress|хозяйка (mistress — тж. «любовница»)} being led away to the {government house|«казённый дом» — на языке гадалок: тюрьма или казённое учреждение} that he began shouting out all the words he knew.
 
 ru: Наибольшее место в ее репертуаре занимал Виктор Михайлович Полесов.
-en: 
+en: The largest place in his repertoire was occupied by Viktor Mikhailovich Polesov.
 
 # крылатая фраза (кусок строки)
 ru: При наличии отсутствия
-en: 
+en: In the presence of an absence
 
 # говорит: Попугай
 ru: — При наличии отсутствия, — раздраженно сказала птица.
-en: 
+en: ‘In the presence of an absence,’ said the bird irritably.
 
 ru: И, повернувшись на жердочке вниз головой, подмигнула глазом застывшей у двери вдове, как бы говоря:
-en: 
+en: And, turning upside down on his perch, he winked an eye at the widow, who stood frozen by the door, as if to say:
 
 ru: «Ну, как вам это понравится, вдовица?»
-en: 
+en: ‘Well, how do you like that, little widow?’
 
 # говорит: Вдова Грицацуева
 ru: — Мать моя! — простонала Грицацуева.
-en: 
+en: ‘{Mercy me|«Мать моя!» — возглас испуга и изумления}!’ moaned Gritsatsuyeva.
 
 # крылатая фраза (кусок строки)
 ru: В каком полку служили?
-en: 
+en: Which regiment did you serve in?
 
 # говорит: Попугай
 ru: — В каком полку служили? — спросил попугай голосом Бендера. — Кр-р-р-р-рах… Европа нам поможет.
-en: 
+en: ‘Which regiment did you serve in?’ asked the parrot in Bender’s voice. ‘{Cr-r-r-r-rash|«Кр-р-р-р-рах» — и попугайский крик, и «крах» (crash — крах; грохот)}… Europe will help us.’
 
 ru: После бегства вдовы попугай оправил на себе манишку и сказал те слова, которые у него безуспешно пытались вырвать люди в течение тридцати лет:
-en: 
+en: After the widow’s flight the parrot straightened his {shirt-front|«манишка» — накрахмаленная грудь рубашки; у птицы — перья на груди} and uttered the words that people had been vainly trying to {get out of him|вырвать у него (get out of — выудить, добиться от)} for thirty years:
 
 # крылатая фраза (кусок строки)
 ru: Попка дурак!
-en: 
+en: {Polly is a fool|«Попка дурак!» — так дразнят попугаев; Polly — обычная английская кличка попугая, как у нас «Попка»}!
 
 # говорит: Попугай
 ru: — Попка дурак!
-en: 
+en: ‘{Polly is a fool|«Попка дурак!» — так дразнят попугаев; Polly — обычная английская кличка попугая, как у нас «Попка»}!’
 
 ru: Вдова бежала по улице и голосила.
-en: 
+en: The widow ran down the street, wailing.
 
 ru: А дома ее ждал вертлявый старичок.
-en: 
+en: And at home a fidgety little old man was waiting for her.
 
 ru: Это был Варфоломеич.
-en: 
+en: It was Varfolomeich.
 
 # говорит: Варфоломей Коробейников
 ru: — По объявлению, — сказал Варфоломеич, — два часа жду, барышня.
-en: 
+en: ‘About the advertisement,’ said Varfolomeich. ‘Two hours I’ve been waiting, young lady.’
 
 # крылатая фраза (кусок строки)
 ru: Тяжелое копыто предчувствия ударило Грицацуеву в сердце.
-en: 
+en: The heavy hoof of foreboding struck Gritsatsuyeva in the heart.
 
 # крылатая фраза (кусок строки)
 ru: Истомилась душенька!
-en: 
+en: My poor soul is worn out with longing!
 
 # говорит: Вдова Грицацуева
 ru: — Ох! — запела вдова. — Истомилась душенька!
-en: 
+en: ‘Oh!’ the widow {struck up|запела (strike up — затянуть песню)}. ‘My poor soul is worn out with longing!’
 
 # говорит: Варфоломей Коробейников
 ru: — От вас, кажется, ушел гражданин Бендер? Вы объявление давали?
-en: 
+en: ‘Citizen Bender has left you, I believe? It was you who placed the advertisement?’
 
 ru: Вдова упала на мешки с мукой.
-en: 
+en: The widow collapsed onto the sacks of flour.
 
 # крылатая фраза (кусок строки)
 ru: Какие у вас организмы слабые
-en: 
+en: What feeble organisms you have
 
 # говорит: Варфоломей Коробейников
 ru: — Какие у вас организмы слабые, — сладко сказал Варфоломеич. — Я бы хотел спервоначалу насчет вознаграждения уяснить себе…
-en: 
+en: ‘What feeble organisms you have,’ Varfolomeich said sweetly. ‘I should like, {first off|«спервоначалу» — первым делом (разг.)}, to {get it clear in my mind|уяснить себе} about the reward…’
 
 # говорит: Вдова Грицацуева
 ru: — Ох!.. Все берите! Ничего мне теперь не жалко! — причитала чувствительная вдова.
-en: 
+en: ‘Oh!… Take everything! I don’t grudge anything now!’ wailed the sensitive widow.
 
 # говорит: Варфоломей Коробейников
 ru: — Так вот-с. Мне известно пребывание сыночка вашего О. Бендера. Какое вознаграждение будет?
-en: 
+en: ‘{So then, ma’am|«Так вот-с»: «-с» — почтительная частица (от «сударыня»)}. I know the whereabouts of your little son, {O.|О. — инициал: Остап} Bender. What will the reward be?’
 
 # говорит: Вдова Грицацуева
 ru: — Все берите! — повторила вдова.
-en: 
+en: ‘Take everything!’ repeated the widow.
 
 # говорит: Варфоломей Коробейников
 ru: — Двадцать рублей, — сухо сказал Варфоломеич.
-en: 
+en: ‘Twenty roubles,’ Varfolomeich said drily.
 
 ru: Вдова поднялась с мешков. Она была замарана мукой. Запорошенные ресницы усиленно моргали.
-en: 
+en: The widow rose from the sacks. She was smeared with flour. Her eyelashes, dusted with flour, were blinking hard.
 
 # говорит: Вдова Грицацуева
 ru: — Сколько? — переспросила она.
-en: 
+en: ‘How much?’ she asked again.
 
 # говорит: Варфоломей Коробейников
 ru: — Пятнадцать рублей, — спустил цену Варфоломеич.
-en: 
+en: ‘Fifteen roubles,’ Varfolomeich {came down|спустил цену (come down — снизить цену, уступить)}.
 
 ru: Он чуял, что и три рубля вырвать у несчастной женщины будет трудно.
-en: 
+en: He sensed that even three roubles would be hard to wring out of the unhappy woman.
 
 # выбор игрока
 ru: Торговаться до последнего
-en: 
+en: Haggle to the last
 
 # выбор игрока
 ru: Отдать пятнадцать рублей
-en: 
+en: Hand over fifteen roubles
 
 # дописано для игры (не из романа)
 ru: Вдова полезла было за пятнадцатью рублями, но опомнилась.
-en: 
+en: The widow reached for the fifteen roubles, but {came to her senses|опомнилась (come to one’s senses — опомниться)}.
 
 ru: Попирая ногами кули, вдова наступала на старичка, призывала в свидетели небесную силу и с ее помощью добилась твердой цены.
-en: 
+en: Trampling the sacks underfoot, the widow {bore down on|наступала на (bear down on — надвигаться на)} the little old man, {called the powers of heaven to witness|призывала в свидетели небесную силу (call to witness — призвать в свидетели)} and with their help secured a firm price.
 
 # крылатая фраза (кусок строки)
 ru: У меня такое правило.
-en: 
+en: That’s a rule of mine.
 
 # говорит: Варфоломей Коробейников
 ru: — Ну что ж, бог с вами, пусть пять рублей будет. Только деньги попрошу вперед. У меня такое правило.
-en: 
+en: ‘Oh well, {God be with you|бог с вами (так и быть)}, let it be five roubles. Only I must ask for the money in advance. That’s a rule of mine.’
 
 # заголовок записи в книжке
 ru: Две газетные вырезки
-en: 
+en: Two newspaper cuttings
 
 ru: Варфоломеич достал из записной книжечки две газетных вырезки и, не выпуская их из рук, стал читать:
-en: 
+en: Varfolomeich took two newspaper cuttings out of his little notebook and, without {letting go of|выпуская из рук (let go of — отпустить)} them, began to read:
 
 # предмет для осмотра
 ru: Газетные вырезки
-en: 
+en: Newspaper cuttings
 
 # говорит: Варфоломей Коробейников
 ru: — Вот извольте посмотреть по порядку. Вы писали, значит: «Умоляю… ушел из дому товарищ Бендер… зеленый костюм, желтые ботинки, голубой жилет…» Правильно ведь? Это «Старгородская правда», значит.
-en: 
+en: ‘Here, {be so good as to|извольте} look at them in order. You wrote, you see: “I implore… Comrade Bender has left home… green suit, yellow boots, light-blue waistcoat…” That’s right, isn’t it? That’s “The Stargorod Truth”, you see.
 
 # говорит: Варфоломей Коробейников
 ru: А вот что пишут про сыночка вашего в столичных газетах. Вот… «Попал под лошадь…»
-en: 
+en: ‘And here is what they write about your little son in the papers of the capital. Here… “Knocked down by a horse…”
 
 # говорит: Варфоломей Коробейников
 ru: Да вы не убивайтесь, мадамочка, дальше слушайте… «Попал под лошадь…» Да жив, жив! Говорю вам, жив.
-en: 
+en: ‘Now don’t you {take on so|«не убивайтесь» — не убивайтесь так (take on — разг. убиваться, расстраиваться)}, madam dear, listen to the rest… “Knocked down by a horse…” Why, he’s alive, alive! I tell you, he’s alive.
 
 # крылатая фраза (кусок строки)
 ru: Нешто б я за покойника деньги брал бы?
-en: 
+en: ‘Would I be taking money for a dead man?
 
 # говорит: Варфоломей Коробейников
 ru: Так вот: «Попал под лошадь. Вчера на площади Свердлова попал под лошадь извозчика № 8974 гражданин О. Бендер. Пострадавший отделался легким испугом…»
-en: 
+en: ‘So then: “Knocked down by a horse. Yesterday in Sverdlov Square Citizen {O.|О. — инициал: Остап} Bender was knocked down by the horse of cabman {No.|№ — номер} 8974. The victim {escaped with a slight fright|отделался лёгким испугом}…”
 
 # говорит: Варфоломей Коробейников
 ru: Так вот, эти документики я вам предоставляю, а вы мне денежки вперед. У меня уж такое правило.
-en: 
+en: ‘So then, I place these little documents {at your disposal|в ваше распоряжение («предоставляю»)}, and you give me the money in advance. That’s just a rule of mine.’
 
 # выбор игрока
 ru: Отдать деньги
-en: 
+en: Hand over the money
 
 # выбор игрока
 ru: Прогнать вымогателя
-en: 
+en: Drive the extortioner away
 
 # дописано для игры (не из романа)
 ru: Вдова замахнулась было на старичка, но вырезка про мужа была у него в руках.
-en: 
+en: The widow {made to strike|замахнулась на (make to — сделать движение, чтобы)} the little old man, but the cutting about her husband was in his hands.
 
 ru: Вдова с плачем отдала деньги.
-en: 
+en: Weeping, the widow handed over the money.
 
 ru: Муж, ее милый муж в желтых ботинках лежал на далекой московской земле,
-en: 
+en: Her husband, her dear husband in yellow boots, was lying on the distant soil of Moscow,
 
 ru: и огнедышащая извозчичья лошадь била копытом по его голубой гарусной груди.
-en: 
+en: and a {fire-breathing|огнедышащая} cab horse was pounding his light-blue worsted chest with its hoof.
 
 ru: Чуткая душа Варфоломеича удовлетворилась приличным вознаграждением.
-en: 
+en: Varfolomeich’s sensitive soul was satisfied with a decent reward.
 
 ru: Он ушел, объяснив вдове, что дополнительные следы ее мужа безусловно найдутся в редакции газеты «Станок», где, уж конечно, все на свете известно.
-en: 
+en: He left, having explained to the widow that further traces of her husband would undoubtedly be found at the editorial office of the newspaper ‘The Lathe’, where, of course, everything in the world is known.
 
 # заголовок записи в книжке
 ru: Письмо отца Федора
@@ -1072,19 +1072,19 @@ en: Father Fyodor’s letter
 
 # подпись места
 ru: Водогрейня «Млечный Путь»
-en: 
+en: The ‘Milky Way’ {hot-water shop|«водогрейня» — заведение, где за копейки продавали кипяток для чая}
 
 # дата и время
 ru: Ростов-на-Дону · водогрейня «Млечный Путь»
-en: 
+en: {Rostov-on-Don|Ростов-на-Дону} · the ‘Milky Way’ {hot-water shop|«водогрейня» — заведение, где за копейки продавали кипяток для чая}
 
 # заголовок записи в книжке
 ru: Ростов
-en: 
+en: Rostov
 
 # вывеска/табличка: строки через « / »
 ru: Письмо отца Федора, / писанное в Ростове, в водогрейне «Млечный Путь», / жене своей в уездный город N
-en: 
+en: A letter from Father Fyodor, / written in Rostov, at the ‘Milky Way’ {hot-water shop|«водогрейня» — заведение, где за копейки продавали кипяток для чая}, / to his wife in the district town of N
 
 # предмет для осмотра
 ru: Лист письма
@@ -1092,11 +1092,11 @@ en: A sheet of the letter
 
 # говорит: Отец Федор
 ru: Милая моя Катя! Новое огорчение постигло меня, но об этом после.
-en: 
+en: My dear Katya! A new misfortune has befallen me, but more of that later.
 
 # говорит: Отец Федор
 ru: Деньги получил вполне своевременно, за что тебя сердечно благодарю.
-en: 
+en: I received the money {in very good time|вполне своевременно}, for which I thank you with all my heart.
 
 # заголовок записи в книжке
 ru: Инженер Брунс
@@ -1104,115 +1104,115 @@ en: Engineer Bruns
 
 # говорит: Отец Федор
 ru: По приезде в Ростов сейчас же побежал по адресу.
-en: 
+en: On arriving in Rostov I immediately hurried to the address.
 
 # говорит: Отец Федор
 ru: «Новоросцемент» — весьма большое учреждение, никто там инженера Брунса и не знал.
-en: 
+en: The {Novorossiysk Cement Trust|«Новоросцемент» — трест цементных заводов Новороссийска} is a very large institution, and nobody there {so much as|даже (not so much as — даже не)} knew of Engineer Bruns.
 
 # говорит: Отец Федор
 ru: Я уже было совсем отчаялся, но меня надоумили.
-en: 
+en: I had already quite given up hope, but someone {put me on the right track|«надоумили» — подсказали, что делать (put on the right track — направить по верному пути)}.
 
 # говорит: Отец Федор
 ru: Идите, говорят, в личный стол. Пошел.
-en: 
+en: Go, they say, to the {personnel desk|«личный стол» — отдел кадров (так его называли в 1920-е годы)}. So I went.
 
 # говорит: Отец Федор
 ru: «Да, — сказали мне, — служил у нас такой, ответственную работу исполнял, только, говорят, в прошлом году он от нас ушел.
-en: 
+en: ‘Yes,’ they told me, ‘there was such a man working here, doing responsible work, only, they say, he left us last year.
 
 # говорит: Отец Федор
 ru: Переманили его в Баку, на службу в Азнефть, по делу техники безопасности».
-en: 
+en: ‘He was lured away to Baku, to work for {Azneft|«Азнефть» — Азербайджанский нефтяной трест в Баку}, on industrial safety.’
 
 # говорит: Отец Федор
 ru: Ну, голубушка моя, не так кратко мое путешествие, как мы думали.
-en: 
+en: Well, my dove, my journey is not so short as we thought.
 
 # говорит: Отец Федор
 ru: Ты пишешь, что деньги на исходе. Ничего не поделаешь, Катерина Александровна.
-en: 
+en: You write that the money is {running out|на исходе (run out — кончаться)}. {It can’t be helped|ничего не поделаешь}, Katerina Alexandrovna.
 
 # крылатая фраза (кусок строки)
 ru: Конца ждать недолго.
-en: 
+en: The end {will not be long in coming|ждать недолго (be long in coming — долго не наступать)}.
 
 # выбор игрока
 ru: Велеть продать студенческий мундир
-en: 
+en: Tell her to sell the student uniform
 
 # выбор игрока
 ru: Велеть беречь мундир
-en: 
+en: Tell her to take care of the uniform
 
 # дописано для игры (не из романа)
 ru: Отец Федор хотел было пожалеть свой студенческий мундир, но рассудил, что в Самаре заведет себе новый.
-en: 
+en: Father Fyodor was inclined to spare his student uniform, but reasoned that in Samara he would acquire a new one.
 
 # заголовок записи в книжке
 ru: Диагоналевый студенческий мундир
-en: 
+en: The {twill|«диагональ» — плотная ткань с косым рубчиком} student uniform
 
 # говорит: Отец Федор
 ru: Вооружись терпением и, помолясь богу, продай мой диагоналевый студенческий мундир.
-en: 
+en: {Arm yourself with patience|вооружись терпением (arm — вооружать)} and, with a prayer to God, sell my {twill|«диагональ» — плотная ткань с косым рубчиком} student uniform.
 
 # говорит: Отец Федор
 ru: И не такие еще придется нести расходы. Будь готова ко всему.
-en: 
+en: And we shall have to bear heavier expenses than this yet. Be ready for anything.
 
 # говорит: Отец Федор
 ru: Дороговизна в Ростове ужасная. За номер в гостинице уплатил 2 р. 25 к.
-en: 
+en: Prices in Rostov are terribly high. I paid 2 roubles 25 kopecks for a hotel room.
 
 # выбор игрока
 ru: Ехать за Брунсом в Баку
-en: 
+en: Follow Bruns to Baku
 
 # выбор игрока
 ru: Вернуться домой ни с чем
-en: 
+en: Return home {empty-handed|ни с чем (букв. «с пустыми руками»)}
 
 # дописано для игры (не из романа)
 ru: Отец Федор подумал было о доме, о Катеньке, о свечном заводике в Самаре… Нет, без Брунса домой нельзя.
-en: 
+en: Father Fyodor thought for a moment of home, of Katenka, of the little candle factory in Samara… No, without Bruns {there was no going|нельзя было ехать (there is no going — нельзя пойти)} home.
 
 # говорит: Отец Федор
 ru: До Баку денег хватит. Оттуда, в случае удачи, телеграфирую.
-en: 
+en: There is enough money to get to Baku. From there, if I am lucky, I shall {telegraph|телеграфирую (telegraph — тж. гл. «телеграфировать»)}.
 
 # говорит: Отец Федор
 ru: Погоды здесь жаркие. Пальто ношу на руке.
-en: 
+en: The weather here is hot. I carry my overcoat over my arm.
 
 # говорит: Отец Федор
 ru: В номере боюсь оставить — того и гляди, украдут.
-en: 
+en: I am afraid to leave it in the room — {before you know it|того и гляди, глазом не моргнёшь}, they will steal it.
 
 # крылатая фраза (кусок строки)
 ru: Народ здесь бедовый.
-en: 
+en: The people here are a rough lot.
 
 # крылатая фраза (кусок строки)
 ru: Не нравится мне город Ростов.
-en: 
+en: I do not like the town of Rostov.
 
 # говорит: Отец Федор
 ru: По количеству народонаселения и по своему географическому положению он значительно уступает Харькову.
-en: 
+en: In the size of its population and in its geographical position it is considerably inferior to Kharkov.
 
 # говорит: Отец Федор
 ru: Но ничего, матушка, бог даст, и в Москву вместе съездим.
-en: 
+en: But never mind, my dear, {God willing|бог даст}, we shall go to Moscow together as well.
 
 # говорит: Отец Федор
 ru: Посмотришь тогда — совсем западноевропейский город.
-en: 
+en: Then you will see — a thoroughly Western European city.
 
 # говорит: Отец Федор
 ru: А потом заживем в Самаре, возле своего заводика.
-en: 
+en: And then we shall {settle down|заживём, обоснуемся (settle down — устроиться, остепениться)} to live in Samara, next to our own little factory.
 
 # заголовок записи в книжке
 ru: Матушка Катерина Александровна
@@ -1220,68 +1220,68 @@ en: Katerina Alexandrovna, the priest’s wife
 
 # говорит: Отец Федор
 ru: Не приехал ли назад Воробьянинов? Где-то он теперь рыщет?
-en: 
+en: Has Vorobyaninov come back? Where can he be prowling now?
 
 # говорит: Отец Федор
 ru: Столуется ли еще Евстигнеев? Как моя ряса после чистки?
-en: 
+en: Is Yevstigneyev still taking his meals with us? How is my cassock after the cleaning?
 
 # говорит: Отец Федор
 ru: Во всех знакомых поддерживай уверенность, будто я нахожусь у одра тетеньки. Гуленьке напиши то же.
-en: 
+en: Keep all our acquaintances convinced that I am at my auntie’s {bedside|«у одра» — у постели больного (одр — книжн. ложе, обычно смертное)}. Write the same to Gulenka.
 
 # говорит: Отец Федор
 ru: Да! Совсем было позабыл рассказать тебе про страшный случай, происшедший со мной сегодня.
-en: 
+en: Oh yes! I had almost forgotten to tell you about the dreadful incident that befell me today.
 
 # говорит: Отец Федор
 ru: Любуясь тихим Доном, стоял я у моста и возмечтал о нашем будущем достатке.
-en: 
+en: Admiring the {quiet Don|«тихий Дон» — народное величание Дона; так назван и роман Шолохова (по-английски — And Quiet Flows the Don)}, I was standing by the bridge and {fell to dreaming|возмечтал (fall to — приняться за)} of our future prosperity.
 
 # заголовок записи в книжке
 ru: Картузик и английский кепи
-en: 
+en: The little peaked cap and the English cap
 
 # говорит: Отец Федор
 ru: Тут поднялся ветер и унес в реку картузик брата твоего, булочника.
-en: 
+en: Then a wind {got up|поднялся (о ветре: get up — подняться)} and carried off into the river the little peaked cap belonging to your brother, the baker.
 
 # говорит: Отец Федор
 ru: Только я его и видел.
-en: 
+en: {That was the last I saw of it|только я его и видел}.
 
 # выбор игрока
 ru: Купить английский кепи
-en: 
+en: Buy an {English cap|«английский кепи» — кепка английского фасона (у отца Фёдора «кепи» — мужского рода)}
 
 # выбор игрока
 ru: Ходить с непокрытой головой
-en: 
+en: Go about bareheaded
 
 # дописано для игры (не из романа)
 ru: Отец Федор походил было с непокрытой головой, но южное солнце напекло ему стриженую макушку.
-en: 
+en: Father Fyodor went about bareheaded for a while, but the southern sun baked the cropped {crown|макушка (crown — тж. «корона»)} of his head.
 
 # говорит: Отец Федор
 ru: Пришлось пойти на новый расход: купить английский кепи за 2 р. 50 к.
-en: 
+en: I had to go to a fresh expense: buying an {English cap|«английский кепи» — кепка английского фасона (у отца Фёдора «кепи» — мужского рода)} for 2 roubles 50 kopecks.
 
 # говорит: Отец Федор
 ru: Брату твоему, булочнику, ничего о случившемся не рассказывай. Убеди его, что я в Воронеже.
-en: 
+en: Tell your brother the baker nothing of what has happened. Convince him that I am in Voronezh.
 
 # говорит: Отец Федор
 ru: Плохо вот с бельем приходится. Вечером стираю, а если не высохнет, утром надеваю влажное.
-en: 
+en: Things are bad with my linen, though. I wash it in the evening, and if it does not dry, I put it on damp in the morning.
 
 # говорит: Отец Федор
 ru: При теперешней жаре это даже приятно.
-en: 
+en: In the present heat it is even pleasant.
 
 # говорит: Отец Федор
 ru: Целую тебя и обнимаю.
-en: 
+en: I kiss and embrace you.
 
 # крылатая фраза (кусок строки)
 ru: Твой вечно муж Федя.
-en: 
+en: {Your ever husband|«Твой вечно муж» — нескладная подпись отца Фёдора (вместо «вечно твой»)}, Fedya.
