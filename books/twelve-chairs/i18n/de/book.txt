@@ -2,712 +2,712 @@
 
 # заголовок главы
 ru: Безенчук и «нимфы»
-de: 
+de: Besentschuk und die „Nymphen“
 
 # заголовок главы
 ru: Кончина мадам Петуховой
-de: 
+de: Das Hinscheiden der Madame Petuchowa
 
 # заголовок главы
 ru: «Зерцало грешного»
-de: 
+de: „Des Sünders Spiegel“
 
 # заголовок главы
 ru: Муза дальних странствий
-de: 
+de: Die Muse der fernen Fahrten
 
 # заголовок главы
 ru: Великий комбинатор
-de: 
+de: Der große Kombinator
 
 # заголовок главы
 ru: Брильянтовый дым
-de: 
+de: Brillantenrauch
 
 # заголовок главы
 ru: Следы «Титаника»
-de: 
+de: Spuren von „Titanic“
 
 # заголовок главы
 ru: Голубой воришка
-de: 
+de: Der lammfromme Langfinger
 
 # заголовок главы
 ru: Где ваши локоны?
-de: 
+de: Wo sind Ihre Locken?
 
 # заголовок главы
 ru: Слесарь, попугай и гадалка
-de: 
+de: Der Schlosser, der Papagei und die Wahrsagerin
 
 # заголовок главы
 ru: Алфавит «Зеркало жизни»
-de: 
+de: Das Register „Spiegel des Lebens“
 
 # заголовок главы
 ru: Знойная женщина — мечта поэта
-de: 
+de: Ein glutvolles Weib – des Dichters Traum
 
 # заголовок главы
 ru: Дышите глубже: вы взволнованы!
-de: 
+de: Atmen Sie tiefer: Sie sind aufgeregt!
 
 # заголовок главы
 ru: «Союз меча и орала»
-de: 
+de: „Der Bund von Schwert und Pflugschar“
 
 # заголовок главы
 ru: Среди океана стульев
-de: 
+de: Inmitten eines Ozeans von Stühlen
 
 # заголовок главы
 ru: Общежитие имени монаха Бертольда Шварца
-de: 
+de: Das Mönch-Berthold-Schwarz-Wohnheim
 
 # заголовок главы
 ru: Уважайте матрацы, граждане!
-de: 
+de: Achtet die Matratzen, Bürger!
 
 # заголовок главы
 ru: Музей мебели
-de: 
+de: Das Möbelmuseum
 
 # заголовок главы
 ru: Баллотировка по-европейски
-de: 
+de: Ballotage auf europäische Art
 
 # заголовок главы
 ru: От Севильи до Гренады
-de: 
+de: Von Sevilla bis Granada
 
 # заголовок главы
 ru: Экзекуция
-de: 
+de: Die Züchtigung
 
 # заголовок главы
 ru: Людоедка Эллочка
-de: 
+de: Ellotschka die Menschenfresserin
 
 # заголовок главы
 ru: Авессалом Владимирович Изнуренков
-de: 
+de: Awessalom Wladimirowitsch Isnurenkow
 
 # заголовок главы
 ru: Клуб автомобилистов
-de: 
+de: Der Klub der Automobilisten
 
 # заголовок главы
 ru: Разговор с голым инженером
-de: 
+de: Gespräch mit einem nackten Ingenieur
 
 # заголовок главы
 ru: Два визита
-de: 
+de: Zwei Besuche
 
 # заголовок главы
 ru: Замечательная допровская корзинка
-de: 
+de: Das bemerkenswerte Gefängniskörbchen
 
 # заголовок главы
 ru: Курочка и тихоокеанский петушок
-de: 
+de: Das Hühnchen und das Hähnchen vom Stillen Ozean
 
 # заголовок главы
 ru: Автор «Гаврилиады»
-de: 
+de: Der Autor der „Gawriliade“
 
 # заголовок главы
 ru: В театре Колумба
-de: 
+de: Im Kolumbus-Theater
 
 # заголовок главы
 ru: Волшебная ночь на Волге
-de: 
+de: Zaubernacht auf der Wolga
 
 # заголовок главы
 ru: Нечистая пара
-de: 
+de: Das unreine Paar
 
 # заголовок главы
 ru: Изгнание из рая
-de: 
+de: Die Vertreibung aus dem Paradies
 
 # заголовок главы
 ru: Междупланетный шахматный конгресс
-de: 
+de: Der interplanetare Schachkongress
 
 # заголовок главы
 ru: И др.
-de: 
+de: Und andere
 
 # заголовок главы
 ru: Вид на малахитовую лужу
-de: 
+de: Blick auf die Malachitpfütze
 
 # заголовок главы
 ru: Зеленый Мыс
-de: 
+de: Das Grüne Kap
 
 # заголовок главы
 ru: Под облаками
-de: 
+de: Unter den Wolken
 
 # заголовок главы
 ru: Землетрясение
-de: 
+de: Das Erdbeben
 
 # заголовок главы
 ru: Сокровище
-de: 
+de: Der Schatz
 
 # часть романа
 ru: Часть первая · Старгородский лев
-de: 
+de: Erster Teil · Der Löwe von Stargorod
 
 # часть романа
 ru: Часть вторая · В Москве
-de: 
+de: Zweiter Teil · In Moskau
 
 # часть романа
 ru: Часть третья · Сокровище мадам Петуховой
-de: 
+de: Dritter Teil · Der Schatz der Madame Petuchowa
 
 # имя говорящего
 ru: Ипполит Матвеевич
-de: 
+de: Ippolit Matwejewitsch
 
 # имя говорящего
 ru: Клавдия Ивановна
-de: 
+de: Klawdija Iwanowna
 
 # имя говорящего
 ru: Безенчук
-de: 
+de: Besentschuk
 
 # имя говорящего
 ru: Три «нимфа»
-de: 
+de: Drei „Nymphen“
 
 # имя говорящего
 ru: Мужчина в пиджаке
-de: 
+de: Mann im Jackett
 
 # имя говорящего
 ru: Девица
-de: 
+de: Mädchen
 
 # имя говорящего
 ru: Мадам Кузнецова
-de: 
+de: Madame Kusnezowa
 
 # имя говорящего
 ru: «Пьер и Константин»
-de: 
+de: „Pierre und Konstantin“
 
 # имя говорящего
 ru: Палаточник Прусис
-de: 
+de: Budenbesitzer Prussis
 
 # имя говорящего
 ru: Горожане
-de: 
+de: Städter
 
 # имя говорящего
 ru: Отец Федор
-de: 
+de: Vater Fjodor
 
 # имя говорящего
 ru: Матушка
-de: 
+de: Die Priesterfrau
 
 # имя говорящего
 ru: Бархатный голос
-de: 
+de: Eine samtene Stimme
 
 # имя говорящего
 ru: Новый исполнитель
-de: 
+de: Der neue Erzähler
 
 # имя говорящего
 ru: Провизор Липа
-de: 
+de: Provisor Lipa
 
 # имя говорящего
 ru: Остап Бендер
-de: 
+de: Ostap Bender
 
 # имя говорящего
 ru: Дворник Тихон
-de: 
+de: Hausmeister Tichon
 
 # имя говорящего
 ru: Беспризорный
-de: 
+de: Straßenjunge
 
 # имя говорящего
 ru: Альхен
-de: 
+de: Alchen
 
 # имя говорящего
 ru: Паша Эмильевич
-de: 
+de: Pascha Emiljewitsch
 
 # имя говорящего
 ru: Старушка
-de: 
+de: Ein altes Weiblein
 
 # имя говорящего
 ru: Другая старушка
-de: 
+de: Ein anderes Weiblein
 
 # имя говорящего
 ru: Третья старушка
-de: 
+de: Ein drittes Weiblein
 
 # имя говорящего
 ru: Громкоговоритель
-de: 
+de: Lautsprecher
 
 # имя говорящего
 ru: Незнакомец
-de: 
+de: Der Unbekannte
 
 # имя говорящего
 ru: Точильщик
-de: 
+de: Scherenschleifer
 
 # имя говорящего
 ru: Лудильщик
-de: 
+de: Kesselflicker
 
 # имя говорящего
 ru: Газетчик
-de: 
+de: Zeitungsverkäufer
 
 # имя говорящего
 ru: Елена Станиславовна
-de: 
+de: Jelena Stanislawowna
 
 # имя говорящего
 ru: Полесов
-de: 
+de: Polessow
 
 # имя говорящего
 ru: Вдова Грицацуева
-de: 
+de: Die Witwe Grizazujewa
 
 # имя говорящего
 ru: Дворник дома № 5
-de: 
+de: Der Hausmeister von Nr. 5
 
 # имя говорящего
 ru: Варфоломей Коробейников
-de: 
+de: Warfolomei Korobeinikow
 
 # имя говорящего
 ru: Коридорный
-de: 
+de: Hausdiener
 
 # имя говорящего
 ru: Инженер Треухов
-de: 
+de: Ingenieur Treuchow
 
 # имя говорящего
 ru: Гаврилин
-de: 
+de: Gawrilin
 
 # имя говорящего
 ru: Режиссер кинохроники
-de: 
+de: Wochenschau-Regisseur
 
 # имя говорящего
 ru: Вагоновожатый
-de: 
+de: Straßenbahnführer
 
 # имя говорящего
 ru: Из паровозного брюха
-de: 
+de: Aus dem Bauch der Lokomotive
 
 # имя говорящего
 ru: С тротуара
-de: 
+de: Vom Bürgersteig
 
 # имя говорящего
 ru: Чарушников
-de: 
+de: Tscharuschnikow
 
 # имя говорящего
 ru: Кислярский
-de: 
+de: Kisljarski
 
 # имя говорящего
 ru: Извозчик
-de: 
+de: Droschkenkutscher
 
 # имя говорящего
 ru: Лиза
-de: 
+de: Lisa
 
 # имя говорящего
 ru: Коля
-de: 
+de: Kolja
 
 # имя говорящего
 ru: Крайний пенал слева
-de: 
+de: Der äußerste Federkasten links
 
 # имя говорящего
 ru: Пенал № 2
-de: 
+de: Federkasten Nr. 2
 
 # имя говорящего
 ru: Третий пенал
-de: 
+de: Der dritte Federkasten
 
 # имя говорящего
 ru: Гражданин матрац
-de: 
+de: Bürger Matratze
 
 # имя говорящего
 ru: Поэт
-de: 
+de: Dichter
 
 # имя говорящего
 ru: Особая категория людей
-de: 
+de: Eine besondere Kategorie von Menschen
 
 # имя говорящего
 ru: Человек в подержанной бороде
-de: 
+de: Der Mann mit dem Bart aus zweiter Hand
 
 # имя говорящего
 ru: Продавец
-de: 
+de: Verkäufer
 
 # имя говорящего
 ru: В конторе
-de: 
+de: Im Kontor
 
 # имя говорящего
 ru: Дядьев
-de: 
+de: Djadjew
 
 # имя говорящего
 ru: Никеша
-de: 
+de: Nikescha
 
 # имя говорящего
 ru: Владя
-de: 
+de: Wladja
 
 # имя говорящего
 ru: Никеша и Владя
-de: 
+de: Nikescha und Wladja
 
 # имя говорящего
 ru: Искатель Пфеферкорнов
-de: 
+de: Der Pfefferkorn-Sucher
 
 # имя говорящего
 ru: Официант
-de: 
+de: Kellner
 
 # имя говорящего
 ru: Официанты
-de: 
+de: Die Kellner
 
 # имя говорящего
 ru: Сдобный мужчина в визитке
-de: 
+de: Ein rundlicher Mann im Cutaway
 
 # имя говорящего
 ru: Лихач
-de: 
+de: Schneidiger Kutscher
 
 # имя говорящего
 ru: Аукционист
-de: 
+de: Auktionator
 
 # имя говорящего
 ru: Любитель «Правосудия»
-de: 
+de: Ein Liebhaber der „Justitia“
 
 # имя говорящего
 ru: Дама
-de: 
+de: Dame
 
 # имя говорящего
 ru: Барышня
-de: 
+de: Fräulein
 
 # имя говорящего
 ru: Мальчишка
-de: 
+de: Junge
 
 # имя говорящего
 ru: Последний гонец
-de: 
+de: Der letzte Bote
 
 # имя говорящего
 ru: Эллочка Щукина
-de: 
+de: Ellotschka Schtschukina
 
 # имя говорящего
 ru: Эрнест Павлович Щукин
-de: 
+de: Ernest Pawlowitsch Schtschukin
 
 # имя говорящего
 ru: Фима Собак
-de: 
+de: Fima Sobak
 
 # имя говорящего
 ru: Изнуренков
-de: 
+de: Isnurenkow
 
 # имя говорящего
 ru: Женский голос снизу
-de: 
+de: Eine Frauenstimme von unten
 
 # имя говорящего
 ru: Старушечий голос
-de: 
+de: Eine Altweiberstimme
 
 # имя говорящего
 ru: Секретарь редакции
-de: 
+de: Redaktionssekretär
 
 # имя говорящего
 ru: Маэстро Судейкин
-de: 
+de: Maestro Sudeikin
 
 # имя говорящего
 ru: Персицкий
-de: 
+de: Persizki
 
 # имя говорящего
 ru: Сотрудник отдела объявлений
-de: 
+de: Angestellter der Anzeigenabteilung
 
 # имя говорящего
 ru: Художник
-de: 
+de: Zeichner
 
 # имя говорящего
 ru: Переводчик
-de: 
+de: Dolmetscher
 
 # имя говорящего
 ru: Иностранцы
-de: 
+de: Ausländer
 
 # имя говорящего
 ru: «Суд и быт»
-de: 
+de: „Gericht und Alltag“
 
 # имя говорящего
 ru: Машинистка
-de: 
+de: Stenotypistin
 
 # имя говорящего
 ru: Редакционный поэт
-de: 
+de: Der Redaktionsdichter
 
 # имя говорящего
 ru: Авдотьев
-de: 
+de: Awdotjew
 
 # имя говорящего
 ru: Завхоз
-de: 
+de: Wirtschaftsleiter
 
 # имя говорящего
 ru: Старички
-de: 
+de: Alte Männlein
 
 # имя говорящего
 ru: Голубоглазый юноша
-de: 
+de: Ein blauäugiger Jüngling
 
 # имя говорящего
 ru: Редактор «Станка»
-de: 
+de: Der Redakteur der „Drehbank“
 
 # имя говорящего
 ru: Граждане
-de: 
+de: Bürger
 
 # имя говорящего
 ru: Генриетта Кислярская
-de: 
+de: Henriette Kisljarskaja
 
 # имя говорящего
 ru: Рубенс
-de: 
+de: Rubens
 
 # имя говорящего
 ru: Губернский прокурор
-de: 
+de: Gouvernementsstaatsanwalt
 
 # имя говорящего
 ru: Попугай
-de: 
+de: Papagei
 
 # имя говорящего
 ru: Степа из «Науки и жизни»
-de: 
+de: Stjopa von „Wissenschaft und Leben“
 
 # имя говорящего
 ru: Никифор Ляпис-Трубецкой
-de: 
+de: Nikifor Ljapis-Trubezkoi
 
 # имя говорящего
 ru: Начальник литстранички
-de: 
+de: Der Leiter der Literaturseite
 
 # имя говорящего
 ru: «Будни морзиста»
-de: 
+de: „Werktage eines Telegrafisten“
 
 # имя говорящего
 ru: Наперников
-de: 
+de: Napernikow
 
 # имя говорящего
 ru: Стихотворец из пригорода
-de: 
+de: Ein Verseschmied aus der Vorstadt
 
 # имя говорящего
 ru: Присутствующие
-de: 
+de: Die Anwesenden
 
 # имя говорящего
 ru: Яков Менелаевич
-de: 
+de: Jakow Menelajewitsch
 
 # имя говорящего
 ru: Подколесин
-de: 
+de: Podkolessin
 
 # имя говорящего
 ru: Степан
-de: 
+de: Stepan
 
 # имя говорящего
 ru: Кочкарев
-de: 
+de: Kotschkarjow
 
 # имя говорящего
 ru: Агафья Тихоновна
-de: 
+de: Agafja Tichonowna
 
 # имя говорящего
 ru: Симбиевич-Синдиевич
-de: 
+de: Simbijewitsch-Sindijewitsch
 
 # имя говорящего
 ru: Монтер Мечников
-de: 
+de: Monteur Metschnikow
 
 # имя говорящего
 ru: Звуковое оформление
-de: 
+de: Geräuschkulisse
 
 # имя говорящего
 ru: Галкин
-de: 
+de: Galkin
 
 # имя говорящего
 ru: Палкин
-de: 
+de: Palkin
 
 # имя говорящего
 ru: Залкинд
-de: 
+de: Salkind
 
 # имя говорящего
 ru: Ник. Сестрин
-de: 
+de: Nik. Sestrin
 
 # имя говорящего
 ru: Сережа
-de: 
+de: Serjoscha
 
 # имя говорящего
 ru: Член комиссии
-de: 
+de: Kommissionsmitglied
 
 # имя говорящего
 ru: Часовой у сходней
-de: 
+de: Wachposten am Laufsteg
 
 # имя говорящего
 ru: Виртуоз-балалаечник
-de: 
+de: Balalaika-Virtuose
 
 # имя говорящего
 ru: Кларнет
-de: 
+de: Klarinette
 
 # имя говорящего
 ru: Духовики
-de: 
+de: Die Bläser
 
 # имя говорящего
 ru: Ответственный голос
-de: 
+de: Eine verantwortliche Stimme
 
 # имя говорящего
 ru: Одноглазый
-de: 
+de: Der Einäugige
 
 # имя говорящего
 ru: Васюкинские любители
-de: 
+de: Die Wassjukier Schachfreunde
 
 # имя говорящего
 ru: Брюнет
-de: 
+de: Der Dunkelhaarige
 
 # имя говорящего
 ru: Хозе-Рауль Капабланка
-de: 
+de: José Raúl Capablanca
 
 # имя говорящего
 ru: Невообразимая толпа
-de: 
+de: Eine unvorstellbare Menge
 
 # имя говорящего
 ru: Румяный турист
-de: 
+de: Ein rotwangiger Tourist
 
 # имя говорящего
 ru: Инженер Брунс
-de: 
+de: Ingenieur Bruns
 
 # имя говорящего
 ru: Мусик
-de: 
+de: Mussik
 
 # имя говорящего
 ru: Ласковые люди
-de: 
+de: Freundliche Leute
 
 # имя говорящего
 ru: Царица Тамара
-de: 
+de: Königin Tamara
 
 # имя говорящего
 ru: Опытные проводники
-de: 
+de: Erfahrene Fremdenführer
 
 # имя говорящего
 ru: Экскурсанты
-de: 
+de: Ausflügler
 
 # имя говорящего
 ru: Сионские дети
-de: 
+de: Die Kinder Zions
 
 # имя говорящего
 ru: Сторож клуба
-de: 
+de: Der Klubwächter

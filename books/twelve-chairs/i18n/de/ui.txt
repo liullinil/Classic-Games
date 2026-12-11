@@ -3,244 +3,244 @@
 
 # заглавие
 ru: Двенадцать стульев
-de: 
+de: Die zwölf Stühle
 
 # строка заглавия на заставке
 ru: Двенадцать
-de: 
+de: Die zwölf
 
 # строка заглавия на заставке
 ru: стульев
-de: 
+de: Stühle
 
 # авторы (заставка)
 ru: И. Ильф · Е. Петров
-de: 
+de: I. Ilf · J. Petrow
 
 # авторы, род. п. («роман Ильи Ильфа и Евгения Петрова»)
 ru: Ильи Ильфа и Евгения Петрова
-de: 
+de: Ilja Ilf und Jewgeni Petrow
 
 # подзаголовок на заставке
 ru: Роман, который можно не только читать, но и прожить — словами самих авторов.
-de: 
+de: Ein Roman, den man nicht nur lesen, sondern auch erleben kann – mit den Worten der Autoren selbst.
 
 # подпись внизу заставки
 ru: Весь роман · главы I–XL
-de: 
+de: Der ganze Roman · Kapitel I–XL
 
 # «лицо» героя (шкала)
 ru: Предводитель
-de: 
+de: Der Adelsmarschall
 
 # пояснение к «Предводитель»
 ru: Бывший предводитель дворянства: грудь колесом и «как говаривалось раньше».
-de: 
+de: Ehemaliger Adelsmarschall: stolzgeschwellte Brust und „wie man früher zu sagen pflegte“.
 
 # «лицо» героя (шкала)
 ru: Делопроизводитель
-de: 
+de: Der Kanzlist
 
 # пояснение к «Делопроизводитель»
 ru: Советский служащий загса: подушечка на стуле, скоросшиватель № 2 и покорность.
-de: 
+de: Sowjetischer Angestellter am Standesamt: ein Kisschen auf dem Stuhl, Schnellhefter Nr. 2 und Fügsamkeit.
 
 # «лицо» героя (шкала)
 ru: Брильянтовый дым
-de: 
+de: Brillantenrauch
 
 # пояснение к «Брильянтовый дым»
 ru: Чем он гуще, тем хуже видно всё остальное.
-de: 
+de: Je dichter er wird, desto schlechter sieht man alles andere.
 
 # «лицо» героя (шкала)
 ru: Великий комбинатор
-de: 
+de: Der große Kombinator
 
 # пояснение к «Великий комбинатор»
 ru: Остап Бендер: четыреста сравнительно честных способов отъема денег — и «командовать парадом буду я!»
-de: 
+de: Ostap Bender: vierhundert vergleichsweise ehrliche Methoden, anderen das Geld abzunehmen – und „Die Parade kommandiere ich!“
 
 # «лицо» героя (шкала)
 ru: Стяжатель
-de: 
+de: Der Raffgierige
 
 # пояснение к «Стяжатель»
 ru: Отец Федор: мыло, кролики, домашние обеды — и всё ради свечного заводика в Самаре.
-de: 
+de: Vater Fjodor: Seife, Kaninchen, Mittagstisch – und alles für die kleine Kerzenfabrik in Samara.
 
 # раздел записной книжки
 ru: Люди
-de: 
+de: Menschen
 
 # раздел записной книжки
 ru: Места
-de: 
+de: Orte
 
 # раздел записной книжки
 ru: Вещи
-de: 
+de: Dinge
 
 # раздел записной книжки
 ru: Фразы
-de: 
+de: Sprüche
 
 # описание главы I в оглавлении
 ru: Утро делопроизводителя загса Ипполита Матвеевича: пенсне, служба, гробовых дел мастер Безенчук — и тёща, которой стало плохо.
-de: 
+de: Der Morgen des Ippolit Matwejewitsch, Kanzlist am Standesamt: der Kneifer, der Dienst, der Sargmachermeister Besentschuk – und eine Schwiegermutter, der übel geworden ist.
 
 # описание главы II в оглавлении
 ru: Умирающая Клавдия Ивановна открывает зятю тайну: брильянты зашиты в сиденье одного из двенадцати стульев.
-de: 
+de: Die sterbende Klawdija Iwanowna verrät ihrem Schwiegersohn ein Geheimnis: Die Brillanten sind in den Sitz eines der zwölf Stühle eingenäht.
 
 # описание главы III в оглавлении
 ru: Отец Федор после исповеди: мыло, кролики и домашние обеды в прошлом — ножницы, борода и отъезд «по делу» сегодня.
-de: 
+de: Vater Fjodor nach der Beichte: Seife, Kaninchen und Mittagstisch sind Vergangenheit – heute Schere, Bart und eine Abreise „in Geschäften“.
 
 # описание главы IV в оглавлении
 ru: Отец Федор в чужом пальто уезжает вечерним поездом; Ипполит Матвеевич берёт отпуск, красит волосы «Титаником» и едет в Старгород.
-de: 
+de: Vater Fjodor fährt in einem fremden Mantel mit dem Abendzug davon; Ippolit Matwejewitsch nimmt Urlaub, färbt sich die Haare mit „Titanic“ und reist nach Stargorod.
 
 # описание главы V в оглавлении
 ru: В Старгород входит молодой человек с астролябией — Остап Бендер — и ночует в дворницкой бывшего особняка Воробьяниновых.
-de: 
+de: Ein junger Mann mit einem Astrolabium – Ostap Bender – kommt nach Stargorod und übernachtet in der Hausmeisterstube der ehemaligen Villa der Worobjaninows.
 
 # описание главы VI в оглавлении
 ru: Ипполит Матвеевич открывает Остапу тайну тёщиных брильянтов; торг о процентах — и концессия: «Лед тронулся, господа присяжные заседатели!»
-de: 
+de: Ippolit Matwejewitsch verrät Ostap das Geheimnis der Brillanten seiner Schwiegermutter; Feilschen um Prozente – und eine Konzession: „Das Eis ist gebrochen, meine Herren Geschworenen!“
 
 # описание главы VII в оглавлении
 ru: Наутро усы у Ипполита Матвеевича зелёные, «Наяда» красит в цвета солнечного спектра — и Остап бреет его наголо.
-de: 
+de: Am Morgen ist der Schnurrbart des Ippolit Matwejewitsch grün, „Najade“ färbt in allen Farben des Sonnenspektrums – und Ostap rasiert ihm den Kopf kahl.
 
 # описание главы VIII в оглавлении
 ru: Остап под видом пожарного инспектора обходит 2-й дом Старсобеса, где застенчивый завхоз Альхен тихо обкрадывает старух.
-de: 
+de: Als Feuerwehrinspektor getarnt besichtigt Ostap das Altenheim Nr. 2 der Sozialfürsorge, wo der schüchterne Wirtschaftsleiter Alchen still die alten Weiblein bestiehlt.
 
 # описание главы IX в оглавлении
 ru: Бритый Ипполит Матвеевич бродит по Старгороду, встречает отца Федора со стулом — и на пустыре они рвут стул на части.
-de: 
+de: Der kahl rasierte Ippolit Matwejewitsch streift durch Stargorod, trifft Vater Fjodor mit einem Stuhl – und auf einem Brachgelände reißen die beiden den Stuhl in Stücke.
 
 # описание главы X в оглавлении
 ru: Дом № 7 по Перелешинскому: слесарь-интеллигент Полесов, гадалка Елена Боур с попугаем и вдова Грицацуева, ищущая мужа.
-de: 
+de: Haus Nr. 7 in der Pereleschinski-Gasse: der Schlosser und Intellektuelle Polessow, die Wahrsagerin Jelena Bour mit ihrem Papagei und die Witwe Grizazujewa auf Männersuche.
 
 # описание главы XI в оглавлении
 ru: Концессионеры переезжают в «Сорбонну»; архивариус Коробейников продаёт ордера на мебель — сперва Остапу, потом отцу Федору.
-de: 
+de: Die Konzessionäre ziehen ins Logierhaus „Sorbonne“; der Archivar Korobeinikow verkauft die Bezugsscheine für die Möbel – erst an Ostap, dann an Vater Fjodor.
 
 # описание главы XII в оглавлении
 ru: Утро в «Сорбонне»: соперник в номере 13, ордера на десять стульев, рассказ о гусаре-схимнике — и свадьба с вдовой послезавтра.
-de: 
+de: Morgen in der „Sorbonne“: ein Rivale in Zimmer 13, Bezugsscheine für zehn Stühle, die Geschichte vom Husaren, der Schimamönch wurde – und übermorgen die Hochzeit mit der Witwe.
 
 # описание главы XIII в оглавлении
 ru: Первое мая в Старгороде: пуск трамвая инженера Треухова, кинохроника, которая опоздала, и Полесов, узнавший Воробьянинова.
-de: 
+de: Der Erste Mai in Stargorod: Ingenieur Treuchows Straßenbahn wird eröffnet, die Wochenschau kommt zu spät, und Polessow erkennt Worobjaninow.
 
 # описание главы XIV в оглавлении
 ru: Остап собирает у гадалки тайное общество, берёт деньги «на детей» и женится на вдове Грицацуевой ради её стула.
-de: 
+de: Ostap versammelt bei der Wahrsagerin einen Geheimbund, sammelt Geld „für die Kinder“ und heiratet die Witwe Grizazujewa um ihres Stuhles willen.
 
 # описание главы XV в оглавлении
 ru: Статистика знает всё — кроме того, сколько в стране стульев. Концессионеры спят на верхних полках московского поезда.
-de: 
+de: Die Statistik weiß alles – nur nicht, wie viele Stühle es im Land gibt. Die Konzessionäre schlafen auf den oberen Pritschen des Moskauer Zuges.
 
 # описание главы XVI в оглавлении
 ru: Москва: Каланчевская площадь, извозчик и общежитие студентов-химиков имени монаха Бертольда Шварца — с фанерными «пеналами».
-de: 
+de: Moskau: der Kalantschowskaja-Platz, ein Droschkenkutscher und das Mönch-Berthold-Schwarz-Wohnheim der Chemiestudenten – mit seinen „Federkästen“ aus Sperrholz.
 
 # описание главы XVII в оглавлении
 ru: Молодые Калачовы ссорятся из-за вегетарианского обеда; Лиза одна уходит в воскресную Москву и попадает в Музей мебели.
-de: 
+de: Die jungen Kalatschows streiten über ein vegetarisches Mittagessen; Lisa geht allein ins sonntägliche Moskau und landet im Möbelmuseum.
 
 # описание главы XVIII в оглавлении
 ru: В красной гостиной музея — гамбсовский гарнитур; Ипполит Матвеевич зовёт Лизу ужинать, а стулья уходят на аукцион.
-de: 
+de: Im roten Salon des Museums – die Gambs-Garnitur; Ippolit Matwejewitsch lädt Lisa zum Abendessen ein, und die Stühle kommen unter den Hammer.
 
 # описание главы XIX в оглавлении
 ru: Старгород: вдова ищет «Суслика» через газету, а члены «Союза меча и орала» выбирают губернатора и городского голову.
-de: 
+de: Stargorod: Die Witwe sucht per Zeitungsanzeige nach ihrem „Ziesel“, und die Mitglieder des „Bundes von Schwert und Pflugschar“ wählen einen Gouverneur und ein Stadthaupt.
 
 # описание главы XX в оглавлении
 ru: Письма отца Федора с дороги — и вечер Ипполита Матвеевича с Лизой: набережная, кино, ресторан «Прага» и пропитые концессионные деньги.
-de: 
+de: Briefe von Vater Fjodor unterwegs – und ein Abend des Ippolit Matwejewitsch mit Lisa: die Uferstraße, das Kino, das Restaurant „Prag“ und das vertrunkene Geld der Konzession.
 
 # описание главы XXI в оглавлении
 ru: Аукцион: стулья продают поодиночке; Остап отправляет беспризорных следить за покупателями.
-de: 
+de: Die Versteigerung: Die Stühle werden einzeln verkauft; Ostap schickt Straßenkinder los, die den Käufern folgen sollen.
 
 # описание главы XXII в оглавлении
 ru: Эллочка Щукина обходится тридцатью словами и соперничает с дочерью Вандербильда; Остап выменивает стул на чайное ситечко.
-de: 
+de: Ellotschka Schtschukina kommt mit dreißig Wörtern aus und wetteifert mit Vanderbilts Tochter; Ostap tauscht ein Teesieb gegen einen Stuhl.
 
 # описание главы XXIII в оглавлении
 ru: Ипполит Матвеевич охотится за стулом остряка Изнуренкова, а инженер Щукин, голый и в мыльной пене, остаётся за дверью.
-de: 
+de: Ippolit Matwejewitsch ist hinter dem Stuhl des Witzbolds Isnurenkow her, und Ingenieur Schtschukin steht nackt und voller Seifenschaum vor der Tür.
 
 # описание главы XXIV в оглавлении
 ru: Редакция газеты «Станок»: торговля из-за места на полосе, клуб автомобилистов без автомобиля — и «красавец с черкесским лицом» в коридоре.
-de: 
+de: Die Redaktion der „Drehbank“: Feilschen um Platz auf der Seite, ein Klub der Automobilisten ohne Automobil – und „ein schöner Mann mit tscherkessischem Gesicht“ auf dem Flur.
 
 # описание главы XXV в оглавлении
 ru: Остап спасает голого инженера Щукина с лестницы — и уносит из его квартиры стул.
-de: 
+de: Ostap rettet den nackten Ingenieur Schtschukin aus dem Treppenhaus – und trägt aus seiner Wohnung einen Stuhl davon.
 
 # описание главы XXVI в оглавлении
 ru: Два визита Остапа: «Вывожу мебель!» — у Изнуренкова и требование опровержения — в кабинете редактора «Станка».
-de: 
+de: Ostaps zwei Besuche: „Ich räume die Möbel aus!“ bei Isnurenkow – und die Forderung nach einer Richtigstellung im Zimmer des Redakteurs der „Drehbank“.
 
 # описание главы XXVII в оглавлении
 ru: Старгород: «Союз меча и орала» в страхе доносит сам на себя; Кислярский идёт сдаваться со своей допровской корзинкой.
-de: 
+de: Stargorod: Der „Bund von Schwert und Pflugschar“ zeigt sich aus Angst selbst an; Kisljarski geht sich stellen – mit seinem Gefängniskörbchen.
 
 # описание главы XXVIII в оглавлении
 ru: Вдова Грицацуева находит в Москве «Суслика», репортёр Персицкий морочит ей голову, и ночь она проводит в Доме народов.
-de: 
+de: Die Witwe Grizazujewa findet in Moskau den Weg zu ihrem „Ziesel“, der Reporter Persizki führt sie an der Nase herum, und die Nacht verbringt sie im Haus der Völker.
 
 # описание главы XXIX в оглавлении
 ru: Поэт Ляпис-Трубецкой, автор «Гаврилиады», пристраивает стихи по редакциям Дома народов и жалуется, что у него распороли стул.
-de: 
+de: Der Dichter Ljapis-Trubezkoi, Autor der „Gawriliade“, bringt seine Verse in den Redaktionen des Hauses der Völker an den Mann und klagt, man habe ihm den Stuhl aufgeschlitzt.
 
 # описание главы XXX в оглавлении
 ru: Жара в общежитии, синяки великого комбинатора и премьера «Женитьбы» в театре Колумба; четыре стула уезжают с труппой на Волгу, а на Курском вокзале стоит Безенчук с гробами.
-de: 
+de: Hitze im Wohnheim, die blauen Flecken des großen Kombinators und die Premiere der „Heirat“ im Kolumbus-Theater; vier Stühle reisen mit der Truppe an die Wolga, und auf dem Kursker Bahnhof steht Besentschuk mit seinen Särgen.
 
 # описание главы XXXI в оглавлении
 ru: Нижний Новгород: Остап нанимается на тиражный пароход «Скрябин» художником, а Ипполит Матвеевич — «шустрым мальчиком» при нём.
-de: 
+de: Nischni Nowgorod: Ostap heuert auf dem Ziehungsdampfer „Skrjabin“ als Maler an, Ippolit Matwejewitsch als sein „flinker Junge“.
 
 # описание главы XXXII в оглавлении
 ru: Остап режет из картона сеятеля, разбрасывающего облигации, а ночью концессионеры вскрывают стул на палубе.
-de: 
+de: Ostap schneidet aus Pappe einen Sämann, der Obligationen ausstreut, und nachts schlitzen die Konzessionäre an Deck einen Stuhl auf.
 
 # описание главы XXXIII в оглавлении
 ru: В стуле — медная пластинка мастера Гамбса; транспарант разоблачён, и концессионеров ссаживают у Васюков.
-de: 
+de: Im Stuhl – das Messingschild von Meister Gambs; das Spruchband wird entlarvt, und die Konzessionäre werden bei Wassjuki an Land gesetzt.
 
 # описание главы XXXIV в оглавлении
 ru: Остап даёт в Васюках сеанс одновременной игры, обещает Нью-Москву и межпланетный конгресс — и бежит от шахматистов на лодке.
-de: 
+de: Ostap gibt in Wassjuki ein Simultanspiel, verspricht ein New-Moskau und einen interplanetaren Kongress – und flieht im Boot vor den Schachspielern.
 
 # описание главы XXXV в оглавлении
 ru: Рассвет у Чебоксар, плывущий по Волге стул, засада в Сталинграде и дачный поезд к подножью Машука.
-de: 
+de: Morgengrauen bei Tscheboksary, ein Stuhl, der die Wolga hinabtreibt, ein Hinterhalt in Stalingrad und ein Vorortzug zum Fuß des Maschuk.
 
 # описание главы XXXVI в оглавлении
 ru: Пятигорск: Остап собирает плату за вход в Провал, Ипполит Матвеевич просит милостыню у «Цветника».
-de: 
+de: Pjatigorsk: Ostap kassiert Eintritt für den Abgrund, Ippolit Matwejewitsch bettelt am „Blumengarten“ um Almosen.
 
 # описание главы XXXVII в оглавлении
 ru: Инженер Брунс на даче у Батума ждёт обеда, а отец Федор осаждает его ради гарнитура генеральши Поповой.
-de: 
+de: Ingenieur Bruns wartet in seiner Datscha bei Batum auf das Mittagessen, und Vater Fjodor belagert ihn wegen der Garnitur der Generalin Popowa.
 
 # описание главы XXXVIII в оглавлении
 ru: Военно-Грузинская дорога; обезумевший отец Федор спасается от концессионеров на скале у замка Тамары.
-de: 
+de: Die Georgische Heerstraße; der von Sinnen gekommene Vater Fjodor rettet sich vor den Konzessionären auf einen Felsen bei Tamaras Burg.
 
 # описание главы XXXIX в оглавлении
 ru: Тифлис, «Пестель» и Ялта: последний стул театра Колумба — и землетрясение в ночь на двенадцатое сентября.
-de: 
+de: Tiflis, die „Pestel“ und Jalta: der letzte Stuhl des Kolumbus-Theaters – und ein Erdbeben in der Nacht zum zwölften September.
 
 # описание главы XL в оглавлении
 ru: Последний стул — в клубе железнодорожников. Сокровище мадам Петуховой.
-de: 
+de: Der letzte Stuhl steht im Eisenbahnerklub. Der Schatz der Madame Petuchowa.
