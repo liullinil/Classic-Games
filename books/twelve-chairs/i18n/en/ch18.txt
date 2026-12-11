@@ -3,1155 +3,1155 @@
 
 # подпись места · заголовок записи в книжке
 ru: Музей мебельного мастерства
-en: 
+en: The Museum of Furniture Craftsmanship
 
 # дата и время
 ru: Москва · воскресенье, день
-en: 
+en: Moscow · Sunday, day
 
 # заголовок записи в книжке
 ru: Лиза Калачова
-en: 
+en: Liza Kalachova
 
 ru: Лиза вытерла платочком рот и смахнула с кофточки крошки.
-en: 
+en: Liza wiped her mouth with her handkerchief and brushed the crumbs off her blouse.
 
 ru: Ей стало веселее.
-en: 
+en: She felt more cheerful.
 
 ru: Она стояла перед вывеской:
-en: 
+en: She was standing in front of a sign:
 
 # вывеска/табличка: строки через « / »
 ru: МУЗЕЙ МЕБЕЛЬНОГО МАСТЕРСТВА
-en: 
+en: MUSEUM OF FURNITURE CRAFTSMANSHIP
 
 ru: Возвращаться домой было неудобно.
-en: 
+en: Going back home would have been awkward.
 
 ru: Идти было не к кому.
-en: 
+en: There was no one to go to.
 
 ru: В карманчике лежало двадцать копеек.
-en: 
+en: In her little pocket lay twenty kopecks.
 
 # выбор игрока
 ru: Начать самостоятельную жизнь с музея
-en: 
+en: Begin your independent life with a museum
 
 # выбор игрока
 ru: Вернуться домой, к Коле
-en: 
+en: Go back home to Kolya
 
 # дописано для игры (не из романа)
 ru: Лиза шагнула было к переулку и остановилась: домой идти не хотелось.
-en: 
+en: Liza took a step towards the lane and stopped: she did not {feel like going|хотелось идти (feel like doing — хотеться что-то сделать)} home.
 
 ru: И Лиза решила начать самостоятельную жизнь с посещения музея.
-en: 
+en: And Liza decided to begin her independent life with a visit to a museum.
 
 ru: Проверив наличность, Лиза пошла в вестибюль.
-en: 
+en: Having checked her funds, Liza went into the vestibule.
 
 # заголовок записи в книжке
 ru: Человек в подержанной бороде
-en: 
+en: The Man in the {Second-Hand|«подержанный» — бывший в употреблении, не новый (second-hand — «из вторых рук»)} Beard
 
 ru: Там она сразу наткнулась на человека в подержанной бороде, который, упершись тягостным взглядом в малахитовую колонну, цедил сквозь усы:
-en: 
+en: There she at once {came upon|наткнулась на (come upon — случайно натолкнуться)} a man in a {second-hand|подержанный, не новый (second-hand — «из вторых рук»)} beard who, his heavy gaze fixed upon a malachite column, was muttering through his moustache:
 
 # крылатая фраза (кусок строки)
 ru: Богато жили люди!
-en: 
+en: {They lived in style|«Богато жили» — жили роскошно, на широкую ногу (live in style — жить с шиком)}, those people!
 
 # говорит: Человек в подержанной бороде
 ru: — Богато жили люди!
-en: 
+en: ‘{They lived in style|«Богато жили» — жили роскошно, на широкую ногу (live in style — жить с шиком)}, those people!’
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Малахитовая колонна
-en: 
+en: The malachite column
 
 ru: Лиза с уважением посмотрела на колонну и прошла наверх.
-en: 
+en: Liza looked at the column with respect and went upstairs.
 
 # заголовок записи в книжке
 ru: Маленькие квадратные комнаты
-en: 
+en: Small square rooms
 
 ru: В маленьких квадратных комнатах, с такими низкими потолками, что каждый входящий туда человек казался гигантом, Лиза бродила минут десять.
-en: 
+en: In the small square rooms, with ceilings so low that every person who entered them seemed a giant, Liza wandered for about ten minutes.
 
 ru: Это были комнаты, обставленные павловским ампиром, красным деревом и карельской березой — мебелью строгой, чудесной и воинственной.
-en: 
+en: These were rooms furnished with {Emperor Paul Empire|«павловский ампир» — мебель в стиле ампир времён императора Павла I (1796–1801)}, mahogany and Karelian birch — furniture that was severe, marvellous and martial.
 
 # предмет для осмотра
 ru: Шкафы
-en: 
+en: Cabinets
 
 # заголовок записи в книжке
 ru: Шкафы, пересеченные копьями
-en: 
+en: Cabinets crossed with spears
 
 ru: Два квадратных шкафа, стеклянные дверцы которых были крест-накрест пересечены копьями, стояли против письменного стола.
-en: 
+en: Two square cabinets, whose glass doors were barred crosswise with spears, stood opposite a writing desk.
 
 # заголовок записи в книжке
 ru: Безбрежный стол
-en: 
+en: The boundless desk
 
 ru: Стол был безбрежен.
-en: 
+en: The desk was boundless.
 
 ru: Сесть за него было все равно что сесть за Театральную площадь, причем Большой театр с колоннадой и четверкой бронзовых коняг, волокущих Аполлона на премьеру «Красного мака», показался бы на столе чернильным прибором.
-en: 
+en: Sitting down at it would have been like sitting down at Theatre Square, and the Bolshoi Theatre, with its colonnade and its team of four bronze nags dragging Apollo to the premiere of ‘{The Red Poppy|«Красный мак» — балет Р. Глиэра, поставленный в Большом театре в 1927 году}’, would have looked like an inkstand on that desk.
 
 ru: Так по крайней мере чудилось Лизе, воспитываемой на морковке как некий кролик.
-en: 
+en: So, at least, it seemed to Liza, who was being {brought up|воспитываемой (bring up — воспитывать, растить)} on carrots like a rabbit of some sort.
 
 # предмет для осмотра
 ru: Кресла по углам
-en: 
+en: Armchairs in the corners
 
 # заголовок записи в книжке
 ru: Кресла с бараньими рогами
-en: 
+en: Armchairs with rams’ horns
 
 ru: По углам стояли кресла с высокими спинками, верхушки которых были загнуты на манер бараньих рогов.
-en: 
+en: In the corners stood armchairs with high {backs|спинки (back — спинка стула, кресла)}, the tops of which were curled over in the manner of rams’ horns.
 
 ru: Солнце лежало на персиковой обивке кресел.
-en: 
+en: The sun lay on the peach upholstery of the armchairs.
 
 ru: В такое кресло хотелось сейчас же сесть, но сидеть на нем воспрещалось.
-en: 
+en: Such an armchair made you want to sit down in it at once, but sitting in it was prohibited.
 
 # выбор игрока
 ru: Не садиться: воспрещается
-en: 
+en: Don’t sit down: it is prohibited
 
 # выбор игрока
 ru: Присесть на краешек, пока никто не видит
-en: 
+en: {Perch on the edge|присесть на краешек (perch — примоститься, сесть на краешек; perch — насест)} while no one is looking
 
 # дописано для игры (не из романа)
 ru: Лиза протянула было руку к подлокотнику и отдернула: сидеть воспрещалось.
-en: 
+en: Liza stretched her hand out towards the armrest and pulled it back: sitting was prohibited.
 
 # заголовок записи в книжке
 ru: Матрац в красную полоску
-en: 
+en: The red-striped mattress
 
 ru: Лиза мысленно сопоставила, как выглядело бы кресло бесценного павловского ампира рядом с ее матрацем в красную полоску.
-en: 
+en: Liza pictured to herself how an armchair of priceless {Emperor Paul Empire|«павловский ампир» — мебель в стиле ампир времён императора Павла I (1796–1801)} would look beside her red-striped mattress.
 
 ru: Выходило — ничего себе.
-en: 
+en: It {came out|выходило (come out — выйти, получиться)} — {not half bad|«ничего себе» — совсем неплохо (брит. разг. not half bad — очень даже недурно)}.
 
 # предмет для осмотра
 ru: Табличка на стене
-en: 
+en: A plaque on the wall
 
 ru: Она прочла на стене табличку с научным и идеологическим обоснованием павловского ампира и, огорчаясь тому, что у нее с Колей нет комнаты в этом дворце, вышла в неожиданный коридор.
-en: 
+en: She read the plaque on the wall with its scientific and ideological justification of {Emperor Paul Empire|«павловский ампир» — мебель в стиле ампир времён императора Павла I (1796–1801)} and, regretting that she and Kolya had no room in this palace, came out into an unexpected corridor.
 
 # заголовок записи в книжке
 ru: Неожиданный коридор
-en: 
+en: The unexpected corridor
 
 ru: По левую руку от самого пола шли низенькие полукруглые окна.
-en: 
+en: On the left-hand side, starting from the very floor, ran a row of low semicircular windows.
 
 # предмет для осмотра
 ru: Полукруглые окна
-en: 
+en: Semicircular windows
 
 # заголовок записи в книжке
 ru: Белый двухсветный зал
-en: 
+en: The white {double-height|«двухсветный» — высотой в два этажа, с двумя ярусами окон} hall
 
 ru: Сквозь них, под ногами, Лиза увидела огромный белый двухсветный зал с колоннами.
-en: 
+en: Through them, beneath her feet, Liza saw a huge white {double-height|«двухсветный» — высотой в два этажа, с двумя ярусами окон} hall with columns.
 
 ru: В зале тоже стояла мебель и блуждали посетители.
-en: 
+en: There was furniture standing in the hall too, and visitors wandering about.
 
 ru: Лиза остановилась.
-en: 
+en: Liza stopped.
 
 ru: Никогда еще она не видела зала у себя под ногами.
-en: 
+en: Never before had she seen a hall beneath her feet.
 
 ru: Дивясь и млея, она долго смотрела вниз.
-en: 
+en: Marvelling and swooning, she gazed down for a long time.
 
 ru: Вдруг она заметила, что там от кресел к бюро переходят ее сегодняшние знакомые — Бендер и его спутник, бритоголовый представительный старик.
-en: 
+en: Suddenly she noticed that down there, passing from the armchairs to a bureau, were the acquaintances she had made that day — Bender and his companion, an imposing, {shaven-headed|бритоголовый} old man.
 
 # выбор игрока
 ru: Обрадоваться знакомым
-en: 
+en: Be glad to see familiar faces
 
 # выбор игрока
 ru: Смотреть музей одной, как решила
-en: 
+en: See the museum alone, as you decided
 
 # дописано для игры (не из романа)
 ru: Лиза хотела было обойти музей одна, как решила. Но одной было скучно.
-en: 
+en: Liza had meant to go round the museum alone, as she had decided. But it was dull {on her own|одной (on one’s own — в одиночку)}.
 
 # говорит: Лиза
 ru: — Вот хорошо! — сказала Лиза. — Будет не так скучно.
-en: 
+en: ‘Oh, how nice!’ said Liza. ‘It won’t be so dull.’
 
 ru: Она очень обрадовалась, побежала вниз и сразу же заблудилась.
-en: 
+en: She was delighted, ran downstairs and promptly {got lost|заблудилась (get lost — заблудиться)}.
 
 # заголовок записи в книжке
 ru: Красная гостиная
-en: 
+en: The red {drawing room|гостиная}
 
 ru: Она попала в красную гостиную, в которой стояло предметов сорок.
-en: 
+en: She {found herself|оказалась (find oneself — оказаться)} in a red {drawing room|гостиная} in which there stood some forty {pieces|предметов (piece — здесь: предмет мебели)}.
 
 ru: Это была ореховая мебель на гнутых ножках.
-en: 
+en: It was walnut furniture on curved legs.
 
 ru: Из гостиной не было выхода.
-en: 
+en: There was no way out of the {drawing room|гостиная}.
 
 # заголовок записи в книжке
 ru: Круглая комната с верхним светом
-en: 
+en: The round room with a skylight
 
 ru: Пришлось бежать назад через круглую комнату с верхним светом, меблированную, казалось, только цветочными подушками.
-en: 
+en: She had to run back through a round room with a skylight, furnished, it seemed, with nothing but flowered cushions.
 
 ru: Она бежала мимо парчовых кресел итальянского Возрождения, мимо голландских шкафов, мимо большой готической кровати с балдахином на черных витых колоннах.
-en: 
+en: She ran past brocade armchairs of the Italian Renaissance, past Dutch cabinets, past a large Gothic bed with a canopy on black {twisted|витых (twisted — витой, кручёный)} columns.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Готическая кровать
-en: 
+en: The Gothic bed
 
 ru: Человек на этой постели казался бы не больше ореха.
-en: 
+en: A person in that bed would have looked no bigger than a nut.
 
 # заголовок записи в книжке
 ru: Руководитель экскурсии
-en: 
+en: The excursion guide
 
 ru: Наконец Лиза услышала гул экскурсантов, невнимательно слушавших руководителя, обличавшего империалистические замыслы Екатерины II в связи с любовью покойной императрицы к мебели стиля Луи-Сез.
-en: 
+en: At last Liza heard the hum of sightseers listening inattentively to their guide, who was denouncing the imperialist designs of Catherine the Second in connection with the late Empress’s love of furniture in the {Louis Seize|«Луи-Сез» (франц. Louis Seize — Людовик Шестнадцатый): стиль мебели времён Людовика XVI} style.
 
 ru: Это и был большой двухсветный зал с колоннами.
-en: 
+en: This, in fact, was the large {double-height|«двухсветный» — высотой в два этажа, с двумя ярусами окон} hall with columns.
 
 ru: Лиза прошла в противоположный его конец, где знакомый ей товарищ Бендер жарко беседовал со своим бритоголовым спутником.
-en: 
+en: Liza {made her way to|прошла в (make one’s way to — пробираться, направляться к)} the far end of it, where Comrade Bender, whom she knew, was talking heatedly with his {shaven-headed|бритоголовый} companion.
 
 ru: Подходя, Лиза услышала звучный голос:
-en: 
+en: As she approached, Liza heard a resonant voice:
 
 # говорит: Остап Бендер
 ru: — Мебель в стиле шик-модерн. Но это, кажется, не то, что нам нужно.
-en: 
+en: ‘Furniture in the {chic-modern|«шик-модерн» — так шутливо звали пышный стиль модерн (ар-нуво) начала XX века} style. But this, I think, is not what we need.’
 
 # говорит: Ипполит Матвеевич
 ru: — Да, но здесь, очевидно, есть еще и другие залы. Нам необходимо систематически все осмотреть.
-en: 
+en: ‘Yes, but there are evidently other rooms here {as well|тоже, также}. We must examine everything systematically.’
 
 # говорит: Лиза
 ru: — Здравствуйте, — сказала Лиза.
-en: 
+en: ‘Hello,’ said Liza.
 
 ru: Оба повернулись и сразу сморщились.
-en: 
+en: Both turned round and immediately winced.
 
 # говорит: Лиза
 ru: — Здравствуйте, товарищ Бендер. Хорошо, что я вас нашла. А то одной скучно. Давайте смотреть все вместе.
-en: 
+en: ‘Hello, Comrade Bender. How nice that I’ve found you. It’s so dull {on my own|одной (on one’s own — в одиночку)}. Let’s all {look round|осматривать (look round — обойти и осмотреть)} together.’
 
 ru: Концессионеры переглянулись.
-en: 
+en: The concessionaires exchanged glances.
 
 # выбор игрока
 ru: Приосаниться
-en: 
+en: {Draw yourself up|приосаниться (draw oneself up — выпрямиться, принять важный вид)}
 
 # выбор игрока
 ru: Отговориться делами
-en: 
+en: {Plead pressing business|отговориться делами (plead — ссылаться на что-то в оправдание; pressing business — срочные дела)}
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич открыл было рот, чтобы отговориться делами, но вместо этого расправил плечи.
-en: 
+en: Ippolit Matveyevich opened his mouth to {plead pressing business|отговориться делами (plead — ссылаться на что-то в оправдание; pressing business — срочные дела)}, but squared his shoulders instead.
 
 ru: Ипполит Матвеевич приосанился, хотя ему было неприятно, что Лиза может их задержать в важном деле поисков брильянтовой мебели.
-en: 
+en: Ippolit Matveyevich {drew himself up|приосанился (draw oneself up — выпрямиться, принять важный вид)}, although he did not like the thought that Liza might {hold them up|задержать их (hold up — задерживать)} in the important business of searching for the diamond furniture.
 
 # крылатая фраза (кусок строки)
 ru: Мы — типичные провинциалы
-en: 
+en: We are typical provincials
 
 # говорит: Остап Бендер
 ru: — Мы — типичные провинциалы, — сказал Бендер нетерпеливо, — но как попали сюда вы, москвичка?
-en: 
+en: ‘We are typical provincials,’ said Bender impatiently, ‘but how did you, a Muscovite, {end up|оказаться, попасть (end up — в конце концов оказаться)} here?’
 
 # говорит: Лиза
 ru: — Совершенно случайно. Я поссорилась с Колей.
-en: 
+en: ‘Quite by chance. I’ve quarrelled with Kolya.’
 
 # говорит: Ипполит Матвеевич
 ru: — Вот как? — заметил Ипполит Матвеевич.
-en: 
+en: ‘Is that so?’ remarked Ippolit Matveyevich.
 
 # говорит: Остап Бендер
 ru: — Ну, покинем этот зал, — сказал Остап.
-en: 
+en: ‘Well, let us leave this hall,’ said Ostap.
 
 # говорит: Лиза
 ru: — А я его еще не смотрела. Он такой красивенький.
-en: 
+en: ‘But I haven’t looked at it yet. It’s {ever so|ну такой… (брит. разг. ever so — очень-очень)} pretty.’
 
 # выбор игрока
 ru: Шепнуть: «Начинается!»
-en: 
+en: Whisper: ‘{Here we go|«Начинается!» — ну вот, началось}!’
 
 # выбор игрока
 ru: Откланяться и уйти без нее
-en: 
+en: {Bow out|откланяться (bow out — раскланяться и удалиться)} and leave without her
 
 # дописано для игры (не из романа)
 ru: Остап хотел было откланяться, но Лиза смотрела с такой надеждой, что пришлось остаться.
-en: 
+en: Ostap was about to {bow out|откланяться (bow out — раскланяться и удалиться)}, but Liza was looking at him so hopefully that he had to stay.
 
 # говорит: Остап Бендер
 ru: — Начинается! — шепнул Остап на ухо Ипполиту Матвеевичу.
-en: 
+en: ‘{Here we go|«Начинается!» — ну вот, началось}!’ Ostap whispered into Ippolit Matveyevich’s ear.
 
 ru: И, обращаясь к Лизе, добавил:
-en: 
+en: And, turning to Liza, he added:
 
 # крылатая фраза (кусок строки)
 ru: Упадочный стиль. Эпоха Керенского.
-en: 
+en: Decadent style. The Kerensky era.
 
 # говорит: Остап Бендер
 ru: — Смотреть здесь совершенно нечего. Упадочный стиль. Эпоха Керенского.
-en: 
+en: ‘There’s absolutely nothing to see here. Decadent style. The Kerensky era.’
 
 # говорит: Ипполит Матвеевич
 ru: — Тут где-то, мне говорили, есть мебель мастера Гамбса, — сообщил Ипполит Матвеевич, — туда, пожалуй, отправимся.
-en: 
+en: ‘I was told there is some furniture by Master Gambs somewhere here,’ announced Ippolit Matveyevich, ‘so perhaps we should go there.’
 
 # выбор игрока
 ru: Взять Воробьянинова под руку
-en: 
+en: Take Vorobyaninov’s {arm|под руку (take somebody’s arm — взять под руку)}
 
 # выбор игрока
 ru: Пойти рядом с товарищем Бендером
-en: 
+en: Walk beside Comrade Bender
 
 # дописано для игры (не из романа)
 ru: Лиза шагнула было к Бендеру, но тот посмотрел так кисло, что она взяла под руку его спутника.
-en: 
+en: Liza took a step towards Bender, but he gave her such a sour look that she took his companion’s {arm|под руку (take somebody’s arm — взять под руку)}.
 
 ru: Лиза согласилась и, взяв Воробьянинова под руку (он казался ей удивительно милым представителем науки), направилась к выходу.
-en: 
+en: Liza agreed and, taking Vorobyaninov’s {arm|под руку (take somebody’s arm — взять под руку)} (he seemed to her a wonderfully nice representative of science), headed for the exit.
 
 ru: Несмотря на всю серьезность положения и наступивший решительный момент в поисках сокровищ, Бендер, идя позади парочки, игриво смеялся.
-en: 
+en: Despite all the gravity of the situation and the decisive moment that had arrived in the search for the treasure, Bender, walking behind the couple, was laughing playfully.
 
 # крылатая фраза (кусок строки)
 ru: Предводитель команчей в роли кавалера
-en: 
+en: The {Marshal of the Comanches|«предводитель команчей» — прозвище, которое Остап дал бывшему предводителю дворянства (Marshal of the Nobility); команчи — индейское племя} in the role of a cavalier
 
 ru: Его смешил предводитель команчей в роли кавалера.
-en: 
+en: What amused him was the {Marshal of the Comanches|«предводитель команчей» — прозвище, которое Остап дал бывшему предводителю дворянства (Marshal of the Nobility); команчи — индейское племя} in the role of a cavalier.
 
 ru: Лиза сильно стесняла концессионеров.
-en: 
+en: Liza was badly {cramping the concessionaires’ style|стесняла концессионеров (cramp somebody’s style — связывать кого-то по рукам, мешать развернуться)}.
 
 ru: В то время как они одним взглядом определяли, что в комнате нужной мебели нет, и невольно влеклись в следующую, Лиза подолгу застревала в каждом отделе.
-en: 
+en: Whereas they {could tell|могли определить (tell — здесь: распознать, понять)} at a single glance that the furniture they needed was not in a room, and were drawn on involuntarily into the next one, Liza got stuck {for ages|подолгу (разг. for ages — целую вечность)} in every section.
 
 ru: Она прочитывала вслух все печатные критики на мебель, отпускала острые замечания насчет посетителей и подолгу застаивалась у каждого экспоната.
-en: 
+en: She read aloud all the printed critiques of the furniture, {passed sharp remarks|отпускала острые замечания (pass remarks — отпускать замечания)} about the visitors and lingered {for ages|подолгу (разг. for ages — целую вечность)} by every exhibit.
 
 ru: Невольно и совершенно незаметно для себя она приспосабливала виденную мебель к своей комнате и потребностям.
-en: 
+en: Involuntarily, and quite without noticing it herself, she adapted the furniture she saw to her own room and requirements.
 
 ru: Готическая кровать ей совсем не понравилась.
-en: 
+en: She did not like the Gothic bed at all.
 
 ru: Кровать была слишком велика.
-en: 
+en: The bed was too big.
 
 ru: Если бы даже Коле удалось чудом получить комнату в три квадратных сажени, то и тогда средневековое ложе не поместилось бы в комнате.
-en: 
+en: Even if Kolya were by some miracle to get a room of three {square sazhens|«три квадратных сажени» — около 14 кв. м (сажень — старинная русская мера длины, 2,13 м)}, even then the medieval couch would not fit into the room.
 
 # выбор игрока
 ru: Обмерить кровать шажками
-en: 
+en: {Pace out|обмерить шагами (pace out — отмерить шагами)} the bed
 
 # выбор игрока
 ru: Пройти мимо: все равно не поместится
-en: 
+en: Walk past: it won’t fit anyway
 
 # дописано для игры (не из романа)
 ru: Лиза хотела было пройти мимо — все равно не поместится. Но любопытно было узнать насколько.
-en: 
+en: Liza was about to walk past — it wouldn’t fit anyway. But she was curious to {find out|узнать (find out — выяснить, разузнать)} by how much.
 
 ru: Однако Лиза долго обхаживала кровать, обмеривала шажками ее подлинную площадь.
-en: 
+en: Nevertheless Liza circled the bed for a long time, {pacing out|обмеривая шагами (pace out — отмерить шагами)} its actual area with little steps.
 
 ru: Лизе было очень весело.
-en: 
+en: Liza {was enjoying herself|веселилась (enjoy oneself — веселиться, хорошо проводить время)} enormously.
 
 ru: Она не замечала кислых физиономий своих спутников, рыцарские характеры которых не позволяли им сломя голову броситься в комнату мастера Гамбса.
-en: 
+en: She did not notice the sour physiognomies of her companions, whose chivalrous natures did not permit them to rush {headlong|сломя голову} into the Master Gambs room.
 
 # выбор игрока
 ru: Потерпеть
-en: 
+en: Be patient
 
 # выбор игрока
 ru: Поторопить барышню
-en: 
+en: {Hurry the young lady along|поторопить барышню (hurry along — подгонять, торопить)}
 
 # дописано для игры (не из романа)
 ru: Остап собрался было поторопить барышню, но вовремя прикусил язык.
-en: 
+en: Ostap was on the point of {hurrying the young lady along|поторопить барышню (hurry along — подгонять, торопить)}, but {bit his tongue|прикусил язык (bite one’s tongue — сдержаться, промолчать)} in time.
 
 # говорит: Остап Бендер
 ru: — Потерпим, — шепнул Остап, — мебель не уйдет; а вы, предводитель, не жмите девочку. Я ревную.
-en: 
+en: ‘We’ll be patient,’ whispered Ostap, ‘the furniture won’t run away; and you, Marshal, don’t squeeze the girl. I’m jealous.’
 
 ru: Воробьянинов самодовольно улыбнулся.
-en: 
+en: Vorobyaninov smiled complacently.
 
 ru: Залы тянулись медленно.
-en: 
+en: The rooms {dragged on|тянулись (drag on — тянуться, затягиваться)} slowly.
 
 ru: Им не было конца.
-en: 
+en: There was no end to them.
 
 ru: Мебель александровской эпохи была представлена многочисленными комплектами.
-en: 
+en: The furniture of the {Alexander era|«александровская эпоха» — царствование императора Александра I (1801–1825)} was represented by numerous sets.
 
 ru: Сравнительно небольшие ее размеры привели Лизу в восторг.
-en: 
+en: Its comparatively modest dimensions {sent Liza into raptures|привели Лизу в восторг (send into raptures — приводить в восторг)}.
 
 # предмет для осмотра
 ru: Бюро
-en: 
+en: Bureau
 
 # заголовок записи в книжке
 ru: Бюро александровской эпохи
-en: 
+en: A bureau of the {Alexander era|«александровская эпоха» — царствование императора Александра I (1801–1825)}
 
 # говорит: Лиза
 ru: — Смотрите, смотрите! — доверчиво кричала она, хватая Воробьянинова за рукав. — Видите это бюро? Оно чудно подошло бы к нашей комнате. Правда?
-en: 
+en: ‘Look, look!’ she cried trustingly, seizing Vorobyaninov by the sleeve. ‘Do you see this bureau? It {would go beautifully in our room|чудно подошло бы к нашей комнате (go — здесь: подходить, вписываться)}. Wouldn’t it?’
 
 # говорит: Остап Бендер
 ru: — Прелестная мебель! — гневно сказал Остап. — Упадочная только.
-en: 
+en: ‘Charming furniture!’ said Ostap angrily. ‘Decadent, though.’
 
 # говорит: Лиза
 ru: — А здесь я уже была, — сказала Лиза, входя в красную гостиную, — здесь, я думаю, останавливаться не стоит.
-en: 
+en: ‘I’ve already been in here,’ said Liza, entering the red {drawing room|гостиная}, ‘so there’s no point in stopping here, I think.’
 
 ru: К ее удивлению, равнодушные к мебели спутники замерли у двери, как часовые.
-en: 
+en: To her surprise, her companions, so indifferent to furniture, froze at the door like sentries.
 
 # говорит: Лиза
 ru: — Что же вы стали? Пойдемте. Я уже устала.
-en: 
+en: ‘Why have you stopped? {Come along|Пойдёмте (come along — идёмте)}. I’m tired already.’
 
 # говорит: Ипполит Матвеевич
 ru: — Подождите, — сказал Ипполит Матвеевич, освобождаясь от ее руки, — одну минуточку.
-en: 
+en: ‘Wait,’ said Ippolit Matveyevich, freeing himself from her arm, ‘just one moment.’
 
 ru: Большая комната была перегружена мебелью.
-en: 
+en: The large room was crammed with furniture.
 
 # заголовок записи в книжке
 ru: Гамбсовские стулья
-en: 
+en: The Gambs chairs
 
 ru: Гамбсовские стулья расположились вдоль стены и вокруг стола.
-en: 
+en: Gambs chairs {had taken up their places|расположились (take up one’s place — занять своё место)} along the wall and around the table.
 
 ru: Диван в углу тоже окружали стулья.
-en: 
+en: The sofa in the corner was surrounded by chairs too.
 
 # предмет для осмотра
 ru: Стулья
-en: 
+en: Chairs
 
 ru: Их гнутые ножки и удобные спинки были захватывающе знакомы Ипполиту Матвеевичу.
-en: 
+en: Their curved legs and comfortable {backs|спинки (back — спинка стула, кресла)} were breathtakingly familiar to Ippolit Matveyevich.
 
 ru: Остап испытующе смотрел на него.
-en: 
+en: Ostap was watching him searchingly.
 
 ru: Ипполит Матвеевич стал красным.
-en: 
+en: Ippolit Matveyevich turned red.
 
 # выбор игрока
 ru: Усадить барышню и осмотреть зал
-en: 
+en: {Seat the young lady|усадить барышню (seat — усаживать)} and examine the room
 
 # выбор игрока
 ru: Броситься к стульям сию минуту
-en: 
+en: Rush to the chairs this very minute
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич рванулся было к стульям, но Остап удержал его взглядом.
-en: 
+en: Ippolit Matveyevich {made a dash for|рванулся к (make a dash for — ринуться к)} the chairs, but Ostap {held him back|удержал его (hold back — удерживать)} with a look.
 
 # говорит: Ипполит Матвеевич
 ru: — Вы устали, барышня, — сказал он Лизе, — присядьте-ка сюда и отдохните, а мы с ним походим немного. Это, кажется, интересный зал.
-en: 
+en: ‘You are tired, young lady,’ he said to Liza, ‘do sit down here and have a rest, while he and I walk about a little. This seems to be an interesting room.’
 
 ru: Лизу усадили.
-en: 
+en: They {sat Liza down|усадили Лизу (sit somebody down — усадить)}.
 
 ru: Концессионеры отошли к окну.
-en: 
+en: The concessionaires withdrew to the window.
 
 # говорит: Остап Бендер
 ru: — Они? — спросил Остап.
-en: 
+en: ‘Is it them?’ asked Ostap.
 
 # говорит: Ипполит Матвеевич
 ru: — Как будто они. Нужно более тщательно осмотреть.
-en: 
+en: ‘It looks like them. We must examine them more thoroughly.’
 
 # говорит: Остап Бендер
 ru: — Все стулья тут?
-en: 
+en: ‘Are all the chairs here?’
 
 # говорит: Ипполит Матвеевич
 ru: — Сейчас я посчитаю. Подождите, подождите…
-en: 
+en: ‘I’ll count them this minute. Wait, wait…’
 
 ru: Воробьянинов стал переводить глаза со стула на стул.
-en: 
+en: Vorobyaninov began shifting his eyes from chair to chair.
 
 # говорит: Ипполит Матвеевич
 ru: — Позвольте, — сказал он наконец, — двадцать стульев. Этого не может быть. Их ведь должно быть всего десять.
-en: 
+en: ‘{Hold on|«Позвольте» — постойте (hold on — погодите)},’ he said at last, ‘twenty chairs. That cannot be. There should only be ten of them, after all.’
 
 # говорит: Остап Бендер
 ru: — А вы присмотритесь хорошо. Может быть, это не те стулья.
-en: 
+en: ‘Then take a good look. Perhaps these aren’t the right chairs.’
 
 ru: Они стали ходить между стульями.
-en: 
+en: They began walking among the chairs.
 
 # говорит: Остап Бендер
 ru: — Ну? — торопил Остап.
-en: 
+en: ‘Well?’ Ostap {urged him|торопил его (urge — подгонять, торопить)}.
 
 # предмет для осмотра
 ru: Спинка
-en: 
+en: The {back|спинка (стула, кресла)} of a chair
 
 # говорит: Ипполит Матвеевич
 ru: — Спинка как будто не такая, как у моих.
-en: 
+en: ‘The {back|спинка (стула, кресла)} doesn’t seem quite like the ones on mine.’
 
 # говорит: Остап Бендер
 ru: — Значит, не те?
-en: 
+en: ‘So they’re not the right ones?’
 
 # говорит: Ипполит Матвеевич
 ru: — Не те.
-en: 
+en: ‘Not the right ones.’
 
 # говорит: Остап Бендер
 ru: — Напрасно я с вами связался, кажется.
-en: 
+en: ‘It looks as if I {got mixed up with|связался с (get mixed up with — связаться, впутаться)} you for nothing.’
 
 ru: Ипполит Матвеевич был совершенно подавлен.
-en: 
+en: Ippolit Matveyevich was utterly crushed.
 
 # выбор игрока
 ru: Продолжить заседание
-en: 
+en: Continue the meeting
 
 # выбор игрока
 ru: Махнуть рукой на музей
-en: 
+en: {Give up on|махнуть рукой на (give up on — разувериться в, бросить)} the museum
 
 # дописано для игры (не из романа)
 ru: Остап махнул было рукой, но тут же опомнился: в таком деле не машут руками.
-en: 
+en: Ostap was about to {wave the whole thing away|махнуть рукой — бросить дело, отступиться}, but at once {thought better of it|опомнился (think better of it — передумать)}: in a business like this you don’t go waving your hands about.
 
 # говорит: Остап Бендер
 ru: — Ладно, — сказал Остап, — заседание продолжается.
-en: 
+en: ‘All right,’ said Ostap, ‘the meeting continues.
 
 # крылатая фраза (кусок строки)
 ru: Стул — не иголка. Найдется.
-en: 
+en: ‘{A chair is not a needle|«Стул — не иголка»: не иголка в стоге сена (по-английски a needle in a haystack), не потеряется}. It will {turn up|найдётся (turn up — найтись, объявиться)}.
 
 # говорит: Остап Бендер
 ru: Дайте ордера сюда. Придется вступить в неприятный контакт с администрацией музея.
-en: 
+en: ‘Give me the {orders|ордера (на мебель)}. I shall have to {enter into|вступить в (enter into — вступать в отношения, переговоры)} unpleasant contact with the museum administration.
 
 # говорит: Остап Бендер
 ru: Садитесь рядом с девочкой и сидите. Я сейчас приду.
-en: 
+en: ‘Sit down next to the girl and {stay put|сидите (stay put — оставаться на месте)}. I’ll be back in a moment.’
 
 # крылатая фраза (кусок строки)
 ru: Сказка любви дорогой
-en: 
+en: A {fairy tale|сказка} of love so dear
 
 # говорит: Лиза
 ru: — Чего это вы такой грустный? — говорила Лиза. — Вы устали?
-en: 
+en: ‘Why are you so sad?’ Liza was saying. ‘Are you tired?’
 
 ru: Ипполит Матвеевич отделывался молчанием.
-en: 
+en: Ippolit Matveyevich {fobbed her off with silence|отделывался молчанием (fob somebody off — отделаться от кого-то, отговориться)}.
 
 # говорит: Лиза
 ru: — У вас голова болит?
-en: 
+en: ‘Have you got a headache?’
 
 # крылатая фраза (кусок строки)
 ru: Отсутствие женской ласки сказывается на жизненном укладе
-en: 
+en: The absence of feminine tenderness {tells upon|сказывается на (tell on, tell upon — сказываться на)} one’s {way of life|жизненный уклад, образ жизни}
 
 # говорит: Ипполит Матвеевич
 ru: — Да, немножко. Заботы, знаете ли. Отсутствие женской ласки сказывается на жизненном укладе.
-en: 
+en: ‘Yes, a little. Worries, you know. The absence of feminine tenderness {tells upon|сказывается на (tell on, tell upon — сказываться на)} one’s {way of life|жизненный уклад, образ жизни}.’
 
 ru: Лиза сперва удивилась, а потом, посмотрев на своего бритоголового собеседника, и на самом деле его пожалела.
-en: 
+en: Liza was surprised at first, but then, looking at her {shaven-headed|бритоголовый} interlocutor, she really did {feel sorry for|пожалела (feel sorry for — жалеть кого-то)} him.
 
 # заголовок записи в книжке
 ru: Ипполит Матвеевич Воробьянинов
 en: Ippolit Matveyevich Vorobyaninov
 
 ru: Глаза у Воробьянинова были страдальческие.
-en: 
+en: Vorobyaninov’s eyes had a martyred look.
 
 ru: Пенсне не скрывало резко обозначавшихся мешочков.
-en: 
+en: His {pince-nez|пенсне (франц. pince-nez — «щиплет нос»)} did not hide the bags that had become sharply marked beneath his eyes.
 
 ru: Быстрый переход от спокойной жизни делопроизводителя уездного загса к неудобному и хлопотливому быту охотника за брильянтами и авантюриста даром не дался.
-en: 
+en: The rapid transition from the quiet life of a district registry office clerk to the uncomfortable and hectic existence of a diamond hunter and adventurer {had taken its toll|«даром не дался» — не прошёл бесследно (take its toll — сказаться, взять своё)}.
 
 ru: Ипполит Матвеевич сильно похудел, и у него стала побаливать печень.
-en: 
+en: Ippolit Matveyevich had grown much thinner, and his liver had started {playing up|побаливать (play up — барахлить, капризничать)} now and then.
 
 ru: Под суровым надзором Бендера Ипполит Матвеевич терял свою физиономию и быстро растворялся в могучем интеллекте сына турецко-подданного.
-en: 
+en: Under Bender’s stern supervision Ippolit Matveyevich was losing his individuality and rapidly dissolving in the mighty intellect of the son of a Turkish subject.
 
 ru: Теперь, когда он на минуту остался вдвоем с очаровательной гражданкой Калачовой, ему захотелось рассказать ей обо всех горестях и волнениях,
-en: 
+en: Now that he had been left alone for a minute with the charming Citizen Kalachova, he felt an urge to tell her about all his sorrows and anxieties,
 
 # выбор игрока
 ru: Промолчать
-en: 
+en: Keep silent
 
 # выбор игрока
 ru: Рассказать ей обо всем
-en: 
+en: Tell her everything
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич набрал было воздуху, но вспомнил суровый надзор Бендера и осекся.
-en: 
+en: Ippolit Matveyevich {drew a deep breath|набрал воздуху (draw breath — вдохнуть)}, but remembered Bender’s stern supervision and {checked himself|осёкся (check oneself — сдержаться, осечься)}.
 
 ru: но он не посмел этого сделать.
-en: 
+en: but he did not dare to do so.
 
 # говорит: Ипполит Матвеевич
 ru: — Да, — сказал он, нежно глядя на собеседницу, — такие дела. Как же вы поживаете, Елизавета…
-en: 
+en: ‘Yes,’ he said, gazing tenderly at his interlocutor, ‘that’s how things are. And how are you {getting on|поживаете (get on — жить, справляться)}, Yelizaveta…’
 
 # говорит: Лиза
 ru: — Петровна. А вас как зовут?
-en: 
+en: ‘Petrovna. And what is your name?’
 
 ru: Обменялись именами-отчествами.
-en: 
+en: They exchanged first names and patronymics.
 
 # выбор: мысль
 ru: «Сказка любви дорогой»…
-en: 
+en: ‘{A fairy tale of love so dear|«Сказка любви дорогой» — чувствительная фраза в духе старинного романса}’…
 
 ru: «Сказка любви дорогой», — подумал Ипполит Матвеевич, вглядываясь в простенькое лицо Лизы.
-en: 
+en: ‘{A fairy tale of love so dear|«Сказка любви дорогой» — чувствительная фраза в духе старинного романса},’ thought Ippolit Matveyevich, gazing into Liza’s simple little face.
 
 ru: Так страстно, так неотвратимо захотелось старому предводителю женской ласки, отсутствие которой тяжело сказывается на жизненном укладе,
-en: 
+en: So passionately, so irresistibly did the old Marshal {long for|жаждать, тосковать по (long for — страстно желать)} feminine tenderness, the absence of which {tells so heavily upon|так тяжело сказывается на (tell on, tell upon — сказываться на)} one’s {way of life|жизненный уклад, образ жизни},
 
 # выбор игрока
 ru: Взять Лизину лапку
-en: 
+en: Take Liza’s little paw
 
 # выбор игрока
 ru: Сидеть смирно, как подобает научному работнику
-en: 
+en: Sit still, as befits a scientific worker
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич посидел смирно не больше минуты.
-en: 
+en: Ippolit Matveyevich sat still for no more than a minute.
 
 ru: что он немедленно взял Лизину лапку в свои морщинистые руки и горячо заговорил о Париже.
-en: 
+en: that he immediately took Liza’s little paw in his wrinkled hands and began to talk ardently about Paris.
 
 # заголовок записи в книжке
 ru: Редереры и дамский оркестр
-en: 
+en: Roederers and a ladies’ orchestra
 
 ru: Ему захотелось быть богатым, расточительным и неотразимым.
-en: 
+en: He felt a longing to be rich, extravagant and irresistible.
 
 ru: Ему хотелось увлекать и под шум оркестров пить редереры с красоткой из дамского оркестра в отдельном кабинете.
-en: 
+en: He longed to captivate, and to drink Roederers to the din of orchestras with a beauty from a ladies’ orchestra in a {private room|«отдельный кабинет» — отдельная комната в ресторане для уединённого ужина}.
 
 ru: О чем было говорить с этой девочкой, которая, безусловно, ничего не знает ни о редерерах, ни о дамских оркестрах и которая по своей природе даже не может постичь всей прелести этого жанра.
-en: 
+en: What was there to talk about with this girl, who undoubtedly knew nothing about Roederers or ladies’ orchestras, and who by her very nature could not even grasp the full charm of that genre?
 
 ru: А быть увлекательным так хотелось!
-en: 
+en: And he did so want to be captivating!
 
 ru: И Ипполит Матвеевич обольщал Лизу рассказами о Париже.
-en: 
+en: And Ippolit Matveyevich beguiled Liza with stories about Paris.
 
 # говорит: Лиза
 ru: — Вы научный работник? — спросила Лиза.
-en: 
+en: ‘Are you a scientific worker?’ asked Liza.
 
 # говорит: Ипполит Матвеевич
 ru: — Да, некоторым образом, — ответил Ипполит Матвеевич, чувствуя, что со времени знакомства с Бендером он вновь приобрел не свойственное ему в последние годы нахальство.
-en: 
+en: ‘Yes, {in a manner of speaking|некоторым образом, так сказать},’ replied Ippolit Matveyevich, feeling that since {making Bender’s acquaintance|знакомства с Бендером (make somebody’s acquaintance — познакомиться с кем-то)} he had regained a brazenness that had been foreign to him in recent years.
 
 # говорит: Лиза
 ru: — А сколько вам лет, простите за нескромность?
-en: 
+en: ‘And how old are you, if you’ll pardon my indiscretion?’
 
 # говорит: Ипполит Матвеевич
 ru: — К науке, которую я в настоящий момент представляю, это не имеет отношения.
-en: 
+en: ‘That {has no bearing on|не имеет отношения к (have a bearing on — иметь отношение к)} the science which I represent at the present moment.’
 
 ru: Этим быстрым и метким ответом Лиза была покорена.
-en: 
+en: Liza was conquered by this quick and apt reply.
 
 # говорит: Лиза
 ru: — Но все-таки? Тридцать? Сорок? Пятьдесят?
-en: 
+en: ‘But still? Thirty? Forty? Fifty?’
 
 # выбор игрока
 ru: — Почти. Тридцать восемь.
-en: 
+en: ‘Nearly. Thirty-eight.’
 
 # крылатая фраза (кусок строки)
 ru: Почти. Тридцать восемь.
-en: 
+en: Nearly. Thirty-eight.
 
 # выбор игрока
 ru: Сознаться: пятьдесят два
-en: 
+en: Confess: fifty-two
 
 # дописано для игры (не из романа)
 ru: «Пятьдесят два», — чуть было не сказал Ипполит Матвеевич, но вовремя вспомнил о Париже.
-en: 
+en: ‘Fifty-two,’ Ippolit Matveyevich very nearly said, but remembered Paris in time.
 
 # говорит: Лиза
 ru: — Ого! Вы выглядите значительно моложе.
-en: 
+en: ‘Oho! You look considerably younger.’
 
 ru: Ипполит Матвеевич почувствовал себя счастливым.
-en: 
+en: Ippolit Matveyevich felt happy.
 
 # говорит: Ипполит Матвеевич
 ru: — Когда вы доставите мне счастье увидеться с вами снова? — спросил Ипполит Матвеевич в нос.
-en: 
+en: ‘When will you grant me the happiness of seeing you again?’ asked Ippolit Matveyevich, speaking through his nose.
 
 ru: Лизе стало очень стыдно.
-en: 
+en: Liza felt terribly embarrassed.
 
 ru: Она заерзала в кресле и затосковала.
-en: 
+en: She began to fidget in her armchair and grew miserable.
 
 # говорит: Лиза
 ru: — Куда это товарищ Бендер запропастился? — сказала она тоненьким голосом.
-en: 
+en: ‘Wherever has Comrade Bender {got to|запропастился (where has he got to? — куда он подевался?)}?’ she said in a thin little voice.
 
 # говорит: Ипполит Матвеевич
 ru: — Так когда же? — спросил Воробьянинов нетерпеливо. — Когда и где мы увидимся?
-en: 
+en: ‘So when?’ asked Vorobyaninov impatiently. ‘When and where shall we meet?’
 
 # говорит: Лиза
 ru: — Ну, я не знаю. Когда хотите.
-en: 
+en: ‘Well, I don’t know. Whenever you like.’
 
 # говорит: Ипполит Матвеевич
 ru: — Сегодня можно?
-en: 
+en: ‘Can it be today?’
 
 # говорит: Лиза
 ru: — Сегодня?
-en: 
+en: ‘Today?’
 
 # выбор игрока
 ru: Умолять
-en: 
+en: Implore her
 
 # выбор игрока
 ru: Отступиться до другого раза
-en: 
+en: {Back down|отступиться (back down — уступить, пойти на попятную)} until another time
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было отступиться, но Париж и редереры не отпускали.
-en: 
+en: Ippolit Matveyevich was about to {back down|отступиться (back down — уступить, пойти на попятную)}, but Paris and the Roederers would not let him go.
 
 # говорит: Ипполит Матвеевич
 ru: — Умоляю вас.
-en: 
+en: ‘I implore you.’
 
 # выбор игрока
 ru: Согласиться
-en: 
+en: Agree
 
 # выбор игрока
 ru: Отказать
-en: 
+en: Refuse
 
 # дописано для игры (не из романа)
 ru: Лиза хотела было отказать, но взглянула на страдальческие глаза собеседника и пожалела его.
-en: 
+en: Liza was about to refuse, but she glanced at the martyred eyes of her interlocutor and {took pity on|пожалела (take pity on — сжалиться над)} him.
 
 # говорит: Лиза
 ru: — Ну, хорошо. Пусть сегодня. Заходите к нам.
-en: 
+en: ‘Well, all right. Today, then. {Come round to our place|заходите к нам (come round — зайти в гости; our place — наш дом)}.’
 
 # крылатая фраза (кусок строки)
 ru: Это май-баловник, это май-чародей
-en: 
+en: It is May, the young scamp, it is May, the enchanter
 
 # говорит: Ипполит Матвеевич
 ru: — Нет, давайте встретимся на воздухе. Теперь такие погоды замечательные. Знаете стихи: «Это май-баловник, это май-чародей веет свежим своим опахалом».
-en: 
+en: ‘No, let us meet in the open air. We are having such marvellous weather now. You know the lines: “It is May, the young scamp, it is May, the enchanter, who flutters his fresh feather fan.”’
 
 # говорит: Лиза
 ru: — Это Жарова стихи?
-en: 
+en: ‘Is that by Zharov?’
 
 # говорит: Ипполит Матвеевич
 ru: — М-м… Кажется. Так сегодня? Где же?
-en: 
+en: ‘Hm… I believe so. So, today? Where, then?’
 
 # говорит: Лиза
 ru: — Какой вы странный! Где хотите. Хотите — у несгораемого шкафа? Знаете? Когда стемнеет…
-en: 
+en: ‘How strange you are! Wherever you like. {How about|может быть; как насчёт (how about…? — как насчёт…?)} by the fireproof safe? Do you know it? When it gets dark…’
 
 # выбор игрока
 ru: Поцеловать ручку в три разделения
-en: 
+en: Kiss her little hand {in three movements|«в три разделения» — по-строевому, на три счёта, как ружейный приём на учениях}
 
 # выбор игрока
 ru: Пожать руку по-советски
-en: 
+en: Shake hands the Soviet way
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич протянул было руку для пожатия, но предводитель в нем взял верх.
-en: 
+en: Ippolit Matveyevich {held out|протянул (hold out — протягивать)} his hand to shake hers, but the Marshal in him {gained the upper hand|взял верх (gain the upper hand — взять верх; hand — «рука»)}.
 
 ru: Едва Ипполит Матвеевич успел поцеловать Лизе руку, что он сделал весьма торжественно, в три разделения, как вернулся Остап.
-en: 
+en: Ippolit Matveyevich had barely managed to kiss Liza’s hand, which he did most solemnly, {in three movements|«в три разделения» — по-строевому, на три счёта, как ружейный приём на учениях}, when Ostap returned.
 
 ru: Остап был очень деловит.
-en: 
+en: Ostap was very businesslike.
 
 # говорит: Остап Бендер
 ru: — Простите, мадемуазель, — сказал он быстро, — но мы с приятелем не сможем вас проводить. Открылось небольшое, но очень важное дельце. Нам надо срочно отправиться в одно место.
-en: 
+en: ‘Forgive me, {mademoiselle|«мадемуазель» (франц.) — барышня},’ he said quickly, ‘but my friend and I shall not be able to {see you home|проводить вас (see somebody home — проводить до дома)}. A small but very important little matter {has come up|открылось, возникло (come up — возникнуть)}. We have to go somewhere urgently.’
 
 ru: У Ипполита Матвеевича захватило дыханье.
-en: 
+en: Ippolit Matveyevich’s breath caught in his throat.
 
 # выбор игрока
 ru: Бежать за Остапом
-en: 
+en: Run after Ostap
 
 # выбор игрока
 ru: Проводить барышню
-en: 
+en: {See the young lady home|проводить барышню (see somebody home — проводить до дома)}
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич привстал было, чтобы предложить барышне руку, но Остап уже тянул его за рукав.
-en: 
+en: Ippolit Matveyevich half rose to offer the young lady his arm, but Ostap was already tugging at his sleeve.
 
 # говорит: Ипполит Матвеевич
 ru: — До свиданья, Елизавета Петровна, — сказал он поспешно, — простите, простите, простите, но мы страшно спешим.
-en: 
+en: ‘Goodbye, Yelizaveta Petrovna,’ he said hastily, ‘forgive me, forgive me, forgive me, but we are in a terrible hurry.’
 
 ru: И компаньоны убежали, оставив удивленную Лизу в комнате, обильно обставленной гамбсовской мебелью.
-en: 
+en: And the partners ran off, leaving the astonished Liza in a room abundantly filled with Gambs furniture.
 
 # говорит: Остап Бендер
 ru: — Если бы не я, — сказал Остап, когда они спускались по лестнице, — ни черта бы не вышло.
-en: 
+en: ‘If it hadn’t been for me,’ said Ostap as they went down the stairs, ‘not a damned thing would have {come of it|вышло бы (come of — выйти, получиться из)}.
 
 # крылатая фраза (кусок строки)
 ru: Молитесь на меня!
-en: 
+en: Worship me!
 
 # говорит: Остап Бендер
 ru: Молитесь на меня! Молитесь, молитесь, не бойтесь, голова не отвалится!
-en: 
+en: ‘Worship me! Worship, worship, don’t be afraid — your head won’t fall off!
 
 # говорит: Остап Бендер
 ru: Слушайте! Ваша мебель музейного значения не имеет. Ей место не в музее, а в казарме штрафного батальона. Вы удовлетворены этой ситуацией?
-en: 
+en: ‘Listen! Your furniture is of no museum significance. Its place is not in a museum but in the barracks of a penal battalion. Are you satisfied with this situation?’
 
 # говорит: Ипполит Матвеевич
 ru: — Что за издевательство! — воскликнул Воробьянинов, начавший было освобождаться из-под ига могучего интеллекта сына турецко-подданного.
-en: 
+en: ‘This is sheer mockery!’ exclaimed Vorobyaninov, who had begun to free himself from under the yoke of the mighty intellect of the son of a Turkish subject.
 
 # говорит: Остап Бендер
 ru: — Молчание, — холодно сказал Остап, — вы не знаете, что происходит.
-en: 
+en: ‘Silence,’ said Ostap coldly, ‘you don’t know {what is going on|что происходит (go on — происходить)}.
 
 # говорит: Остап Бендер
 ru: Если мы сейчас не захватим нашу мебель — кончено. Никогда нам ее не видать.
-en: 
+en: ‘If we don’t seize our furniture now, it’s all over. We shall never see it again.
 
 # говорит: Остап Бендер
 ru: Только что я имел в конторе тяжелый разговорчик с заведующим этой исторической свалкой.
-en: 
+en: ‘I’ve just had a painful little chat in the office with the director of this historical rubbish dump.’
 
 # говорит: Ипполит Матвеевич
 ru: — Ну, и что же? — закричал Ипполит Матвеевич. — Что же сказал вам заведующий?
-en: 
+en: ‘Well, and what then?’ cried Ippolit Matveyevich. ‘What did the director tell you?’
 
 # говорит: Остап Бендер
 ru: — Сказал все, что надо. Не волнуйтесь.
-en: 
+en: ‘He told me all that was needed. Don’t get excited.
 
 # заголовок записи в книжке
 ru: Заведующий музеем
-en: 
+en: The museum director
 
 # говорит: Остап Бендер
 ru: «Скажите, — спросил я его, — чем объяснить, что направленная вам по ордеру мебель из Старгорода не имеется в наличности?»
-en: 
+en: ‘“Tell me,” I asked him, “how do you explain the fact that the furniture sent to you under an order from Stargorod {is not in evidence|«не имеется в наличности» — канцелярское: отсутствует (in evidence — налицо)}?”
 
 # говорит: Остап Бендер
 ru: Спросил я это, конечно, любезно, в товарищеском порядке.
-en: 
+en: ‘I asked it, of course, politely, in a comradely manner.
 
 # говорит: Остап Бендер
 ru: «Какая это мебель? — спрашивает он. — У меня в музее таких фактов не наблюдается».
-en: 
+en: ‘“What furniture is that?” he asks. “No such facts are observed in my museum.”
 
 # говорит: Остап Бендер
 ru: Я ему сразу ордера подсунул. Он полез в книги. Искал полчаса и наконец возвращается.
-en: 
+en: ‘I slipped him the {orders|ордера (на мебель)} straight away. He dived into his books. He searched for half an hour, and at last back he comes.
 
 # говорит: Остап Бендер
 ru: Ну, как вы себе представляете? Где эта мебель?
-en: 
+en: ‘Well, what do you suppose? Where is that furniture?’
 
 # говорит: Ипполит Матвеевич
 ru: — Пропала? — пискнул Воробьянинов.
-en: 
+en: ‘Gone?’ squeaked Vorobyaninov.
 
 # говорит: Остап Бендер
 ru: — Представьте себе, нет. Представьте себе, что в таком кавардаке она уцелела. Как я вам уже говорил, музейной ценности она не имеет.
-en: 
+en: ‘Just imagine — it isn’t. Just imagine, in such a shambles it has survived. As I’ve already told you, it is of no museum value.
 
 # говорит: Остап Бендер
 ru: Ее свалили в склад, и только вчера, заметьте себе, вчера, через семь лет (она лежала на складе семь лет!), она была отправлена в аукцион на продажу.
-en: 
+en: ‘They dumped it in a warehouse, and only yesterday — {mark you|заметьте (брит. разг., вставка в речь)}, yesterday — after seven years (it had been lying in the warehouse for seven years!), it was sent off to auction to be sold.
 
 # говорит: Остап Бендер
 ru: Аукцион Главнауки. И, если ее не купили вчера или сегодня утром, она наша! Вы удовлетворены?
-en: 
+en: ‘The Glavnauka auction. And if it wasn’t bought yesterday or this morning, it’s ours! Are you satisfied?’
 
 # говорит: Ипполит Матвеевич
 ru: — Скорее! — закричал Ипполит Матвеевич.
-en: 
+en: ‘Hurry!’ cried Ippolit Matveyevich.
 
 # выбор игрока
 ru: Кликнуть извозчика
-en: 
+en: Hail a cabman
 
 # выбор игрока
 ru: Бежать пешком: Петровка недалеко
-en: 
+en: Run there on foot: Petrovka is not far
 
 # дописано для игры (не из романа)
 ru: Остап прикинул было, далеко ли до Петровки, и махнул рукой: время дороже денег.
-en: 
+en: Ostap began to reckon how far it was to Petrovka, then {waved the idea aside|махнул рукой (wave aside — отмахнуться)}: time is worth more than money.
 
 # говорит: Остап Бендер
 ru: — Извозчик! — завопил Остап.
-en: 
+en: ‘Cabman!’ yelled Ostap.
 
 ru: Они сели не торгуясь.
-en: 
+en: They climbed in without haggling.
 
 # крылатая фраза (кусок строки)
 ru: Вино, женщины и карты нам обеспечены
-en: 
+en: Wine, women and cards are {in the bag|«обеспечены» — дело верное (in the bag — «в мешке»: считай, уже наше)}
 
 # говорит: Остап Бендер
 ru: — Молитесь на меня, молитесь! Не бойтесь, гофмаршал! Вино, женщины и карты нам обеспечены. Тогда рассчитаемся и за голубой жилет.
-en: 
+en: ‘Worship me, worship! Don’t be afraid, {Marshal of the Court|«гофмаршал» (нем. Hofmarschall) — придворный чин, ведавший хозяйством двора: Остап в шутку «повышает» предводителя}! Wine, women and cards are {in the bag|«обеспечены» — дело верное (in the bag — «в мешке»: считай, уже наше)}. Then we’ll {settle up|рассчитаемся (settle up — расплатиться, рассчитаться)} for the blue waistcoat too.’
 
 # подпись места
 ru: Пассаж на Петровке
-en: 
+en: The arcade on Petrovka
 
 ru: В пассаж на Петровке, где помещается аукционный зал, концессионеры вбежали бодрые, как жеребцы.
-en: 
+en: The concessionaires {burst into|ворвались в (burst into — ворваться)} the arcade on Petrovka, where the auction room was housed, as frisky as stallions.
 
 # заголовок записи в книжке
 ru: Аукцион в пассаже на Петровке
-en: 
+en: The auction in the arcade on Petrovka
 
 ru: В первой же комнате аукциона они увидели то, что так долго искали.
-en: 
+en: In the very first room of the auction they saw what they had been seeking for so long.
 
 # предмет для осмотра
 ru: Стулья вдоль стенки
-en: 
+en: Chairs along the wall
 
 # заголовок записи в книжке
 ru: Десять стульев Ипполита Матвеевича
-en: 
+en: Ippolit Matveyevich’s ten chairs
 
 ru: Все десять стульев Ипполита Матвеевича стояли вдоль стенки на своих гнутых ножках.
-en: 
+en: All ten of Ippolit Matveyevich’s chairs stood along the wall on their curved legs.
 
 ru: Даже обивка на них не потемнела, не выгорела, не попортилась.
-en: 
+en: Even their upholstery had not darkened, had not faded, had not been spoilt.
 
 ru: Стулья были свежие и чистые, как будто только что вышли из-под надзора рачительной Клавдии Ивановны.
-en: 
+en: The chairs were fresh and clean, as though they had only just emerged from under the watchful eye of the assiduous Klavdia Ivanovna.
 
 # говорит: Ипполит Матвеевич
 ru: — Боже, боже, — твердил Ипполит Матвеевич, — они, они. Они самые. На этот раз сомнений никаких.
-en: 
+en: ‘Good Lord, good Lord,’ Ippolit Matveyevich kept repeating, ‘it’s them, it’s them. The very same. This time there’s no doubt whatsoever.’
 
 # говорит: Остап Бендер
 ru: — На всякий случай проверим, — сказал Остап, стараясь быть спокойным.
-en: 
+en: ‘We’ll check, {just in case|на всякий случай},’ said Ostap, trying to remain calm.
 
 # выбор игрока
 ru: Подойти к продавцу
-en: 
+en: {Go up to|подойти к (go up to — подойти к)} the salesman
 
 # выбор игрока
 ru: Унести стулья, пока никто не смотрит
-en: 
+en: Carry the chairs away while no one is looking
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич ухватился было за спинку ближнего стула, но Остап так посмотрел на него, что он разжал пальцы.
-en: 
+en: Ippolit Matveyevich seized the {back|спинку (стула, кресла)} of the nearest chair, but Ostap gave him such a look that he unclenched his fingers.
 
 ru: Он подошел к продавцу:
-en: 
+en: He {went up to|подошёл к (go up to — подойти к)} the salesman:
 
 # говорит: Остап Бендер
 ru: — Скажите, эти стулья, кажется, из мебельного музея?
-en: 
+en: ‘Tell me, these chairs — they’re from the furniture museum, I believe?’
 
 # говорит: Продавец
 ru: — Эти? Эти — да.
-en: 
+en: ‘These? Yes, these are.’
 
 # говорит: Остап Бендер
 ru: — А они продаются?
-en: 
+en: ‘And are they for sale?’
 
 # говорит: Продавец
 ru: — Продаются.
-en: 
+en: ‘They’re for sale.’
 
 # говорит: Остап Бендер
 ru: — Какая цена?
-en: 
+en: ‘What’s the price?’
 
 # говорит: Продавец
 ru: — Цены еще нет. Они у нас идут с аукциона.
-en: 
+en: ‘There’s no price yet. They’re {going under the hammer|«идут с аукциона» — продаются с торгов (under the hammer — «под молоток»)}.’
 
 # говорит: Остап Бендер
 ru: — Ага. Сегодня?
-en: 
+en: ‘Aha. Today?’
 
 # говорит: Продавец
 ru: — Нет. Сегодня торг уже кончился. Завтра с пяти часов.
-en: 
+en: ‘No. Today’s sale is already over. Tomorrow, from five o’clock.’
 
 # говорит: Остап Бендер
 ru: — А сейчас они не продаются?
-en: 
+en: ‘And they’re not for sale now?’
 
 # говорит: Продавец
 ru: — Нет. Завтра, с пяти часов.
-en: 
+en: ‘No. Tomorrow, from five o’clock.’
 
 # выбор игрока
 ru: Ждать завтрашнего торга
-en: 
+en: Wait for tomorrow’s sale
 
 # выбор игрока
 ru: Сговориться с продавцом
-en: 
+en: {Strike a deal|сговориться (strike a deal — заключить сделку, договориться)} with the salesman
 
 # дописано для игры (не из романа)
 ru: Остап полез было в карман, но продавец смотрел так строго, что сговариваться было бесполезно.
-en: 
+en: Ostap reached into his pocket, but the salesman was looking so stern that there was no point in trying to {strike a deal|сговориться (strike a deal — заключить сделку, договориться)}.
 
 ru: Так, сразу же, уйти от стульев было невозможно.
-en: 
+en: It was impossible to walk away from the chairs just like that, all at once.
 
 # говорит: Ипполит Матвеевич
 ru: — Разрешите, — пролепетал Ипполит Матвеевич, — осмотреть. Можно?
-en: 
+en: ‘Allow us,’ babbled Ippolit Matveyevich, ‘to examine them. May we?’
 
 ru: Концессионеры долго рассматривали стулья, садились на них,
-en: 
+en: The concessionaires spent a long time examining the chairs and sitting on them,
 
 # предмет для осмотра
 ru: Другие вещи
-en: 
+en: Other things
 
 ru: смотрели для приличия и другие вещи.
-en: 
+en: and, {for the sake of appearances|для приличия, для вида (for the sake of — ради)}, they looked at other things {as well|тоже, также}.
 
 ru: Воробьянинов сопел и все время подталкивал Остапа локтем.
-en: 
+en: Vorobyaninov was snuffling and kept nudging Ostap with his elbow.
 
 # говорит: Остап Бендер
 ru: — Молитесь на меня! — шептал Остап. — Молитесь, предводитель.
-en: 
+en: ‘Worship me!’ whispered Ostap. ‘Worship, Marshal.’
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Малиновые штиблеты
-en: 
+en: Crimson ankle boots
 
 ru: Ипполит Матвеевич был готов не только молиться на Остапа, но даже целовать подметки его малиновых штиблет.
-en: 
+en: Ippolit Matveyevich was ready not only to worship Ostap but even to kiss the soles of his crimson ankle boots.
 
 # крылатая фраза (кусок строки)
 ru: Завтра, завтра, завтра
-en: 
+en: Tomorrow, tomorrow, tomorrow
 
 # говорит: Ипполит Матвеевич
 ru: — Завтра, — говорил он, — завтра, завтра, завтра.
-en: 
+en: ‘Tomorrow,’ he was saying, ‘tomorrow, tomorrow, tomorrow.’
 
 ru: Ему хотелось петь.
-en: 
+en: He {felt like singing|хотелось петь (feel like doing — хотеться что-то сделать)}.
