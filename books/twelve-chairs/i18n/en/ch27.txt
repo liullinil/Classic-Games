@@ -33,7 +33,7 @@ ru: Лабаз «Хлебопродукта»
 en: The ‘{Grain Products|«Хлебопродукт» — государственное общество хлебной торговли}’ store
 
 ru: выстроилось в длиннейшую очередь у мучного лабаза «Хлебопродукта».
-en: formed up in a tremendously long queue outside the ‘{Grain Products|«Хлебопродукт» — государственное общество хлебной торговли}’ flour store.
+en: {formed up|выстроились (form up — построиться)} in a tremendously long queue outside the ‘{Grain Products|«Хлебопродукт» — государственное общество хлебной торговли}’ flour store.
 
 ru: Прохожие останавливались.
 en: {Passers-by|прохожие} stopped.
@@ -104,7 +104,7 @@ en: Trust the newspaper and disperse
 
 # дописано для игры (не из романа)
 ru: Граждане хотели было разойтись по домам, но слова брандмейстера не шли у них из головы.
-en: The citizens were about to disperse to their homes, but the fire chief’s words would not go out of their heads.
+en: The citizens were about to disperse to their homes, but they could not get the fire chief’s words out of their heads.
 
 ru: граждане бежали домой, брали все наличные деньги и присоединялись к мучной очереди.
 en: the citizens ran home, took all the cash they had and joined the flour queue.
@@ -125,7 +125,7 @@ ru: Продовольственный кризис
 en: The food crisis
 
 ru: В три дня Старгород был охвачен продовольственным и товарным кризисом.
-en: Within three days Stargorod was in the grip of a food and commodity crisis.
+en: Within three days Stargorod was {in the grip of|во власти, в тисках} a food and commodity crisis.
 
 # предмет для осмотра
 ru: Объявление на дверях лабаза
@@ -151,7 +151,7 @@ en: Take your pound and go
 
 # дописано для игры (не из романа)
 ru: Альхен застенчиво взял было свой фунт, но тут же вспомнил о пятнадцати старушках.
-en: Alkhen shyly took his pound, but at once remembered the fifteen old women.
+en: Alkhen shyly took his pound and was about to leave, but at once remembered the fifteen old women.
 
 ru: Первым в очереди за сахаром стоял Альхен.
 en: First in the queue for sugar stood Alkhen.
@@ -190,7 +190,7 @@ en: Leave Pasha in the queue
 
 # дописано для игры (не из романа)
 ru: Альхен посмотрел было на Пашу с надеждой, но вспомнил съеденный фунт сахарного песку.
-en: Alkhen glanced hopefully at Pasha, but remembered the pound of granulated sugar that had been eaten.
+en: Alkhen glanced hopefully at Pasha, but then remembered the devoured pound of granulated sugar.
 
 # крылатая фраза (кусок строки)
 ru: Во избежание усушки и раструски
@@ -282,7 +282,7 @@ en: ‘Listen, Henrietta,’ he said to his wife, ‘it’s time to move the tex
 
 # говорит: Генриетта Кислярская
 ru: — А что, разве придут? — спросила Генриетта Кислярская.
-en: ‘Why, are they going to come, then?’ asked Henrietta Kislyarskaya.
+en: ‘Why, are they coming, then?’ asked Henrietta Kislyarskaya.
 
 # заголовок записи в книжке
 ru: Генриетта Кислярская
@@ -495,7 +495,7 @@ en: Flee the town
 
 # дописано для игры (не из романа)
 ru: Дядьев кинулся было в дом собирать вещи, но корзинка Кислярского стояла у него перед глазами.
-en: Dyadyev rushed into the house to pack his things, but Kislyarsky’s basket kept standing before his eyes.
+en: Dyadyev was about to rush into the house to pack his things, but he kept seeing Kislyarsky’s basket before his eyes.
 
 ru: Дядьев поцеловал жену, крикнул, что если придет Рубенс, денег ему не давать,
 en: Dyadyev kissed his wife, shouted that if Rubens came he was not to be given any money,
@@ -666,7 +666,7 @@ en: I have always sympathised with Soviet power
 
 # говорит: Кислярский
 ru: — во-первых, я не октябрист, затем я всегда сочувствовал советской власти, а в-третьих, главный это не я, а товарищ Чарушников, адрес которого…
-en: ‘firstly, I am not an Octobrist, then, I have always sympathised with Soviet power, and thirdly, the chief is not me but Comrade Charushnikov, whose address is…’
+en: ‘firstly, I am not an Octobrist; next, I have always sympathised with Soviet power; and thirdly, the chief is not me but Comrade Charushnikov, whose address is…’
 
 # крылатая фраза (кусок строки)
 ru: Красноармейская!
@@ -708,14 +708,14 @@ en: {Inform on|донести на (inform on — донести)} the {fortune-
 
 # выбор игрока
 ru: Стоять на своем
-en: {Stand your ground|стоять на своём (stand one’s ground — не сдавать позиций)}
+en: {Stand your ground|стоять на своём}
 
 # дописано для игры (не из романа)
 ru: Чарушников стоял было на своем, но опыт бывшего гласного подсказал ему другое.
 en: Charushnikov {stood his ground|стоял на своём (stand one’s ground — не сдавать позиций)} for a while, but his experience as a former {member of the town Duma|«гласный» — выборный член городской думы до революции} told him otherwise.
 
 ru: Вслед за этим, не сделав никакого перерыва, Чарушников донес на Елену Станиславовну.
-en: Following this, without making any pause whatsoever, Charushnikov {informed on|донёс на (inform on — донести)} Yelena Stanislavovna.
+en: Following this, without the slightest pause, Charushnikov {informed on|донёс на (inform on — донести)} Yelena Stanislavovna.
 
 # подпись места
 ru: Старгородский допр
@@ -860,7 +860,7 @@ en: Take the bird with you
 
 # дописано для игры (не из романа)
 ru: Вдова протянула было руку к клетке, но попугай глянул на нее так, что она отдернула руку.
-en: The widow reached out towards the cage, but the parrot gave her such a look that she snatched her hand back.
+en: The widow reached out towards the cage, but the parrot gave her such a look that she {snatched her hand back|отдёрнула руку (snatch back — отдёрнуть)}.
 
 ru: Мадам Грицацуева-Бендер в страхе кинулась к дверям.
 en: Madame Gritsatsuyeva-Bender rushed to the door in terror.
