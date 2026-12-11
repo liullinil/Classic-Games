@@ -3,11 +3,11 @@
 
 # подпись места
 ru: «Сорбонна»
-en: 
+en: The Sorbonne
 
 # подпись места · заголовок записи в книжке
 ru: Старкомхоз
-en: 
+en: {Stargorod Municipal Services|«Старкомхоз» — Старгородское коммунальное хозяйство (городское ведомство)}
 
 # подпись места · заголовок записи в книжке
 ru: Дворницкая
@@ -15,455 +15,455 @@ en: The caretaker’s lodge
 
 # дата и время
 ru: Старгород · утро
-en: 
+en: Stargorod · morning
 
 ru: На второй день компаньоны убедились, что жить в дворницкой больше неудобно.
-en: 
+en: On the second day the partners became convinced that it was no longer convenient to live in the caretaker’s lodge.
 
 # заголовок записи в книжке
 ru: Дворник Тихон
 en: Tikhon the Caretaker
 
 ru: Бурчал Тихон, совершенно обалдевший после того, как увидел барина сначала черноусым, потом зеленоусым, а под конец и совсем без усов.
-en: 
+en: Tikhon was grumbling, utterly {flabbergasted|«обалдевший» — ошарашенный, совсем сбитый с толку} at having seen the master first {black-moustached|черноусый}, then {green-moustached|зеленоусый}, and finally with no moustache at all.
 
 ru: Спать было не на чем.
-en: 
+en: There was nothing to sleep on.
 
 ru: В дворницкой стоял запах гниющего навоза, распространяемый новыми валенками Тихона.
-en: 
+en: In the caretaker’s lodge there hung a smell of rotting manure, given off by Tikhon’s new {felt boots|«валенки» — валяные зимние сапоги из овечьей шерсти}.
 
 ru: Старые валенки стояли в углу и воздуха тоже не озонировали.
-en: 
+en: Tikhon’s old {felt boots|валенки} stood in the corner and did not {ozonise|«озонировать» — насыщать озоном; шутл. «освежать»} the air either.
 
 # выбор игрока
 ru: Перебираться в гостиницу
-en: 
+en: Move to a hotel
 
 # выбор игрока
 ru: Перетерпеть в дворницкой еще ночь
-en: 
+en: {Put up with|перетерпеть (put up with — терпеть, мириться)} one more night in the caretaker’s lodge
 
 # дописано для игры (не из романа)
 ru: Остап прикинул еще одну ночь на голой лавке и передумал.
-en: 
+en: Ostap weighed up one more night on the bare bench and {thought better of it|передумал}.
 
 # крылатая фраза (кусок строки)
 ru: Считаю вечер воспоминаний закрытым
-en: 
+en: I declare the evening of reminiscences closed
 
 # говорит: Остап Бендер
 ru: — Считаю вечер воспоминаний закрытым, — сказал Остап, — нужно переезжать в гостиницу.
-en: 
+en: ‘I declare the evening of reminiscences closed,’ said Ostap. ‘We must move to a hotel.’
 
 ru: Ипполит Матвеевич дрогнул.
-en: 
+en: Ippolit Matveyevich flinched.
 
 # говорит: Ипполит Матвеевич
 ru: — Этого нельзя.
-en: 
+en: ‘That’s impossible.’
 
 # говорит: Остап Бендер
 ru: — Почему-с?
-en: 
+en: ‘Why so, sir?’
 
 # говорит: Ипполит Матвеевич
 ru: — Там придется прописаться.
-en: 
+en: ‘We’d have to {register|«прописаться» — зарегистрироваться по месту жительства (в гостинице — по паспорту)} there.’
 
 # говорит: Остап Бендер
 ru: — Паспорт не в порядке?
-en: 
+en: ‘Passport not in order?’
 
 # говорит: Ипполит Матвеевич
 ru: — Да нет, паспорт в порядке, но в городе мою фамилию хорошо знают. Пойдут толки.
-en: 
+en: ‘Oh no, the passport is in order, but my name is well known in this town. There’ll be talk.’
 
 ru: Концессионеры в раздумье помолчали.
-en: 
+en: The concessionaires were silent for a while, deep in thought.
 
 # крылатая фраза (кусок строки)
 ru: А фамилия Михельсон вам нравится?
-en: 
+en: And how do you like the name Mikhelson?
 
 # говорит: Остап Бендер
 ru: — А фамилия Михельсон вам нравится? — неожиданно спросил великолепный Остап.
-en: 
+en: ‘And how do you like the name Mikhelson?’ the magnificent Ostap asked unexpectedly.
 
 # говорит: Ипполит Матвеевич
 ru: — Какой Михельсон? Сенатор?
-en: 
+en: ‘Which Mikhelson? The senator?’
 
 # говорит: Остап Бендер
 ru: — Нет. Член союза совторгслужащих.
-en: 
+en: ‘No. A member of the {Union of Soviet Trade Employees|«союз совторгслужащих» — профсоюз советских торговых служащих}.’
 
 # говорит: Ипполит Матвеевич
 ru: — Я вас не пойму.
-en: 
+en: ‘I don’t follow you.’
 
 # крылатая фраза (кусок строки)
 ru: Не будьте божьей коровой
-en: 
+en: Don’t be such a {lady-cow|«божья корова» — Остап огрубляет «божью коровку» (по-английски ladybird): не будьте тихоней-простачком}
 
 # говорит: Остап Бендер
 ru: — Это от отсутствия технических навыков. Не будьте божьей коровой.
-en: 
+en: ‘That comes from a lack of technical skills. Don’t be such a {lady-cow|«божья корова» — Остап огрубляет «божью коровку» (по-английски ladybird): не будьте тихоней-простачком}.’
 
 # заголовок записи в книжке
 ru: Профсоюзная книжка Михельсона
-en: 
+en: Mikhelson’s {trade-union|профсоюзный (trade union — профсоюз)} card
 
 ru: Бендер вынул из зеленого пиджака профсоюзную книжку и передал Ипполиту Матвеевичу.
-en: 
+en: Bender took a {trade-union|профсоюзный (trade union — профсоюз)} card out of his green jacket and handed it to Ippolit Matveyevich.
 
 # выбор: мысль
 ru: Книжка…
-en: 
+en: The card…
 
 # заголовок записи в книжке
 ru: Конрад Карлович Михельсон
-en: 
+en: Konrad Karlovich Mikhelson
 
 # говорит: Остап Бендер
 ru: — Конрад Карлович Михельсон, сорока восьми лет, беспартийный, холост, член союза с тысяча девятьсот двадцать первого года, в высшей степени нравственная личность, мой хороший знакомый, кажется друг детей…
-en: 
+en: ‘Konrad Karlovich Mikhelson, aged forty-eight, non-Party, single, a member of the union since nineteen twenty-one, a supremely moral individual, a good acquaintance of mine, {a friend of children|«друг детей» — и «любит детей», и член общества «Друг детей», помогавшего беспризорным}, I believe…
 
 # говорит: Остап Бендер
 ru: Но вы можете не дружить с детьми: этого от вас милиция не потребует.
-en: 
+en: ‘But you needn’t make friends with children: the militia won’t demand that of you.’
 
 ru: Ипполит Матвеевич зарделся.
-en: 
+en: Ippolit Matveyevich blushed.
 
 # говорит: Ипполит Матвеевич
 ru: — Но удобно ли?
-en: 
+en: ‘But is it quite proper?’
 
 # говорит: Остап Бендер
 ru: — По сравнению с нашей концессией это деяние, хотя и предусмотренное Уголовным кодексом, все же имеет невинный вид детской игры в крысу.
-en: 
+en: ‘Compared with our concession, this deed, though it is covered by the Criminal Code, still has the innocent look of a children’s game of “rat”.’
 
 ru: Воробьянинов все-таки запнулся.
-en: 
+en: Even so, Vorobyaninov faltered.
 
 # крылатая фраза (кусок строки)
 ru: Вы идеалист, Конрад Карлович
-en: 
+en: You’re an idealist, Konrad Karlovich
 
 # говорит: Остап Бендер
 ru: — Вы идеалист, Конрад Карлович. Вам еще повезло, а то, вообразите, вам вдруг пришлось бы стать каким-нибудь Папа-Христозопуло или Зловуновым.
-en: 
+en: ‘You’re an idealist, Konrad Karlovich. You’re lucky as it is — just imagine if you’d suddenly had to become some {Papa-Khristozopulo|Папа-Христозопуло — смешная фамилия на греческий лад (ср. Пападопулос)} or {Zlovunov|Зловунов — фамилия от «зловонный», то есть вонючий}.’
 
 # выбор игрока
 ru: Стать Михельсоном
-en: 
+en: Become Mikhelson
 
 # выбор игрока
 ru: Прописаться под своей фамилией
-en: 
+en: Register under your own name
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич представил себе толки по всему Старгороду и прикусил язык.
-en: 
+en: Ippolit Matveyevich pictured the talk all over Stargorod and {bit his tongue|прикусил язык (bite one’s tongue — сдержаться, промолчать)}.
 
 ru: Последовало быстрое согласие, и концессионеры, не попрощавшись с Тихоном, выбрались на улицу.
-en: 
+en: Swift agreement followed, and the concessionaires, without saying goodbye to Tikhon, {made their way out|выбрались} into the street.
 
 # подпись места · заголовок записи в книжке
 ru: Меблированные комнаты «Сорбонна»
-en: 
+en: The Sorbonne furnished rooms
 
 # дата и время
 ru: Старгород · день
-en: 
+en: Stargorod · day
 
 ru: Остановились они
-en: 
+en: They {put up|остановились (put up — остановиться на ночлег)}
 
 # предмет для осмотра
 ru: Вывеска
-en: 
+en: Signboard
 
 ru: в меблированных комнатах «Сорбонна».
-en: 
+en: at the Sorbonne furnished rooms.
 
 ru: Остап переполошил весь небольшой штат отельной прислуги.
-en: 
+en: Ostap threw the entire small staff of hotel servants into a commotion.
 
 ru: Сначала он обозревал семирублевые номера,
-en: 
+en: First he surveyed the seven-rouble rooms,
 
 # предмет для осмотра
 ru: Меблировка
-en: 
+en: Furnishings
 
 ru: но остался недоволен их меблировкой.
-en: 
+en: but was dissatisfied with their furnishings.
 
 ru: Убранство пятирублевых номеров понравилось ему больше,
-en: 
+en: He liked the décor of the five-rouble rooms better,
 
 # предмет для осмотра
 ru: Ковры
-en: 
+en: Carpets
 
 ru: но ковры были какие-то облезшие и возмущал запах.
-en: 
+en: but the carpets were rather mangy, and the smell was outrageous.
 
 ru: В трехрублевых номерах было все хорошо
-en: 
+en: In the three-rouble rooms everything was fine
 
 # предмет для осмотра
 ru: Картины
-en: 
+en: Pictures
 
 ru: за исключением картин.
-en: 
+en: except for the pictures.
 
 # крылатая фраза (кусок строки)
 ru: Я не могу жить в одной комнате с пейзажами
-en: 
+en: I cannot live in the same room as landscapes
 
 # говорит: Остап Бендер
 ru: — Я не могу жить в одной комнате с пейзажами, — сказал Остап.
-en: 
+en: ‘I cannot live in the same room as landscapes,’ said Ostap.
 
 # выбор игрока
 ru: Поискать номер попроще
-en: 
+en: Look for a simpler room
 
 # выбор игрока
 ru: Согласиться на пятирублевый: ковры облезли не до дыр
-en: 
+en: Settle for a five-rouble room: the carpets aren’t worn through
 
 # дописано для игры (не из романа)
 ru: Остап вернулся было к пятирублевым номерам, но запах там стоял прежний.
-en: 
+en: Ostap went back to the five-rouble rooms after all, but the same old smell still hung there.
 
 # заголовок записи в книжке
 ru: Номер за рубль восемьдесят
-en: 
+en: The room at one rouble eighty
 
 ru: Пришлось поселиться в номере за рубль восемьдесят.
-en: 
+en: They had to settle in a room at one rouble eighty.
 
 ru: Там не было пейзажей, не было ковров, а меблировка была строго выдержана:
-en: 
+en: There were no landscapes there, no carpets, and the furnishings kept strictly to one style:
 
 # предмет для осмотра
 ru: Ночной столик
-en: 
+en: Bedside table
 
 ru: две кровати и ночной столик.
-en: 
+en: two beds and a bedside table.
 
 # крылатая фраза (кусок строки)
 ru: Стиль каменного века
-en: 
+en: Stone Age style
 
 # говорит: Остап Бендер
 ru: — Стиль каменного века, — заметил Остап с одобрением. — А доисторические животные в матрацах не водятся?
-en: 
+en: ‘Stone Age style,’ Ostap remarked approvingly. ‘And are there no prehistoric animals living in the mattresses?’
 
 # заголовок записи в книжке
 ru: Лукавый коридорный
-en: 
+en: The sly corridor attendant
 
 # говорит: Коридорный
 ru: — Смотря по сезону, — ответил лукавый коридорный, — если, например, губернский съезд какой-нибудь, то, конечно, нету, потому что пассажиров бывает много и перед ними чистка происходит большая.
-en: 
+en: ‘Depends on the season,’ replied the sly corridor attendant. ‘If, for instance, there’s some provincial congress or other, then of course there aren’t any, because there are lots of {passengers|«пассажиры» — так коридорный называет постояльцев} and before they come there’s a big {purge|«чистка» — и уборка с морением клопов, и (в 1920-е годы) партийная чистка}.
 
 # говорит: Коридорный
 ru: А в прочее время действительно случается, что и набегают.
-en: 
+en: ‘But at other times it does happen, true enough, that they come running in.
 
 # заголовок записи в книжке
 ru: «Ливадия»
-en: 
+en: The ‘Livadia’
 
 # говорит: Коридорный
 ru: Из соседних номеров «Ливадия».
-en: 
+en: ‘From the rooms next door — the “Livadia”.’
 
 ru: В тот же день концессионеры побывали в Старкомхозе, где получили все необходимые сведения.
-en: 
+en: That same day the concessionaires called at {Stargorod Municipal Services|«Старкомхоз» — Старгородское коммунальное хозяйство (городское ведомство)}, where they obtained all the necessary information.
 
 ru: Оказалось, что жилотдел был расформирован в 1921 году и что обширный его архив слит с архивом Старкомхоза.
-en: 
+en: It turned out that the housing department had been disbanded in 1921 and that its extensive archive had been merged with the archive of {Stargorod Municipal Services|«Старкомхоз» — Старгородское коммунальное хозяйство (городское ведомство)}.
 
 # заголовок записи в книжке
 ru: Остап Бендер
 en: Ostap Bender
 
 ru: За дело взялся великий комбинатор.
-en: 
+en: The great schemer {set to work|взялся за дело}.
 
 # заголовок записи в книжке
 ru: Варфоломей Коробейников
-en: 
+en: Varfolomei Korobeinikov
 
 ru: К вечеру компаньоны уже знали домашний адрес заведующего архивом Варфоломея Коробейникова, бывшего чиновника канцелярии градоначальства, ныне работника конторского труда.
-en: 
+en: By evening the partners already knew the home address of the head of the archive, Varfolomei Korobeinikov, a former official of the {town governor’s|«градоначальство» — управление градоначальника, царского начальника города} chancellery, now a {clerical worker|«работник конторского труда» — служащий конторы (советский канцелярит)}.
 
 # дата и время
 ru: Старгород · вечер
-en: 
+en: Stargorod · evening
 
 ru: Остап облачился в гарусный жилет,
-en: 
+en: Ostap {arrayed himself|облачился (array oneself — облачиться, нарядиться)} in a {worsted|«гарусный» — из гаруса, мягкой шерстяной пряжи} waistcoat,
 
 ru: выбил о спинку кровати пиджак,
-en: 
+en: beat the dust out of his jacket against the back of the bed,
 
 # выбор игрока
 ru: Потребовать денег на представительство
-en: 
+en: Demand money for {entertainment expenses|«на представительство» — на представительские расходы}
 
 # выбор игрока
 ru: Идти к архивариусу с пустыми карманами
-en: 
+en: Go to the archivist with empty pockets
 
 # дописано для игры (не из романа)
 ru: Но с пустыми карманами в гости великий комбинатор не ходил.
-en: 
+en: But the great schemer never went visiting with empty pockets.
 
 ru: вытребовал у Ипполита Матвеевича рубль двадцать копеек на представительство
-en: 
+en: squeezed one rouble twenty kopecks out of Ippolit Matveyevich for {entertainment expenses|«на представительство» — на представительские расходы}
 
 ru: и отправился с визитом к архивариусу.
-en: 
+en: and {set off|отправился (set off — пуститься в путь)} to pay a call on the archivist.
 
 # выбор игрока
 ru: Остаться ждать в «Сорбонне»
-en: 
+en: Stay and wait at the Sorbonne
 
 # выбор игрока
 ru: Увязаться за Остапом
-en: 
+en: {Tag along|увязаться (tag along — увязаться следом)} after Ostap
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич двинулся было к двери, но Остапа и след простыл.
-en: 
+en: Ippolit Matveyevich made for the door, but Ostap {had vanished without a trace|«и след простыл» — исчез, будто его и не было}.
 
 ru: Ипполит Матвеевич остался в «Сорбонне» и в волнении стал прохаживаться в ущелье между двумя кроватями.
-en: 
+en: Ippolit Matveyevich stayed behind at the Sorbonne and in his agitation began pacing up and down the gorge between the two beds.
 
 ru: В этот вечер, зеленый и холодный, решалась судьба всего предприятия.
-en: 
+en: On that evening, green and cold, the fate of the whole enterprise was being decided.
 
 ru: Если удастся достать копии ордеров, по которым распределялась изъятая из воробьяниновского особняка мебель, дело можно считать наполовину удавшимся.
-en: 
+en: If they managed to {get hold of|достать (get hold of — раздобыть)} copies of the orders under which the furniture confiscated from the Vorobyaninov mansion had been distributed, the business could be considered half accomplished.
 
 ru: Дальше предстояли трудности, конечно, невообразимые, но нить была бы уже в руках.
-en: 
+en: Ahead lay difficulties — unimaginable ones, of course — but the thread would already be in their hands.
 
 # выбор: мысль
 ru: Только бы ордера…
-en: 
+en: If only the orders…
 
 # говорит: Ипполит Матвеевич
 ru: — Только бы ордера достать, — прошептал Ипполит Матвеевич, валясь на постель, — только бы ордера!..
-en: 
+en: ‘If only we can get the orders,’ whispered Ippolit Matveyevich, collapsing onto the bed, ‘if only the orders!…’
 
 # предмет для осмотра
 ru: Матрац
-en: 
+en: Mattress
 
 # заголовок записи в книжке
 ru: Пружины разбитого матраца
-en: 
+en: The springs of the {broken-down|разбитый, развалившийся} mattress
 
 ru: Пружины разбитого матраца кусали его, как блохи.
-en: 
+en: The springs of the {broken-down|разбитый, развалившийся} mattress bit him like fleas.
 
 ru: Он не чувствовал этого.
-en: 
+en: He did not feel it.
 
 ru: Он еще неясно представлял себе, что последует вслед за получением ордеров, но был уверен, что тогда все пойдет как по маслу: «А маслом, — почему-то вертелось у него в голове, — каши не испортишь».
-en: 
+en: He still had only a vague notion of what would follow once the orders were obtained, but he was sure that everything would then go {like a knife through butter|«как по маслу» — гладко, без помех (букв. «как нож сквозь масло»)}: ‘And with butter,’ for some reason kept turning over in his head, ‘{you can’t spoil the porridge|«маслом каши не испортишь» — пословица: хорошего много не бывает}.’
 
 ru: Между тем каша заваривалась большая.
-en: 
+en: Meanwhile, a big pot of porridge {was being cooked up|«каша заваривалась» — затевалось большое, хлопотное дело (cook up — и «сварить», и «затеять»)}.
 
 ru: Обуянный розовой мечтою, Ипполит Матвеевич переваливался на кровати с боку на бок.
-en: 
+en: Possessed by a rosy dream, Ippolit Matveyevich rolled from side to side on the bed.
 
 ru: Пружины под ним блеяли.
-en: 
+en: The springs bleated beneath him.
 
 # подпись места · заголовок записи в книжке
 ru: Гусище
-en: 
+en: Gusishche
 
 # дата и время
 ru: Старгород · ночь
-en: 
+en: Stargorod · night
 
 ru: Остапу пришлось пересечь весь город.
-en: 
+en: Ostap had to cross the whole town.
 
 ru: Коробейников жил на Гусище — окраине Старгорода.
-en: 
+en: Korobeinikov lived in Gusishche — an outlying district of Stargorod.
 
 ru: Там жили преимущественно железнодорожники.
-en: 
+en: It was mainly railwaymen who lived there.
 
 ru: Иногда над домами, по насыпи,
-en: 
+en: Now and then, above the houses, along the embankment
 
 # предмет для осмотра
 ru: Забор по насыпи
-en: 
+en: Fence along the embankment
 
 ru: огороженной бетонным тонкостенным забором,
-en: 
+en: which was enclosed by a {thin-walled|тонкостенный} concrete fence,
 
 ru: проходил задним ходом сопящий паровоз.
-en: 
+en: a snorting locomotive would pass by in reverse.
 
 ru: Крыши домов на секунду освещались полыхающим огнем паровозной топки.
-en: 
+en: For a second the roofs of the houses would be lit up by the blazing fire of the locomotive’s firebox.
 
 ru: Иногда катились порожние вагоны,
-en: 
+en: Sometimes empty wagons rolled by,
 
 ru: иногда взрывались петарды.
-en: 
+en: sometimes {detonators|«петарды» — железнодорожные сигнальные хлопушки: их кладут на рельсы, и они взрываются под колесом, предупреждая машиниста} went off.
 
 ru: Среди халуп и временных бараков тянулись
-en: 
+en: Among the hovels and temporary barracks there stretched
 
 # предмет для осмотра
 ru: Кирпичные корпуса
-en: 
+en: Brick blocks
 
 ru: длинные кирпичные корпуса сырых еще кооперативных домов.
-en: 
+en: the long brick blocks of cooperative houses that were still damp.
 
 # заголовок записи в книжке
 ru: Железнодорожный клуб
-en: 
+en: The railway workers’ club
 
 ru: Остап миновал светящийся остров
-en: 
+en: Ostap passed a glowing island
 
 # предмет для осмотра
 ru: Клуб
-en: 
+en: Club
 
 ru: — железнодорожный клуб,
-en: 
+en: — the railway workers’ club —
 
 ru: по бумажке проверил адрес
-en: 
+en: checked the address against a scrap of paper
 
 # подпись места · заголовок записи в книжке
 ru: Домик архивариуса
-en: 
+en: The archivist’s little house
 
 ru: и остановился у домика архивариуса.
-en: 
+en: and stopped outside the archivist’s little house.
 
 # предмет для осмотра
 ru: Звонок
@@ -471,888 +471,888 @@ en: Bell
 
 # заголовок записи в книжке
 ru: Звонок «прошу крутить»
-en: 
+en: The ‘please turn’ bell
 
 ru: Он крутнул звонок с выпуклыми буквами «прошу крутить».
-en: 
+en: He gave a twist to the bell with the raised letters ‘please turn’.
 
 ru: После длительных расспросов, «к кому» да «зачем», ему открыли,
-en: 
+en: After lengthy questioning — ‘who for?’ and ‘what for?’ — the door was opened to him,
 
 ru: и он очутился в темной, заставленной шкафами передней.
-en: 
+en: and he found himself in a dark hall crammed with cupboards.
 
 ru: В темноте кто-то дышал на Остапа, но ничего не говорил.
-en: 
+en: In the darkness someone was breathing on Ostap but saying nothing.
 
 # говорит: Остап Бендер
 ru: — Где здесь гражданин Коробейников? — спросил Бендер.
-en: 
+en: ‘Where can I find Citizen Korobeinikov?’ asked Bender.
 
 ru: Дышащий человек взял Остапа за руку и ввел в освещенную висячей керосиновой лампой столовую.
-en: 
+en: The breathing person took Ostap by the hand and led him into a dining room lit by a hanging paraffin lamp.
 
 ru: Остап увидел перед собою маленького старичка — чистюлю с необыкновенно гибкой спиной.
-en: 
+en: Ostap saw before him a little old man — a stickler for cleanliness — with an extraordinarily supple back.
 
 ru: Не было сомнений в том, что старик этот — сам гражданин Коробейников.
-en: 
+en: There was no doubt that this old man was Citizen Korobeinikov himself.
 
 # выбор игрока
 ru: Придвинуть стул и сесть без приглашения
-en: 
+en: Pull up a chair and sit down uninvited
 
 # выбор игрока
 ru: Подождать, пока предложат сесть
-en: 
+en: Wait to be offered a seat
 
 # дописано для игры (не из романа)
 ru: Остап постоял ровно столько, сколько требовало приличие, — то есть ни секунды.
-en: 
+en: Ostap stood for exactly as long as decency required — that is, not a single second.
 
 ru: Остап без приглашения придвинул стул и сел.
-en: 
+en: Ostap pulled up a chair uninvited and sat down.
 
 ru: Старичок безбоязненно смотрел на самоуправца и молчал.
-en: 
+en: The little old man looked fearlessly at the {high-handed|самоуправный, своевольный} intruder and said nothing.
 
 ru: Остап любезно начал разговор первым:
-en: 
+en: Ostap courteously opened the conversation himself:
 
 # говорит: Остап Бендер
 ru: — Я к вам по делу. Вы служите в архиве Старкомхоза?
-en: 
+en: ‘I’ve come to you on business. You work in the archive of {Stargorod Municipal Services|«Старкомхоз» — Старгородское коммунальное хозяйство (городское ведомство)}?’
 
 ru: Спина старичка пришла в движение и утвердительно выгнулась.
-en: 
+en: The little old man’s back {came into motion|пришла в движение} and arched affirmatively.
 
 # говорит: Остап Бендер
 ru: — А раньше служили в жилотделе?
-en: 
+en: ‘And before that you worked in the housing department?’
 
 # говорит: Варфоломей Коробейников
 ru: — Я всюду служил, — сказал старик весело.
-en: 
+en: ‘I’ve worked everywhere,’ the old man said cheerfully.
 
 # говорит: Остап Бендер
 ru: — Даже в канцелярии градоначальства?
-en: 
+en: ‘Even in the {town governor’s|«градоначальство» — управление градоначальника, царского начальника города} chancellery?’
 
 ru: При этом Остап грациозно улыбнулся.
-en: 
+en: And as he said it Ostap smiled gracefully.
 
 ru: Спина старика долго извивалась и наконец остановилась в положении, свидетельствовавшем, что служба в градоначальстве — дело давнее и что все упомнить положительно невозможно.
-en: 
+en: The old man’s back writhed for a long time and at last came to rest in a position which testified that service in the {town governor’s office|«градоначальство» — управление градоначальника, царского начальника города} was a thing of the distant past and that it was positively impossible to remember everything.
 
 # говорит: Варфоломей Коробейников
 ru: — А позвольте все-таки узнать, чем обязан? — спросил хозяин, с интересом глядя на гостя.
-en: 
+en: ‘But may I ask, all the same, to what I owe the honour?’ asked the master of the house, looking at his guest with interest.
 
 # выбор игрока
 ru: Назваться сыном Воробьянинова
-en: 
+en: Introduce yourself as Vorobyaninov’s son
 
 # выбор игрока
 ru: Назваться уполномоченным учреждения
-en: 
+en: Introduce yourself as an institution’s representative
 
 # дописано для игры (не из романа)
 ru: Остап прикинул: учреждению старик ничего не продаст, а сыну — пожалуй.
-en: 
+en: Ostap reckoned it up: the old man would sell nothing to an institution, but to a son he might.
 
 # крылатая фраза (кусок строки)
 ru: Я — Воробьянинова сын
-en: 
+en: I am Vorobyaninov’s son
 
 # говорит: Остап Бендер
 ru: — Позволю, — ответил гость. — Я — Воробьянинова сын.
-en: 
+en: ‘You may,’ replied the guest. ‘I am Vorobyaninov’s son.’
 
 # говорит: Варфоломей Коробейников
 ru: — Это какого же? Предводителя?
-en: 
+en: ‘Which Vorobyaninov would that be? The Marshal?’
 
 # говорит: Остап Бендер
 ru: — Его.
-en: 
+en: ‘The very same.’
 
 # говорит: Варфоломей Коробейников
 ru: — А он что, жив?
-en: 
+en: ‘Why, is he alive, then?’
 
 # говорит: Остап Бендер
 ru: — Умер, гражданин Коробейников. Почил.
-en: 
+en: ‘Dead, Citizen Korobeinikov. {Gone to his rest|«почил» — упокоился, скончался (высокий слог)}.’
 
 # говорит: Варфоломей Коробейников
 ru: — Да, — без особой грусти сказал старик, — печальное событие. Но ведь, кажется, у него детей не было?
-en: 
+en: ‘Yes,’ said the old man without any particular sorrow, ‘a sad event. But surely, I believe, he had no children?’
 
 # говорит: Остап Бендер
 ru: — Не было, — любезно подтвердил Остап.
-en: 
+en: ‘He had none,’ Ostap confirmed amiably.
 
 # говорит: Варфоломей Коробейников
 ru: — Как же?..
-en: 
+en: ‘But then how…?’
 
 # крылатая фраза (кусок строки)
 ru: Я от морганатического брака
-en: 
+en: I’m from a morganatic marriage
 
 # говорит: Остап Бендер
 ru: — Ничего. Я от морганатического брака.
-en: 
+en: ‘Never mind. I’m from a morganatic marriage.’
 
 # заголовок записи в книжке
 ru: Елена Станиславовна Боур
-en: 
+en: Yelena Stanislavovna Bour
 
 # говорит: Варфоломей Коробейников
 ru: — Не Елены ли Станиславовны будете сынок?
-en: 
+en: ‘You wouldn’t be Yelena Stanislavovna’s little son, would you?’
 
 # говорит: Остап Бендер
 ru: — Да. Именно.
-en: 
+en: ‘Yes. Precisely.’
 
 # говорит: Варфоломей Коробейников
 ru: — А она в каком здоровье?
-en: 
+en: ‘And how is her health?’
 
 # крылатая фраза (кусок строки)
 ru: Маман давно в могиле
-en: 
+en: {Maman|«маман» (фр. maman — «мама»)} has long been in her grave
 
 # говорит: Остап Бендер
 ru: — Маман давно в могиле.
-en: 
+en: ‘{Maman|«маман» (фр. maman — «мама»)} has long been in her grave.’
 
 # говорит: Варфоломей Коробейников
 ru: — Так, так, ах, как грустно!
-en: 
+en: ‘Well, well — oh, how sad!’
 
 ru: И долго еще старик глядел со слезами сочувствия на Остапа, хотя не далее как сегодня видел Елену Станиславовну на базаре, в мясном ряду.
-en: 
+en: And for a long time the old man went on gazing at Ostap with tears of sympathy, although only that very day he had seen Yelena Stanislavovna at the market, by the butchers’ stalls.
 
 # говорит: Варфоломей Коробейников
 ru: — Все умирают, — сказал он. — А все-таки разрешите узнать, по какому делу, уважаемый, вот имени вашего не знаю…
-en: 
+en: ‘Everyone dies,’ he said. ‘But all the same, allow me to ask on what business, my dear sir — I don’t know your name, you see…’
 
 # выбор игрока
 ru: — Вольдемар
-en: 
+en: ‘Voldemar’
 
 # крылатая фраза (кусок строки)
 ru: Вольдемар
-en: 
+en: Voldemar
 
 # выбор игрока
 ru: Назваться своим именем
-en: 
+en: Give your own name
 
 # дописано для игры (не из романа)
 ru: Остап открыл было рот, но вовремя сообразил, что сын предводителя не может зваться Остапом.
-en: 
+en: Ostap opened his mouth, but realised in time that the Marshal’s son could hardly be called Ostap.
 
 # говорит: Остап Бендер
 ru: — Вольдемар, — быстро сообщил Остап.
-en: 
+en: ‘Voldemar,’ Ostap informed him quickly.
 
 # говорит: Варфоломей Коробейников
 ru: — Владимир Ипполитович? Очень хорошо. Так. Я вас слушаю, Владимир Ипполитович.
-en: 
+en: ‘Vladimir Ippolitovich? Very good. So. I’m listening, Vladimir Ippolitovich.’
 
 ru: Старичок присел к столу, покрытому клеенкой в узорах, и заглянул в самые глаза Остапа.
-en: 
+en: The little old man sat down at the table, which was covered with patterned oilcloth, and peered right into Ostap’s eyes.
 
 ru: Остап в отборных словах выразил свою грусть по родителям.
-en: 
+en: In carefully chosen words Ostap expressed his grief for his parents.
 
 ru: Он очень сожалеет, что вторгся так поздно в жилище глубокоуважаемого архивариуса и причинил ему беспокойство своим визитом, но надеется, что глубокоуважаемый архивариус простит, когда узнает, какое чувство толкнуло его на это.
-en: 
+en: He very much regretted having intruded so late upon the dwelling of the deeply respected archivist and having troubled him with his visit, but he hoped that the deeply respected archivist would forgive him once he learnt what feeling had prompted him to it.
 
 # говорит: Остап Бендер
 ru: — Я хотел бы, — с невыразимой сыновней любовью закончил Остап, — найти что-нибудь из мебели папаши, чтобы сохранить о нем память. Не знаете ли вы, кому передана мебель из папашиного дома?
-en: 
+en: ‘I should like,’ Ostap concluded with inexpressible filial love, ‘to find something of Papa’s furniture, so as to preserve his memory. Do you happen to know to whom the furniture from Papa’s house was handed over?’
 
 # говорит: Варфоломей Коробейников
 ru: — Сложное дело, — ответил старик, подумав, — это только обеспеченному человеку под силу… А вы, простите, чем занимаетесь?
-en: 
+en: ‘A complicated matter,’ the old man replied after some thought, ‘only a man of means could manage it… And what, pardon me, do you do for a living?’
 
 # говорит: Остап Бендер
 ru: — Свободная профессия. Собственная мясохладобойня на артельных началах в Самаре.
-en: 
+en: ‘A liberal profession. My own {cold-storage slaughterhouse|«мясохладобойня» — бойня с холодильником (мясо + холод + бойня)}, run {on artel lines|«на артельных началах» — как артель, трудовое товарищество}, in Samara.’
 
 ru: Старик с сомнением посмотрел на зеленые доспехи молодого Воробьянинова, но возражать не стал.
-en: 
+en: The old man looked doubtfully at young Vorobyaninov’s green armour, but did not object.
 
 ru: «Прыткий молодой человек», — подумал он.
-en: 
+en: ‘A nimble young man,’ he thought.
 
 ru: Остап, который к этому времени закончил свои наблюдения над Коробейниковым, решил, что «старик — типичная сволочь».
-en: 
+en: Ostap, who by this time had completed his observations of Korobeinikov, decided that ‘the old man is a typical swine’.
 
 # говорит: Остап Бендер
 ru: — Так вот, — сказал Остап.
-en: 
+en: ‘Well, then,’ said Ostap.
 
 # говорит: Варфоломей Коробейников
 ru: — Так вот, — сказал архивариус, — трудно, но можно…
-en: 
+en: ‘Well, then,’ said the archivist, ‘it’s difficult, but it can be done…’
 
 # говорит: Остап Бендер
 ru: — Потребует расходов? — помог владелец мясохладобойни.
-en: 
+en: ‘It will require expenses?’ prompted the owner of the {cold-storage slaughterhouse|«мясохладобойня» — бойня с холодильником (мясо + холод + бойня)}.
 
 # говорит: Варфоломей Коробейников
 ru: — Небольшая сумма…
-en: 
+en: ‘A small sum…’
 
 # крылатая фраза (кусок строки)
 ru: Ближе к телу, как говорит Мопассан
-en: 
+en: {To the flesh of the matter|«Ближе к телу» — Остап переделывает «ближе к делу» (the meat of the matter — суть дела; flesh — плоть, тело)}, as Maupassant says
 
 # говорит: Остап Бендер
 ru: — Ближе к телу, как говорит Мопассан. Сведения будут оплачены.
-en: 
+en: ‘{To the flesh of the matter|«Ближе к телу» — Остап переделывает «ближе к делу» (the meat of the matter — суть дела; flesh — плоть, тело)}, as Maupassant says. The information will be paid for.’
 
 # говорит: Варфоломей Коробейников
 ru: — Ну что ж, семьдесят рублей положите.
-en: 
+en: ‘Well, then — you can put down seventy roubles.’
 
 # крылатая фраза (кусок строки)
 ru: Овес нынче дорог?
-en: 
+en: {Are oats dear these days|«Овёс нынче дорог?» — шутка: так извозчики объясняли высокую цену проезда}?
 
 # говорит: Остап Бендер
 ru: — Это почему ж так много? Овес нынче дорог?
-en: 
+en: ‘And why so much? {Are oats dear these days|«Овёс нынче дорог?» — шутка: так извозчики объясняли высокую цену проезда}?’
 
 ru: Старик мелко задребезжал, виляя позвоночником.
-en: 
+en: The old man gave a thin, jangling titter, wagging his spine.
 
 # говорит: Варфоломей Коробейников
 ru: — Изволите шутить…
-en: 
+en: ‘You are pleased to jest, sir…’
 
 # выбор игрока
 ru: Согласиться: деньги против ордеров
-en: 
+en: Agree: money against the orders
 
 # выбор игрока
 ru: Поторговаться еще
-en: 
+en: Haggle some more
 
 # дописано для игры (не из романа)
 ru: Торговаться Остапу было незачем: платить он не собирался.
-en: 
+en: Ostap had no reason to haggle: he had no intention of paying.
 
 # говорит: Остап Бендер
 ru: — Согласен, папаша. Деньги против ордеров. Когда к вам зайти?
-en: 
+en: ‘Agreed, {Pop|«папаша» — фамильярное обращение к пожилому мужчине}. Money against the orders. When shall I call on you?’
 
 # говорит: Варфоломей Коробейников
 ru: — Деньги при вас?
-en: 
+en: ‘Have you got the money on you?’
 
 ru: Остап с готовностью похлопал себя по карману.
-en: 
+en: Ostap readily patted his pocket.
 
 # говорит: Варфоломей Коробейников
 ru: — Тогда пожалуйте хоть сейчас, — торжественно сказал Коробейников.
-en: 
+en: ‘Then come along, this very minute if you like,’ Korobeinikov said solemnly.
 
 # заголовок записи в книжке
 ru: Тайная канцелярия
-en: 
+en: The {secret chancellery|«Тайная канцелярия» — так в XVIII веке звался политический сыск; здесь — тайный архив Коробейникова}
 
 ru: Он зажег свечу и повел Остапа в соседнюю комнату.
-en: 
+en: He lit a candle and led Ostap into the next room.
 
 ru: Там, кроме кровати, на которой, очевидно, спал хозяин дома, стоял письменный стол, заваленный бухгалтерскими книгами, и длинный канцелярский шкаф с открытыми полками.
-en: 
+en: There, apart from a bed on which the master of the house evidently slept, stood a writing desk piled high with account books and a long office cabinet with open shelves.
 
 # предмет для осмотра
 ru: Шкаф с открытыми полками
-en: 
+en: Cabinet with open shelves
 
 # заголовок записи в книжке
 ru: Шкаф с литерами от А до Я
-en: 
+en: The cabinet with letters from {A|А — первая буква алфавита} to {Ya|Я — последняя буква русского алфавита}
 
 ru: К ребрам полок были приклеены печатные литеры: А, Б, В и далее, до арьергардной буквы Я.
-en: 
+en: Printed letters were pasted to the edges of the shelves: {A, B, V|А, Б, В — начало русского алфавита} and so on, down to the rearguard letter {Ya|Я — последняя буква русского алфавита}.
 
 ru: На полках лежали пачки ордеров, перевязанные свежей бечевкой.
-en: 
+en: On the shelves lay bundles of orders tied with fresh string.
 
 # крылатая фраза (кусок строки)
 ru: Полный архив на дому!
-en: 
+en: A complete archive at home!
 
 # говорит: Остап Бендер
 ru: — Ого! — сказал восхищенный Остап. — Полный архив на дому!
-en: 
+en: ‘Oho!’ said the delighted Ostap. ‘A complete archive at home!’
 
 # заголовок записи в книжке
 ru: Варфоломеич
-en: 
+en: Varfolomeich
 
 # говорит: Варфоломей Коробейников
 ru: — Совершенно полный, — скромно ответил архивариус. — Я, знаете, на всякий случай… Коммунхозу он не нужен, а мне на старости лет может пригодиться… Живем мы, знаете, как на вулкане… Все может произойти…
-en: 
+en: ‘Perfectly complete,’ the archivist replied modestly. ‘I keep it, you know, just in case… The {municipal services office|«коммунхоз» — коммунальное (городское) хозяйство} has no use for it, but in my old age it may {come in handy|пригодиться (come in handy — пригодиться)}… We live, you know, as if on a volcano… Anything may happen…
 
 # говорит: Варфоломей Коробейников
 ru: Кинутся тогда люди искать свои мебеля, а где они, мебеля? Вот они где! Здесь они! В шкафу. А кто сохранил, кто уберег? Коробейников.
-en: 
+en: ‘Then people will rush to look for their {furnitures|«мебеля» — просторечное множественное число; furniture по-английски неисчисляемое, и furnitures — такая же ошибка}, and where are they, the {furnitures|«мебеля» — просторечное множественное число от «мебель»}? Here’s where they are! Here they are! In the cabinet. And who kept them, who took care of them? Korobeinikov.
 
 # говорит: Варфоломей Коробейников
 ru: Вот господа спасибо и скажут старичку, помогут на старости лет… А мне много не нужно — по десяточке за ордерок подадут — и на том спасибо… А то иди попробуй, ищи ветра в поле. Без меня не найдут!
-en: 
+en: ‘That’s when the gentlefolk will say thank you to the old man and help him out in his old age… And I don’t need much — if they toss me a tenner for each little order, I’ll be thankful for that… Otherwise just you go and try — {look for the wind in the field|«ищи ветра в поле» — ищи-свищи: пропало, не найдёшь}. They won’t find a thing without me!’
 
 ru: Остап восторженно смотрел на старика.
-en: 
+en: Ostap gazed at the old man with delight.
 
 # крылатая фраза (кусок строки)
 ru: Дивная канцелярия… полная механизация
-en: 
+en: A marvellous chancellery… complete mechanisation
 
 # говорит: Остап Бендер
 ru: — Дивная канцелярия, — сказал он, — полная механизация. Вы прямо герой труда!
-en: 
+en: ‘A marvellous chancellery,’ he said, ‘complete mechanisation. You’re a real {Hero of Labour|«герой труда» — почётное советское звание}!’
 
 ru: Польщенный архивариус стал вводить гостя в детали любимого дела.
-en: 
+en: The flattered archivist began to initiate his guest into the details of his beloved occupation.
 
 ru: Он раскрыл толстые книги учета и распределения.
-en: 
+en: He opened the thick ledgers of intake and distribution.
 
 # предмет для осмотра
 ru: Книги учета и распределения
-en: 
+en: Intake and distribution ledgers
 
 # заголовок записи в книжке
 ru: Алфавитная книга — зеркало жизни
-en: 
+en: The alphabetical register — the mirror of life
 
 # крылатая фраза (кусок строки)
 ru: А вот это — алфавитная книга, зеркало жизни!
-en: 
+en: And this here is the alphabetical register, the mirror of life!
 
 # говорит: Варфоломей Коробейников
 ru: — Все здесь, — сказал он, — весь Старгород! Вся мебель! У кого когда взято, кому когда выдано. А вот это — алфавитная книга, зеркало жизни!
-en: 
+en: ‘It’s all here,’ he said, ‘the whole of Stargorod! All the furniture! Who it was taken from and when, who it was issued to and when. And this here is the alphabetical register, the mirror of life!
 
 # заголовок записи в книжке
 ru: Купец первой гильдии Ангелов
-en: 
+en: Angelov, merchant of the first guild
 
 # говорит: Варфоломей Коробейников
 ru: Вам про чью мебель? Купца первой гильдии Ангелова? Пожа-алуйста. Смотрите на букву А. Буква А, Ак, Ам, Ан, Ангелов… Номер? Вот! 82 742.
-en: 
+en: ‘Whose furniture are you after? Angelov’s, merchant of the first guild? {Be my gue-est|«Пожа-алуйста» — «пожалуйста», нараспев}. Look under the letter {A|А — первая буква алфавита}. The letter {A|А}, {Ak, Am, An|«Ак, Ам, Ан» — Коробейников ведёт по алфавиту: первые буквы фамилий}, Angelov… Number? Here! 82 742.
 
 # говорит: Варфоломей Коробейников
 ru: Теперь книгу учета сюда. Страница 142. Где Ангелов? Вот Ангелов. Взято у Ангелова 18 декабря 1918 года: рояль «Беккер» № 97 012, табурет к нему мягкий, бюро две штуки, гардеробов четыре (два красного дерева), шифоньер один и так далее…
-en: 
+en: ‘Now the intake ledger over here. Page 142. Where’s Angelov? Here’s Angelov. Taken from Angelov, 18 December 1918: grand piano, “Becker”, {No.|№ — номер} 97 012; stool for same, upholstered; bureaux — two; wardrobes — four (two of them mahogany); chiffonier — one; and so on…
 
 # говорит: Варфоломей Коробейников
 ru: А кому дано?.. Смотрим книгу распределения. Тот же номер 82 742… Дано… Шифоньер — в горвоенком, гардеробов три штуки — в детский интернат «Жаворонок»… И еще один гардероб — в личное распоряжение секретаря Старпродкомгуба.
-en: 
+en: ‘And who was it given to?… We look in the distribution ledger. The same number, 82 742… Given… Chiffonier — to the {city military commissariat|«горвоенком» — городской военный комиссариат}; wardrobes, three — to the “Skylark” children’s home… And one more wardrobe — at the personal disposal of the secretary of the {Stargorod Provincial Food Committee|«Старпродкомгуб» — Старгородский губернский продовольственный комитет}.
 
 # говорит: Варфоломей Коробейников
 ru: А рояль куды пошел? Пошел рояль в собес, во 2-й дом. И посейчас там рояль есть…
-en: 
+en: ‘And where did the piano get to? The piano went to {Social Security|«собес» — отдел социального обеспечения}, to Home {No.|№ — номер} 2. And there it stands to this day…’
 
 # заголовок записи в книжке
 ru: Альхен
-en: 
+en: Alkhen
 
 ru: «Что-то не видел я там такого рояля», — подумал Остап, вспомнив застенчивое личико Альхена.
-en: 
+en: ‘Somehow I didn’t see any such piano there,’ thought Ostap, recalling Alkhen’s bashful little face.
 
 # говорит: Варфоломей Коробейников
 ru: — Или, примерно, у правителя канцелярии городской управы Мурина… На букву М, значит, и нужно искать. Все тут. Весь город. Рояли тут, козетки всякие, трюмо, кресла, диванчики, пуфики, люстры… Сервизы даже, и то есть…
-en: 
+en: ‘Or, say, from Murin, head of the town council’s chancellery… So you’d have to look under the letter {M|М}. It’s all here. The whole town. Grand pianos here, all sorts of {love seats|«козетки» — маленькие диванчики на двоих}, pier glasses, armchairs, little sofas, little pouffes, chandeliers… Even dinner services — those are here too…’
 
 # говорит: Остап Бендер
 ru: — Ну, — сказал Остап, — вам памятник нужно нерукотворный воздвигнуть. Однако ближе к делу. Например, буква В.
-en: 
+en: ‘Well,’ said Ostap, ‘you ought to have {a monument not made by hands|«памятник нерукотворный» — из стихотворения Пушкина «Я памятник себе воздвиг нерукотворный…»} raised to you. But {to the meat of the matter|«ближе к делу» — к сути дела (the meat of the matter — суть дела, букв. «мясо дела»)}. The letter {V|В («вэ»)}, for instance.’
 
 # заголовок записи в книжке
 ru: Опись мебели Воробьянинова
-en: 
+en: The inventory of Vorobyaninov’s furniture
 
 # говорит: Варфоломей Коробейников
 ru: — Есть буква В, — охотно отозвался Коробейников. — Сейчас. Вм, Вн, Ворицкий, № 48 238 Воробьянинов, Ипполит Матвеевич, батюшка ваш, царство ему небесное, большой души был человек…
-en: 
+en: ‘Letter {V|В} it is,’ Korobeinikov responded readily. ‘One moment. {Vm, Vn|«Вм, Вн» — Коробейников ведёт по алфавиту: первые буквы фамилий}, Voritsky, {No.|№ — номер} 48 238 Vorobyaninov, Ippolit Matveyevich, your dear father, {the Kingdom of Heaven be his|«царство ему небесное» — поминальная формула: «упокой, Господи, его душу»}, a {big-hearted|«большой души» — щедрый, добрый} man he was…
 
 # говорит: Варфоломей Коробейников
 ru: Рояль «Беккер» № 54 809, вазы китайские, маркированные — четыре, французского завода «Севр», ковров обюссонов — восемь, разных размеров, гобелен «Пастушка», гобелен «Пастух», текинских ковров — два, хоросанских ковров — один, чучело медвежье с блюдом — одно, спальный гарнитур — двенадцать мест, столовый гарнитур — шестнадцать мест, гостиный гарнитур — четырнадцать мест, ореховый, мастера Гамбса работы…
-en: 
+en: ‘Grand piano, “Becker”, {No.|№ — номер} 54 809; vases, Chinese, marked — four, from the French “Sèvres” works; carpets, Aubusson — eight, of various sizes; tapestry, “The Shepherdess”; tapestry, “The Shepherd”; carpets, Tekke — two; carpets, Khorasan — one; bear, stuffed, with dish — one; bedroom suite — twelve pieces; {dining-room|столовый (dining room — столовая)} suite — sixteen pieces; {drawing-room|гостиный (drawing room — гостиная)} suite — fourteen pieces, walnut, the work of Master Gambs…’
 
 # говорит: Остап Бендер
 ru: — А кому роздано? — в нетерпении спросил Остап.
-en: 
+en: ‘And who was it all given out to?’ Ostap asked impatiently.
 
 # заголовок записи в книжке
 ru: Куда роздана мебель Воробьянинова
-en: 
+en: Where Vorobyaninov’s furniture went
 
 # говорит: Варфоломей Коробейников
 ru: — Это мы сейчас. Чучело медвежье с блюдом — во второй район милиции. Гобелен «Пастух» — в фонд художественных ценностей. Гобелен «Пастушка» — в клуб водников. Ковры обюссон, текинские и хоросан — в Наркомвнешторг. Гарнитур спальный — в союз охотников, гарнитур столовый — в Старгородское отделение Главчая.
-en: 
+en: ‘We’ll have that in a moment. Bear, stuffed, with dish — to the militia station of the Second District. Tapestry, “The Shepherd” — to the {Art Treasures Fund|«фонд художественных ценностей» — хранилище конфискованных произведений искусства}. Tapestry, “The Shepherdess” — to the {rivermen’s club|«клуб водников» — клуб работников речного транспорта}. Carpets, Aubusson, Tekke and Khorasan — to the {People’s Commissariat of Foreign Trade|«Наркомвнешторг» — Народный комиссариат внешней торговли}. Suite, bedroom — to the Hunters’ Union; suite, {dining-room|столовый (dining room — столовая)} — to the Stargorod branch of the {Chief Tea Board|«Главчай» — главное управление по чаю (советское ведомство)}.
 
 # говорит: Варфоломей Коробейников
 ru: Гарнитур гостиный ореховый — по частям. Стол круглый и стул один — во 2-й дом собеса, диван с гнутой спинкой — в распоряжение жилотдела (до сих пор в передней стоит, всю обивку промаслили, сволочи),
-en: 
+en: ‘Suite, {drawing-room|гостиный (drawing room — гостиная)}, walnut — in parts. Table, round, and chair, one — to Social Security Home {No.|№ — номер} 2; sofa with curved back — at the disposal of the housing department (it’s standing in their hall to this day; they’ve greased up all the upholstery, the swine),
 
 # говорит: Варфоломей Коробейников
 ru: и еще один стул — товарищу Грицацуеву, как инвалиду империалистической войны, по его заявлению и резолюции завжилотделом т. Буркина.
-en: 
+en: ‘and one more chair — to Comrade Gritsatsuyev, as a disabled veteran of the imperialist war, upon his application and the endorsement of the head of the housing department, {Com.|т. — товарищ} Burkin.
 
 # говорит: Варфоломей Коробейников
 ru: Десять стульев в Москву, в музей мебельного мастерства, согласно циркулярного письма Наркомпроса… Вазы китайские, маркированные…
-en: 
+en: ‘Ten chairs to Moscow, to the Museum of Furniture Craftsmanship, as per the circular letter of the {People’s Commissariat of Education|«Наркомпрос» — Народный комиссариат просвещения}… Vases, Chinese, marked…’
 
 # крылатая фраза (кусок строки)
 ru: Хвалю… это конгениально!
-en: 
+en: I commend you… it’s {congenial|«конгениально» — Остап хочет сказать «гениально»}!
 
 # говорит: Остап Бендер
 ru: — Хвалю, — сказал Остап, ликуя, — это конгениально! Хорошо бы и на ордера посмотреть.
-en: 
+en: ‘I commend you,’ said Ostap, exulting, ‘it’s {congenial|«конгениально» — Остап хочет сказать «гениально»}! It would be nice to have a look at the orders too.’
 
 # говорит: Варфоломей Коробейников
 ru: — Сейчас, сейчас и до ордеров доберемся. На № 48 238, литера В.
-en: 
+en: ‘In a moment, in a moment, we’ll get to the orders as well. Under {No.|№ — номер} 48 238, letter {V|литера В}.’
 
 ru: Архивариус подошел к шкафу и, поднявшись на цыпочки, достал нужную пачку.
-en: 
+en: The archivist went up to the cabinet and, rising on tiptoe, took down the bundle he wanted.
 
 # говорит: Варфоломей Коробейников
 ru: — Вот-с. Вся вашего батюшки мебель тут. Вам все ордера?
-en: 
+en: ‘Here we are, sir. All your dear father’s furniture is here. Do you want all the orders?’
 
 # выбор игрока
 ru: Ограничиться гостиным гарнитуром
-en: 
+en: Confine yourself to the {drawing-room|гостиный (drawing room — гостиная)} suite
 
 # выбор игрока
 ru: Забрать все ордера
-en: 
+en: Take all the orders
 
 # дописано для игры (не из романа)
 ru: Остап протянул было руку ко всей пачке, но вовремя вспомнил о сыновних чувствах.
-en: 
+en: Ostap stretched out his hand towards the whole bundle, but remembered his filial feelings just in time.
 
 # говорит: Остап Бендер
 ru: — Куда мне все… Так… воспоминания детства — гостиный гарнитур… Помню, игрывал я в гостиной на ковре хоросан, глядя на гобелен «Пастушка»… Хорошее было время, золотое детство!.. Так вот гостиным гарнитуром мы, папаша, и ограничимся.
-en: 
+en: ‘What would I do with all of them… Just… memories of childhood — the {drawing-room|гостиный (drawing room — гостиная)} suite… I remember how I used to play in the {drawing room|гостиная} on the Khorasan carpet, gazing at the “Shepherdess” tapestry… Those were good times — golden childhood!… So we’ll confine ourselves, {Pop|«папаша» — фамильярное обращение к пожилому мужчине}, to the {drawing-room|гостиный (drawing room — гостиная)} suite.’
 
 # заголовок записи в книжке
 ru: Пять ордеров
-en: 
+en: Five orders
 
 ru: Архивариус с любовью стал расправлять пачку зеленых корешков и принялся разыскивать там требуемые ордера.
-en: 
+en: The archivist lovingly began to smooth out the bundle of green counterfoils and set about hunting through them for the required orders.
 
 ru: Коробейников отобрал пять штук.
-en: 
+en: Korobeinikov picked out five of them.
 
 ru: Один ордер на десять стульев, два — по одному стулу, один — на круглый стол и один — на гобелен «Пастушка».
-en: 
+en: One order for ten chairs, two for one chair each, one for the round table and one for the ‘Shepherdess’ tapestry.
 
 # предмет для осмотра
 ru: Ордера
-en: 
+en: Orders
 
 # говорит: Варфоломей Коробейников
 ru: — Изволите ли видеть. Все в порядке. Где что стоит — все известно. На корешках все адреса прописаны и собственноручная подпись получателя. Так что никто, в случае чего, не отопрется.
-en: 
+en: ‘Kindly observe, sir. Everything is in order. What stands where — it’s all known. All the addresses are written down on the counterfoils, and the recipient’s own signature. So nobody, should anything happen, can {wriggle out of it|отпереться (wriggle out of — увильнуть, выкрутиться)}.
 
 # заголовок записи в книжке
 ru: Генеральша Попова
-en: 
+en: Madame Popova, the general’s wife
 
 # говорит: Варфоломей Коробейников
 ru: Может быть, хотите генеральши Поповой гарнитур? Очень хороший. Тоже гамбсовская работа.
-en: 
+en: ‘Perhaps you’d like the suite of Madame Popova, the general’s wife? A very good one. Gambs work too.’
 
 # выбор игрока
 ru: Схватить ордера и отказаться от генеральшиного гарнитура
-en: 
+en: Grab the orders and decline Madame Popova’s suite
 
 # выбор игрока
 ru: Прицениться и к гарнитуру генеральши
-en: 
+en: Ask the price of Madame Popova’s suite too
 
 # дописано для игры (не из романа)
 ru: Остап подумал было о генеральше, но любовь к родителям взяла свое.
-en: 
+en: Ostap gave a passing thought to the general’s wife, but love for his parents {won the day|взяла своё (win the day — одержать верх)}.
 
 ru: Но Остап, движимый любовью исключительно к родителям, схватил ордера,
-en: 
+en: But Ostap, moved by love for his parents alone, seized the orders,
 
 ru: засунул их на самое дно бокового кармана, а от генеральшиного гарнитура отказался.
-en: 
+en: stuffed them into the very bottom of his side pocket and declined Madame Popova’s suite.
 
 # говорит: Варфоломей Коробейников
 ru: — Можно расписочку писать? — осведомился архивариус, ловко выгибаясь.
-en: 
+en: ‘May I write out a little receipt?’ enquired the archivist, deftly arching his back.
 
 # выбор игрока
 ru: Позволить писать расписку
-en: 
+en: Let him write a receipt
 
 # выбор игрока
 ru: Обойтись без расписки
-en: 
+en: Do without a receipt
 
 # дописано для игры (не из романа)
 ru: Остап сообразил, что расписка еще пригодится.
-en: 
+en: Ostap realised that the receipt might still {come in handy|пригодиться (come in handy — пригодиться)}.
 
 # говорит: Остап Бендер
 ru: — Можно, — любезно сказал Бендер, — пишите, борец за идею.
-en: 
+en: ‘You may,’ said Bender courteously, ‘{write away|пишите себе (write away — пишите, не стесняйтесь)}, fighter for the cause.’
 
 # говорит: Варфоломей Коробейников
 ru: — Так я уж напишу.
-en: 
+en: ‘I’ll write it, then.’
 
 # крылатая фраза (кусок строки)
 ru: Кройте!
-en: 
+en: {Fire away|«Кройте!» — валяйте, давайте (fire away — «пали!»: начинайте, действуйте)}!
 
 # говорит: Остап Бендер
 ru: — Кройте!
-en: 
+en: ‘{Fire away|«Кройте!» — валяйте, давайте (fire away — «пали!»: начинайте, действуйте)}!’
 
 # крылатая фраза (кусок строки)
 ru: Пишите письма!
-en: 
+en: {Don’t forget to write|«Пишите письма!» — насмешливое прощание: «не пропадайте, пишите»}!
 
 ru: Перешли в первую комнату.
-en: 
+en: They went through into the first room.
 
 # заголовок записи в книжке
 ru: Расписка Коробейникова
-en: 
+en: Korobeinikov’s receipt
 
 ru: Коробейников каллиграфическим почерком написал расписку и, улыбаясь, передал ее гостю.
-en: 
+en: Korobeinikov wrote out the receipt in a calligraphic hand and, smiling, handed it to his guest.
 
 ru: Главный концессионер необыкновенно учтиво принял бумажку двумя пальцами правой руки и положил ее в тот карман, где уже лежали драгоценные ордера.
-en: 
+en: The chief concessionaire took the slip of paper with extraordinary courtesy between two fingers of his right hand and put it in the very pocket where the precious orders already lay.
 
 # говорит: Остап Бендер
 ru: — Ну, пока, — сказал он, сощурясь, — я вас, кажется, сильно обеспокоил. Не смею больше обременять своим присутствием. Вашу руку, правитель канцелярии.
-en: 
+en: ‘Well, so long,’ he said, narrowing his eyes. ‘I seem to have put you to a great deal of trouble. I dare not burden you with my presence any longer. Your hand, head of the chancellery.’
 
 ru: Ошеломленный архивариус вяло пожал поданную ему руку.
-en: 
+en: The stunned archivist limply shook the hand held out to him.
 
 # говорит: Остап Бендер
 ru: — Пока, — повторил Остап.
-en: 
+en: ‘So long,’ Ostap repeated.
 
 ru: Он двинулся к выходу.
-en: 
+en: He made for the door.
 
 ru: Коробейников ничего не понял.
-en: 
+en: Korobeinikov understood nothing.
 
 ru: Он даже посмотрел на стол, не оставил ли гость денег там, но и на столе денег не было.
-en: 
+en: He even looked at the table to see whether his guest had left the money there, but there was no money on the table either.
 
 ru: Тогда архивариус очень тихо спросил:
-en: 
+en: Then the archivist asked very quietly:
 
 # говорит: Варфоломей Коробейников
 ru: — А деньги?
-en: 
+en: ‘And the money?’
 
 # говорит: Остап Бендер
 ru: — Какие деньги? — сказал Остап, открывая дверь. — Вы, кажется, спросили про какие-то деньги?
-en: 
+en: ‘What money?’ said Ostap, opening the door. ‘I believe you asked about some money?’
 
 # говорит: Варфоломей Коробейников
 ru: — Да, как же! За мебель! За ордера!
-en: 
+en: ‘Why, of course! For the furniture! For the orders!’
 
 # выбор игрока
 ru: Сослаться на текущий счет
-en: 
+en: Plead your current account
 
 # выбор игрока
 ru: Расплатиться честно
-en: 
+en: Pay up honestly
 
 # дописано для игры (не из романа)
 ru: Остап сунул было руку в карман, но там лежал только рубль двадцать на представительство.
-en: 
+en: Ostap reached into his pocket, but all that lay there was the one rouble twenty for entertainment expenses.
 
 # крылатая фраза (кусок строки)
 ru: Голуба… забыл взять с текущего счета
-en: 
+en: {My dear old chap|«голуба» — фамильярное «голубчик», «милейший»}… forgot to draw it from my current account
 
 # говорит: Остап Бендер
 ru: — Голуба, — пропел Остап, — ей-богу, клянусь честью покойного батюшки. Рад душой, но нету, забыл взять с текущего счета.
-en: 
+en: ‘{My dear old chap|«голуба» — фамильярное «голубчик», «милейший»},’ sang Ostap, ‘{honest to God|«ей-богу» — честное слово}, I swear on the honour of my late father. I’d be glad to with all my heart, but I haven’t any — forgot to draw it from my current account.’
 
 ru: Старик задрожал и вытянул вперед хилую свою лапку, желая задержать ночного посетителя.
-en: 
+en: The old man began to tremble and stretched out his feeble little paw, wishing to detain the nocturnal visitor.
 
 # говорит: Остап Бендер
 ru: — Тише, дурак, — сказал Остап грозно, — говорят тебе русским языком — завтра, значит завтра. Ну, пока! Пишите письма!..
-en: 
+en: ‘Quiet, you fool,’ Ostap said menacingly. ‘You’re being told {in plain Russian|«русским языком» — ясно, понятно (по-английски говорят in plain English)}: tomorrow means tomorrow. Well, so long! {Don’t forget to write|«Пишите письма!» — насмешливое прощание: «не пропадайте, пишите»}!…’
 
 ru: Дверь с треском захлопнулась.
-en: 
+en: The door slammed shut with a crash.
 
 ru: Коробейников снова открыл ее и выбежал на улицу, но Остапа уже не было.
-en: 
+en: Korobeinikov opened it again and ran out into the street, but Ostap was already gone.
 
 # заголовок записи в книжке
 ru: Виадук
-en: 
+en: The viaduct
 
 ru: Он быстро шел мимо моста.
-en: 
+en: He was walking quickly past the bridge.
 
 ru: Проезжавший через виадук локомотив осветил его своими огнями и завалил дымом.
-en: 
+en: A locomotive crossing the viaduct lit him up with its lamps and smothered him in smoke.
 
 # выбор игрока
 ru: Крикнуть машинисту
-en: 
+en: Shout to the engine driver
 
 # выбор игрока
 ru: Молча идти своей дорогой
-en: 
+en: Go on your way in silence
 
 # дописано для игры (не из романа)
 ru: Но молчать великий комбинатор не мог: ордера лежали в кармане.
-en: 
+en: But the great schemer could not keep silent: the orders were lying in his pocket.
 
 # крылатая фраза (кусок строки)
 ru: Лед тронулся, господа присяжные заседатели!
-en: 
+en: {The ice is on the move|«Лёд тронулся»: дело пошло}, gentlemen of the jury!
 
 # говорит: Остап Бендер
 ru: — Лед тронулся! — закричал Остап машинисту. — Лед тронулся, господа присяжные заседатели!
-en: 
+en: ‘{The ice is on the move|«Лёд тронулся»: дело пошло}!’ Ostap shouted to the engine driver. ‘{The ice is on the move|«Лёд тронулся»: дело пошло}, gentlemen of the jury!’
 
 ru: Машинист не расслышал, махнул рукой,
-en: 
+en: The engine driver did not catch what he said and waved his hand,
 
 ru: колеса машины сильнее задергали стальные локти кривошипов, и паровоз умчался.
-en: 
+en: the wheels of the engine jerked the steel elbows of the cranks harder, and the locomotive sped away.
 
 ru: Коробейников постоял на ледяном ветерке минуты две и, мерзко сквернословя, вернулся в свой домишко.
-en: 
+en: Korobeinikov stood in the icy breeze for a couple of minutes and, swearing foully, went back into his wretched little house.
 
 ru: Невыносимая горечь охватила его.
-en: 
+en: An unbearable bitterness took hold of him.
 
 # выбор игрока
 ru: Сорвать злость на столе
-en: 
+en: Vent your rage on the table
 
 # выбор игрока
 ru: Бежать в милицию
-en: 
+en: Run to the militia
 
 # дописано для игры (не из романа)
 ru: В милицию Варфоломеичу ходить было не с руки.
-en: 
+en: Going to the militia was {hardly the thing|не с руки, не пристало (the thing — то, что принято)} for Varfolomeich.
 
 ru: Он стал посреди комнаты и в ярости принялся пинать ногою стол.
-en: 
+en: He stood in the middle of the room and in a fury began kicking the table.
 
 # предмет для осмотра
 ru: Пепельница
-en: 
+en: Ashtray
 
 # заголовок записи в книжке
 ru: Пепельница-калоша «Треугольник»
-en: 
+en: The ‘{Triangle|«Треугольник» — ленинградская фабрика резиновых изделий, славилась калошами}’ galosh ashtray
 
 ru: Подпрыгивала пепельница, сделанная на манер калоши с красной надписью «Треугольник», и стакан чокнулся с графином.
-en: 
+en: The ashtray, made in the shape of a galosh with the red inscription ‘{Triangle|«Треугольник» — ленинградская фабрика резиновых изделий, славилась калошами}’, kept bouncing, and the tumbler {clinked glasses|«чокнулся» — звякнул, как чокаются при тосте (clink glasses — чокаться)} with the carafe.
 
 ru: Еще никогда Варфоломей Коробейников не был так подло обманут.
-en: 
+en: Never before had Varfolomei Korobeinikov been so basely deceived.
 
 ru: Он мог обмануть кого угодно, но здесь его надули с такой гениальной простотой, что он долго еще стоял, колотя по толстым ножкам обеденного стола.
-en: 
+en: He could deceive anyone he liked, but here he had been {diddled|«надули» — обманули, провели (разг.)} with such inspired simplicity that he went on standing there for a long time, pounding the thick legs of the dining table.
 
 ru: Коробейникова на Гусище звали Варфоломеичем.
-en: 
+en: In Gusishche Korobeinikov was known as Varfolomeich.
 
 ru: Обращались к нему только в случае крайней нужды.
-en: 
+en: People turned to him only in cases of dire need.
 
 # предмет для осмотра
 ru: Вещи в залоге
-en: 
+en: Things in pawn
 
 ru: Варфоломеич брал в залог вещи и назначал людоедские проценты.
-en: 
+en: Varfolomeich took things in pawn and charged cannibalistic rates of interest.
 
 ru: Он занимался этим уже несколько лет и еще ни разу не попался.
-en: 
+en: He had been at it for several years now and had never once been caught.
 
 ru: А теперь он прогорал на лучшем своем коммерческом предприятии, от которого ждал больших барышей и обеспеченной старости.
-en: 
+en: And now he was going broke on his finest commercial venture, from which he had expected big profits and a secure old age.
 
 # говорит: Варфоломей Коробейников
 ru: — Шутки?! — крикнул он, вспоминая о погибших ордерах. — Теперь деньги только вперед. И как же это я так оплошал? Своими руками отдал ореховый гостиный гарнитур!.. Одному гобелену «Пастушка» цены нет! Ручная работа!..
-en: 
+en: ‘Jokes, is it?!’ he cried, remembering the lost orders. ‘From now on, money in advance only. And how could I have blundered like that? With my own hands I gave away the walnut {drawing-room|гостиный (drawing room — гостиная)} suite!… The “Shepherdess” tapestry alone is priceless! Handmade!…’
 
 ru: Звонок «прошу крутить» давно уже вертела чья-то неуверенная рука,
-en: 
+en: Someone’s uncertain hand had long been turning the ‘please turn’ bell,
 
 ru: и не успел Варфоломеич вспомнить, что входная дверь осталась открытой,
-en: 
+en: and before Varfolomeich could remember that the front door had been left open,
 
 ru: как в передней раздался тяжкий грохот, и голос человека, запутавшегося в лабиринте шкафов, воззвал:
-en: 
+en: there came a heavy crash from the hall, and the voice of a man lost in the labyrinth of cupboards cried out:
 
 # говорит: Отец Федор
 ru: — Куда здесь войти?
-en: 
+en: ‘Which way do I go in here?’
 
 ru: Варфоломеич вышел в переднюю, потянул к себе чье-то пальто (на ощупь — драп) и ввел в столовую отца Федора.
-en: 
+en: Varfolomeich went out into the hall, pulled someone’s overcoat towards him (by the feel of it, {heavy woollen cloth|«драп» — толстая шерстяная ткань для пальто}) and led Father Fyodor into the dining room.
 
 # говорит: Отец Федор
 ru: — Великодушно извините, — сказал отец Федор.
-en: 
+en: ‘I humbly beg your pardon,’ said Father Fyodor.
 
 # заголовок записи в книжке
 ru: Отец Федор Востриков
 en: Father Fyodor Vostrikov
 
 ru: Через десять минут обоюдных недомолвок и хитростей выяснилось, что гражданин Коробейников действительно имеет кое-какие сведения о мебели Воробьянинова, а отец Федор не отказывается за эти сведения уплатить.
-en: 
+en: After ten minutes of reticence and cunning on both sides it emerged that Citizen Korobeinikov did indeed have certain information about Vorobyaninov’s furniture, and that Father Fyodor was not averse to paying for this information.
 
 ru: Кроме того, к живейшему удовольствию архивариуса, посетитель оказался родным братом бывшего предводителя и страстно желал сохранить о нем память, приобретя ореховый гостиный гарнитур.
-en: 
+en: Moreover, to the archivist’s keenest delight, the visitor turned out to be the former Marshal’s own brother and passionately wished to preserve his memory by acquiring the walnut {drawing-room|гостиный (drawing room — гостиная)} suite.
 
 ru: С этим гарнитуром у брата Воробьянинова были связаны наиболее теплые воспоминания отрочества.
-en: 
+en: For Vorobyaninov’s brother this suite was bound up with his warmest memories of boyhood.
 
 ru: Варфоломеич запросил сто рублей.
-en: 
+en: Varfolomeich asked a hundred roubles.
 
 ru: Память брата посетитель расценивал значительно ниже, рублей в тридцать.
-en: 
+en: The visitor valued his brother’s memory considerably lower — at thirty roubles or so.
 
 ru: Согласились на пятидесяти.
-en: 
+en: They settled on fifty.
 
 # выбор игрока
 ru: Потребовать деньги вперед
-en: 
+en: Demand the money in advance
 
 # выбор игрока
 ru: Поверить «брату» на слово
-en: 
+en: Take the ‘brother’ at his word
 
 # дописано для игры (не из романа)
 ru: Варфоломеич вспомнил Вольдемара и раздумал верить на слово.
-en: 
+en: Varfolomeich remembered Voldemar and {thought better of|раздумал (think better of — передумать)} taking anyone at his word.
 
 # говорит: Варфоломей Коробейников
 ru: — Деньги я бы попросил вперед, — заявил архивариус, — это мое правило.
-en: 
+en: ‘I would ask for the money in advance,’ declared the archivist. ‘That is my rule.’
 
 # выбор игрока
 ru: Расплатиться золотыми десятками
-en: 
+en: Pay in gold ten-rouble coins
 
 # дописано для игры (не из романа)
 ru: Отец Федор хотел было сбавить еще, но побоялся упустить гарнитур.
-en: 
+en: Father Fyodor wanted to {beat the price down|сбавить цену (beat down — сбить цену)} still further, but was afraid of losing the suite.
 
 # говорит: Отец Федор
 ru: — А это ничего, что я золотыми десятками? — заторопился отец Федор, разрывая подкладку пиджака.
-en: 
+en: ‘Would it be all right if I paid in gold ten-rouble coins?’ said Father Fyodor hurriedly, ripping open the lining of his jacket.
 
 # говорит: Варфоломей Коробейников
 ru: — По курсу приму. По девять с половиной. Сегодняшний курс.
-en: 
+en: ‘I’ll take them at the exchange rate. Nine and a half apiece. Today’s rate.’
 
 # заголовок записи в книжке
 ru: Колбаска с золотыми десятками
-en: 
+en: The little {sausage|«колбаска» — полотняный свёрток с монетами} of gold ten-rouble coins
 
 ru: Востриков вытряс из колбаски пять желтяков, досыпал к ним два с полтиной серебром и пододвинул всю горку архивариусу.
-en: 
+en: Vostrikov shook five {yellow-boys|«желтяки» — жарг. золотые монеты (yellow boy — старинное английское прозвище золотой монеты)} out of the little sausage, added two roubles fifty in silver and pushed the whole little heap over to the archivist.
 
 ru: Варфоломеич два раза пересчитал монеты, сгреб их в руку, попросил гостя минуточку повременить и пошел за ордерами.
-en: 
+en: Varfolomeich counted the coins twice, raked them into his hand, asked his guest to wait just a minute and went off for the orders.
 
 ru: В тайной своей канцелярии Варфоломеич не стал долго размышлять, раскрыл алфавит — зеркало жизни на букву П, быстро нашел требуемый номер и взял с полки пачку ордеров генеральши Поповой.
-en: 
+en: In his secret chancellery Varfolomeich did not stop to ponder for long: he opened the alphabetical register — the mirror of life — at the letter {P|П («пэ»)}, quickly found the required number and took down from the shelf the bundle of orders of Madame Popova, the general’s wife.
 
 # выбор игрока
 ru: Подсунуть ордер генеральши Поповой
-en: 
+en: {Palm off|подсунуть (palm off — подсунуть обманом)} Madame Popova’s order
 
 # выбор игрока
 ru: Признаться, что гарнитура уже нет
-en: 
+en: Admit that the suite is gone
 
 # дописано для игры (не из романа)
 ru: Признаваться Варфоломеич не привык.
-en: 
+en: Varfolomeich was not in the habit of admitting things.
 
 # заголовок записи в книжке
 ru: Ордер на имя тов. Брунса
-en: 
+en: The order in the name of {Com.|тов. — товарищ} Bruns
 
 ru: Распотрошив пачку, Варфоломеич выбрал из нее один ордер, выданный тов. Брунсу, проживающему по Виноградной, 34, на двенадцать ореховых стульев фабрики Гамбса.
-en: 
+en: Having gutted the bundle, Varfolomeich picked out one order from it, issued to {Com.|тов. — товарищ} Bruns, residing at 34 Vinogradnaya Street, for twelve walnut chairs from the Gambs factory.
 
 ru: Дивясь своей сметке и умению изворачиваться, архивариус усмехнулся и отнес ордера покупателю.
-en: 
+en: Marvelling at his own quick wits and his knack for {wriggling out of things|изворачиваться (wriggle out of — выкручиваться)}, the archivist smirked and took the orders to the buyer.
 
 # говорит: Отец Федор
 ru: — Все в одном месте? — воскликнул покупатель.
-en: 
+en: ‘All in one place?’ exclaimed the buyer.
 
 # говорит: Варфоломей Коробейников
 ru: — Один к одному. Все там стоят. Гарнитур замечательный. Пальчики оближете. Впрочем, что вам объяснять! Вы сами знаете!
-en: 
+en: ‘Every last one of them. They’re all standing there. A wonderful suite. {You’ll lick your fingers|«пальчики оближете» — останетесь очень довольны}. But then, why explain to you! You know it yourself!’
 
 ru: Отец Федор долго восторженно тряс руку архивариуса и,
-en: 
+en: Father Fyodor shook the archivist’s hand rapturously for a long time and,
 
 ru: ударившись несчетное количество раз о шкафы в передней, убежал в ночную темноту.
-en: 
+en: having bumped into the cupboards in the hall countless times, ran off into the darkness of the night.
 
 # заголовок записи в книжке
 ru: Пять светлых кружочков
-en: 
+en: Five bright little discs
 
 ru: Варфоломеич долго еще подсмеивался над околпаченным покупателем.
-en: 
+en: For a long time afterwards Varfolomeich chuckled over the hoodwinked buyer.
 
 # предмет для осмотра
 ru: Монеты на столе
-en: 
+en: Coins on the table
 
 ru: Золотые монеты он положил в ряд на столе и долго сидел, сонно глядя на пять светлых кружочков.
-en: 
+en: He laid the gold coins out in a row on the table and sat for a long time, gazing sleepily at the five bright little discs.
 
 ru: «И чего это их на воробьяниновскую мебель потянуло? — подумал он. — С ума посходили».
-en: 
+en: ‘And what on earth has drawn them all to Vorobyaninov’s furniture?’ he thought. ‘They’ve all {gone off their heads|посходили с ума (go off one’s head — свихнуться)}.’
 
 ru: Он разделся, невнимательно помолился богу,
-en: 
+en: He undressed, prayed to God absently,
 
 ru: лег в узенькую девичью постельку и озабоченно заснул.
-en: 
+en: lay down in his narrow, girlish little bed and fell asleep, preoccupied.
