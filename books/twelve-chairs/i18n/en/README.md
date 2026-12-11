@@ -431,7 +431,7 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | песни: «Барыня»; «Яблочко»; «Сердце красавицы»; «Боже, царя храни!» | ‘Barynya’; ‘Little Apple’; ‘The Heart of a Beauty’; ‘God Save the Tsar’ |
 | пароход: задира-кларнет; «самовары» (медные трубы); клистирный батальон | the belligerent clarinet; ‘samovars’; the enema battalion |
 | тиражная лоханка; деткомиссия; скрижаль; ответственные работники | the lottery tub; Children’s Commission; tablet; senior officials |
-| театр: касса; окошечко кассы; партер; антракт; фойе; афиша | box office; box-office window; the stalls; interval; foyer; playbill |
+| театр: касса; окошечко кассы; партер; антракт; фойе; афиша | box office; box-office window; the stalls; interval; foyer; playbill (надпись в книжке «Афиша» — Poster, «Касса» — Cash desk: одна запись на все главы) |
 | Наркомпрос; Госмедторг; МКХ; соцстрах | the People’s Commissariat of Education; State Medical Trade store; Moscow Municipal Services; Social Insurance |
 | лейб-гробовщик; «Яичница» (жених Эллочки); Кисочка; Ипа; фортинбрасовцы | undertaker-in-ordinary; Omelette; Kisochka; Ipa; Fortinbrasites |
 | кобеляж, кобелировать; «самопадающая ручка» | tomcatting; self-falling pen |
@@ -453,6 +453,12 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | теплоход «Урицкий»; тиражные служащие; теплотехник | the motor ship ‘Uritsky’; the lottery employees; heating engineer |
 | дачный поезд; уголовный розыск; нетрудовые доходы; «ездить зайцем» | the suburban train; the Criminal Investigation Department; unearned income; travel without a ticket |
 | чуваши и черемисы | the Chuvash and the Cheremis |
+| Васюки: шахклуб «Четыре коня»; любители (шахмат) | ‘The Four Knights Chess Club’ (с определением — the Vasyuki ‘Four Knights Club’: артикль вне кавычек); enthusiasts (в смысле «непрофессионал» — amateur) |
+| сеанс одновременной игры; тяжёлые и лёгкие фигуры; качество (шахм.) | simultaneous display; major and minor pieces; the Exchange |
+| «Общество спасания на водах»; «Дело помощи утопающим — дело рук самих утопающих» | the ‘Society for Rescue on the Waters’; ‘The rescue of the drowning is in the hands of the drowning themselves’ |
+| пароход «Карл Либкнехт» | the ‘Karl Liebknecht’ |
+| «Контора пишет»; «Ходу, Киса!»; «Берегите пенсне, Киса!»; «промедление смерти подобно» | ‘The office keeps scribbling’; ‘Get a move on, Kisa!’; ‘Mind your pince-nez, Kisa!’; delay is akin to death |
+| русское слово, на котором держится шутка (ферзь — королева) | транслитом в кавычках с подсказкой: ‘ferz’, ‘koroleva’ |
 | № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
 
 Новое сквозное слово, которого нет в таблице, — как решил, так и пиши одинаково по всей главе и упомяни в отчёте.

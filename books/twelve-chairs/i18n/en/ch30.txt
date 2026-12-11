@@ -859,7 +859,7 @@ en: During the interval the concessionaires read the playbill:
 
 # предмет для осмотра
 ru: Афиша
-en: Playbill
+en: Poster
 
 # заголовок записи в книжке
 ru: Афиша театра Колумба

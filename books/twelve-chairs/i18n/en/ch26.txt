@@ -76,7 +76,7 @@ en: bought a box of chocolates so effusively,
 
 # предмет для осмотра
 ru: Касса
-en: {Cash desk|касса (в магазине)}
+en: {Cash desk|касса — где принимают и выдают деньги}
 
 ru: что кассирша ожидала получить с него по крайней мере рублей тридцать.
 en: that the cashier expected to take at least thirty roubles or so from him.
