@@ -417,6 +417,11 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | «Изменщик!»; «Караул!» | ‘Deceiver!’; ‘Help!’ |
 | знойная дамочка | sultry little lady |
 | физкультурные сады; сборная Москвы; неликвидный фонд | the gardens of physical culture; Moscow select team; illiquid assets |
+| Гаврила (мн. ч. «Гаврилы»); Ляпсус; Домиций (крепость) | Gavrila (Gavrilas); Lyapsus; Dömitz (в подсказке — «Домиций») |
+| халтура; халтурщик; халтурить | hack work; hack; churn out hack work |
+| пятёрка (деньги); грош | five-rouble note; farthing |
+| домкрат; мол; мещанин | jack; mole; philistine |
+| Брокгауз и Ефрон; бронеподростки; потельработники | Brockhaus and Efron; quota adolescents; post and telegraph workers |
 | № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
 
 Новое сквозное слово, которого нет в таблице, — как решил, так и пиши одинаково по всей главе и упомяни в отчёте.
