@@ -52,7 +52,7 @@ de:
 
 # заголовок записи в книжке
 ru: Ипполит Матвеевич Воробьянинов
-de: 
+de: Ippolit Matwejewitsch Worobjaninow
 
 ru: Ипполит Матвеевич маялся.
 de: 

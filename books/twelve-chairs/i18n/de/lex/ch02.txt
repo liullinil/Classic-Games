@@ -15,10 +15,8 @@ kolka = [имя м. р.] Колька (грубовато-фамильярное
 cannes = [имя ср. р., город] Канны (курорт на юге Франции)
 amapa = [имя] «амапа» (der Tango-Amapa — «танго-амапа», модный танец 1910-х годов)
 chantecler = [сущ. м. р., им./дат./вин. п. ед. ч.] «шантеклер» — модная около 1910 г. дамская шляпа с петушиными перьями (по пьесе Ростана «Шантеклер»; фр. chantecler — петух) | der Chantecler = «шантеклер» (шляпа; только ед. ч.)
-maman = [сущ. ж. р., ед. ч.] маман (фр. «мама»; в дворянских семьях — обращение к матери и тёще) | die Maman = мама (фр.; устар.; мн. Mamans)
 
 # ── комната тёщи ──
-schwiegermutter = [сущ. ж. р., ед. ч.] тёща; свекровь | die Schwiegermutter = тёща; свекровь (мн. Schwiegermütter)
 rücken = [сущ. м. р., им./дат./вин. п. ед. ч.; гл., инф.] спина; (auf dem Rücken — на спине); (гл. rücken) двигать, передвигать | der Rücken = спина (мн. Rücken)
 geschoben = [прич. II] подсунутый; засунутый; (unter den Kopf geschoben — подсунув под голову) | schieben = двигать; толкать; совать (schieben — schob — geschoben)
 haube = [сущ. ж. р., ед. ч.] чепец; капор | die Haube = чепец (мн. Hauben)
@@ -30,19 +28,12 @@ argentinischen = [прил., вин. п. м. р. ед. ч.; род./дат. п. 
 tanz = [сущ. м. р., им./дат./вин. п. ед. ч.] танец | der Tanz = танец (мн. Tänze)
 tango = [сущ. м. р., им./дат./вин. п. ед. ч.] танго | der Tango = танго (мн. Tangos)
 tanzen = [гл., инф.; наст., 1/3 л. мн. ч.] танцевать; (wir/sie) танцуем; танцуют
-feierlich = [прил.; нар.] торжественный; торжественно
-blickten = [гл., прош., 1/3 л. мн. ч.] смотрели; глядели | blicken = смотреть; глядеть
 decke = [сущ. ж. р., ед. ч.] потолок; одеяло; покрывало | die Decke = потолок; одеяло (мн. Decken)
 taugte = [гл., прош., 1/3 л. ед. ч.] годился; годилось; (taugte für… — годилось для…) | taugen = годиться (für etwas — для чего-то)
-gespräche = [сущ. ср. р., им./род./вин. п. мн. ч.] разговоры; беседы | das Gespräch = разговор; беседа (мн. Gespräche)
-galoschen = [сущ. ж. р., мн. ч.] калоши | die Galosche = калоша (мн. Galoschen)
 bewegte = [гл., прош., 1/3 л. ед. ч.] двигал(а); шевелил(а); (bewegte die Lippen — шевелила губами) | bewegen = двигать; шевелить; (sich bewegen — двигаться)
-rasch = [прил.; нар.] быстрый; быстро; поспешно
-lippen = [сущ. ж. р., мн. ч.] губы | die Lippe = губа (мн. Lippen)
 trompetentöne = [сущ. м. р., им./род./вин. п. мн. ч.] трубные звуки | der Trompetenton = звук трубы (die Trompete — труба + der Ton — звук; мн. Trompetentöne)
 ohr = [сущ. ср. р., им./дат./вин. п. ед. ч.] ухо | das Ohr = ухо (мн. Ohren)
 gewöhnt = [прич. II; прил.] привыкший; (an etwas gewöhnt sein — привыкнуть к чему-то) | gewöhnen = приучать; (sich gewöhnen an — привыкать к)
-stöhnen = [сущ. ср. р., им./дат./вин. п. ед. ч.; гл., инф.] стон; (гл.) стонать | das Stöhnen = стон (только ед. ч.; от stöhnen — стонать)
 leise = [прил.; нар.] тихий; тихо; негромко
 dünn = [прил.; нар.] тонкий; худой; жидкий; тонко
 kläglich = [прил.; нар.] жалобный; жалкий; жалостно
@@ -50,28 +41,20 @@ herz = [сущ. ср. р., им./вин. п. ед. ч.] сердце | das Herz 
 erbebte = [гл., прош., 1/3 л. ед. ч.] задрожал(о); дрогнул(о) | erbeben = задрожать; содрогнуться (erbeben — erbebte — ist erbebt)
 glänzende = [прич. I, им. п. ед. ч.; вин. п. ж./ср. р. ед. ч.; им./вин. п. мн. ч.] блестящий; блестящая | glänzen = блестеть; сиять
 träne = [сущ. ж. р., ед. ч.] слеза | die Träne = слеза (мн. Tränen)
-rollte = [гл., прош., 1/3 л. ед. ч.] катил(ся); (о слезе) выкатилась | rollen = катить; катиться (rollen — rollte — ist/hat gerollt)
 unerwartet = [прил.; нар.] неожиданный; неожиданно
 glitt = [гл., прош., 1/3 л. ед. ч.] скользнул(а); скользил(а) | gleiten = скользить (gleiten — glitt — ist geglitten)
 quecksilber = [сущ. ср. р., им./дат./вин. п. ед. ч.] ртуть | das Quecksilber = ртуть (только ед. ч.)
-wiederholte = [гл., прош., 1/3 л. ед. ч.] повторил(а) | wiederholen = повторять (приставка не отделяется: er wiederholt)
 sank = [гл., прош., 1/3 л. ед. ч.] опустился; осела; (sank zur Seite — завалилась на бок) | sinken = опускаться; тонуть; падать (sinken — sank — ist gesunken)
-agronom = [сущ. м. р., им. п. ед. ч.] агроном; (die Frau Agronom — агрономша) | der Agronom = агроном (род. п. des Agronomen; мн. Agronomen)
-waschen = [гл., инф.; наст., 1/3 л. мн. ч.; сущ. ср. р., им./дат./вин. п. ед. ч.] мыть; стирать; (zum Waschen — мыться, на мытьё) (waschen — wusch — gewaschen; er wäscht)
 eingeschlafen = [прич. II] заснувший; (ist eingeschlafen — заснул(а)) | einschlafen = засыпать; заснуть (einschlafen — schlief ein — ist eingeschlafen; er schläft ein)
 arzt = [сущ. м. р., им./дат./вин. п. ед. ч.] врач | der Arzt = врач (мн. Ärzte)
 verboten = [прич. II; прил.] запрещённый; (hat verboten — запретил(а), не велел(а)) | verbieten = запрещать (verbieten — verbot — verboten)
 stören = [гл., инф.; наст., 1/3 л. мн. ч.] мешать; беспокоить; тревожить; (sich stören an — смущаться чем-то)
 apotheke = [сущ. ж. р., ед. ч.] аптека | die Apotheke = аптека (мн. Apotheken)
-quittung = [сущ. ж. р., ед. ч.] квитанция; расписка | die Quittung = квитанция (мн. Quittungen)
 erkundigen = [гл., инф.; наст., 1/3 л. мн. ч.; повел. (вежл.)] (sich erkundigen) справляться; осведомляться; узнавать; (erkundigen Sie sich — узнайте)
 eisbeutel = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] пузырь для льда; пузыри для льда | der Eisbeutel = пузырь для льда (das Eis — лёд + der Beutel — мешок; мн. Eisbeutel)
 fügen = [гл., инф.; наст., 1/3 л. мн. ч.] соединять; составлять; (sich fügen — покоряться, подчиняться)
-erlauben = [гл., инф.; наст., 1/3 л. мн. ч.; повел. (вежл.)] позволять; разрешать; (erlauben Sie! — позвольте!)
-drückte = [гл., прош., 1/3 л. ед. ч.] жал(а); давил(а); прижал(а); (drückte ihm … in die Hand — сунула ему в руку) | drücken = жать; давить; прижимать
 zettel = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] записка; бумажка; листок | der Zettel = бумажка; записка (мн. Zettel)
 fügte = [гл., прош., 1/3 л. ед. ч.] соединил(а); (fügte sich — покорился, подчинился) | fügen = соединять; (sich fügen — покоряться)
-gefühl = [сущ. ср. р., им./дат./вин. п. ед. ч.] чувство; ощущение; (im Gefühl… — чувствуя…) | das Gefühl = чувство (мн. Gefühle)
 unbestreitbaren = [прил., вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] неоспоримый | unbestreitbar = неоспоримый (un- — не + bestreiten — оспаривать)
 überlegenheit = [сущ. ж. р., ед. ч.] превосходство | die Überlegenheit = превосходство (только ед. ч.)
 derlei = [мест. указ., несклон.] подобный; такого рода; (in derlei Dingen — в подобных делах)
@@ -83,32 +66,22 @@ faust = [сущ. ж. р., ед. ч.] кулак | die Faust = кулак (мн. 
 eilig = [прил.; нар.] спешный; торопливо; поспешно
 
 # ── улица имени товарища Губернского ──
-sargmachermeister = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] гробовых дел мастер | der Sargmachermeister = гробовых дел мастер (der Sarg — гроб + der Macher — делатель + der Meister — мастер; мн. Sargmachermeister)
 dunkel = [прил.; нар.] тёмный; темно (dunkler — am dunkelsten)
 verglimmenden = [прич. I, вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] догорающий; угасающий; (vor dem verglimmenden Abendrot — на фоне догорающей зари) | verglimmen = догорать, угасать тлея (verglimmen — verglomm/verglimmte — ist verglommen/verglimmt; glimmen — тлеть)
 abendrot = [сущ. ср. р., им./дат./вин. п. ед. ч.] вечерняя заря; закат | das Abendrot = вечерняя заря (der Abend — вечер + rot — красный; только ед. ч.)
 schmächtige = [прил., им. п. ед. ч.; вин. п. ж./ср. р. ед. ч.; им./вин. п. мн. ч.] тщедушный; щуплый | schmächtig = тщедушный; щуплый
 gestalt = [сущ. ж. р., ед. ч.] фигура; облик; образ | die Gestalt = фигура; облик (мн. Gestalten)
-sargmachermeisters = [сущ. м. р., род. п. ед. ч.] гробовых дел мастера | der Sargmachermeister = гробовых дел мастер (мн. Sargmachermeister)
-tor = [сущ. ср. р., им./дат./вин. п. ед. ч.] ворота; (der Tor — глупец) | das Tor = ворота (мн. Tore)
 fichtenholz = [сущ. ср. р., им./дат./вин. п. ед. ч.] ель (древесина); (aus Fichtenholz — еловый) | das Fichtenholz = еловая древесина (die Fichte — ель + das Holz — дерево; только ед. ч.)
-gelehnt = [прич. II] прислонённый; (an das Tor gelehnt — прислонясь к воротам) | lehnen = прислонять; (sich lehnen — прислоняться)
 zwiebeln = [сущ. ж. р., мн. ч.] луковицы; лук | die Zwiebel = луковица; лук (мн. Zwiebeln)
 hockten = [гл., прош., 1/3 л. мн. ч.] сидели на корточках | hocken = сидеть на корточках
-nymphen = [сущ. ж. р., мн. ч.] нимфы; (die „Nymphen“ — прозвище трёх владельцев похоронного бюро «Нимфа») | die Nymphe = нимфа (мн. Nymphen)
 aßen = [гл., прош., 1/3 л. мн. ч.] ели | essen = есть (essen — aß — gegessen; er isst)
 löffel = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] ложка; ложки | der Löffel = ложка (мн. Löffel)
 ableckend = [прич. I] облизывая | ablecken = облизывать (lecken — лизать)
 buchweizengrütze = [сущ. ж. р., ед. ч.] гречневая каша | die Buchweizengrütze = гречневая каша (der Buchweizen — гречиха + die Grütze — крупа, каша; только ед. ч.)
 gusseisernen = [прил., вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] чугунный | gusseisern = чугунный (das Gusseisen — чугун)
 töpfchen = [сущ. ср. р., уменьш., им./дат./вин. п. ед. ч.; мн. ч.] горшочек; горшочки | das Töpfchen = горшочек (уменьш. от der Topf — горшок; мн. Töpfchen)
-anblick = [сущ. м. р., им./дат./вин. п. ед. ч.] вид; зрелище; (beim Anblick — при виде) | der Anblick = вид; зрелище (мн. Anblicke)
 soldaten = [сущ. м. р., род./дат./вин. п. ед. ч.; мн. ч.] солдата; солдату; солдаты; солдат | der Soldat = солдат (род. п. des Soldaten; мн. Soldaten)
-zuckte = [гл., прош., 1/3 л. ед. ч.] дёрнулся; вздрогнул(а); (zuckte mit den Schultern — пожал плечами) | zucken = дёргаться; вздрагивать
 gekränkt = [прич. II; прил.] обиженный; обиженно | kränken = обижать; оскорблять
-schultern = [сущ. ж. р., мн. ч.] плечи; (mit den Schultern zucken — пожать плечами) | die Schulter = плечо (мн. Schultern)
-deutete = [гл., прош., 1/3 л. ед. ч.] указал(а); показал(а); (deutete mit der Hand — показал рукой); толковал(а) | deuten = указывать; толковать
-richtung = [сущ. ж. р., ед. ч.] направление; (in Richtung — в направлении) | die Richtung = направление (мн. Richtungen)
 konkurrenten = [сущ. м. р., род./дат./вин. п. ед. ч.; мн. ч.] конкурента; конкуренту; конкуренты; конкурентов | der Konkurrent = конкурент (род. п. des Konkurrenten; мн. Konkurrenten)
 brummte = [гл., прош., 1/3 л. ед. ч.] проворчал(а); буркнул(а); гудел | brummen = ворчать; гудеть; жужжать
 ständig = [прил.; нар.] постоянный; постоянно; вечно
@@ -152,14 +125,11 @@ fortgeschritten = [прич. II] продвинувшийся; (ist … fortgesc
 kunde = [сущ. м. р., им. п. ед. ч.] клиент; посетитель; (die Kunde — весть) | der Kunde = клиент; покупатель (род. п. des Kunden; мн. Kunden)
 kriegt = [гл., наст., 3 л. ед. ч.] (разг.) получает; (ein Pickelchen kriegen — схватить прыщик) | kriegen = (разг.) получать; доставать
 pickelchen = [сущ. ср. р., уменьш., им./дат./вин. п. ед. ч.; мн. ч.] прыщик | das Pickelchen = прыщик (уменьш. от der Pickel — прыщ; мн. Pickelchen)
-kinn = [сущ. ср. р., им./дат./вин. п. ед. ч.] подбородок | das Kinn = подбородок (мн. Kinne)
 blutvergiftung = [сущ. ж. р., ед. ч.] заражение крови | die Blutvergiftung = заражение крови (das Blut — кровь + die Vergiftung — отравление; мн. Blutvergiftungen)
 anspruch = [сущ. м. р., им./дат./вин. п. ед. ч.] притязание; право; (Anspruch auf etwas haben — иметь право на что-то) | der Anspruch = притязание; право (мн. Ansprüche)
-eigenen = [прил., вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] собственный; свой; (einen eigenen Pinsel — свою собственную кисточку) | eigen = собственный; свой
 eigener = [прил., им. п. м. р. ед. ч.; род./дат. п. ж. р. ед. ч.; род. п. мн. ч.] собственный; свой; (ein eigener Pinsel — своя кисточка) | eigen = собственный; свой
 sterilisierten = [прич. II, вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] стерилизованный | sterilisieren = стерилизовать
 pinsel = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] кисть; кисточка (для бритья); кисточки | der Pinsel = кисть; кисточка (мн. Pinsel)
-seufzten = [гл., прош., 1/3 л. мн. ч.] вздохнули; вздыхали | seufzen = вздыхать
 gedehnt = [прич. II; нар.] растянутый; протяжно | dehnen = растягивать; (sich dehnen — растягиваться)
 bisschen = [мест. неопр., несклон.] (ein bisschen — немного, чуть-чуть, немножко)
 budenbesitzer = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] палаточник; владелец палатки | der Budenbesitzer = палаточник (die Bude — палатка, ларёк + der Besitzer — владелец; мн. Budenbesitzer)
@@ -169,7 +139,6 @@ geriet = [гл., прош., 1/3 л. ед. ч.] попал(а); пришёл (в 
 aufregung = [сущ. ж. р., ед. ч.] волнение; возбуждение | die Aufregung = волнение (мн. Aufregungen)
 angaben = [сущ. ж. р., мн. ч.] данные; сведения; (nach Angaben der Volkszählung — по данным переписи) | die Angabe = сведение; указание (мн. Angaben)
 volkszählung = [сущ. ж. р., ед. ч.] перепись населения | die Volkszählung = перепись населения (das Volk — народ + die Zählung — подсчёт; мн. Volkszählungen)
-einwohner = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] житель; жители; жителей | der Einwohner = житель (мн. Einwohner)
 reichlich = [прил.; нар.] обильный; щедро; (разг.) весьма, довольно (reichlich originell — весьма оригинально)
 originell = [прил.; нар.] оригинальный; своеобразный; оригинально
 gespräch = [сущ. ср. р., им./дат./вин. п. ед. ч.] разговор; беседа | das Gespräch = разговор (мн. Gespräche)
@@ -181,7 +150,6 @@ gesunden = [прил., вин. п. м. р. ед. ч.; род./дат. п. ед. 
 mitteilung = [сущ. ж. р., ед. ч.] сообщение | die Mitteilung = сообщение (мн. Mitteilungen)
 thema = [сущ. ср. р., им./дат./вин. п. ед. ч.] тема | das Thema = тема (мн. Themen)
 vorsichtigen = [прил., вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] осторожный; (nach einem vorsichtigen Blick — осторожно оглядевшись) | vorsichtig = осторожный
-kraft = [сущ. ж. р., ед. ч.] сила | die Kraft = сила (мн. Kräfte)
 kräfte = [сущ. ж. р., мн. ч.] силы | die Kraft = сила (мн. Kräfte)
 hämoglobin = [сущ. ср. р., им./дат./вин. п. ед. ч.] гемоглобин | das Hämoglobin = гемоглобин (только ед. ч.)
 hämoglobins = [сущ. ср. р., род. п. ед. ч.] гемоглобина | das Hämoglobin = гемоглобин (только ед. ч.)
@@ -191,7 +159,6 @@ geheimnisvollen = [прил., вин. п. м. р. ед. ч.; род./дат. п.
 grübelnd = [прич. I] размышляя; ломая голову | grübeln = размышлять; ломать голову (über — над)
 
 # ── спина бюстика ──
-mond = [сущ. м. р., им./дат./вин. п. ед. ч.] луна; месяц | der Mond = луна (мн. Monde)
 aufging = [гл., прош., 1/3 л. ед. ч.] взошёл; взошла (о луне, солнце) | aufgehen = восходить; раскрываться (aufgehen — ging auf — ist aufgegangen)
 minzfarbenes = [прил., им./вин. п. ср. р. ед. ч.] мятного цвета | minzfarben = мятного цвета (die Minze — мята + die Farbe — цвет)
 licht = [сущ. ср. р., им./дат./вин. п. ед. ч.] свет | das Licht = свет (мн. Lichter)
@@ -214,8 +181,6 @@ miliz = [сущ. ж. р., ед. ч.] милиция | die Miliz = милиция
 bemühten = [гл., прош., 1/3 л. мн. ч.] (sich bemühen) старались | bemühen = утруждать; (sich bemühen — стараться)
 lästerliche = [прил., им. п. ед. ч.; вин. п. ж./ср. р. ед. ч.; им./вин. п. мн. ч.] кощунственный; богохульный | lästerlich = кощунственный (lästern — злословить; богохульствовать)
 erneuert = [прич. II] обновлённый; (wurde … erneuert — возобновлялась) | erneuern = обновлять; возобновлять (neu — новый)
-hölzernen = [прил., вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] деревянный | hölzern = деревянный (das Holz — дерево, древесина)
-häuschen = [сущ. ср. р., уменьш., им./дат./вин. п. ед. ч.; мн. ч.] домик; домики | das Häuschen = домик (уменьш. от das Haus — дом; мн. Häuschen)
 außen = [нар.] снаружи; извне
 angebrachten = [прич. II, вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] прикреплённый; укреплённый; (mit den außen angebrachten Fensterläden — с наружными ставнями) | anbringen = прикреплять; помещать (anbringen — brachte an — angebracht)
 fensterläden = [сущ. м. р., мн. ч.] ставни; ставнями | der Fensterladen = ставень (das Fenster — окно + der Laden — ставень; лавка; мн. Fensterläden)
@@ -226,7 +191,6 @@ unnütz = [прил.; нар.] бесполезный; напрасно; зря 
 wind = [сущ. м. р., им./дат./вин. п. ед. ч.] ветер | der Wind = ветер (мн. Winde)
 
 # ── комната тёщи: ночь ──
-verlangte = [гл., прош., 1/3 л. ед. ч.] требовал(а); просил(а); (verlangte zu trinken — просила пить) | verlangen = требовать; желать
 reparatur = [сущ. ж. р., ед. ч.] ремонт; починка | die Reparatur = ремонт; починка (мн. Reparaturen)
 gegebenen = [прич. II, вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] отданный; (die zur Reparatur gegebenen Stiefeletten — отданные в починку штиблеты) | geben = давать (geben — gab — gegeben; er gibt)
 abholen = [гл., инф.; наст., 1/3 л. мн. ч.] забирать; забрать; заходить за (чем-кем)
@@ -237,10 +201,8 @@ ersticken = [гл., инф.; наст., 1/3 л. мн. ч.] задохнутьс�
 lampen = [сущ. ж. р., мн. ч.] лампы | die Lampe = лампа (мн. Lampen)
 anzuzünden = [гл., инф. с zu] зажечь; (alle Lampen anzuzünden — зажечь все лампы) | anzünden = зажигать
 reichen = [гл., инф.; наст., 1/3 л. мн. ч.] подавать; протягивать; хватать (es reicht — хватит)
-reichte = [гл., прош., 1/3 л. ед. ч.] подал(а); протянул(а) | reichen = подавать; протягивать; хватать
 stiefeletten = [сущ. ж. р., мн. ч.] штиблеты | die Stiefelette = штиблет; полусапожок (мн. Stiefeletten)
 versprechen = [гл., инф.; наст., 1/3 л. мн. ч.] обещать (versprechen — versprach — versprochen; er verspricht)
-versprach = [гл., прош., 1/3 л. ед. ч.] пообещал(а); обещал(а) | versprechen = обещать (versprechen — versprach — versprochen; er verspricht)
 aufzuregen = [гл., инф. с zu] (sich aufzuregen) волноваться; (der es schon müde war, sich aufzuregen — которому уже надоело волноваться) | aufregen = волновать; (sich aufregen — волноваться)
 unangenehme = [прил., им. п. ед. ч.; вин. п. ж./ср. р. ед. ч.; им./вин. п. мн. ч.] неприятный | unangenehm = неприятный
 hauswirtschaftliche = [прил., им. п. ед. ч.; вин. п. ж./ср. р. ед. ч.; им./вин. п. мн. ч.] хозяйственный | hauswirtschaftlich = хозяйственный (die Hauswirtschaft — домашнее хозяйство)
@@ -253,22 +215,16 @@ verwandten = [сущ. м. р., вин. п. ед. ч.; род./дат. п. ед. 
 beantworten = [гл., инф.; наст., 1/3 л. мн. ч.] отвечать (на что-то); (die Briefe beantworten — отвечать на письма)
 
 # ── крыльцо ──
-vortreppe = [сущ. ж. р., ед. ч.] крыльцо | die Vortreppe = крыльцо (die Treppe — лестница; мн. Vortreppen)
 zerstreuen = [гл., инф.; наст., 1/3 л. мн. ч.] рассеивать; развлекать; (sich zerstreuen — развеяться, развлечься)
 mondlicht = [сущ. ср. р., им./дат./вин. п. ед. ч.] лунный свет | das Mondlicht = лунный свет (der Mond — луна + das Licht — свет; только ед. ч.)
 befehlen = [гл., инф.; наст., 1/3 л. мн. ч.] приказывать; (was befehlen Sie? — что прикажете?, чего изволите?) (befehlen — befahl — befohlen; er befiehlt)
-schirmmütze = [сущ. ж. р., ед. ч.] картуз; фуражка | die Schirmmütze = картуз; кепка с козырьком (der Schirm — козырёк; зонт + die Mütze — шапка; мн. Schirmmützen)
-brust = [сущ. ж. р., ед. ч.] грудь | die Brust = грудь (мн. Brüste)
 gedrückt = [прич. II] прижатый; (die Schirmmütze an die Brust gedrückt — прижав картуз к груди) | drücken = жать; давить; прижимать
 meinetwegen = [нар.] пожалуй; ладно, будь по-вашему (букв. «ради меня»)
 stiller = [прил., им. п. м. р. ед. ч.; род./дат. п. ж. р. ед. ч.; род. п. мн. ч.] тихий; (mit stiller Hoffnung — с тихой надеждой) | still = тихий; спокойный
 hoffnung = [сущ. ж. р., ед. ч.] надежда | die Hoffnung = надежда (мн. Hoffnungen)
 finster = [прил.; нар.] мрачный; хмурый; мрачно; тёмный
-nymphe = [сущ. ж. р., ед. ч.] нимфа; (die „Nymphe“ — похоронное бюро «Нимфа») | die Nymphe = нимфа (мн. Nymphen)
 ereiferte = [гл., прош., 1/3 л. ед. ч.] (sich ereifern) разгорячился; распалился | ereifern = (sich ereifern) горячиться; распаляться (der Eifer — рвение)
 ermutigte = [гл., прош., 1/3 л. ед. ч.] ободрил(о); подбодрил(о) | ermutigen = ободрять (der Mut — мужество, смелость)
-quasten = [сущ. ж. р., мн. ч.] кисти (украшение из нитей) | die Quaste = кисть (из нитей); помпон (мн. Quasten)
-brokat = [сущ. м. р., им./дат./вин. п. ед. ч.] глазет; парча | der Brokat = парча; глазет (мн. Brokate)
 brokate = [сущ. м. р., им./род./вин. п. мн. ч.] глазеты; парчу | der Brokat = парча; глазет (мн. Brokate)
 sorte = [сущ. ж. р., ед. ч.] сорт | die Sorte = сорт (мн. Sorten)
 prima = [прил., несклон.; нар.] первосортный; отлично; (Prima — высший сорт)
@@ -286,13 +242,11 @@ balancierend = [прич. I] балансируя | balancieren = баланси
 dennoch = [нар.; союз] всё же; тем не менее
 schwankend = [прич. I] пошатываясь; качаясь | schwanken = качаться; шататься; колебаться
 ungewöhnlich = [прил.; нар.] необычный; необычайно
-scheußlich = [прил.; нар.] отвратительный; мерзкий; мерзко
 vorstellen = [гл., инф.; наст., 1/3 л. мн. ч.] представлять; (sich vorstellen — представить себе; представиться)
 künftig = [прил.; нар.] будущий; впредь; в будущем
 verwaiste = [прич. II, им. п. ед. ч.; вин. п. ж./ср. р. ед. ч.; им./вин. п. мн. ч.] осиротевший | verwaisen = осиротеть (verwaisen — verwaiste — ist verwaist; die Waise — сирота)
 verdreckte = [прич. II, им. п. ед. ч.; вин. п. ж./ср. р. ед. ч.; им./вин. п. мн. ч.] загаженный; грязный, запущенный | verdrecken = загаживать (der Dreck — грязь)
 heimkommen = [гл., инф.; наст., 1/3 л. мн. ч.] возвращаться домой (heimkommen — kam heim — ist heimgekommen)
-tod = [сущ. м. р., им./дат./вин. п. ед. ч.] смерть | der Tod = смерть (мн. Tode — редко)
 bequemlichkeiten = [сущ. ж. р., мн. ч.] удобства | die Bequemlichkeit = удобство (bequem — удобный; мн. Bequemlichkeiten)
 gewohnheiten = [сущ. ж. р., мн. ч.] привычки | die Gewohnheit = привычка (мн. Gewohnheiten)
 verschwinden = [гл., инф.; наст., 1/3 л. мн. ч.] исчезать; исчезнуть; (verschwinden würden — исчезнут) (verschwinden — verschwand — ist verschwunden)
@@ -316,11 +270,8 @@ abscheu = [сущ. м. р., им./дат./вин. п. ед. ч.] отвраще�
 # ── гостиный гарнитур ──
 fantasierte = [гл., прош., 1/3 л. ед. ч.] бредил(а); фантазировал(а) | fantasieren = бредить; фантазировать
 kissen = [сущ. ср. р., им./дат./вин. п. ед. ч.; мн. ч.] подушка; подушки; (hoch in den Kissen — высоко на подушках) | das Kissen = подушка (мн. Kissen)
-liegend = [прич. I] лёжа; лежащий | liegen = лежать (liegen — lag — gelegen)
-betrachtete = [гл., прош., 1/3 л. ед. ч.] рассматривал(а); разглядывал(а) | betrachten = рассматривать; разглядывать
 eintretenden = [прич. I, вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] входящий; (den eintretenden Ippolit Matwejewitsch — входящего Ипполита Матвеевича) | eintreten = входить (eintreten — trat ein — ist eingetreten; er tritt ein)
 klarem = [прил., дат. п. м./ср. р. ед. ч.] ясный; (mit völlig klarem Blick — совершенно ясным взглядом) | klar = ясный; понятный
-streng = [прил.; нар.] строгий; строго
 aufmunterndes = [прич. I, им./вин. п. ср. р. ед. ч.] ободряющий; (etwas Aufmunterndes — что-нибудь ободряющее) | aufmuntern = ободрять; подбадривать
 aufmunternde = [прич. I, им. п. ед. ч.; вин. п. ж./ср. р. ед. ч.; им./вин. п. мн. ч.] ободряющий; (aufmunternde Worte — ободряющие слова) | aufmuntern = ободрять; подбадривать
 missmutig = [прил.; нар.] недовольный; угрюмо; нехотя
@@ -329,7 +280,6 @@ abgemagerte = [прич. II, им. п. ед. ч.; вин. п. ж./ср. р. ед
 schnurrbärtige = [прил., им. п. ед. ч.; вин. п. ж./ср. р. ед. ч.; им./вин. п. мн. ч.] усатый | schnurrbärtig = усатый (der Schnurrbart — усы)
 wild = [прил.; нар.] дикий; дико; (geriet wild — вышла дикой)
 kehle = [сущ. ж. р., ед. ч.] горло; глотка | die Kehle = горло (мн. Kehlen)
-drang = [гл., прош., 1/3 л. ед. ч.] проник; вырвался; (aus der Kehle drang — из горла вырвался) | dringen = проникать; пробиваться (dringen — drang — ist gedrungen)
 unbeholfenes = [прил., им./вин. п. ср. р. ед. ч.] неуклюжий; неловкий | unbeholfen = неуклюжий; беспомощный
 piepsen = [сущ. ср. р., им./дат./вин. п. ед. ч.; гл., инф.] писк; (гл. piepsen) пищать | das Piepsen = писк (только ед. ч.; от piepsen — пищать)
 salongarnitur = [сущ. ж. р., ед. ч.] гостиный гарнитур | die Salongarnitur = гарнитур для гостиной (der Salon — гостиная + die Garnitur — гарнитур; мн. Salongarnituren)
@@ -339,13 +289,11 @@ kranken = [прил., вин. п. м. р. ед. ч.; род./дат. п. ед. �
 englischem = [прил., дат. п. м./ср. р. ед. ч.] английский; (mit englischem Chintz — английским ситцем) | englisch = английский
 chintz = [сущ. м. р., им./дат./вин. п. ед. ч.] ситец; чинц (лощёная хлопковая ткань) | der Chintz = чинц, лощёный ситец (мн. Chintze)
 bezogen = [прич. II] обитый; обтянутый; (mit Chintz bezogen — обитый ситцем) | beziehen = обивать; обтягивать; получать; (sich beziehen auf — ссылаться на) (beziehen — bezog — bezogen)
-stockte = [гл., прош., 1/3 л. ед. ч.] запнулся; осёкся; (ihm stockte der Atem — у него перехватило дух) | stocken = запинаться; останавливаться; замирать
 ausgezeichnet = [прил.; нар.] отличный; превосходный; отлично (прич. II от auszeichnen — отличать, награждать)
 vorzüglich = [прил.; нар.] превосходный; отменный; превосходно
 diwan = [сущ. м. р., им./дат./вин. п. ед. ч.] диван; тахта | der Diwan = диван; тахта (устар.; мн. Diwane)
 rundes = [прил., им./вин. п. ср. р. ед. ч.] круглый | rund = круглый
 tischchen = [сущ. ср. р., уменьш., им./дат./вин. п. ед. ч.; мн. ч.] столик | das Tischchen = столик (уменьш. от der Tisch — стол; мн. Tischchen)
-beinen = [сущ. ср. р., дат. п. мн. ч.] ногам; ножкам; (auf sechs Beinen — на шести ножках; mit den geschwungenen Beinen — с гнутыми ножками) | das Bein = нога; ножка (мебели) (мн. Beine)
 vitriolblau = [прил.] купоросно-синий; цвета медного купороса (das Vitriol — купорос + blau — синий)
 
 # ── гостиная в особняке ──
@@ -364,7 +312,6 @@ braunen = [прил., вин. п. м. р. ед. ч.; род./дат. п. ед. �
 flügel = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] рояль; крыло | der Flügel = крыло; рояль (мн. Flügel)
 ovalen = [прил., вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] овальный | oval = овальный
 schwarzen = [прил., вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] чёрный | schwarz = чёрный (schwärzer — am schwärzesten)
-schwarzer = [прил., им. п. м. р. ед. ч.; род./дат. п. ж. р. ед. ч.; род. п. мн. ч.] чёрный; (ein schwarzer Traber — чёрный рысак) | schwarz = чёрный (schwärzer — am schwärzesten)
 rähmchen = [сущ. ср. р., уменьш., им./дат./вин. п. ед. ч.; мн. ч.] рамочка; рамочки | das Rähmchen = рамочка (уменьш. от der Rahmen — рама; мн. Rähmchen)
 daguerreotypien = [сущ. ж. р., мн. ч.] дагерротипы | die Daguerreotypie = дагерротип (ранняя фотография на посеребрённой пластинке; мн. Daguerreotypien)
 hochgestellter = [прил., им. п. м. р. ед. ч.; род./дат. п. ж. р. ед. ч.; род. п. мн. ч.] высокопоставленный; (hochgestellter Verwandter — высокопоставленных родственников) | hochgestellt = высокопоставленный
@@ -382,7 +329,6 @@ fantasieren = [гл., инф.; наст., 1/3 л. мн. ч.] бредить; ф�
 allzu = [нар.] слишком; чересчур; (nicht allzu — не слишком)
 überzeugt = [прич. II; прил.] убеждённый; уверенный; (nicht allzu überzeugt — не очень уверенно) | überzeugen = убеждать (приставка не отделяется: er überzeugt)
 mechanisch = [прил.; нар.] механический; машинально
-besann = [гл., прош., 1/3 л. ед. ч.] (sich besinnen) опомнился; спохватился | besinnen = (sich besinnen) опомниться; спохватиться; вспомнить (besinnen — besann — besonnen)
 abgenommen = [прич. II] снятый; отобранный; (hat man sie Ihnen nicht abgenommen? — разве их у вас не отобрали?) | abnehmen = снимать; отбирать; худеть (abnehmen — nahm ab — abgenommen; er nimmt ab)
 haussuchung = [сущ. ж. р., ед. ч.] обыск | die Haussuchung = обыск (das Haus — дом + die Suche — поиски; мн. Haussuchungen)
 versteckt = [прич. II] спрятанный; (habe … versteckt — спрятала) | verstecken = прятать
@@ -390,7 +336,6 @@ hartnäckig = [прил.; нар.] упрямый; упорно; настойч�
 petroleumlampe = [сущ. ж. р., ед. ч.] керосиновая лампа | die Petroleumlampe = керосиновая лампа (das Petroleum — керосин + die Lampe — лампа; мн. Petroleumlampen)
 beleuchtete = [прич. II, им. п. ед. ч.; вин. п. ж./ср. р. ед. ч.; им./вин. п. мн. ч.] освещённый; (das von der Petroleumlampe beleuchtete Gesicht — освещённое керосиновой лампой лицо) | beleuchten = освещать
 steinerne = [прил., им. п. ед. ч.; вин. п. ж./ср. р. ед. ч.; им./вин. п. мн. ч.] каменный | steinern = каменный (der Stein — камень)
-begriff = [гл., прош., 1/3 л. ед. ч.; сущ. м. р., им./дат./вин. п. ед. ч.] понял(а); (сущ. der Begriff, мн. Begriffe) понятие; (im Begriff sein — собираться, быть готовым) | begreifen = понимать; постигать (begreifen — begriff — begriffen)
 gehorchten = [гл., прош., 1/3 л. мн. ч.] слушались; повиновались | gehorchen = слушаться; повиноваться (+ дат. п.)
 erschrak = [гл., прош., 1/3 л. ед. ч.] испугался; испугалась; (erschrak über — испугался чего-то) | erschrecken = пугаться (erschrecken — erschrak — ist erschrocken; er erschrickt); (слабое: erschrecken — erschreckte — erschreckt — пугать)
 tochter = [сущ. ж. р., ед. ч.] дочь | die Tochter = дочь (мн. Töchter)
@@ -402,7 +347,6 @@ blut = [сущ. ср. р., им./дат./вин. п. ед. ч.] кровь | das
 körper = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] тело | der Körper = тело (мн. Körper)
 dröhnen = [гл., инф.; наст., 1/3 л. мн. ч.] гудеть; грохотать; (in seinem Kopf begann es zu dröhnen — в голове у него загудело)
 herausgeholt = [прич. II] вынутый; извлечённый; (haben … herausgeholt — вынули) | herausholen = вынимать; доставать
-schüttelte = [гл., прош., 1/3 л. ед. ч.] покачал(а); тряс(ла); (schüttelte den Kopf — покачала головой) | schütteln = трясти; качать (головой)
 schüttelten = [гл., прош., 1/3 л. мн. ч.] трясли; мотали; (schüttelten die Köpfe — мотали головами) | schütteln = трясти; качать (головой)
 verneinend = [прич. I] отрицательно; (verneinend den Kopf schütteln — отрицательно покачать головой) | verneinen = отрицать; отвечать «нет» (nein — нет)
 terrakottalampe = [сущ. ж. р., ед. ч.] терракотовая лампа | die Terrakottalampe = терракотовая лампа (die Terrakotta — терракота + die Lampe — лампа; мн. Terrakottalampen)
@@ -410,7 +354,6 @@ kamin = [сущ. м. р., им./дат./вин. п. ед. ч.] камин | der 
 fliehen = [гл., инф.; наст., 1/3 л. мн. ч.] бежать; спасаться бегством; (fliehen mussten — пришлось бежать) (fliehen — floh — ist geflohen)
 wahnsinn = [сущ. м. р., им./дат./вин. п. ед. ч.] безумие; сумасшествие | der Wahnsinn = безумие (только ед. ч.)
 ähnlich = [прил.; нар.] похожий; (wie ähnlich Sie Ihrer Tochter sind! — как вы похожи на свою дочь!)
-bett = [сущ. ср. р., им./дат./вин. п. ед. ч.] кровать; постель | das Bett = кровать; постель (мн. Betten)
 sterbenden = [прич. I, вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] умирающий; (am Bett einer Sterbenden — у постели умирающей) | sterben = умирать (sterben — starb — ist gestorben; er stirbt)
 trippelte = [гл., прош., 1/3 л. ед. ч.] засеменил; семенил | trippeln = семенить (trippeln — trippelte — ist getrippelt)
 verfolgte = [гл., прош., 1/3 л. ед. ч.] следил(а) (за); преследовал(а) | verfolgen = преследовать; следить (за)
@@ -420,13 +363,8 @@ vorstellung = [сущ. ж. р., ед. ч.] представление; (eine Vor
 geraten = [прич. II; гл., инф.] попавший; (wohin diese Stühle geraten sein könnten — куда могли попасть эти стулья); (гл.) попадать; оказываться (geraten — geriet — ist geraten; er gerät)
 kanzlisten = [сущ. м. р., род./дат./вин. п. ед. ч.; мн. ч.] канцеляриста; канцеляристу; (dem Kanzlisten fiel … — у канцеляриста упало…) | der Kanzlist = канцелярист (род. п. des Kanzlisten; мн. Kanzlisten)
 wut = [сущ. ж. р., ед. ч.] ярость; бешенство; (vor Wut — от злости) | die Wut = ярость (только ед. ч.)
-kneifer = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] пенсне | der Kneifer = пенсне (kneifen — щипать; мн. Kneifer)
-nase = [сущ. ж. р., ед. ч.] нос | die Nase = нос (мн. Nasen)
-goldenen = [прил., вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] золотой | golden = золотой (das Gold — золото)
-bügel = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] дужка; (mit seinem goldenen Bügel — своей золотой дужкой) | der Bügel = дужка; скоба; плечики (для одежды) (мн. Bügel)
 knien = [сущ. ср. р., дат. п. мн. ч.; гл., инф.] коленям; (an den Knien — у колен); (гл. knien) стоять на коленях | das Knie = колено (мн. Knie)
 krachte = [гл., прош., 1/3 л. ед. ч.] грохнулся; треснул; (krachte auf den Boden — грохнулся на пол) | krachen = трещать; грохать (krachen — krachte — ist gekracht — грохнулся)
-boden = [сущ. м. р., им./дат./вин. п. ед. ч.] пол; земля; дно; (auf den Boden — на пол) | der Boden = пол; земля; почва; дно (мн. Böden)
 siebzigtausend = [числ.] семьдесят тысяч
 stopfen = [гл., инф.; наст., 1/3 л. мн. ч.] запихивать; набивать; штопать
 neigte = [гл., прош., 1/3 л. ед. ч.] (sich neigen) наклонился; наклонилась | neigen = наклонять; (sich neigen — наклоняться)
@@ -442,10 +380,8 @@ ertasten = [гл., инф.; наст., 1/3 л. мн. ч.] нащупать; на
 ertastete = [гл., прош., 1/3 л. ед. ч.] нащупал(а) | ertasten = нащупать; нащупывать
 stürzte = [гл., прош., 1/3 л. ед. ч.] бросился; кинулся; рухнул; (stürzte zur Nachbarin — бросился к соседке) | stürzen = бросаться; падать; свергать (stürzen — stürzte — ist gestürzt)
 winselnd = [прич. I] скуля; повизгивая | winseln = скулить; визжать
-nachbarin = [сущ. ж. р., ед. ч.] соседка | die Nachbarin = соседка (мн. Nachbarinnen)
 
 # ── городской сад ──
-bekreuzigte = [гл., прош., 1/3 л. ед. ч.] (sich bekreuzigen) перекрестилась; перекрестился | bekreuzigen = (sich bekreuzigen) креститься (das Kreuz — крест)
 geschäftsmäßig = [прил.; нар.] деловой; деловито (das Geschäft — дело + -mäßig — сообразно)
 neugier = [сущ. ж. р., ед. ч.] любопытство | die Neugier = любопытство (только ед. ч.)
 verbergen = [гл., инф.; наст., 1/3 л. мн. ч.] скрывать; прятать; (ohne … zu verbergen — не скрывая) (verbergen — verbarg — verborgen; er verbirgt)
@@ -464,20 +400,17 @@ stieß = [гл., прош., 1/3 л. ед. ч.] толкнул; натыкалс�
 stoß = [сущ. м. р., им./дат./вин. п. ед. ч.] толчок; удар | der Stoß = толчок (мн. Stöße)
 bänke = [сущ. ж. р., мн. ч.] скамейки; скамьи | die Bank = скамья (мн. Bänke; банк — мн. Banken)
 frühlingsliebe = [сущ. ж. р., ед. ч.] весенняя любовь | die Frühlingsliebe = весенняя любовь (der Frühling — весна + die Liebe — любовь; только ед. ч.)
-erstarrten = [прич. II, вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] оцепеневший; застывший; (die vor früher Frühlingsliebe erstarrten Pärchen — оцепеневшие от ранней весенней любви парочки) | erstarren = цепенеть; застывать (erstarren — erstarrte — ist erstarrt; starr — неподвижный)
 pärchen = [сущ. ср. р., уменьш., им./дат./вин. п. ед. ч.; мн. ч.] парочка; парочки | das Pärchen = парочка (уменьш. от das Paar — пара; мн. Pärchen)
 büsche = [сущ. м. р., им./род./вин. п. мн. ч.] кусты | der Busch = куст (мн. Büsche)
 zigeunerchöre = [сущ. м. р., им./род./вин. п. мн. ч.] цыганские хоры | der Zigeunerchor = цыганский хор (der Zigeuner — цыган, слово устаревшее и сегодня обидное: говорят Sinti und Roma + der Chor — хор; мн. Zigeunerchöre)
 erklangen = [гл., прош., 1/3 л. мн. ч.] зазвучали; раздались | erklingen = зазвучать; раздаться (erklingen — erklang — ist erklungen)
 vollbusige = [прил., им. п. ед. ч.; вин. п. ж./ср. р. ед. ч.; им./вин. п. мн. ч.] пышногрудый | vollbusig = пышногрудый (voll — полный + der Busen — грудь)
 damenkapellen = [сущ. ж. р., мн. ч.] дамские оркестры | die Damenkapelle = дамский оркестр (die Dame — дама + die Kapelle — оркестр; часовня; мн. Damenkapellen)
-unablässig = [прил.; нар.] беспрестанный; беспрестанно; без устали
 traber = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] рысак | der Traber = рысак (traben — бежать рысью; мн. Traber)
 fußgänger = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] пешеход; пешеходы; пешеходов | der Fußgänger = пешеход (der Fuß — нога + gehen — идти; мн. Fußgänger)
 verächtlich = [прил.; нар.] презрительный; презрительно (verachten — презирать)
 angrunzte = [гл., прош., 1/3 л. ед. ч.] (в придаточном) хрюкал на; фыркал на | angrunzen = хрюкать (фыркать) на кого-то (grunzen — хрюкать)
 orangefarbene = [прил., им. п. ед. ч.; вин. п. ж./ср. р. ед. ч.; им./вин. п. мн. ч.] оранжевый | orangefarben = оранжевый (die Orange — апельсин + die Farbe — цвет)
-berauschend = [прич. I; нар.] опьяняющий; умопомрачительно; (berauschend teure — умопомрачительно дорогие) | berauschen = опьянять (der Rausch — опьянение, хмель)
 teure = [прил., им. п. ед. ч.; вин. п. ж./ср. р. ед. ч.; им./вин. п. мн. ч.] дорогой | teuer = дорогой (teurer — am teuersten; перед окончанием e выпадает: teure)
 unterhosen = [сущ. ж. р., мн. ч.] кальсоны; подштанники | die Unterhose = кальсоны; трусы (unter — под + die Hose — брюки; мн. Unterhosen)
 lakaienhafte = [прил., им. п. ед. ч.; вин. п. ж./ср. р. ед. ч.; им./вин. п. мн. ч.] лакейский | lakaienhaft = лакейский (der Lakai — лакей)
@@ -489,23 +422,17 @@ stolperte = [гл., прош., 1/3 л. ед. ч.] споткнулся; (stolper
 schafpelz = [сущ. м. р., им./дат./вин. п. ед. ч.] тулуп | der Schafpelz = тулуп (das Schaf — овца + der Pelz — мех; шуба; мн. Schafpelze)
 quer = [нар.] поперёк; (quer über dem Gartenweg — поперёк садовой дорожки)
 gartenweg = [сущ. м. р., им./дат./вин. п. ед. ч.] садовая дорожка | der Gartenweg = садовая дорожка (der Garten — сад + der Weg — дорога; мн. Gartenwege)
-erwachte = [гл., прош., 1/3 л. ед. ч.] проснулся; очнулся | erwachen = просыпаться; пробуждаться (erwachen — erwachte — ist erwacht)
 nieste = [гл., прош., 1/3 л. ед. ч.] чихнул | niesen = чихать
 
 # ── классификация Безенчука ──
-sarg = [сущ. м. р., им./дат./вин. п. ед. ч.] гроб | der Sarg = гроб (мн. Särge)
 liebt = [гл., наст., 3 л. ед. ч.; наст., 2 л. мн. ч.] любит | lieben = любить
 eifrig = [прил.; нар.] усердный; рьяно; с жаром (der Eifer — рвение)
 fortsetzung = [сущ. ж. р., ед. ч.] продолжение | die Fortsetzung = продолжение (fortsetzen — продолжать; мн. Fortsetzungen)
 vorhin = [нар.] только что; недавно; раньше
 begonnenen = [прич. II, вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] начатый; (eines vorhin begonnenen Gesprächs — начатого ранее разговора) | beginnen = начинать (beginnen — begann — begonnen)
 gesprächs = [сущ. ср. р., род. п. ед. ч.] разговора | das Gespräch = разговор (мн. Gespräche)
-schweigend = [прич. I] молча | schweigen = молчать (schweigen — schwieg — geschwiegen)
-vorbeigehen = [гл., инф.; наст., 1/3 л. мн. ч.] проходить мимо (vorbeigehen — ging vorbei — ist vorbeigegangen)
 neuigkeit = [сущ. ж. р., ед. ч.] новость | die Neuigkeit = новость (neu — новый; мн. Neuigkeiten)
 drohte = [гл., прош., 1/3 л. ед. ч.] грозил(а); угрожал(а); (drohte ihn zu sprengen — грозила его разорвать) | drohen = грозить; угрожать (+ дат. п.)
-träume = [сущ. м. р., им./род./вин. п. мн. ч.] мечты; сны; грёзы | der Traum = сон; мечта (мн. Träume)
-verkündete = [гл., прош., 1/3 л. ед. ч.] объявил(а); возвестил(а) | verkünden = объявлять; возвещать
 auftraggeber = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] заказчик | der Auftraggeber = заказчик (der Auftrag — заказ + geben — давать; мн. Auftraggeber)
 beispiel = [сущ. ср. р., им./дат./вин. п. ед. ч.] пример; (zum Beispiel — например) | das Beispiel = пример (мн. Beispiele)
 mollig = [прил.] пухленький; полненький; (о комнате) уютно-тёплый
@@ -526,7 +453,6 @@ früheren = [прил., вин. п. м. р. ед. ч.; род./дат. п. ед.
 kaufmannsgilde = [сущ. ж. р., ед. ч.] купеческая гильдия | die Kaufmannsgilde = купеческая гильдия (der Kaufmann — купец + die Gilde — гильдия; мн. Kaufmannsgilden)
 geringerem = [прил., сравн. ст., дат. п. м./ср. р. ед. ч.] меньший; более низкий; (von geringerem Rang — чином пониже) | gering = незначительный; малый
 rang = [сущ. м. р., им./дат./вин. п. ед. ч.] звание; чин; ранг | der Rang = чин; ранг (мн. Ränge)
-hausmeister = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] дворник | der Hausmeister = дворник; завхоз (das Haus — дом + der Meister — мастер; мн. Hausmeister)
 bauern = [сущ. м. р., род./дат./вин. п. ед. ч.; мн. ч.] крестьянина; крестьяне; (einer von den Bauern — кто-нибудь из крестьян) | der Bauer = крестьянин (род. п. des Bauern; мн. Bauern)
 allermächtigsten = [прил., превосх. ст., вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] самые могущественные; (die Allermächtigsten — сильные мира сего) | mächtig = могущественный; мощный (aller- усиливает превосходную степень)
 eisenbahnschaffner = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] железнодорожный кондуктор; кондукторы | der Eisenbahnschaffner = железнодорожный кондуктор (die Eisenbahn — железная дорога + der Schaffner — кондуктор; мн. Eisenbahnschaffner)
@@ -539,11 +465,9 @@ stirbst = [гл., наст., 2 л. ед. ч.] умираешь; (wenn du stirbst
 blendenden = [прич. I, вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] ослепительный; (in blendenden Träumen — в ослепительных мечтах) | blenden = ослеплять
 versinken = [гл., инф.; наст., 1/3 л. мн. ч.] погружаться; тонуть (versinken — versank — ist versunken)
 versunken = [прич. II] погружённый; (in Träumen versunken — погружённый в мечты) | versinken = погружаться; тонуть (versinken — versank — ist versunken)
-ergänzte = [гл., прош., 1/3 л. ед. ч.] добавил(а); дополнил(а) | ergänzen = дополнять; добавлять
 begraben = [гл., инф.; наст., 1/3 л. мн. ч.; прич. II] хоронить; похоронить; (begraben — begrub — begraben; er begräbt)
 fingern = [сущ. м. р., дат. п. мн. ч.] пальцам; (an den Fingern abzählen — считать по пальцам) | der Finger = палец (мн. Finger)
 abzählend = [прич. I] пересчитывая; (an den Fingern abzählend — считая по пальцам) | abzählen = пересчитывать; отсчитывать
-gewöhnlich = [прил.; нар.] обычный; обычно; (wie gewöhnlich — как обычно)
 murmelnd = [прич. I] бормоча | murmeln = бормотать
 
 # ── пожарный обоз ──
@@ -562,7 +486,6 @@ rasseln = [сущ. ср. р., им./дат./вин. п. ед. ч.; гл., инф
 herabgelassenen = [прич. II, вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.] спускаемый; опущенный; (eines herabgelassenen Rollladens — спускаемой шторы) | herablassen = опускать; спускать; (sich herablassen — снисходить) (herablassen — ließ herab — herabgelassen; er lässt herab)
 rollladens = [сущ. м. р., род. п. ед. ч.] (железной) шторы | der Rollladen = штора-жалюзи; рольставня (rollen — катить + der Laden — ставень; мн. Rollläden)
 feuerwehrzug = [сущ. м. р., им./дат./вин. п. ед. ч.] пожарный обоз | der Feuerwehrzug = пожарный обоз (die Feuerwehr — пожарная команда + der Zug — поезд, обоз; мн. Feuerwehrzüge)
-pferden = [сущ. ср. р., дат. п. мн. ч.] лошадям; (auf mageren Pferden — на тощих лошадях) | das Pferd = лошадь; конь (мн. Pferde)
 feuerwehrleute = [сущ., им./род./вин. п. мн. ч.] пожарные | die Feuerwehrleute = пожарные (die Feuerwehr — пожарная команда + die Leute — люди; только мн. ч.; ед. ч. der Feuerwehrmann)
 segeltuchbeine = [сущ. ср. р., им./род./вин. п. мн. ч.] парусиновые ноги (ноги в парусиновых штанах) | das Segeltuchbein = «парусиновая нога» (сложение по случаю: das Segeltuch — парусина + das Bein — нога; мн. Segeltuchbeine)
 plattform = [сущ. ж. р., ед. ч.] площадка; платформа | die Plattform = площадка; платформа (мн. Plattformen)
@@ -572,16 +495,13 @@ widerlichen = [прил., вин. п. м. р. ед. ч.; род./дат. п. е�
 unserm = [мест. притяж., дат. п. м./ср. р. ед. ч.] нашему (разг. и поэт. вместо unserem) | unser = наш
 brandmeister = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] брандмейстер; начальник пожарной команды | der Brandmeister = брандмейстер (der Brand — пожар + der Meister — мастер; мн. Brandmeister)
 ruhm = [сущ. м. р., им./дат./вин. п. ед. ч.] слава | der Ruhm = слава (только ед. ч.)
-ehre = [сущ. ж. р., ед. ч.] честь; (Ruhm und Ehre — слава и честь) | die Ehre = честь (мн. Ehren)
 lieben = [прил., вин. п. м. р. ед. ч.; род./дат. п. ед. ч.; мн. ч.; гл., инф.] милый; дорогой; (unserm lieben Genossen — нашему дорогому товарищу); (гл. lieben) любить | lieb = милый; дорогой
 hochzeit = [сущ. ж. р., ед. ч.] свадьба | die Hochzeit = свадьба (мн. Hochzeiten)
 gefeiert = [прич. II] (haben … gefeiert — праздновали, гуляли) | feiern = праздновать; отмечать
 sohn = [сущ. м. р., им./дат./вин. п. ед. ч.] сын | der Sohn = сын (мн. Söhne)
-kratzte = [гл., прош., 1/3 л. ед. ч.] (sich kratzen) почесался; царапал | kratzen = царапать; скрести; (sich kratzen — чесаться)
 entschieden = [прич. II; прил.] решённый; решительный; (hatte … entschieden — решил) | entscheiden = решать; (sich entscheiden — решаться) (entscheiden — entschied — entschieden)
 brillantenträumen = [сущ. м. р., дат. п. мн. ч.] брильянтовым мечтам; (in seinen Brillantenträumen — в брильянтовых мечтах) | der Brillantentraum = брильянтовая мечта (der Brillant — брильянт + der Traum — мечта; мн. Brillantenträume)
 liebenswerter = [прил., сравн. ст.] милее; привлекательнее | liebenswert = милый; достойный любви
-wandte = [гл., прош., 1/3 л. ед. ч.] повернул; (wandte sich an — обратился к; wandte … ein — возразил, от einwenden) | wenden = поворачивать; (sich wenden an — обращаться к) (wenden — wandte — gewandt; также wendete — gewendet)
 brillantenrauch = [сущ. м. р., им./дат./вин. п. ед. ч.] брильянтовый дым | der Brillantenrauch = брильянтовый дым (der Brillant — брильянт + der Rauch — дым; только ед. ч.)
 
 # ── слова внутри оборотов ──
@@ -589,10 +509,7 @@ rein = [нар.; прил.] (усилит.) совершенно; ровно; (r
 führte = [гл., прош., 1/3 л. ед. ч.] вёл; повёл; (führte … hinaus — вывел, от hinausführen) | führen = вести; водить; (ein Gespräch führen — вести разговор)
 bester = [прил., превосх. ст., им. п. м. р. ед. ч.] лучший; (mein Bester — голубчик, мой дорогой) | gut = хороший (besser — am besten)
 zeichnete = [гл., прош., 1/3 л. ед. ч.] рисовал(а); (zeichnete sich … ab — вырисовывалась, от sich abzeichnen) | zeichnen = рисовать; чертить
-sargmacher = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] гробовщик; гробовщики | der Sargmacher = гробовщик (der Sarg — гроб + machen — делать; мн. Sargmacher)
 stramm = [прил.; нар.; отд. прист.] подтянутый; бравый; (отд. прист.: standen … stramm — вытянулись по стойке «смирно», от strammstehen)
-hol’s = [сокр.: hol(e) + es — конъюнкт. I от holen] (hol’s der Geier! — чёрт побери!; букв. «да заберёт это стервятник») | holen = сходить за (чем-кем); принести; забрать
-geier = [сущ. м. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] стервятник; гриф; (hol’s der Geier! — чёрт побери!) | der Geier = стервятник; гриф (мн. Geier)
 füßen = [сущ. м. р., дат. п. мн. ч.] ногам; (jemandem vor den Füßen herumlaufen — путаться у кого-то под ногами) | der Fuß = нога; ступня (мн. Füße)
 entgehen = [гл., инф.; наст., 1/3 л. мн. ч.] ускользать; избегать; (sich etwas nicht entgehen lassen — не упустить чего-то) (entgehen — entging — ist entgangen)
 aufgetragen = [прич. II] нанесённый; (dick aufgetragen — хватил через край, преувеличил) | auftragen = наносить (слой); подавать (на стол); поручать (auftragen — trug auf — aufgetragen; er trägt auf)
@@ -611,8 +528,6 @@ ergriff = [гл., прош., 1/3 л. ед. ч.] схватил; охватил; 
 runde = [сущ. ж. р., ед. ч.] круг; (in die Runde blicken — оглядеть всех вокруг) | die Runde = круг (людей); обход; раунд (мн. Runden)
 regelmäßigkeit = [сущ. ж. р., ед. ч.] регулярность; (mit schöner Regelmäßigkeit — с завидной регулярностью) | die Regelmäßigkeit = регулярность (regelmäßig — регулярный; только ед. ч.)
 auseinander = [нар.; отд. прист.] врозь; порознь; (отд. прист.: gingen … auseinander — разошлись, от auseinandergehen)
-liefert = [гл., наст., 3 л. ед. ч.] поставляет; доставляет; (was liefert die denn schon für Ware! — разве она товар даёт!) | liefern = поставлять; доставлять
-ware = [сущ. ж. р., ед. ч.] товар | die Ware = товар (мн. Waren)
 scher = [гл., повел., 2 л. ед. ч.] (scher dich zum Teufel! — убирайся к чёрту!) | scheren = (sich scheren, разг.) убираться (scherte — geschert); стричь (scheren — schor — geschoren)
 satt = [прил.; отд. прист.] сытый; (отд. прист.: ich hab dich satt — ты мне надоел, от satthaben — быть сытым по горло)
 zeichen = [сущ. ср. р., им./дат./вин. п. ед. ч.; им./род./вин. п. мн. ч.] знак; (zum Zeichen, dass… — в знак того, что…) | das Zeichen = знак (мн. Zeichen)
@@ -635,7 +550,6 @@ kleinodien = [сущ. ср. р., мн. ч.] драгоценности; сокр
 blitzte = [гл., прош., 1/3 л. ед. ч.] сверкнул(о); (blitzte … auf — сверкнуло, мелькнуло, от aufblitzen) | blitzen = сверкать (der Blitz — молния)
 schluchzte = [гл., прош., 1/3 л. ед. ч.] рыдал(а); (schluchzte … auf — всхлипнула, от aufschluchzen) | schluchzen = рыдать; всхлипывать
 flink = [прил.; нар.] проворный; живо; ловко
-beine = [сущ. ср. р., им./род./вин. п. мн. ч.] ноги; (auf die Beine kommen — встать на ноги) | das Bein = нога (мн. Beine)
 belieben = [гл., инф.; наст., 1/3 л. мн. ч.] (устар., угодливо) изволить; (Belieben Sie sich nicht zu beunruhigen — не извольте беспокоиться); (сущ. das Belieben — усмотрение)
 beunruhigen = [гл., инф.; наст., 1/3 л. мн. ч.] беспокоить; тревожить; (sich beunruhigen — беспокоиться) (die Unruhe — беспокойство)
 gleichsam = [нар.] как бы; словно; некоторым образом

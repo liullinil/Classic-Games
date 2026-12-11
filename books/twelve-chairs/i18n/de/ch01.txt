@@ -325,7 +325,7 @@ de: Und wieder lehnte er sich, die Arme über der Brust verschränkt, an die Tü
 
 # заголовок записи в книжке
 ru: Три «нимфа»
-de: Drei „{Nymphen|в подлиннике «три нимфа» — нарочно в мужском роде: так прозвали трёх владельцев бюро «Нимфа»}“
+de: Drei „{Nymphen|«три нимфа» — нарочно в мужском роде: «нимфами» прозвали трёх владельцев похоронного бюро «Нимфа»}“
 
 ru: У врат похоронного бюро «Нимфа» Ипполита Матвеевича снова попридержали.
 de: An der Pforte des Bestattungsinstituts „Nymphe“ wurde Ippolit Matwejewitsch abermals aufgehalten.
