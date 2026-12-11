@@ -1101,7 +1101,7 @@ en: In the mighty roar of the storm all extraneous sounds were deadened, {as if|
 
 # говорит: Отец Федор
 ru: — Ага! Ага! Ага! — приговаривал отец Федор, рубя сплеча.
-en: ‘Aha! Aha! Aha!’ Father Fyodor kept saying as he {hacked away from the shoulder|рубил сплеча (hack away — рубить что есть силы)}.
+en: ‘Aha! Aha! Aha!’ Father Fyodor kept saying as he {hacked away|рубил (hack away — рубить без устали)}, {swinging from the shoulder|сплеча, с размаху (swing — размахивать)}.
 
 ru: Стулья выходили из строя один за другим.
 en: The chairs {went out of action|выходили из строя (out of action — не в строю, неисправный)} one after another.
