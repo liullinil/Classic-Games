@@ -10,7 +10,7 @@ ru: Москва · суббота, день
 en: Moscow · Saturday, day
 
 ru: В редакции большой ежедневной газеты «Станок», помещавшейся на втором этаже Дома народов, спешно пекли материал к сдаче в набор.
-en: In the editorial office of the big daily newspaper ‘The Lathe’, which was housed on the {first floor|на втором этаже (брит.: ground floor — первый этаж, first floor — второй)} of the {House of the Peoples|«Дом народов» — огромное здание, где помещались редакции многих газет}, {copy|«материал» — газетные тексты (copy — и «копия», и рукопись для набора)} was being hastily baked, ready to go to the typesetters.
+en: In the editorial office of the big daily newspaper ‘The Lathe’, which was housed on the {first floor|по-британски этажи считают от ground floor — первого; второй этаж — first floor} of the {House of the Peoples|«Дом народов» — огромное здание, где помещались редакции многих газет}, {copy|«материал» — газетные тексты (copy — и «копия», и рукопись для набора)} was being hastily baked, ready to go to the typesetters.
 
 ru: Выбирались из загона (материал, набранный, но не вошедший в прошлый номер) заметки и статьи, подсчитывалось число занимаемых ими строк, и начиналась ежедневная торговля из-за места.
 en: Items and articles were being picked out of the {overmatter|«загон» — набранный, но не вошедший в номер материал (так говорят и английские печатники)} (material that had been typeset but had not made it into the previous issue), the number of lines they took up was being counted, and the daily haggling over space began.
@@ -73,7 +73,7 @@ en: The reader is waiting for the Sunday section
 
 # говорит: Маэстро Судейкин
 ru: — Но ведь сегодня же суббота. Читатель ждет воскресного отдела. У меня ответы на задачи, у меня прелестный этюд Неунывако, у меня, наконец…
-en: ‘But today is Saturday, after all. The reader is waiting for the Sunday section. I have the answers to the problems, I have a charming study by Neunyvako, I have, finally…’
+en: ‘But today is Saturday, after all. The reader is waiting for the Sunday section. I have the answers to the problems, I have a charming {study|этюд — шахматная композиция} by Neunyvako, and finally I have…’
 
 # выбор игрока
 ru: Спросить, сколько ему нужно
@@ -113,10 +113,10 @@ en: ‘All right. Since there are answers to the problems, we’ll give you sixt
 
 # заголовок записи в книжке
 ru: Этюд Неунывако
-en: Neunyvako’s study
+en: Neunyvako’s {study|этюд — шахматная композиция}
 
 ru: Маэстро пытался было вымолить еще строк тридцать, хотя бы на этюд Неунывако (замечательная индийская партия Тартаковер — Боголюбов лежала у него уже больше месяца), но его оттеснили.
-en: The maestro tried to beg another thirty lines or so, if only for Neunyvako’s study (a remarkable {Indian game|«индийская партия» — партия, начатая индийской защитой}, Tartakower versus Bogoljubov, had been lying idle with him for over a month), but he was elbowed aside.
+en: The maestro tried to beg another thirty lines or so, if only for Neunyvako’s {study|этюд — шахматная композиция} (a remarkable {Indian game|«индийская партия» — партия, начатая индийской защитой}, Tartakower versus Bogoljubov, had been lying idle {in his keeping|у него (in one’s keeping — на хранении у кого-то)} for over a month), but he was elbowed aside.
 
 # заголовок записи в книжке
 ru: Репортер Персицкий
@@ -157,7 +157,7 @@ ru: Секретарь побежал ругаться.
 en: The secretary ran off to {kick up a row|«ругаться» — устроить скандал (row [raʊ] — ссора, скандал)}.
 
 ru: За ним, интригуя на ходу, следовал Персицкий, а еще позади бежал сотрудник из отдела объявлений.
-en: Behind him, intriguing as he went, followed Persitsky, and further back still ran a clerk from the advertisements department.
+en: Behind him, intriguing as he went, followed Persitsky, and further back still ran a man from the advertisements department.
 
 # крылатая фраза (кусок строки)
 ru: У нас секаровская жидкость!
@@ -188,7 +188,7 @@ en: Séquard fluid
 
 # говорит: Сотрудник отдела объявлений
 ru: — Много вы будете иметь с ваших бесплатных объявлений, а за жидкость уже получены деньги.
-en: ‘{A fat lot|«много вы будете иметь» — ирон.: почти ничего (a fat lot — брит. разг. «ничего»)} you’ll make out of your free advertisements, whereas the money for the fluid has already {come in|поступили (о деньгах)}.’
+en: ‘{A fat lot|«много вы будете иметь» — ирон.: почти ничего (a fat lot — брит. разг. «ничего»)} you’ll make out of your free advertisements, while the money for the fluid has already {come in|поступили (о деньгах)}.’
 
 # выбор игрока
 ru: Выяснить в ночной редакции
@@ -200,7 +200,7 @@ en: {Drop|снять (из номера)} the supplements for the fluid
 
 # дописано для игры (не из романа)
 ru: Секретарь подумал было снять приложения, но деньги деньгами, а приложения — завтрашний номер.
-en: The secretary thought of {dropping|снять (из номера)} the supplements, but {money or no money|деньги деньгами (X or no X — с X или без, всё равно)}, the supplements were tomorrow’s issue.
+en: The secretary thought of {dropping|снять (из номера)} the supplements, but while {money was all very well|деньги деньгами (be all very well — хорошо-то хорошо, но…)}, the supplements were tomorrow’s issue.
 
 # заголовок записи в книжке
 ru: Паша
@@ -233,7 +233,7 @@ en: ‘Aha,’ said the secretary, ‘very good. There’s a subject for a carto
 
 # говорит: Художник
 ru: — Я думаю так, — проговорил художник: — Стальной Шлем и общее положение Германии…
-en: ‘This is how I see it,’ said the artist: ‘the {Steel Helmet|«Стальной шлем» (нем. Stahlhelm) — националистический союз немецких фронтовиков (1918–1935)} and the general situation in Germany…’
+en: ‘This is how I see it,’ said the artist. ‘The {Steel Helmet|«Стальной шлем» (нем. Stahlhelm) — националистический союз немецких фронтовиков (1918–1935)} and the general situation in Germany…’
 
 # крылатая фраза (кусок строки)
 ru: Так вы как-нибудь скомбинируйте
@@ -406,7 +406,7 @@ ru: Персицкий принес статью Семашко, и секрет
 en: Persitsky brought in an article by Semashko, and the secretary was hastily {striking out|вычёркивал (strike out — вычеркнуть)} the chess section from the layout of page three.
 
 ru: Маэстро Судейкин уже не боролся за прелестный этюд Неунывако.
-en: Maestro Sudeikin was no longer fighting for Neunyvako’s charming study.
+en: Maestro Sudeikin was no longer fighting for Neunyvako’s charming {study|этюд — шахматная композиция}.
 
 ru: Он тщился сохранить хотя бы решения задач.
 en: He was striving to save at least the solutions to the problems.
@@ -696,7 +696,7 @@ en: ‘Listen, Alexander Iosifovich. {Hang on|подожди (разг.)}, this 
 
 # говорит: Авдотьев
 ru: — У нас образовался автомобильный клуб. Редакция не даст нам взаймы рублей пятьсот на восемь месяцев?
-en: ‘We’ve formed a motor club. The paper wouldn’t lend us five hundred roubles {or so|примерно, около того} for eight months, would it?’
+en: ‘We’ve formed a motor club. The editorial office wouldn’t lend us five hundred roubles {or so|примерно, около того} for eight months, would it?’
 
 # говорит: Секретарь редакции
 ru: — Можешь не сомневаться.
@@ -783,7 +783,7 @@ ru: Авдотьев подходил к каждому столу и повто
 en: Avdotyev went up to every desk and repeated his fiery speeches.
 
 ru: В стариках, которыми он считал всех сотрудников старше двадцати лет, его слова вызывали сомнительный эффект.
-en: In the old men — and as such he counted every member of staff over the age of twenty — his words produced a dubious effect.
+en: On the old men — and as such he counted every member of staff over the age of twenty — his words produced a dubious effect.
 
 # заголовок записи в книжке
 ru: «Друг детей»
@@ -893,7 +893,7 @@ en: ‘Fifty thousand.’
 
 # говорит: Персицкий
 ru: — На эти пятьдесят тысяч будут куплены автомобили. И если я выиграю — тоже. И если Авдотьев — тоже.
-en: ‘Cars will be bought with those fifty thousand. And if I win — the same. And if Avdotyev does — the same.
+en: ‘Cars will be bought with those fifty thousand. And if I win — same thing. And if Avdotyev does — same thing.
 
 # говорит: Персицкий
 ru: Словом, чья бы облигация ни выиграла, деньги идут на машины. Теперь ты понял? Чудак!
