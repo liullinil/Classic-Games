@@ -24,7 +24,7 @@ ru: к Дому народов уже стекались служащие сам
 en: employees of the humblest ranks were already flocking to {the House of the Peoples|«Дом народов» — огромное здание в Москве, набитое учреждениями и редакциями (прототип — московский Дворец труда, где была редакция «Гудка»)}:
 
 ru: курьеры, входящие и исходящие барышни, сменные телефонистки, юные помощники счетоводов и бронеподростки.
-en: couriers, {incoming and outgoing young ladies|«входящие и исходящие барышни» — конторские барышни, что регистрируют входящие и исходящие бумаги}, telephonists on shift, youthful assistant bookkeepers and {quota adolescents|«бронеподростки» — подростки, взятые на службу по «броне», обязательной квоте мест для молодёжи (слово звучит, как «бронепоезд»)}.
+en: couriers, {incoming and outgoing young ladies|«входящие и исходящие барышни» — конторские барышни, что регистрируют входящие и исходящие бумаги}, telephonists on shift, youthful assistant bookkeepers and {quota adolescents|«бронеподростки» — подростки, взятые на службу по «броне», обязательной квоте мест для молодёжи (слово звучит как «бронепоезд»)}.
 
 # заголовок записи в книжке
 ru: Никифор Ляпис-Трубецкой
@@ -555,7 +555,7 @@ en: Some promised to pay on Tuesday, others — on Thursday or Friday in a fortn
 
 # выбор игрока
 ru: Занять в стане врагов
-en: Borrow in the enemy camp
+en: Borrow from the enemy camp
 
 # выбор игрока
 ru: Дотянуть до вторника
