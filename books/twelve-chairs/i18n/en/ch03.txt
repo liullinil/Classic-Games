@@ -3,721 +3,721 @@
 
 # подпись места
 ru: У дома Воробьянинова
-en: 
+en: Outside Vorobyaninov’s house
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · вечер
-en: 
+en: Friday, 15 April 1927 · evening
 
 # заголовок записи в книжке
 ru: Отец Федор Востриков
-en: 
+en: Father Fyodor Vostrikov
 
 ru: Исповедав умирающую Клавдию Ивановну, священник церкви Фрола и Лавра, отец Федор Востриков, вышел из дома Воробьянинова в полном ажиотаже и всю дорогу до своей квартиры прошел, рассеянно глядя по сторонам и смущенно улыбаясь.
-en: 
+en: Having heard the confession of the dying Klavdia Ivanovna, the priest of the Church of Florus and Laurus, Father Fyodor Vostrikov, left Vorobyaninov’s house in a perfect frenzy and walked all the way home glancing absently about him and smiling sheepishly.
 
 # кнопка «дальше»
 ru: Домой
-en: 
+en: Head home
 
 # подпись места
 ru: У дома отца Федора
-en: 
+en: Outside Father Fyodor’s house
 
 # выбор игрока
 ru: Перейти улицу, не глядя
-en: 
+en: Cross the street without looking
 
 # выбор игрока
 ru: Переждать: что-то тарахтит
-en: 
+en: Wait: something is rattling
 
 # дописано для игры (не из романа)
 ru: Отец Федор хотел было переждать, но тут же снова задумался и шагнул на мостовую.
-en: 
+en: Father Fyodor {was about to|«хотел было» — собирался (но не сделал)} wait, but at once sank back into thought and stepped out into the road.
 
 # заголовок записи в книжке
 ru: Уисполкомовский автомобиль Гос. № 1
-en: 
+en: The {District Executive Committee|«уисполком» — уездный исполнительный комитет, советская власть в уезде} motor car, {State No. 1|«Гос. № 1» — государственный номер 1 (номерной знак автомобиля)}
 
 ru: К концу дороги рассеянность его дошла до такой степени, что он чуть было не угодил под уисполкомовский автомобиль Гос. № 1.
-en: 
+en: Towards the end of the journey his {absent-mindedness|рассеянность} reached such a pitch that he very nearly ended up under the {District Executive Committee|«уисполком» — уездный исполнительный комитет, советская власть в уезде} motor car, {State No. 1|«Гос. № 1» — государственный номер 1 (номерной знак автомобиля)}.
 
 ru: Выбравшись из фиолетового тумана, напущенного адской машиной, отец Востриков пришел в совершенное расстройство
-en: 
+en: Having struggled out of the violet fog let loose by the {infernal machine|«адская машина» — шутливо об автомобиле; в XIX веке так называли бомбу с часовым механизмом}, Father Vostrikov was thrown into utter confusion
 
 # выбор игрока
 ru: Пуститься полугалопом
-en: 
+en: Break into a {half-gallop|«полугалопом» — вприпрыжку, почти бегом (half — пол-, gallop — галоп)}
 
 # выбор игрока
 ru: Идти степенно, как подобает сану
-en: 
+en: Walk sedately, as befits a man in {holy orders|«сан» — духовный сан (священство)}
 
 # дописано для игры (не из романа)
 ru: Отец Федор попробовал идти степенно, как подобает сану. Ноги не послушались.
-en: 
+en: Father Fyodor tried to walk sedately, as befits a man in {holy orders|«сан» — духовный сан (священство)}. His legs {would not obey|«не слушались» (would not — никак не хотели, не желали)}.
 
 ru: и, несмотря на почтенный сан и средние годы, проделал остаток пути фривольным полугалопом.
-en: 
+en: and, in spite of the dignity of his {holy orders|«сан» — духовный сан (священство)} and his middle years, covered the rest of the way at a frivolous {half-gallop|«полугалопом» — вприпрыжку, почти бегом (half — пол-, gallop — галоп)}.
 
 # подпись места
 ru: Квартира отца Федора
-en: 
+en: Father Fyodor’s home
 
 # заголовок записи в книжке
 ru: Матушка Катерина Александровна
-en: 
+en: Katerina Alexandrovna, the priest’s wife
 
 ru: Матушка Катерина Александровна накрывала к ужину.
-en: 
+en: Katerina Alexandrovna, the priest’s wife, was laying the table for supper.
 
 ru: Отец Федор в свободные от всенощной дни любил ужинать рано.
-en: 
+en: On days free of the {all-night vigil|«всенощная» — всенощное бдение, долгая вечерняя служба накануне праздника} Father Fyodor liked to have his supper early.
 
 # выбор игрока
 ru: Проскочить в спальню
-en: 
+en: Slip into the bedroom
 
 # выбор игрока
 ru: Сесть ужинать, как всегда
-en: 
+en: Sit down to supper as usual
 
 # дописано для игры (не из романа)
 ru: Отец Федор покосился было на стол. Но ужинать сейчас он не мог.
-en: 
+en: Father Fyodor glanced at the table out of the corner of his eye. But he could not possibly eat supper now.
 
 # заголовок записи в книжке
 ru: Теплая, на ватине, ряса
-en: 
+en: The warm, wadded cassock
 
 ru: Но сейчас, сняв шляпу и теплую, на ватине, рясу, батюшка быстро проскочил в спальню, к удивлению матушки, заперся там и глухим голосом стал напевать «Достойно есть».
-en: 
+en: But now, having taken off his hat and his warm, wadded cassock, the priest slipped quickly into the bedroom, to his wife’s surprise, locked himself in and began to sing ‘{It Is Truly Meet|«Достойно есть» — церковное песнопение Богородице; meet (устар.) — «достойный, подобающий»}’ to himself in a muffled voice.
 
 ru: Матушка присела на стул и боязливо зашептала:
-en: 
+en: The priest’s wife perched on a chair and began to whisper fearfully:
 
 # крылатая фраза (кусок строки)
 ru: Новое дело затеял…
-en: 
+en: He’s {hatched|«затеял» (hatch a scheme — замыслить затею; букв. «высидеть, как птенца»)} some new scheme…
 
 # говорит: Матушка
 ru: — Новое дело затеял…
-en: 
+en: ‘He’s {hatched|«затеял» (hatch a scheme — замыслить затею; букв. «высидеть, как птенца»)} some new scheme…’
 
 ru: Порывистая душа отца Федора не знала покоя. Не знала она его никогда.
-en: 
+en: Father Fyodor’s impetuous soul knew no peace. Nor had it ever known any.
 
 ru: Ни тогда, когда он был воспитанником духовного училища, Федей, ни когда он был усатым семинаристом, Федор Иванычем.
-en: 
+en: Neither when he was a pupil at the church school — Fedya — nor when he was a moustachioed seminarist — Fyodor Ivanych.
 
 ru: Перейдя из семинарии в университет и проучившись на юридическом факультете три года, Востриков в 1915 году убоялся возможной мобилизации и снова пошел по духовной.
-en: 
+en: Having moved from the seminary to the university and studied in the law faculty for three years, Vostrikov took fright in 1915 at the prospect of mobilisation and {went back into the Church|«снова пошёл по духовной» — вернулся в духовное сословие (go into the Church — стать священником)}.
 
 ru: Сперва был рукоположен в диаконы, а потом посвящен в сан священника и назначен в уездный город N.
-en: 
+en: First he was ordained a deacon, then raised to the priesthood and appointed to the district town of N.
 
 ru: И всегда, во всех этапах духовной и гражданской карьеры, отец Федор оставался стяжателем.
-en: 
+en: And always, at every stage of his ecclesiastical and civil career, Father Fyodor remained a {money-grubber|«стяжатель» — жадный до наживы человек}.
 
 # выбор: мысль
 ru: Свечной завод…
-en: 
+en: A candle factory…
 
 # подпись места
 ru: Мечта отца Федора
-en: 
+en: Father Fyodor’s dream
 
 # дата и время
 ru: Прежде
-en: 
+en: In the past
 
 # заголовок записи в книжке
 ru: Свечной заводик в Самаре
-en: 
+en: A little candle factory in Samara
 
 ru: Мечтал отец Востриков о собственном свечном заводе.
-en: 
+en: Father Vostrikov dreamt of a candle factory of his own.
 
 ru: Терзаемый видением больших заводских барабанов, наматывающих толстые восковые канаты, отец Федор изобретал различные проекты, осуществление которых должно было доставить ему основной и оборотный капиталы для покупки давно присмотренного в Самаре заводика.
-en: 
+en: Tormented by a vision of big factory drums winding thick ropes of wax, Father Fyodor devised various projects, the realisation of which {was to|«должно было» (was to — предстояло, должно было)} furnish him with the fixed and working capital to buy the little factory in Samara that he had long had his eye on.
 
 # подпись места
 ru: Двор отца Федора
-en: 
+en: Father Fyodor’s yard
 
 ru: Идеи осеняли отца Федора неожиданно, и он сейчас же принимался за работу.
-en: 
+en: Ideas would strike Father Fyodor unexpectedly, and he would set to work at once.
 
 # выбор игрока
 ru: Наварить мыла пудами
-en: 
+en: Boil up soap by the {pood|«пуд» — старая русская мера веса, около 16 кг}
 
 # выбор игрока
 ru: Сварить сперва кусок на пробу
-en: 
+en: Boil one bar first, as a trial
 
 # дописано для игры (не из романа)
 ru: На пробу отец Федор варить не умел: идеи осеняли его неожиданно.
-en: 
+en: Father Fyodor had no idea how to make a trial batch: ideas struck him unexpectedly.
 
 # заголовок записи в книжке
 ru: Мраморное стирочное мыло
-en: 
+en: Marbled washing soap
 
 ru: Отец Федор начинал варить мраморное стирочное мыло; наваривал его пуды, но мыло, хотя и заключало в себе огромный процент жиров, не мылилось и вдобавок стоило втрое дороже, чем «плуг-и-молотовское».
-en: 
+en: Father Fyodor would start boiling marbled washing soap; he boiled up {poods|«пуды» — пуд: старая русская мера веса, около 16 кг} of it, but the soap, though it contained an enormous percentage of fats, {would not lather|«не мылилось» (would not — никак не; lather — мылиться)} and, on top of that, cost three times as much as {the ‘Plough-and-Hammer’ kind|«плуг-и-молотовское» — мыло из кооператива «Плуг и молот»}.
 
 ru: Мыло долго потом мокло и разлагалось в сенях, так что Катерина Александровна, проходя мимо него, даже всплакивала.
-en: 
+en: For a long time afterwards the soap lay going soggy and decomposing in the {passage|«сени» — холодная прихожая в доме}, so that Katerina Alexandrovna would even shed a tear or two as she passed it.
 
 ru: А еще потом мыло выбрасывали в выгребную яму.
-en: 
+en: And later still the soap was thrown into the cesspit.
 
 ru: Прочитав в каком-то животноводческом журнале, что мясо кроликов нежно, как у цыпленка, что плодятся они во множестве и что разведение их может принести рачительному хозяину немалые барыши,
-en: 
+en: Having read in some stock-breeding magazine that rabbit meat is as tender as chicken, that rabbits breed in great numbers and that rearing them can bring a thrifty owner a {tidy profit|«немалые барыши» (tidy — разг. «изрядный»)},
 
 # выбор игрока
 ru: Немедленно обзавестись производителями
-en: 
+en: Acquire breeding stock at once
 
 # выбор игрока
 ru: Сперва расспросить знающих людей
-en: 
+en: First ask people who know
 
 # дописано для игры (не из романа)
 ru: Расспрашивать отец Федор не стал: в журнале все было сказано ясно.
-en: 
+en: Father Fyodor did not bother asking: the magazine had made everything perfectly clear.
 
 ru: отец Федор немедленно обзавелся полдюжиной производителей,
-en: 
+en: Father Fyodor immediately acquired half a dozen breeding rabbits,
 
 # заголовок записи в книжке
 ru: Собака Нерка
-en: 
+en: Nerka the dog
 
 ru: и уже через два месяца собака Нерка, испуганная неимоверным количеством ушастых существ, заполнивших двор и дом, сбежала неизвестно куда.
-en: 
+en: and within two months Nerka the dog, frightened by the incredible number of long-eared creatures that had filled the yard and the house, had run off no one knew where.
 
 # предмет для осмотра
 ru: Конура
-en: 
+en: Kennel
 
 ru: Проклятые обыватели города N оказались чрезвычайно консервативными и с редким единодушием не покупали востриковских кроликов.
-en: 
+en: The accursed townsfolk of N proved extremely conservative and, with rare unanimity, refused to buy the Vostrikov rabbits.
 
 # выбор игрока
 ru: Украсить кроликами свое меню
-en: 
+en: Adorn your own menu with rabbits
 
 # выбор игрока
 ru: Раздавать кроликов даром
-en: 
+en: Give the rabbits {away for nothing|«даром» (give away — отдавать, раздавать; for nothing — даром, бесплатно)}
 
 # дописано для игры (не из романа)
 ru: Раздавать даром отец Федор не умел.
-en: 
+en: Father Fyodor did not know how to give things {away for nothing|«даром» (give away — отдавать, раздавать; for nothing — даром, бесплатно)}.
 
 ru: Тогда отец Федор, переговорив с попадьей, решил украсить свое меню кроликами, мясо которых превосходит по вкусу мясо цыплят.
-en: 
+en: Then Father Fyodor, after talking it over with his wife, decided to adorn his own menu with rabbits, whose meat surpasses that of chickens in flavour.
 
 ru: Из кроликов приготовляли жаркое, битки, пожарские котлеты; кроликов варили в супе, подавали к ужину в холодном виде и запекали в бабки.
-en: 
+en: Rabbits were made into roasts, rissoles and {Pozharsky cutlets|«пожарские котлеты» — нежные рубленые котлеты в сухарях}; rabbits were boiled in soup, served cold at supper and {baked into puddings|«запекали в бабки» — бабка: запеканка}.
 
 ru: Это не привело ни к чему.
-en: 
+en: This came to nothing.
 
 # выбор: мысль
 ru: Подсчитать…
-en: 
+en: Calculate…
 
 ru: Отец Федор подсчитал, что при переходе исключительно на кроличий паек семья сможет съесть за месяц не больше сорока животных, в то время как ежемесячный приплод составляет девяносто штук, причем число это с каждым месяцем будет увеличиваться в геометрической прогрессии.
-en: 
+en: Father Fyodor calculated that if the family switched exclusively to a rabbit ration, it could eat no more than forty animals a month, whereas the monthly offspring {came to|«составлял» (come to — составлять, достигать)} ninety head, and what is more, this number would grow every month in geometric progression.
 
 ru: Тогда Востриковы решили давать домашние обеды.
-en: 
+en: Then the Vostrikovs decided to offer home-cooked dinners.
 
 ru: Отец Федор весь вечер писал химическим карандашом на аккуратно нарезанных листках арифметической бумаги объявления о даче вкусных домашних обедов, приготовляемых исключительно на свежем коровьем масле.
-en: 
+en: All evening Father Fyodor wrote out, in {indelible pencil|«химический карандаш» — его след не стирается, а послюнённый, он пишет как чернила} on neatly cut sheets of {arithmetic paper|«арифметическая бумага» — бумага в клетку, как в тетради по арифметике}, advertisements announcing the provision of tasty home-cooked dinners, prepared exclusively with fresh cow’s butter.
 
 # выбор игрока
 ru: Начать словами «Дешево и вкусно»
-en: 
+en: Begin with the words ‘Cheap and tasty’
 
 # крылатая фраза (кусок строки) · вывеска/табличка: строки через « / »
 ru: Дешево и вкусно
-en: 
+en: Cheap and tasty
 
 # выбор игрока
 ru: Начать с кроликов: «нежнее цыпленка»
-en: 
+en: Begin with the rabbits: ‘more tender than chicken’
 
 # дописано для игры (не из романа)
 ru: Отец Федор начал было с кроликов, но зачеркнул: про кроликов писать не следовало.
-en: 
+en: Father Fyodor started with the rabbits, but crossed it out: {it would not do|«не годится» (it won’t do — так не годится, не пойдёт)} to write about rabbits.
 
 # заголовок записи в книжке
 ru: Объявление о домашних обедах
-en: 
+en: The advertisement for home-cooked dinners
 
 ru: Объявление начиналось словами: «Дешево и вкусно».
-en: 
+en: The advertisement began with the words: ‘Cheap and tasty’.
 
 ru: Попадья наполнила эмалированную мисочку мучным клейстером, и отец Федор поздно вечером налепил объявления на всех телеграфных столбах и поблизости советских учреждений.
-en: 
+en: The priest’s wife filled a small enamel bowl with flour paste, and late in the evening Father Fyodor stuck the advertisements on all the telegraph poles and near the Soviet institutions.
 
 # предмет для осмотра
 ru: Столб
-en: 
+en: Telegraph pole
 
 ru: Новая затея имела большой успех.
-en: 
+en: The new venture was a great success.
 
 # заголовок записи в книжке
 ru: Делопроизводитель военкомата Бендин
-en: 
+en: Bendin, the military registration office clerk
 
 ru: В первый же день явилось семь человек, в том числе делопроизводитель военкомата Бендин и заведующий подотделом благоустройства Козлов,
-en: 
+en: On the very first day seven people {turned up|«явились» (turn up — появиться, прийти)}, among them Bendin, the military registration office clerk, and Kozlov, head of the town improvement subsection,
 
 # предмет для осмотра
 ru: Козлов
-en: 
+en: Kozlov
 
 # заголовок записи в книжке
 ru: Заведующий подотделом благоустройства Козлов
-en: 
+en: Kozlov, head of the town improvement subsection
 
 ru: тщанием которого недавно был снесен единственный в городе памятник старины — Триумфальная арка елисаветинских времен, мешавшая, по его словам, уличному движению.
-en: 
+en: thanks to whose zeal the town’s only historic monument had recently been demolished — a Triumphal Arch from the days of the {Empress Elizabeth|«елисаветинских времён» — времён императрицы Елизаветы Петровны (1741–1761)}, which, in his words, obstructed the street traffic.
 
 ru: Всем им обед очень понравился.
-en: 
+en: They all enjoyed the dinner very much.
 
 ru: На другой день явилось четырнадцать человек.
-en: 
+en: The next day fourteen people {turned up|«пришли» (turn up — появиться, прийти)}.
 
 ru: С кроликов не успевали сдирать шкурки.
-en: 
+en: They could not skin the rabbits fast enough.
 
 # выбор игрока
 ru: Подумывать о скорняжном производстве
-en: 
+en: {Toy with the idea|«подумывать» — прикидывать, не заняться ли} of a furrier’s workshop
 
 # выбор игрока
 ru: Довольствоваться обедами
-en: 
+en: Be content with the dinners
 
 # дописано для игры (не из романа)
 ru: Отец Федор попробовал было довольствоваться обедами. Но порывистая душа его не знала покоя.
-en: 
+en: Father Fyodor tried to be content with the dinners. But his impetuous soul knew no peace.
 
 ru: Целую неделю дело шло великолепно, и отец Федор уже подумывал об открытии небольшого скорняжного производства, без мотора, когда произошел совершенно непредвиденный случай.
-en: 
+en: For a whole week business went splendidly, and Father Fyodor was already {toying with the idea|«подумывал» — прикидывал, не заняться ли} of opening a small furrier’s workshop, without a motor, when a completely unforeseen incident occurred.
 
 # заголовок записи в книжке
 ru: Кооператив «Плуг и молот»
-en: 
+en: The ‘Plough and Hammer’ {co-operative|кооператив (кооперативный магазин)}
 
 ru: Кооператив «Плуг и молот», который был заперт уже три недели по случаю переучета товаров, открылся,
-en: 
+en: The ‘Plough and Hammer’ {co-operative|кооператив (кооперативный магазин)}, which had been shut for three weeks for stocktaking, reopened,
 
 ru: и работники прилавка, пыхтя от усилий, выкатили на задний двор, общий с двором отца Федора, бочку гнилой капусты, которую и свалили в выгребную яму.
-en: 
+en: and the {counter workers|«работники прилавка» — продавцы (советский оборот)}, puffing with exertion, rolled a barrel of rotten cabbage out into the back yard, which was shared with Father Fyodor’s, and tipped it into the cesspit.
 
 ru: Привлеченные пикантным запахом, кролики сбежались к яме, и уже на другое утро среди нежных грызунов начался мор.
-en: 
+en: Attracted by the piquant smell, the rabbits came running to the pit, and by the very next morning a pestilence had broken out among the tender rodents.
 
 ru: Свирепствовал он всего только три часа, но уложил двести сорок производителей и не поддающийся учету приплод.
-en: 
+en: It raged for a mere three hours, but carried off two hundred and forty breeding rabbits and offspring {beyond all reckoning|«не поддающийся учёту» — бессчётный, которого не сосчитать}.
 
 ru: Ошеломленный отец Федор притих на целых два месяца и взыграл духом только теперь, возвратясь из дома Воробьянинова и запершись, к удивлению матушки, в спальне.
-en: 
+en: The stunned Father Fyodor went quiet for two whole months, and his spirit leapt up again only now, as he returned from Vorobyaninov’s house and locked himself in the bedroom, to his wife’s surprise.
 
 ru: Все указывало на то, что отец Федор озарен новой идеей, захватившей всю его душу.
-en: 
+en: Everything indicated that Father Fyodor had been illumined by a new idea which had taken possession of his whole soul.
 
 ru: Катерина Александровна косточкой согнутого пальца постучала в дверь спальни.
-en: 
+en: Katerina Alexandrovna knocked on the bedroom door with the knuckle of a bent finger.
 
 # выбор игрока
 ru: Петь громче
-en: 
+en: Sing louder
 
 # выбор игрока
 ru: Отозваться
-en: 
+en: Answer
 
 # дописано для игры (не из романа)
 ru: Отец Федор хотел было отозваться, но вместо этого запел еще громче.
-en: 
+en: Father Fyodor {was about to|«хотел было» — собирался (но не сделал)} answer, but instead began to sing even louder.
 
 ru: Ответа не было, только усилилось пение.
-en: 
+en: There was no answer; only the singing grew louder.
 
 ru: Через минуту дверь приоткрылась, и в щели показалось лицо отца Федора, на котором играл девичий румянец.
-en: 
+en: A minute later the door opened a crack, and in the gap appeared Father Fyodor’s face, on which a maidenly blush was playing.
 
 # говорит: Отец Федор
 ru: — Дай мне, мать, ножницы поскорее, — быстро проговорил отец Федор.
-en: 
+en: ‘Give me the scissors, my dear, and be quick about it,’ Father Fyodor said hurriedly.
 
 # говорит: Матушка
 ru: — А ужин как же?
-en: 
+en: ‘And what about supper?’
 
 # говорит: Отец Федор
 ru: — Ладно. Потом.
-en: 
+en: ‘Never mind. Later.’
 
 # заголовок записи в книжке
 ru: Стенное зеркало в поцарапанной черной раме
-en: 
+en: A wall mirror in a scratched black frame
 
 ru: Отец Федор схватил ножницы, снова заперся и подошел к стенному зеркалу в поцарапанной черной раме.
-en: 
+en: Father Fyodor seized the scissors, locked himself in again and {went up to|«подошёл к» (go up to — подойти к)} the wall mirror in its scratched black frame.
 
 # заголовок записи в книжке
 ru: Лубок «Зерцало грешного»
-en: 
+en: The {popular print|«лубок» — народная картинка} ‘The Mirror of the Sinner’
 
 ru: Рядом с зеркалом висела старинная народная картинка «Зерцало грешного», печатанная с медной доски и приятно раскрашенная рукой.
-en: 
+en: Next to the mirror hung an old folk picture, ‘The Mirror of the Sinner’, printed from a copper plate and pleasingly coloured by hand.
 
 ru: Особенно утешило отца Федора «Зерцало грешного» после неудачи с кроликами.
-en: 
+en: ‘The Mirror of the Sinner’ had been a particular consolation to Father Fyodor after the failure with the rabbits.
 
 ru: Лубок ясно показывал бренность всего земного.
-en: 
+en: The {popular print|«лубок» — народная картинка} clearly showed the transience of all things earthly.
 
 ru: По верхнему его ряду шли четыре рисунка, подписанные славянской вязью, значительные и умиротворяющие душу:
-en: 
+en: Along its top row ran four drawings, captioned in {ornamental Slavonic lettering|«славянская вязь» — старинное письмо, где буквы сплетаются в узор}, full of meaning and soothing to the soul:
 
 # крылатая фраза (кусок строки)
 ru: Смерть всем владеет
-en: 
+en: Death over all doth reign
 
 # предмет для осмотра
 ru: Смерть
-en: 
+en: Death
 
 # стихи: строки через « / »
 ru: Сим молитву деет, / Хам пшеницу сеет, / Яфет власть имеет. / Смерть всем владеет
-en: 
+en: Shem doth pray, / Ham soweth wheaten grain, / Japheth holdeth sway. / Death over all doth reign
 
 # предмет для осмотра
 ru: Яфет
-en: 
+en: Japheth
 
 # заголовок записи в книжке
 ru: Смерть из протезов
-en: 
+en: Death made of prostheses
 
 ru: Смерть была с косою и песочными часами с крыльями.
-en: 
+en: Death had a scythe and an hourglass with wings.
 
 ru: Она была сделана как бы из протезов и ортопедических частей и стояла, широко расставив ноги, на пустой холмистой земле.
-en: 
+en: It was made, {as it were|«как бы», словно бы}, of prostheses and orthopaedic parts, and it stood, legs planted wide apart, on the bare, hilly earth.
 
 ru: Вид ее ясно говорил, что неудача с кроликами — дело пустое.
-en: 
+en: Its appearance said plainly that the failure with the rabbits was a mere trifle.
 
 # заголовок записи в книжке
 ru: «Яфет власть имеет»
-en: 
+en: ‘Japheth holdeth sway’
 
 ru: Сейчас отцу Федору больше понравилась картинка «Яфет власть имеет».
-en: 
+en: Now the picture that appealed to Father Fyodor more was ‘Japheth holdeth sway’.
 
 ru: Тучный богатый человек с бородою сидел в маленьком зальце на троне.
-en: 
+en: A corpulent rich man with a beard sat on a throne in a little hall.
 
 # выбор игрока
 ru: Подстригать бороду
-en: 
+en: Trim your beard
 
 # выбор игрока
 ru: Не трогать бороду: сан не позволяет
-en: 
+en: Leave your beard alone: {holy orders|«сан» — духовный сан (священство)} forbid it
 
 # дописано для игры (не из романа)
 ru: Отец Федор еще раз взглянул на «Яфета» — и взялся за ножницы.
-en: 
+en: Father Fyodor glanced once more at ‘Japheth’ — and took up the scissors.
 
 ru: Отец Федор улыбнулся и, внимательно глядя на себя в зеркало, начал подстригать свою благообразную бороду.
-en: 
+en: Father Fyodor smiled and, looking intently at himself in the mirror, began to trim his comely beard.
 
 ru: Волосы сыпались на пол, ножницы скрипели, и через пять минут отец Федор убедился, что подстригать бороду он совершенно не умеет.
-en: 
+en: Hair rained down on the floor, the scissors creaked, and within five minutes Father Fyodor was convinced that he had no idea whatsoever how to trim a beard.
 
 # заголовок записи в книжке
 ru: Борода отца Федора
-en: 
+en: Father Fyodor’s beard
 
 ru: Борода его оказалась скошенной на один бок, неприличной и даже подозрительной.
-en: 
+en: His beard {turned out|«оказалась» (turn out — оказаться)} to be lopsided, unseemly and even suspicious.
 
 # выбор игрока
 ru: Подровнять слева
-en: 
+en: {Even it up|«подровнять» (even up — выровнять, подровнять; even — ровный)} on the left
 
 # дописано для игры (не из романа)
 ru: Отец Федор подровнял слева. Стало хуже справа.
-en: 
+en: Father Fyodor evened it up on the left. Now it was worse on the right.
 
 # выбор игрока
 ru: Подровнять справа
-en: 
+en: {Even it up|«подровнять» (even up — выровнять, подровнять; even — ровный)} on the right
 
 # дописано для игры (не из романа)
 ru: Отец Федор подровнял справа. Стало хуже слева.
-en: 
+en: Father Fyodor evened it up on the right. Now it was worse on the left.
 
 # кнопка «дальше»
 ru: Позвать матушку
-en: 
+en: Call your wife
 
 ru: Помаячив у зеркала еще немного, отец Федор обозлился, позвал жену и, протягивая ей ножницы, раздраженно сказал:
-en: 
+en: After hovering by the mirror a little longer, Father Fyodor lost his temper, called his wife and, holding out the scissors to her, said irritably:
 
 # говорит: Отец Федор
 ru: — Помоги мне хоть ты, матушка. Никак не могу вот с волосищами своими справиться.
-en: 
+en: ‘You help me at least, my dear. I simply can’t get the better of this great mop of hair of mine.’
 
 ru: Матушка от удивления даже руки назад отвела.
-en: 
+en: The priest’s wife even drew her hands back in astonishment.
 
 # говорит: Матушка
 ru: — Что же ты над собой сделал? — вымолвила она наконец.
-en: 
+en: ‘What on earth have you done to yourself?’ she {brought out at last|«вымолвила наконец» (bring out — вымолвить, выговорить; at last — наконец)}.
 
 # говорит: Отец Федор
 ru: — Ничего не сделал. Подстригаюсь. Помоги, пожалуйста. Вот здесь как будто скособочилось…
-en: 
+en: ‘I haven’t done anything. I’m giving myself a trim. Help me, please. It seems to have gone a bit lopsided just here…’
 
 # говорит: Матушка
 ru: — Господи, — сказала матушка, посягая на локоны отца Федора, — неужели, Феденька, ты к обновленцам перейти собрался?
-en: 
+en: ‘Good Lord,’ said the priest’s wife, making an attempt on Father Fyodor’s locks, ‘Fedenka, don’t tell me you’re {going over to|«переходишь в» (go over to — перейти к, на сторону)} the Renovationists?’
 
 ru: Такому направлению разговора отец Федор обрадовался.
-en: 
+en: Father Fyodor was pleased that the conversation had taken this turn.
 
 # выбор игрока
 ru: — А почему, мать, не перейти мне к обновленцам?
-en: 
+en: ‘And why shouldn’t I {go over to|«перейти в» (go over to — перейти к, на сторону)} the Renovationists, my dear?’
 
 # выбор игрока
 ru: Сказать ей правду
-en: 
+en: Tell her the truth
 
 # дописано для игры (не из романа)
 ru: Отец Федор раскрыл было рот, но вовремя вспомнил о тайне исповеди.
-en: 
+en: Father Fyodor opened his mouth to speak, but remembered the {seal of confession|«тайна исповеди» — священник не вправе никому открыть услышанное на исповеди} just in time.
 
 # крылатая фраза (кусок строки)
 ru: А обновленцы что — не люди?
-en: 
+en: And the Renovationists — aren’t they human?
 
 # говорит: Отец Федор
 ru: — А почему, мать, не перейти мне к обновленцам? А обновленцы что — не люди?
-en: 
+en: ‘And why shouldn’t I {go over to|«перейти в» (go over to — перейти к, на сторону)} the Renovationists, my dear? And the Renovationists — aren’t they human?’
 
 # заголовок записи в книжке
 ru: Обновленцы
-en: 
+en: The Renovationists
 
 # крылатая фраза (кусок строки)
 ru: По иллюзионам ходят, алименты платят…
-en: 
+en: They go to the {picture palaces|«иллюзионы» — так в начале XX века называли кинотеатры}, they pay maintenance…
 
 # говорит: Матушка
 ru: — Люди, конечно люди, — согласилась матушка ядовито, — как же: по иллюзионам ходят, алименты платят…
-en: 
+en: ‘Human, of course they’re human,’ the priest’s wife agreed venomously, ‘oh, to be sure: they go to the {picture palaces|«иллюзионы» — так в начале XX века называли кинотеатры}, they pay maintenance…’
 
 # говорит: Отец Федор
 ru: — Ну, и я по иллюзионам буду бегать.
-en: 
+en: ‘Well, then I’ll go running off to the {picture palaces|«иллюзионы» — так в начале XX века называли кинотеатры} too.’
 
 # говорит: Матушка
 ru: — Бегай, пожалуйста.
-en: 
+en: ‘Run along, then, by all means.’
 
 # говорит: Отец Федор
 ru: — И буду бегать.
-en: 
+en: ‘And run I will.’
 
 # говорит: Матушка
 ru: — Добегаешься. Ты в зеркало на себя посмотри.
-en: 
+en: ‘{You’ll run yourself into trouble|«Добегаешься» — добегаешься до беды}. Just look at yourself in the mirror.’
 
 # предмет для осмотра
 ru: Посмотреть в зеркало
-en: 
+en: Look in the mirror
 
 ru: И действительно, из зеркала на отца Федора глянула бойкая черноглазая физиономия с небольшой дикой бородкой и нелепо длинными усами.
-en: 
+en: And indeed, out of the mirror there glanced at Father Fyodor a perky, black-eyed physiognomy with a wild little beard and an absurdly long moustache.
 
 ru: Стали подстригать усы, доводя их до пропорциональных размеров.
-en: 
+en: They set about trimming the moustache, bringing it down to proportionate dimensions.
 
 ru: Дальнейшее еще более поразило матушку.
-en: 
+en: What followed astonished the priest’s wife even more.
 
 # выбор игрока
 ru: Потребовать штатское платье у брата-булочника
-en: 
+en: Demand civilian clothes from her brother the baker
 
 # выбор игрока
 ru: Ехать как есть, в рясе
-en: 
+en: Go as you are, in your cassock
 
 # дописано для игры (не из романа)
 ru: Ехать в рясе отец Федор никак не мог: дело требовало штатского платья.
-en: 
+en: Father Fyodor could not possibly travel in his cassock: the business called for civilian clothes.
 
 # заголовок записи в книжке
 ru: Пальто с барашковым воротником и коричневый утиный картуз
-en: 
+en: An overcoat with a lambskin collar and a brown {duck-billed cap|«утиный картуз» — картуз с козырьком «уточкой», похожим на утиный клюв}
 
 ru: Отец Федор заявил, что этим же вечером должен выехать по делу, и потребовал, чтобы Катерина Александровна сбегала к брату-булочнику и взяла у него на неделю пальто с барашковым воротником и коричневый утиный картуз.
-en: 
+en: Father Fyodor announced that he had to leave on business that very evening, and demanded that Katerina Alexandrovna run over to her brother the baker and borrow from him, for a week, his overcoat with the lambskin collar and his brown {duck-billed cap|«утиный картуз» — картуз с козырьком «уточкой», похожим на утиный клюв}.
 
 # говорит: Матушка
 ru: — Никуда не пойду! — заявила матушка и заплакала.
-en: 
+en: ‘I’m not going anywhere!’ declared the priest’s wife, and burst into tears.
 
 ru: Полчаса шагал отец Федор по комнате и, пугая жену изменившимся своим лицом, молол чепуху.
-en: 
+en: For half an hour Father Fyodor paced up and down the room and, frightening his wife with his altered face, talked a lot of nonsense.
 
 ru: Матушка поняла только одно: отец Федор ни с того ни с сего остригся, хочет в дурацком картузе ехать неизвестно куда, а ее бросает.
-en: 
+en: The priest’s wife understood only one thing: for no reason at all Father Fyodor had cropped his hair, wanted to go off heaven knows where in an idiotic cap, and was abandoning her.
 
 # говорит: Отец Федор
 ru: — Не бросаю, — твердил отец Федор, — не бросаю, через неделю буду назад. Ведь может же быть у человека дело. Может или не может?
-en: 
+en: ‘I’m not abandoning you,’ Father Fyodor kept repeating, ‘I’m not abandoning you, I’ll be back in a week. Surely a man can have some business to attend to. Can he or can’t he?’
 
 # говорит: Матушка
 ru: — Не может, — говорила попадья.
-en: 
+en: ‘No, he can’t,’ the priest’s wife kept saying.
 
 # выбор игрока
 ru: Постучать кулаком по столу
-en: 
+en: Bang your fist on the table
 
 # выбор игрока
 ru: Уговаривать дальше
-en: 
+en: Go on persuading her
 
 # дописано для игры (не из романа)
 ru: Отец Федор уговаривал еще с четверть часа. Попадья стояла на своем.
-en: 
+en: Father Fyodor went on persuading her for another quarter of an hour {or so|«или около того», примерно}. The priest’s wife stood her ground.
 
 ru: Отцу Федору, человеку в обращении с ближними кроткому, пришлось даже постучать кулаком по столу.
-en: 
+en: Father Fyodor, a man meek in his dealings with his neighbours, even found himself obliged to bang his fist on the table.
 
 ru: Хотя стучал он осторожно и неумело, так как никогда этого раньше не делал, попадья все же очень испугалась и, накинув платок, побежала к брату за штатской одеждой.
-en: 
+en: Although he banged cautiously and clumsily, since he had never done it before, the priest’s wife was nevertheless badly frightened and, throwing on a shawl, ran off to her brother for the civilian clothes.
 
 # выбор: мысль
 ru: «Женщинам тоже тяжело»
-en: 
+en: ‘It’s hard for women too’
 
 # крылатая фраза (кусок строки)
 ru: Женщинам тоже тяжело
-en: 
+en: It’s hard for women too
 
 ru: Оставшись один, отец Федор с минуту подумал, сказал: «Женщинам тоже тяжело», и вытянул из-под кровати сундучок, обитый жестью.
-en: 
+en: Left alone, Father Fyodor thought for a minute, said, ‘It’s hard for women too,’ and pulled out from under the bed a little tin-bound trunk.
 
 # заголовок записи в книжке
 ru: Сундучок, обитый жестью
-en: 
+en: A little tin-bound trunk
 
 ru: Такие сундучки встречаются по большей части у красноармейцев.
-en: 
+en: Such little trunks are mostly to be found among Red Army men.
 
 ru: Оклеены они полосатыми обоями, поверх которых красуется портрет Буденного или картонка от папиросной коробки «Пляж» с тремя красавицами, лежащими на усыпанном галькой батумском берегу.
-en: 
+en: They are pasted over with striped wallpaper, on top of which proudly sits a portrait of Budyonny or a piece of cardboard from a box of ‘Beach’ cigarettes, showing three beauties reclining on the pebble-strewn shore of Batum.
 
 ru: Сундучок Востриковых, к неудовольствию отца Федора, также был оклеен картинками, но не было там ни Буденного, ни батумских красоток.
-en: 
+en: The Vostrikovs’ trunk, to Father Fyodor’s displeasure, was also pasted over with pictures, but there was neither Budyonny nor any Batum belles.
 
 ru: Попадья залепила все нутро сундучка фотографиями, вырезанными из журнала «Летопись войны 1914 года».
-en: 
+en: The priest’s wife had plastered the whole inside of the trunk with photographs cut out of the magazine ‘The Chronicle of the War of 1914’.
 
 ru: Тут было и «Взятие Перемышля», и «Раздача теплых вещей нижним чинам на позициях», и мало ли что еще там было.
-en: 
+en: Here were ‘The Capture of {Przemyśl|Перемышль — крепость в Галиции; русские войска взяли её в марте 1915 года}’ and ‘Distributing Warm Clothing to the {Lower Ranks|«нижние чины» — солдаты и унтер-офицеры царской армии} at the Front’, and goodness knows what else besides.
 
 # предмет для осмотра
 ru: Книги
-en: 
+en: Books
 
 # заголовок записи в книжке
 ru: Книги из сундучка
-en: 
+en: Books from the trunk
 
 ru: Выложив на пол лежавшие сверху книги: комплект журнала «Русский паломник» за 1903 год, толстеннейшую «Историю раскола» и брошюрку «Русский в Италии», на обложке которой отпечатан был курящийся Везувий, отец Федор запустил руку на самое дно сундучка и вытащил старый, обтерханный женин капор.
-en: 
+en: Having laid out on the floor the books lying on top — a set of the magazine ‘The Russian Pilgrim’ for 1903, an immensely fat ‘History of the {Schism|«раскол» — разделение Русской церкви в XVII веке; отсюда старообрядцы}’ and a little pamphlet, ‘A Russian in Italy’, with a smoking Vesuvius printed on its cover — Father Fyodor plunged his hand to the very bottom of the trunk and pulled out an old, shabby bonnet of his wife’s.
 
 # предмет для осмотра
 ru: Капор
-en: 
+en: Bonnet
 
 # заголовок записи в книжке
 ru: Двадцать золотых десяток
-en: 
+en: Twenty gold ten-rouble coins
 
 ru: Зажмурившись от запаха нафталина, который внезапно ударил из сундучка, отец Федор, разрывая кружевца и прошвы, вынул из капора тяжелую полотняную колбаску.
-en: 
+en: Screwing up his eyes at the smell of naphthalene that suddenly hit him from the trunk, Father Fyodor, tearing the bits of lace and the {insertions|«прошвы» — вшитые полоски кружева или вышивки}, took out of the bonnet a heavy {little linen sausage|«полотняная колбаска» — свёрток из полотна, похожий на колбаску}.
 
 ru: Колбаска содержала в себе двадцать золотых десяток — все, что осталось от коммерческих авантюр отца Федора.
-en: 
+en: The little sausage contained twenty gold ten-rouble coins — all that was left of Father Fyodor’s commercial adventures.
 
 # выбор игрока
 ru: Спрятать колбаску в карман
-en: 
+en: Hide the sausage in your pocket
 
 # выбор игрока
 ru: Оставить золото матушке
-en: 
+en: Leave the gold for your wife
 
 # дописано для игры (не из романа)
 ru: Отец Федор подержал колбаску на ладони. Нет — дело того стоило.
-en: 
+en: Father Fyodor weighed the little sausage in his palm. No — the business was worth it.
 
 ru: Он привычным движением руки приподнял полу рясы и засунул колбаску в карман полосатых брюк.
-en: 
+en: With a practised movement of his hand he lifted the skirt of his cassock and stuffed the sausage into the pocket of his striped trousers.
 
 # предмет для осмотра
 ru: Комод
-en: 
+en: Chest of drawers
 
 # заголовок записи в книжке
 ru: Конфетная коробка
-en: 
+en: The chocolate box
 
 ru: Потом подошел к комоду и вынул из конфетной коробки пятьдесят рублей трехрублевками и пятирублевками.
-en: 
+en: Then he {went over to|«подошёл к» (go over to — подойти к)} the chest of drawers and took fifty roubles in three-rouble and five-rouble notes out of a chocolate box.
 
 ru: В коробке оставалось еще двадцать рублей.
-en: 
+en: There were still twenty roubles left in the box.
 
 # выбор игрока
 ru: Оставить двадцать рублей
-en: 
+en: Leave twenty roubles
 
 # выбор игрока
 ru: Забрать все семьдесят
-en: 
+en: Take all seventy
 
 # дописано для игры (не из романа)
 ru: Отец Федор взял было и остальные. Потом, вздохнув, положил двадцать обратно.
-en: 
+en: Father Fyodor took the rest {as well|«тоже», вдобавок}. Then, with a sigh, he put twenty back.
 
 # крылатая фраза (кусок строки)
 ru: На хозяйство хватит.
-en: 
+en: That’s enough for the housekeeping.
 
 # говорит: Отец Федор
 ru: — На хозяйство хватит, — решил он.
-en: 
+en: ‘That’s enough for the housekeeping,’ he decided.
