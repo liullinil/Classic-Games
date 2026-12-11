@@ -9,13 +9,16 @@ import type { BookDef, LangPack } from '../engine/types'
 import { clamp, h, typo } from '../ui/dom'
 import { LANG_BY_ID, LANGS, isLang, type Lang, type LangDef, type TargetLang } from './langs'
 import { deaccentIndex, isTarget, lexFind, noteKey, parseMarkup, plain, tokens, unpackLex, type LexEntry } from './ltext'
+import { UI_DE } from './ui-de'
 import { UI_EL } from './ui-el'
 import { UI_EN } from './ui-en'
+import { UI_ES } from './ui-es'
+import { UI_TT } from './ui-tt'
 
 export type { Lang, TargetLang } from './langs'
 
 /** Надписи приложения на языках изучения (русская надпись, как в коде, → перевод). */
-const UI: Partial<Record<TargetLang, Record<string, string>>> = { el: UI_EL, en: UI_EN }
+const UI: Record<TargetLang, Record<string, string>> = { el: UI_EL, en: UI_EN, de: UI_DE, es: UI_ES, tt: UI_TT }
 
 const norm = (s: string) => s.replace(/\s+/g, ' ').trim()
 
