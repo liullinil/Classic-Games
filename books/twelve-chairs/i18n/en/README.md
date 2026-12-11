@@ -367,7 +367,7 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | говорить «ты» | use the familiar ‘you’ (разметкой с подсказкой) |
 | Сухаревка; МУНИ | the Sukharevka; MUNI |
 | московские вокзалы | Kursk Station, Ryazan Station… (имя вокзала — с прописной; «станция Попасная» — Popasnaya Station) |
-| второй этаж | first floor (подсказка всегда одна: «по-британски этажи считают от ground floor — первого; второй этаж — first floor») |
+| второй этаж | first floor (подсказка всегда одна: «по-британски этажи считают от ground floor — первого; второй этаж — first floor»); другие этажи — по той же формуле на единицу меньше: «…; пятый этаж — fourth floor», «…; седьмой этаж — sixth floor»; первый этаж — ground floor |
 | Садовая-Спасская; Тверская; Камергерский; Красные ворота; Садовое кольцо | Sadovaya-Spasskaya Street; Tverskaya Street; Kamergersky Lane; the Red Gate; the Garden Ring |
 | общежитие имени Семашко | the Semashko Hostel |
 | пивная | beer hall |
@@ -411,6 +411,12 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | письмо отца Фёдора: водогрейня; личный стол; английский кепи; картузик; «Твой вечно муж» | hot-water shop; personnel desk; English cap; little peaked cap; Your ever husband |
 | «Хлебопродукт»; лабаз; мануфактура; ССПО; Азнефть | ‘Grain Products’; store; textiles; SSPO; Azneft |
 | рабочий связи; дачный пояс; «с лёгким паром» | linesman; dacha belt; I wish you a pleasant steam |
+| адресный стол; рогатка (заграждение); заградительные надписи | address bureau; trestle; prohibitory notices |
+| капельдинеры; форточки; плафоны | ushers; ventilation panes; ceiling lamps |
+| «тётка» (обращение); «девушка» (Остап о вдове) | missus; young lady |
+| «Изменщик!»; «Караул!» | ‘Deceiver!’; ‘Help!’ |
+| знойная дамочка | sultry little lady |
+| физкультурные сады; сборная Москвы; неликвидный фонд | the gardens of physical culture; Moscow select team; illiquid assets |
 | № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
 
 Новое сквозное слово, которого нет в таблице, — как решил, так и пиши одинаково по всей главе и упомяни в отчёте.
