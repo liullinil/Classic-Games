@@ -178,7 +178,7 @@ de: Der einstige {Proletarier der geistigen Arbeit|«пролетарий умс
 
 # говорит: Палаточник Прусис
 ru: — Позвольте, Андрей Иванович, в Москве, по данным последней переписи, больше двух миллионов жителей? Так, значит, нужно больше двух миллионов кисточек? Довольно оригинально.
-de: „Erlauben Sie, Andrei Iwanowitsch, Moskau hat doch nach den Angaben der letzten Volkszählung über zwei Millionen Einwohner? Dann braucht man also über zwei Millionen Pinsel? Reichlich originell.“
+de: „Erlauben Sie, Andrei Iwanowitsch, Moskau hat doch nach Angaben der letzten Volkszählung über zwei Millionen Einwohner? Dann braucht man also über zwei Millionen Pinsel? Reichlich originell.“
 
 ru: Разговор принимал горячие формы и черт знает до чего дошел бы, если б в конце Осыпной улицы не показался Ипполит Матвеевич.
 de: Das Gespräch {nahm hitzige Formen an|принимал горячие формы — annehmen}, und {weiß der Teufel|чёрт знает}, wohin es noch geführt hätte, wäre nicht am Ende der Ossypnaja-Straße Ippolit Matwejewitsch aufgetaucht.
@@ -242,7 +242,7 @@ ru: И как представители полиции, а впоследств
 de: Und wie sehr sich die Vertreter der Polizei und später der Miliz auch bemühten, die lästerliche Inschrift wurde {mit schöner Regelmäßigkeit|аккуратно (букв. «с прекрасной регулярностью»)} jeden Tag erneuert.
 
 ru: В деревянных с наружными ставнями домиках уже пели самовары. Был час ужина. Граждане не стали понапрасну терять время и разошлись. Подул ветер.
-de: In den hölzernen Häuschen mit den außen angebrachten Fensterläden sangen schon die Samoware. Es war die Stunde des Abendessens. Die Bürger verloren keine Zeit mehr unnütz und {gingen auseinander|разошлись — auseinandergehen}. Ein Wind {kam auf|подул — aufkommen}.
+de: In den hölzernen Häuschen mit den außen angebrachten Fensterläden sangen schon die Samoware. Es war die Stunde des Abendessens. Die Bürger wollten nicht länger unnütz Zeit verlieren und {gingen auseinander|разошлись — auseinandergehen}. Ein Wind {kam auf|подул — aufkommen}.
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · поздний вечер
@@ -282,7 +282,7 @@ de: Er dachte daran, dass er nun bei der {Hilfskasse|«касса взаимоп
 
 # кнопка «дальше»
 ru: Выйти на крыльцо
-de: Auf die Vortreppe
+de: Auf die Vortreppe treten
 
 ru: Чтобы рассеяться немного, Ипполит Матвеевич вышел на крыльцо.
 de: Um sich ein wenig zu zerstreuen, trat Ippolit Matwejewitsch auf die Vortreppe.
@@ -362,7 +362,7 @@ ru: Безенчук приложил палец к губам, показыва
 de: Besentschuk legte den Finger an die Lippen, {zum Zeichen|в знак (показывая этим)}, dass er alles verstand, {drehte sich um|повернулся — sich umdrehen} und zog, mit der Schirmmütze balancierend, aber dennoch schwankend, {von dannen|восвояси (старинное «прочь отсюда»)}. Erst jetzt bemerkte Ippolit Matwejewitsch, dass der Meister {sturzbetrunken|смертельно пьян} war.
 
 ru: На душе Ипполита Матвеевича снова стало необыкновенно гадостно. Он не представлял себе, как будет приходить в опустевшую, замусоренную квартиру.
-de: Ippolit Matwejewitsch wurde wieder ungewöhnlich scheußlich {zumute|на душе (так ему стало)}. Er konnte sich nicht vorstellen, wie er künftig in die verwaiste, verdreckte Wohnung heimkommen sollte.
+de: Dem Ippolit Matwejewitsch wurde wieder ungewöhnlich scheußlich {zumute|на душе (так ему стало)}. Er konnte sich nicht vorstellen, wie er künftig in die verwaiste, verdreckte Wohnung heimkommen sollte.
 
 ru: Ему казалось, что со смертью тещи исчезнут те маленькие удобства и привычки, которые он с усилиями создал себе после революции, похитившей у него большие удобства и широкие привычки.
 de: Ihm schien, dass mit dem Tod der Schwiegermutter jene kleinen Bequemlichkeiten und Gewohnheiten verschwinden würden, die er sich nach der Revolution mühsam geschaffen hatte – nach der Revolution, die ihm die großen Bequemlichkeiten und die großzügigen Gewohnheiten geraubt hatte.
@@ -450,7 +450,7 @@ ru: — Помню, отлично помню… Диван, дюжина сту
 de: „{Ich weiß noch|помню}, {ich weiß noch sehr gut|отлично помню} … Ein Diwan, ein Dutzend Stühle und ein rundes Tischchen auf sechs Beinen. Die Möbel waren vorzüglich, von Gambs … Aber {wie kommen Sie darauf|почему вы вспомнили? (букв. «как вы к этому пришли?»)}?“
 
 ru: Но Клавдия Ивановна не смогла ответить. Лицо ее медленно стало покрываться купоросным цветом. Захватило почему-то дух и у Ипполита Матвеевича.
-de: Doch Klawdija Iwanowna konnte nicht antworten. Ihr Gesicht begann sich langsam vitriolblau zu färben. Auch Ippolit Matwejewitsch {stockte|захватило (дух) — jemandem stockt der Atem} aus irgendeinem Grund {der Atem|дух — jemandem stockt der Atem}.
+de: Doch Klawdija Iwanowna konnte nicht antworten. Ihr Gesicht begann sich langsam vitriolblau zu färben. Auch dem Ippolit Matwejewitsch {stockte|захватило (дух) — jemandem stockt der Atem} aus irgendeinem Grund {der Atem|дух — jemandem stockt der Atem}.
 
 # подпись места
 ru: Старгород. Гостиная в особняке
@@ -514,10 +514,10 @@ de: „Ihre Brillanten!“, schrie er und erschrak über die Kraft seiner eigene
 
 # говорит: Клавдия Ивановна
 ru: — Как же было дать вам брильянты, когда вы пустили по ветру имение моей дочери? — спокойно и зло молвила старуха.
-de: „Wie hätte ich Ihnen die Brillanten geben sollen, wo Sie doch das Gut meiner Tochter {verschleudert haben|пустили по ветру (растратили)}?“, sprach die Alte ruhig und boshaft.
+de: „Wie hätte ich Ihnen die Brillanten geben sollen, wo Sie doch {das Gut|имение (das Gut — поместье, имение; мн. Güter)} meiner Tochter {verschleudert haben|пустили по ветру (растратили)}?“, sprach die Alte ruhig und boshaft.
 
 ru: Ипполит Матвеевич сел и сейчас же снова встал. Сердце его с шумом рассылало потоки крови по всему телу. В голове начало гудеть.
-de: Ippolit Matwejewitsch setzte sich und {stand sofort wieder auf|сейчас же снова встал — aufstehen}. Sein Herz verschickte geräuschvoll Ströme von Blut in den ganzen Körper. In seinem Kopf begann es zu dröhnen.
+de: Ippolit Matwejewitsch setzte sich und {stand sofort wieder auf|сейчас же снова встал — aufstehen}. Sein Herz verschickte geräuschvoll Ströme von Blut durch den ganzen Körper. In seinem Kopf begann es zu dröhnen.
 
 # говорит: Ипполит Матвеевич
 ru: — Но вы их вынули оттуда? Они здесь?
