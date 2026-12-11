@@ -60,12 +60,18 @@
    есть: книжка общая на всю книгу. Если она явно неверна — исправь и напиши об этом в отчёте.
 12. **Слова через дефис** (mother-in-law, pince-nez, close-cropped, pre-war, dapple-grey) — **только разметкой**:
    проверка делит слово по дефису, и «тёща» распалась бы на mother + in + law. Части, которые сами не слова
-   (pince, nez, pre, ti-ri-rim), в словарь не записывать. co-operative → `cooperative` (слитно — так тоже британское).
+   (pince, nez, pre, re, ti-ri-rim, обрывки заикания: w-w-well), в словарь не записывать. Числительные и сочетания,
+   где каждая часть — обычное слово со своей записью (twenty-one, bright-blue), — можно без разметки. co-operative → `cooperative` (слитно — так тоже британское).
 13. **Сокращение «существительное + ’s» вместо is** (`the coffin’s ready`) не употреблять — форма с ’s в словаре одна
    и занята притяжательной (Ostap’s); писать `is` полностью. С местоимениями (it’s, he’s, that’s) — можно.
-14. **Одиночные буквы и сокращения** — тоже слова: город N — `n = [имя]` (уже в словаре), «К», «№» — разметкой.
+14. **Одиночные буквы и сокращения** — тоже слова: город N — `n = [имя]` (уже в словаре), «К», «№» — разметкой;
+   инициалы (V. M.) — записью `v = [имя, инициал] …`; названия-сокращения (Stargiko) — `[имя, сокр.]`.
 15. **Реплика на несколько абзацев** — по-британски: в конце продолжающегося абзаца кавычка не закрывается,
-   новый абзац открывается ‘. Строка-кусок реплики (крылатая фраза) — тот же текст, без кавычек.
+   новый абзац открывается ‘. Если такую реплику прерывает выбор игрока — перед выбором кавычку закрыть.
+   Строка-кусок реплики (крылатая фраза) — тот же текст, без кавычек.
+16. **Заметки «как запомнить» общие на всю книгу**: заметку к лемме, у которой её ещё нет, пиши в свой
+   `notes/chNN.txt`, даже если лемма впервые появилась в словаре другой главы. Повторять зацепку, уже
+   использованную в другой заметке, не нужно.
 
 ### Передача имён
 
@@ -257,6 +263,30 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | страхкасса; касса взаимопомощи | health insurance office; mutual aid fund |
 | керосиновая лампа | paraffin lamp |
 | голубчик | my dear |
+| метки времени: утро / день / вечер / ночь | morning / day / evening / night |
+| «Лёд тронулся» — в вопросе и ответе | ‘Is the ice on the move?’ / ‘It’s on the move’ / ‘It isn’t on the move’ |
+| уездный предводитель команчей; Энди Таккер | District Marshal of the Comanches; Andy Tucker |
+| «мусье из Парижа»; «ключ от квартиры, где деньги лежат» | Mister from Paris; the key to the flat where the money is kept |
+| директор-учредитель концессии; главный руководитель работ; технический директор | founding director of the concession; chief manager of operations; technical director |
+| фельдмаршал; «товарищ фельдмаршал» | field marshal; ‘Comrade Field Marshal’ |
+| процент; лицевой счёт | per cent; personal account |
+| аптекарь (продавец) / провизор | the chemist / pharmacist |
+| липа (подделка) | fake |
+| орловский рысак; метис | Orlov trotter; crossbreed |
+| Малая Арнаутская | Malaya Arnautskaya Street |
+| битюги; чистильщик (сапог) | dray horses; bootblack |
+| губплан; Мельстрой; губернская земская управа | the Provincial Planning Commission; Mill Construction; the Provincial Zemstvo Board |
+| каланча | fire tower |
+| духовная особа; святой отец | man of the cloth; holy father |
+| «Да-с» | ‘Yes, sir’ |
+| Ерофеевский переулок; Перелешинский переулок; улица Маркса и Энгельса; Дровяная | Yerofeyev Lane; Pereleshinsky Lane; Marx and Engels Street; Drovyanaya Street |
+| пивная «Стенька Разин»; ресторан «Феникс» | the ‘Stenka Razin’ beer hall; the ‘Phoenix’ restaurant |
+| хам | boor |
+| кустарь-одиночка; кустари с мотором | lone artisan; artisans with motors |
+| слесарь-интеллигент | the intellectual locksmith |
+| Быстроупак; коммунхоз | Quickpack; municipal services office |
+| отделение милиции; «в район» | the militia station; to the district station |
+| мусорный ящик | dustbin |
 | № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
 
 Новое сквозное слово, которого нет в таблице, — как решил, так и пиши одинаково по всей главе и упомяни в отчёте.
