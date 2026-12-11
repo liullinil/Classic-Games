@@ -533,7 +533,7 @@ ru: Он делал это по заданиям юмористических ж
 en: He did it on assignment from humorous magazines.
 
 ru: На своих плечах он выносил ответственнейшие кампании, снабжал темами для рисунков и фельетонов большинство московских сатирических журналов.
-en: On his own shoulders he bore the most responsible campaigns, and he supplied most of the satirical magazines in Moscow with subjects for drawings and satirical sketches.
+en: On his own shoulders he bore the most responsible campaigns, and he supplied most of the satirical magazines in Moscow with subjects for drawings and comic sketches.
 
 # крылатая фраза (кусок строки)
 ru: Великие люди острят два раза в жизни.
@@ -1002,7 +1002,7 @@ ru: Эрнест Павлович подождал еще минуту, но к�
 en: Ernest Pavlovich waited another minute, but the tap was silent.
 
 ru: «Пусть хоть он воды принесет, — решил инженер, протирая глаза и медленно закипая, — а то черт знает что такое».
-en: ‘Let him at least bring some water,’ the engineer decided, rubbing his eyes and slowly {coming to the boil|закипая (come to the boil — закипать)}, ‘or else it’s {the very devil|«чёрт знает что такое» — безобразие}.’
+en: ‘Let him at least bring some water,’ the engineer decided, rubbing his eyes and slowly {coming to the boil|закипая (come to the boil — закипать)}, ‘as it is, it’s {the very devil|«чёрт знает что такое» — безобразие}.’
 
 # предмет для осмотра
 ru: Окно во двор
@@ -1265,7 +1265,7 @@ en: He had already turned onto the next flight of stairs
 
 # заголовок записи в книжке
 ru: Барышня с балетным чемоданчиком
-en: The young lady with the ballet case
+en: The young lady with the little ballet case
 
 ru: как вдруг дверной замок нижней квартиры выпалил и из квартиры вышла барышня с балетным чемоданчиком.
 en: when suddenly the door lock of the flat below {went off|выпалил (go off — выстрелить, сработать)} like a pistol and out of the flat came a young lady with a little ballet case.
