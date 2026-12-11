@@ -3,1070 +3,1070 @@
 
 # подпись места
 ru: У Дома народов
-en: 
+en: Outside {the House of the Peoples|«Дом народов» — огромное здание в Москве, набитое учреждениями и редакциями (прототип — московский Дворец труда, где была редакция «Гудка»)}
 
 # дата и время
 ru: Москва · Дом народов, утро
-en: 
+en: Moscow · the House of the Peoples, morning
 
 # заголовок записи в книжке
 ru: Вдова Грицацуева
 en: The Widow Gritsatsuyeva
 
 ru: Когда мадам Грицацуева покидала негостеприимный стан канцелярий,
-en: 
+en: As Madame Gritsatsuyeva was leaving the inhospitable camp of the chancelleries,
 
 # заголовок записи в книжке
 ru: Служащие самых скромных рангов
-en: 
+en: Employees of the humblest ranks
 
 ru: к Дому народов уже стекались служащие самых скромных рангов:
-en: 
+en: employees of the humblest ranks were already flocking to {the House of the Peoples|«Дом народов» — огромное здание в Москве, набитое учреждениями и редакциями (прототип — московский Дворец труда, где была редакция «Гудка»)}:
 
 ru: курьеры, входящие и исходящие барышни, сменные телефонистки, юные помощники счетоводов и бронеподростки.
-en: 
+en: couriers, {incoming and outgoing young ladies|«входящие и исходящие барышни» — конторские барышни, что регистрируют входящие и исходящие бумаги}, telephonists on shift, youthful assistant bookkeepers and {quota adolescents|«бронеподростки» — подростки, взятые на службу по «броне», обязательной квоте мест для молодёжи (слово звучит, как «бронепоезд»)}.
 
 # заголовок записи в книжке
 ru: Никифор Ляпис-Трубецкой
-en: 
+en: Nikifor Lyapis-Trubetskoy
 
 # крылатая фраза (кусок строки)
 ru: Очень молодой человек с бараньей прической и нескромным взглядом
-en: 
+en: A very young man with hair like a ram’s fleece and an immodest gaze
 
 ru: Среди них двигался Никифор Ляпис, очень молодой человек с бараньей прической и нескромным взглядом.
-en: 
+en: Among them moved Nikifor Lyapis, a very young man with hair like a ram’s fleece and an immodest gaze.
 
 # заголовок записи в книжке
 ru: Амбулатория
-en: 
+en: The outpatient clinic
 
 ru: Невежды, упрямцы и первичные посетители входили в Дом народов с главного подъезда.
-en: 
+en: Ignoramuses, obstinate folk and {first-time visitors|«первичные посетители» — пришедшие впервые (так говорят в поликлинике: первичный приём)} entered the House of the Peoples by the main entrance.
 
 # выбор игрока
 ru: Через амбулаторию
-en: 
+en: Through the outpatient clinic
 
 # выбор игрока
 ru: С главного подъезда, как все
-en: 
+en: By the main entrance, like everyone else
 
 # дописано для игры (не из романа)
 ru: Ляпис повернул было к главному подъезду, но вспомнил, что свои люди так не ходят.
-en: 
+en: Lyapis started towards the main entrance, but remembered that insiders don’t go in that way.
 
 # предмет для осмотра
 ru: Дверь амбулатории
-en: 
+en: The outpatient clinic door
 
 ru: Никифор Ляпис проник в здание через амбулаторию.
-en: 
+en: Nikifor Lyapis slipped into the building through the outpatient clinic.
 
 # заголовок записи в книжке
 ru: Ведомственные журналы
-en: 
+en: Departmental journals
 
 ru: В Доме народов он был своим человеком и знал кратчайшие пути к оазисам, где брызжут светлые ключи гонорара под широколиственной сенью ведомственных журналов.
-en: 
+en: In the House of the Peoples he was an insider and knew the shortest routes to the oases where bright springs of honoraria gush beneath the {broad-leaved|широколиственный} canopy of departmental journals.
 
 # выбор игрока
 ru: Прежде всего — в буфет
-en: 
+en: First of all — to the buffet
 
 # выбор игрока
 ru: Сразу по редакциям
-en: 
+en: Straight round the editorial offices
 
 # дописано для игры (не из романа)
 ru: Ляпис повернул было прямо к лестнице, но ноги сами понесли его в буфет.
-en: 
+en: Lyapis was about to head straight for the stairs, but his legs carried him to the buffet {of their own accord|сами собой (of one’s own accord — по своей воле)}.
 
 # подпись места · заголовок записи в книжке
 ru: Буфет Дома народов
-en: 
+en: The buffet of the House of the Peoples
 
 ru: Прежде всего Никифор Ляпис пошел в буфет.
-en: 
+en: First of all Nikifor Lyapis went to the buffet.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Никелированная касса
-en: 
+en: {Nickel-plated|никелированный} {cash register|касса (кассовый аппарат)}
 
 ru: Никелированная касса сыграла матчиш и выбросила три чека.
-en: 
+en: The {nickel-plated|никелированный} {cash register|касса (кассовый аппарат)} played a {maxixe|«матчиш» — бразильский танец (порт. maxixe), модный в начале XX века} and threw out three chits.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Варенец
-en: 
+en: Varenets
 
 ru: Никифор съел варенец, вскрыв запечатанный бумагой стакан,
-en: 
+en: Nikifor ate a varenets, breaking the paper seal on the glass,
 
 # предмет для осмотра
 ru: Пирожное
-en: 
+en: Cake
 
 # заголовок записи в книжке
 ru: Кремовое пирожное
-en: 
+en: Cream cake
 
 # крылатая фраза (кусок строки)
 ru: Кремовое пирожное, похожее на клумбочку
-en: 
+en: A cream cake that looked like a little flower bed
 
 ru: и кремовое пирожное, похожее на клумбочку.
-en: 
+en: and a cream cake that looked like a little flower bed.
 
 ru: Все это он запил чаем.
-en: 
+en: He {washed it all down|запил всё это (wash down — запивать)} with tea.
 
 ru: Потом Ляпис неторопливо стал обходить свои владения.
-en: 
+en: Then Lyapis began an unhurried tour of his domains.
 
 # заголовок записи в книжке
 ru: «Герасим и Муму»
-en: 
+en: ‘Gerasim and Mumu’
 
 # заголовок записи в книжке
 ru: «Гигроскопический вестник»
-en: 
+en: ‘The Hygroscopic Herald’
 
 # подпись места
 ru: Пятый этаж Дома народов
-en: 
+en: The {fourth floor|«пятый этаж»: по-британски этажи считают от ground floor — первого, поэтому пятый этаж — fourth floor} of the House of the Peoples
 
 ru: Первый визит он сделал в редакцию ежемесячного охотничьего журнала «Герасим и Муму».
-en: 
+en: He {paid his first call|сделал первый визит (pay a call — нанести визит)} at the editorial office of the monthly hunting magazine ‘Gerasim and Mumu’.
 
 # заголовок записи в книжке
 ru: Наперников
-en: 
+en: Napernikov
 
 ru: Товарища Наперникова еще не было,
-en: 
+en: Comrade Napernikov was not in yet,
 
 # выбор игрока
 ru: Идти в «Гигроскопический вестник»
-en: 
+en: Go to ‘The Hygroscopic Herald’
 
 # выбор игрока
 ru: Подождать Наперникова
-en: 
+en: Wait for Napernikov
 
 # дописано для игры (не из романа)
 ru: Ляпис постоял было у пустой конторки, но Наперников не шел.
-en: 
+en: Lyapis lingered by the empty desk for a while, but Napernikov did not come.
 
 ru: и Никифор Ляпис двинулся в «Гигроскопический вестник», еженедельный рупор, посредством которого работники фармации общались с внешним миром.
-en: 
+en: and Nikifor Lyapis moved on to ‘The Hygroscopic Herald’, the weekly mouthpiece {by means of which|посредством которого (by means of — посредством)} pharmacy workers communicated with the outside world.
 
 # крылатая фраза (кусок строки)
 ru: Доброе утро. Написал замечательные стихи.
-en: 
+en: Good morning. I’ve written some marvellous verse.
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Доброе утро, — сказал Никифор. — Написал замечательные стихи.
-en: 
+en: ‘Good morning,’ said Nikifor. ‘I’ve written some marvellous verse.’
 
 # заголовок записи в книжке
 ru: Начальник литстранички
-en: 
+en: Head of the Literary Page
 
 # говорит: Начальник литстранички
 ru: — О чем? — спросил начальник литстранички. — На какую тему? Ведь вы же знаете, Трубецкой, что у нас журнал…
-en: 
+en: ‘What about?’ asked the head of the literary page. ‘On what subject? You know perfectly well, Trubetskoy, that our magazine is…’
 
 ru: Начальник для более тонкого определения сущности «Гигроскопического вестника» пошевелил пальцами.
-en: 
+en: To define the essence of ‘The Hygroscopic Herald’ more subtly, the chief wiggled his fingers.
 
 # выбор игрока
 ru: Предложить «Балладу о гангрене»
-en: 
+en: Offer ‘The Ballad of Gangrene’
 
 # выбор игрока
 ru: Прочесть что-нибудь лирическое
-en: 
+en: Recite something lyrical
 
 # дописано для игры (не из романа)
 ru: Ляпис начал было про луну над прудом, но начальник снова пошевелил пальцами.
-en: 
+en: Lyapis began something about the moon over a pond, but the chief wiggled his fingers again.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Брюки из белой рогожи
-en: 
+en: Trousers of white hopsack
 
 ru: Трубецкой-Ляпис посмотрел на свои брюки из белой рогожи, отклонил корпус назад и певуче сказал:
-en: 
+en: Trubetskoy-Lyapis looked at his trousers of white hopsack, {leaned back|откинулся назад (lean back — откинуться)} from the waist and said in a lilting voice:
 
 # крылатая фраза (кусок строки) · заголовок записи в книжке
 ru: «Баллада о гангрене»
-en: 
+en: ‘The Ballad of Gangrene’
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — «Баллада о гангрене».
-en: 
+en: ‘“The Ballad of Gangrene”.’
 
 # говорит: Начальник литстранички
 ru: — Это интересно, — заметила гигроскопическая персона. — Давно пора в популярной форме проводить идеи профилактики.
-en: 
+en: ‘That’s interesting,’ remarked the hygroscopic personage. ‘{It’s high time|давно пора (high time — самое время)} the ideas of prophylaxis were promoted in popular form.’
 
 ru: Ляпис немедленно задекламировал:
-en: 
+en: Lyapis at once began to declaim:
 
 # крылатая фраза (кусок строки)
 ru: Страдал Гаврила от гангрены, Гаврила от гангрены слег…
-en: 
+en: Gavrila suffered from the gangrene, Gavrila {took to bed|слёг (take to one’s bed — слечь)} with gangrene…
 
 # стихи: строки через « / »
 ru: Страдал Гаврила от гангрены, / Гаврила от гангрены слег…
-en: 
+en: Gavrila suffered from the gangrene, / Gavrila {took to bed|слёг (take to one’s bed — слечь)} with gangrene…
 
 ru: Дальше тем же молодецким четырехстопным ямбом рассказывалось о Гавриле, который по темноте своей не пошел вовремя в аптеку и погиб из-за того, что не смазал ранку йодом.
-en: 
+en: What followed, in the same dashing iambic tetrameter, was the tale of Gavrila, who, benighted as he was, failed to go to the chemist’s in time and perished because he had not dabbed iodine on a small cut.
 
 # говорит: Начальник литстранички
 ru: — Вы делаете успехи, Трубецкой, — одобрил редактор, — но хотелось бы еще больше… Вы понимаете?
-en: 
+en: ‘You’re making progress, Trubetskoy,’ the editor said approvingly, ‘but one would like still more… You understand?’
 
 ru: Он задвигал пальцами, но страшную балладу взял, обещав уплатить во вторник.
-en: 
+en: He started wiggling his fingers, but took the dreadful ballad, promising to pay on Tuesday.
 
 # заголовок записи в книжке
 ru: «Будни морзиста»
-en: 
+en: ‘A Telegraphist’s Working Days’
 
 ru: В журнале «Будни морзиста» Ляписа встретили гостеприимно.
-en: 
+en: At ‘A Telegraphist’s Working Days’ Lyapis was given a hospitable welcome.
 
 # крылатая фраза (кусок строки)
 ru: Только — быт, быт, быт. Никакой лирики.
-en: 
+en: Only — daily life, daily life, daily life. Nothing lyrical.
 
 # говорит: «Будни морзиста»
 ru: — Хорошо, что вы пришли, Трубецкой. Нам как раз нужны стихи. Только — быт, быт, быт. Никакой лирики.
-en: 
+en: ‘It’s good that you’ve come, Trubetskoy. Verse is just what we need. Only — daily life, daily life, daily life. Nothing lyrical.
 
 # говорит: «Будни морзиста»
 ru: Слышите, Трубецкой? Что-нибудь из жизни потельработников и вместе с тем, вы понимаете?..
-en: 
+en: ‘Do you hear, Trubetskoy? Something from the life of {post and telegraph workers|«потельработники» — работники почты и телеграфа (советское сокращение)}, and at the same time — you understand?…’
 
 # выбор игрока
 ru: Выдать готового Гаврилу за быт потельработников
-en: 
+en: {Pass off|выдать (pass off as — выдавать за)} a {ready-made|готовый} Gavrila as the daily life of {post and telegraph workers|«потельработники» — работники почты и телеграфа (советское сокращение)}
 
 # выбор игрока
 ru: Признаться, что о связистах не писал
-en: 
+en: Admit you’ve never written about {communications workers|«связисты» — работники связи: почты, телеграфа, телефона}
 
 # дописано для игры (не из романа)
 ru: Ляпис открыл было рот, чтобы признаться, но вовремя вспомнил про почтальона.
-en: 
+en: Lyapis opened his mouth to confess, but remembered the postman just in time.
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Вчера я именно задумался над бытом потельработников. И у меня вылилась такая поэма. Называется: «Последнее письмо». Вот…
-en: 
+en: ‘Only yesterday I was pondering precisely the daily life of {post and telegraph workers|«потельработники» — работники почты и телеграфа (советское сокращение)}. And a poem just poured out of me. It’s called “The Last Letter”. Here it is…’
 
 # заголовок записи в книжке
 ru: «Последнее письмо»
-en: 
+en: ‘The Last Letter’
 
 # крылатая фраза (кусок строки)
 ru: Служил Гаврила почтальоном, Гаврила письма разносил…
-en: 
+en: Gavrila served as a postman, Gavrila {carried letters round|письма разносил (carry round — разносить)}…
 
 # стихи: строки через « / »
 ru: Служил Гаврила почтальоном, / Гаврила письма разносил…
-en: 
+en: Gavrila served as a postman, / Gavrila {carried letters round|письма разносил (carry round — разносить)}…
 
 ru: История о Гавриле была заключена в семьдесят две строки.
-en: 
+en: The story of Gavrila {ran to|составила (run to — доходить до: о длине, сумме)} seventy-two lines.
 
 ru: В конце стихотворения письмоносец Гаврила, сраженный пулей фашиста, все же доставляет письмо по адресу.
-en: 
+en: At the end of the poem the {letter-carrier|письмоносец (старое название почтальона)} Gavrila, {struck down|сражённый (strike down — сразить)} by a fascist’s bullet, nevertheless delivers the letter to its address.
 
 # говорит: «Будни морзиста»
 ru: — Где же происходило дело? — спросили Ляписа.
-en: 
+en: ‘And where did the action {take place|происходить (take place — происходить, иметь место)}?’ they asked Lyapis.
 
 ru: Вопрос был законный.
-en: 
+en: The question was a legitimate one.
 
 ru: В СССР нет фашистов, за границей нет Гаврил, членов союза работников связи.
-en: 
+en: In the USSR there are no fascists, and abroad there are no Gavrilas who are members of the Union of Communications Workers.
 
 # крылатая фраза (кусок строки)
 ru: Дело происходит, конечно, у нас, а фашист переодетый.
-en: 
+en: The action {takes place|происходит (take place — происходить)} here at home, of course, and the fascist is {in disguise|переодетый; замаскированный}.
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — В чем дело? — сказал Ляпис. — Дело происходит, конечно, у нас, а фашист переодетый.
-en: 
+en: ‘What’s the matter?’ said Lyapis. ‘The action {takes place|происходит (take place — происходить)} here at home, of course, and the fascist is {in disguise|переодетый; замаскированный}.’
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — В чем дело?
-en: 
+en: ‘What’s the matter?’
 
 # говорит: «Будни морзиста»
 ru: — Знаете, Трубецкой, напишите лучше нам о радиостанции.
-en: 
+en: ‘{You know what|знаете что}, Trubetskoy, you’d better write us something about a radio station.’
 
 # выбор игрока
 ru: Стоять за почтальона
-en: 
+en: {Stand up for|заступиться за; отстоять} the postman
 
 # выбор игрока
 ru: Взяться за радиостанцию
-en: 
+en: {Take on|взяться за} the radio station
 
 # дописано для игры (не из романа)
 ru: Ляпис прикинул было, как пристроить Гаврилу на радиостанцию, но почтальон был уже написан.
-en: 
+en: Lyapis started to {work out|прикинуть; сообразить (work out — придумать, рассчитать)} how to find Gavrila a job at a radio station, but the postman had already been written.
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — А почему вы не хотите почтальона?
-en: 
+en: ‘But why don’t you want the postman?’
 
 # крылатая фраза (кусок строки)
 ru: Пусть полежит. Мы его берем условно.
-en: 
+en: Let it lie here for a while. We’re taking it provisionally.
 
 # говорит: «Будни морзиста»
 ru: — Пусть полежит. Мы его берем условно.
-en: 
+en: ‘Let it lie here for a while. We’re taking it provisionally.’
 
 ru: Погрустневший Никифор Ляпис-Трубецкой пошел снова в «Герасим и Муму».
-en: 
+en: Somewhat saddened, Nikifor Lyapis-Trubetskoy went back to ‘Gerasim and Mumu’.
 
 ru: Наперников уже сидел за своей конторкой.
-en: 
+en: Napernikov was already sitting at his desk.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Портрет Тургенева
-en: 
+en: Portrait of Turgenev
 
 ru: На стене висел сильно увеличенный портрет Тургенева, в пенсне, болотных сапогах и с двустволкой наперевес.
-en: 
+en: On the wall hung a greatly enlarged portrait of Turgenev in a {pince-nez|пенсне (франц. pince-nez — «щиплет нос»)} and waders, with a {double-barrelled|двуствольный} gun {at the ready|наперевес; наготове}.
 
 # заголовок записи в книжке
 ru: Стихотворец из пригорода
-en: 
+en: A Versifier from the Suburbs
 
 ru: Рядом с Наперниковым стоял конкурент Ляписа — стихотворец из пригорода.
-en: 
+en: Beside Napernikov stood Lyapis’s competitor — a versifier from the suburbs.
 
 # заголовок записи в книжке
 ru: «Молитва браконьера»
-en: 
+en: ‘The Poacher’s Prayer’
 
 ru: Началась старая песня о Гавриле, но уже с охотничьим уклоном.
-en: 
+en: Then began {the same old song|«старая песня» — всё то же самое, давно знакомое} about Gavrila, but now with a hunting slant.
 
 ru: Творение шло под названием: «Молитва браконьера».
-en: 
+en: The creation {went under the title|шло под названием (go under — называться)} ‘The Poacher’s Prayer’.
 
 # крылатая фраза (кусок строки)
 ru: Гаврила ждал в засаде зайца, Гаврила зайца подстрелил…
-en: 
+en: Gavrila {lay in wait for|ждал в засаде (lie in wait for — подстерегать)} a hare, Gavrila {shot and bagged|подстрелил (bag — добыть на охоте)} the hare…
 
 # стихи: строки через « / »
 ru: Гаврила ждал в засаде зайца, / Гаврила зайца подстрелил…
-en: 
+en: Gavrila {lay in wait for|ждал в засаде (lie in wait for — подстерегать)} a hare, / Gavrila {shot and bagged|подстрелил (bag — добыть на охоте)} the hare…
 
 # заголовок записи в книжке
 ru: Энтих
-en: 
+en: Entikh
 
 # говорит: Наперников
 ru: — Очень хорошо! — сказал добрый Наперников. — Вы, Трубецкой, в этом стихотворении превзошли самого Энтиха.
-en: 
+en: ‘Very good!’ said the kindly Napernikov. ‘In this poem, Trubetskoy, you have surpassed Entikh himself.
 
 # говорит: Наперников
 ru: Только нужно кое-что исправить. Первое — выкиньте с корнем «молитву».
-en: 
+en: ‘Only one or two things need correcting. First — throw out the “prayer”, {root and branch|с корнем, начисто (букв. «корень и ветвь»)}.’
 
 # выбор игрока
 ru: Выкинуть «молитву»
-en: 
+en: Throw out the ‘prayer’
 
 # выбор игрока
 ru: Отстоять название
-en: 
+en: Defend the title
 
 # дописано для игры (не из романа)
 ru: Ляпис заикнулся было о названии, но добрый Наперников уже правил рукопись.
-en: 
+en: Lyapis ventured a word about the title, but the kindly Napernikov was already correcting the manuscript.
 
 # крылатая фраза (кусок строки)
 ru: И зайца, — сказал конкурент.
-en: 
+en: ‘And the hare,’ said the competitor.
 
 # говорит: Стихотворец из пригорода
 ru: — И зайца, — сказал конкурент.
-en: 
+en: ‘And the hare,’ said the competitor.
 
 # говорит: Наперников
 ru: — Почему же зайца? — удивился Наперников.
-en: 
+en: ‘Why the hare?’ asked Napernikov in surprise.
 
 # крылатая фраза (кусок строки)
 ru: Потому что не сезон.
-en: 
+en: Because it’s {out of season|не сезон (охота запрещена)}.
 
 # говорит: Стихотворец из пригорода
 ru: — Потому что не сезон.
-en: 
+en: ‘Because it’s {out of season|не сезон (охота запрещена)}.’
 
 # говорит: Наперников
 ru: — Слышите, Трубецкой, измените и зайца.
-en: 
+en: ‘Do you hear, Trubetskoy? Change the hare as well.’
 
 # выбор игрока
 ru: Заменить зайцев бекасами
-en: 
+en: Replace the hares with snipe
 
 # выбор игрока
 ru: Заспорить с конкурентом
-en: 
+en: Argue with the competitor
 
 # дописано для игры (не из романа)
 ru: Ляпис покосился было на стихотворца из пригорода, но спорить при Наперникове не стал.
-en: 
+en: Lyapis {shot a sidelong glance at|покосился на} the versifier from the suburbs, but decided not to argue {in front of|при; перед (in front of — перед, впереди)} Napernikov.
 
 ru: Поэма в преображенном виде носила название: «Урок браконьеру», а зайцы были заменены бекасами.
-en: 
+en: In its transfigured form the poem bore the title ‘A Lesson to the Poacher’, and the hares had been replaced by snipe.
 
 ru: Потом оказалось, что бекасов летом тоже не стреляют.
-en: 
+en: Then {it turned out|оказалось (turn out — оказаться)} that snipe are not shot in summer either.
 
 ru: В окончательной форме стихи читались:
-en: 
+en: In their final form the verses read:
 
 # крылатая фраза (кусок строки)
 ru: Гаврила ждал в засаде птицу. Гаврила птицу подстрелил…
-en: 
+en: Gavrila {lay in wait for|ждал в засаде (lie in wait for — подстерегать)} a bird. Gavrila {shot and bagged|подстрелил (bag — добыть на охоте)} the bird…
 
 # стихи: строки через « / »
 ru: Гаврила ждал в засаде птицу. / Гаврила птицу подстрелил… / и т. д.
-en: 
+en: Gavrila {lay in wait for|ждал в засаде (lie in wait for — подстерегать)} a bird. / Gavrila {shot and bagged|подстрелил (bag — добыть на охоте)} the bird… / etc.
 
 # дата и время
 ru: Москва · Дом народов, день
-en: 
+en: Moscow · the House of the Peoples, day
 
 ru: После завтрака в столовой Ляпис снова принялся за работу.
-en: 
+en: After lunch in the canteen Lyapis {got down to work|принялся за работу (get down to — приняться за)} again.
 
 # заголовок записи в книжке
 ru: Многоликий Гаврила
-en: 
+en: The {many-faced|многоликий} Gavrila
 
 # крылатая фраза (кусок строки)
 ru: Белые брюки мелькали в темноте коридоров.
-en: 
+en: White trousers flickered in the darkness of the corridors.
 
 ru: Он входил в редакции и продавал многоликого Гаврилу.
-en: 
+en: He {called at|заходил в (call at — зайти, заглянуть)} editorial offices and sold the {many-faced|многоликий} Gavrila.
 
 # заголовок записи в книжке
 ru: «Кооперативная флейта»
-en: 
+en: ‘The Cooperative Flute’
 
 ru: В «Кооперативную флейту» Гаврила был сдан под названием «Эолова флейта».
-en: 
+en: Gavrila was delivered to ‘The Cooperative Flute’ under the title ‘The Aeolian Flute’.
 
 # крылатая фраза (кусок строки)
 ru: Служил Гаврила за прилавком. Гаврила флейтой торговал…
-en: 
+en: Gavrila served behind a counter. Gavrila {traded in the flute|флейтой торговал (trade in — торговать чем-либо)}…
 
 # стихи: строки через « / »
 ru: Служил Гаврила за прилавком. / Гаврила флейтой торговал…
-en: 
+en: Gavrila served behind a counter. / Gavrila {traded in the flute|флейтой торговал (trade in — торговать чем-либо)}…
 
 # заголовок записи в книжке
 ru: «Лес, как он есть»
-en: 
+en: ‘The Forest as It Is’
 
 ru: Простаки из толстого журнала «Лес, как он есть» купили у Ляписа небольшую поэму «На опушке».
-en: 
+en: The simpletons from the {thick journal|«толстый журнал» — солидный литературный ежемесячник} ‘The Forest as It Is’ bought from Lyapis a short poem, ‘At the Edge of the Wood’.
 
 ru: Начиналась она так:
-en: 
+en: It began like this:
 
 # крылатая фраза (кусок строки)
 ru: Гаврила шел кудрявым лесом, Бамбук Гаврила порубал…
-en: 
+en: Gavrila walked through {curly forest|«кудрявый лес» — поэтический штамп: густой, пышный лес}, Bamboo Gavrila {hacked away|порубал (hack away — рубить, кромсать)}…
 
 # стихи: строки через « / »
 ru: Гаврила шел кудрявым лесом, / Бамбук Гаврила порубал…
-en: 
+en: Gavrila walked through {curly forest|«кудрявый лес» — поэтический штамп: густой, пышный лес}, / Bamboo Gavrila {hacked away|порубал (hack away — рубить, кромсать)}…
 
 # заголовок записи в книжке
 ru: «Работник булки»
-en: 
+en: ‘The Bun Worker’
 
 ru: Последний за этот день Гаврила занимался хлебопечением.
-en: 
+en: The last Gavrila of that day was engaged in baking bread.
 
 ru: Ему нашлось место в редакции «Работника булки».
-en: 
+en: A place was found for him in the editorial office of ‘The Bun Worker’.
 
 ru: Поэма носила длинное и грустное название: «О хлебе, качестве продукции и о любимой».
-en: 
+en: The poem bore a long and melancholy title: ‘On Bread, the Quality of Output and on the Beloved’.
 
 # заголовок записи в книжке
 ru: Хина Члек
-en: 
+en: Khina Chlek
 
 ru: Поэма посвящалась загадочной Хине Члек.
-en: 
+en: The poem was dedicated to the mysterious Khina Chlek.
 
 ru: Начало было по-прежнему эпическим:
-en: 
+en: The {opening|начало; зачин (opening — открытие; начало)} was as epic as ever:
 
 # крылатая фраза (кусок строки)
 ru: Служил Гаврила хлебопеком, Гаврила булку испекал…
-en: 
+en: Gavrila served as a baker, Gavrila {did bake up|«испекал» — неуклюжая форма Ляписа (правильно «пёк» или «испёк»); по-английски тоже неуклюже: did bake — стихотворная «затычка» для размера} a bun…
 
 # стихи: строки через « / »
 ru: Служил Гаврила хлебопеком, / Гаврила булку испекал…
-en: 
+en: Gavrila served as a baker, / Gavrila {did bake up|«испекал» — неуклюжая форма Ляписа (правильно «пёк» или «испёк»); по-английски тоже неуклюже: did bake — стихотворная «затычка» для размера} a bun…
 
 # выбор игрока
 ru: Уступить посвящение
-en: 
+en: {Give up|уступить; отказаться от} the dedication
 
 # выбор игрока
 ru: Стоять за Хину Члек
-en: 
+en: {Stand up for|заступиться за; отстоять} Khina Chlek
 
 # дописано для игры (не из романа)
 ru: Ляпис встал было на защиту Хины Члек, но редактор «Работника булки» был неумолим.
-en: 
+en: Lyapis rose in defence of Khina Chlek, but the editor of ‘The Bun Worker’ was implacable.
 
 ru: Посвящение, после деликатной борьбы, выкинули.
-en: 
+en: The dedication, after a delicate struggle, was {thrown out|выкинуто (throw out — выбросить)}.
 
 ru: Самое печальное было то, что Ляпису денег нигде не дали.
-en: 
+en: The saddest part was that nowhere had Lyapis been given any money.
 
 ru: Одни обещали дать во вторник, другие — в четверг или пятницу — через две недели.
-en: 
+en: Some promised to pay on Tuesday, others — on Thursday or Friday in a fortnight’s time.
 
 # выбор игрока
 ru: Занять в стане врагов
-en: 
+en: Borrow in the enemy camp
 
 # выбор игрока
 ru: Дотянуть до вторника
-en: 
+en: {Hold out|продержаться; дотянуть} till Tuesday
 
 # дописано для игры (не из романа)
 ru: Ляпис прикинул было, как дотянуть до вторника, но до вторника было далеко.
-en: 
+en: Lyapis tried to {work out|прикинуть; сообразить (work out — придумать, рассчитать)} how to {hold out|продержаться; дотянуть} till Tuesday, but Tuesday was a long way off.
 
 ru: Пришлось идти занимать деньги в стан врагов — туда, где Ляписа никогда не печатали.
-en: 
+en: He had to go into the enemy camp to borrow money — to the place where Lyapis had never been published.
 
 ru: Ляпис спустился с пятого этажа на второй
-en: 
+en: Lyapis went down from the {fourth floor|«пятый этаж»: по-британски этажи считают от ground floor — первого, поэтому пятый этаж — fourth floor} to the {first|по-британски этажи считают от ground floor — первого; второй этаж — first floor}
 
 # подпись места · заголовок записи в книжке
 ru: Редакция газеты «Станок»
-en: 
+en: The editorial office of ‘The Lathe’
 
 # дата и время
 ru: Москва · редакция «Станка», день
-en: 
+en: Moscow · the editorial office of ‘The Lathe’, day
 
 ru: и вошел в секретариат «Станка».
-en: 
+en: and went into the secretariat of ‘The Lathe’.
 
 # заголовок записи в книжке
 ru: Репортер Персицкий
-en: 
+en: Persitsky the reporter
 
 ru: На его несчастье, он сразу же столкнулся с работягой Персицким.
-en: 
+en: Unluckily for him, he at once {ran into|столкнулся с (run into — налететь на, наткнуться на)} that workhorse Persitsky.
 
 # крылатая фраза (кусок строки)
 ru: Ляпсус!
-en: 
+en: Lyapsus!
 
 # говорит: Персицкий
 ru: — А! — воскликнул Персицкий. — Ляпсус!
-en: 
+en: ‘Ah!’ exclaimed Persitsky. ‘Lyapsus!’
 
 # выбор игрока
 ru: Просить в долг
-en: 
+en: Ask for a loan
 
 # выбор игрока
 ru: Повернуть обратно
-en: 
+en: Turn back
 
 # дописано для игры (не из романа)
 ru: Ляпис повернулся было к двери, но в кармане не было даже на трамвай.
-en: 
+en: Lyapis turned towards the door, but he hadn’t even got the tram fare in his pocket.
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Слушайте, — сказал Никифор Ляпис, понижая голос, — дайте три рубля. Мне «Герасим и Муму» должен кучу денег.
-en: 
+en: ‘Listen,’ said Nikifor Lyapis, lowering his voice, ‘{let me have|дайте (let me have — дайте мне, одолжите)} three roubles. “Gerasim and Mumu” owes me a heap of money.’
 
 # говорит: Персицкий
 ru: — Полтинник я вам дам. Подождите. Я сейчас приду.
-en: 
+en: ‘A fifty-kopeck piece I’ll give you. Wait here. I’ll be back in a moment.’
 
 # выбор игрока
 ru: Привести сотрудников
-en: 
+en: Fetch the staff
 
 # выбор игрока
 ru: Просто дать полтинник
-en: 
+en: Just give him the fifty-kopeck piece
 
 # дописано для игры (не из романа)
 ru: Персицкий сунул было руку в карман за полтинником, но такое представление жалко было давать без публики.
-en: 
+en: Persitsky put his hand into his pocket for a fifty-kopeck piece, but it seemed a pity to give such a show without an audience.
 
 # заголовок записи в книжке
 ru: Сотрудники «Станка»
-en: 
+en: The staff of ‘The Lathe’
 
 ru: И Персицкий вернулся, приведя с собой десяток сотрудников «Станка».
-en: 
+en: And Persitsky came back, bringing with him some ten members of the staff of ‘The Lathe’.
 
 ru: Завязался общий разговор.
-en: 
+en: A general conversation ensued.
 
 # говорит: Персицкий
 ru: — Ну, как торговали? — спрашивал Персицкий.
-en: 
+en: ‘Well, how was business?’ Persitsky asked.
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Написал замечательные стихи!
-en: 
+en: ‘I’ve written some marvellous verse!’
 
 # крылатая фраза (кусок строки)
 ru: «Пахал Гаврила спозаранку, Гаврила плуг свой обожал»
-en: 
+en: ‘Gavrila ploughed {at break of day|спозаранку, на рассвете}, Gavrila {doted on|обожал (dote on — души не чаять в)} his plough’
 
 # говорит: Персицкий
 ru: — Про Гаврилу? Что-нибудь крестьянское? «Пахал Гаврила спозаранку, Гаврила плуг свой обожал»?
-en: 
+en: ‘About Gavrila? Something on a peasant theme? “Gavrila ploughed {at break of day|спозаранку, на рассвете}, Gavrila {doted on|обожал (dote on — души не чаять в)} his plough”?’
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Что Гаврила! Ведь это же халтура! — защищался Ляпис. — Я написал о Кавказе.
-en: 
+en: ‘{Never mind|при чём тут; что там (never mind — неважно, не в том дело)} Gavrila! Why, that’s just {hack work|халтура — работа кое-как, ради денег}!’ Lyapis defended himself. ‘I’ve written about the Caucasus.’
 
 # говорит: Персицкий
 ru: — А вы были на Кавказе?
-en: 
+en: ‘And have you been to the Caucasus?’
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Через две недели поеду.
-en: 
+en: ‘I’m going in a fortnight.’
 
 # заголовок записи в книжке
 ru: Шакалы «в форме змеи»
-en: 
+en: Jackals ‘shaped like a snake’
 
 # крылатая фраза (кусок строки)
 ru: А вы не боитесь, Ляпсус? Там же шакалы!
-en: 
+en: Aren’t you afraid, Lyapsus? There are jackals there!
 
 # говорит: Персицкий
 ru: — А вы не боитесь, Ляпсус? Там же шакалы!
-en: 
+en: ‘Aren’t you afraid, Lyapsus? There are jackals there!’
 
 # крылатая фраза (кусок строки)
 ru: Очень меня это пугает! Они же на Кавказе не ядовитые!
-en: 
+en: {As if that frightens me|«Очень меня это пугает!» — с иронией: ничуть не пугает (as if — как будто)}! Why, in the Caucasus they aren’t poisonous!
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Очень меня это пугает! Они же на Кавказе не ядовитые!
-en: 
+en: ‘{As if that frightens me|«Очень меня это пугает!» — с иронией: ничуть не пугает (as if — как будто)}! Why, in the Caucasus they aren’t poisonous!’
 
 ru: После этого ответа все насторожились.
-en: 
+en: After this answer everyone {pricked up their ears|насторожились (prick up one’s ears — навострить уши)}.
 
 # говорит: Персицкий
 ru: — Скажите, Ляпсус, — спросил Персицкий, — какие, по-вашему, шакалы?
-en: 
+en: ‘Tell me, Lyapsus,’ asked Persitsky, ‘what are jackals like, in your opinion?’
 
 # выбор игрока
 ru: Отмахнуться
-en: 
+en: {Brush him off|отмахнуться от него (brush off — отмахнуться)}
 
 # выбор игрока
 ru: Признаться, что не знает
-en: 
+en: Admit you don’t know
 
 # дописано для игры (не из романа)
 ru: Ляпис хотел было признаться, но на него смотрела вся редакция.
-en: 
+en: Lyapis was about to confess, but the whole editorial office was looking at him.
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Да знаю я, отстаньте!
-en: 
+en: ‘Of course I know, leave me alone!’
 
 # говорит: Персицкий
 ru: — Ну, скажите, если знаете!
-en: 
+en: ‘Well, tell us, if you know!’
 
 # крылатая фраза (кусок строки)
 ru: В форме змеи.
-en: 
+en: Shaped like a snake.
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Ну, такие… В форме змеи.
-en: 
+en: ‘Well, they’re {sort of|вроде; такие (sort of — вроде как)}… Shaped like a snake.’
 
 # крылатая фраза (кусок строки)
 ru: По-вашему, ведь седло дикой козы подается к столу вместе со стременами.
-en: 
+en: According to you, a {saddle of wild goat|«седло дикой козы» — блюдо: спинная часть туши (как saddle of lamb — седло барашка); у Ляписа оно, как конское, — со стременами} is served at table {complete with|вместе с; в комплекте с} stirrups.
 
 # говорит: Персицкий
 ru: — Да, да, вы правы, как всегда. По-вашему, ведь седло дикой козы подается к столу вместе со стременами.
-en: 
+en: ‘Yes, yes, you’re right, as always. According to you, a {saddle of wild goat|«седло дикой козы» — блюдо: спинная часть туши (как saddle of lamb — седло барашка); у Ляписа оно, как конское, — со стременами} is served at table {complete with|вместе с; в комплекте с} stirrups.’
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Никогда я этого не говорил! — закричал Трубецкой.
-en: 
+en: ‘I never said that!’ shouted Trubetskoy.
 
 # говорит: Персицкий
 ru: — Вы не говорили. Вы писали. Мне Наперников говорил, что вы пытались всучить ему такие стишата в «Герасим и Муму», якобы из быта охотников.
-en: 
+en: ‘You didn’t say it. You wrote it. Napernikov told me you tried to {palm off|всучить (palm off — сбыть, подсунуть)} some doggerel like that on him for “Gerasim and Mumu”, supposedly about the daily life of hunters.
 
 # говорит: Персицкий
 ru: Скажите по совести, Ляпсус, почему вы пишете о том, чего вы в жизни не видели и о чем не имеете ни малейшего представления?
-en: 
+en: ‘Tell me honestly, Lyapsus, why do you write about things you’ve never seen in your life and of which you haven’t {the faintest idea|ни малейшего представления}?
 
 # крылатая фраза (кусок строки)
 ru: Почему у вас в стихотворении «Кантон» пеньюар — это бальное платье?
-en: 
+en: Why in your poem ‘Canton’ is a peignoir a {ball gown|бальное платье}?
 
 # говорит: Персицкий
 ru: Почему у вас в стихотворении «Кантон» пеньюар — это бальное платье? Почему?!
-en: 
+en: ‘Why in your poem “Canton” is a peignoir a {ball gown|бальное платье}? Why?!’
 
 # выбор игрока
 ru: Обозвать Персицкого мещанином
-en: 
+en: Call Persitsky a philistine
 
 # выбор игрока
 ru: Объяснить про пеньюар
-en: 
+en: Explain about the peignoir
 
 # дописано для игры (не из романа)
 ru: Ляпис собрался было объяснить, что такое пеньюар, но объяснить не сумел.
-en: 
+en: Lyapis was about to explain what a peignoir was, but could not manage it.
 
 # крылатая фраза (кусок строки)
 ru: Вы — мещанин, — сказал Ляпис хвастливо.
-en: 
+en: ‘You’re a philistine,’ said Lyapis boastfully.
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Вы — мещанин, — сказал Ляпис хвастливо.
-en: 
+en: ‘You’re a philistine,’ said Lyapis boastfully.
 
 # заголовок записи в книжке
 ru: Супонь и облучок
-en: 
+en: Hame strap and coach box
 
 # говорит: Персицкий
 ru: — Почему в стихотворении «Скачка на приз Буденного» жокей у вас затягивает на лошади супонь и после этого садится на облучок? Вы видели когда-нибудь супонь?
-en: 
+en: ‘Why, in your poem “The Race for the Budyonny Prize”, does your jockey tighten the {hame strap|«супонь» — ремешок, которым стягивают клещи хомута} on his horse and then climb up on to the {coach box|«облучок» — сиденье кучера в передке повозки}? Have you ever seen a {hame strap|«супонь» — ремешок, которым стягивают клещи хомута}?’
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Видел.
-en: 
+en: ‘I have.’
 
 # говорит: Персицкий
 ru: — Ну, скажите, какая она!
-en: 
+en: ‘Well, tell us what it’s like!’
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Оставьте меня в покое. Вы псих!
-en: 
+en: ‘Leave me in peace. You’re a lunatic!’
 
 # говорит: Персицкий
 ru: — А облучок видели? На скачках были?
-en: 
+en: ‘And have you seen a {coach box|«облучок» — сиденье кучера в передке повозки}? Have you been to the races?’
 
 # крылатая фраза (кусок строки)
 ru: Пушкин писал турецкие стихи и никогда не был в Турции.
-en: 
+en: Pushkin wrote Turkish verses and had never been to Turkey.
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Не обязательно всюду быть! — кричал Ляпис. — Пушкин писал турецкие стихи и никогда не был в Турции.
-en: 
+en: ‘One needn’t have been everywhere!’ cried Lyapis. ‘Pushkin wrote Turkish verses and had never been to Turkey.’
 
 # крылатая фраза (кусок строки)
 ru: О да, Эрзерум ведь находится в Тульской губернии.
-en: 
+en: Oh yes, Erzerum is in Tula Province, of course.
 
 # говорит: Персицкий
 ru: — О да, Эрзерум ведь находится в Тульской губернии.
-en: 
+en: ‘Oh yes, Erzerum is in Tula Province, of course.’
 
 ru: Ляпис не понял сарказма. Он горячо продолжал:
-en: 
+en: Lyapis missed the sarcasm. He went on heatedly:
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Пушкин писал по материалам. Он прочел историю Пугачевского бунта, а потом написал. А мне про скачки все рассказал Энтих.
-en: 
+en: ‘Pushkin wrote from sources. He read the history of the Pugachev Rebellion, and then he wrote. And Entikh told me all about the races.’
 
 # выбор игрока
 ru: Тащить Ляписа в соседнюю комнату
-en: 
+en: Drag Lyapis into the next room
 
 # выбор игрока
 ru: Отпустить его с миром
-en: 
+en: Let him go in peace
 
 # дописано для игры (не из романа)
 ru: Персицкий хотел было отпустить Ляписа с миром, но самое интересное было впереди.
-en: 
+en: Persitsky was about to let Lyapis go in peace, but the most interesting part was yet to come.
 
 ru: После этой виртуозной защиты Персицкий потащил упирающегося Ляписа в соседнюю комнату.
-en: 
+en: After this {virtuoso|виртуозный (virtuoso — и «виртуоз», и «виртуозный»)} defence Persitsky dragged the struggling Lyapis into the next room.
 
 ru: Зрители последовали за ними.
-en: 
+en: The spectators followed them.
 
 # предмет для осмотра
 ru: Газетная вырезка
-en: 
+en: {Newspaper cutting|газетная вырезка}
 
 # заголовок записи в книжке
 ru: Газетная вырезка в траурной кайме
-en: 
+en: A {newspaper cutting|газетная вырезка} with a {mourning border|траурная кайма}
 
 ru: Там на стене висела большая газетная вырезка, обведенная траурной каймой.
-en: 
+en: There on the wall hung a large {newspaper cutting|газетная вырезка}, {edged with|окаймлённая (edge — окаймлять; край)} a {mourning border|траурная кайма}.
 
 # говорит: Персицкий
 ru: — Вы писали этот очерк в «Капитанском мостике»?
-en: 
+en: ‘Did you write this sketch in “The Captain’s Bridge”?’
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Я писал.
-en: 
+en: ‘I did.’
 
 # крылатая фраза (кусок строки)
 ru: «Волны перекатывались через мол и падали вниз стремительным домкратом…»
-en: 
+en: ‘The waves rolled over the {mole|мол — портовая дамба, волнолом} and fell down {in a headlong jack|«стремительным домкратом»: Ляпис думает, что домкрат — что-то падающее, а это подъёмник для тяжестей}…’
 
 # говорит: Персицкий
 ru: — Это, кажется, ваш первый опыт в прозе? Поздравляю вас! «Волны перекатывались через мол и падали вниз стремительным домкратом…»
-en: 
+en: ‘This, I believe, is your first {venture into prose|опыт в прозе (venture — смелое начинание)}? Congratulations! “The waves rolled over the {mole|мол — портовая дамба, волнолом} and fell down {in a headlong jack|«стремительным домкратом»: Ляпис думает, что домкрат — что-то падающее, а это подъёмник для тяжестей}…”
 
 # говорит: Персицкий
 ru: Ну, удружили же вы «Капитанскому мостику»! «Мостик» теперь долго вас не забудет, Ляпис!
-en: 
+en: ‘Well, you’ve done “The Captain’s Bridge” {a fine favour|«удружили» — с иронией (do someone a favour — оказать услугу)}! “The Bridge” won’t forget you {in a hurry|скоро (won’t forget in a hurry — не скоро забудет)}, Lyapis!’
 
 # заголовок записи в книжке
 ru: Домкрат
-en: 
+en: The {jack|домкрат}
 
 # говорит: Персицкий
 ru: — Дело в том, что… Вы знаете, что такое домкрат?
-en: 
+en: ‘The thing is… Do you know what a {jack|домкрат} is?’
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Ну, конечно, знаю, оставьте меня в покое…
-en: 
+en: ‘Well, of course I know, leave me in peace…’
 
 # говорит: Персицкий
 ru: — Как вы себе представляете домкрат? Опишите своими словами.
-en: 
+en: ‘How do you {picture|представляете себе (picture — представлять себе; картина)} a {jack|домкрат}? Describe it in your own words.’
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Такой… Падает, одним словом.
-en: 
+en: ‘It’s {sort of|вроде; такой (sort of — вроде как)}… It falls, {in a word|одним словом}.’
 
 # крылатая фраза (кусок строки)
 ru: Домкрат падает. Заметьте все! Домкрат стремительно падает!
-en: 
+en: The {jack|домкрат} falls. {Take note|заметьте; обратите внимание (take note — принять к сведению)}, everybody! The {jack|домкрат} falls headlong!
 
 # говорит: Персицкий
 ru: — Домкрат падает. Заметьте все! Домкрат стремительно падает!
-en: 
+en: ‘The {jack|домкрат} falls. {Take note|заметьте; обратите внимание (take note — принять к сведению)}, everybody! The {jack|домкрат} falls headlong!
 
 # говорит: Персицкий
 ru: Подождите, Ляпсус, я вам сейчас принесу полтинник. Не пускайте его!
-en: 
+en: ‘Wait, Lyapsus, I’ll bring you a fifty-kopeck piece {right away|сейчас же; сразу}. Don’t let him go!’
 
 # выбор игрока
 ru: Ждать полтинника
-en: 
+en: Wait for the fifty-kopeck piece
 
 # выбор игрока
 ru: Улизнуть, пока Персицкий за дверью
-en: 
+en: {Slip away|улизнуть} while Persitsky is out of the room
 
 # дописано для игры (не из романа)
 ru: Ляпис двинулся было к двери, но зрители стояли плотно.
-en: 
+en: Lyapis made a move towards the door, but the spectators were packed tight.
 
 ru: Но и на этот раз полтинник выдан не был.
-en: 
+en: But this time, too, the fifty-kopeck piece was not forthcoming.
 
 # заголовок записи в книжке
 ru: Двадцать первый том Брокгауза
-en: 
+en: The twenty-first volume of Brockhaus
 
 ru: Персицкий притащил из справочного бюро двадцать первый том Брокгауза, от Домиций до Евреинова.
-en: 
+en: From the reference bureau Persitsky lugged in the twenty-first volume of Brockhaus, from Dömitz to Yevreinov.
 
 # предмет для осмотра
 ru: Том Брокгауза
-en: 
+en: The Brockhaus volume
 
 ru: Между Домицием, крепостью в великом герцогстве Мекленбург-Шверинском, и Доммелем, рекой в Бельгии и Нидерландах, было найдено искомое слово.
-en: 
+en: Between Dömitz, a fortress in the Grand Duchy of Mecklenburg-Schwerin, and the Dommel, a river in Belgium and the Netherlands, the word they were seeking was found.
 
 # говорит: Персицкий
 ru: — Слушайте! «Домкрат (нем. Daumkraft) — одна из машин для поднятия значительных тяжестей.
-en: 
+en: ‘Listen! “{Domkrat|«домкрат» — по-английски jack: Персицкий читает статью из русской энциклопедии} ({Germ.|нем. — сокращение German «немецкий»} Daumkraft) — one of the machines for lifting considerable weights.
 
 # говорит: Персицкий
 ru: Обыкновенный простой Д., употребляемый для поднятия экипажей и т. п., состоит из подвижной зубчатой полосы, которую захватывает шестерня, вращаемая помощью рукоятки…» И так далее.
-en: 
+en: ‘“The ordinary simple {D.|Д. — сокращение слова «домкрат» в энциклопедической статье}, used for raising carriages, etc., consists of a movable {toothed rack|зубчатая полоса, рейка}, which {is engaged by|захватывается (engage — сцепляться: о зубьях шестерни)} a pinion turned {by means of|посредством; при помощи} a handle…” {And so on|и так далее}.
 
 # говорит: Персицкий
 ru: И далее: «Джон Диксон в 1879 г. установил на место обелиск, известный под названием „Иглы Клеопатры“, при помощи четырех рабочих, действовавших четырьмя гидравлическими Д.».
-en: 
+en: ‘And further: “In 1879 John Dixon set the obelisk known as ‘Cleopatra’s Needle’ in place with the help of four workmen operating four hydraulic {D.|Д. — сокращение слова «домкрат» в энциклопедической статье}”
 
 # говорит: Персицкий
 ru: И этот прибор, по-вашему, обладает способностью стремительно падать? Значит, Брокгауз с Эфроном обманывали человечество в течение пятидесяти лет?
-en: 
+en: ‘And this device, according to you, possesses the capacity to fall headlong? So Brockhaus and Efron have been deceiving mankind for fifty years?
 
 # крылатая фраза (кусок строки)
 ru: Почему вы халтурите, вместо того чтобы учиться?
-en: 
+en: Why do you {churn out hack work|халтурите (churn out — штамповать, гнать валом; hack work — халтура)} instead of learning?
 
 # говорит: Персицкий
 ru: Почему вы халтурите, вместо того чтобы учиться? Ответьте!
-en: 
+en: ‘Why do you {churn out hack work|халтурите (churn out — штамповать, гнать валом; hack work — халтура)} instead of learning? Answer me!’
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Мне нужны деньги.
-en: 
+en: ‘I need money.’
 
 # говорит: Персицкий
 ru: — Но у вас же их никогда нет. Вы ведь вечно рыщете за полтинником.
-en: 
+en: ‘But you never have any. You’re forever {on the prowl|рыщете (on the prowl — в поисках добычи)} for a fifty-kopeck piece.’
 
 # заголовок записи в книжке
 ru: Стул «из дворца»
-en: 
+en: A chair ‘from the palace’
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Я купил мебель и вышел из бюджета.
-en: 
+en: ‘I bought some furniture and went over my budget.’
 
 # говорит: Персицкий
 ru: — И много вы купили мебели? Вам за вашу халтуру платят столько, сколько она стоит, — грош!
-en: 
+en: ‘And did you buy much furniture? For your {hack work|халтура — работа кое-как, ради денег} they pay you exactly what it’s worth — a {farthing|«грош» (farthing — фартинг, четверть пенни: самая мелкая британская монета)}!’
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Хороший грош! Я такой стул купил на аукционе…
-en: 
+en: ‘{Some farthing|«Хороший грош!» — ничего себе грош! (some + сущ. с восклицанием — «ну и…!», «хорош…!»)}! I bought such a chair at the auction…’
 
 # говорит: Персицкий
 ru: — В форме змеи?
-en: 
+en: ‘Shaped like a snake?’
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Нет. Из дворца. Но меня постигло несчастье. Вчера я вернулся ночью домой…
-en: 
+en: ‘No. From the palace. But a misfortune befell me. Last night I came home late…’
 
 # говорит: Присутствующие
 ru: — От Хины Члек? — закричали присутствующие в один голос.
-en: 
+en: ‘From Khina Chlek?’ cried those present {with one voice|в один голос}.
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Хина!.. С Хиной я сколько времени уже не живу. Возвращался я с диспута Маяковского.
-en: 
+en: ‘Khina!… I haven’t lived with Khina {for ages|давным-давно; целую вечность}. I was coming back from a Mayakovsky debate.
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: Прихожу. Окно открыто. Я сразу почувствовал, что что-то случилось.
-en: 
+en: ‘I get home. The window is open. I felt at once that something had happened.’
 
 # крылатая фраза (кусок строки)
 ru: «Гаврила дворником служил, Гаврила в дворники нанялся»
-en: 
+en: ‘Gavrila served as caretaker, Gavrila {signed on as|нанялся в (sign on — наняться)} caretaker’
 
 # говорит: Персицкий
 ru: — Ай-яй-яй! — сказал Персицкий, закрывая лицо руками. — Я чувствую, товарищи, что у Ляпсуса украли его лучший шедевр «Гаврила дворником служил, Гаврила в дворники нанялся».
-en: 
+en: ‘{Oh dear, oh dear|ай-яй-яй! (oh dear — ах ты, батюшки)}!’ said Persitsky, covering his face with his hands. ‘I sense, comrades, that Lyapsus has had his best masterpiece stolen: “Gavrila served as caretaker, Gavrila {signed on as|нанялся в (sign on — наняться)} caretaker”.’
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: — Дайте мне договорить. Удивительное хулиганство!
-en: 
+en: ‘Let me finish. Astonishing hooliganism!
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: Ко мне в комнату залезли какие-то негодяи и распороли всю обшивку стула.
-en: 
+en: ‘Some scoundrels or other climbed into my room and ripped open all the upholstery on the chair.’
 
 # выбор игрока
 ru: Попросить пятерку на ремонт
-en: 
+en: Ask for a {five-rouble note|«пятёрка» — пятирублёвая бумажка} for the repairs
 
 # выбор игрока
 ru: Промолчать про ремонт
-en: 
+en: Say nothing about the repairs
 
 # дописано для игры (не из романа)
 ru: Ляпис хотел было промолчать, но пятерка была нужна до зарезу.
-en: 
+en: Lyapis meant to say nothing, but he needed that {five-rouble note|«пятёрка» — пятирублёвая бумажка} desperately.
 
 # говорит: Никифор Ляпис-Трубецкой
 ru: Может быть, кто-нибудь займет пятерку на ремонт?
-en: 
+en: ‘Perhaps someone will lend me a {five-rouble note|«пятёрка» — пятирублёвая бумажка} for the repairs?’
 
 # говорит: Персицкий
 ru: — Для ремонта сочините нового Гаврилу. Я вам даже начало могу сказать. Подождите, подождите… Сейчас…
-en: 
+en: ‘For the repairs, compose a new Gavrila. I can even give you the {opening|начало; зачин (opening — открытие; начало)}. Wait, wait… Just a second…
 
 # крылатая фраза (кусок строки)
 ru: «Гаврила стул купил на рынке, был у Гаврилы стул плохой»
-en: 
+en: ‘Gavrila bought a chair at market, the chair Gavrila had was bad’
 
 # говорит: Персицкий
 ru: Вот: «Гаврила стул купил на рынке, был у Гаврилы стул плохой». Скорее запишите. Это можно с прибылью продать в «Голос комода»…
-en: 
+en: ‘Here it is: “Gavrila bought a chair at market, the chair Gavrila had was bad”. Quick, {write it down|запишите (write down — записать)}. You could sell that at a profit to “The Voice of the {Chest of Drawers|комод (chest of drawers — «сундук с ящиками»)}”…
 
 # заголовок записи в книжке
 ru: Псевдонимы
-en: 
+en: Pseudonyms
 
 # говорит: Персицкий
 ru: Эх, Трубецкой, Трубецкой!.. Да, кстати, Ляпсус, почему вы Трубецкой? Почему вам не взять псевдоним еще получше?
-en: 
+en: ‘Ah, Trubetskoy, Trubetskoy!… Oh, and {by the way|кстати}, Lyapsus, why are you a Trubetskoy? Why not take an even better pseudonym?
 
 # крылатая фраза (кусок строки)
 ru: Никифор Долгорукий! Или Никифор Валуа?
-en: 
+en: Nikifor Dolgoruky! Or Nikifor Valois?
 
 # говорит: Персицкий
 ru: Например, Долгорукий! Никифор Долгорукий! Или Никифор Валуа? Или еще лучше: гражданин Никифор Сумароков-Эльстон?
-en: 
+en: ‘Dolgoruky, for instance! Nikifor Dolgoruky! Or Nikifor Valois? Or, better still, Citizen Nikifor Sumarokov-Elston?
 
 # говорит: Персицкий
 ru: Если у вас случится хорошая кормушка, сразу три стишка в «Гермуму», то выход из положения у вас блестящий.
-en: 
+en: ‘If a good {feeding trough|«кормушка» — доходное местечко} {comes your way|подвернётся (come one’s way — выпасть на долю)} — three little poems at once in “Germumu” — then you have a brilliant {way out|выход (из положения)}.
 
 # говорит: Персицкий
 ru: Один бред подписывается Сумароковым, другая макулатура — Эльстоном, а третья — Юсуповым…
-en: 
+en: ‘One piece of drivel is signed Sumarokov, another piece of waste paper — Elston, and the third — Yusupov…
 
 # крылатая фраза (кусок строки)
 ru: Эх вы, халтурщик!
-en: 
+en: Oh, you hack!
 
 # говорит: Персицкий
 ru: Эх вы, халтурщик!..
-en: 
+en: ‘Oh, you hack!…’
