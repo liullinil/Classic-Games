@@ -27,6 +27,14 @@
   </head>
   <body>
     <div id="app"><div class="boot">Загрузка…</div></div>
+    <script>
+      // надпись загрузки — на языке из «Настроек», пока грузится код игры
+      try {
+        var bootLang = (JSON.parse(localStorage.getItem('classics:settings') || '{}') || {}).lang
+        var bootText = { el: 'Φόρτωση…', en: 'Loading…', de: 'Wird geladen…', es: 'Cargando…', tt: 'Йөкләнә…' }[bootLang]
+        if (bootText) document.querySelector('#app .boot').textContent = bootText
+      } catch (e) {}
+    </script>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

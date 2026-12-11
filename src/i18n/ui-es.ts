@@ -123,7 +123,7 @@ export const UI_ES: Record<string, string> = {
   'Текущая глава на другом устройстве начнётся сначала: эта игра начата до обновления, в котором выборы внутри главы стали записываться. Прочитанные главы, записная книжка и решения перенесутся.':
     'En el otro dispositivo el capítulo actual empezará desde el principio: esta partida se empezó antes de la actualización con la que se empezaron a guardar las elecciones dentro de un capítulo. Se transferirán los capítulos leídos, la libreta y las decisiones.',
   'Не получилось подготовить перенос.': 'No se pudo preparar la transferencia.',
-  'Загрузка': 'Carga',
+  'Загрузка': 'Cargando',
   'Загрузить прогресс': 'Cargar el progreso',
   'На другом устройстве откройте «Перенос прогресса» и наведите на QR-код камеру этого устройства: откроется игра с вашим прогрессом.':
     'En el otro dispositivo, abra «Transferir el progreso» y apunte la cámara de este dispositivo al código QR: se abrirá el juego con su progreso.',
