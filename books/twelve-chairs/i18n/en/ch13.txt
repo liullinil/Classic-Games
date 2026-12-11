@@ -86,7 +86,7 @@ en: Lorries belonging to {Stargorod Municipal Services|«Старкомхоз» 
 
 # подпись места
 ru: Старкомхоз
-en: {Stargorod Municipal Services|«Старкомхоз» — Старгородское коммунальное хозяйство}
+en: {Stargorod Municipal Services|«Старкомхоз» — Старгородское коммунальное хозяйство (городское ведомство)}
 
 ru: Самые маленькие стояли у бортов грузовика, а ростом побольше — в середине.
 en: The very smallest stood along the sides of the lorry, and the bigger ones in the middle.
