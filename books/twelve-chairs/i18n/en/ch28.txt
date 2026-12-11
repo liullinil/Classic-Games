@@ -3,1175 +3,1175 @@
 
 # заголовок записи в книжке
 ru: Степа из «Науки и жизни»
-en: 
+en: Styopa from ‘Science and Life’
 
 # подпись места
 ru: Редакция газеты «Станок»
-en: 
+en: The editorial office of ‘The Lathe’
 
 # дата и время
 ru: Москва · Дом народов, к концу занятий
-en: 
+en: Moscow · {the House of the Peoples|«Дом народов» — выдуманное здание; прообраз — московский Дворец труда, где была редакция газеты «Гудок»}, towards the end of the working day
 
 # заголовок записи в книжке
 ru: Репортер Персицкий
-en: 
+en: Persitsky the reporter
 
 ru: Репортер Персицкий деятельно готовился к двухсотлетнему юбилею великого математика Исаака Ньютона.
-en: 
+en: Persitsky the reporter was busily preparing for the {bicentenary|двухсотлетний юбилей (в 1927 году исполнилось 200 лет со дня смерти Ньютона)} of the great mathematician Isaac Newton.
 
 ru: В разгар работы вошел Степа из «Науки и жизни».
-en: 
+en: When the work was {in full swing|в разгаре (in full swing — в самом разгаре)}, in walked Styopa from ‘Science and Life’.
 
 # заголовок записи в книжке
 ru: Вдова Грицацуева
 en: The Widow Gritsatsuyeva
 
 ru: За ним плелась тучная гражданка.
-en: 
+en: Behind him trailed a stout female citizen.
 
 # говорит: Степа из «Науки и жизни»
 ru: — Слушайте, Персицкий, — сказал Степа, — к вам вот гражданка по делу пришла. Идите сюда, гражданка, этот товарищ вам объяснит.
-en: 
+en: ‘Listen, Persitsky,’ said Styopa, ‘here’s a citizen who’s come to see you on business. Come over here, citizen, this comrade will explain everything to you.’
 
 ru: Степа, посмеиваясь, убежал.
-en: 
+en: Styopa ran off, chuckling.
 
 # говорит: Персицкий
 ru: — Ну? — спросил Персицкий. — Что скажете?
-en: 
+en: ‘Well?’ asked Persitsky. ‘What have you got to say?’
 
 ru: Мадам Грицацуева (это была она) возвела на репортера томные глаза и молча протянула ему бумажку.
-en: 
+en: Madame Gritsatsuyeva (for it was she) raised her languid eyes to the reporter and silently {held out|протянула (hold out — протянуть)} a scrap of paper to him.
 
 # предмет для осмотра
 ru: Бумажка
-en: 
+en: Scrap of paper
 
 # заголовок записи в книжке
 ru: Заметка «Попал под лошадь»
-en: 
+en: The {item|заметка (news item — газетная заметка)} ‘Knocked down by a horse’
 
 # говорит: Персицкий
 ru: — Так, — сказал Персицкий, — …попал под лошадь… отделался легким испугом… В чем же дело?
-en: 
+en: ‘I see,’ said Persitsky, ‘…{knocked down|сбит (knock down — сбить с ног)} by a horse… {escaped with a slight fright|отделался лёгким испугом (escape with — отделаться чем-то)}… So what’s the matter?’
 
 # говорит: Вдова Грицацуева
 ru: — Адрес, — просительно молвила вдова, — нельзя ли адрес узнать?
-en: 
+en: ‘The address,’ the widow uttered beseechingly, ‘might I {find out|узнать (find out — выяснить, узнать)} the address?’
 
 # говорит: Персицкий
 ru: — Чей адрес?
-en: 
+en: ‘Whose address?’
 
 # говорит: Вдова Грицацуева
 ru: — О. Бендера.
-en: 
+en: ‘{O.|О. — инициал: Остап} Bender’s.’
 
 # говорит: Персицкий
 ru: — Откуда же я знаю?
-en: 
+en: ‘And how should I know?’
 
 # говорит: Вдова Грицацуева
 ru: — А вот товарищ говорил, что вы знаете.
-en: 
+en: ‘But that comrade said you knew.’
 
 # выбор игрока
 ru: Отослать в адресный стол
-en: 
+en: Send her to the {address bureau|«адресный стол» — справочное бюро, где по фамилии давали адрес жителя города}
 
 # выбор игрока
 ru: Поискать в редакционной картотеке
-en: 
+en: Look in the office {card index|картотека (card — карточка, index — указатель)}
 
 # дописано для игры (не из романа)
 ru: Персицкий потянулся было к ящику с карточками, но вспомнил, что Бендер в «Станке» не служит.
-en: 
+en: Persitsky reached for the drawer of index cards, but remembered that Bender did not work at ‘The Lathe’.
 
 # говорит: Персицкий
 ru: — Ничего я не знаю. Обратитесь в адресный стол.
-en: 
+en: ‘I don’t know anything. Apply to the {address bureau|«адресный стол» — справочное бюро, где по фамилии давали адрес жителя города}.’
 
 # говорит: Вдова Грицацуева
 ru: — А может, вы вспомните, товарищ? В желтых ботинках.
-en: 
+en: ‘But perhaps you’ll remember, comrade? In yellow boots.’
 
 # выбор игрока
 ru: Отрезать: в желтых ботинках пол-Москвы
-en: 
+en: Retort: half of Moscow wears yellow boots
 
 # выбор игрока
 ru: Записать приметы
-en: 
+en: {Note down|записать (note down — записать)} his description
 
 # дописано для игры (не из романа)
 ru: Персицкий взялся было за карандаш, чтобы записать приметы, но взглянул на собственные ноги и раздумал.
-en: 
+en: Persitsky {picked up|взял (pick up — поднять, взять в руки)} a pencil to {note down|записать (note down — записать)} the description, but glanced at his own feet and {thought better of it|раздумал (think better of it — передумать)}.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Желтые ботинки
-en: 
+en: Yellow boots
 
 # крылатая фраза (кусок строки)
 ru: Я сам в желтых ботинках.
-en: 
+en: I’m wearing yellow boots myself.
 
 # говорит: Персицкий
 ru: — Я сам в желтых ботинках.
-en: 
+en: ‘I’m wearing yellow boots myself.
 
 # крылатая фраза (кусок строки)
 ru: В Москве еще двести тысяч человек в желтых ботинках ходят.
-en: 
+en: ‘There are another two hundred thousand people in Moscow going about in yellow boots.
 
 # говорит: Персицкий
 ru: Может быть, вам нужно узнать их адреса? Тогда пожалуйста. Я брошу всякую работу и займусь этим делом.
-en: 
+en: ‘Perhaps you need to find out their addresses? Then {by all means|пожалуйста (by all means — конечно, сделайте одолжение)}. I’ll {drop all my work|брошу всякую работу (drop — и «ронять», и «бросать, оставлять»)} and {get down to|займусь (get down to — взяться за)} the job.
 
 # говорит: Персицкий
 ru: Через полгода вы будете знать все. Я занят, гражданка.
-en: 
+en: ‘In six months you’ll know everything. I’m busy, citizen.’
 
 # выбор игрока
 ru: Идти за репортером
-en: 
+en: Follow the reporter
 
 # выбор игрока
 ru: Подождать у его стола
-en: 
+en: Wait by his desk
 
 # дописано для игры (не из романа)
 ru: Вдова осталась было у стола, но репортер уже выходил в коридор, и она поспешила за ним.
-en: 
+en: The widow lingered by the desk, but the reporter was already going out into the corridor, and she hurried after him.
 
 # подпись места · заголовок записи в книжке
 ru: Коридоры Дома народов
-en: 
+en: The corridors of the House of the Peoples
 
 # дата и время
 ru: Москва · Дом народов, вечер
-en: 
+en: Moscow · the House of the Peoples, evening
 
 ru: Но вдова, которая почувствовала к Персицкому большое уважение, шла за ним по коридору и, стуча накрахмаленной нижней юбкой, повторяла свои просьбы.
-en: 
+en: But the widow, who had come to feel a great respect for Persitsky, followed him along the corridor and, her starched petticoat clattering, kept repeating her requests.
 
 # выбор: мысль
 ru: «Сволочь Степа…»
-en: 
+en: ‘That swine Styopa…’
 
 # заголовок записи в книжке
 ru: Изобретатель вечного движения
-en: 
+en: The inventor of perpetual motion
 
 ru: «Сволочь Степа, — подумал Персицкий. — Ну, ничего, я на него напущу изобретателя вечного движения, он у меня попрыгает».
-en: 
+en: ‘That swine Styopa,’ thought Persitsky. ‘Never mind, {I’ll set|напущу (set on — натравить, напустить на кого-то)} the inventor of perpetual motion on him — that’ll {lead him a merry dance|«он у меня попрыгает» (lead someone a merry dance — заставить побегать, задать хлопот)}.’
 
 # выбор игрока
 ru: Остановиться и объясниться
-en: 
+en: Stop and {have it out|объясниться (have it out — выяснить отношения)}
 
 # выбор игрока
 ru: Прибавить шагу, не оборачиваясь
-en: 
+en: Walk faster without looking round
 
 # дописано для игры (не из романа)
 ru: Персицкий прибавил было шагу, но накрахмаленная юбка стучала все ближе.
-en: 
+en: Persitsky quickened his pace, but the starched petticoat clattered {ever closer|всё ближе}.
 
 # говорит: Персицкий
 ru: — Ну что я могу сделать? — раздраженно спросил Персицкий, останавливаясь перед вдовой. — Откуда я могу знать адрес гражданина О. Бендера?
-en: 
+en: ‘Well, what can I do?’ Persitsky asked irritably, {stopping|останавливаясь} {in front of|перед} the widow. ‘How can I possibly know the address of Citizen {O.|О. — инициал: Остап} Bender?
 
 # крылатая фраза (кусок строки)
 ru: Что я — лошадь, которая на него наехала?
-en: 
+en: What am I — the horse that {ran him down|наехала на него (run down — сбить, наехать)}?
 
 # говорит: Персицкий
 ru: Что я — лошадь, которая на него наехала? Или извозчик, которого он на моих глазах ударил по спине?..
-en: 
+en: ‘What am I — the horse that {ran him down|наехала на него (run down — сбить, наехать)}? Or the cabman he hit across the back before my very eyes?…’
 
 ru: Вдова отвечала смутным рокотом, в котором можно было разобрать только «товарищ» и «очень вас».
-en: 
+en: The widow replied with a vague rumble in which only ‘comrade’ and ‘{do beg you|«очень вас» — обрывок фразы «очень вас прошу»}’ {could be made out|можно было разобрать (make out — разобрать, различить)}.
 
 # заголовок записи в книжке
 ru: Дом народов после занятий
-en: 
+en: The House of the Peoples {after hours|после занятий (after hours — после рабочего дня)}
 
 ru: Занятия в Доме народов уже кончились.
-en: 
+en: Work in the House of the Peoples was already over for the day.
 
 ru: Канцелярии и коридоры опустели.
-en: 
+en: The offices and corridors had emptied.
 
 ru: Где-то только дошлепывала страницу пишущая машинка.
-en: 
+en: Somewhere a lone typewriter was slapping its way to the end of a page.
 
 # выбор игрока
 ru: Скрыться: «Пардон, мадам…»
-en: 
+en: {Slip away|скрыться (slip away — ускользнуть, незаметно уйти)}: ‘{Pardon, madame|«пардон, мадам» (франц.) — «простите, сударыня»}…’
 
 # выбор игрока
 ru: Проводить гражданку к выходу
-en: 
+en: {See the citizen to the exit|проводить гражданку к выходу (see someone to — проводить кого-то до)}
 
 # дописано для игры (не из романа)
 ru: Персицкий хотел было проводить гражданку до выхода, но выход был на другом конце Дома народов.
-en: 
+en: Persitsky was about to {see the citizen to the exit|проводить гражданку до выхода (see someone to — проводить кого-то до)}, but the exit was at the other end of the House of the Peoples.
 
 # крылатая фраза (кусок строки)
 ru: Пардон, мадам, вы видите, что я занят!
-en: 
+en: {Pardon, madame|«пардон, мадам» (франц.) — «простите, сударыня»}, you can see I’m busy!
 
 # говорит: Персицкий
 ru: — Пардон, мадам, вы видите, что я занят!
-en: 
+en: ‘{Pardon, madame|«пардон, мадам» (франц.) — «простите, сударыня»}, you can see I’m busy!’
 
 ru: С этими словами Персицкий скрылся в уборной.
-en: 
+en: With these words Persitsky disappeared into the lavatory.
 
 ru: Погуляв там десять минут, он весело вышел.
-en: 
+en: After strolling about in there for ten minutes, he came out cheerfully.
 
 # предмет для осмотра
 ru: Нижняя юбка
-en: 
+en: Petticoat
 
 # заголовок записи в книжке
 ru: Накрахмаленная нижняя юбка
-en: 
+en: A starched petticoat
 
 ru: Грицацуева терпеливо трясла юбками на углу двух коридоров.
-en: 
+en: Gritsatsuyeva was patiently shaking her skirts at the corner of two corridors.
 
 ru: При приближении Персицкого она снова заговорила.
-en: 
+en: As Persitsky approached, she started talking again.
 
 ru: Репортер осатанел.
-en: 
+en: The reporter {saw red|осатанел (see red — прийти в бешенство)}.
 
 # выбор игрока
 ru: Отделаться выдумкой
-en: 
+en: {Fob her off|отделаться (fob off — отделаться, отвязаться отговоркой)} with a fib
 
 # выбор игрока
 ru: Признаться, что ничего не знает
-en: 
+en: Admit to knowing nothing
 
 # дописано для игры (не из романа)
 ru: Персицкий раскрыл было рот, чтобы признаться, что ничего не знает, но вдова смотрела так томно, что признаваться было опасно.
-en: 
+en: Persitsky opened his mouth to admit that he knew nothing, but the widow was gazing so languidly that a confession seemed dangerous.
 
 # говорит: Персицкий
 ru: — Вот что, тетка, — сказал он, — так и быть, я вам скажу, где ваш О. Бендер.
-en: 
+en: ‘{Look here|вот что; послушайте}, {missus|«тётка» — фамильярное обращение к немолодой женщине},’ he said, ‘{very well|так и быть (very well — ладно, хорошо же)}, I’ll tell you where your {O.|О. — инициал: Остап} Bender is.
 
 # говорит: Персицкий
 ru: Идите прямо по коридору, потом поверните направо и идите опять прямо. Там будет дверь.
-en: 
+en: ‘Go straight along the corridor, then turn right and go straight on again. There’ll be a door there.
 
 # крылатая фраза (кусок строки)
 ru: Спросите Черепенникова. Он должен знать.
-en: 
+en: ‘Ask for Cherepennikov. He ought to know.’
 
 # заголовок записи в книжке
 ru: Черепенников
-en: 
+en: Cherepennikov
 
 ru: И Персицкий, довольный своей выдумкой, так быстро исчез, что дополнительных сведений крахмальная вдовушка получить не успела.
-en: 
+en: And Persitsky, pleased with his invention, vanished so quickly that the starched little widow had no time to obtain any further information.
 
 # выбор игрока
 ru: Идти, куда сказано
-en: 
+en: Go {as directed|куда сказано (as directed — как указано, по указанию)}
 
 # выбор игрока
 ru: Дождаться репортера у уборной
-en: 
+en: Wait for the reporter outside the lavatory
 
 # дописано для игры (не из романа)
 ru: Вдова постояла было у двери уборной, но репортер не возвращался.
-en: 
+en: The widow stood for a while by the lavatory door, but the reporter did not come back.
 
 ru: Расправив юбки, мадам Грицацуева пошла по коридору.
-en: 
+en: Smoothing out her skirts, Madame Gritsatsuyeva set off along the corridor.
 
 ru: Коридоры Дома народов были так длинны и узки, что идущие по ним невольно ускоряли ход.
-en: 
+en: The corridors of the House of the Peoples were so long and narrow that those walking along them involuntarily quickened their pace.
 
 ru: По любому прохожему можно было узнать, сколько он прошел.
-en: 
+en: From any {passer-by|прохожий} one could tell how far he had come.
 
 ru: Если он шел чуть убыстренным шагом, это значило, что поход его только начат.
-en: 
+en: If he was walking at a slightly quickened pace, it meant that his journey had only just begun.
 
 ru: Прошедшие два или три коридора развивали среднюю рысь.
-en: 
+en: Those who had {covered|прошли (cover — и «покрывать», и «преодолевать расстояние»)} two or three corridors developed a medium trot.
 
 ru: А иногда можно было увидеть человека, бегущего во весь дух: он находился в стадии пятого коридора.
-en: 
+en: And sometimes one could see a man running {flat out|во весь дух (flat out — изо всех сил, на полной скорости)}: he had reached the stage of the fifth corridor.
 
 # заголовок записи в книжке
 ru: Бегун Нурми
-en: 
+en: Nurmi the runner
 
 # крылатая фраза (кусок строки)
 ru: Гражданин же, отмахавший восемь коридоров, легко мог соперничать в быстроте с птицей, беговой лошадью и чемпионом мира — бегуном Нурми.
-en: 
+en: But a citizen who had {clocked up|отмахал (clock up — набрать, «намотать» расстояние)} eight corridors could easily compete in speed with a bird, a racehorse and the world champion — Nurmi the runner.
 
 ru: Повернув направо, мадам Грицацуева побежала.
-en: 
+en: Turning right, Madame Gritsatsuyeva {broke into a run|побежала (break into a run — перейти на бег)}.
 
 ru: Трещал паркет.
-en: 
+en: The parquet crackled.
 
 # заголовок записи в книжке
 ru: Остап Бендер
 en: Ostap Bender
 
 ru: Навстречу ей быстро шел брюнет в голубом жилете и малиновых башмаках.
-en: 
+en: Coming quickly towards her was a {dark-haired man|«брюнет» — темноволосый мужчина (brunette по-английски — обычно о женщине)} in a light-blue waistcoat and crimson shoes.
 
 ru: По лицу Остапа было видно, что посещение Дома народов в столь поздний час вызвано чрезвычайными делами концессии.
-en: 
+en: It was clear from Ostap’s face that his visit to the House of the Peoples at so late an hour had been occasioned by extraordinary business of the concession.
 
 ru: Очевидно, в планы технического руководителя не входила встреча с любимой.
-en: 
+en: Evidently a meeting with his beloved had not been part of the plans of the technical manager.
 
 # выбор игрока
 ru: Повернуть назад
-en: 
+en: Turn back
 
 # выбор игрока
 ru: Объясниться с любимой
-en: 
+en: {Have it out|объясниться (have it out — выяснить отношения)} with the beloved
 
 # дописано для игры (не из романа)
 ru: Остап шагнул было навстречу, но вспомнил о стуле, о браслете и о ситечке.
-en: 
+en: Ostap took a step towards her, but remembered the chair, the bracelet and the tea strainer.
 
 ru: При виде вдовушки Бендер повернулся и, не оглядываясь, пошел вдоль стены назад.
-en: 
+en: At the sight of the little widow Bender turned round and, without a backward glance, retreated along the wall.
 
 # говорит: Вдова Грицацуева
 ru: — Товарищ Бендер, — закричала вдова в восторге, — куда же вы?
-en: 
+en: ‘Comrade Bender,’ cried the widow in delight, ‘where are you going?’
 
 # выбор игрока
 ru: Усилить ход
-en: 
+en: {Speed up|прибавить ходу (speed up — ускорить(ся))}
 
 # выбор игрока
 ru: Юркнуть в ближайшую дверь
-en: 
+en: Dart through the nearest door
 
 # дописано для игры (не из романа)
 ru: Остап дернул было ручку ближайшей двери, но дверь не поддалась.
-en: 
+en: Ostap tugged at the handle of the nearest door, but the door would not budge.
 
 ru: Великий комбинатор усилил ход.
-en: 
+en: The great schemer {increased his speed|усилил ход}.
 
 ru: Наддала и вдова.
-en: 
+en: The widow {put on a spurt|наддала (put on a spurt — сделать рывок, прибавить ходу)} too.
 
 # говорит: Вдова Грицацуева
 ru: — Подождите, что я скажу, — просила она.
-en: 
+en: ‘Wait, let me tell you something,’ she begged.
 
 ru: Но слова не долетали до слуха Остапа.
-en: 
+en: But the words did not reach Ostap’s ears.
 
 ru: В его ушах уже пел и свистал ветер.
-en: 
+en: The wind was already singing and whistling in his ears.
 
 # заголовок записи в книжке
 ru: Внутренние железные лестницы
-en: 
+en: Internal iron staircases
 
 ru: Он мчался четвертым коридором, проскакивал пролеты внутренних железных лестниц.
-en: 
+en: He sped along the fourth corridor, {shooting through|проскакивал (shoot through — пронестись насквозь)} the flights of the internal iron staircases.
 
 ru: Своей любимой он оставил только эхо, которое долго повторяли ей лестничные шумы.
-en: 
+en: To his beloved he left only an echo, which the noises of the staircases repeated to her for a long time.
 
 # крылатая фраза (кусок строки)
 ru: Нашла время для рандеву.
-en: 
+en: {A fine time she picked|нашла время (fine — здесь насмешливо: «хорошенькое же»)} for a rendezvous.
 
 # говорит: Остап Бендер
 ru: — Ну, спасибо, — бурчал Остап, сидя на пятом этаже, — нашла время для рандеву. Кто прислал сюда эту знойную дамочку?
-en: 
+en: ‘Well, thanks very much,’ grumbled Ostap, sitting on the {fourth floor|по-британски этажи считают от ground floor — первого; пятый этаж — fourth floor}, ‘{a fine time she picked|нашла время (fine — здесь насмешливо: «хорошенькое же»)} for a rendezvous. Who sent this sultry little lady here?’
 
 # выбор игрока
 ru: Ликвидировать московское отделение
-en: 
+en: Liquidate the Moscow branch
 
 # выбор игрока
 ru: Переждать и вернуться к делам концессии
-en: 
+en: {Wait it out|переждать (wait out — переждать)} and get back to the affairs of the concession
 
 # дописано для игры (не из романа)
 ru: Остап подумал было переждать, но знойная дамочка могла объявиться снова.
-en: 
+en: Ostap thought of {waiting it out|переждать (wait out — переждать)}, but the sultry little lady might {turn up|объявиться (turn up — появиться, объявиться)} again.
 
 # крылатая фраза (кусок строки)
 ru: Пора уже ликвидировать московское отделение концессии
-en: 
+en: {It’s high time|пора уже (high time — давно пора)} to liquidate the Moscow branch of the concession
 
 # заголовок записи в книжке
 ru: Гусар-одиночка с мотором
-en: 
+en: A lone hussar with a motor
 
 # говорит: Остап Бендер
 ru: Пора уже ликвидировать московское отделение концессии, а то еще, чего доброго, ко мне приедет гусар-одиночка с мотором.
-en: 
+en: ‘{It’s high time|пора уже (high time — давно пора)} to liquidate the Moscow branch of the concession, or else, {heaven forbid|чего доброго}, a {lone hussar with a motor|«гусар-одиночка с мотором» — так Остап прозвал Полесова (гл. XIV): того и гляди, и он явится в Москву} will come to visit me.’
 
 ru: В это время мадам Грицацуева, отделенная от Остапа тремя этажами, тысячью дверей и дюжиной коридоров, вытерла подолом нижней юбки разгоряченное лицо и начала поиски.
-en: 
+en: Meanwhile Madame Gritsatsuyeva, separated from Ostap by three floors, a thousand doors and a dozen corridors, wiped her {flushed face|разгорячённое лицо (flushed — раскрасневшийся)} with the hem of her petticoat and began her search.
 
 # выбор игрока
 ru: Искать мужа
-en: 
+en: Search for her husband
 
 # выбор игрока
 ru: Махнуть рукой и уйти домой
-en: 
+en: {Give it up|махнуть рукой (give up — бросить, отступиться)} and go home
 
 # дописано для игры (не из романа)
 ru: Вдова повернула было к выходу, но вспомнила про мужнин браслет.
-en: 
+en: The widow turned towards the exit, but remembered the bracelet, her husband’s present.
 
 ru: Сперва она хотела поскорей найти мужа и объясниться с ним.
-en: 
+en: At first she wanted to find her husband as quickly as possible and {have it out|объясниться (have it out — выяснить отношения)} with him.
 
 # дата и время
 ru: Москва · Дом народов, ночь
-en: 
+en: Moscow · the House of the Peoples, night
 
 # заголовок записи в книжке
 ru: Несветлые лампы
-en: 
+en: Dim lamps
 
 ru: В коридорах зажглись несветлые лампы.
-en: 
+en: Dim lamps came on in the corridors.
 
 # предмет для осмотра
 ru: Лампы
-en: 
+en: Lamps
 
 ru: Все лампы, все коридоры и все двери были одинаковы.
-en: 
+en: All the lamps, all the corridors and all the doors were alike.
 
 ru: Вдове стало страшно.
-en: 
+en: The widow grew frightened.
 
 ru: Ей захотелось уйти.
-en: 
+en: She wanted to leave.
 
 # выбор игрока
 ru: Бежать куда глаза глядят
-en: 
+en: Run {wherever her legs carry her|куда глаза глядят — куда попало, не разбирая дороги}
 
 # выбор игрока
 ru: Стучаться во все двери подряд
-en: 
+en: Knock on every door in turn
 
 # дописано для игры (не из романа)
 ru: Вдова постучала было в одну дверь, в другую, но за дверями было тихо.
-en: 
+en: The widow knocked at one door, then at another, but all was quiet behind the doors.
 
 ru: Подчиняясь коридорной прогрессии, она неслась со все усиливающейся быстротой.
-en: 
+en: Obeying the corridor progression, she rushed along at ever greater speed.
 
 ru: Через полчаса уже невозможно было остановиться.
-en: 
+en: Half an hour later it was already impossible to stop.
 
 ru: Двери президиумов, секретариатов, месткомов, орготделов и редакций с грохотом пролетали по обе стороны ее громоздкого тела.
-en: 
+en: The doors of presidiums, secretariats, {trade-union committees|«месткомы» — местные профсоюзные комитеты}, {organisation departments|«орготделы» — организационные отделы} and editorial offices flew thundering past on either side of her bulky body.
 
 # заголовок записи в книжке
 ru: Урны для окурков
-en: 
+en: Bins for {cigarette ends|окурки (cigarette end — окурок)}
 
 ru: На ходу железными своими юбками она опрокидывала урны для окурков.
-en: 
+en: As she went, she knocked over the bins for {cigarette ends|окурки (cigarette end — окурок)} with those iron skirts of hers.
 
 ru: С кастрюльным шумом урны катились по ее следам.
-en: 
+en: With a saucepan clatter the bins rolled along {in her wake|по её следам (wake — след за кораблём на воде)}.
 
 ru: В углах коридоров образовывались вихри и водовороты.
-en: 
+en: Whirlwinds and whirlpools formed in the corners of the corridors.
 
 ru: Хлопали растворившиеся форточки.
-en: 
+en: {Ventilation panes|«форточки» — маленькие створки в окне для проветривания}, {blown open|растворившиеся (blow open — распахнуть: о ветре)}, were banging.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Указующие персты
-en: 
+en: Pointing fingers
 
 ru: Указующие персты, намалеванные трафаретом на стенах, втыкались в бедную путницу.
-en: 
+en: Pointing fingers, daubed on the walls with a stencil, jabbed at the poor wayfarer.
 
 # заголовок записи в книжке
 ru: Две стеклянные двери
-en: 
+en: Two glass doors
 
 # заголовок записи в книжке
 ru: Площадка внутренней лестницы
-en: 
+en: The landing of the internal staircase
 
 ru: Наконец Грицацуева попала на площадку внутренней лестницы.
-en: 
+en: At last Gritsatsuyeva {found herself|оказалась (find oneself — оказаться)} on the landing of an internal staircase.
 
 # выбор игрока
 ru: Сбежать вниз
-en: 
+en: Run downstairs
 
 # выбор игрока
 ru: Вернуться в коридор
-en: 
+en: Go back to the corridor
 
 # дописано для игры (не из романа)
 ru: Вдова оглянулась было на коридор, но там было еще страшнее.
-en: 
+en: The widow looked back at the corridor, but it was even more frightening there.
 
 ru: Там было темно, но вдова преодолела страх, сбежала вниз и дернула стеклянную дверь.
-en: 
+en: It was dark there, but the widow overcame her fear, ran downstairs and tugged at the glass door.
 
 # предмет для осмотра
 ru: Стеклянная дверь
-en: 
+en: Glass door
 
 ru: Дверь была заперта.
-en: 
+en: The door was locked.
 
 ru: Вдова бросилась назад.
-en: 
+en: The widow rushed back.
 
 ru: Но дверь, через которую она только что прошла, была тоже закрыта чьей-то заботливой рукой.
-en: 
+en: But the door she had just come through had also been shut by some solicitous hand.
 
 # крылатая фраза (кусок строки)
 ru: В Москве любят запирать двери.
-en: 
+en: In Moscow they love locking doors.
 
 # заголовок записи в книжке
 ru: Парадные подъезды
-en: 
+en: {Front entrances|парадные подъезды (front — передний; парадный)}
 
 ru: Тысячи парадных подъездов заколочены изнутри досками, и сотни тысяч граждан пробираются в свои квартиры черным ходом.
-en: 
+en: Thousands of {front entrances|парадные подъезды (front — передний; парадный)} are {boarded up|заколочены досками (board up — заколотить досками)} from the inside, and hundreds of thousands of citizens {make their way|пробираются (make one’s way — пробираться)} into their flats {by the back stairs|чёрным ходом (back stairs — чёрная лестница)}.
 
 ru: Давно прошел восемнадцатый год, давно уже стало смутным понятие — «налет на квартиру», сгинула подомовая охрана, организованная жильцами в целях безопасности,
-en: 
+en: The year 1918 is long past, the notion of ‘a raid on a flat’ has long since grown hazy, the {house guards|«подомовая охрана» — дежурства самих жильцов у ворот и подъездов своего дома в годы Гражданской войны} organised by the tenants for the sake of safety have vanished,
 
 ru: разрешается проблема уличного движения, строятся огромные электростанции, делаются величайшие научные открытия, но нет человека, который посвятил бы свою жизнь разрешению проблемы закрытых дверей.
-en: 
+en: the problem of street traffic is being solved, enormous {power stations|электростанции} are being built, the greatest scientific discoveries are being made, but there is no one who would devote his life to solving the problem of closed doors.
 
 # заголовок записи в книжке
 ru: Цирк
-en: 
+en: The circus
 
 ru: Кто тот человек, который разрешит загадку кинематографов, театров и цирков?
-en: 
+en: Who is the man who will solve the riddle of cinemas, theatres and circuses?
 
 ru: Три тысячи человек должны за десять минут войти в цирк через одни-единственные, открытые только в одной своей половине двери.
-en: 
+en: Three thousand people have to get into the circus in ten minutes through one solitary pair of doors, only one half of which is open.
 
 ru: Остальные десять дверей, специально приспособленных для пропуска больших толп народа, — закрыты.
-en: 
+en: The other ten doors, {specially designed|специально приспособленных (designed for — предназначенный для)} for letting large crowds of people through, are closed.
 
 ru: Кто знает, почему они закрыты?
-en: 
+en: Who knows why they are closed?
 
 # предмет для осмотра
 ru: Афиша с осликом
-en: 
+en: A poster with a little donkey
 
 ru: Возможно, что лет двадцать назад из цирковой конюшни украли ученого ослика, и с тех пор дирекция в страхе замуровывает удобные входы и выходы.
-en: 
+en: Possibly some twenty years ago a trained little donkey was stolen from the circus stables, and ever since then the management, in its fear, has been walling up the convenient entrances and exits.
 
 ru: А может быть, когда-то сквозняком прохватило знаменитого короля воздуха, и закрытые двери есть только отголосок учиненного королем скандала.
-en: 
+en: Or perhaps a famous {king of the air|«король воздуха» — знаменитый воздушный гимнаст, звезда цирка} once {caught a chill|простудился (catch a chill — простудиться)} in a draught, and the closed doors are merely an echo of {the scene the king made|учинённый королём скандал (make a scene — устроить скандал)}.
 
 # заголовок записи в книжке
 ru: Капельдинеры
-en: 
+en: Ushers
 
 ru: В театрах и кино публику выпускают небольшими партиями, якобы во избежание затора.
-en: 
+en: In theatres and cinemas the audience is let out in small batches, supposedly to avoid a crush.
 
 ru: Избежать заторов очень легко — стоит только открыть имеющиеся в изобилии выходы.
-en: 
+en: Avoiding crushes is very easy — one has only to open the exits, of which there are plenty.
 
 ru: Но вместо того администрация действует, применяя силу.
-en: 
+en: But instead the management resorts to force.
 
 ru: Капельдинеры, сцепившись руками, образуют живой барьер и таким образом держат публику в осаде не меньше получаса.
-en: 
+en: The ushers, {linking arms|сцепившись руками (link arms — взяться под руки)}, form a living barrier and in this way keep the audience under siege for no less than half an hour.
 
 ru: А двери, заветные двери, закрытые еще при Павле Первом, закрыты и поныне.
-en: 
+en: And the doors, the cherished doors, closed as far back as the reign of {Paul the First|Павел I — российский император (1796–1801)}, are closed to this day.
 
 # заголовок записи в книжке
 ru: Спортивный стадион
-en: 
+en: The sports stadium
 
 ru: Пятнадцать тысяч любителей футбола, возбужденные молодецкой игрой сборной Москвы, принуждены продираться к трамваю сквозь щель такую узкую, что один легко вооруженный воин мог бы задержать здесь сорок тысяч варваров, подкрепленных двумя осадными башнями.
-en: 
+en: Fifteen thousand football fans, excited by the dashing {play|игра (play — и «играть», и «игра»)} of the {Moscow select team|«сборная Москвы» — команда из лучших игроков города}, are forced to squeeze their way to the tram through a gap so narrow that a single lightly armed warrior could {hold off|задержать (hold off — сдерживать, не подпускать)} forty thousand barbarians here, reinforced by two siege towers.
 
 ru: Спортивный стадион не имеет крыши, но ворот есть несколько.
-en: 
+en: The sports stadium has no roof, but it has several gates.
 
 ru: Открыта только калиточка.
-en: 
+en: Only the little wicket gate is open.
 
 ru: Выйти можно, только проломив ворота.
-en: 
+en: One can get out only by breaking down the gates.
 
 ru: После каждого большого соревнования их ломают.
-en: 
+en: After every big competition they are broken down.
 
 ru: Но в заботах об исполнении святой традиции их каждый раз аккуратно восстанавливают и плотно запирают.
-en: 
+en: But, out of concern for the observance of a sacred tradition, they are carefully restored every time and firmly locked.
 
 ru: Если уже нет никакой возможности привесить дверь (это бывает тогда, когда ее не к чему привесить), пускаются в ход скрытые двери всех видов:
-en: 
+en: If there is absolutely no way of hanging a door (this happens when there is nothing to hang it on), concealed doors of every kind are {brought into play|пускаются в ход (bring into play — пустить в ход)}:
 
 ru: 1. Барьеры.
-en: 
+en: 1. Barriers.
 
 # заголовок записи в книжке
 ru: Барьеры
-en: 
+en: Barriers
 
 # предмет для осмотра
 ru: Барьер
-en: 
+en: Barrier
 
 ru: 2. Рогатки.
-en: 
+en: 2. {Trestles|«рогатки» — переносные уличные заграждения на козлах}.
 
 ru: 3. Перевернутые скамейки.
-en: 
+en: 3. Upturned benches.
 
 # заголовок записи в книжке
 ru: Перевернутые скамейки
-en: 
+en: Upturned benches
 
 ru: 4. Заградительные надписи.
-en: 
+en: 4. Prohibitory notices.
 
 # заголовок записи в книжке
 ru: Заградительные надписи
-en: 
+en: Prohibitory notices
 
 ru: 5. Веревки.
-en: 
+en: 5. Ropes.
 
 # заголовок записи в книжке
 ru: Веревки
-en: 
+en: Ropes
 
 ru: Барьеры в большом ходу в учреждениях.
-en: 
+en: Barriers are in wide use in institutions.
 
 ru: Ими преграждается доступ к нужному сотруднику.
-en: 
+en: They {bar access|преграждают доступ (bar — загораживать, преграждать)} to the employee you need.
 
 ru: Посетитель, как тигр, ходит вдоль барьера, стараясь знаками обратить на себя внимание.
-en: 
+en: The visitor {paces up and down|ходит взад и вперёд (pace — шагать, расхаживать)} the barrier like a tiger, trying to attract attention by making signs.
 
 ru: Это удается не всегда.
-en: 
+en: {It does not always work|это удаётся не всегда (work — и «работать», и «получаться, срабатывать»)}.
 
 ru: А может быть, посетитель принес полезное изобретение!
-en: 
+en: And perhaps the visitor has brought a useful invention!
 
 ru: А может быть, и просто хочет уплатить подоходный налог!
-en: 
+en: Or perhaps he simply wants to pay his income tax!
 
 ru: Но барьер помешал — осталось неизвестным изобретение, и налог остался неуплаченным.
-en: 
+en: But the barrier {got in the way|помешал (get in the way — мешать, стоять на пути)} — the invention remained unknown, and the tax remained unpaid.
 
 # заголовок записи в книжке
 ru: Рогатка
-en: 
+en: The trestle
 
 ru: Рогатка применяется на улице.
-en: 
+en: The trestle is used in the street.
 
 ru: Ставят ее весною на шумной магистрали якобы для ограждения производящегося ремонта тротуара.
-en: 
+en: It is set up in spring on a noisy thoroughfare, supposedly to {fence off|оградить (fence off — отгородить забором)} repairs {being carried out|производящегося (carry out — проводить, выполнять)} on the pavement.
 
 ru: И мгновенно шумная улица делается пустынной.
-en: 
+en: And instantly the noisy street becomes deserted.
 
 ru: Прохожие просачиваются в нужные им места по другим улицам.
-en: 
+en: {Passers-by|прохожие} trickle through to the places they need by way of other streets.
 
 ru: Им ежедневно приходится делать лишний километр, но легкокрылая надежда их не покидает.
-en: 
+en: Every day they have to walk an extra kilometre, but {light-winged|легкокрылая} hope does not {desert|покидает (desert [dɪˈzɜːt] — покидать; а desert [ˈdezət] — пустыня)} them.
 
 ru: Лето проходит. Вянет лист. А рогатка все стоит. Ремонт не сделан. И улица пустынна.
-en: 
+en: Summer passes. The leaf withers. And still the trestle stands. The repairs are not done. And the street is deserted.
 
 ru: Перевернутыми садовыми скамейками преграждают входы в московские скверы, которые по возмутительной небрежности строителей не снабжены крепкими воротами.
-en: 
+en: Upturned garden benches are used to {block|преградить (block — загораживать, преграждать)} the entrances to the squares of Moscow, which, through the outrageous negligence of the builders, have not been provided with sturdy gates.
 
 ru: О заградительных надписях можно было бы написать целую книгу, но это в планы авторов сейчас не входит.
-en: 
+en: A whole book could be written about prohibitory notices, but the authors have no plans to do so at present.
 
 ru: Надписи эти бывают двух родов: прямые и косвенные.
-en: 
+en: These notices {come in two kinds|бывают двух родов (come in — бывать, выпускаться каких-то видов)}: direct and indirect.
 
 ru: К прямым можно отнести:
-en: 
+en: The direct ones include:
 
 # вывеска/табличка: строки через « / »
 ru: ВХОД ВОСПРЕЩАЕТСЯ
-en: 
+en: NO ENTRY
 
 # вывеска/табличка: строки через « / »
 ru: ПОСТОРОННИМ ЛИЦАМ ВХОД ВОСПРЕЩАЕТСЯ
-en: 
+en: NO ADMITTANCE TO UNAUTHORISED PERSONS
 
 # вывеска/табличка: строки через « / »
 ru: ХОДА НЕТ
-en: 
+en: NO WAY THROUGH
 
 ru: Такие надписи иной раз вывешиваются на дверях учреждений, особенно усиленно посещаемых публикой.
-en: 
+en: Such notices are sometimes hung on the doors of institutions that are particularly heavily frequented by the public.
 
 ru: Косвенные надписи наиболее губительны.
-en: 
+en: The indirect notices are the most pernicious.
 
 ru: Они не запрещают входа, но редкий смельчак рискнет все-таки воспользоваться своим правом.
-en: 
+en: They do not forbid entry, but it is a rare daredevil who will nevertheless risk exercising his right.
 
 ru: Вот они, эти позорные надписи:
-en: 
+en: Here they are, these shameful notices:
 
 # вывеска/табличка: строки через « / »
 ru: БЕЗ ДОКЛАДА НЕ ВХОДИТЬ
-en: 
+en: DO NOT ENTER {UNLESS ANNOUNCED|без доклада (announce — объявлять; здесь: доложить о посетителе)}
 
 # вывеска/табличка: строки через « / »
 ru: ПРИЕМА НЕТ
-en: 
+en: NO VISITORS RECEIVED
 
 # вывеска/табличка: строки через « / »
 ru: СВОИМ ПОСЕЩЕНИЕМ ТЫ МЕШАЕШЬ ЗАНЯТОМУ ЧЕЛОВЕКУ
-en: 
+en: BY YOUR VISIT {YOU ARE DISTURBING|«ты мешаешь» — надпись обращается к посетителю на «ты» (по-английски you — и «ты», и «вы»)} A BUSY MAN
 
 ru: Там, где нельзя поставить барьера или рогатки, перевернуть скамейки или вывесить заградительную надпись, — там протягиваются веревки.
-en: 
+en: Where it is impossible to put up a barrier or a trestle, to overturn the benches or to hang out a prohibitory notice — there ropes are {stretched|натягивают (stretch — растягивать; натягивать)}.
 
 ru: Протягиваются они по вдохновению, в самых неожиданных местах.
-en: 
+en: They are stretched as inspiration dictates, in the most unexpected places.
 
 ru: Если они протянуты на высоте человеческой груди, дело ограничивается легким испугом и несколько нервным смехом.
-en: 
+en: If they are stretched at chest height, the matter is confined to a slight fright and somewhat nervous laughter.
 
 ru: Протянутая же на высоте лодыжки веревка может искалечить человека.
-en: 
+en: But a rope stretched at ankle height can cripple a person.
 
 # крылатая фраза (кусок строки)
 ru: К черту двери!
-en: 
+en: {To the devil with|к чёрту} doors!
 
 ru: К черту двери! К черту очереди у театральных подъездов! Разрешите войти без доклада!
-en: 
+en: {To the devil with|к чёрту} doors! {To the devil with|к чёрту} queues at theatre entrances! Allow us to enter unannounced!
 
 ru: Умоляем снять рогатку, поставленную нерадивым управдомом у своей развороченной панели!
-en: 
+en: We implore you to remove the trestle put up by a negligent house manager beside the pavement he has {torn up|разворотил (tear up — разорвать; разрыть)}!
 
 ru: Вон перевернутые скамейки! Поставьте их на место!
-en: 
+en: Down with upturned benches! Put them back {where they belong|на место (belong — принадлежать; быть на своём месте)}!
 
 # крылатая фраза (кусок строки)
 ru: В сквере приятно сидеть именно ночью.
-en: 
+en: It is at night, {above all|прежде всего; именно}, that {a square|сквер (square — и «площадь», и сквер — сад на площади)} is pleasant to sit in.
 
 ru: В сквере приятно сидеть именно ночью. Воздух чист, и в голову лезут умные мысли!
-en: 
+en: It is at night, {above all|прежде всего; именно}, that {a square|сквер (square — и «площадь», и сквер — сад на площади)} is pleasant to sit in. The air is clean, and clever thoughts come crowding into your head!
 
 # выбор игрока
 ru: Ждать утра
-en: 
+en: Wait for morning
 
 # выбор игрока
 ru: Звать сторожа
-en: 
+en: Call the watchman
 
 # дописано для игры (не из романа)
 ru: Вдова покричала было в темноту лестничной клетки, но Дом народов спал.
-en: 
+en: The widow called out into the darkness of the stairwell, but the House of the Peoples was asleep.
 
 ru: Мадам Грицацуева, сидя на лестнице у запертой стеклянной двери в самой середине Дома народов, думала о своей вдовьей судьбе,
-en: 
+en: Madame Gritsatsuyeva, sitting on the stairs by the locked glass door in the very middle of the House of the Peoples, thought about her widow’s lot,
 
 ru: изредка вздремывала и ждала утра.
-en: 
+en: dozed off {now and then|изредка (now and then — время от времени)} and waited for morning.
 
 ru: Из освещенного коридора через стеклянную дверь на вдову лился желтый свет электрических плафонов.
-en: 
+en: From the lit corridor the yellow light of the electric {ceiling lamps|«плафоны» — потолочные светильники (франц. plafond — «потолок»)} poured through the glass door onto the widow.
 
 ru: Пепельное утро проникало сквозь окна лестничной клетки.
-en: 
+en: An ashen morning was seeping in through the windows of the stairwell.
 
 # дата и время
 ru: Москва · Дом народов, утро
-en: 
+en: Moscow · the House of the Peoples, morning
 
 ru: Был тихий час, когда утро еще молодо и чисто.
-en: 
+en: It was the quiet hour when morning is still young and clean.
 
 ru: В этот час Грицацуева услышала шаги в коридоре.
-en: 
+en: At that hour Gritsatsuyeva heard footsteps in the corridor.
 
 ru: Вдова живо поднялась и припала к стеклу.
-en: 
+en: The widow got up briskly and pressed herself against the glass.
 
 ru: В конце коридора сверкнул голубой жилет.
-en: 
+en: At the end of the corridor a light-blue waistcoat flashed.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Малиновые башмаки
 en: Crimson shoes
 
 ru: Малиновые башмаки были запорошены штукатуркой.
-en: 
+en: The crimson shoes were dusted with plaster.
 
 ru: Ветреный сын турецко-подданного, стряхивая с пиджака пылинку, приближался к стеклянной двери.
-en: 
+en: The fickle son of a Turkish subject, flicking a speck of dust off his jacket, was approaching the glass door.
 
 # выбор игрока
 ru: Позвать мужа
-en: 
+en: Call her husband
 
 # выбор игрока
 ru: Затаиться и ждать, пока подойдет
-en: 
+en: {Lie low|затаиться (lie low — затаиться, притаиться)} and wait till he comes nearer
 
 # дописано для игры (не из романа)
 ru: Вдова затаилась было за стеклом, но сердце не выдержало.
-en: 
+en: The widow {kept still|затаилась (keep still — не шевелиться)} behind the glass, but her heart could not stand it.
 
 # крылатая фраза (кусок строки)
 ru: Суслик! Су-у-услик!
-en: 
+en: Gopher! {Go-o-opher|«Су-у-услик!» — протяжно}!
 
 # говорит: Вдова Грицацуева
 ru: — Суслик! — позвала вдова. — Су-у-услик!
-en: 
+en: ‘Gopher!’ called the widow. ‘{Go-o-opher|«Су-у-услик!» — протяжно}!’
 
 # предмет для осмотра
 ru: Стекло
-en: 
+en: The glass
 
 # заголовок записи в книжке
 ru: Стекло в тумане и радугах
-en: 
+en: The glass in mist and rainbows
 
 ru: Она дышала на стекло с невыразимой нежностью.
-en: 
+en: She breathed on the glass with inexpressible tenderness.
 
 ru: Стекло затуманилось, пошло радужными пятнами.
-en: 
+en: The glass {misted over|затуманилось (mist over — запотеть, затуманиться)} and {broke out in|пошло (break out in spots — покрыться пятнами)} rainbow patches.
 
 ru: В тумане и радугах сияли голубые и малиновые призраки.
-en: 
+en: In the mist and rainbows shone light-blue and crimson phantoms.
 
 ru: Остап не слышал кукования вдовы.
-en: 
+en: Ostap did not hear the widow’s cuckooing.
 
 ru: Он почесывал спину и озабоченно крутил головой.
-en: 
+en: He was scratching his back and anxiously twisting his head about.
 
 ru: Еще секунда — и он пропал бы за поворотом.
-en: 
+en: Another second — and he would have vanished round the corner.
 
 ru: Со стоном «товарищ Бендер!» бедная супруга забарабанила по стеклу.
-en: 
+en: With a moan of ‘Comrade Bender!’ the poor spouse began drumming on the glass.
 
 ru: Великий комбинатор обернулся.
-en: 
+en: The great schemer turned round.
 
 # говорит: Остап Бендер
 ru: — А, — сказал он, видя, что отделен от вдовы закрытой дверью, — вы тоже здесь?
-en: 
+en: ‘Ah,’ he said, seeing that he was separated from the widow by a closed door, ‘so you’re here too?’
 
 # говорит: Вдова Грицацуева
 ru: — Здесь, здесь, — твердила вдова радостно.
-en: 
+en: ‘Here I am, here I am,’ the widow kept saying joyfully.
 
 # выбор игрока
 ru: Дразнить через стекло
-en: 
+en: Tease her through the glass
 
 # выбор игрока
 ru: Отпереть дверь и помириться
-en: 
+en: Unlock the door and {make it up|помириться (make it up — помириться)}
 
 # дописано для игры (не из романа)
 ru: Остап взялся было за ручку, но дверь была заперта, а ключа у технического директора не было.
-en: 
+en: Ostap {took hold of|взялся за (take hold of — взяться за, ухватиться)} the handle, but the door was locked, and the technical director had no key.
 
 # крылатая фраза (кусок строки)
 ru: Обними же меня, моя радость, мы так долго не виделись
-en: 
+en: Come, embrace me, my joy, we haven’t seen each other for so long
 
 # говорит: Остап Бендер
 ru: — Обними же меня, моя радость, мы так долго не виделись, — пригласил технический директор.
-en: 
+en: ‘Come, embrace me, my joy, we haven’t seen each other for so long,’ the technical director invited her.
 
 ru: Вдова засуетилась.
-en: 
+en: The widow {got into a flutter|засуетилась (be in a flutter — быть в волнении, суетиться)}.
 
 ru: Она подскакивала за дверью, как чижик в клетке.
-en: 
+en: She was hopping up and down behind the door like a siskin in a cage.
 
 ru: Притихшие за ночь юбки опять загремели.
-en: 
+en: The skirts, which had quietened down during the night, began to clatter again.
 
 ru: Остап раскрыл объятия.
-en: 
+en: Ostap opened his arms wide.
 
 # крылатая фраза (кусок строки)
 ru: Что же ты не идешь, моя курочка? Твой тихоокеанский петушок так устал на заседании Малого Совнаркома.
-en: 
+en: Why don’t you come, my little hen? Your {Pacific cockerel|«тихоокеанский петушок» (pacific — и «тихоокеанский», и «мирный»)} got so tired at the meeting of the {Little Sovnarkom|«Малый Совнарком» — комиссия Совета народных комиссаров (правительства) для текущих дел}.
 
 # говорит: Остап Бендер
 ru: — Что же ты не идешь, моя курочка? Твой тихоокеанский петушок так устал на заседании Малого Совнаркома.
-en: 
+en: ‘Why don’t you come, my little hen? Your {Pacific cockerel|«тихоокеанский петушок» (pacific — и «тихоокеанский», и «мирный»)} got so tired at the meeting of the {Little Sovnarkom|«Малый Совнарком» — комиссия Совета народных комиссаров (правительства) для текущих дел}.’
 
 ru: Вдова была лишена фантазии.
-en: 
+en: The widow was devoid of imagination.
 
 # говорит: Вдова Грицацуева
 ru: — Суслик, — сказала она в пятый раз. — Откройте мне дверь, товарищ Бендер.
-en: 
+en: ‘Gopher,’ she said for the fifth time. ‘Open the door for me, Comrade Bender.’
 
 # крылатая фраза (кусок строки)
 ru: Тише, девушка! Женщину украшает скромность.
-en: 
+en: {Quiet|тише! (повел.)}, young lady! Modesty adorns a woman.
 
 # говорит: Остап Бендер
 ru: — Тише, девушка! Женщину украшает скромность. К чему эти прыжки?
-en: 
+en: ‘{Quiet|тише! (повел.)}, young lady! Modesty adorns a woman. What’s all this jumping for?’
 
 ru: Вдова мучилась.
-en: 
+en: The widow was in torment.
 
 # говорит: Остап Бендер
 ru: — Ну, чего вы терзаетесь? — спрашивал Остап. — Кто вам мешает жить?
-en: 
+en: ‘Now, why are you tormenting yourself?’ Ostap was asking. ‘{Who’s stopping you from living|кто вам мешает жить (stop someone from — мешать кому-то)}?’
 
 # говорит: Вдова Грицацуева
 ru: — Сам уехал, а сам спрашивает!
-en: 
+en: ‘He went off himself, and now he’s asking!’
 
 ru: И вдова заплакала.
-en: 
+en: And the widow burst into tears.
 
 # крылатая фраза (кусок строки)
 ru: Каждая ваша слезинка — это молекула в космосе.
-en: 
+en: Every little tear of yours is a molecule in the cosmos.
 
 # говорит: Остап Бендер
 ru: — Утрите ваши глазки, гражданка. Каждая ваша слезинка — это молекула в космосе.
-en: 
+en: ‘Dry your little eyes, citizen. Every little tear of yours is a molecule in the cosmos.’
 
 # говорит: Вдова Грицацуева
 ru: — А я ждала, ждала, торговлю закрыла. За вами поехала, товарищ Бендер…
-en: 
+en: ‘And I waited and waited, I {shut up shop|закрыла торговлю (shut up shop — закрыть лавку; свернуть дело)}. I came after you, Comrade Bender…’
 
 # крылатая фраза (кусок строки)
 ru: Ну, и как вам теперь живется на лестнице? Не дует?
-en: 
+en: Well, and how do you like living on the stairs now? Isn’t it draughty?
 
 # говорит: Остап Бендер
 ru: — Ну, и как вам теперь живется на лестнице? Не дует?
-en: 
+en: ‘Well, and how do you like living on the stairs now? Isn’t it draughty?’
 
 ru: Вдова стала медленно закипать, как большой монастырский самовар.
-en: 
+en: The widow slowly began to {come to the boil|закипать (come to the boil — закипеть)}, like a big monastery samovar.
 
 # выбор игрока
 ru: Обличить: «Изменщик!»
-en: 
+en: Denounce him: ‘Deceiver!’
 
 # выбор игрока
 ru: Все простить и позвать домой
-en: 
+en: Forgive everything and call him home
 
 # дописано для игры (не из романа)
 ru: Вдова хотела было все простить, но вспомнила про браслет и про стул.
-en: 
+en: The widow was on the point of forgiving everything, but remembered the bracelet and the chair.
 
 # говорит: Вдова Грицацуева
 ru: — Изменщик! — выговорила она, вздрогнув.
-en: 
+en: ‘Deceiver!’ she {brought out|выговорила (bring out — произнести, выдавить из себя)} with a shudder.
 
 ru: У Остапа было еще немного свободного времени.
-en: 
+en: Ostap still had a little spare time.
 
 # выбор игрока
 ru: Пропеть куплет
-en: 
+en: Sing a verse
 
 # выбор игрока
 ru: Откланяться и уйти
-en: 
+en: Bow and leave
 
 # дописано для игры (не из романа)
 ru: Остап поклонился было, но свободного времени жаль было терять даром.
-en: 
+en: Ostap bowed, but {it seemed a shame|жаль было (it’s a shame — жаль, обидно)} to let his spare time {go to waste|пропасть даром (go to waste — пропадать зря)}.
 
 ru: Он защелкал пальцами и, ритмично покачиваясь, тихо пропел:
-en: 
+en: He began snapping his fingers and, swaying rhythmically, sang softly:
 
 # крылатая фраза (кусок строки)
 ru: Частица черта в нас заключена подчас!
-en: 
+en: A particle of the devil is locked in us {now and then|подчас (now and then — время от времени)}!
 
 # стихи: строки через « / »
 ru: Частица черта в нас / Заключена подчас! / И сила женских чар / Родит в груди пожар…
-en: 
+en: A particle of the devil / Is locked in us {now and then|подчас (now and then — время от времени)}! / And the power of female charms / {Lights fires|родит пожар (light a fire — зажечь огонь)} in the breasts of men…
 
 # заголовок записи в книжке
 ru: Браслет, мужнин подарок
-en: 
+en: The bracelet, a present from her husband
 
 # говорит: Вдова Грицацуева
 ru: — Чтоб тебе лопнуть! — пожелала вдова по окончании танца. — Браслет украл, мужнин подарок. А стул зачем забрал?
-en: 
+en: ‘{I hope you burst|«чтоб тебе лопнуть!» — бранное пожелание: «чтоб ты лопнул!»}!’ the widow wished him when the dance was over. ‘You stole the bracelet, a present from my husband. And what did you take the chair for?’
 
 # крылатая фраза (кусок строки)
 ru: Вы, кажется, переходите на личности?
-en: 
+en: You are {getting personal|переходите на личности (get personal — задевать лично, переходить на личности)}, it seems?
 
 # говорит: Остап Бендер
 ru: — Вы, кажется, переходите на личности? — заметил Остап холодно.
-en: 
+en: ‘You are {getting personal|переходите на личности (get personal — задевать лично, переходить на личности)}, it seems?’ Ostap remarked coldly.
 
 # говорит: Вдова Грицацуева
 ru: — Украл, украл! — твердила вдова.
-en: 
+en: ‘You stole, you stole!’ the widow kept repeating.
 
 # крылатая фраза (кусок строки)
 ru: Остап Бендер никогда ничего не крал
-en: 
+en: Ostap Bender has never stolen anything
 
 # говорит: Остап Бендер
 ru: — Вот что, девушка: зарубите на своем носике, что Остап Бендер никогда ничего не крал.
-en: 
+en: ‘Listen, young lady: {get it into your little head|«зарубите на своём носике» — крепко запомните (зарубить на носу — запомнить накрепко)} that Ostap Bender has never stolen anything.’
 
 # говорит: Вдова Грицацуева
 ru: — А ситечко кто взял?
-en: 
+en: ‘And who took the tea strainer?’
 
 # заголовок записи в книжке
 ru: Ситечко
-en: 
+en: Tea strainer
 
 # говорит: Остап Бендер
 ru: — Ах, ситечко! Из вашего неликвидного фонда? И это вы считаете кражей? В таком случае наши взгляды на жизнь диаметрально противоположны.
-en: 
+en: ‘Ah, the tea strainer! From your {illiquid assets|«неликвидный фонд» — товары и имущество, которые не продашь (слово из бухгалтерии)}? And you consider that theft? In that case our views on life are diametrically opposed.’
 
 # говорит: Вдова Грицацуева
 ru: — Унес, — куковала вдова.
-en: 
+en: ‘You carried it off,’ the widow cuckooed.
 
 # говорит: Остап Бендер
 ru: — Значит, если молодой, здоровый человек позаимствовал у провинциальной бабушки ненужную ей, по слабости здоровья, кухонную принадлежность, то, значит, он вор? Так вас прикажете понимать?
-en: 
+en: ‘So if a young, healthy man has borrowed from a provincial granny a kitchen utensil for which she, owing to her poor health, {has no use|не нужна (have no use for — не нуждаться в чём-то)}, then that makes him a thief? Is that how you {would have me understand you|прикажете понимать (have someone do — велеть кому-то сделать)}?’
 
 # говорит: Вдова Грицацуева
 ru: — Вор, вор!
-en: 
+en: ‘Thief, thief!’
 
 # выбор игрока
 ru: Объявить о разводе
-en: 
+en: Announce a divorce
 
 # выбор игрока
 ru: Вернуть ситечко
-en: 
+en: Give back the tea strainer
 
 # дописано для игры (не из романа)
 ru: Остап вспомнил было про ситечко, но оно давно уже было у Эллочки Щукиной.
-en: 
+en: Ostap remembered the tea strainer, but it had long since gone to Ellochka Shchukina.
 
 # крылатая фраза (кусок строки)
 ru: Я согласен на развод.
-en: 
+en: I agree to a divorce.
 
 # говорит: Остап Бендер
 ru: — В таком случае нам придется расстаться. Я согласен на развод.
-en: 
+en: ‘In that case we shall have to part. I agree to a divorce.’
 
 ru: Вдова кинулась на дверь. Стекла задрожали.
-en: 
+en: The widow hurled herself at the door. The panes shook.
 
 ru: Остап понял, что пора уходить.
-en: 
+en: Ostap realised that it was time to go.
 
 # крылатая фраза (кусок строки)
 ru: Мы разошлись, как в море корабли.
-en: 
+en: We have parted {like ships at sea|«как в море корабли» — книжный образ разлуки; у англичан похожий: ships that pass in the night (Лонгфелло)}.
 
 # говорит: Остап Бендер
 ru: — Обниматься некогда, — сказал он, — прощай, любимая! Мы разошлись, как в море корабли.
-en: 
+en: ‘No time for embraces,’ he said, ‘{farewell|прощай}, my beloved! We have parted {like ships at sea|«как в море корабли» — книжный образ разлуки; у англичан похожий: ships that pass in the night (Лонгфелло)}.’
 
 # крылатая фраза (кусок строки)
 ru: Караул!!
-en: 
+en: {Help|«караул!» — крик о помощи}!!
 
 # говорит: Вдова Грицацуева
 ru: — Караул!! — завопила вдова.
-en: 
+en: ‘{Help|«караул!» — крик о помощи}!!’ yelled the widow.
 
 # заголовок записи в книжке
 ru: Физкультурные сады
-en: 
+en: The {gardens of physical culture|«физкультурные сады» — сады со спортивными площадками (physical culture — физкультура)}
 
 # выбор игрока
 ru: Уйти через окно
-en: 
+en: Leave by the window
 
 # выбор игрока
 ru: Уйти лестницей, как все люди
-en: 
+en: Take the stairs like everybody else
 
 # дописано для игры (не из романа)
 ru: Остап повернул было к лестнице, но оттуда уже доносились шаркающие шаги.
-en: 
+en: Ostap turned towards the stairs, but shuffling footsteps could already be heard from that direction.
 
 ru: Но Остап уже был в конце коридора.
-en: 
+en: But Ostap was already at the end of the corridor.
 
 # предмет для осмотра
 ru: Подоконник
-en: 
+en: Windowsill
 
 ru: Он встал на подоконник,
-en: 
+en: He stepped up onto the windowsill,
 
 ru: тяжело спрыгнул на влажную после ночного дождя землю
-en: 
+en: jumped down heavily onto the ground, damp after the overnight rain
 
 ru: и скрылся в блистающих физкультурных садах.
-en: 
+en: and vanished into the glittering {gardens of physical culture|«физкультурные сады» — сады со спортивными площадками (physical culture — физкультура)}.
 
 # заголовок записи в книжке
 ru: Сторож Дома народов
-en: 
+en: The watchman of the House of the Peoples
 
 ru: На крики вдовы набрел проснувшийся сторож.
-en: 
+en: Following the widow’s cries, the watchman, who had woken up, {came upon her|набрёл на неё (come upon — наткнуться)}.
 
 ru: Он выпустил узницу, пригрозив штрафом.
-en: 
+en: He {let the prisoner out|выпустил узницу (let out — выпустить)}, threatening her with a fine.
