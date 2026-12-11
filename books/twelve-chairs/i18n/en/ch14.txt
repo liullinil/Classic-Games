@@ -3,1617 +3,1617 @@
 
 # заголовок записи в книжке
 ru: «Союз меча и орала»
-en: 
+en: ‘The Union of Sword and Plough’
 
 # подпись места · заголовок записи в книжке
 ru: Гусище
-en: 
+en: Gusishche
 
 # заголовок записи в книжке
 ru: Паша Эмильевич
-en: 
+en: Pasha Emilyevich
 
 # подпись места
 ru: Двор дома № 7
-en: 
+en: The yard of {No.|№ — номер (сокр. от лат. numero)} 7
 
 # дата и время
 ru: Воскресенье, 1 мая 1927 года · ночь
-en: 
+en: Sunday, 1 May 1927 · night
 
 # заголовок записи в книжке
 ru: Елена Станиславовна Боур
-en: 
+en: Yelena Stanislavovna Bour
 
 ru: Когда женщина стареет, с ней могут произойти многие неприятности:
-en: 
+en: When a woman grows old, many unpleasant things may befall her:
 
 ru: могут выпасть зубы, поседеть и поредеть волосы, развиться одышка, может нагрянуть тучность, может одолеть крайняя худоба,
-en: 
+en: her teeth may {fall out|выпасть}, her hair may go grey and sparse, she may grow {short of breath|страдающий одышкой (breath — дыхание)}, corpulence may {descend upon her|нагрянуть, обрушиться на неё}, extreme thinness may overcome her,
 
 ru: но голос у нее не изменится.
-en: 
+en: but her voice will not change.
 
 ru: Он останется таким же, каким был у нее гимназисткой, невестой или любовницей молодого повесы.
-en: 
+en: It will remain just as it was when she was a {grammar-school girl|гимназистка (grammar school — гимназия)}, a fiancée or the mistress of a young rake.
 
 ru: Поэтому, когда Полесов постучал в дверь и Елена Станиславовна спросила: «Кто там?» — Воробьянинов дрогнул.
-en: 
+en: That is why, when Polesov knocked at the door and Yelena Stanislavovna asked ‘Who’s there?’ — Vorobyaninov {gave a start|вздрогнул (start — и «начало», и «вздрагивание»)}.
 
 # выбор: мысль
 ru: Этот голос!..
-en: 
+en: That voice!…
 
 # дата и время
 ru: Девяносто девятый год
-en: 
+en: The year 1899
 
 ru: Голос его любовницы был тот же, что и в девяносто девятом году, перед открытием парижской выставки.
-en: 
+en: The voice of his mistress was the same as it had been in ’99, before the opening of the {Paris Exhibition|Всемирная выставка в Париже 1900 года}.
 
 # крылатая фраза (кусок строки)
 ru: Как вы изменились!
-en: 
+en: How you have changed!
 
 # подпись места
 ru: Квартира гадалки
-en: 
+en: The {fortune-teller’s|гадалки} flat
 
 ru: Но, войдя в комнату и сжимая веки от света, Ипполит Матвеевич увидел, что от былой красоты не осталось и следа.
-en: 
+en: But on entering the room, {screwing up his eyes|щурясь, сжимая веки (screw up — сощурить, сморщить)} against the light, Ippolit Matveyevich saw that not a trace remained of her former beauty.
 
 # выбор игрока
 ru: Ахнуть вслух
-en: 
+en: Gasp aloud
 
 # выбор игрока
 ru: Сдержаться, как подобает рыцарю
-en: 
+en: Restrain yourself, as befits a knight
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было сдержаться, но слова вырвались сами.
-en: 
+en: Ippolit Matveyevich meant to restrain himself, but the words {burst out|вырвались (burst out — вырваться наружу)} {of their own accord|сами собой}.
 
 # говорит: Ипполит Матвеевич
 ru: — Как вы изменились! — сказал он невольно.
-en: 
+en: ‘How you have changed!’ he said involuntarily.
 
 ru: Старуха бросилась ему на шею.
-en: 
+en: The old woman flung her arms round his neck.
 
 # говорит: Елена Станиславовна
 ru: — Спасибо, — сказала она, — я знаю, чем вы рисковали, придя ко мне. Вы тот же великодушный рыцарь.
-en: 
+en: ‘Thank you,’ she said, ‘I know what you risked by coming to see me. You are the same magnanimous knight as ever.
 
 # говорит: Елена Станиславовна
 ru: Я не спрашиваю вас, зачем вы приехали из Парижа. Видите, я не любопытна.
-en: 
+en: ‘I do not ask you why you have come from Paris. You see, I am not curious.’
 
 # выбор игрока
 ru: Признаться, что не из Парижа
-en: 
+en: Admit you have not come from Paris
 
 # выбор игрока
 ru: Подыграть: да, из Парижа
-en: 
+en: {Play along|подыграть (play along — подыгрывать, притворно соглашаться)}: yes, from Paris
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич приосанился было, но лгать старой знакомой не сумел.
-en: 
+en: Ippolit Matveyevich {drew himself up|приосанился, выпрямился (draw oneself up — выпрямиться во весь рост)}, but could not {bring himself to|заставить себя (bring oneself to — решиться)} lie to an old acquaintance.
 
 # говорит: Ипполит Матвеевич
 ru: — Но я приехал вовсе не из Парижа, — растерянно сказал Воробьянинов.
-en: 
+en: ‘But I haven’t come from Paris at all,’ said Vorobyaninov in confusion.
 
 # говорит: Остап Бендер
 ru: — Мы с коллегой прибыли из Берлина, — поправил Остап, нажимая на локоть Ипполита Матвеевича, — об этом не рекомендуется говорить вслух.
-en: 
+en: ‘My colleague and I have arrived from Berlin,’ Ostap corrected him, pressing on Ippolit Matveyevich’s elbow, ‘and it is not advisable to speak of it aloud.’
 
 # говорит: Елена Станиславовна
 ru: — Ах, я так рада вас видеть! — возопила гадалка. — Войдите сюда, в эту комнату…
-en: 
+en: ‘Oh, I am so glad to see you!’ cried the {fortune-teller|гадалка}. ‘Come in here, into this room…
 
 # говорит: Елена Станиславовна
 ru: А вы, Виктор Михайлович, простите, но не зайдете ли вы через полчаса?
-en: 
+en: ‘And you, Viktor Mikhailovich — forgive me, but won’t you {look in|заглянуть, зайти (look in — заглянуть ненадолго)} again in half an hour?’
 
 # выбор игрока
 ru: Оставить стариков вдвоем
-en: 
+en: Leave the old pair alone together
 
 # выбор игрока
 ru: Остаться при свидании
-en: 
+en: Stay for the rendezvous
 
 # выбор игрока
 ru: Остаться
-en: 
+en: Stay
 
 # дописано для игры (не из романа)
 ru: Остап взглянул на гадалку, на Ипполита Матвеевича и понял, что третий здесь лишний.
-en: 
+en: Ostap glanced at the {fortune-teller|гадалка}, then at Ippolit Matveyevich, and realised that here {three was a crowd|«третий — лишний» (поговорка two’s company, three’s a crowd — «двое — компания, трое — толпа»)}.
 
 # крылатая фраза (кусок строки)
 ru: Первое свидание! Трудные минуты!
-en: 
+en: A first rendezvous! Difficult moments!
 
 # говорит: Остап Бендер
 ru: — О! — заметил Остап. — Первое свидание! Трудные минуты!
-en: 
+en: ‘Oh!’ remarked Ostap. ‘A first rendezvous! Difficult moments!
 
 # говорит: Остап Бендер
 ru: Разрешите и мне удалиться. Вы позволите с вами, любезнейший Виктор Михайлович?
-en: 
+en: ‘Permit me to withdraw as well. May I come with you, most amiable Viktor Mikhailovich?’
 
 # заголовок записи в книжке
 ru: Виктор Михайлович Полесов
-en: 
+en: Viktor Mikhailovich Polesov
 
 ru: Слесарь задрожал от радости.
-en: 
+en: The locksmith trembled with joy.
 
 ru: Оба ушли в квартиру Полесова,
-en: 
+en: The two of them went off to Polesov’s flat,
 
 # предмет для осмотра
 ru: Обломок ворот
-en: 
+en: Fragment of the gates
 
 # подпись места
 ru: Квартира Полесова
-en: 
+en: Polesov’s flat
 
 # заголовок записи в книжке
 ru: Ворота дома № 5
-en: 
+en: The gates of {No.|№ — номер (сокр. от лат. numero)} 5
 
 ru: где Остап, сидя на обломке ворот дома № 5 по Перелешинскому переулку,
-en: 
+en: where Ostap, sitting on a fragment of the gates of {No.|№ — номер (сокр. от лат. numero)} 5 Pereleshinsky Lane,
 
 # заголовок записи в книжке
 ru: Остап Бендер
 en: Ostap Bender
 
 ru: стал развивать перед оторопевшим кустарем-одиночкою с мотором фантасмагорические идеи, клонящиеся к спасению родины.
-en: 
+en: began expounding to the dumbfounded {lone artisan with a motor|«кустарь-одиночка с мотором» — ремесленник-одиночка, обзаведшийся мотором} phantasmagorical ideas tending towards the salvation of the motherland.
 
 ru: Через час они вернулись и застали стариков совершенно разомлевшими.
-en: 
+en: An hour later they came back and found the old pair utterly mellowed.
 
 # говорит: Ипполит Матвеевич
 ru: — А вы помните, Елена Станиславовна? — говорил Ипполит Матвеевич.
-en: 
+en: ‘And do you remember, Yelena Stanislavovna?’ Ippolit Matveyevich was saying.
 
 # говорит: Елена Станиславовна
 ru: — А вы помните, Ипполит Матвеевич? — говорила Елена Станиславовна.
-en: 
+en: ‘And do you remember, Ippolit Matveyevich?’ Yelena Stanislavovna was saying.
 
 # выбор игрока
 ru: Намекнуть на ужин
-en: 
+en: Hint at supper
 
 # выбор игрока
 ru: Дать старикам наговориться
-en: 
+en: Let the old pair {talk their fill|наговориться вдоволь (fill — вдоволь, досыта)}
 
 # дописано для игры (не из романа)
 ru: Остап послушал было про выборы в городскую управу, но голод взял свое.
-en: 
+en: Ostap listened for a while to the talk of elections to the {town board|«городская управа» — исполнительный орган городского самоуправления до революции}, but hunger prevailed.
 
 ru: «Кажется, наступил психологический момент для ужина», — подумал Остап.
-en: 
+en: ‘It seems the psychological moment for supper has arrived,’ thought Ostap.
 
 ru: И, прервав Ипполита Матвеевича, вспоминавшего выборы в городскую управу, сказал:
-en: 
+en: And, interrupting Ippolit Matveyevich, who was recalling the elections to the {town board|«городская управа» — исполнительный орган городского самоуправления до революции}, he said:
 
 # говорит: Остап Бендер
 ru: — В Берлине есть очень странный обычай: там едят так поздно, что нельзя понять, что это — ранний ужин или поздний обед.
-en: 
+en: ‘In Berlin there is a very strange custom: they eat so late there that one cannot tell whether it is an early supper or a late dinner.’
 
 ru: Елена Станиславовна встрепенулась, отвела кроличий взгляд от Воробьянинова и потащилась на кухню.
-en: 
+en: Yelena Stanislavovna roused herself, took her rabbit eyes off Vorobyaninov and {trudged off|потащилась (trudge — брести, тащиться)} to the kitchen.
 
 # крылатая фраза (кусок строки)
 ru: А теперь действовать, действовать и действовать!
-en: 
+en: And now — act, act and act again!
 
 # говорит: Остап Бендер
 ru: — А теперь действовать, действовать и действовать! — сказал Остап, понизив голос до степени полной нелегальности.
-en: 
+en: ‘And now — act, act and act again!’ said Ostap, lowering his voice to a pitch of complete illegality.
 
 ru: Он взял Полесова за руку.
-en: 
+en: He took Polesov by the hand.
 
 # говорит: Остап Бендер
 ru: — Старуха не подкачает? Надежная женщина?
-en: 
+en: ‘The old woman won’t {let us down|подкачает, подведёт (let down — подвести)}? A reliable woman?’
 
 ru: Полесов молитвенно сложил руки.
-en: 
+en: Polesov folded his hands as if in prayer.
 
 # крылатая фраза (кусок строки)
 ru: Ваше политическое кредо?
-en: 
+en: Your political credo?
 
 # говорит: Остап Бендер
 ru: — Ваше политическое кредо?
-en: 
+en: ‘Your political credo?’
 
 # говорит: Полесов
 ru: — Всегда! — восторженно ответил Полесов.
-en: 
+en: ‘{Always|«Всегда!» — Полесов не знает слова «кредо» и отвечает невпопад}!’ Polesov answered rapturously.
 
 # говорит: Остап Бендер
 ru: — Вы, надеюсь, кирилловец?
-en: 
+en: ‘You are a Kirillite, I trust?’
 
 # говорит: Полесов
 ru: — Так точно.
-en: 
+en: ‘{Yes, sir|«Так точно» — уставное военное «да»}.’
 
 ru: Полесов вытянулся в струну.
-en: 
+en: Polesov {drew himself up|вытянулся, выпрямился (draw oneself up — выпрямиться во весь рост)}, taut as a string.
 
 # крылатая фраза (кусок строки)
 ru: Россия вас не забудет!
-en: 
+en: Russia will not forget you!
 
 # говорит: Остап Бендер
 ru: — Россия вас не забудет! — рявкнул Остап.
-en: 
+en: ‘Russia will not forget you!’ barked Ostap.
 
 # предмет для осмотра
 ru: Сладкий пирожок
-en: 
+en: Sweet pie
 
 # заголовок записи в книжке
 ru: Ипполит Матвеевич Воробьянинов
 en: Ippolit Matveyevich Vorobyaninov
 
 ru: Ипполит Матвеевич, держа в руке сладкий пирожок, с недоумением слушал Остапа, но удержать его было нельзя.
-en: 
+en: Ippolit Matveyevich, holding a sweet pie in his hand, listened to Ostap in bewilderment, but there was no stopping him.
 
 ru: Его несло.
-en: 
+en: He {was carried away|«его несло»: увлёкся и не мог остановиться (be carried away — увлечься)}.
 
 ru: Великий комбинатор чувствовал вдохновение, упоительное состояние перед вышесредним шантажом.
-en: 
+en: The great schemer was feeling inspired — that intoxicating state which precedes blackmail of an {above-average|вышесредний (above average — выше среднего)} kind.
 
 ru: Он прошелся по комнате, как барс.
-en: 
+en: He paced the room like a leopard.
 
 # заголовок записи в книжке
 ru: Самовар гадалки
-en: 
+en: The {fortune-teller’s|гадалки} samovar
 
 ru: В таком возбужденном состоянии его застала Елена Станиславовна, с трудом тащившая из кухни самовар.
-en: 
+en: In this excited state he was found by Yelena Stanislavovna, who was laboriously dragging the samovar in from the kitchen.
 
 ru: Остап галантно подскочил к ней, перенял на ходу самовар и поставил его на стол.
-en: 
+en: Ostap gallantly sprang to her side, {relieved her of|перенял у неё (relieve of — избавить от ноши)} the samovar {in mid-stride|на ходу (stride — шаг)} and set it on the table.
 
 ru: Самовар свистнул.
-en: 
+en: The samovar whistled.
 
 ru: Остап решил действовать.
-en: 
+en: Ostap decided to act.
 
 # говорит: Остап Бендер
 ru: — Мадам, — сказал он, — мы счастливы видеть в вашем лице…
-en: 
+en: ‘Madame,’ he said, ‘we are happy to see {in your person|в вашем лице (in the person of — в лице кого-либо)}…’
 
 ru: Он не знал, кого он счастлив видеть в лице Елены Станиславовны.
-en: 
+en: He did not know whom he was happy to see {in the person of|в лице} Yelena Stanislavovna.
 
 ru: Пришлось начать снова.
-en: 
+en: He had to start again.
 
 ru: Изо всех пышных оборотов царского режима вертелось в голове только какое-то «милостиво повелеть соизволил».
-en: 
+en: Of all the pompous turns of phrase of the Tsarist regime, the only one going round in his head was something like ‘{has been graciously pleased to command|«милостиво повелеть соизволил» — формула царских указов; ср. британское His Majesty has been graciously pleased — «Его Величество милостиво соизволил»}’.
 
 ru: Но это было не к месту.
-en: 
+en: But that was {out of place|не к месту}.
 
 ru: Поэтому он начал деловито:
-en: 
+en: So he began in a businesslike manner:
 
 # крылатая фраза (кусок строки)
 ru: Строгий секрет! Государственная тайна!
-en: 
+en: Strict secrecy! A state secret!
 
 # говорит: Остап Бендер
 ru: — Строгий секрет! Государственная тайна!
-en: 
+en: ‘Strict secrecy! A state secret!’
 
 # заголовок записи в книжке
 ru: Гигант мысли
-en: 
+en: A giant of thought
 
 ru: Остап показал рукой на Воробьянинова.
-en: 
+en: Ostap pointed at Vorobyaninov.
 
 # говорит: Остап Бендер
 ru: — Кто, по-вашему, этот мощный старик? Не говорите, вы не можете этого знать.
-en: 
+en: ‘Who do you suppose this mighty old man is? Don’t say it — you cannot possibly know.
 
 # крылатая фраза (кусок строки)
 ru: Это — гигант мысли, отец русской демократии и особа, приближенная к императору.
-en: 
+en: ‘This is a giant of thought, the father of Russian democracy and a person close to the Emperor.’
 
 # выбор игрока
 ru: Встать во весь рост и молчать
-en: 
+en: Rise to your full height and say nothing
 
 # выбор игрока
 ru: Возразить Остапу
-en: 
+en: Contradict Ostap
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич открыл было рот, чтобы возразить, но взглянул на Остапа и раздумал.
-en: 
+en: Ippolit Matveyevich opened his mouth to object, but glanced at Ostap and {thought better of it|раздумал, передумал}.
 
 ru: Ипполит Матвеевич встал во весь свой прекрасный рост и растерянно посмотрел по сторонам.
-en: 
+en: Ippolit Matveyevich rose to his full and splendid height and looked round in confusion.
 
 ru: Он ничего не понимал, но, зная по опыту, что Остап Бендер никогда не говорит зря, молчал.
-en: 
+en: He understood nothing, but, knowing from experience that Ostap Bender never spoke idly, he kept silent.
 
 ru: В Полесове все происходящее вызвало дрожь.
-en: 
+en: Everything that was happening sent a shiver through Polesov.
 
 ru: Он стоял, задрав подбородок к потолку, в позе человека, готовящегося пройти церемониальным маршем.
-en: 
+en: He stood with his chin thrust up at the ceiling, in the pose of a man preparing to {march past|пройти церемониальным маршем (march past — пройти парадом перед трибуной)} on parade.
 
 ru: Елена Станиславовна села на стул, в страхе глядя на Остапа.
-en: 
+en: Yelena Stanislavovna sat down on a chair, gazing at Ostap in fear.
 
 # говорит: Остап Бендер
 ru: — Наших в городе много? — спросил Остап напрямик. — Каково настроение?
-en: 
+en: ‘Are there many of our people in the town?’ Ostap asked {point-blank|напрямик (букв. «в упор»)}. ‘What is the mood?’
 
 # крылатая фраза (кусок строки)
 ru: При наличии отсутствия…
-en: 
+en: In the presence of an absence…
 
 # говорит: Полесов
 ru: — При наличии отсутствия… — сказал Виктор Михайлович и стал путано объяснять свои беды.
-en: 
+en: ‘In the presence of an absence…’ said Viktor Mikhailovich, and began explaining his woes in a muddled fashion.
 
 ru: Тут был и дворник дома № 5, возомнивший о себе хам, и плашки в три восьмых дюйма, и трамвай, и прочее.
-en: 
+en: There was the caretaker of {No.|№ — номер (сокр. от лат. numero)} 5, a {jumped-up|возомнивший о себе, зазнавшийся (jumped-up — выскочка)} boor, and the {three-eighths-inch|в три восьмых дюйма} {dies|плашки — инструмент для нарезки резьбы}, and the tram, and so on.
 
 # говорит: Остап Бендер
 ru: — Хорошо! — грянул Остап. — Елена Станиславовна!
-en: 
+en: ‘Very well!’ thundered Ostap. ‘Yelena Stanislavovna!
 
 # говорит: Остап Бендер
 ru: С вашей помощью мы хотим связаться с лучшими людьми города, которых злая судьба загнала в подполье. Кого можно пригласить к вам?
-en: 
+en: ‘With your help we wish to {get in touch with|связаться с} the finest people of the town, whom cruel fate has driven underground. Whom could we invite to your flat?’
 
 # говорит: Елена Станиславовна
 ru: — Кого ж можно пригласить? Максима Петровича разве с женой?
-en: 
+en: ‘Whom could we invite? Maxim Petrovich, perhaps, with his wife?’
 
 # выбор игрока
 ru: Без жен!
-en: 
+en: No wives!
 
 # выбор игрока
 ru: Пусть приходит с женой
-en: 
+en: Let him bring his wife
 
 # дописано для игры (не из романа)
 ru: Остап прикинул: жена — лишний свидетель, а свидетели заговору ни к чему.
-en: 
+en: Ostap {weighed it up|прикинул (weigh up — взвесить, прикинуть)}: a wife is one witness too many, and a conspiracy has no use for witnesses.
 
 # говорит: Остап Бендер
 ru: — Без жены, — поправил Остап, — без жен! Вы будете единственным приятным исключением. Еще кого?
-en: 
+en: ‘Without his wife,’ Ostap corrected her, ‘without wives! You will be the only pleasant exception. Who else?’
 
 ru: В обсуждении, к которому деятельно примкнул и Виктор Михайлович, выяснилось, что пригласить можно того же Максима Петровича Чарушникова, бывшего гласного городской думы, а ныне чудесным образом сопричисленного к лику совработников,
-en: 
+en: In the discussion, in which Viktor Mikhailovich also took an active part, it emerged that they could invite that same Maxim Petrovich Charushnikov, a former {member of the town Duma|«гласный городской думы» — выборный член городского собрания до революции}, now miraculously {numbered among the blessed company|«сопричислен к лику» — церковное: так говорят о святых; здесь в шутку} of {Soviet officials|«совработники» — советские служащие},
 
 ru: хозяина «Быстроупака» Дядьева,
-en: 
+en: Dyadyev, the owner of ‘Quickpack’,
 
 ru: председателя «Одесской бубличной артели — «Московские баранки» Кислярского
-en: 
+en: Kislyarsky, chairman of the ‘Odessa Bagel Artel — “Moscow {Bread Rings|баранки — сухие хлебные кольца}”’,
 
 ru: и двух молодых людей без фамилий, но вполне надежных.
-en: 
+en: and two young men without surnames, but entirely reliable.
 
 # говорит: Остап Бендер
 ru: — В таком случае прошу пригласить их сейчас же на маленькое совещание. Под величайшим секретом.
-en: 
+en: ‘In that case, please invite them at once to a little conference. In the strictest secrecy.’
 
 ru: Заговорил Полесов:
-en: 
+en: Polesov {spoke up|заговорил (speak up — подать голос)}:
 
 # говорит: Полесов
 ru: — Я побегу к Максиму Петровичу, за Никешей и Владей, а уж вы, Елена Станиславовна, потрудитесь и сходите в «Быстроупак» и за Кислярским.
-en: 
+en: ‘I’ll run round to Maxim Petrovich and fetch Nikesha and Vladya, and you, Yelena Stanislavovna, {be so good as to|будьте так добры, потрудитесь} go to “Quickpack” and fetch Kislyarsky.’
 
 ru: Полесов умчался.
-en: 
+en: Polesov {dashed off|умчался (dash off — умчаться)}.
 
 ru: Гадалка с благоговением посмотрела на Ипполита Матвеевича и тоже ушла.
-en: 
+en: The {fortune-teller|гадалка} gave Ippolit Matveyevich a reverent look and went out too.
 
 # заголовок записи в книжке
 ru: Тридцать пять рублей
-en: 
+en: Thirty-five roubles
 
 # говорит: Ипполит Матвеевич
 ru: — Что это значит? — спросил Ипполит Матвеевич.
-en: 
+en: ‘What does this mean?’ asked Ippolit Matveyevich.
 
 # говорит: Остап Бендер
 ru: — Это значит, — ответил Остап, — что вы отсталый человек.
-en: 
+en: ‘It means,’ answered Ostap, ‘that you are {behind the times|отсталый, отстал от жизни (behind the times — «позади времён»)}.’
 
 # говорит: Ипполит Матвеевич
 ru: — Почему?
-en: 
+en: ‘Why?’
 
 # говорит: Остап Бендер
 ru: — Потому что! Простите за пошлый вопрос: сколько у вас есть денег?
-en: 
+en: ‘Because! Forgive the vulgar question: how much money have you got?’
 
 # говорит: Ипполит Матвеевич
 ru: — Каких денег?
-en: 
+en: ‘What money?’
 
 # говорит: Остап Бендер
 ru: — Всяких. Включая серебро и медь.
-en: 
+en: ‘Any money. Including silver and copper.’
 
 # говорит: Ипполит Матвеевич
 ru: — Тридцать пять рублей.
-en: 
+en: ‘Thirty-five roubles.’
 
 # говорит: Остап Бендер
 ru: — И с этими деньгами вы собирались окупить все расходы по нашему предприятию?
-en: 
+en: ‘And with that money you intended to cover all the expenses of our enterprise?’
 
 ru: Ипполит Матвеевич молчал.
-en: 
+en: Ippolit Matveyevich was silent.
 
 # говорит: Остап Бендер
 ru: — Вот что, дорогой патрон. Мне сдается, что вы меня понимаете. Вам придется побыть часок гигантом мысли и особой, приближенной к императору.
-en: 
+en: ‘{Look here|вот что; послушайте}, my dear patron. I {fancy|мне сдаётся, мне кажется (fancy — воображать, полагать)} you understand me. You will have to be a giant of thought and a person close to the Emperor for an hour or so.’
 
 # говорит: Ипполит Матвеевич
 ru: — Зачем?
-en: 
+en: ‘What for?’
 
 # говорит: Остап Бендер
 ru: — Затем, что нам нужен оборотный капитал. Завтра моя свадьба. Я не нищий. Я хочу пировать в этот знаменательный день.
-en: 
+en: ‘Because we need working capital. Tomorrow is my wedding. I am no beggar. I want to feast on this {red-letter day|знаменательный день (в старых календарях праздники печатали красным — ср. «красный день календаря»)}.’
 
 # говорит: Ипполит Матвеевич
 ru: — Что же я должен делать? — простонал Ипполит Матвеевич.
-en: 
+en: ‘But what am I to do?’ groaned Ippolit Matveyevich.
 
 # крылатая фраза (кусок строки)
 ru: Вы должны молчать. Иногда, для важности, надувайте щеки.
-en: 
+en: You must say nothing. Now and then, to look important, {puff out|надувайте (puff out — раздувать)} your cheeks.
 
 # говорит: Остап Бендер
 ru: — Вы должны молчать. Иногда, для важности, надувайте щеки.
-en: 
+en: ‘You must say nothing. Now and then, to look important, {puff out|надувайте (puff out — раздувать)} your cheeks.’
 
 # выбор игрока
 ru: — Но ведь это же… обман.
-en: 
+en: ‘But surely this is… a fraud.’
 
 # выбор игрока
 ru: Покориться молча
-en: 
+en: Submit in silence
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было покориться молча, но совесть бывшего предводителя не стерпела.
-en: 
+en: Ippolit Matveyevich meant to submit in silence, but the conscience of a former Marshal of the Nobility could not bear it.
 
 # крылатая фраза (кусок строки)
 ru: Это говорит граф Толстой? Или Дарвин?
-en: 
+en: Does Count Tolstoy say so? Or Darwin?
 
 # говорит: Остап Бендер
 ru: — Кто это говорит? Это говорит граф Толстой? Или Дарвин? Нет.
-en: 
+en: ‘And who says so? Does Count Tolstoy say so? Or Darwin? No.
 
 # говорит: Остап Бендер
 ru: Я слышу это из уст человека, который еще вчера только собирался забраться ночью в квартиру Грицацуевой и украсть у бедной вдовы мебель.
-en: 
+en: ‘I hear it from the lips of a man who only yesterday was planning to climb into Gritsatsuyeva’s flat by night and steal the poor widow’s furniture.
 
 # говорит: Остап Бендер
 ru: Не задумывайтесь. Молчите. И не забывайте надувать щеки.
-en: 
+en: ‘Don’t think about it. Keep quiet. And don’t forget to {puff out|надувать (puff out — раздувать)} your cheeks.’
 
 # говорит: Ипполит Матвеевич
 ru: — К чему ввязываться в такое опасное дело? Ведь могут донести.
-en: 
+en: ‘Why {get mixed up in|ввязываться (mix up — впутывать)} such a dangerous business? Someone might {inform on|донести на (inform on — донести)} us.’
 
 # крылатая фраза (кусок строки)
 ru: На плохие шансы я не ловлю.
-en: 
+en: I don’t {play bad odds|«на плохие шансы я не ловлю»: не играю, когда шансы плохи (odds — шансы, ставки)}.
 
 # говорит: Остап Бендер
 ru: — Об этом не беспокойтесь. На плохие шансы я не ловлю.
-en: 
+en: ‘Don’t worry about that. I don’t {play bad odds|«на плохие шансы я не ловлю»: не играю, когда шансы плохи (odds — шансы, ставки)}.
 
 # говорит: Остап Бендер
 ru: Дело будет поведено так, что никто ничего не поймет. Давайте пить чай.
-en: 
+en: ‘The business will be conducted in such a way that nobody will understand a thing. Let’s have some tea.’
 
 ru: Пока концессионеры пили и ели, а попугай трещал скорлупой подсолнухов, в квартиру входили гости.
-en: 
+en: While the concessionaires ate and drank and the parrot crackled the husks of sunflower seeds, the guests were arriving at the flat.
 
 ru: Никеша и Владя пришли вместе с Полесовым.
-en: 
+en: Nikesha and Vladya came along with Polesov.
 
 # заголовок записи в книжке
 ru: Никеша и Владя
-en: 
+en: Nikesha and Vladya
 
 ru: Виктор Михайлович не решился представить молодых людей гиганту мысли.
-en: 
+en: Viktor Mikhailovich did not dare to introduce the young men to the giant of thought.
 
 # предмет для осмотра
 ru: Холодная телятина
-en: 
+en: Cold veal
 
 ru: Они засели в уголке и принялись наблюдать за тем, как отец русской демократии ест холодную телятину.
-en: 
+en: They settled down in a corner and began to watch the father of Russian democracy eating cold veal.
 
 ru: Никеша и Владя были вполне созревшие недотепы.
-en: 
+en: Nikesha and Vladya were fully ripened duffers.
 
 ru: Каждому из них было лет под тридцать.
-en: 
+en: Each of them was {getting on for|под (getting on for thirty — под тридцать)} thirty.
 
 ru: Им, видно, очень нравилось, что их пригласили на заседание.
-en: 
+en: They were evidently delighted to have been invited to a meeting.
 
 # заголовок записи в книжке
 ru: Максим Петрович Чарушников
-en: 
+en: Maxim Petrovich Charushnikov
 
 ru: Бывший гласный городской думы Чарушников, тучный старик, долго тряс руку Ипполита Матвеевича и заглядывал ему в глаза.
-en: 
+en: Charushnikov, a former {member of the town Duma|«гласный городской думы» — выборный член городского собрания до революции} and a portly old man, shook Ippolit Matveyevich’s hand for a long time, peering into his eyes.
 
 ru: Под наблюдением Остапа старожилы города стали обмениваться воспоминаниями.
-en: 
+en: Under Ostap’s supervision the old inhabitants of the town began exchanging reminiscences.
 
 ru: Дав им разговориться, Остап обратился к Чарушникову:
-en: 
+en: Having let them {get talking|разговориться}, Ostap turned to Charushnikov:
 
 # говорит: Остап Бендер
 ru: — Вы в каком полку служили?
-en: 
+en: ‘Which regiment did you serve in?’
 
 ru: Чарушников запыхтел.
-en: 
+en: Charushnikov began to puff.
 
 # говорит: Чарушников
 ru: — Я… я, так сказать, вообще не служил, потому что, будучи облечен доверием общества, проходил по выборам.
-en: 
+en: ‘I… I, so to speak, didn’t serve at all, because, being invested with the trust of the public, I {held elective office|«проходил по выборам» — занимал выборные должности}.’
 
 # говорит: Остап Бендер
 ru: — Вы дворянин?
-en: 
+en: ‘Are you a nobleman?’
 
 # говорит: Чарушников
 ru: — Да. Был.
-en: 
+en: ‘Yes. I was.’
 
 # говорит: Остап Бендер
 ru: — Вы, надеюсь, остались им и сейчас? Крепитесь. Потребуется ваша помощь. Полесов вам говорил?
-en: 
+en: ‘You have remained one to this day, I trust? Hold firm. Your help will be needed. Has Polesov told you?
 
 # крылатая фраза (кусок строки)
 ru: Заграница нам поможет.
-en: 
+en: Abroad will help us.
 
 # говорит: Остап Бендер
 ru: Заграница нам поможет. Остановка за общественным мнением. Полная тайна организации. Внимание!
-en: 
+en: ‘Abroad will help us. Only public opinion is {holding things up|задерживает дело (hold up — задерживать)}. Complete secrecy of the organisation. Attention!’
 
 ru: Остап отогнал Полесова от Никеши и Влади и с неподдельной суровостью спросил:
-en: 
+en: Ostap shooed Polesov away from Nikesha and Vladya and asked with unfeigned severity:
 
 # говорит: Остап Бендер
 ru: — В каком полку служили? Придется послужить отечеству. Вы дворяне? Очень хорошо.
-en: 
+en: ‘Which regiment did you serve in? You will have to serve the fatherland. Are you noblemen? Very good.
 
 # крылатая фраза (кусок строки)
 ru: Запад нам поможет.
-en: 
+en: The West will help us.
 
 # говорит: Остап Бендер
 ru: Запад нам поможет. Крепитесь. Полная тайна вкладов, то есть организации. Внимание.
-en: 
+en: ‘The West will help us. Hold firm. Complete {secrecy of deposits|«тайна вкладов» — обещание сберегательных касс: о вкладе никому не сообщат}, that is, of the organisation. Attention.’
 
 ru: Остапа несло. Дело как будто налаживалось.
-en: 
+en: Ostap {was carried away|«Остапа несло»: увлёкся и не мог остановиться (be carried away — увлечься)}. Things seemed to be {shaping up|налаживаться (shape up — складываться)}.
 
 # заголовок записи в книжке
 ru: Дядьев, владелец «Быстроупака»
-en: 
+en: Dyadyev, owner of ‘Quickpack’
 
 ru: Представленный Еленой Станиславовной владельцу «Быстроупака», Остап отвел его в сторону,
-en: 
+en: Having been introduced by Yelena Stanislavovna to the owner of ‘Quickpack’, Ostap took him aside,
 
 ru: предложил ему крепиться, осведомился, в каком полку он служил, и обещал содействие заграницы и полную тайну организации.
-en: 
+en: urged him to hold firm, enquired which regiment he had served in, and promised him the assistance of Abroad and complete secrecy of the organisation.
 
 ru: Первым чувством владельца «Быстроупака» было желание как можно скорее убежать из заговорщицкой квартиры.
-en: 
+en: The first feeling of the owner of ‘Quickpack’ was a desire to escape from the conspirators’ flat as quickly as possible.
 
 ru: Он считал свою фирму слишком солидной, чтобы вступать в рискованное дело.
-en: 
+en: He considered his firm too solid to {go in for|вступать в, браться за (go in for — заниматься чем-либо)} a risky venture.
 
 # выбор игрока
 ru: Остаться и посмотреть
-en: 
+en: Stay and see
 
 # выбор игрока
 ru: Убежать из заговорщицкой квартиры
-en: 
+en: Escape from the conspirators’ flat
 
 # дописано для игры (не из романа)
 ru: Владелец «Быстроупака» шагнул было к двери, но тут ему на глаза попалась ловкая фигура Остапа.
-en: 
+en: The owner of ‘Quickpack’ took a step towards the door, but at that moment Ostap’s adroit figure {caught his eye|попалась ему на глаза (catch one’s eye — попасться на глаза)}.
 
 ru: Но, оглядев ловкую фигуру Остапа, он поколебался и стал размышлять:
-en: 
+en: But, after surveying Ostap’s adroit figure, he wavered and began to reflect:
 
 ru: «А вдруг!.. Впрочем, все зависит от того, под каким соусом все это будет подано».
-en: 
+en: ‘And what if…! Still, it all depends on what sauce it is all served with.’
 
 # заголовок записи в книжке
 ru: Заговорщицкая квартира
-en: 
+en: The conspirators’ flat
 
 ru: Дружеская беседа за чайным столом оживилась.
-en: 
+en: The friendly conversation round the tea table grew livelier.
 
 ru: Посвященные свято хранили тайну и разговаривали о городских новостях.
-en: 
+en: The initiated religiously kept the secret and talked about the news of the town.
 
 # заголовок записи в книжке
 ru: Кислярский
-en: 
+en: Kislyarsky
 
 ru: Последним пришел гражданин Кислярский, который, не будучи дворянином и никогда не служа в гвардейских полках, из краткого разговора с Остапом сразу уяснил себе положение вещей.
-en: 
+en: The last to arrive was Citizen Kislyarsky, who, being no nobleman and never having served in a Guards regiment, grasped the state of affairs at once from a brief conversation with Ostap.
 
 # говорит: Остап Бендер
 ru: — Крепитесь, — сказал Остап наставительно.
-en: 
+en: ‘Hold firm,’ said Ostap in an edifying tone.
 
 ru: Кислярский пообещал.
-en: 
+en: Kislyarsky promised he would.
 
 # говорит: Остап Бендер
 ru: — Вы, как представитель частного капитала, не можете остаться глухим к стонам родины.
-en: 
+en: ‘You, as a representative of private capital, cannot remain deaf to the groans of the motherland.’
 
 ru: Кислярский сочувственно загрустил.
-en: 
+en: Kislyarsky grew sad in sympathy.
 
 # говорит: Остап Бендер
 ru: — Вы знаете, кто это сидит? — спросил Остап, показывая на Ипполита Матвеевича.
-en: 
+en: ‘Do you know who that is sitting there?’ asked Ostap, pointing at Ippolit Matveyevich.
 
 # говорит: Кислярский
 ru: — Как же, — ответил Кислярский, — это господин Воробьянинов.
-en: 
+en: ‘Of course,’ answered Kislyarsky, ‘that’s Mr Vorobyaninov.’
 
 # говорит: Остап Бендер
 ru: — Это, — сказал Остап, — гигант мысли, отец русской демократии, особа, приближенная к императору.
-en: 
+en: ‘That,’ said Ostap, ‘is a giant of thought, the father of Russian democracy, a person close to the Emperor.’
 
 ru: «В лучшем случае, два года со строгой изоляцией, — подумал Кислярский, начиная дрожать. — Зачем я сюда пришел?»
-en: 
+en: ‘Two years in strict isolation at best,’ thought Kislyarsky, beginning to tremble. ‘Why did I come here?’
 
 # крылатая фраза (кусок строки)
 ru: Тайный союз меча и орала!
-en: 
+en: The secret Union of Sword and Plough!
 
 # говорит: Остап Бендер
 ru: — Тайный союз меча и орала! — зловеще прошептал Остап.
-en: 
+en: ‘The secret Union of Sword and Plough!’ whispered Ostap ominously.
 
 ru: «Десять лет», — мелькнула у Кислярского мысль.
-en: 
+en: ‘Ten years,’ flashed through Kislyarsky’s mind.
 
 # крылатая фраза (кусок строки)
 ru: у нас, предупреждаю, длинные руки!
-en: 
+en: our arms, I warn you, are long!
 
 # говорит: Остап Бендер
 ru: — Впрочем, вы можете уйти, но у нас, предупреждаю, длинные руки!
-en: 
+en: ‘Still, you may leave, but our arms, I warn you, are long!’
 
 ru: «Я тебе покажу, сукин сын, — подумал Остап. — Меньше, чем за сто рублей, я тебя не выпущу».
-en: 
+en: ‘I’ll show you, you son of a bitch,’ thought Ostap. ‘I won’t let you go for less than a hundred roubles.’
 
 # выбор игрока
 ru: Уйти, пока не поздно
-en: 
+en: Leave while there is still time
 
 # дописано для игры (не из романа)
 ru: Кислярский попятился было к двери, но вспомнил про длинные руки.
-en: 
+en: Kislyarsky began backing towards the door, but remembered the long arms.
 
 ru: Кислярский сделался мраморным.
-en: 
+en: Kislyarsky turned to marble.
 
 ru: Еще сегодня он так вкусно и спокойно обедал, ел куриные пупочки, бульон с орешками и ничего не знал о страшном «союзе меча и орала».
-en: 
+en: Only that day he had lunched so tastily and so peacefully, on chicken gizzards and broth with {soup nuts|«орешки» — шарики из теста к бульону (идиш mandlen)}, and had known nothing of the dreadful ‘Union of Sword and Plough’.
 
 ru: Он остался: «длинные руки» произвели на него невыгодное впечатление.
-en: 
+en: He stayed: the ‘long arms’ had made an unfavourable impression on him.
 
 # выбор игрока
 ru: Говорить о детях
-en: 
+en: Talk about the children
 
 # выбор игрока
 ru: Назвать цель союза прямо
-en: 
+en: State the aim of the Union plainly
 
 # дописано для игры (не из романа)
 ru: Остап открыл было рот, чтобы назвать цель прямо, но вовремя вспомнил о тайне организации.
-en: 
+en: Ostap opened his mouth to state the aim plainly, but remembered the secrecy of the organisation just in time.
 
 # крылатая фраза (кусок строки)
 ru: Жизнь диктует свои законы, свои жестокие законы.
-en: 
+en: Life dictates its own laws, its own cruel laws.
 
 # говорит: Остап Бендер
 ru: — Граждане! — сказал Остап, открывая заседание. — Жизнь диктует свои законы, свои жестокие законы.
-en: 
+en: ‘Citizens!’ said Ostap, opening the meeting. ‘Life dictates its own laws, its own cruel laws.
 
 # говорит: Остап Бендер
 ru: Я не стану говорить вам о цели нашего собрания — она вам известна. Цель святая.
-en: 
+en: ‘I shall not speak to you of the aim of our gathering — it is known to you. The aim is sacred.
 
 # говорит: Остап Бендер
 ru: Отовсюду мы слышим стоны. Со всех концов нашей обширной страны взывают о помощи. Мы должны протянуть руку помощи, и мы ее протянем.
-en: 
+en: ‘From every side we hear groans. From every corner of our vast country come cries for help. We must {lend a helping hand|протянуть руку помощи (lend — давать взаймы; оказывать)}, and we shall lend it.
 
 # говорит: Остап Бендер
 ru: Одни из вас служат и едят хлеб с маслом, другие занимаются отхожим промыслом и едят бутерброды с икрой.
-en: 
+en: ‘Some of you hold posts and eat bread and butter, others pursue {seasonal trades|«отхожий промысел» — заработки на стороне (о крестьянах, уходивших на заработки в город); здесь в шутку — частная торговля} and eat caviar sandwiches.
 
 # говорит: Остап Бендер
 ru: И те и другие спят в своих постелях и укрываются теплыми одеялами.
-en: 
+en: ‘Both the one and the other sleep in their own beds and cover themselves with warm blankets.
 
 # говорит: Остап Бендер
 ru: Одни лишь маленькие дети, беспризорные дети, находятся без призора.
-en: 
+en: ‘Only the little children, the neglected children, {go neglected|«находятся без призора» — остаются без присмотра; у Остапа тавтология: беспризорные — это и есть «без призора»}.
 
 # крылатая фраза (кусок строки)
 ru: цветы на асфальте
-en: 
+en: flowers on the asphalt
 
 # говорит: Остап Бендер
 ru: Эти цветы улицы, или, как выражаются пролетарии умственного труда, цветы на асфальте, заслуживают лучшей участи.
-en: 
+en: ‘These flowers of the street, or, as the proletarians of intellectual labour put it, flowers on the asphalt, deserve a better fate.
 
 # говорит: Остап Бендер
 ru: Мы, господа присяжные заседатели, должны им помочь. И мы, господа присяжные заседатели, им поможем.
-en: 
+en: ‘We, gentlemen of the jury, must help them. And we, gentlemen of the jury, shall help them.’
 
 ru: Речь великого комбинатора вызвала среди слушателей различные чувства.
-en: 
+en: The speech of the great schemer aroused a variety of feelings among his listeners.
 
 ru: Полесов не понял своего нового друга — молодого гвардейца.
-en: 
+en: Polesov did not understand his new friend, the young guardsman.
 
 ru: «Какие дети? — подумал он. — Почему дети?»
-en: 
+en: ‘What children?’ he thought. ‘Why children?’
 
 ru: Ипполит Матвеевич даже и не старался ничего понять.
-en: 
+en: Ippolit Matveyevich did not even try to understand anything.
 
 ru: Он давно уже махнул на все рукой и молча сидел, надувая щеки.
-en: 
+en: He had long since {given it all up as a bad job|махнул на всё рукой (give up as a bad job — бросить как безнадёжное дело)} and sat in silence, {puffing out|надувая (puff out — раздувать)} his cheeks.
 
 ru: Елена Станиславовна пригорюнилась.
-en: 
+en: Yelena Stanislavovna looked woebegone.
 
 ru: Никеша и Владя преданно глядели на голубую жилетку Остапа.
-en: 
+en: Nikesha and Vladya gazed devotedly at Ostap’s light-blue waistcoat.
 
 ru: Владелец «Быстроупака» был чрезвычайно доволен.
-en: 
+en: The owner of ‘Quickpack’ was extremely pleased.
 
 # крылатая фраза (кусок строки)
 ru: Не вышло — мое дело шестнадцатое.
-en: 
+en: If it doesn’t {come off|выйдет, удастся (come off — получиться)} — {not my lookout|«моё дело шестнадцатое» — меня это не касается (lookout — забота, дело)}.
 
 ru: «Красиво составлено, — решил он, — под таким соусом и деньги дать можно. В случае удачи — почет! Не вышло — мое дело шестнадцатое. Помогал детям — и дело с концом».
-en: 
+en: ‘Beautifully put together,’ he decided. ‘With a sauce like that, one could even give money. If it succeeds — honour! If it doesn’t {come off|выйдет, удастся (come off — получиться)} — {not my lookout|«моё дело шестнадцатое» — меня это не касается (lookout — забота, дело)}. I was helping children, {and that’s that|и дело с концом}.’
 
 # предмет для осмотра
 ru: Хлебные шарики
-en: 
+en: Bread pellets
 
 ru: Чарушников обменялся значительным взглядом с Дядьевым и, отдавая должное конспиративной ловкости докладчика, продолжал катать по столу хлебные шарики.
-en: 
+en: Charushnikov exchanged a meaningful glance with Dyadyev and, {giving due credit to|отдавая должное} the conspiratorial dexterity of the speaker, went on rolling bread pellets across the table.
 
 ru: Кислярский был на седьмом небе.
-en: 
+en: Kislyarsky was {in seventh heaven|на седьмом небе}.
 
 ru: «Золотая голова», — думал он.
-en: 
+en: ‘{A golden head|«золотая голова» — светлая голова, умница},’ he was thinking.
 
 ru: Ему казалось, что он еще никогда так сильно не любил беспризорных детей, как в этот вечер.
-en: 
+en: It seemed to him that he had never loved street urchins as much as he did that evening.
 
 # говорит: Остап Бендер
 ru: — Товарищи! — продолжал Остап. — Нужна немедленная помощь. Мы должны вырвать детей из цепких лап улицы, и мы вырвем их оттуда.
-en: 
+en: ‘Comrades!’ Ostap went on. ‘Immediate help is needed. We must snatch the children from the tenacious clutches of the street, and we shall snatch them from there.
 
 # крылатая фраза (кусок строки)
 ru: дети — цветы жизни
-en: 
+en: children are the flowers of life
 
 # говорит: Остап Бендер
 ru: Поможем детям. Будем помнить, что дети — цветы жизни.
-en: 
+en: ‘Let us help the children. Let us remember that children are the flowers of life.
 
 # говорит: Остап Бендер
 ru: Я приглашаю вас сейчас же сделать свои взносы и помочь детям. Только детям и никому другому. Вы меня понимаете?
-en: 
+en: ‘I invite you to make your contributions at once and help the children. Only the children and nobody else. Do you understand me?’
 
 ru: Остап вынул из бокового кармана квитанционную книжку.
-en: 
+en: Ostap took a receipt book out of his side pocket.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Квитанционная книжка
-en: 
+en: Receipt book
 
 # говорит: Остап Бендер
 ru: — Попрошу делать взносы. Ипполит Матвеевич подтвердит мои полномочия.
-en: 
+en: ‘I must ask you to make your contributions. Ippolit Matveyevich will confirm my authority.’
 
 ru: Ипполит Матвеевич надулся и наклонил голову.
-en: 
+en: Ippolit Matveyevich {puffed himself up|надулся (puff up — раздуваться; важничать)} and inclined his head.
 
 ru: Тут даже несмышленые Никеша с Владей и сам хлопотливый слесарь поняли тайную суть иносказаний Остапа.
-en: 
+en: At this point even the {dim|несмышлёные (dim — тусклый; разг. туповатый)} Nikesha and Vladya, and the fussy locksmith himself, grasped the secret meaning of Ostap’s allegories.
 
 # говорит: Остап Бендер
 ru: — В порядке старшинства, господа, — сказал Остап, — начнем с уважаемого Максима Петровича.
-en: 
+en: ‘In order of seniority, gentlemen,’ said Ostap, ‘let us begin with the esteemed Maxim Petrovich.’
 
 # заголовок записи в книжке
 ru: Пожертвования в пользу деток
-en: 
+en: Donations {in aid of|в пользу (in aid of — в помощь)} the little ones
 
 ru: Максим Петрович заерзал и дал от силы тридцать рублей.
-en: 
+en: Maxim Petrovich fidgeted and gave thirty roubles at the very most.
 
 # крылатая фраза (кусок строки)
 ru: В лучшие времена дам больше!
-en: 
+en: In better times I’ll give more!
 
 # говорит: Чарушников
 ru: — В лучшие времена дам больше! — заявил он.
-en: 
+en: ‘In better times I’ll give more!’ he declared.
 
 # крылатая фраза (кусок строки)
 ru: Лучшие времена скоро наступят
-en: 
+en: Better times will soon come
 
 # говорит: Остап Бендер
 ru: — Лучшие времена скоро наступят, — сказал Остап, — впрочем, к беспризорным детям, которых я в настоящий момент представляю, это не относится.
-en: 
+en: ‘Better times will soon come,’ said Ostap, ‘but that does not apply to the street urchins whom I represent at the present moment.’
 
 ru: Восемь рублей дали Никеша с Владей.
-en: 
+en: Eight roubles came from Nikesha and Vladya.
 
 # говорит: Остап Бендер
 ru: — Мало, молодые люди.
-en: 
+en: ‘Not enough, young men.’
 
 ru: Молодые люди зарделись.
-en: 
+en: The young men blushed.
 
 ru: Полесов сбегал домой и принес пятьдесят.
-en: 
+en: Polesov ran home and brought fifty.
 
 # говорит: Остап Бендер
 ru: — Браво, гусар! — сказал Остап. — Для гусара-одиночки с мотором этого на первый раз достаточно.
-en: 
+en: ‘Bravo, hussar!’ said Ostap. ‘For a {lone hussar with a motor|«гусар-одиночка с мотором» — Остап переиначивает «кустарь-одиночка с мотором»} that is enough for a first time.
 
 # говорит: Остап Бендер
 ru: Что скажет купечество?
-en: 
+en: ‘What will the merchant class say?’
 
 ru: Дядьев и Кислярский долго торговались и жаловались на уравнительный.
-en: 
+en: Dyadyev and Kislyarsky haggled for a long time and complained about the {equalisation levy|«уравнительный» (сбор) — налог с частных торговцев при нэпе}.
 
 # выбор игрока
 ru: Быть неумолимым
-en: 
+en: Be inexorable
 
 # выбор игрока
 ru: Уступить купцам
-en: 
+en: Yield to the merchants
 
 # дописано для игры (не из романа)
 ru: Остап хотел было уступить, но взглянул на гиганта мысли и передумал.
-en: 
+en: Ostap was about to yield, but glanced at the giant of thought and changed his mind.
 
 ru: Остап был неумолим:
-en: 
+en: Ostap was inexorable:
 
 # говорит: Остап Бендер
 ru: — В присутствии самого Ипполита Матвеевича считаю эти разговоры излишними.
-en: 
+en: ‘In the presence of Ippolit Matveyevich himself I consider such talk superfluous.’
 
 ru: Ипполит Матвеевич наклонил голову.
-en: 
+en: Ippolit Matveyevich inclined his head.
 
 ru: Купцы пожертвовали в пользу деток по двести рублей.
-en: 
+en: The merchants donated two hundred roubles each {in aid of|в пользу (in aid of — в помощь)} the little ones.
 
 # говорит: Остап Бендер
 ru: — Всего, — возгласил Остап, — четыреста восемьдесят восемь рублей. Эх! Двенадцати рублей не хватает для ровного счета.
-en: 
+en: ‘In all,’ proclaimed Ostap, ‘four hundred and eighty-eight roubles. Ah! Twelve roubles short of a round figure.’
 
 # выбор игрока
 ru: Вынести двенадцать рублей
-en: 
+en: Bring out twelve roubles
 
 # выбор игрока
 ru: Крепиться дальше
-en: 
+en: Hold firm a little longer
 
 # дописано для игры (не из романа)
 ru: Елена Станиславовна крепилась еще минуту, но ровный счет взял свое.
-en: 
+en: Yelena Stanislavovna held firm for another minute, but the round figure prevailed.
 
 ru: Елена Станиславовна, долго крепившаяся, ушла в спальню и вынесла в ридикюле искомые двенадцать рублей.
-en: 
+en: Yelena Stanislavovna, who had long been holding firm, went into the bedroom and brought out the requisite twelve roubles in her reticule.
 
 ru: Остальная часть заседания была смята и носила менее торжественный характер.
-en: 
+en: The rest of the meeting was hurried and less solemn in character.
 
 ru: Остап начал резвиться.
-en: 
+en: Ostap began to frolic.
 
 ru: Елена Станиславовна совсем размякла.
-en: 
+en: Yelena Stanislavovna melted completely.
 
 ru: Гости постепенно расходились, почтительно прощаясь с организаторами.
-en: 
+en: The guests gradually dispersed, respectfully {taking their leave of|прощаясь с (take leave of — прощаться)} the organisers.
 
 # говорит: Остап Бендер
 ru: — О дне следующего заседания вы будете оповещены особо, — говорил Остап на прощание, — строжайший секрет.
-en: 
+en: ‘You will be notified separately of the date of the next meeting,’ Ostap was saying in farewell. ‘The strictest secrecy.
 
 # говорит: Остап Бендер
 ru: Дело помощи детям должно находиться в тайне… Это, кстати, в ваших личных интересах.
-en: 
+en: ‘The cause of aid to children must be kept secret… This, {by the way|кстати}, is in your own personal interest.’
 
 ru: При этих словах Кислярскому захотелось дать еще пятьдесят рублей, но больше уже не приходить ни на какие заседания.
-en: 
+en: At these words Kislyarsky felt an urge to give another fifty roubles, but never again to come to any meetings at all.
 
 ru: Он еле удержал себя от этого порыва.
-en: 
+en: He barely managed to restrain himself from this impulse.
 
 # говорит: Остап Бендер
 ru: — Ну, — сказал Остап, — будем двигаться. Вы, Ипполит Матвеевич, я надеюсь, воспользуетесь гостеприимностью Елены Станиславовны и переночуете у нее.
-en: 
+en: ‘Well,’ said Ostap, ‘let’s be moving. You, Ippolit Matveyevich, will, I hope, {avail yourself of|воспользуетесь (avail oneself of — воспользоваться)} the hospitality of Yelena Stanislavovna and spend the night here.
 
 # говорит: Остап Бендер
 ru: Кстати, нам и для конспирации полезно разделиться на время. А я пошел.
-en: 
+en: ‘Besides, {for conspiratorial reasons|«для конспирации» — чтобы сохранить тайну} it will do us good to separate for a while. And now I’m off.’
 
 # выбор игрока
 ru: Остаться ночевать
-en: 
+en: Stay the night
 
 # выбор игрока
 ru: Уйти вместе с Остапом
-en: 
+en: Leave with Ostap
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич привстал было со стула, но Остап так на него посмотрел, что пришлось сесть.
-en: 
+en: Ippolit Matveyevich half rose from his chair, but Ostap gave him such a look that he had to sit down again.
 
 ru: Ипполит Матвеевич отчаянно подмаргивал Остапу глазом, но тот сделал вид, что не заметил этого, и вышел на улицу.
-en: 
+en: Ippolit Matveyevich kept winking desperately at Ostap, but the latter pretended not to notice and went out into the street.
 
 # подпись места · заголовок записи в книжке
 ru: Ночной Старгород
-en: 
+en: Stargorod by night
 
 # дата и время
 ru: Ночь на 2 мая 1927 года
-en: 
+en: The night of 1–2 May 1927
 
 ru: Пройдя квартал, он вспомнил, что в кармане у него лежат пятьсот честно заработанных рублей.
-en: 
+en: After walking a block, he remembered that he had five hundred honestly earned roubles in his pocket.
 
 # говорит: Остап Бендер
 ru: — Извозчик! — крикнул он. — Вези в «Феникс»!
-en: 
+en: ‘Cabman!’ he shouted. ‘To the “Phoenix”!’
 
 # заголовок записи в книжке
 ru: Ночной извозчик
-en: 
+en: The night cabman
 
 # говорит: Извозчик
 ru: — Это можно, — сказал извозчик.
-en: 
+en: ‘{Right you are|«это можно» — ладно, будет сделано (разг.)},’ said the cabman.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Ресторан «Феникс»
-en: 
+en: The ‘Phoenix’ Restaurant
 
 ru: Он неторопливо подвез Остапа к закрытому ресторану.
-en: 
+en: He drove Ostap at a leisurely pace up to a closed restaurant.
 
 # говорит: Остап Бендер
 ru: — Это что? Закрыто?
-en: 
+en: ‘What’s this? Closed?’
 
 # говорит: Извозчик
 ru: — По случаю Первого мая.
-en: 
+en: ‘On account of {May Day|Первое мая}.’
 
 # крылатая фраза (кусок строки)
 ru: И денег сколько угодно, и погулять негде!
-en: 
+en: Money galore, and nowhere to go on a spree!
 
 # говорит: Остап Бендер
 ru: — Ах, чтоб их! И денег сколько угодно, и погулять негде!
-en: 
+en: ‘Oh, {blast them|чтоб их! (blast — проклятье; blast them — будь они неладны)}! Money galore, and nowhere to go on a spree!
 
 # говорит: Остап Бендер
 ru: Ну, тогда валяй на улицу Плеханова. Знаешь?
-en: 
+en: ‘Well then, {push on|валяй, двигай дальше (push on — продолжать путь)} to Plekhanov Street. Know it?’
 
 # выбор игрока
 ru: Ехать к невесте
-en: 
+en: Drive to your fiancée
 
 # выбор игрока
 ru: Ехать в «Сорбонну» спать
-en: 
+en: Go back to the Sorbonne rooms to sleep
 
 # дописано для игры (не из романа)
 ru: Спать с пятьюстами рублями в кармане Остапу показалось глупо.
-en: 
+en: To go to bed with five hundred roubles in his pocket seemed foolish to Ostap.
 
 ru: Остап решил поехать к своей невесте.
-en: 
+en: Ostap decided to go to his fiancée.
 
 # говорит: Извозчик
 ru: — А раньше как эта улица называлась? — спросил извозчик.
-en: 
+en: ‘And what was that street called before?’ asked the cabman.
 
 # говорит: Остап Бендер
 ru: — Не знаю.
-en: 
+en: ‘I don’t know.’
 
 # говорит: Извозчик
 ru: — Куда же ехать? И я не знаю.
-en: 
+en: ‘Then where am I to drive? I don’t know it either.’
 
 ru: Тем не менее Остап велел ехать и искать.
-en: 
+en: Nevertheless Ostap told him to drive on and search.
 
 ru: Часа полтора проколесили они по пустому ночному городу,
-en: 
+en: For an hour and a half or so they rattled about the empty nocturnal town,
 
 ru: опрашивая ночных сторожей и милиционеров.
-en: 
+en: questioning night watchmen and militiamen.
 
 ru: Один милиционер долго пыжился и наконец сообщил, что Плеханова — не иначе как бывшая Губернаторская.
-en: 
+en: One militiaman {racked his brains|пыжился, ломал голову (rack one’s brains — напрягать мозги)} for a long time and at last announced that Plekhanov Street could be none other than the former Governor’s Street.
 
 # говорит: Извозчик
 ru: — Ну, Губернаторская! Я Губернаторскую хорошо знаю. Двадцать пять лет вожу на Губернаторскую.
-en: 
+en: ‘Oh, Governor’s Street! I know Governor’s Street well. Twenty-five years I’ve been driving people to Governor’s Street.’
 
 # говорит: Остап Бендер
 ru: — Ну, и езжай!
-en: 
+en: ‘Well, drive on, then!’
 
 # предмет для осмотра
 ru: Табличка на углу
 en: The sign on the corner
 
 ru: Приехали на Губернаторскую, но она оказалась не Плеханова, а Карла Маркса.
-en: 
+en: They reached Governor’s Street, but it turned out to be not Plekhanov Street but Karl Marx Street.
 
 ru: Озлобленный Остап возобновил поиски затерянной улицы имени Плеханова. Но не нашел ее.
-en: 
+en: The embittered Ostap resumed his search for the lost street named after Plekhanov. But he did not find it.
 
 # дата и время
 ru: 2 мая 1927 года · рассвет
-en: 
+en: 2 May 1927 · dawn
 
 ru: Рассвет бледно осветил лицо богатого страдальца, так и не сумевшего развлечься.
-en: 
+en: Dawn palely lit up the face of the wealthy sufferer, who had never managed to {have a good time|повеселиться, развлечься}.
 
 # говорит: Остап Бендер
 ru: — Вези в «Сорбонну»! — крикнул он. — Тоже извозчик! Плеханова не знаешь!
-en: 
+en: ‘Take me to the Sorbonne rooms!’ he shouted. ‘{Call yourself a cabman|«тоже извозчик!» — и это называется извозчик! (call yourself… — и ты ещё называешь себя…)}! You don’t know Plekhanov!’
 
 # подпись места
 ru: Улица Плеханова, 15 · свадьба
-en: 
+en: 15 Plekhanov Street · the wedding
 
 # дата и время
 ru: Понедельник, 2 мая 1927 года · вечер
-en: 
+en: Monday, 2 May 1927 · evening
 
 # заголовок записи в книжке
 ru: Дом вдовы Грицацуевой
-en: 
+en: The widow Gritsatsuyeva’s house
 
 ru: Чертог вдовы Грицацуевой сиял.
-en: 
+en: The widow Gritsatsuyeva’s {palace shone|«Чертог сиял» — начало стихов Пушкина о пире Клеопатры}.
 
 # крылатая фраза (кусок строки)
 ru: марьяжный король
-en: 
+en: the {marriageable king|«марьяжный король» — в гадании на картах король, сулящий брак (франц. mariage — брак)}
 
 ru: Во главе свадебного стола сидел марьяжный король — сын турецко-подданного.
-en: 
+en: At the head of the wedding table sat the {marriageable king|«марьяжный король» — в гадании на картах король, сулящий брак (франц. mariage — брак)} — the son of a Turkish subject.
 
 ru: Он был элегантен и пьян.
-en: 
+en: He was elegant and drunk.
 
 ru: Гости шумели.
-en: 
+en: The guests were noisy.
 
 # заголовок записи в книжке
 ru: Вдова Грицацуева
-en: 
+en: The Widow Gritsatsuyeva
 
 ru: Молодая была уже не молода. Ей было не меньше тридцати пяти лет.
-en: 
+en: The young bride was no longer young. She was at least thirty-five.
 
 ru: Природа одарила ее щедро.
-en: 
+en: Nature had endowed her generously.
 
 ru: Тут было все: арбузные груди, нос — обухом, расписные щеки и мощный затылок.
-en: 
+en: Everything was there: watermelon breasts, a nose like {the butt of an axe|«нос — обухом»: обух — тупая сторона топора (butt — толстый конец)}, painted cheeks and a powerful nape.
 
 ru: Нового мужа она обожала и очень боялась.
-en: 
+en: She adored her new husband and was very much afraid of him.
 
 ru: Поэтому звала его не по имени и даже не по отчеству, которого она так никогда и не узнала, а по фамилии: товарищ Бендер.
-en: 
+en: That was why she called him not by his first name, nor even by his patronymic, which she never did find out, but by his surname: Comrade Bender.
 
 # выбор игрока
 ru: Сесть на заветный стул
-en: 
+en: Sit on the cherished chair
 
 # выбор игрока
 ru: Сесть подальше, не мозолить глаза
-en: 
+en: Sit further off and keep out of the way
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич сел было в сторонке, но стул тянул его к себе, как магнит.
-en: 
+en: Ippolit Matveyevich sat down to one side, but the chair drew him to itself like a magnet.
 
 # предмет для осмотра
 ru: Заветный стул
-en: 
+en: The cherished chair
 
 # заголовок записи в книжке
 ru: Стул вдовы Грицацуевой
-en: 
+en: The widow Gritsatsuyeva’s chair
 
 ru: Ипполит Матвеевич снова сидел на заветном стуле.
-en: 
+en: Ippolit Matveyevich was once again sitting on the cherished chair.
 
 ru: В продолжение всего свадебного ужина он подпрыгивал на нем, чтобы почувствовать твердое.
-en: 
+en: Throughout the whole wedding supper he kept bouncing on it to feel something hard.
 
 ru: Иногда это ему удавалось.
-en: 
+en: Sometimes he succeeded.
 
 ru: Тогда все присутствующие нравились ему, и он неистово начинал кричать «горько».
-en: 
+en: Then he liked everyone present, and he would start shouting ‘{Bitter|«Горько!» — свадебный возглас: гости требуют, чтобы молодые поцеловались}!’ in a frenzy.
 
 ru: Остап все время произносил речи, спичи и тосты.
-en: 
+en: Ostap kept making speeches, {orations|«спичи» (от англ. speech — речь): застольные речи} and toasts.
 
 ru: Пили за народное просвещение и ирригацию Узбекистана.
-en: 
+en: They drank to public education and the irrigation of Uzbekistan.
 
 ru: После этого гости стали расходиться.
-en: 
+en: After that the guests began to leave.
 
 # выбор игрока
 ru: Поторопить Остапа
-en: 
+en: Urge Ostap to hurry
 
 # выбор игрока
 ru: Уйти молча
-en: 
+en: Leave without a word
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич взялся было за шляпу, но не утерпел.
-en: 
+en: Ippolit Matveyevich reached for his hat, but could not contain himself.
 
 ru: Ипполит Матвеевич задержался в передней и шепнул Бендеру:
-en: 
+en: Ippolit Matveyevich lingered in the hall and whispered to Bender:
 
 # крылатая фраза (кусок строки)
 ru: Так вы не тяните. Они там.
-en: 
+en: Don’t {drag it out|тяните (drag out — затягивать)}, then. They’re in there.
 
 # говорит: Ипполит Матвеевич
 ru: — Так вы не тяните. Они там.
-en: 
+en: ‘Don’t {drag it out|тяните (drag out — затягивать)}, then. They’re in there.’
 
 # крылатая фраза (кусок строки)
 ru: Вы — стяжатель
-en: 
+en: You are a {money-grubber|стяжатель — жадный до наживы человек}
 
 # говорит: Остап Бендер
 ru: — Вы — стяжатель, — ответил пьяный Остап, — ждите меня в гостинице. Никуда не уходите. Я могу прийти каждую минуту.
-en: 
+en: ‘You are a {money-grubber|стяжатель — жадный до наживы человек},’ answered the drunken Ostap. ‘Wait for me at the hotel. Don’t go anywhere. I may come at any minute.
 
 # крылатая фраза (кусок строки)
 ru: Адье, фельдмаршал!
-en: 
+en: {Adieu|«адье» (франц. adieu) — прощайте}, {Field Marshal|«фельдмаршал» — так Остап шутливо величает Воробьянинова}!
 
 # говорит: Остап Бендер
 ru: Уплатите в гостинице по счету. Чтоб все было готово. Адье, фельдмаршал! Пожелайте мне спокойной ночи.
-en: 
+en: ‘Settle the bill at the hotel. See that everything is ready. {Adieu|«адье» (франц. adieu) — прощайте}, {Field Marshal|«фельдмаршал» — так Остап шутливо величает Воробьянинова}! Wish me good night.’
 
 # подпись места
 ru: «Сорбонна» · ночь
-en: 
+en: The Sorbonne rooms · night
 
 # дата и время
 ru: Ночь на 3 мая 1927 года
-en: 
+en: The night of 2–3 May 1927
 
 ru: Ипполит Матвеевич пожелал и отправился в «Сорбонну» волноваться.
-en: 
+en: Ippolit Matveyevich wished him good night and went off to the Sorbonne rooms to fret.
 
 # дата и время
 ru: Вторник, 3 мая 1927 года · пять часов утра
-en: 
+en: Tuesday, 3 May 1927 · five o’clock in the morning
 
 ru: В пять часов утра явился Остап со стулом.
-en: 
+en: At five o’clock in the morning Ostap {turned up|явился (turn up — появиться)} with the chair.
 
 ru: Ипполита Матвеевича проняло.
-en: 
+en: Ippolit Matveyevich was quite overcome.
 
 ru: Остап поставил стул посредине комнаты и сел.
-en: 
+en: Ostap set the chair down in the middle of the room and sat on it.
 
 # говорит: Ипполит Матвеевич
 ru: — Как это вам удалось? — выговорил наконец Воробьянинов.
-en: 
+en: ‘How did you manage it?’ Vorobyaninov {got out|выговорил (get out — выдавить из себя слова)} at last.
 
 # говорит: Остап Бендер
 ru: — Очень просто, по-семейному.
-en: 
+en: ‘Very simply. Like one of the family.
 
 # крылатая фраза (кусок строки)
 ru: На заре ты ее не буди
-en: 
+en: {Do not wake her at dawn|«На заре ты её не буди» — романс А. Варламова на стихи А. Фета}
 
 # подпись места
 ru: Улица Плеханова, 15 · на заре
-en: 
+en: 15 Plekhanov Street · at dawn
 
 # дата и время
 ru: 3 мая 1927 года · на заре
-en: 
+en: 3 May 1927 · at dawn
 
 # говорит: Остап Бендер
 ru: Вдовица спит и видит сон. Жаль было будить. «На заре ты ее не буди». Увы!
-en: 
+en: ‘The little widow is asleep and dreaming. It seemed a pity to wake her. “{Do not wake her at dawn|«На заре ты её не буди» — романс А. Варламова на стихи А. Фета}.” Alas!’
 
 # предмет для осмотра
 ru: Записка
-en: 
+en: Note
 
 # заголовок записи в книжке
 ru: Записка «Твой Суслик»
-en: 
+en: The ‘Your Gopher’ note
 
 # крылатая фраза (кусок строки)
 ru: Твой Суслик
-en: 
+en: Your Gopher
 
 # говорит: Остап Бендер
 ru: Пришлось оставить любимой записку: «Выезжаю с докладом в Новохоперск. К обеду не жди. Твой Суслик».
-en: 
+en: ‘I had to leave my beloved a note: “Leaving for Novokhopyorsk to give a report. Don’t expect me for lunch. Your Gopher.”
 
 # говорит: Остап Бендер
 ru: А стул я захватил в столовой.
-en: 
+en: ‘And the chair I picked up in the dining room.
 
 # говорит: Остап Бендер
 ru: Трамвая в эти утренние часы нет — отдыхал на стуле по пути.
-en: 
+en: ‘There are no trams at this early hour — I rested on the chair along the way.’
 
 # подпись места
 ru: «Сорбонна» · пять часов утра
-en: 
+en: The Sorbonne rooms · five o’clock in the morning
 
 ru: Ипполит Матвеевич с урчанием кинулся к стулу.
-en: 
+en: Ippolit Matveyevich flung himself at the chair with a growl.
 
 # говорит: Остап Бендер
 ru: — Тихо, — сказал Остап, — нужно действовать без шума.
-en: 
+en: ‘Quietly,’ said Ostap, ‘we must work without any noise.’
 
 # предмет для осмотра
 ru: Плоскогубцы
-en: 
+en: Pliers
 
 ru: Он вынул из кармана плоскогубцы, и работа закипела.
-en: 
+en: He took a pair of pliers out of his pocket, and the work was soon {in full swing|в разгаре, «закипела» (swing — размах)}.
 
 # говорит: Остап Бендер
 ru: — Вы дверь заперли? — спросил Остап.
-en: 
+en: ‘Have you locked the door?’ asked Ostap.
 
 # выбор игрока
 ru: Вскрыть стул аккуратно
-en: 
+en: Open the chair carefully
 
 # выбор игрока
 ru: Вспороть как попало
-en: 
+en: Rip it open {any old how|как попало (брит. разг.)}
 
 # дописано для игры (не из романа)
 ru: Остап взялся было за край обивки, но пожалел английский ситец.
-en: 
+en: Ostap seized the edge of the upholstery, but then took pity on the English chintz.
 
 ru: Отталкивая нетерпеливого Воробьянинова, Остап аккуратно вскрыл стул, стараясь не повредить английского ситца в цветочках.
-en: 
+en: Pushing the impatient Vorobyaninov away, Ostap carefully opened up the chair, trying not to damage the English chintz with its little flowers.
 
 # говорит: Остап Бендер
 ru: — Такого материала теперь нет, надо его сохранить. Товарный голод, ничего не поделаешь.
-en: 
+en: ‘Material like this is not to be had nowadays; we must preserve it. The {goods famine|«товарный голод» — нехватка промышленных товаров в 1920-е годы} — {it can’t be helped|ничего не поделаешь}.’
 
 ru: Все это довело Ипполита Матвеевича до крайнего раздражения.
-en: 
+en: All this drove Ippolit Matveyevich to the utmost exasperation.
 
 # говорит: Остап Бендер
 ru: — Готово, — сказал Остап тихо.
-en: 
+en: ‘Done,’ said Ostap quietly.
 
 ru: Он приподнял покровы и обеими руками стал шарить между пружинами.
-en: 
+en: He lifted the coverings and began groping among the springs with both hands.
 
 ru: На лбу у него обозначилась венозная ижица.
-en: 
+en: A {venous izhitsa|«венозная ижица»: вздувшаяся вена в форме буквы Ѵ (ижица — последняя буква старой русской азбуки)} stood out on his forehead.
 
 # говорит: Ипполит Матвеевич
 ru: — Ну? — повторял Ипполит Матвеевич на разные лады: — Ну? Ну?
-en: 
+en: ‘Well?’ Ippolit Matveyevich kept repeating in various tones. ‘Well? Well?’
 
 # говорит: Остап Бендер
 ru: — Ну и ну, — отвечал Остап раздраженно, — один шанс против одиннадцати. И этот шанс…
-en: 
+en: ‘Well, well,’ Ostap answered irritably. ‘One chance against eleven. And this chance…’
 
 ru: Он хорошенько порылся в стуле и закончил:
-en: 
+en: He rummaged thoroughly in the chair and concluded:
 
 # крылатая фраза (кусок строки)
 ru: И этот шанс пока не наш.
-en: 
+en: And this chance isn’t ours yet.
 
 # говорит: Остап Бендер
 ru: — И этот шанс пока не наш.
-en: 
+en: ‘And this chance isn’t ours yet.’
 
 ru: Он поднялся во весь рост и принялся чистить коленки.
-en: 
+en: He rose to his full height and began brushing the dust off his knees.
 
 ru: Ипполит Матвеевич кинулся к стулу.
-en: 
+en: Ippolit Matveyevich rushed to the chair.
 
 ru: Брильянтов не было.
-en: 
+en: There were no diamonds.
 
 ru: У Ипполита Матвеевича обвисли руки.
-en: 
+en: Ippolit Matveyevich’s arms hung limp.
 
 ru: Но Остап был по-прежнему бодр.
-en: 
+en: But Ostap was as cheerful as ever.
 
 # говорит: Остап Бендер
 ru: — Теперь наши шансы увеличились.
-en: 
+en: ‘Now our chances have increased.’
 
 ru: Он походил по комнате.
-en: 
+en: He paced about the room for a while.
 
 # крылатая фраза (кусок строки)
 ru: Этот стул обошелся вдове больше, чем нам.
-en: 
+en: This chair cost the widow more than it cost us.
 
 # говорит: Остап Бендер
 ru: — Ничего! Этот стул обошелся вдове больше, чем нам.
-en: 
+en: ‘Never mind! This chair cost the widow more than it cost us.’
 
 # заголовок записи в книжке
 ru: Воспоминание о любимой женщине
-en: 
+en: A souvenir of the beloved woman
 
 # предмет для осмотра
 ru: Брошь, браслет, ложечки, ситечко
-en: 
+en: Brooch, bracelet, teaspoons, tea strainer
 
 ru: Остап вынул из бокового кармана золотую брошь со стекляшками, дутый золотой браслет, полдюжины золоченых ложечек и чайное ситечко.
-en: 
+en: Ostap took from his side pocket a gold brooch set with bits of glass, a hollow gold bracelet, half a dozen gilded teaspoons and a tea strainer.
 
 ru: Ипполит Матвеевич в горе даже не сообразил, что стал соучастником обыкновенной кражи.
-en: 
+en: In his grief Ippolit Matveyevich did not even realise that he had become an accomplice in a common theft.
 
 # говорит: Остап Бендер
 ru: — Пошлая вещь, — заметил Остап, — но согласитесь, что я не мог покинуть любимую женщину, не оставив о ней никакого воспоминания.
-en: 
+en: ‘Vulgar stuff,’ remarked Ostap, ‘but you must agree that I could not abandon the woman I love without keeping some souvenir of her.
 
 # крылатая фраза (кусок строки)
 ru: Это еще только начало. Конец в Москве.
-en: 
+en: This is only the beginning. The end is in Moscow.
 
 # говорит: Остап Бендер
 ru: Однако времени терять не следует. Это еще только начало. Конец в Москве. А мебельный музей — это вам не вдова; там потруднее будет!
-en: 
+en: ‘However, we mustn’t waste any time. This is only the beginning. The end is in Moscow. And a furniture museum, I can tell you, is not a widow; it will be harder there!’
 
 ru: Компаньоны запихнули обломки стула под кровать
-en: 
+en: The partners shoved the fragments of the chair under the bed
 
 # заголовок записи в книжке
 ru: Пятьсот тридцать пять рублей
-en: 
+en: Five hundred and thirty-five roubles
 
 ru: и, подсчитав деньги (их вместе с пожертвованиями в пользу детей оказалось пятьсот тридцать пять рублей),
-en: 
+en: and, having counted the money (together with the donations {in aid of|в пользу (in aid of — в помощь)} the children it came to five hundred and thirty-five roubles),
 
 ru: выехали на вокзал к московскому поезду.
-en: 
+en: set off for the station to catch the Moscow train.
 
 # подпись места
 ru: Через весь город
-en: 
+en: Right across town
 
 # дата и время
 ru: Вторник, 3 мая 1927 года · утро
-en: 
+en: Tuesday, 3 May 1927 · morning
 
 ru: Ехать пришлось через весь город на извозчике.
-en: 
+en: They had to drive right across town in a cab.
 
 ru: На Кооперативной они увидели Полесова, бежавшего по тротуару, как пугливая антилопа.
-en: 
+en: In Cooperative Street they saw Polesov running along the pavement like a skittish antelope.
 
 # заголовок записи в книжке
 ru: Дворник дома № 5
-en: 
+en: The Caretaker of {No.|№ — номер (сокр. от лат. numero)} 5
 
 ru: За ним гнался дворник дома № 5 по Перелешинскому переулку.
-en: 
+en: He was being chased by the caretaker of {No.|№ — номер (сокр. от лат. numero)} 5 Pereleshinsky Lane.
 
 ru: Заворачивая за угол, концессионеры успели заметить, что дворник настиг Виктора Михайловича и принялся его дубасить.
-en: 
+en: As they turned the corner, the concessionaires just had time to see the caretaker {catch up with|догнать, настичь (catch up with — догнать)} Viktor Mikhailovich and start pummelling him.
 
 ru: Полесов кричал «караул!» и «хам!»
-en: 
+en: Polesov was shouting ‘{Help|«Караул!» — крик о помощи}!’ and ‘Boor!’
 
 # подпись места · заголовок записи в книжке
 ru: Старгородский вокзал
-en: 
+en: Stargorod Station
 
 # выбор игрока
 ru: Переждать в уборной
-en: 
+en: {Wait it out|переждать (wait out — переждать)} in the lavatory
 
 # выбор игрока
 ru: Ждать на перроне
-en: 
+en: Wait on the platform
 
 # дописано для игры (не из романа)
 ru: Остап выглянул было на перрон, но там могла оказаться любимая женщина.
-en: 
+en: Ostap peeped out onto the platform, but the beloved woman might be there.
 
 ru: До отхода поезда сидели в уборной, опасаясь встречи с любимой женщиной.
-en: 
+en: Until the train left they sat in the lavatory, fearing an encounter with the beloved woman.
 
 # подпись места
 ru: Московский поезд
-en: 
+en: The Moscow train
 
 ru: Поезд уносил друзей в шумный центр.
-en: 
+en: The train was carrying the friends away to the noisy centre.
 
 ru: Друзья приникли к окну.
-en: 
+en: The friends pressed close to the window.
 
 ru: Вагоны проносились над Гусищем.
-en: 
+en: The carriages were sweeping along above Gusishche.
 
 ru: Внезапно Остап заревел и схватил Воробьянинова за бицепс.
-en: 
+en: Suddenly Ostap gave a roar and seized Vorobyaninov by the biceps.
 
 # говорит: Остап Бендер
 ru: — Смотрите, смотрите! — крикнул он. — Скорее! Альхен, с-сукин сын!..
-en: 
+en: ‘Look, look!’ he shouted. ‘Quick! Alkhen, the {s-son of a bitch|с-сукин сын}!…’
 
 ru: Ипполит Матвеевич посмотрел вниз.
-en: 
+en: Ippolit Matveyevich looked down.
 
 # предмет для осмотра
 ru: Тачка
-en: 
+en: Wheelbarrow
 
 ru: Под насыпью дюжий усатый молодец тащил тачку, груженную рыжей фисгармонией и пятью оконными рамами.
-en: 
+en: Below the embankment a strapping, moustachioed young fellow was hauling a wheelbarrow loaded with a ginger harmonium and five window frames.
 
 # заголовок записи в книжке
 ru: Александр Яковлевич (Альхен)
-en: 
+en: Alexander Yakovlevich (Alkhen)
 
 ru: Тачку подталкивал стыдливого вида гражданин в мышиной толстовочке.
-en: 
+en: The wheelbarrow was being pushed along by a {bashful-looking|стыдливого вида (-looking — «на вид»)} citizen in a {mouse-grey|мышиного цвета} little {Tolstoy blouse|«толстовка» — длинная блуза с поясом, как у Льва Толстого}.
 
 ru: Солнце пробилось сквозь тучи. Сияли кресты церквей.
-en: 
+en: The sun broke through the clouds. The crosses of the churches shone.
 
 # выбор игрока
 ru: Окликнуть Пашку
-en: 
+en: Call out to Pashka
 
 # выбор игрока
 ru: Промолчать — пусть везут
-en: 
+en: Say nothing — let them {cart it off|пусть везут (cart off — увозить)}
 
 # дописано для игры (не из романа)
 ru: Остап хотел было промолчать, но удержаться не смог.
-en: 
+en: Ostap meant to say nothing, but could not restrain himself.
 
 ru: Остап, хохоча, высунулся из окна и гаркнул:
-en: 
+en: Ostap, guffawing, leaned out of the window and bellowed:
 
 # крылатая фраза (кусок строки)
 ru: Пашка! На толкучку едешь?
-en: 
+en: Pashka! Off to the flea market?
 
 # говорит: Остап Бендер
 ru: — Пашка! На толкучку едешь?
-en: 
+en: ‘Pashka! Off to the flea market?’
 
 ru: Паша Эмильевич поднял голову, но увидел только буфера последнего вагона и еще сильнее заработал ногами.
-en: 
+en: Pasha Emilyevich raised his head, but saw only the buffers of the last carriage, and worked his legs even harder.
 
 # говорит: Остап Бендер
 ru: — Видели? — радостно спросил Остап. — Красота! Вот работают люди!
-en: 
+en: ‘Did you see that?’ Ostap asked joyfully. ‘Beautiful! Now there are people who really work!’
 
 ru: Остап похлопал загрустившего Воробьянинова по спине.
-en: 
+en: Ostap patted the downcast Vorobyaninov on the back.
 
 # крылатая фраза (кусок строки)
 ru: Заседание продолжается. Завтра вечером мы в Москве!
-en: 
+en: The meeting continues. Tomorrow evening we’ll be in Moscow!
 
 # говорит: Остап Бендер
 ru: — Ничего, папаша! Не унывайте! Заседание продолжается. Завтра вечером мы в Москве!
-en: 
+en: ‘Never mind, {Pop|«папаша» — фамильярное обращение к пожилому мужчине}! Don’t {lose heart|унывать, падать духом}! The meeting continues. Tomorrow evening we’ll be in Moscow!’
