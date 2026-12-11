@@ -131,7 +131,7 @@ ru: Воробьянинов оказался бездарным железно�
 en: Vorobyaninov proved to be a talentless railway {fare-dodger|«заяц» — безбилетный пассажир (fare — плата за проезд, dodge — увиливать)},
 
 ru: и так как попытки его сесть в поезд оказались безуспешными,
-en: and since his attempts to board the train had proved unsuccessful,
+en: and since his attempts to board the train had been unsuccessful,
 
 # подпись места
 ru: «Цветник»
@@ -279,7 +279,7 @@ en: Let them take us for free.
 
 # говорит: Остап Бендер
 ru: — Куда же вы, Киса? — сказал Остап. — Нам в автобус. Пусть везут нас бесплатно.
-en: ‘{Where are you off to|куда же вы? (be off — уходить, отправляться)}, Kisa?’ said Ostap. ‘We want the bus. Let them take us for free.’
+en: ‘{Where are you off to|куда же вы? (be off — уходить, отправляться)}, Kisa?’ said Ostap. ‘We’re getting on the bus. Let them take us for free.’
 
 # кнопка «дальше»
 ru: Ехать в город
@@ -333,7 +333,7 @@ en: But all their attempts to obtain money for the journey along the Georgian Mi
 
 # выбор игрока
 ru: Брать гривенники за вид на хребет
-en: Charge ten-kopeck pieces for the view of the range
+en: Charge a ten-kopeck piece for the view of the range
 
 # выбор игрока
 ru: Продать квитанционную книжку
@@ -380,7 +380,7 @@ en: Wait for a passing car
 
 # дописано для игры (не из романа)
 ru: Остап постоял было у шоссе, но машины шли мимо, полные платных пассажиров.
-en: Ostap stood for a while by the highway, but the cars drove past full of paying passengers.
+en: Ostap stood for a while by the road, but the cars drove past full of paying passengers.
 
 # говорит: Остап Бендер
 ru: — Довольно, — сказал Остап, — выход один: идти в Тифлис пешком. В пять дней мы пройдем двести верст.
@@ -433,7 +433,7 @@ en: {Breathe in|вдыхайте} the clean air, Marshal.
 
 # говорит: Остап Бендер
 ru: Вдыхайте, предводитель, чистый воздух. Пойте. Вспоминайте кавказские стихи. Ведите себя как полагается!..
-en: ‘{Breathe in|вдыхайте} the clean air, Marshal. Sing. Recall Caucasian verse. Behave as one should!…’
+en: ‘{Breathe in|вдыхайте} the clean air, Marshal. Sing. Recall some Caucasian verse. Behave as one should!…’
 
 # выбор игрока
 ru: Плестись молча
@@ -614,7 +614,7 @@ en: Walk on without wasting your strength
 
 # дописано для игры (не из романа)
 ru: Остап сделал было шаг дальше по шоссе, но надписи не давали ему покоя.
-en: Ostap took a step further along the highway, but the inscriptions gave him no peace.
+en: Ostap took a step further along the road, but the inscriptions gave him no peace.
 
 # говорит: Остап Бендер
 ru: — Киса, — продолжал Остап, — давайте и мы увековечимся. Забьем Мике баки.
@@ -633,7 +633,7 @@ ru: Любительская колбаса
 en: Amateur sausage
 
 ru: И Остап недолго думая сложил на парапет, ограждавший шоссе от кипучей бездны Терека, запасы любительской колбасы
-en: And {without a second thought|недолго думая} Ostap stacked their supplies of amateur sausage on the parapet that guarded the highway from the seething abyss of the Terek
+en: And {without a second thought|недолго думая} Ostap stacked their supplies of amateur sausage on the parapet that guarded the road from the seething abyss of the Terek
 
 ru: и стал подниматься на скалу.
 en: and began to climb the rock.
@@ -758,10 +758,10 @@ ru: — Говори! — приказывал отец Федор. — Пока
 en: ‘Speak!’ ordered Father Fyodor. ‘Repent, sinner!’
 
 ru: Воробьянинов почувствовал, что теряет дыхание.
-en: Vorobyaninov felt that he was losing his breath.
+en: Vorobyaninov felt that he could no longer breathe.
 
 ru: Тут отец Федор, уже торжествовавший победу, увидел прыгавшего по скале Бендера.
-en: At this point Father Fyodor, who was already exulting in his victory, saw Bender leaping down the cliff.
+en: At this point Father Fyodor, who was already exulting in his victory, saw Bender leaping down the rock.
 
 ru: Технический директор спускался вниз, крича во все горло:
 en: The technical director was coming down, shouting {at the top of his voice|во всё горло}:
@@ -794,13 +794,13 @@ en: {Fight back|отбиваться} with the stick
 
 # дописано для игры (не из романа)
 ru: Отец Федор поискал было клюку, но она валялась на шоссе, а Бендер был уже рядом.
-en: Father Fyodor looked about for his stick, but it was lying on the highway, and Bender was already close.
+en: Father Fyodor looked about for his stick, but it was lying on the road, and Bender was already close.
 
 ru: Отец Федор не стал медлить.
 en: Father Fyodor did not linger.
 
 ru: Повинуясь благодетельному инстинкту, он схватил концессионную колбасу и хлеб и побежал прочь.
-en: Obeying a beneficent instinct, he grabbed the concessionary sausage and bread and ran away.
+en: Obeying a beneficent instinct, he grabbed the concession sausage and bread and ran away.
 
 # выбор игрока
 ru: — Бейте его, товарищ Бендер!
@@ -839,11 +839,11 @@ en: Climb the sheer cliff
 
 # выбор игрока
 ru: Бежать по шоссе обратно к Тифлису
-en: Run back along the highway towards Tiflis
+en: Run back along the road towards Tiflis
 
 # дописано для игры (не из романа)
 ru: Отец Федор метнулся было по шоссе, но топот Бендера настигал его.
-en: Father Fyodor dashed along the highway, but the pounding of Bender’s feet {was gaining on him|настигал его (gain on — нагонять)}.
+en: Father Fyodor dashed along the road, but the pounding of Bender’s feet {was gaining on him|настигал его (gain on — нагонять)}.
 
 ru: Отец Федор не выдержал муки преследования и полез на совершенно отвесную скалу.
 en: Father Fyodor could not bear the torment of the chase and began to climb an utterly sheer cliff.
@@ -901,7 +901,7 @@ ru: Он понял, что слезть вниз ему никак не уда�
 en: He realised that there was no way he could {get down|слезть; спуститься}.
 
 ru: Скала опускалась на шоссе перпендикулярно, и об обратном спуске нечего было и думать.
-en: The cliff dropped perpendicularly to the highway, and a descent back down was not even to be thought of.
+en: The cliff dropped perpendicularly to the road, and a descent back down was not even to be thought of.
 
 ru: Он посмотрел вниз.
 en: He looked down.
@@ -972,7 +972,7 @@ ru: Первая ночь на скале
 en: The first night on the cliff
 
 ru: Спустилась быстрая ночь.
-en: A swift night descended.
+en: Night fell swiftly.
 
 ru: В кромешной тьме и в адском гуле под самым облаком дрожал и плакал отец Федор.
 en: In the pitch darkness and the infernal din, right beneath the cloud, Father Fyodor trembled and wept.
@@ -1035,7 +1035,7 @@ en: Father Fyodor raised his hand to cross himself, but the Queen was looking at
 
 # говорит: Отец Федор
 ru: — Матушка! — с чувством сказал отец Федор. — Не корысти ради…
-en: ‘{Little Mother|«Матушка!» — почтительное обращение к женщине; так величали и царицу}!’ said Father Fyodor with feeling. ‘Not {for the sake of lucre|«корысти ради» — ради наживы (lucre — барыш, нажива; книжн.)}…’
+en: ‘{Mother|«Матушка!» — почтительное обращение к женщине; так величали и царицу}!’ said Father Fyodor with feeling. ‘Not {for the sake of lucre|«корысти ради» — ради наживы (lucre — барыш, нажива; книжн.)}…’
 
 # говорит: Царица Тамара
 ru: — Знаю, знаю, — заметила царица, — а токмо волею пославшей тя жены.
@@ -1124,7 +1124,7 @@ en: Swing the stick at it
 
 # дописано для игры (не из романа)
 ru: Отец Федор хватился было клюки, но клюка осталась внизу, на шоссе.
-en: Father Fyodor reached for his stick, but the stick had been left down below, on the highway.
+en: Father Fyodor reached for his stick, but the stick had been left down below, on the road.
 
 ru: Отец Федор погрозил орлу пальцем и, лучезарно улыбаясь, прошептал:
 en: Father Fyodor wagged a finger at the eagle and, smiling radiantly, whispered:
