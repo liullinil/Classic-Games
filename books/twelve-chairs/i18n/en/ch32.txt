@@ -884,7 +884,7 @@ en: With every hour we {draw nearer|приближаемся (draw near — пр
 
 # говорит: Отец Федор
 ru: Пишу я тебе из меблированных комнат «Стоимость», после того как побывал по всем делам.
-en: I am writing to you from the ‘{Value|«Стоимость» — название меблированных комнат}’ furnished rooms, after {making the rounds|побывав везде (make the rounds — обходить одно место за другим)} on all my business.
+en: I am writing to you from the ‘{Value|«Стоимость» — название меблированных комнат}’ furnished rooms, after {seeing to|«побывал по всем делам» — обошёл все нужные места (see to — заняться чем-то, уладить)} all my business.
 
 # заголовок записи в книжке
 ru: Город Баку
@@ -1048,7 +1048,7 @@ en: all the more so as I did not touch the camel, but even did him a kindness �
 
 # говорит: Отец Федор
 ru: А пиджак ловили всем обществом, еле выловили, а он возьми и окажись весь в керосине.
-en: And everybody joined in fishing for the jacket, they barely {fished it out|выловили (fish out — выудить)}, and then it {went and turned out|«возьми и окажись» — взял да и оказался (разг. go and do — взять да и сделать)} to be all over paraffin.
+en: And everybody joined in fishing for the jacket and barely {fished it out|выловили (fish out — выудить)}, and then it {went and turned out|«возьми и окажись» — взял да и оказался (разг. go and do — взять да и сделать)} to be all over paraffin.
 
 # говорит: Отец Федор
 ru: Уж я и не знаю, что скажу твоему брату, булочнику.
