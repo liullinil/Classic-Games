@@ -3,560 +3,560 @@
 
 # подпись места
 ru: Садовая-Спасская
-en: 
+en: {Sadovaya-Spasskaya Street|Садовая-Спасская — улица в Москве, часть Садового кольца}
 
 # дата и время
 ru: Москва · Садовая-Спасская
-en: 
+en: Moscow · {Sadovaya-Spasskaya Street|Садовая-Спасская — улица в Москве, часть Садового кольца}
 
 # заголовок записи в книжке
 ru: Авессалом Владимирович Изнуренков
-en: 
+en: Avessalom Vladimirovich Iznurenkov
 
 ru: Подобно распеленутому малютке, который, не останавливаясь ни на секунду, разжимает и сжимает восковые кулачки, двигает ножонками, вертит головой, величиной в крупное антоновское яблоко, одетое в чепчик, и выдувает изо рта пузыри,
-en: 
+en: Like an unswaddled baby that, without stopping for a second, unclenches and clenches its waxen little fists, kicks its tiny legs, turns its head — the size of a large Antonovka apple dressed in a bonnet — and blows bubbles out of its mouth,
 
 ru: Авессалом Изнуренков находился в состоянии вечного беспокойства.
-en: 
+en: Avessalom Iznurenkov was in a state of perpetual restlessness.
 
 ru: Он двигал полными ножками, вертел выбритым подбородочком, издавал ахи и производил волосатыми руками такие жесты, будто делал гимнастику на резинках.
-en: 
+en: He kicked his plump little legs, turned his clean-shaven little chin this way and that, {let out|издавал (let out — издавать: звук, крик)} ‘ahs’ and made such gestures with his hairy arms that he seemed to be {doing exercises with a chest expander|«делал гимнастику на резинках» — упражнялся с эспандером: резиновые жгуты с ручками}.
 
 ru: Он вел очень хлопотливую жизнь, всюду появлялся и что-то предлагал,
-en: 
+en: He led a very bustling life, {turned up|появлялся (turn up — появляться, объявляться)} everywhere, was forever proposing something,
 
 ru: несясь по улице, как испуганная курица, быстро говорил вслух, словно высчитывал страховку каменного, крытого железом строения.
-en: 
+en: and, tearing along the street like a frightened hen, talked rapidly {out loud|вслух}, as though he were calculating the insurance on {a stone building roofed with iron|«каменное, крытое железом строение» — словами страховых бумаг: самый надёжный от пожара разряд построек}.
 
 ru: Сущность его жизни и деятельности заключалась в том, что он органически не мог заняться каким-нибудь делом, предметом или мыслью больше чем на минуту.
-en: 
+en: The essence of his life and activity {lay in|заключалась в (lie in — заключаться в)} the fact that he was organically incapable of {applying himself to|заняться (apply oneself to — усердно взяться за что-либо)} any task, object or thought for more than a minute.
 
 # заголовок записи в книжке
 ru: Остроты Изнуренкова
-en: 
+en: Iznurenkov’s witticisms
 
 ru: Если острота не нравилась и не вызывала мгновенного смеха, Изнуренков не убеждал редактора, как другие, что острота хороша и требует для полной оценки лишь небольшого размышления,
-en: 
+en: If a witticism was not liked and did not raise an instant laugh, Iznurenkov did not try, as others did, to persuade the editor that the witticism was good and needed only a little reflection to be fully appreciated;
 
 ru: он сейчас же предлагал новую остроту.
-en: 
+en: he at once offered a new witticism.
 
 # крылатая фраза (кусок строки)
 ru: Что плохо, то плохо, — говорил он, — кончено.
-en: 
+en: ‘What’s bad is bad,’ he would say, ‘{and that’s that|кончено; и всё тут}.’
 
 # говорит: Изнуренков
 ru: — Что плохо, то плохо, — говорил он, — кончено.
-en: 
+en: ‘What’s bad is bad,’ he would say, ‘{and that’s that|кончено; и всё тут}.’
 
 # кнопка «дальше»
 ru: В магазин
-en: 
+en: To the shop
 
 # заголовок записи в книжке · предмет для осмотра
 ru: Коробка шоколада
-en: 
+en: Box of chocolates
 
 # заголовок записи в книжке
 ru: Кондитерская
-en: 
+en: The confectioner’s
 
 ru: В магазинах Авессалом Владимирович производил такой сумбур,
-en: 
+en: In shops Avessalom Vladimirovich created such a commotion,
 
 ru: так быстро появлялся и исчезал на глазах пораженных приказчиков,
-en: 
+en: appeared and vanished so quickly before the eyes of the astonished shop assistants,
 
 # предмет для осмотра
 ru: Коробки шоколада
-en: 
+en: Boxes of chocolates
 
 ru: так экспансивно покупал коробку шоколада,
-en: 
+en: bought a box of chocolates so effusively,
 
 # предмет для осмотра
 ru: Касса
-en: 
+en: {Cash desk|касса (в магазине)}
 
 ru: что кассирша ожидала получить с него по крайней мере рублей тридцать.
-en: 
+en: that the cashier expected to take at least thirty roubles or so from him.
 
 ru: Но Изнуренков, пританцовывая у кассы и хватаясь за галстук, как будто его душили,
-en: 
+en: But Iznurenkov, jigging about at the {cash desk|касса (в магазине)} and clutching at his tie as though he were being strangled,
 
 # выбор игрока
 ru: Бросить на дощечку трехрублевку
-en: 
+en: Toss a three-rouble note onto the plate
 
 # выбор игрока
 ru: Выложить «рублей тридцать», как ждала кассирша
-en: 
+en: {Pay out|выложить (pay out — выплатить, выложить деньги)} ‘thirty roubles or so’, as the cashier expected
 
 # дописано для игры (не из романа)
 ru: Изнуренков полез было за бумажником, но рука сама нашарила в кармане измятую трехрублевку.
-en: 
+en: Iznurenkov {made to reach for|полез было за (make to do — собраться было что-то сделать)} his wallet, but his hand, {of its own accord|сама собой}, groped in his pocket and found a crumpled three-rouble note.
 
 # предмет для осмотра
 ru: Стеклянная дощечка
-en: 
+en: Glass plate
 
 # заголовок записи в книжке
 ru: Измятая трехрублевка
-en: 
+en: Crumpled three-rouble note
 
 ru: бросал на стеклянную дощечку измятую трехрублевку
-en: 
+en: threw a crumpled three-rouble note onto the glass plate
 
 ru: и, благодарно блея, убегал.
-en: 
+en: and, bleating gratefully, ran off.
 
 # крылатая фраза (кусок строки)
 ru: Если бы этот человек мог остановить себя хоть бы на два часа, произошли бы самые неожиданные события.
-en: 
+en: If this man could have stopped himself for even two hours, the most unexpected events would have {taken place|произошли (take place — происходить, случаться)}.
 
 # заголовок записи в книжке
 ru: «Уменье хорошо одеваться и вести себя в обществе»
-en: 
+en: ‘The Art of Dressing Well and Behaving in Society’
 
 ru: Может быть, Изнуренков присел бы к столу и написал прекрасную повесть,
-en: 
+en: Perhaps Iznurenkov would have sat down at the table and written a splendid novella,
 
 ru: а может быть, и заявление в кассу взаимопомощи о выдаче безвозвратной ссуды,
-en: 
+en: or perhaps an application to the mutual aid fund for a {non-repayable|безвозвратная (repay — возвращать долг)} loan,
 
 ru: или новый пункт к закону о пользовании жилплощадью,
-en: 
+en: or a new clause for the law on the use of {living space|«жилплощадь» — жилая площадь (советское словечко)},
 
 ru: или книгу «Уменье хорошо одеваться и вести себя в обществе».
-en: 
+en: or a book called ‘The Art of Dressing Well and Behaving in Society’.
 
 # выбор игрока
 ru: Нестись дальше
-en: 
+en: Rush on
 
 # выбор игрока
 ru: Присесть к столу и написать повесть
-en: 
+en: Sit down at the table and write a novella
 
 # дописано для игры (не из романа)
 ru: Изнуренков присел было к столу, но не прошло и минуты, как ноги снова понесли его по комнате.
-en: 
+en: Iznurenkov did sit down at the table, but before a minute had passed his legs were carrying him round the room again.
 
 ru: Но сделать этого он не мог.
-en: 
+en: But this he could not do.
 
 ru: Бешено работающие ноги уносили его,
-en: 
+en: His furiously working legs carried him away,
 
 ru: из двигающихся рук карандаш вылетал, как стрела,
-en: 
+en: the pencil flew out of his restless hands like an arrow,
 
 ru: мысли прыгали.
-en: 
+en: his thoughts leapt about.
 
 # предмет для осмотра
 ru: Печати на мебели
-en: 
+en: Seals on the furniture
 
 # заголовок записи в книжке
 ru: Малиновые сургучные печати
-en: 
+en: Crimson {wax seals|сургучные печати: так опечатывают имущество, описанное за долги}
 
 # крылатая фраза (кусок строки)
 ru: Печати на мебели тряслись, как серьги у танцующей цыганки
-en: 
+en: The seals on the furniture shook like the earrings of a dancing gypsy girl
 
 ru: Изнуренков бегал по комнате, и печати на мебели тряслись, как серьги у танцующей цыганки.
-en: 
+en: Iznurenkov ran about the room, and the seals on the furniture shook like the earrings of a dancing gypsy girl.
 
 # заголовок записи в книжке
 ru: Смешливая девушка из предместья
-en: 
+en: A giggly girl from the outskirts
 
 ru: На стуле сидела смешливая девушка из предместья.
-en: 
+en: On the chair sat a giggly girl from the outskirts.
 
 # заголовок записи в книжке
 ru: «Царица голосом и взором…»
-en: 
+en: ‘{The queen with voice and gaze|«Царица голосом и взором…» — из стихов Пушкина о Клеопатре («Египетские ночи»)}…’
 
 # говорит: Изнуренков
 ru: — Ах, ах, — вскрикивал Авессалом Владимирович, — божественно! «Царица голосом и взором свой пышный оживляет пир…»
-en: 
+en: ‘Ah, ah,’ Avessalom Vladimirovich kept exclaiming, ‘divine! “{The queen with voice and gaze enlivens her sumptuous feast|«Царица голосом и взором свой пышный оживляет пир…» — Пушкин, «Египетские ночи», о Клеопатре; у Пушкина «оживляла»}…”
 
 # крылатая фраза (кусок строки)
 ru: Высокий класс!.. Вы — королева Марго.
-en: 
+en: {Top class|«Высокий класс!» — любимое словечко Изнуренкова: «высший сорт», «блеск»}!… You are {Queen Margot|королева Марго — Маргарита Валуа, героиня романа Дюма «Королева Марго»}.
 
 # говорит: Изнуренков
 ru: Ах, ах! Высокий класс!.. Вы — королева Марго.
-en: 
+en: ‘Ah, ah! {Top class|«Высокий класс!» — любимое словечко Изнуренкова: «высший сорт», «блеск»}!… You are {Queen Margot|королева Марго — Маргарита Валуа, героиня романа Дюма «Королева Марго»}.’
 
 ru: Ничего этого не понимавшая королева из предместья с уважением смеялась.
-en: 
+en: The queen from the outskirts, who understood none of this, laughed respectfully.
 
 # говорит: Изнуренков
 ru: — Ну, ешьте шоколад, ну, я вас прошу!.. Ах, ах!.. Очаровательно!
-en: 
+en: ‘Do eat the chocolates, do, I beg you!… Ah, ah!… Charming!’
 
 # заголовок записи в книжке
 ru: Комплименты
-en: 
+en: Compliments
 
 ru: Он поминутно целовал королеве руки,
-en: 
+en: Every minute or so he kissed the queen’s hands,
 
 ru: восторгался ее скромным туалетом,
-en: 
+en: {went into raptures over|восторгался (go into raptures — прийти в восторг)} her modest frock,
 
 # заголовок записи в книжке
 ru: Котик
-en: 
+en: Pussycat
 
 ru: совал ей кота и заискивающе спрашивал:
-en: 
+en: thrust the cat at her and asked ingratiatingly:
 
 # крылатая фраза (кусок строки)
 ru: Правда, он похож на попугая? Лев! Лев! Настоящий лев!
-en: 
+en: ‘He looks like a parrot, doesn’t he? A lion! A lion! A real lion!’
 
 # говорит: Изнуренков
 ru: — Правда, он похож на попугая? Лев! Лев! Настоящий лев!
-en: 
+en: ‘He looks like a parrot, doesn’t he? A lion! A lion! A real lion!
 
 # говорит: Изнуренков
 ru: Скажите, он действительно пушист до чрезвычайности?.. А хвост! Хвост! Скажите, это действительно большой хвост? Ах!
-en: 
+en: ‘Tell me, is he really fluffy to an extraordinary degree?… And the tail! The tail! Tell me, is it really a big tail? Ah!’
 
 ru: Потом кот полетел в угол,
-en: 
+en: Then the cat went flying into a corner,
 
 ru: и Авессалом Владимирович, прижав руки к пухлой молочной груди, стал с кем-то раскланиваться в окошко.
-en: 
+en: and Avessalom Vladimirovich, pressing his hands to his plump, milky breast, began exchanging bows with someone through the window.
 
 ru: Вдруг в его бедовой голове щелкнул какой-то клапан,
-en: 
+en: Suddenly some valve or other clicked in his madcap head,
 
 ru: и он начал вызывающе острить по поводу физических и душевных качеств своей гостьи:
-en: 
+en: and he began {cracking jokes|острить (crack a joke — отпустить шутку)} provocatively about the physical and spiritual qualities of his guest:
 
 # предмет для осмотра
 ru: Брошка
-en: 
+en: Brooch
 
 # заголовок записи в книжке
 ru: Брошка «из стекла»
-en: 
+en: The brooch ‘made of glass’
 
 # крылатая фраза (кусок строки)
 ru: Скажите, а эта брошка действительно из стекла?
-en: 
+en: Tell me, is this brooch really made of glass?
 
 # говорит: Изнуренков
 ru: — Скажите, а эта брошка действительно из стекла? Ах! Ах! Какой блеск!.. Вы меня ослепили, честное слово!..
-en: 
+en: ‘Tell me, is this brooch really made of glass? Ah! Ah! What sparkle!… You’ve dazzled me, {upon my word|честное слово}!…
 
 # говорит: Изнуренков
 ru: А скажите, Париж действительно большой город? Там действительно Эйфелева башня?.. Ах! Ах!..
-en: 
+en: ‘And tell me, is Paris really a big city? Is the Eiffel Tower really there?… Ah! Ah!…
 
 # говорит: Изнуренков
 ru: Какие руки!.. Какой нос!.. Ах!
-en: 
+en: ‘What hands!… What a nose!… Ah!’
 
 # выбор игрока
 ru: Говорить и говорить комплименты
-en: 
+en: {Pay compliment after compliment|говорить и говорить комплименты (pay a compliment — сделать комплимент)}
 
 # выбор игрока
 ru: Обнять девушку
-en: 
+en: Embrace the girl
 
 # дописано для игры (не из романа)
 ru: Авессалом Владимирович потянулся было обнять королеву, но тут же забыл об этом: комплименты были интереснее.
-en: 
+en: Avessalom Vladimirovich reached out to embrace the queen, but forgot about it at once: compliments were more interesting.
 
 ru: Он не обнимал девушку.
-en: 
+en: He did not embrace the girl.
 
 ru: Ему было достаточно говорить ей комплименты.
-en: 
+en: It was enough for him to {pay her compliments|говорить ей комплименты (pay a compliment — сделать комплимент)}.
 
 ru: И он говорил без умолку.
-en: 
+en: And he talked incessantly.
 
 ru: Поток их был прерван неожиданным появлением Остапа.
-en: 
+en: The flood of them was {cut short|прерван (cut short — оборвать, прервать)} by the unexpected appearance of Ostap.
 
 # заголовок записи в книжке
 ru: Казенный курьер
-en: 
+en: The official courier
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Клочок бумаги
-en: 
+en: Scrap of paper
 
 ru: Великий комбинатор вертел в руках клочок бумаги и сурово допрашивал:
-en: 
+en: The great schemer was turning a scrap of paper over in his hands and questioning him sternly:
 
 # говорит: Остап Бендер
 ru: — Изнуренков здесь живет? Это вы и есть?
-en: 
+en: ‘Does Iznurenkov live here? Is that you, then?’
 
 # заголовок записи в книжке
 ru: Остап Бендер
 en: Ostap Bender
 
 ru: Авессалом Владимирович тревожно вглядывался в каменное лицо посетителя.
-en: 
+en: Avessalom Vladimirovich anxiously scrutinised the visitor’s stony face.
 
 # заголовок записи в книжке
 ru: Штраф, повестка, подписка
-en: 
+en: A fine, a summons, a subscription
 
 ru: В его глазах он старался прочесть, какие именно претензии будут сейчас предъявлены:
-en: 
+en: He tried to read in his eyes exactly what claims were about to be presented:
 
 ru: штраф ли это за разбитое при разговоре в трамвае стекло,
-en: 
+en: whether it was a fine for a window pane broken during a conversation on a tram,
 
 ru: повестка ли в нарсуд за неплатеж квартирных денег,
-en: 
+en: a summons to the people’s court for {non-payment|неплатёж} of rent,
 
 ru: или прием подписки на журнал для слепых.
-en: 
+en: or someone collecting subscriptions to a magazine for the blind.
 
 # выбор игрока
 ru: Явиться казенным человеком
-en: 
+en: Come as an official
 
 # выбор игрока
 ru: Выменять стул, как у Эллочки
-en: 
+en: Barter for the chair, as with Ellochka
 
 # дописано для игры (не из романа)
 ru: Остап прикинул было, на что бы выменять стул, как у Эллочки, но казенный тон был здесь вернее.
-en: 
+en: Ostap {began reckoning|прикинул было (reckon — прикидывать, подсчитывать)} what he might swap for the chair, as with Ellochka, but an official tone was {a surer bet|вернее (a safe bet — верное дело)} here.
 
 # крылатая фраза (кусок строки)
 ru: Это совсем не дело — прогонять казенного курьера.
-en: 
+en: {It won’t do at all|это совсем не дело (it won’t do — так не годится)} — chasing away an official courier.
 
 # говорит: Остап Бендер
 ru: — Что же это, товарищ, — жестко сказал Бендер, — это совсем не дело — прогонять казенного курьера.
-en: 
+en: ‘Now what’s all this, comrade,’ Bender said harshly, ‘{it won’t do at all|это совсем не дело (it won’t do — так не годится)} — chasing away an official courier.’
 
 # говорит: Изнуренков
 ru: — Какого курьера? — ужаснулся Изнуренков.
-en: 
+en: ‘What courier?’ cried Iznurenkov in horror.
 
 # говорит: Остап Бендер
 ru: — Сами знаете какого. Сейчас мебель буду вывозить.
-en: 
+en: ‘You know very well what courier. I’m going to remove the furniture now.
 
 # говорит: Остап Бендер
 ru: Попрошу вас, гражданка, очистить стул, — строго проговорил Остап.
-en: 
+en: ‘I must ask you, citizen, to vacate the chair,’ said Ostap sternly.
 
 ru: Гражданка, над которой только что читали стихи самых лирических поэтов, поднялась с места.
-en: 
+en: The citizen over whom the verses of the most lyrical poets had just been read rose from her seat.
 
 # выбор игрока
 ru: Закрыть стул своим телом
-en: 
+en: Shield the chair with your body
 
 # выбор игрока
 ru: Махнуть рукой: пусть вывозят
-en: 
+en: {Give it up|махнуть рукой — отступиться, перестать бороться}: let them remove it
 
 # дописано для игры (не из романа)
 ru: Изнуренков хотел было махнуть рукой, но стул все-таки был орудием производства.
-en: 
+en: Iznurenkov was about to {give it up|махнуть рукой — отступиться, перестать бороться}, but the chair was, after all, {an instrument of production|«орудие производства» — словечко из политэкономии: станок, инструмент, на котором работают}.
 
 # говорит: Изнуренков
 ru: — Нет! Сидите! — закричал Изнуренков, закрывая стул своим телом. — Они не имеют права.
-en: 
+en: ‘No! {Keep your seat|сидите (keep one’s seat — оставаться на месте, не вставать)}!’ shouted Iznurenkov, shielding the chair with his body. ‘They have no right.’
 
 # крылатая фраза (кусок строки)
 ru: Насчет прав молчали бы, гражданин. Сознательным надо быть.
-en: 
+en: You’d better keep quiet about rights, citizen. One must be {socially conscious|«сознательный» — советское словечко: понимающий свой общественный долг}.
 
 # говорит: Остап Бендер
 ru: — Насчет прав молчали бы, гражданин. Сознательным надо быть. Освободите мебель! Закон надо соблюдать!
-en: 
+en: ‘You’d better keep quiet about rights, citizen. One must be {socially conscious|«сознательный» — советское словечко: понимающий свой общественный долг}. Vacate the furniture! The law must be {observed|соблюдаться (observe the law — соблюдать закон)}!’
 
 # выбор игрока
 ru: Схватить стул
-en: 
+en: Grab the chair
 
 # выбор игрока
 ru: Составить опись по всей форме
-en: 
+en: {Draw up|составить (draw up — составлять документ)} an inventory {in due form|по всей форме, как положено}
 
 # дописано для игры (не из романа)
 ru: Остап развернул было свой клочок бумаги, чтобы составить опись, но стул стоял рядом.
-en: 
+en: Ostap began unfolding his scrap of paper to {draw up|составить (draw up — составлять документ)} an inventory, but the chair was standing right beside him.
 
 # заголовок записи в книжке
 ru: Ореховый стул
-en: 
+en: The walnut chair
 
 ru: С этими словами Остап схватил стул и потряс им в воздухе.
-en: 
+en: With these words Ostap seized the chair and shook it in the air.
 
 # крылатая фраза (кусок строки)
 ru: Вывожу мебель!
-en: 
+en: {Removing the furniture|«Вывожу мебель!» (remove — убирать; вывозить)}!
 
 # говорит: Остап Бендер
 ru: — Вывожу мебель! — решительно заявил Бендер.
-en: 
+en: ‘{Removing the furniture|«Вывожу мебель!» (remove — убирать; вывозить)}!’ Bender declared resolutely.
 
 # говорит: Изнуренков
 ru: — Нет, не вывозите!
-en: 
+en: ‘No, you’re not {removing it|не вывозите (remove — убирать; вывозить)}!’
 
 # крылатая фраза (кусок строки)
 ru: Как же не вывожу, когда именно вывожу.
-en: 
+en: What do you mean, not removing it, when removing it is exactly what I’m doing.
 
 # говорит: Остап Бендер
 ru: — Как же не вывожу, — усмехнулся Остап, выходя со стулом в коридор, — когда именно вывожу.
-en: 
+en: ‘What do you mean, not removing it,’ Ostap grinned, going out into the corridor with the chair, ‘when removing it is exactly what I’m doing.’
 
 # выбор игрока
 ru: Побежать за строгим судьей
-en: 
+en: Run after the stern judge
 
 # выбор игрока
 ru: Остаться с королевой
-en: 
+en: Stay with the queen
 
 # дописано для игры (не из романа)
 ru: Авессалом Владимирович задержался было у королевы, но стул уже уплывал по коридору.
-en: 
+en: Avessalom Vladimirovich lingered with the queen for a moment, but the chair was already sailing away down the corridor.
 
 ru: Авессалом поцеловал у королевы руку и, наклонив голову, побежал за строгим судьей.
-en: 
+en: Avessalom kissed the queen’s hand and, {head bowed|наклонив голову}, ran after the stern judge.
 
 # заголовок записи в книжке
 ru: Бывшая гостиница на Садовой-Спасской
-en: 
+en: The former hotel on {Sadovaya-Spasskaya Street|Садовая-Спасская — улица в Москве, часть Садового кольца}
 
 ru: Тот уже спускался по лестнице.
-en: 
+en: The judge was already going down the stairs.
 
 # говорит: Изнуренков
 ru: — А я вам говорю, что не имеете права. По закону мебель может стоять две недели, а она стояла только три дня! Может быть, я уплачу!
-en: 
+en: ‘And I tell you that you have no right. By law the furniture can stand for two weeks, and it’s only been standing for three days! Perhaps I’ll pay!’
 
 # крылатая фраза (кусок строки)
 ru: Изнуренков вился вокруг Остапа, как пчела.
-en: 
+en: Iznurenkov circled round Ostap like a bee.
 
 ru: Таким манером оба очутились на улице.
-en: 
+en: In this fashion they both {ended up|очутились (end up — оказаться в конце концов)} in the street.
 
 ru: Авессалом Владимирович бежал за стулом до самого угла.
-en: 
+en: Avessalom Vladimirovich ran after the chair all the way to the corner.
 
 # предмет для осмотра
 ru: Воробьи у навозной кучи
-en: 
+en: Sparrows by a dung heap
 
 # заголовок записи в книжке
 ru: Угол с переулком
-en: 
+en: The corner of the lane
 
 ru: Здесь он увидел воробьев, прыгавших вокруг навозной кучи.
-en: 
+en: Here he saw some sparrows hopping round a dung heap.
 
 # выбор игрока
 ru: Любоваться воробьями
-en: 
+en: Admire the sparrows
 
 # выбор игрока
 ru: Бежать за стулом дальше
-en: 
+en: Keep running after the chair
 
 # дописано для игры (не из романа)
 ru: Изнуренков рванулся было за угол, но воробьи прыгали так, что от них нельзя было оторваться.
-en: 
+en: Iznurenkov made a dash for the corner, but the sparrows were hopping in such a way that he could not {tear himself away from|оторваться от} them.
 
 ru: Он посмотрел на них просветленными глазами, забормотал, всплеснул руками и, заливаясь смехом, произнес:
-en: 
+en: He gazed at them with radiant eyes, began to mutter, {threw up his hands|всплеснул руками (throw up one’s hands — всплеснуть руками)} and, {dissolving into laughter|заливаясь смехом}, pronounced:
 
 # крылатая фраза (кусок строки)
 ru: Высокий класс! Ах! Ах!.. Какой поворот темы!
-en: 
+en: ‘{Top class|«Высокий класс!» — любимое словечко Изнуренкова: «высший сорт», «блеск»}! Ah! Ah!… What a twist to the theme!’
 
 # говорит: Изнуренков
 ru: — Высокий класс! Ах! Ах!.. Какой поворот темы!
-en: 
+en: ‘{Top class|«Высокий класс!» — любимое словечко Изнуренкова: «высший сорт», «блеск»}! Ah! Ah!… What a twist to the theme!’
 
 # выбор игрока
 ru: Повернуть домой — разрабатывать тему
-en: 
+en: Turn back home to develop the theme
 
 # выбор игрока
 ru: Вспомнить про стул
-en: 
+en: Remember the chair
 
 # дописано для игры (не из романа)
 ru: Изнуренков оглянулся было на угол, за которым скрылся стул, но тема уже разрабатывалась сама собой.
-en: 
+en: Iznurenkov glanced back at the corner round which the chair had vanished, but the theme was already developing {of its own accord|сама собой}.
 
 ru: Увлеченный разработкой темы, Изнуренков весело повернул назад и, подскакивая, побежал домой.
-en: 
+en: {Carried away by|увлечённый (be carried away — увлечься)} the development of the theme, Iznurenkov cheerfully turned back and, skipping along, ran home.
 
 ru: О стуле он вспомнил только дома, застав девушку из предместья стоящей посреди комнаты.
-en: 
+en: He remembered the chair only at home, on finding the girl from the outskirts standing in the middle of the room.
 
 # выбор игрока
 ru: Отвезти стул на извозчике
-en: 
+en: Take the chair away by cab
 
 # выбор игрока
 ru: Донести стул пешком
-en: 
+en: Carry the chair on foot
 
 # дописано для игры (не из романа)
 ru: Остап примерился было нести стул на руках, но до Сивцева Вражка было далеко.
-en: 
+en: Ostap thought of carrying the chair in his arms, but it was a long way to {Sivtsev Vrazhek|Сивцев Вражек — переулок между Арбатом и Пречистенкой, где стоит общежитие}.
 
 ru: Остап отвез стул на извозчике.
-en: 
+en: Ostap took the chair away in a cab.
 
 # кнопка «дальше»
 ru: В Сивцев Вражек
-en: 
+en: To Sivtsev Vrazhek
 
 # подпись места
 ru: Общежитие имени Семашко
-en: 
+en: The Semashko Hostel
 
 # дата и время
 ru: Москва · Сивцев Вражек
-en: 
+en: Moscow · Sivtsev Vrazhek
 
 # крылатая фраза (кусок строки)
 ru: Стул взят голыми руками. Даром.
-en: 
+en: The chair has been taken {with bare hands|голыми руками (with one’s bare hands — голыми руками: без оружия и без труда)}. {For nothing|даром}.
 
 # говорит: Остап Бендер
 ru: — Учитесь, — сказал он Ипполиту Матвеевичу, — стул взят голыми руками. Даром. Вы понимаете?
-en: 
+en: ‘Learn from this,’ he said to Ippolit Matveyevich, ‘the chair has been taken {with bare hands|голыми руками (with one’s bare hands — голыми руками: без оружия и без труда)}. {For nothing|даром}. Do you understand?’
 
 # предмет для осмотра
 ru: Стулья у Иванопуло
-en: 
+en: Chairs at Ivanopulo’s
 
 # заголовок записи в книжке
 ru: Ипполит Матвеевич Воробьянинов
 en: Ippolit Matveyevich Vorobyaninov
 
 ru: После вскрытия стула Ипполит Матвеевич загрустил.
-en: 
+en: After the chair had been opened, Ippolit Matveyevich grew sad.
 
 # заголовок записи в книжке
 ru: Брильянты мадам Петуховой
@@ -564,336 +564,336 @@ en: Madame Petukhova’s diamonds
 
 # крылатая фраза (кусок строки)
 ru: Шансы все увеличиваются, а денег ни копейки.
-en: 
+en: The chances keep growing, but money — not a kopeck.
 
 # говорит: Остап Бендер
 ru: — Шансы все увеличиваются, — сказал Остап, — а денег ни копейки. Скажите, а покойная ваша теща не любила шутить?
-en: 
+en: ‘The chances keep growing,’ said Ostap, ‘but money — not a kopeck. Tell me, wasn’t your late {mother-in-law|тёща (мать жены)} fond of a joke?’
 
 # говорит: Ипполит Матвеевич
 ru: — А что такое?
-en: 
+en: ‘Why, what is it?’
 
 # говорит: Остап Бендер
 ru: — Может быть, никаких брильянтов нет?
-en: 
+en: ‘Perhaps there aren’t any diamonds at all?’
 
 # выбор игрока
 ru: Замахать руками: есть брильянты!
-en: 
+en: Wave your arms: the diamonds exist!
 
 # выбор игрока
 ru: Усомниться вслед за Остапом
-en: 
+en: Share Ostap’s doubts
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич задумался было, но тещины брильянты сверкнули перед ним так ясно, будто лежали на ладони.
-en: 
+en: Ippolit Matveyevich {fell to thinking|задумался (fall to doing — приняться за что-либо)}, but his {mother-in-law’s|тёщины} diamonds flashed before him as clearly as if they were lying in the palm of his hand.
 
 ru: Ипполит Матвеевич так замахал руками, что на нем поднялся пиджачок.
-en: 
+en: Ippolit Matveyevich waved his arms so hard that his little jacket {rode up|задрался (ride up — задираться: об одежде)}.
 
 # заголовок записи в книжке
 ru: Комната студента Иванопуло
-en: 
+en: The student Ivanopulo’s room
 
 # говорит: Остап Бендер
 ru: — В таком случае все прекрасно. Будем надеяться, что достояние Иванопуло увеличится еще только на один стул.
-en: 
+en: ‘In that case everything is splendid. Let us hope that Ivanopulo’s property will increase by only one more chair.’
 
 # выбор игрока
 ru: Похвастаться заметкой о компаньоне
-en: 
+en: Boast of the item about your partner
 
 # выбор игрока
 ru: Промолчать про газету
-en: 
+en: Say nothing about the newspaper
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было промолчать, но заметка о компаньоне так и просилась наружу.
-en: 
+en: Ippolit Matveyevich meant to say nothing, but the item about his partner was simply begging to come out.
 
 # говорит: Ипполит Матвеевич
 ru: — О вас, товарищ Бендер, сегодня в газетах писали, — заискивающе сказал Ипполит Матвеевич.
-en: 
+en: ‘They wrote about you in the papers today, Comrade Bender,’ said Ippolit Matveyevich ingratiatingly.
 
 ru: Остап нахмурился.
-en: 
+en: Ostap frowned.
 
 # крылатая фраза (кусок строки)
 ru: Он не любил, когда пресса поднимала вой вокруг его имени.
-en: 
+en: He did not like it when the press {set up a howl|поднимала вой, шумиху (set up a howl — поднять вой)} about his name.
 
 # говорит: Остап Бендер
 ru: — Что вы мелете? В какой газете?
-en: 
+en: ‘What are you babbling about? In which paper?’
 
 # заголовок записи в книжке
 ru: Газета «Станок»
-en: 
+en: The newspaper ‘The Lathe’
 
 ru: Ипполит Матвеевич с торжеством развернул «Станок».
-en: 
+en: Ippolit Matveyevich triumphantly unfolded ‘The Lathe’.
 
 # говорит: Ипполит Матвеевич
 ru: — Вот здесь. В отделе «Что случилось за день».
-en: 
+en: ‘Here. In the {column|отдел, рубрика газеты} “{The Day’s Events|«Что случилось за день» — рубрика газетной хроники}”.’
 
 ru: Остап несколько успокоился, потому что боялся заметок только в разоблачительных отделах: «Наши шпильки» и «Злоупотребителей — под суд».
-en: 
+en: Ostap calmed down somewhat, for the only items he feared were those in the exposé columns: ‘{Our Pinpricks|«Наши шпильки» (шпилька — и булавка, и колкость)}’ and ‘{Abusers of Office — to Court|«Злоупотребителей — под суд»: рубрика о казнокрадах и злоупотреблениях}’.
 
 ru: Действительно, в отделе «Что случилось за день» нонпарелью было напечатано:
-en: 
+en: Indeed, in the {column|отдел, рубрика газеты} ‘{The Day’s Events|«Что случилось за день» — рубрика газетной хроники}’ there was printed in {nonpareil|нонпарель — самый мелкий газетный шрифт (6 пунктов)}:
 
 # заголовок записи в книжке
 ru: Заметка «Что случилось за день»
-en: 
+en: The item in ‘{The Day’s Events|«Что случилось за день» — рубрика газетной хроники}’
 
 # предмет для осмотра
 ru: Заметка
-en: 
+en: News item
 
 # крылатая фраза (кусок строки) · вывеска/табличка: строки через « / »
 ru: Пострадавший отделался легким испугом.
-en: 
+en: The victim {escaped with a slight fright|отделался лёгким испугом}.
 
 # вывеска/табличка: строки через « / »
 ru: Попал под лошадь / Вчера на площади Свердлова попал под лошадь извозчика № 8974 гр. О. Бендер. / Пострадавший отделался легким испугом.
-en: 
+en: {Knocked down|сбит (knock down — сбить с ног)} by a horse / Yesterday in Sverdlov Square {Cit.|гр. — гражданин} {O.|О. — инициал: Остап} Bender was {knocked down|сбит (knock down — сбить с ног)} by the horse of cabman {No.|№ — номер} 8974. / The victim {escaped with a slight fright|отделался лёгким испугом}.
 
 # крылатая фраза (кусок строки)
 ru: Пишут, пишут — и сами не знают, что пишут.
-en: 
+en: They write and write — and don’t know themselves what they’re writing.
 
 # говорит: Остап Бендер
 ru: — Это извозчик отделался легким испугом, а не я, — ворчливо заметил О. Бендер. — Идиоты! Пишут, пишут — и сами не знают, что пишут.
-en: 
+en: ‘It was the cabman who {escaped with a slight fright|отделался лёгким испугом}, not me,’ {O.|О. — инициал: Остап} Bender remarked grumpily. ‘Idiots! They write and write — and don’t know themselves what they’re writing.
 
 # говорит: Остап Бендер
 ru: Ах! Это — «Станок». Очень, очень приятно.
-en: 
+en: ‘Ah! So it’s “The Lathe”. Very, very nice.
 
 # говорит: Остап Бендер
 ru: Вы знаете, Воробьянинов, что эту заметку, может быть, писали, сидя на нашем стуле? Забавная история!
-en: 
+en: ‘Do you realise, Vorobyaninov, that this item may have been written by someone sitting on our chair? A funny business!’
 
 ru: Великий комбинатор задумался.
-en: 
+en: The great schemer grew thoughtful.
 
 # выбор игрока
 ru: Найти повод для визита в редакцию
-en: 
+en: Find a pretext for a visit to the editorial office
 
 # выбор игрока
 ru: Подстеречь завхоза «Станка»
-en: 
+en: {Lie in wait for|подстеречь (lie in wait — подстерегать, сидеть в засаде)} the supplies manager of ‘The Lathe’
 
 # дописано для игры (не из романа)
 ru: Остап подумал было о завхозе «Станка», но повод для визита в редакцию был проще и надежнее.
-en: 
+en: Ostap thought for a moment about the supplies manager of ‘The Lathe’, but a pretext for a visit to the editorial office was simpler and safer.
 
 # крылатая фраза (кусок строки)
 ru: Повод для визита в редакцию был найден.
-en: 
+en: A pretext for a visit to the editorial office had been found.
 
 # кнопка «дальше»
 ru: В Дом народов
-en: 
+en: To {the House of the Peoples|«Дом народов» — выдуманное здание; прообраз — московский Дворец труда, где была редакция газеты «Гудок»}
 
 # подпись места · заголовок записи в книжке
 ru: Редакция газеты «Станок»
-en: 
+en: The editorial office of ‘The Lathe’
 
 # дата и время
 ru: Москва · Дом народов, суббота, пять часов
-en: 
+en: Moscow · {the House of the Peoples|«Дом народов» — выдуманное здание; прообраз — московский Дворец труда, где была редакция газеты «Гудок»}, Saturday, five o’clock
 
 ru: Осведомившись у секретаря о том, что все комнаты справа и слева во всю длину коридора заняты редакцией,
-en: 
+en: Having ascertained from the secretary that all the rooms to the right and left along the entire length of the corridor were occupied by the editorial office,
 
 # выбор игрока
 ru: Напустить на себя простецкий вид
-en: 
+en: {Put on the air of a simpleton|напустить на себя простецкий вид (air — и «воздух», и «вид»)}
 
 # выбор игрока
 ru: Спросить напрямик, где стул с аукциона
-en: 
+en: Ask {straight out|напрямик} where the chair from the auction is
 
 # дописано для игры (не из романа)
 ru: Остап хотел было спросить напрямик, где тут стул с аукциона, но такие вопросы запоминаются.
-en: 
+en: Ostap was about to ask {straight out|напрямик} where the chair from the auction was, but questions like that {stick in people’s minds|запоминаются (stick in one’s mind — врезаться в память)}.
 
 ru: Остап напустил на себя простецкий вид и предпринял обход редакционных помещений:
-en: 
+en: Ostap {put on the air of a simpleton|напустил на себя простецкий вид (air — и «воздух», и «вид»)} and set off on {a round of|обход (round — обход, круг)} the editorial premises:
 
 ru: ему нужно было узнать, в какой комнате находится стул.
-en: 
+en: he needed to find out which room the chair was in.
 
 # заголовок записи в книжке
 ru: Молодые автомобилисты
-en: 
+en: Young motorists
 
 ru: Он влез в местком, где уже шло заседание молодых автомобилистов,
-en: 
+en: He barged into the {trade-union committee|местком — местный комитет профсоюза} room, where a meeting of the young motorists was already in progress,
 
 ru: и так как сразу увидел, что стула там нет, перекочевал в соседнее помещение.
-en: 
+en: and since he saw at once that the chair was not there, he migrated to the next room.
 
 # заголовок записи в книжке
 ru: Экспедиция и контора
-en: 
+en: The dispatch department and the office
 
 ru: В конторе он делал вид, что ожидает резолюции;
-en: 
+en: In the office he pretended to be awaiting a {resolution|«резолюция» — надпись начальника на заявлении: решение по делу};
 
 # заголовок записи в книжке
 ru: Отдел рабкоров
-en: 
+en: The worker correspondents’ department
 
 ru: в отделе рабкоров узнавал, где здесь согласно объявлению продается макулатура;
-en: 
+en: in the worker correspondents’ department he enquired where, according to the notice, waste paper was being sold;
 
 ru: в секретариате выспрашивал условия подписки,
-en: 
+en: in the secretariat he asked all about the terms of subscription,
 
 # заголовок записи в книжке
 ru: Комната фельетонистов
-en: 
+en: The satirists’ room
 
 ru: а в комнате фельетонистов спросил, где принимают объявления об утере документов.
-en: 
+en: and in the satirists’ room he asked where notices of lost documents were accepted.
 
 # заголовок записи в книжке
 ru: Кабинет редактора
-en: 
+en: The editor’s office
 
 ru: Таким образом он добрался до комнаты редактора,
-en: 
+en: In this way he reached the editor’s room,
 
 # заголовок записи в книжке
 ru: Редактор «Станка»
-en: 
+en: The Editor of ‘The Lathe’
 
 ru: который, сидя на концессионном стуле, трубил в телефонную трубку.
-en: 
+en: who, sitting on the concession chair, was trumpeting into the telephone receiver.
 
 # предмет для осмотра
 ru: Концессионный стул
-en: 
+en: The concession chair
 
 # заголовок записи в книжке
 ru: Воробьяниновский стул
-en: 
+en: The Vorobyaninov chair
 
 ru: Остапу нужно было время, чтобы внимательно изучить местность.
-en: 
+en: Ostap needed time to study the terrain carefully.
 
 # выбор игрока
 ru: Потребовать опровержения
-en: 
+en: Demand a retraction
 
 # выбор игрока
 ru: Предложить редактору обмен
-en: 
+en: Offer the editor an exchange
 
 # дописано для игры (не из романа)
 ru: Остап примерился было предложить редактору обмен — стул на хорошее кресло, — но это значило раскрыть карты.
-en: 
+en: Ostap thought of offering the editor an exchange — the chair for a good armchair — but that would have meant {showing his hand|раскрыть карты (show one’s hand — показать свои карты)}.
 
 # крылатая фраза (кусок строки)
 ru: Тут, товарищ редактор, на меня помещена форменная клевета
-en: 
+en: Here, Comrade Editor, you’ve printed a downright libel on me
 
 # говорит: Остап Бендер
 ru: — Тут, товарищ редактор, на меня помещена форменная клевета, — сказал Бендер.
-en: 
+en: ‘Here, Comrade Editor, you’ve printed a downright libel on me,’ said Bender.
 
 # говорит: Редактор «Станка»
 ru: — Какая клевета? — спросил редактор.
-en: 
+en: ‘What libel?’ asked the editor.
 
 ru: Остап долго разворачивал экземпляр «Станка».
-en: 
+en: Ostap spent a long time unfolding a copy of ‘The Lathe’.
 
 # выбор игрока
 ru: Оглянуться на дверь
-en: 
+en: Glance round at the door
 
 # выбор игрока
 ru: Не сводить глаз со стула
-en: 
+en: Don’t {take your eyes off|сводить глаз с (take one’s eyes off — отводить взгляд от)} the chair
 
 # дописано для игры (не из романа)
 ru: Остап смотрел было только на стул, но местность нужно было изучить всю.
-en: 
+en: Ostap had been looking only at the chair, but the whole terrain had to be studied.
 
 # заголовок записи в книжке
 ru: Дверь с американским замком
-en: 
+en: The door with the {Yale lock|«американский замок» — замок с защёлкой: захлопнул дверь — и она заперта; по-английски его зовут по фамилии изобретателя-американца Линуса Йейла}
 
 ru: Оглянувшись на дверь, он увидел на ней американский замок.
-en: 
+en: Glancing round at the door, he saw that it had a {Yale lock|«американский замок» — замок с защёлкой: захлопнул дверь — и она заперта; по-английски его зовут по фамилии изобретателя-американца Линуса Йейла}.
 
 # предмет для осмотра
 ru: Американский замок
-en: 
+en: {Yale lock|«американский замок» — замок с защёлкой: захлопнул дверь — и она заперта; по-английски его зовут по фамилии изобретателя-американца Линуса Йейла}
 
 ru: Если вырезать кусочек стекла в двери, то легко можно было бы просунуть руку и открыть замок изнутри.
-en: 
+en: If one were to cut out a small piece of the glass in the door, it would be easy to {slip a hand through|просунуть руку} and open the lock from the inside.
 
 ru: Редактор прочел указанную Остапом заметку.
-en: 
+en: The editor read the item Ostap had pointed out.
 
 # говорит: Редактор «Станка»
 ru: — В чем же вы, товарищ, видите клевету?
-en: 
+en: ‘So where, comrade, do you see a libel in this?’
 
 # говорит: Остап Бендер
 ru: — Как же! А вот это:
-en: 
+en: ‘Why, of course! Here, this:’
 
 # говорит: Редактор «Станка»
 ru: — Не понимаю.
-en: 
+en: ‘I don’t understand.’
 
 ru: Остап ласково смотрел на редактора и на стул.
-en: 
+en: Ostap looked fondly at the editor and at the chair.
 
 # заголовок записи в книжке
 ru: Опровержение
-en: 
+en: Retraction
 
 # крылатая фраза (кусок строки)
 ru: Опозорили перед всем миром — опровержение нужно.
-en: 
+en: You’ve disgraced me before the whole world — a retraction is needed.
 
 # говорит: Остап Бендер
 ru: — Стану я пугаться какого-то там извозчика! Опозорили перед всем миром — опровержение нужно.
-en: 
+en: ‘As if I’d be frightened of some cabman or other! You’ve disgraced me before the whole world — a retraction is needed.’
 
 # говорит: Редактор «Станка»
 ru: — Вот что, гражданин, — сказал редактор, — никто вас не позорил, и по таким пустяковым вопросам мы опровержений не даем.
-en: 
+en: ‘Look here, citizen,’ said the editor, ‘nobody has disgraced you, and we don’t print retractions over such trifling matters.’
 
 # выбор игрока
 ru: Уйти ни с чем
-en: 
+en: {Leave empty-handed|уйти ни с чем (empty-handed — с пустыми руками)}
 
 # выбор игрока
 ru: Стукнуть кулаком по столу
-en: 
+en: Bang your fist on the desk
 
 # дописано для игры (не из романа)
 ru: Остап занес было кулак над столом, но вовремя вспомнил, зачем пришел.
-en: 
+en: Ostap raised his fist over the desk, but remembered in time why he had come.
 
 # крылатая фраза (кусок строки)
 ru: Ну, все равно, я так этого дела не оставлю
-en: 
+en: Well, all the same, I shan’t {let this matter rest|оставлю это дело так (let the matter rest — оставить дело как есть)}
 
 # говорит: Остап Бендер
 ru: — Ну, все равно, я так этого дела не оставлю, — говорил Остап, покидая кабинет.
-en: 
+en: ‘Well, all the same, I shan’t {let this matter rest|оставлю это дело так (let the matter rest — оставить дело как есть)},’ Ostap kept saying as he left the office.
 
 ru: Он уже увидел все, что ему было нужно.
-en: 
+en: He had already seen everything he needed.
