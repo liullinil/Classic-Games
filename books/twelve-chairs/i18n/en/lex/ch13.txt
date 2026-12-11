@@ -359,7 +359,7 @@ sixth = [числ.] шестой
 annoying = [прил.] досадный; обидный (how annoying — вот обидно) | annoy = досаждать; раздражать
 communist = [сущ. ед. ч.] коммунист
 speaking = [гл., -ing ф.] говоря; говорить (had been speaking — говорил; not speaking at all — совсем не говорить) | speak = говорить (speak — spoke — spoken)
-press = [сущ. неисч.] пресса; печать (the bourgeois press — буржуазная пресса)
+press = [сущ. неисч.; сущ. ед. ч.] пресса; печать (the bourgeois press — буржуазная пресса); пресс (машина: hydraulic press — гидравлический пресс)
 acrobats = [сущ. мн. ч.] акробаты | acrobat = акробат
 pen = [сущ. ед. ч.] перо; ручка
 virtuosi = [сущ. мн. ч.] виртуозы (итал. мн. ч.) | virtuoso = виртуоз

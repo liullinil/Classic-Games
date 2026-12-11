@@ -175,7 +175,7 @@ en: To the eye, all the towns along the Volga look alike. Ostap reached for the 
 
 # заголовок записи в книжке
 ru: Путеводитель по Волге
-en: A guidebook to the Volga
+en: Guidebook to the Volga
 
 ru: Остап вытащил путеводитель и справился.
 en: Ostap pulled out the guidebook and consulted it.
@@ -561,7 +561,7 @@ en: Before the unloading, {a draw|тираж — розыгрыш выигрыш
 
 # предмет для осмотра
 ru: Тиражные колеса
-en: The lottery wheels
+en: The {lottery wheels|тиражные колёса — вращающиеся барабаны с номерами для розыгрыша займа}
 
 ru: Разыграли крупные выигрыши.
 en: The big prizes {were drawn|разыграли (draw — тянуть жребий; разыгрывать)}.
@@ -626,7 +626,7 @@ en: Stalingrad · evening
 
 # заголовок записи в книжке
 ru: Гидравлический пресс
-en: The hydraulic {press|пресс (машина; не путать с press — «пресса»)}
+en: The hydraulic press
 
 ru: После того как с парохода был выгружен гидравлический пресс,
 en: After a hydraulic {press|пресс (машина; не путать с press — «пресса»)} had been unloaded from the steamer,

@@ -450,6 +450,9 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | псих; матушка (обращение); голубушка; гусик | loony; Mother; my dove; goosey |
 | гарнитур генеральши Поповой; гостиная; шоссе | the suite of Madame Popova, the general’s widow (Madame Popova’s suite); drawing room; road |
 | Батум; Сухум; Трапезунд; Зелёный Мыс | Batum; Sukhum; Trebizond; Green Cape |
+| теплоход «Урицкий»; тиражные служащие; теплотехник | the motor ship ‘Uritsky’; the lottery employees; heating engineer |
+| дачный поезд; уголовный розыск; нетрудовые доходы; «ездить зайцем» | the suburban train; the Criminal Investigation Department; unearned income; travel without a ticket |
+| чуваши и черемисы | the Chuvash and the Cheremis |
 | № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
 
 Новое сквозное слово, которого нет в таблице, — как решил, так и пиши одинаково по всей главе и упомяни в отчёте.

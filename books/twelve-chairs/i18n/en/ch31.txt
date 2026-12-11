@@ -684,7 +684,7 @@ en: But Bender was deaf.
 
 # заголовок записи в книжке
 ru: Гидравлический пресс
-en: {Hydraulic press|гидравлический пресс}
+en: The hydraulic press
 
 ru: Повернувшись спиною к председателю концессии, он внимательно следил за процедурой опускания гидравлического пресса в трюм.
 en: With his back turned to the chairman of the concession, he was attentively watching the procedure of lowering the hydraulic {press|пресс} into the {hold|трюм}.
