@@ -668,7 +668,7 @@ en: ‘All sorts {turn up|являются, приходят (turn up — поя
 
 # говорит: Яков Менелаевич
 ru: Может быть, он из Наркомпроса? Кажется, я его видел в Наркомпросе. Где я его видел?
-en: ‘Maybe he’s from the {Commissariat of Education|«Наркомпрос» — Народный комиссариат просвещения}? I think I’ve seen him at the {Commissariat of Education|«Наркомпрос» — Народный комиссариат просвещения}. Where have I seen him?’
+en: ‘Maybe he’s from the {People’s Commissariat of Education|«Наркомпрос» — Народный комиссариат просвещения}? I think I’ve seen him at the {People’s Commissariat of Education|«Наркомпрос» — Народный комиссариат просвещения}. Where have I seen him?’
 
 ru: И, машинально выдавая пропуска счастливым теа- и кинокритикам, притихший Яков Менелаевич продолжал вспоминать, где он видел эти чистые глаза.
 en: And, mechanically handing out passes to the happy theatre- and film critics, the subdued Yakov Menelayevich went on trying to remember where he had seen those pure eyes.
