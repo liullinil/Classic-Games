@@ -157,7 +157,7 @@
 Gambs, Esmarch, Pfeferkorn, Rubens, Vanderbilt, Lasker; испанские — как есть: José Raúl Capablanca y Graupera.
 Устоявшиеся испанские формы — для известных мест и людей: Moscú, París, San Petersburgo (Petersburgo), Odesa,
 Kiev, Tiflis, Batum, Bakú, Járkov, Rostov, Yalta, Crimea, el Cáucaso, el Volga, Sebastopol, Stalingrado,
-Nizhni Nóvgorod, Piatigorsk, Vladikavkaz, Vorónezh, Pushkin, Gógol, Lérmontov, Plejánov; цари — испанскими
+Nizhni Nóvgorod, Piatigorsk, Vladikavkaz, Vorónezh, Leningrado, Pushkin, Lérmontov, Plejánov, Chamberlain; цари — испанскими
 именами: Alejandro III, Nicolás II.
 
 **Склонения нет**: con Ostap, a Kisa, la casa de Vorobiáninov. Семья — артиклем во множественном числе, фамилия
@@ -203,7 +203,7 @@ Vladia, Ernestulia. Прозвища со смыслом — переводит�
 | Перелешинский переулок; улица Плеханова; Гусище; Каланчевская площадь | la travesía Pereléshinski; la calle Plejánov; Gusishche; la plaza Kalanchóvskaya |
 | Нижний Новгород; Чебоксары; Сталинград; Волга | Nizhni Nóvgorod; Cheboksary; Stalingrado; el Volga |
 | Пятигорск; Машук; Бештау; Минеральные Воды; Кавказ | Piatigorsk; el Mashuk; el Beshtáu; Mineralnye Vody; el Cáucaso |
-| Владикавказ; Дарьял; Казбек; Терек; Кура; Арагва; Сиони | Vladikavkaz; Darial; el Kazbek; el Térek; el Kurá; el Aragvi; Sioni |
+| Владикавказ; Дарьял; Терек; Кура; Арагва; Сиони | Vladikavkaz; Darial; el Térek; el Kurá; el Aragvi; Sioni |
 | Тифлис; Батум; Махинджаури; Ялта; Крым; Севастополь; Одесса | Tiflis; Batum; Majindzhauri; Yalta; Crimea; Sebastopol; Odesa |
 | Париж; Самара; Ростов; Харьков; Баку; Воронеж; Петербург; Россия | París; Samara; Rostov; Járkov; Bakú; Vorónezh; Petersburgo; Rusia |
 
@@ -308,7 +308,7 @@ Vladia, Ernestulia. Прозвища со смыслом — переводит�
 | Батум; Каланчёвская площадь | Batum; la plaza Kalanchóvskaya |
 | камердинер | el ayuda de cámara |
 | пивная «Орел»; клуб железнодорожников | la cervecería «El Águila»; el club de los ferroviarios |
-| Кура; Арагва; Сиони | el Kurá; el Aragvi; Sioni |
+| Кура; Арагва; Сиони; «сионские дети» (мальчишки из грузинского селения Сиони на Военно-Грузинской дороге — не библейский Сион) | el Kurá; el Aragvi; Sioni; los niños de Sioni |
 | чурек | el churek (pan plano) |
 | гостиницы «Франция», «Ориант»; газета «Заря Востока» | el hotel «Francia»; el «Orient»; «La Aurora de Oriente» |
 | верста | la versta |
