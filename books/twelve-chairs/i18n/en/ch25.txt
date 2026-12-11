@@ -423,7 +423,7 @@ en: Ostap set off downstairs for the caretaker, but remembered that he had opene
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Американский замок
-en: The {American lock|«американский замок» — замок с защёлкой: запирается сам, стоит захлопнуть дверь}
+en: {Yale lock|«американский замок» — самозахлопывающийся замок (по имени американского изобретателя Лайнуса Йейла)}
 
 ru: Стараясь не запачкаться о голого, Остап подошел к двери,
 en: Taking care not to soil himself on the naked man, Ostap went up to the door,
@@ -436,7 +436,7 @@ en: The door swung open noiselessly, and with a joyful howl the naked man ran in
 
 # заголовок записи в книжке
 ru: Квартира под крышей девятиэтажного дома
-en: The flat under the roof of the nine-storey building
+en: A flat under the roof of a nine-storey building
 
 ru: Шумели краны.
 en: The taps were roaring.
@@ -799,7 +799,7 @@ en: The mere sight of him stirred uneasy feelings in Ostap.
 
 # говорит: Остап Бендер
 ru: — Ого! — сказал технический руководитель. — Я вижу, что вы делаете успехи.
-en: ‘Oho!’ said the technical director. ‘I see you’re making progress.
+en: ‘Oho!’ said the technical manager. ‘I see you’re making progress.
 
 # говорит: Остап Бендер
 ru: Только не шутите со мной. Зачем вы оставили стул за дверью? Чтобы позабавиться надо мной?

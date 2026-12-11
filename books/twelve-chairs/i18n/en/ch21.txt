@@ -549,7 +549,7 @@ en: Our chairs, ours, ours, ours!
 
 # заголовок записи в книжке
 ru: Куплеты «Ходите»
-en: The ‘You go walking’ ditty
+en: The comic song ‘Walk About’
 
 ru: Мотив «Ходите, вы всюду бродите» бешено запрыгал в голове Ипполита Матвеевича.
 en: The tune of ‘{You go walking, you wander everywhere|«Ходите, вы всюду бродите» — слова прилипчивого мотивчика}’ began leaping madly about in Ippolit Matveyevich’s head.
@@ -987,7 +987,7 @@ en: {made for|направился к (make for — направляться к)
 
 # предмет для осмотра
 ru: Асфальтовый чан
-en: {Asphalt cauldron|«асфальтовый чан» — котёл, в котором варили асфальт; возле таких котлов грелись беспризорные}
+en: The {asphalt cauldron|«асфальтовый чан» — котёл, в котором варили асфальт; возле таких котлов грелись беспризорные}
 
 # заголовок записи в книжке
 ru: Несовершеннолетние агенты Остапа
@@ -1243,7 +1243,7 @@ en: Ostap went up to Ivanopulo’s and looked down.
 
 # заголовок записи в книжке
 ru: Посольство крохотной державы
-en: The embassy of a tiny state
+en: The embassy of a {tiny power|крохотная держава (power — и «сила», и «держава»)}
 
 ru: Ипполит Матвеевич стоял наискось от дома, прислонясь к чугунной посольской ограде.
 en: Ippolit Matveyevich was standing diagonally across from the house, leaning against the {cast-iron|чугунная (cast — литой, iron — железо)} railings of the embassy.
@@ -1270,7 +1270,7 @@ en: ‘Citizen Mikhelson!’ shouted Ostap. ‘Konrad Karlovich! Enter the premi
 
 # заголовок записи в книжке
 ru: Комната студента Иванопуло
-en: The room of the student Ivanopulo
+en: The student Ivanopulo’s room
 
 ru: В комнату Ипполит Матвеевич вошел уже слегка оживший.
 en: Ippolit Matveyevich entered the room already somewhat revived.
