@@ -3,7 +3,7 @@
 
 # подпись места
 ru: Колькина щель
-en: Kolka’s crevice
+en: {Kolka’s crevice|«Колькина щель» — узкая Колина каморка-«пенал» за фанерной перегородкой (Колька — фамильярное от Коля)}
 
 # дата и время
 ru: Воскресенье · обеденный час
@@ -19,7 +19,7 @@ en: Go to lunch alone
 
 # дописано для игры (не из романа)
 ru: Коля шагнул было к двери, но обедать в одиночку было скучно.
-en: Kolya took a step towards the door, but it was dull to {have lunch|обедать} {on his own|один, в одиночку}.
+en: Kolya took a step towards the door, but {having lunch|обедать} {on his own|один, в одиночку} was dull.
 
 # говорит: Коля
 ru: — Лиза, пойдем обедать!
@@ -27,7 +27,7 @@ en: ‘Liza, let’s go to lunch!’
 
 # говорит: Лиза
 ru: — Мне не хочется. Я вчера уже обедала.
-en: ‘{I don’t feel like it|мне не хочется (feel like — хотеться)}. I already {had lunch|обедала} yesterday.’
+en: ‘{I don’t feel like it|мне не хочется (feel like — хотеться)}. I’ve already {had lunch|обедала} — yesterday.’
 
 # говорит: Коля
 ru: — Я тебя не понимаю.
@@ -67,7 +67,7 @@ en: ‘Today you’ll {have|будешь есть (have — и «иметь», �
 
 # говорит: Лиза
 ru: — Мне что-то не хочется.
-en: ‘Somehow I don’t {feel like it|хочется (feel like — хотеться)}.’
+en: ‘I don’t really {feel like it|что-то не хочется (feel like — хотеться)}.’
 
 # выбор игрока
 ru: Попросить говорить тише
@@ -129,7 +129,7 @@ en: ‘Do {keep your voice down|говори тише}!’ shouted Liza loudly. 
 
 # говорит: Лиза
 ru: Да! Я люблю мясо! Иногда. Что же тут дурного?
-en: ‘Yes! I love meat! Sometimes. What’s wrong with that?’
+en: ‘Yes! I love meat! Sometimes. {What’s wrong with that|что же тут дурного}?’
 
 # заголовок записи в книжке
 ru: Коля Калачов
@@ -145,7 +145,7 @@ ru: Мясо пробило бы в Колином бюджете огромну
 en: Meat would have blown a huge, unfillable breach in Kolya’s budget.
 
 ru: Прогуливаясь вдоль матраца, на котором, свернувшись в узелок, сидела раскрасневшаяся Лиза, молодой супруг производил отчаянные вычисления.
-en: Strolling {up and down|взад и вперёд} alongside the mattress, on which a flushed Liza sat {curled up|свернувшись (curl up — свернуться клубком)} into a little bundle, the young husband was making desperate calculations.
+en: Strolling {up and down|взад и вперёд} alongside the mattress, on which a {flushed|раскрасневшаяся} Liza sat {curled up|свернувшись (curl up — свернуться клубком)} into a little bundle, the young husband was making desperate calculations.
 
 # выбор: мысль
 ru: «Куда идут деньги?..»
@@ -153,10 +153,10 @@ en: ‘Where does the money go?…’
 
 # заголовок записи в книжке
 ru: Чертежное бюро «Техносила»
-en: The ‘Technopower’ drawing office
+en: The ‘Technopower’ {drawing office|чертёжное бюро}
 
 ru: Копирование на кальку в чертежном бюро «Техносила» давало Коле Калачову даже в самые удачные месяцы никак не больше сорока рублей.
-en: Copying onto {tracing paper|калька (trace — переводить рисунок на прозрачную бумагу)} at the ‘Technopower’ drawing office brought Kolya Kalachov, even in the luckiest months, no more than forty roubles {at the very most|самое большее}.
+en: Copying onto {tracing paper|калька (trace — переводить рисунок на прозрачную бумагу)} at the ‘Technopower’ {drawing office|чертёжное бюро} never brought Kolya Kalachov more than forty roubles, even in the luckiest months.
 
 # предмет для осмотра
 ru: Колины вычисления
@@ -169,7 +169,7 @@ ru: В диком поселке не было управдома, и кварт
 en: There was no house manager in the {wild settlement|«дикий посёлок»: дом считался «диким» — его вычеркнули из всех планов жилищного управления}, and rent was an abstract concept there.
 
 ru: Десять рублей уходило на обучение Лизы кройке и шитью на курсах с правами строительного техникума.
-en: Ten roubles went on Liza’s lessons in {cutting and sewing|«кройка и шитьё» — шитьё одежды} at courses {with the rights of|«с правами» — с тем же официальным статусом, что у} a building technical college.
+en: Ten roubles went on Liza’s lessons in {cutting and sewing|«кройка и шитьё» — шитьё одежды} at courses {with the rights of|«с правами» — с тем же официальным статусом, что у} a {building technical college|строительный техникум}.
 
 # предмет для осмотра
 ru: Меню
@@ -255,7 +255,7 @@ en: ‘An organism weakened by the perpetual consumption of meat is powerless to
 
 # говорит: Лиза
 ru: — Как это глупо!
-en: ‘How stupid that is!’
+en: ‘How stupid!’
 
 # говорит: Коля
 ru: — Не это глупо. Глуп тот, кто стремится набить свой желудок, не заботясь о количестве витаминов.
@@ -346,11 +346,11 @@ en: Cite Leo Tolstoy
 
 # выбор игрока
 ru: Утешить жену
-en: Comfort your wife
+en: {Comfort|утешить (comfort — и «утешать», и «удобство, уют»)} your wife
 
 # дописано для игры (не из романа)
 ru: Коля потянулся было утешить жену, но вместо этого заговорил о высоком.
-en: Kolya {reached out|потянулся} to comfort his wife, but instead began to talk of higher things.
+en: Kolya {reached out|потянулся} to {comfort|утешить} his wife, but instead began to talk {of higher things|о высоком}.
 
 # говорит: Коля
 ru: — Лев Толстой, — сказал Коля дрожащим голосом, — тоже не ел мяса.
@@ -441,10 +441,10 @@ en: Kolya too {switched to the formal ‘you’|перешёл на «вы» —
 
 # заголовок записи в книжке
 ru: Соседи по пеналам
-en: Neighbours in the pencil cases
+en: Neighbours in the {pencil cases|«пеналы» — так зовут узкие фанерные комнатки общежития}
 
 ru: В пеналах громко ликовали.
-en: There was loud rejoicing in the pencil cases.
+en: There was loud rejoicing in the {pencil cases|пеналы}.
 
 # предмет для осмотра
 ru: Голубая шапочка
@@ -500,11 +500,11 @@ en: He {pricked up his ears|прислушался (букв. «навостри
 
 # крылатая фраза (кусок строки)
 ru: Много воли дано вашей сестре при советской власти
-en: {Your sort|«ваша сестра» — вы, женщины} have been given a great deal of freedom {under Soviet power|при советской власти}
+en: {You women|«ваша сестра» — вы, женщины} have been given a great deal of freedom {under Soviet power|при советской власти}
 
 # говорит: Крайний пенал слева
 ru: — Много воли дано вашей сестре при советской власти, — сказали в крайнем слева пенале.
-en: ‘{Your sort|«ваша сестра» — вы, женщины} have been given a great deal of freedom {under Soviet power|при советской власти},’ they said in the last pencil case on the left.
+en: ‘{You women|«ваша сестра» — вы, женщины} have been given a great deal of freedom {under Soviet power|при советской власти},’ they said in the last pencil case on the left.
 
 # говорит: Третий пенал
 ru: — Утопится! — решили в третьем пенале.
@@ -563,7 +563,7 @@ ru: Как сладко спать под демократический зво�
 en: How sweet it is to sleep to the democratic ringing of its springs!
 
 ru: Какие чудесные сны видит человек, засыпающий на его голубой дерюге!
-en: What wonderful dreams a man has as he falls asleep on its blue sacking!
+en: What wonderful dreams a man has as he {falls asleep|засыпает (fall asleep — заснуть)} on its blue sacking!
 
 ru: Каким уважением пользуется каждый матрацевладелец!
 en: What respect every {mattress-owner|матрацевладелец} enjoys!
@@ -600,7 +600,7 @@ ru: В его обивке и пружинах таится некая сила,
 en: In its upholstery and springs there lurks a certain force, magnetic and as yet unexplored.
 
 ru: На призывный звон его пружин стекаются люди и вещи.
-en: People and things {come flocking|стекаются (flock — собираться толпой, стаей)} at the beckoning ring of its springs.
+en: People and things {come flocking|стекаются (flock — собираться толпой, стаей)} at the beckoning {ring|звон} of its springs.
 
 # заголовок записи в книжке
 ru: Финагент
@@ -639,7 +639,7 @@ ru: Он требует жертвоприношений.
 en: It demands sacrifices.
 
 ru: По ночам он издает звон падающего мяча.
-en: At night it emits the ring of a falling ball.
+en: At night it emits the {ring|звон} of a falling ball.
 
 # предмет для осмотра
 ru: Этажерка и стол
@@ -676,7 +676,7 @@ ru: Даже поэт не может избежать общей участи.
 en: Even the poet cannot escape {the common lot|общая участь}.
 
 ru: Вот он везет с рынка матрац, с ужасом прижимаясь к его мягкому брюху.
-en: There he is, carting a mattress from the market, clinging in horror to its soft belly.
+en: There he is, {carting|везёт (cart — везти)} a mattress from the market, clinging in horror to its soft belly.
 
 # говорит: Гражданин матрац
 ru: — Я сломлю твое упорство, поэт! — говорит матрац.
@@ -696,7 +696,7 @@ en: ‘Think of your wife and children.’
 
 # выбор игрока
 ru: Отшатнуться от пружинного учителя
-en: Recoil from the sprung teacher
+en: Recoil from {the sprung teacher|«пружинный учитель» — матрац (sprung — на пружинах: a sprung mattress — пружинный матрац)}
 
 # выбор игрока
 ru: Покориться матрацу
@@ -708,7 +708,7 @@ en: The poet was about to submit, but remembered his poems.
 
 # говорит: Поэт
 ru: — У меня нет жены! — кричит поэт, отшатываясь от пружинного учителя.
-en: ‘I haven’t got a wife!’ cries the poet, recoiling from the sprung teacher.
+en: ‘I haven’t got a wife!’ {cries|кричит (cry — кричать; плакать)} the poet, recoiling from {the sprung teacher|«пружинный учитель» — матрац (sprung — на пружинах)}.
 
 # говорит: Гражданин матрац
 ru: — Она будет. И я не поручусь, что это будет самая красивая девушка на земле.
@@ -736,7 +736,7 @@ en: ‘You frighten me, Citizen Mattress!’
 
 # говорит: Гражданин матрац
 ru: — Молчи, дурак! Ты не знаешь всего! Ты еще возьмешь в Мосдреве кредит на мебель.
-en: ‘Be quiet, you fool! {You don’t know the half of it|ты не знаешь всего (букв. «ты не знаешь и половины»)}! You’ll be taking out a furniture loan from {the Moscow Woodworking Trust|«Мосдрев» — московский трест деревообработки, торговавший мебелью} yet.’
+en: ‘Be quiet, you fool! {You don’t know the half of it|ты не знаешь всего (букв. «ты не знаешь и половины»)}! You’ll be {taking out|брать (take out a loan — взять ссуду, кредит)} a furniture loan from {the Moscow Woodworking Trust|«Мосдрев» — московский трест деревообработки, торговавший мебелью} yet.’
 
 # выбор игрока
 ru: Пригрозить матрацу
@@ -756,7 +756,7 @@ en: ‘I’ll kill you, mattress!’
 
 # говорит: Гражданин матрац
 ru: — Щенок! Если ты осмелишься это сделать, соседи донесут на тебя в домоуправление.
-en: ‘You puppy! If you dare to do it, the neighbours will report you to the house management office.’
+en: ‘You puppy! If you dare to do it, the neighbours will {report you to|донесут на тебя в} the house management office.’
 
 ru: Так каждое воскресенье, под радостный звон матрацев, циркулируют по Москве счастливцы.
 en: Thus every Sunday, to the joyful ringing of mattresses, the lucky ones circulate around Moscow.
@@ -784,7 +784,7 @@ ru: Есть в Москве особая категория людей.
 en: There is in Moscow a special category of people.
 
 ru: Она ничего не понимает в живописи, не интересуется архитектурой и не любит памятников старины.
-en: It understands nothing about painting, takes no interest in architecture and does not care for historic monuments.
+en: It understands nothing about painting, takes no interest in architecture and {does not care for|не любит (care for — любить; заботиться о)} historic monuments.
 
 ru: Эта категория посещает музеи исключительно потому, что они расположены в прекрасных зданиях.
 en: This category visits museums solely because they are housed in beautiful buildings.
@@ -811,7 +811,7 @@ ru: Им не важно, что стены расписаны французо�
 en: It does not matter to them that the walls were painted by the Frenchman Puvis de Chavannes.
 
 ru: Им важно узнать, сколько это стоило бывшему владельцу особняка.
-en: What matters to them is to find out how much it cost the former owner of the mansion.
+en: What matters to them is to {find out|узнать} how much it cost the former owner of the mansion.
 
 ru: Они поднимаются по лестнице с мраморными изваяниями на площадках и представляют себе, сколько лакеев стояло здесь, сколько жалованья и чаевых получал каждый лакей.
 en: They climb the staircase with marble statues on the landings and imagine how many footmen stood here, how much in wages and tips each footman received.
@@ -916,7 +916,7 @@ en: And Liza, blushing, bought a sandwich with boiled sausage from a woman hawke
 
 # выбор игрока
 ru: Поискать укромное место
-en: Look for a secluded spot
+en: {Look for|поискать (look for — искать)} a secluded spot
 
 # выбор игрока
 ru: Съесть бутерброд тут же, на улице
@@ -930,10 +930,10 @@ ru: Как она ни была голодна, есть на улице пок�
 en: Hungry as she was, eating in the street seemed {not quite the thing|неудобно, неприлично}.
 
 ru: Как-никак, а она все-таки была матрацевладелицей и тонко разбиралась в жизни.
-en: {When all was said and done|как-никак}, she was a {mattress-owner|матрацевладелица} after all, and had a subtle understanding of life.
+en: {After all|как-никак, всё-таки}, she was a {mattress-owner|матрацевладелица}, and had a subtle understanding of life.
 
 ru: Она оглянулась и вошла в подъезд двухэтажного особняка.
-en: She looked round and went into the entrance of a two-storey mansion.
+en: She {looked round|оглянулась (look round — оглянуться)} and went into the entrance of a two-storey mansion.
 
 # подпись места · заголовок записи в книжке
 ru: Подъезд двухэтажного особняка
