@@ -372,7 +372,7 @@ ru: Жениться?
 de: Heiraten?
 
 ru: «Жениться? — подумал Ипполит Матвеевич. — На ком? На племяннице начальника милиции, на Варваре Степановне, сестре Прусиса?
-de: „Heiraten?“, dachte Ippolit Matwejewitsch. „Aber wen? Etwa die Nichte des Milizchefs, Warwara Stepanowna, Prussis’ Schwester?
+de: „Heiraten?“, dachte Ippolit Matwejewitsch. „Aber wen? Etwa die Nichte des Milizchefs, Warwara Stepanowna, Prussis’ Schwester?“
 
 # выбор: мысль
 ru: Нанять домработницу?
