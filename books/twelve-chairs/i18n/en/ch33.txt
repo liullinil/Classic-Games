@@ -93,7 +93,7 @@ en: Ippolit Matveyevich received a flat wooden box into his quivering hands.
 
 # заголовок записи в книжке
 ru: Стул с гнутыми ножками
-en: Chair with curved legs
+en: A chair with curved legs
 
 ru: Остап в темноте продолжал рыться в стуле.
 en: In the darkness Ostap went on rummaging in the chair.
@@ -336,7 +336,7 @@ en: Ippolit Matveyevich sighed convulsively and, tall and slightly bent, like a 
 
 # заголовок записи в книжке · предмет для осмотра
 ru: Транспарант
-en: Banner
+en: The banner
 
 ru: Началось изготовление транспаранта.
 en: The manufacture of the {banner|«транспарант» — здесь: картина на просвет — картон с вырезанным рисунком, подсвеченный изнутри лампочками} began.
@@ -529,7 +529,7 @@ en: and the sound effects an {African dance|«негрская пляска» �
 
 # заголовок записи в книжке
 ru: Председатель тиражной комиссии
-en: The chairman of the {draw commission|тиражная комиссия (draw — тираж, розыгрыш займа)}
+en: The chairman of the {draw commission|тиражная комиссия — комиссия, которая проводит розыгрыш займа}
 
 ru: Скандал был прекращен личным вмешательством председателя тиражной комиссии.
 en: The row was stopped by the personal intervention of the chairman of the {draw commission|тиражная комиссия (draw — тираж, розыгрыш займа)}.

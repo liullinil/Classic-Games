@@ -49,7 +49,7 @@ ru: Пробежал снизу быстрый почтовик «Красная
 en: The fast mail boat ‘Red Latvia’ ran past, coming up {from downstream|«снизу» — с низовьев реки, против течения}.
 
 ru: «Скрябин» обогнал землечерпательный караван и,
-en: The ‘Skryabin’ overtook a {convoy of dredgers|«землечерпательный караван» — вереница землечерпалок, судов для расчистки дна} and,
+en: The ‘Scriabin’ overtook a {convoy of dredgers|«землечерпательный караван» — вереница землечерпалок, судов для расчистки дна} and,
 
 # предмет для осмотра
 ru: Полосатый шест
@@ -85,7 +85,7 @@ ru: Полреки облилось шевелящейся пеной.
 en: Half the river was awash with heaving foam.
 
 ru: «Скрябин» задрожал от резких ударов винта и всем боком пристал к дебаркадеру.
-en: The ‘Skryabin’ shuddered at the sharp thrusts of the propeller and {came alongside|пристал (come alongside — подойти бортом к причалу)} the {landing stage|дебаркадер — плавучая пристань} with the whole length of its side.
+en: The ‘Scriabin’ shuddered at the sharp thrusts of the propeller and {came alongside|пристал (come alongside — подойти бортом к причалу)} the {landing stage|дебаркадер — плавучая пристань} with the whole length of its side.
 
 ru: Было еще рано.
 en: It was still early.
@@ -95,11 +95,11 @@ en: So it was decided to begin {the draw|тираж — розыгрыш выи�
 
 # подпись места
 ru: Пароход «Скрябин» у Бармина
-en: The steamer ‘Skryabin’ at Barmino
+en: The steamer ‘Scriabin’ at Barmino
 
 # подпись места
 ru: Пароход «Скрябин»
-en: The steamer ‘Skryabin’
+en: The steamer ‘Scriabin’
 
 # дата и время
 ru: Бармино · девять часов утра
@@ -110,7 +110,7 @@ ru: Плавучая канцелярия
 en: The floating office
 
 ru: Служба на «Скрябине» начиналась, словно бы и на суше, аккуратно в девять.
-en: Work aboard the ‘Skryabin’ began, just as though on dry land, punctually at nine.
+en: Work aboard the ‘Scriabin’ began, just as though on dry land, punctually at nine.
 
 ru: Никто не изменил своих привычек.
 en: Nobody had changed their habits.
@@ -156,7 +156,7 @@ en: daubing on it a slogan whose wording he checked every minute against a scrap
 
 # предмет для осмотра
 ru: Бумажка
-en: The scrap of paper
+en: Scrap of paper
 
 # заголовок записи в книжке
 ru: Лозунг на кумаче
@@ -324,7 +324,7 @@ en: The crowd surged after it.
 
 # подпись места
 ru: Тиражный зал «Скрябина»
-en: The {draw hall|тиражный зал — зал, где проводят розыгрыш займа} of the ‘Skryabin’
+en: The {draw hall|тиражный зал — зал, где проводят розыгрыш займа} of the ‘Scriabin’
 
 # заголовок записи в книжке · предмет для осмотра
 ru: Тиражные колеса
@@ -621,7 +621,7 @@ ru: Бармино · закат
 en: Barmino · sunset
 
 ru: Пока «Скрябин» готовился к дальнейшему плаванью,
-en: While the ‘Skryabin’ was making ready to sail on,
+en: While the ‘Scriabin’ was making ready to sail on,
 
 ru: пока капитан переговаривался в трубку с машинным отделением
 en: while the captain talked through the {speaking tube|переговорная труба — с мостика в машинное отделение} to the {engine room|машинное отделение}
@@ -720,7 +720,7 @@ en: The banner
 
 # дата и время
 ru: «Скрябин» · вторая ночь
-en: The ‘Skryabin’ · the second night
+en: The ‘Scriabin’ · the second night
 
 ru: Остап со страхом помышлял о завтрашнем утре.
 en: Ostap thought with dread of the next morning.
@@ -784,7 +784,7 @@ ru: гиены и шакалы звукового оформления
 en: the hyenas and jackals of the sound effects
 
 ru: и голубицы из машинного бюро.
-en: and the doves of the {typing pool|машинное бюро — машинистки учреждения}.
+en: and the doves of the {typing room|машинное бюро — комната машинисток учреждения}.
 
 # крылатая фраза (кусок строки)
 ru: Не спала только одна нечистая пара.
@@ -792,7 +792,7 @@ en: Only one unclean pair was not asleep.
 
 # дата и время
 ru: «Скрябин» · первый час ночи
-en: The ‘Skryabin’ · {past midnight|«первый час ночи» — время между полуночью и часом ночи}
+en: The ‘Scriabin’ · {past midnight|«первый час ночи» — время между полуночью и часом ночи}
 
 ru: Великий комбинатор вышел из своей каюты в первом часу ночи.
 en: The great schemer left his cabin {soon after midnight|«в первом часу ночи» — между двенадцатью и часом ночи}.

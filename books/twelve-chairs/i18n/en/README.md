@@ -422,7 +422,12 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | пятёрка (деньги); грош | five-rouble note; farthing |
 | домкрат; мол; мещанин | jack; mole; philistine |
 | Брокгауз и Ефрон; бронеподростки; потельработники | Brockhaus and Efron; quota adolescents; post and telegraph workers |
-| Скрябин; Ёлкин | Scriabin; Yolkin |
+| Скрябин (и пароход «Скрябин»); Ёлкин | Scriabin (the ‘Scriabin’ — привычное английское написание композитора); Yolkin |
+| пароход: корма; нос; гудок | stern; bows; hooter (stern и bows — в общем словаре, разметка не нужна) |
+| мальчик (Киса у Остапа); режиссёр Сестрин; оператор Полкан | boy; director; Polkan the cameraman |
+| взаимные расчёты; меблированные комнаты «Стоимость» | mutual settlements; the ‘Value’ furnished rooms |
+| «Повелитель бурь»; «Красная Латвия» | ‘Lord of the Storms’; ‘Red Latvia’ |
+| песни: «Барыня»; «Яблочко»; «Сердце красавицы»; «Боже, царя храни!» | ‘Barynya’; ‘Little Apple’; ‘The Heart of a Beauty’; ‘God Save the Tsar’ |
 | пароход: задира-кларнет; «самовары» (медные трубы); клистирный батальон | the belligerent clarinet; ‘samovars’; the enema battalion |
 | тиражная лоханка; деткомиссия; скрижаль; ответственные работники | the lottery tub; Children’s Commission; tablet; senior officials |
 | № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
