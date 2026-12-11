@@ -7,24 +7,24 @@ en: The Semashko Hostel
 
 # дата и время
 ru: Москва · Сивцев Вражек, жаркий день
-en: 
+en: Moscow · Sivtsev Vrazhek, a hot day
 
 # заголовок записи в книжке
 ru: Ипполит Матвеевич Воробьянинов
 en: Ippolit Matveyevich Vorobyaninov
 
 ru: Ипполит Матвеевич постепенно становился подхалимом.
-en: 
+en: Ippolit Matveyevich was gradually turning into a toady.
 
 ru: Когда он смотрел на Остапа, глаза его приобретали голубой жандармский оттенок.
-en: 
+en: When he looked at Ostap, his eyes took on a {gendarme-blue|«голубой жандармский»: жандармы в царской России носили голубые мундиры} tinge.
 
 # заголовок записи в книжке
 ru: Воробьяниновский стул
-en: 
+en: Vorobyaninov’s chair
 
 ru: В комнате Иванопуло было так жарко, что высохшие воробьяниновские стулья потрескивали, как дрова в камине.
-en: 
+en: In Ivanopulo’s room it was so hot that the dried-out Vorobyaninov chairs crackled like logs in a fireplace.
 
 # предмет для осмотра
 ru: Голубой жилет
@@ -35,1212 +35,1212 @@ ru: Гарусный ярко-голубой жилет
 en: Bright blue worsted waistcoat
 
 ru: Великий комбинатор отдыхал, подложив под голову голубой жилет.
-en: 
+en: The great schemer was resting, with the blue waistcoat tucked under his head.
 
 # выбор игрока
 ru: Смотреть в окно
-en: 
+en: Look out of the window
 
 # выбор игрока
 ru: Прилечь на газеты, как Остап
-en: 
+en: Lie down on the newspapers, like Ostap
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич опустился было на газеты, но от жары не лежалось, и его потянуло к окну.
-en: 
+en: Ippolit Matveyevich lowered himself onto the newspapers, but it was too hot to lie still, and he found himself drawn to the window.
 
 ru: Ипполит Матвеевич смотрел в окно.
-en: 
+en: Ippolit Matveyevich was looking out of the window.
 
 # заголовок записи в книжке
 ru: Гербовая карета
-en: 
+en: A carriage with a coat of arms
 
 ru: Там, по кривым переулкам, мимо крошечных московских садов, проносилась гербовая карета.
-en: 
+en: There, along the crooked lanes, past tiny Moscow gardens, a carriage with a coat of arms was sweeping by.
 
 # предмет для осмотра
 ru: Черный лак
-en: 
+en: Black lacquer
 
 ru: В черном ее лаке попеременно отражались кланяющиеся прохожие: кавалергард с медной головой, городские дамы и пухлые белые облачка.
-en: 
+en: In its black lacquer were reflected, by turns, bowing passers-by: a {Chevalier Guard|кавалергард — офицер гвардейского кавалерийского полка (носили медную каску)} with a brass head, town ladies and plump little white clouds.
 
 ru: Громя мостовую подковами, лошади понесли карету мимо Ипполита Матвеевича.
-en: 
+en: Pounding the roadway with their horseshoes, the horses swept the carriage past Ippolit Matveyevich.
 
 ru: Он отвернулся с разочарованием.
-en: 
+en: He turned away in disappointment.
 
 # предмет для осмотра
 ru: Дощатые стенки
-en: 
+en: Plank sides
 
 ru: Карета несла на себе герб МКХ, предназначалась для перевозки мусора, и ее дощатые стенки ничего не отражали.
-en: 
+en: The carriage bore the coat of arms of {Moscow Municipal Services|МКХ — Московское коммунальное хозяйство}, was intended for carting away rubbish, and its plank sides reflected nothing.
 
 # заголовок записи в книжке
 ru: Граф Алексей Буланов
 en: Count Alexei Bulanov
 
 ru: На козлах сидел бравый старик с пушистой седой бородой.
-en: 
+en: {On the box|на козлах (box — сиденье кучера)} sat a soldierly old man with a fluffy grey beard.
 
 # выбор игрока
 ru: Отойти от окна
-en: 
+en: Step away from the window
 
 # выбор игрока
 ru: Окликнуть кучера
-en: 
+en: Hail the coachman
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич открыл было рот, но старик на козлах был ему незнаком, и окликать его было не о чем.
-en: 
+en: Ippolit Matveyevich opened his mouth, but the old man on the box was a stranger to him, and there was nothing to hail him about.
 
 ru: Если бы Ипполит Матвеевич знал, что кучер не кто иной, как граф Алексей Буланов, знаменитый гусар-схимник,
-en: 
+en: Had Ippolit Matveyevich known that the coachman was {none other than|не кто иной, как} Count Alexei Bulanov, the famous {hussar turned hermit|«гусар-схимник» — гусар, принявший схиму, высший монашеский обет},
 
 ru: он, вероятно, окликнул бы старика, чтобы поговорить с ним о прелестных прошедших временах.
-en: 
+en: he would probably have hailed the old man so as to talk with him about the delightful bygone days.
 
 ru: Граф Алексей Буланов был сильно озабочен.
-en: 
+en: Count Alexei Bulanov was greatly preoccupied.
 
 ru: Нахлестывая лошадей, он грустно размышлял о бюрократизме, разъедающем ассенизационный подотдел, из-за которого графу вот уже полгода как не выдавали положенного по гендоговору спецфартука.
-en: 
+en: Whipping up the horses, he was sadly pondering the bureaucratism that was eating away at the {sewage-disposal|«ассенизационный» — по вывозу нечистот} subsection, on account of which the count had for six months now not been issued the {regulation apron|«спецфартук» — рабочий фартук, положенная спецодежда} due to him under the {general agreement|«гендоговор» — генеральный (коллективный) договор профсоюза с нанимателем}.
 
 # крылатая фраза (кусок строки)
 ru: Киса
-en: 
+en: Kisa
 
 # говорит: Остап Бендер
 ru: — Послушайте, — сказал вдруг великий комбинатор, — как вас звали в детстве?
-en: 
+en: ‘Listen,’ said the great schemer suddenly, ‘what did they call you when you were a child?’
 
 # говорит: Ипполит Матвеевич
 ru: — А зачем вам?
-en: 
+en: ‘And why do you ask?’
 
 # говорит: Остап Бендер
 ru: — Да так! Не знаю, как вас называть. Воробьяниновым звать вас надоело, а Ипполитом Матвеевичем — слишком кисло. Как же вас звали? Ипа?
-en: 
+en: ‘Oh, no reason! I don’t know what to call you. I’m tired of calling you Vorobyaninov, and Ippolit Matveyevich is too sour. So what did they call you? Ipa?’
 
 # выбор игрока
 ru: Признаться: «Киса»
-en: 
+en: Confess: ‘Kisa’
 
 # выбор игрока
 ru: Согласиться на «Ипу»
-en: 
+en: Settle for ‘Ipa’
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было согласиться на «Ипу», но детское имя выговорилось само собой.
-en: 
+en: Ippolit Matveyevich was about to settle for ‘Ipa’, but his childhood name came out of its own accord.
 
 # говорит: Ипполит Матвеевич
 ru: — Киса, — ответил Ипполит Матвеевич, усмехаясь.
-en: 
+en: ‘Kisa,’ replied Ippolit Matveyevich with a wry smile.
 
 # крылатая фраза (кусок строки)
 ru: Конгениально.
-en: 
+en: {Congenial|«конгениально»: Остап хочет сказать «гениально»; congenial — «близкий по духу, приятный»}.
 
 # говорит: Остап Бендер
 ru: — Конгениально. Так, вот что, Киса, — посмотрите, пожалуйста, что у меня на спине. Болит между лопатками.
-en: 
+en: ‘{Congenial|«конгениально»: Остап хочет сказать «гениально»; congenial — «близкий по духу, приятный»}. Now then, Kisa, please take a look at what’s on my back. It hurts between my shoulder blades.’
 
 # выбор игрока
 ru: Посмотреть, что на спине
-en: 
+en: Look at his back
 
 # выбор игрока
 ru: Отговориться жарой
-en: 
+en: Plead the heat
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич протер было пенсне, отговариваясь жарой, но Остап уже стягивал рубашку.
-en: 
+en: Ippolit Matveyevich started to wipe his {pince-nez|пенсне}, pleading the heat, but Ostap was already pulling off his shirt.
 
 # заголовок записи в книжке
 ru: Остап Бендер
 en: Ostap Bender
 
 ru: Остап стянул через голову рубашку «ковбой».
-en: 
+en: Ostap pulled his ‘cowboy’ shirt off over his head.
 
 ru: Перед Кисой Воробьяниновым открылась обширная спина захолустного Антиноя, спина очаровательной формы, но несколько грязноватая.
-en: 
+en: Before Kisa Vorobyaninov there was revealed the broad back of a {backwater|захолустный (backwater — глухое место, захолустье)} {Antinous|Антиной — юноша, любимец римского императора Адриана; образец мужской красоты}, a back of charming shape, though somewhat grubby.
 
 # говорит: Ипполит Матвеевич
 ru: — Ого, — сказал Ипполит Матвеевич, — краснота какая-то.
-en: 
+en: ‘Oho,’ said Ippolit Matveyevich, ‘there’s some sort of redness.’
 
 # предмет для осмотра
 ru: Синяки
-en: 
+en: Bruises
 
 # заголовок записи в книжке
 ru: Синяки странных очертаний
-en: 
+en: Bruises of strange outline
 
 ru: Между лопатками великого комбинатора лиловели и переливались нефтяной радугой синяки странных очертаний.
-en: 
+en: Between the great schemer’s shoulder blades, bruises of strange outline glowed purple and shimmered with the rainbow sheen of oil.
 
 # говорит: Ипполит Матвеевич
 ru: — Честное слово, цифра восемь! — воскликнул Воробьянинов. — Первый раз вижу такой синяк.
-en: 
+en: ‘Upon my word, the figure eight!’ exclaimed Vorobyaninov. ‘I’ve never seen a bruise like it.’
 
 # говорит: Остап Бендер
 ru: — А другой цифры нет? — спокойно спросил Остап.
-en: 
+en: ‘And is there no other figure?’ asked Ostap calmly.
 
 # говорит: Ипполит Матвеевич
 ru: — Как будто бы буква Р.
-en: 
+en: ‘Something like the letter {P|«буква Р» — русская «эр»; по виду она как латинская P}.’
 
 # говорит: Остап Бендер
 ru: — Вопросов больше не имею. Все понятно. Проклятая ручка!
-en: 
+en: ‘I have no further questions. It’s all clear. That cursed pen!
 
 # говорит: Остап Бендер
 ru: Видите, Киса, как я страдаю, каким опасностям подвергаюсь из-за ваших стульев.
-en: 
+en: ‘You see, Kisa, how I suffer, what dangers I expose myself to on account of your chairs.
 
 # заголовок записи в книжке
 ru: Красная ручка с пером № 86
-en: 
+en: Red pen with a {No.|№ — номер} 86 nib
 
 # говорит: Остап Бендер
 ru: Эти арифметические знаки нанесены мне большой самопадающей ручкой с пером номер восемьдесят шесть.
-en: 
+en: ‘These arithmetical signs were inflicted on me by a large {self-falling|«самопадающей» — шутка Остапа вместо «самопишущей» (авторучка); ср. англ. self-filling pen — «самонаполняющаяся ручка»} pen with a number eighty-six nib.
 
 # говорит: Остап Бендер
 ru: Нужно вам заметить, что проклятая ручка упала на мою спину в ту самую минуту, когда я погрузил руки во внутренность редакторского стула.
-en: 
+en: ‘I must point out to you that the cursed pen fell on my back at the very moment when I had plunged my hands into the innards of the editor’s chair.
 
 # говорит: Остап Бендер
 ru: А вы, ничего-то вы толком не умеете.
-en: 
+en: ‘Whereas you — you can’t do a single thing properly.
 
 # говорит: Остап Бендер
 ru: Изнуренковский стул кто изгадил так, что мне потом пришлось за вас отдуваться?
-en: 
+en: ‘Who {made such a hash of|так изгадил (make a hash of — напортить, испортить дело)} the Iznurenkov chair that I had to {carry the can|отдуваться (carry the can — брит. разг.: отвечать за чужие промахи)} for you afterwards?
 
 # говорит: Остап Бендер
 ru: Об аукционе я уж и не говорю.
-en: 
+en: ‘As for the auction, I won’t even mention it.
 
 # крылатая фраза (кусок строки)
 ru: Нашли время для кобеляжа!
-en: 
+en: A fine time you chose for {tomcatting|«кобеляж» — словечко Остапа (от «кобель»): ухлёстывание за женщинами; tomcat — кот-самец}!
 
 # говорит: Остап Бендер
 ru: Нашли время для кобеляжа! В вашем возрасте кобелировать просто вредно! Берегите свое здоровье!..
-en: 
+en: ‘A fine time you chose for {tomcatting|«кобеляж» — словечко Остапа (от «кобель»): ухлёстывание за женщинами; tomcat — кот-самец}! At your age it’s downright harmful to go {tomcatting|«кобелировать» — волочиться за женщинами (словечко Остапа)}! Look after your health!…’
 
 # выбор игрока
 ru: Слушать покорно
-en: 
+en: Listen meekly
 
 # выбор игрока
 ru: Возразить про аукцион
-en: 
+en: Protest about the auction
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было возразить, но вспомнил «Прагу» и промолчал.
-en: 
+en: Ippolit Matveyevich was about to protest, but he remembered the ‘Prague’ and held his tongue.
 
 # говорит: Остап Бендер
 ru: То ли дело я! За мною — стул вдовицы. За мною — два щукинских.
-en: 
+en: ‘Now me — that’s another matter! I’ve got the widow’s chair to my credit. I’ve got the two Shchukin ones to my credit.
 
 # говорит: Остап Бендер
 ru: Изнуренковский стул в конечном итоге сделал я! В редакцию и к Ляпису я ходил!
-en: 
+en: ‘In the end it was I who pulled off the Iznurenkov chair! It was I who went to the editorial office and to Lyapis’s!
 
 # говорит: Остап Бендер
 ru: И только один-единственный стул вы довели до победного конца, да и то при помощи нашего священного врага — архиепископа.
-en: 
+en: ‘And you brought only one single chair to a victorious end, and even that with the help of our sacred enemy — the archbishop.’
 
 ru: Неслышно ступая по комнате босыми ногами, технический директор вразумлял покорного Кису.
-en: 
+en: Padding noiselessly about the room on his bare feet, the technical director was lecturing the meek Kisa.
 
 # заголовок записи в книжке
 ru: Товарный двор Октябрьского вокзала
-en: 
+en: The goods yard of October Station
 
 ru: Стул, исчезнувший в товарном дворе Октябрьского вокзала, по-прежнему оставался темным пятном на сверкающем плане концессионных работ.
-en: 
+en: The chair that had vanished in the goods yard of October Station was still a dark blot on the dazzling plan of the concession’s operations.
 
 # заголовок записи в книжке · подпись места
 ru: Театр Колумба
-en: 
+en: The Columbus Theatre
 
 ru: Четыре стула в театре Колумба представляли верную добычу.
-en: 
+en: The four chairs in the Columbus Theatre were a sure prize.
 
 # предмет для осмотра
 ru: Четыре стула
-en: 
+en: Four chairs
 
 ru: Но театр уезжал в поездку по Волге с тиражным пароходом «Скрябин» и сегодня показывал премьеру «Женитьбы» последним спектаклем сезона.
-en: 
+en: But the theatre was leaving on a tour of the Volga with the lottery steamer ‘Scriabin’, and today it was giving the premiere of ‘The Marriage’ as the last performance of the season.
 
 ru: Нужно было решить — оставаться ли в Москве для розысков пропавшего в просторах Каланчевской площади стула или выехать вместе с труппой в гастрольное турне.
-en: 
+en: A decision had to be made: whether to stay in Moscow to search for the chair that had gone missing in the wide open spaces of Kalanchevskaya Square, or to leave with the troupe on its touring trip.
 
 # выбор игрока
 ru: Склониться к поездке с труппой
-en: 
+en: Lean towards going with the troupe
 
 # выбор игрока
 ru: Остаться в Москве — искать пропавший стул
-en: 
+en: Stay in Moscow — search for the missing chair
 
 # дописано для игры (не из романа)
 ru: Остап прикинул было, как будет рыться в товарном дворе, но четыре верных стула перевешивали один пропавший.
-en: 
+en: Ostap began to work out how he would rummage about the goods yard, but four sure chairs outweighed a single lost one.
 
 ru: Остап склонялся к последнему.
-en: 
+en: Ostap was inclined towards the latter.
 
 # говорит: Остап Бендер
 ru: — А то, может быть, разделимся? — спросил Остап. — Я поеду с театром, а вы оставайтесь и проследите за стулом в товарном дворе.
-en: 
+en: ‘Or perhaps we should split up?’ asked Ostap. ‘I’ll go with the theatre, and you stay behind and track down the chair in the goods yard.’
 
 # выбор игрока
 ru: Трусливо заморгать
-en: 
+en: Blink fearfully
 
 # выбор игрока
 ru: Согласиться остаться одному
-en: 
+en: Agree to stay behind alone
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич собрался было с духом, чтобы остаться, но одному в Москве ему стало так страшно, что он только заморгал.
-en: 
+en: Ippolit Matveyevich was summoning up the courage to stay, but the thought of being alone in Moscow frightened him so much that he could only blink.
 
 ru: Но Киса так трусливо моргал седыми ресницами, что Остап не стал продолжать.
-en: 
+en: But Kisa blinked his grey eyelashes so cravenly that Ostap did not go on.
 
 # крылатая фраза (кусок строки)
 ru: Из двух зайцев выбирают того, который пожирнее.
-en: 
+en: Of two hares, one chooses the fatter.
 
 # говорит: Остап Бендер
 ru: — Из двух зайцев, — сказал он, — выбирают того, который пожирнее. Поедем вместе.
-en: 
+en: ‘Of two hares,’ he said, ‘one chooses the fatter. We’ll go together.
 
 # говорит: Остап Бендер
 ru: Но расходы будут велики. Нужны будут деньги. У меня осталось шестьдесят рублей. У вас сколько? Ах, я забыл! В ваши годы девичья любовь так дорого стоит!
-en: 
+en: ‘But the expenses will be great. We shall need money. I have sixty roubles left. How much have you got? Ah, I forgot! At your age a maiden’s love costs so dear!
 
 # говорит: Остап Бендер
 ru: Постановляю: сегодня мы идем в театр на премьеру «Женитьбы». Не забудьте надеть фрак.
-en: 
+en: ‘I hereby decree: tonight we go to the theatre for the premiere of “The Marriage”. Don’t forget to put on your tailcoat.
 
 # говорит: Остап Бендер
 ru: Если стулья еще на месте и их не продали за долги соцстраху, завтра же мы выезжаем.
-en: 
+en: ‘If the chairs are still there and haven’t been sold off to pay debts to {Social Insurance|«соцстрах» — социальное страхование}, we leave tomorrow, no later.
 
 # крылатая фраза (кусок строки)
 ru: Приближается финита-ля-комедия
-en: 
+en: {Finita la commedia|«финита ля комедия» (итал. finita la commedia) — «комедия окончена»} is drawing near
 
 # говорит: Остап Бендер
 ru: Помните, Воробьянинов, наступает последний акт комедии «Сокровище моей тещи». Приближается финита-ля-комедия, Воробьянинов!
-en: 
+en: ‘Remember, Vorobyaninov, the last act of the comedy “{My Mother-in-Law’s Treasure|«Сокровище моей тёщи»}” is beginning. {Finita la commedia|«финита ля комедия» (итал. finita la commedia) — «комедия окончена»} is drawing near, Vorobyaninov!
 
 # крылатая фраза (кусок строки)
 ru: Не дышите, мой старый друг! Равнение на рампу!
-en: 
+en: ‘Don’t breathe, my old friend! {Eyes to the footlights|«Равнение на рампу!» — как военная команда «Равнение направо!» (Eyes right!); рампа — footlights}!
 
 # говорит: Остап Бендер
 ru: О, моя молодость! О, запах кулис! Сколько воспоминаний! Сколько интриг! Сколько таланту я показал в свое время в роли Гамлета!
-en: 
+en: ‘Oh, my youth! Oh, the {smell of the wings|«запах кулис» — дух театра (wings — и «крылья», и «кулисы»)}! So many memories! So many intrigues! What talent I displayed in my day in the role of Hamlet!
 
 # крылатая фраза (кусок строки)
 ru: Одним словом, заседание продолжается!
-en: 
+en: ‘In a word, the meeting continues!’
 
 # выбор игрока
 ru: Идти пешком
-en: 
+en: Go on foot
 
 # выбор игрока
 ru: Взять извозчика
-en: 
+en: Take a cab
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич оглянулся было на извозчика, но Остап напомнил о шестидесяти рублях.
-en: 
+en: Ippolit Matveyevich cast a glance at a cabman, but Ostap reminded him of the sixty roubles.
 
 # подпись места · заголовок записи в книжке
 ru: Тверская
-en: 
+en: Tverskaya Street
 
 # дата и время
 ru: Москва · вечер премьеры
-en: 
+en: Moscow · the evening of the premiere
 
 ru: Из экономии шли в театр пешком.
-en: 
+en: To save money, they walked to the theatre.
 
 ru: Еще было совсем светло, но фонари уже сияли лимонным светом.
-en: 
+en: It was still quite light, but the street lamps were already shining with a lemon-coloured light.
 
 ru: На глазах у всех погибала весна.
-en: 
+en: Spring was perishing before everyone’s eyes.
 
 ru: Пыль гнала ее с площадей, жаркий ветерок оттеснял ее в переулок.
-en: 
+en: The dust drove her out of the squares, the hot breeze pushed her back into the lanes.
 
 ru: Там старушки приголубливали красавицу и пили с ней чай во двориках, за круглыми столами.
-en: 
+en: There little old women petted the beauty and drank tea with her in little courtyards, at round tables.
 
 ru: Но жизнь весны кончилась — в люди ее не пускали.
-en: 
+en: But spring’s life was over — she was not let out into society.
 
 # заголовок записи в книжке
 ru: Памятник Пушкину
-en: 
+en: The Pushkin monument
 
 ru: А ей так хотелось к памятнику Пушкина,
-en: 
+en: And how she longed to get to the Pushkin monument,
 
 ru: где уже прогуливались молодые люди в пестреньких кепках, брюках-дудочках, галстуках «собачья радость» и ботиночках «джимми».
-en: 
+en: where young men were already strolling about in loud little caps, {drainpipe trousers|«брюки-дудочки» — узкие брюки (drainpipe — водосточная труба)}, ‘{dog’s delight|«собачья радость» — так звали пёстрые дешёвые галстуки}’ ties and little ‘{Jimmy|«джимми» — модные в 1920-е узконосые ботинки}’ shoes.
 
 # заголовок записи в книжке
 ru: Девушки, осыпанные лиловой пудрой
-en: 
+en: Girls dusted with mauve powder
 
 ru: Девушки, осыпанные лиловой пудрой, циркулировали между храмом МСПО и кооперативом «Коммунар» (между б. Филипповым и б. Елисеевым).
-en: 
+en: Girls dusted with mauve powder circulated between the {MSPO|МСПО — Московский союз потребительских обществ (кооперативов)} temple and the ‘Communard’ cooperative (between the former {Filippov’s|«б. Филиппов» — бывшая булочная Филиппова, знаменитая до революции} and the former {Yeliseyev’s|«б. Елисеев» — бывший гастроном купцов Елисеевых на Тверской}).
 
 ru: Девушки внятно ругались.
-en: 
+en: The girls swore distinctly.
 
 ru: В этот час прохожие замедляли шаги, но не только потому, что Тверская становилась тесна.
-en: 
+en: At this hour passers-by slowed their steps, but not only because Tverskaya Street was getting crowded.
 
 ru: Московские лошади были не лучше старгородских: они так же нарочно постукивали копытами по торцам мостовой.
-en: 
+en: The Moscow horses were no better than the Stargorod ones: they tapped their hooves on the wooden paving blocks just as deliberately.
 
 ru: Велосипедисты бесшумно летели со стадиона «Юных пионеров», с первого большого междугородного матча.
-en: 
+en: Cyclists flew noiselessly past from the ‘Young Pioneers’ stadium, from the first big intercity match.
 
 # предмет для осмотра
 ru: Зеленый сундук
-en: 
+en: Green chest
 
 ru: Мороженщик катил свой зеленый сундук, полный майского грома, боязливо косясь на милиционера;
-en: 
+en: An {ice-cream man|мороженщик} was trundling his green chest, full of May thunder, casting fearful sidelong glances at the militiaman;
 
 # предмет для осмотра
 ru: Светящийся семафор
-en: 
+en: Illuminated semaphore
 
 # заголовок записи в книжке
 ru: Милиционер
 en: The militiaman
 
 ru: но милиционер, скованный светящимся семафором, которым регулировал уличное движение, был неопасен.
-en: 
+en: but the militiaman, shackled to the illuminated semaphore with which he directed the street traffic, posed no danger.
 
 ru: Во всей этой сутолоке двигались два друга.
-en: 
+en: Through all this bustle the two friends made their way.
 
 ru: Соблазны возникали на каждом шагу.
-en: 
+en: Temptations arose at every step.
 
 # предмет для осмотра
 ru: Обжорочки
-en: 
+en: Little cookshops
 
 ru: В крохотных обжорочках на виду у всей улицы жарили шашлыки карские, кавказские и филейные.
-en: 
+en: In tiny cookshops, in full view of the whole street, they were grilling shashlik — Kars, Caucasian and fillet.
 
 # выбор игрока
 ru: Пройти мимо обжорочек
-en: 
+en: Walk past the cookshops
 
 # выбор игрока
 ru: Взять шашлык
-en: 
+en: Buy a shashlik
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич потянулся было к мангалу, но Остап взял его под руку: в театр опаздывать было нельзя.
-en: 
+en: Ippolit Matveyevich was drawn towards the brazier, but Ostap took him by the arm: being late for the theatre was out of the question.
 
 ru: Горячий и пронзительный дым восходил к светленькому небу.
-en: 
+en: Hot, pungent smoke rose towards the bright little sky.
 
 ru: Из пивных, ресторанчиков и кино «Великий немой» неслась струнная музыка.
-en: 
+en: String music floated out of the beer halls, the little restaurants and the ‘{Great Mute|«Великий немой» — так называли немое кино}’ cinema.
 
 # предмет для осмотра
 ru: Громкоговоритель
 en: Loudspeaker
 
 ru: У трамвайной остановки горячился громкоговоритель.
-en: 
+en: At the tram stop a loudspeaker was getting heated.
 
 ru: Нужно было торопиться.
-en: 
+en: They had to hurry.
 
 # дата и время
 ru: Москва · театр Колумба, премьера «Женитьбы»
-en: 
+en: Moscow · the Columbus Theatre, the premiere of ‘The Marriage’
 
 ru: Друзья вступили в гулкий вестибюль театра Колумба.
-en: 
+en: The friends stepped into the echoing entrance hall of the Columbus Theatre.
 
 # выбор игрока
 ru: Броситься к кассе
-en: 
+en: Rush to the box office
 
 # выбор игрока
 ru: Держаться за Остапом
-en: 
+en: Keep close behind Ostap
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич шагнул было за Остапом, но увидел окошечко кассы и не утерпел.
-en: 
+en: Ippolit Matveyevich took a step after Ostap, but he caught sight of the box-office window and could not resist.
 
 ru: Воробьянинов бросился к кассе и прочел расценку на места.
-en: 
+en: Vorobyaninov rushed to the box office and read the list of seat prices.
 
 # предмет для осмотра
 ru: Расценка на места
-en: 
+en: Seat prices
 
 # говорит: Ипполит Матвеевич
 ru: — Все-таки, — сказал он, — очень дорого. Шестнадцатый ряд — три рубля.
-en: 
+en: ‘All the same,’ he said, ‘it’s very dear. Row sixteen — three roubles.’
 
 # говорит: Остап Бендер
 ru: — Как я не люблю, — заметил Остап, — этих мещан, провинциальных простофиль! Куда вы полезли? Разве вы не видите, что это касса?
-en: 
+en: ‘How I dislike,’ remarked Ostap, ‘these philistines, these provincial simpletons! Where do you think you’re going? Can’t you see that this is the box office?’
 
 # говорит: Ипполит Матвеевич
 ru: — Ну а куда же? Ведь без билета не пустят!
-en: 
+en: ‘Well, where else? They won’t let us in without a ticket!’
 
 # крылатая фраза (кусок строки)
 ru: Киса, вы пошляк.
-en: 
+en: Kisa, you’re a {vulgarian|«пошляк» — человек пошлый: банальный, мелкий, безвкусный}.
 
 # говорит: Остап Бендер
 ru: — Киса, вы пошляк.
-en: 
+en: ‘Kisa, you’re a {vulgarian|«пошляк» — человек пошлый: банальный, мелкий, безвкусный}.
 
 # говорит: Остап Бендер
 ru: В каждом благоустроенном театре есть два окошечка.
-en: 
+en: ‘In every well-appointed theatre there are two little windows.
 
 # крылатая фраза (кусок строки)
 ru: В окошечко кассы обращаются только влюбленные и богатые наследники.
-en: 
+en: ‘Only lovers and rich heirs apply at the box-office window.
 
 # говорит: Остап Бендер
 ru: Остальные граждане (их, как можете заметить, подавляющее большинство) обращаются непосредственно в окошечко администратора.
-en: 
+en: ‘All the other citizens (and they, as you may observe, are the overwhelming majority) apply directly at the manager’s window.’
 
 ru: И действительно, перед окошечком кассы стояло человек пять скромно одетых людей.
-en: 
+en: And indeed, in front of the box-office window stood some five modestly dressed people.
 
 ru: Возможно, это были богатые наследники или влюбленные.
-en: 
+en: Possibly they were rich heirs or lovers.
 
 # заголовок записи в книжке
 ru: Цветная очередь
-en: 
+en: A colourful queue
 
 ru: Зато у окошечка администратора господствовало оживление.
-en: 
+en: At the manager’s window, on the other hand, animation reigned.
 
 ru: Там стояла цветная очередь.
-en: 
+en: A colourful queue stood there.
 
 ru: Молодые люди, в фасонных пиджаках и брюках того покроя, который провинциалу может только присниться,
-en: 
+en: Young men in stylish jackets and trousers of a cut that a provincial can only dream of,
 
 # предмет для осмотра
 ru: Записочки
-en: 
+en: Little notes
 
 ru: уверенно размахивали записочками от знакомых им режиссеров, артистов, редакций, театрального костюмера, начальника района милиции и прочих, тесно связанных с театром лиц,
-en: 
+en: were confidently waving little notes from directors and actors they knew, from editorial offices, from the theatre costumier, from the head of the district militia and from other persons closely connected with the theatre,
 
 ru: как-то: членов ассоциации теа- и кинокритиков, общества «Слезы бедных матерей», школьного совета «мастерской циркового эксперимента» и какого-то «Фортинбраса при Умслопогасе».
-en: 
+en: {to wit|как-то (канцелярское: «а именно»)}: members of the association of theatre- and film critics, of the ‘Tears of Poor Mothers’ society, of the school council of the ‘Workshop of Circus Experiment’ and of some ‘{Fortinbras|Фортинбрас — норвежский принц из «Гамлета» Шекспира} attached to {Umslopogaas|Умслопогас — зулусский воин из романов Райдера Хаггарда}’.
 
 ru: Человек восемь стояли с записками от Эспера Эклеровича.
-en: 
+en: Some eight people stood with notes from Esper Eklerovich.
 
 # выбор игрока
 ru: Пробиться к окошечку администратора
-en: 
+en: Push through to the manager’s window
 
 # выбор игрока
 ru: Встать в очередь к кассе
-en: 
+en: Queue at the box office
 
 # дописано для игры (не из романа)
 ru: Остап постоял было за скромно одетыми людьми, но влюбленным и богатым наследникам он себя не числил.
-en: 
+en: Ostap stood for a moment behind the modestly dressed people, but he did not count himself among the lovers and rich heirs.
 
 ru: Остап врезался в очередь, растолкал фортинбрасовцев и, крича: «Мне только справку, вы не видите, что я даже калош не снял», —
-en: 
+en: Ostap cut into the queue, elbowed the {Fortinbrasites|«фортинбрасовцы» — члены «Фортинбраса при Умслопогасе»} aside and, shouting, ‘I only want to make an enquiry — can’t you see I haven’t even taken off my galoshes?’ —
 
 ru: пробился к окошечку и заглянул внутрь.
-en: 
+en: forced his way to the window and looked inside.
 
 # заголовок записи в книжке
 ru: Яков Менелаевич
-en: 
+en: Yakov Menelayevich
 
 ru: Администратор трудился, как грузчик.
-en: 
+en: The manager was toiling like a porter.
 
 ru: Светлый, брильянтовый пот орошал его жирное лицо.
-en: 
+en: Clear, diamond sweat bedewed his fat face.
 
 # предмет для осмотра
 ru: Телефон
-en: 
+en: Telephone
 
 ru: Телефон тревожил его поминутно и звонил с упорством трамвайного вагона, пробирающегося через Смоленский рынок.
-en: 
+en: The telephone harassed him every minute, ringing with the persistence of a tramcar making its way through the Smolensk Market.
 
 # говорит: Яков Менелаевич
 ru: — Скорее, — крикнул он Остапу, — вашу бумажку!
-en: 
+en: ‘Quick,’ he shouted to Ostap, ‘your bit of paper!’
 
 # говорит: Остап Бендер
 ru: — Два места, — сказал Остап тихо, — в партере.
-en: 
+en: ‘Two seats,’ said Ostap quietly, ‘in the stalls.’
 
 # говорит: Яков Менелаевич
 ru: — Кому?
-en: 
+en: ‘Who for?’
 
 # говорит: Остап Бендер
 ru: — Мне!
-en: 
+en: ‘For me!’
 
 # говорит: Яков Менелаевич
 ru: — А кто вы такой, чтоб я давал вам места?
-en: 
+en: ‘And who might you be, that I should give you seats?’
 
 # выбор игрока
 ru: Посмотреть чисто и ясно
-en: 
+en: Give him a pure, clear look
 
 # выбор игрока
 ru: Сослаться на Эспера Эклеровича
-en: 
+en: Mention Esper Eklerovich
 
 # дописано для игры (не из романа)
 ru: Остап хотел было помянуть Эспера Эклеровича, но решил, что взгляд надежнее любой записочки.
-en: 
+en: Ostap was about to mention Esper Eklerovich, but decided that a look was more reliable than any note.
 
 # крылатая фраза (кусок строки)
 ru: А я все-таки думаю, что вы меня знаете.
-en: 
+en: And yet I think you do know me.
 
 # говорит: Остап Бендер
 ru: — А я все-таки думаю, что вы меня знаете.
-en: 
+en: ‘And yet I think you do know me.’
 
 # говорит: Яков Менелаевич
 ru: — Не узнаю.
-en: 
+en: ‘I don’t recognise you.’
 
 ru: Но взгляд незнакомца был так чист, так ясен, что рука администратора сама отвела Остапу два места в одиннадцатом ряду.
-en: 
+en: But the stranger’s gaze was so pure, so clear, that the manager’s hand {of its own accord|сама собой} allotted Ostap two seats in the eleventh row.
 
 # говорит: Яков Менелаевич
 ru: — Ходят всякие, — сказал администратор, пожимая плечами, — кто их знает, кто они такие!
-en: 
+en: ‘All sorts turn up,’ said the manager, shrugging his shoulders, ‘who knows who they are!
 
 # говорит: Яков Менелаевич
 ru: Может быть, он из Наркомпроса? Кажется, я его видел в Наркомпросе. Где я его видел?
-en: 
+en: ‘Maybe he’s from the {Commissariat of Education|«Наркомпрос» — Народный комиссариат просвещения}? I think I’ve seen him at the {Commissariat of Education|«Наркомпрос» — Народный комиссариат просвещения}. Where have I seen him?’
 
 ru: И, машинально выдавая пропуска счастливым теа- и кинокритикам, притихший Яков Менелаевич продолжал вспоминать, где он видел эти чистые глаза.
-en: 
+en: And, mechanically handing out passes to the happy theatre- and film critics, the subdued Yakov Menelayevich went on trying to remember where he had seen those pure eyes.
 
 ru: Когда все пропуска были выданы и в фойе уменьшили свет, Яков Менелаевич вспомнил:
-en: 
+en: When all the passes had been handed out and the lights in the foyer were dimmed, Yakov Menelayevich remembered:
 
 ru: эти чистые глаза, этот уверенный взгляд он видел в Таганской тюрьме в 1922 году, когда и сам сидел там по пустяковому делу.
-en: 
+en: he had seen those pure eyes, that confident gaze in Taganka Prison in 1922, when he himself had been {doing time|сидел (do time — отбывать срок)} there over some trifling matter.
 
 ru: Из одиннадцатого ряда, где сидели концессионеры, послышался смех.
-en: 
+en: From the eleventh row, where the concessionaires were sitting, came laughter.
 
 # предмет для осмотра
 ru: Кружки Эсмарха
-en: 
+en: Esmarch enema cans
 
 # заголовок записи в книжке
 ru: Оркестр X. Иванова
-en: 
+en: X. Ivanov’s orchestra
 
 ru: Остапу понравилось музыкальное вступление, исполненное оркестрантами на бутылках, кружках Эсмарха, саксофонах и больших полковых барабанах.
-en: 
+en: Ostap liked the musical introduction, performed by the musicians on bottles, Esmarch enema cans, saxophones and big regimental drums.
 
 ru: Свистнула флейта, и занавес, навевая прохладу, расступился.
-en: 
+en: A flute whistled, and the curtain, wafting coolness, parted.
 
 # заголовок записи в книжке · предмет для осмотра
 ru: Вещественное оформление
-en: 
+en: Material design
 
 ru: К удивлению Воробьянинова, привыкшего к классической интерпретации «Женитьбы», Подколесина на сцене не было.
-en: 
+en: To the surprise of Vorobyaninov, who was used to the classical interpretation of ‘The Marriage’, Podkolesin was not on the stage.
 
 # заголовок записи в книжке
 ru: Подколесин
-en: 
+en: Podkolesin
 
 # предмет для осмотра
 ru: Фанерные прямоугольники
-en: 
+en: Plywood rectangles
 
 ru: Порыскав глазами, Ипполит Матвеевич увидел свисающие с потолка фанерные прямоугольники, выкрашенные в основные цвета солнечного спектра.
-en: 
+en: Casting his eyes about, Ippolit Matveyevich saw plywood rectangles hanging from the ceiling, painted in the primary colours of the solar spectrum.
 
 ru: Ни дверей, ни синих кисейных окон не было.
-en: 
+en: There were neither doors nor blue muslin windows.
 
 ru: Под разноцветными прямоугольниками танцевали дамочки в больших, вырезанных из черного картона шляпах.
-en: 
+en: Under the multicoloured rectangles little ladies were dancing in big hats cut out of black cardboard.
 
 ru: Бутылочные стоны вызвали на сцену Подколесина, который врезался в толпу верхом на Степане.
-en: 
+en: The moaning of the bottles summoned Podkolesin onto the stage, and he crashed into the crowd riding on Stepan.
 
 # заголовок записи в книжке
 ru: Степан
-en: 
+en: Stepan
 
 ru: Подколесин был наряжен в камергерский мундир.
-en: 
+en: Podkolesin was got up in a {chamberlain’s uniform|камергерский мундир (chamberlain — «камергер»; так же пишется и фамилия Чемберлена)}.
 
 ru: Разогнав дамочек словами, которые в пьесе не значились, Подколесин возопил:
-en: 
+en: Having dispersed the little ladies with words that did not appear in the play, Podkolesin bellowed:
 
 # говорит: Подколесин
 ru: — Степа-ан!
-en: 
+en: ‘{Stepa-an|«Степа-ан!» — протяжно: «Степан!»}!’
 
 ru: Одновременно с этим он прыгнул в сторону и замер в трудной позе.
-en: 
+en: At the same moment he leapt to one side and froze in a difficult pose.
 
 ru: Кружки Эсмарха загремели.
-en: 
+en: The Esmarch enema cans thundered.
 
 # говорит: Подколесин
 ru: — Степа-а-ан!! — повторил Подколесин, делая новый прыжок.
-en: 
+en: ‘{Stepa-a-an|«Степа-а-ан!!» — ещё протяжнее: «Степан!»}!!’ repeated Podkolesin, making another leap.
 
 ru: Но так как Степан, стоящий тут же и одетый в барсову шкуру, не откликался, Подколесин трагически спросил:
-en: 
+en: But as Stepan, who was standing right there dressed in a leopard skin, made no response, Podkolesin asked tragically:
 
 # крылатая фраза (кусок строки)
 ru: Что же ты молчишь, как Лига наций?
-en: 
+en: Why are you as silent as the League of Nations?
 
 # говорит: Подколесин
 ru: — Что же ты молчишь, как Лига наций?
-en: 
+en: ‘Why are you as silent as the League of Nations?’
 
 # говорит: Степан
 ru: — Очевидно, я Чемберлена испужался, — ответил Степан, почесывая шкуру.
-en: 
+en: ‘Evidently I got {afeared|«испужался» — простонародное «испугался» (afeared — диал. «напуганный»)} of Chamberlain,’ replied Stepan, scratching the skin.
 
 ru: Чувствовалось, что Степан оттеснит Подколесина и станет главным персонажем осовремененной пьесы.
-en: 
+en: One sensed that Stepan would push Podkolesin aside and become the main character of the modernised play.
 
 # говорит: Подколесин
 ru: — Ну что, шьет портной сюртук?
-en: 
+en: ‘Well, then, is the tailor making the frock coat?’
 
 ru: Прыжок.
-en: 
+en: A leap.
 
 ru: Удар по кружкам Эсмарха.
-en: 
+en: A bang on the Esmarch enema cans.
 
 ru: Степан с усилием сделал стойку на руках и в таком положении ответил:
-en: 
+en: With an effort Stepan did a handstand and in that position replied:
 
 # говорит: Степан
 ru: — Шьет!
-en: 
+en: ‘He is!’
 
 ru: Оркестр сыграл попурри из «Чио-Чио-Сан».
-en: 
+en: The orchestra played a medley from ‘{Cio-Cio-San|«Чио-Чио-Сан» — так в России называли оперу Пуччини «Мадам Баттерфляй» (по имени героини)}’.
 
 ru: Все это время Степан стоял на руках.
-en: 
+en: All this time Stepan stood on his hands.
 
 ru: Лицо его залилось краской.
-en: 
+en: His face turned crimson.
 
 # говорит: Подколесин
 ru: — А что, — спросил Подколесин, — не спрашивал ли портной, на что, мол, барину такое хорошее сукно?
-en: 
+en: ‘And tell me,’ asked Podkolesin, ‘didn’t the tailor ask what the master wanted such fine cloth for?’
 
 ru: Степан, который к тому времени сидел уже в оркестре и обнимал дирижера, ответил:
-en: 
+en: Stepan, who by that time was already sitting in the orchestra with his arms round the conductor, replied:
 
 # говорит: Степан
 ru: — Нет, не спрашивал. Разве он депутат английского парламента?
-en: 
+en: ‘No, he didn’t. Is he a member of the English Parliament, then?’
 
 # говорит: Подколесин
 ru: — А не спрашивал ли портной, не хочет ли, мол, барин жениться?
-en: 
+en: ‘And didn’t the tailor ask whether the master might be wanting to get married?’
 
 # говорит: Степан
 ru: — Портной спрашивал, не хочет ли, мол, барин платить алименты.
-en: 
+en: ‘The tailor asked whether the master might be wanting to pay {maintenance|«алименты» — деньги на содержание бывшей жены и детей}.’
 
 ru: После этого свет погас, и публика затопала ногами.
-en: 
+en: After this the lights went out, and the audience began stamping its feet.
 
 ru: Топала она до тех пор, покуда со сцены не послышался голос Подколесина:
-en: 
+en: It went on stamping until the voice of Podkolesin was heard from the stage:
 
 # крылатая фраза (кусок строки)
 ru: Свет потушили нарочно, по ходу действия.
-en: 
+en: The lights were put out on purpose, as part of the action.
 
 # говорит: Подколесин
 ru: — Граждане! Не волнуйтесь! Свет потушили нарочно, по ходу действия. Этого требует вещественное оформление.
-en: 
+en: ‘Citizens! Don’t be alarmed! The lights were put out on purpose, as part of the action. The material design requires it.’
 
 ru: Публика покорилась.
-en: 
+en: The audience submitted.
 
 ru: Свет так и не зажигался до конца акта.
-en: 
+en: The lights did not come on again until the end of the act.
 
 ru: В полной темноте гремели барабаны.
-en: 
+en: In total darkness the drums thundered.
 
 ru: С фонарями прошел отряд военных в форме гостиничных швейцаров.
-en: 
+en: A detachment of soldiers in hotel doormen’s uniforms marched past with lanterns.
 
 ru: Потом, как видно — на верблюде, приехал Кочкарев.
-en: 
+en: Then, on a camel by the look of it, Kochkaryov arrived.
 
 ru: Судить обо всем этом можно было из следующего диалога:
-en: 
+en: All this could be deduced from the following dialogue:
 
 # говорит: Подколесин
 ru: — Фу, как ты меня испугал! А еще на верблюде приехал!
-en: 
+en: ‘Ugh, what a fright you gave me! And on a camel, too!’
 
 # крылатая фраза (кусок строки)
 ru: А я хотел преподнести тебе сладкое вер-блюдо!
-en: 
+en: And I wanted to present you with a sweet {camel-lia|«вер-блюдо» — каламбур: верблюд + «сладкое блюдо»; здесь camel (верблюд) + camellia (камелия)}!
 
 # говорит: Кочкарев
 ru: — Ах, ты заметил, несмотря на темноту?! А я хотел преподнести тебе сладкое вер-блюдо!
-en: 
+en: ‘Ah, so you noticed, despite the darkness?! And I wanted to present you with a sweet {camel-lia|«вер-блюдо» — каламбур: верблюд + «сладкое блюдо»; здесь camel (верблюд) + camellia (камелия)}!’
 
 ru: В антракте концессионеры прочли афишу:
-en: 
+en: During the interval the concessionaires read the playbill:
 
 # предмет для осмотра
 ru: Афиша
-en: 
+en: Playbill
 
 # заголовок записи в книжке
 ru: Афиша театра Колумба
-en: 
+en: The Columbus Theatre playbill
 
 # вывеска/табличка: строки через « / »
 ru: ЖЕНИТЬБА / Текст — Н. В. Гоголя / Стихи — М. Шершеляфамова / Литмонтаж — И. Антиохийского / Музыкальное сопровождение — X. Иванова / Автор спектакля — Ник. Сестрин / Вещественное оформление — Симбиевич-Синдиевич
-en: 
+en: THE MARRIAGE / Text — {N. V. Gogol|Н. В. Гоголь — Николай Васильевич Гоголь, автор комедии «Женитьба» (1842)} / Verse — M. {Shershelyafamov|«Шершеляфамов» — от франц. cherchez la femme, «ищите женщину»} / {Literary montage|«литмонтаж» — литературный монтаж: текст, склеенный из чужих кусков} — {I. Antiokhiysky|И. Антиохийский («из Антиохии» — как прозвище святых)} / Musical accompaniment — X. Ivanov / Author of the production — Nik. Sestrin / Material design — Simbievich-Sindievich
 
 # заголовок записи в книжке
 ru: Симбиевич-Синдиевич
-en: 
+en: Simbievich-Sindievich
 
 # вывеска/табличка: строки через « / »
 ru: Свет — Платон Плащук. / Звуковое оформление — Галкина, Палкина, Малкина, Чалкина и Залкинда. / Грим — мастерской Крулт. / Парики — Фома Кочура. / Мебель — древесных мастерских Фортинбраса при Умслопогасе им. Валтасара. / Инструктор акробатики — Жоржетта Тираспольских. / Гидравлический пресс — под управлением монтера Мечникова.
-en: 
+en: Lighting — Platon Plashchuk. / Sound effects — Galkin, Palkin, Malkin, Chalkin and Zalkind. / {Make-up|грим} — the Krult workshop. / Wigs — Foma Kochura. / Furniture — the woodwork shops of Fortinbras attached to Umslopogaas, named after Belshazzar. / Acrobatics instructor — Georgette Tiraspolskikh. / {Hydraulic press|гидравлический пресс} — operated by Mechnikov the electrician.
 
 # заголовок записи в книжке
 ru: Звуковое оформление
-en: 
+en: Sound Effects
 
 # предмет для осмотра
 ru: Гидравлический пресс
-en: 
+en: {Hydraulic press|гидравлический пресс}
 
 # вывеска/табличка: строки через « / »
 ru: Афиша набрана, сверстана и отпечатана / в школе ФЗУ КРУЛТ
-en: 
+en: Playbill typeset, laid out and printed / at the {FZU|ФЗУ — фабрично-заводское ученичество: школа рабочих профессий} school of KRULT
 
 # выбор игрока
 ru: Робко спросить, нравится ли
-en: 
+en: Timidly ask whether he likes it
 
 # выбор игрока
 ru: Похвалить постановку
-en: 
+en: Praise the production
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич собрался было похвалить постановку, но не был уверен, что она понравилась Остапу.
-en: 
+en: Ippolit Matveyevich was about to praise the production, but he was not sure that Ostap had liked it.
 
 # говорит: Ипполит Матвеевич
 ru: — Вам нравится? — робко спросил Ипполит Матвеевич.
-en: 
+en: ‘Do you like it?’ Ippolit Matveyevich asked timidly.
 
 # говорит: Остап Бендер
 ru: — А вам?
-en: 
+en: ‘Do you?’
 
 # говорит: Ипполит Матвеевич
 ru: — Очень интересно, только Степан какой-то странный.
-en: 
+en: ‘Very interesting, only Stepan is rather odd somehow.’
 
 # говорит: Остап Бендер
 ru: — А мне не понравилось, — сказал Остап, — в особенности то, что мебель у них каких-то мастерских Вогопаса. Не приспособили ли они наши стулья на новый лад?
-en: 
+en: ‘I didn’t like it,’ said Ostap, ‘especially the fact that their furniture comes from some workshops of {Vogopas|«Вогопас» — Остап перевирает «Умслопогас»}. What if they’ve refashioned our chairs in the new style?’
 
 ru: Эти опасения оказались напрасными.
-en: 
+en: These fears proved groundless.
 
 # заголовок записи в книжке
 ru: Четыре стула театра Колумба
-en: 
+en: The four chairs of the Columbus Theatre
 
 ru: В начале же второго акта все четыре стула были вынесены на сцену неграми в цилиндрах.
-en: 
+en: At the very beginning of the second act all four chairs were carried onto the stage by Black men in top hats.
 
 ru: Сцена сватовства вызвала наибольший интерес зрительного зала.
-en: 
+en: The matchmaking scene aroused the greatest interest in the auditorium.
 
 # заголовок записи в книжке
 ru: Агафья Тихоновна
-en: 
+en: Agafya Tikhonovna
 
 ru: В ту минуту, когда на протянутой через весь зал проволоке начала спускаться Агафья Тихоновна,
-en: 
+en: At the moment when Agafya Tikhonovna began to descend along a wire stretched across the whole auditorium,
 
 ru: страшный оркестр X. Иванова произвел такой шум, что от него одного Агафья Тихоновна должна была бы упасть в публику.
-en: 
+en: X. Ivanov’s terrible orchestra raised such a din that this alone ought to have made Agafya Tikhonovna fall into the audience.
 
 ru: Однако Агафья держалась на сцене прекрасно.
-en: 
+en: Agafya, however, carried herself splendidly on stage.
 
 ru: Она была в трико телесного цвета и мужском котелке.
-en: 
+en: She was wearing {flesh-coloured|телесного цвета} tights and a man’s bowler hat.
 
 # предмет для осмотра
 ru: Зеленый зонтик
-en: 
+en: Green parasol
 
 ru: Балансируя зеленым зонтиком с надписью: «Я хочу Подколесина», она переступала по проволоке,
-en: 
+en: Balancing with a green parasol bearing the inscription ‘I want Podkolesin’, she stepped along the wire,
 
 ru: и снизу всем были видны ее грязные подошвы.
-en: 
+en: and from below everyone could see the dirty soles of her feet.
 
 ru: С проволоки она спрыгнула прямо на стул.
-en: 
+en: From the wire she jumped straight onto a chair.
 
 ru: Одновременно с этим все негры, Подколесин, Кочкарев в балетных пачках и сваха в костюме вагоновожатого сделали обратное сальто.
-en: 
+en: At the same moment all the Black men, Podkolesin, Kochkaryov in ballet tutus and the matchmaker in a tram driver’s uniform turned a back somersault.
 
 ru: Затем все отдыхали пять минут, для сокрытия чего был снова погашен свет.
-en: 
+en: Then everyone rested for five minutes, and to conceal this the lights were put out again.
 
 # заголовок записи в книжке
 ru: Женихи
-en: 
+en: The suitors
 
 ru: Женихи были очень смешны, в особенности — Яичница.
-en: 
+en: The suitors were very funny, especially {Omelette|«Яичница» — так зовут жениха в «Женитьбе» Гоголя; omelette — омлет}.
 
 ru: Вместо него выносили большую яичницу на сковороде.
-en: 
+en: Instead of him they carried out a big omelette in a frying pan.
 
 ru: На моряке была мачта с парусом.
-en: 
+en: The sailor wore a mast with a sail.
 
 ru: Напрасно купец Стариков кричал, что его душат патент и уравнительный.
-en: 
+en: In vain did the merchant Starikov shout that he was being throttled by the {licence fee and the levy|«патент и уравнительный» — налоги нэпманов: плата за торговый патент и уравнительный сбор}.
 
 ru: Он не понравился Агафье Тихоновне.
-en: 
+en: Agafya Tikhonovna did not care for him.
 
 ru: Она вышла замуж за Степана.
-en: 
+en: She married Stepan.
 
 ru: Оба принялись уписывать яичницу, которую подал им обратившийся в лакея Подколесин.
-en: 
+en: The two of them set about wolfing down the omelette, which was served to them by Podkolesin, now turned footman.
 
 ru: Кочкарев с Феклой спели куплеты про Чемберлена и про алименты, которые британский министр взимает с Германии.
-en: 
+en: Kochkaryov and Fyokla sang comic couplets about Chamberlain and about the {maintenance|«алименты»: так куплетисты зовут репарации, которые Германия платила победителям в войне} that the British minister was exacting from Germany.
 
 ru: На кружках Эсмарха сыграли отходную.
-en: 
+en: On the Esmarch enema cans they {played a dirge|«сыграли отходную»: отходная — молитва над умирающим}.
 
 ru: И занавес, навевая прохладу, захлопнулся.
-en: 
+en: And the curtain, wafting coolness, slammed shut.
 
 # говорит: Остап Бендер
 ru: — Я доволен спектаклем, — сказал Остап, — стулья в целости.
-en: 
+en: ‘I’m pleased with the performance,’ said Ostap, ‘the chairs are intact.
 
 # говорит: Остап Бендер
 ru: Но нам медлить нечего. Если Агафья Тихоновна будет ежедневно на них гукаться, то они недолго проживут.
-en: 
+en: ‘But we have no time to lose. If Agafya Tikhonovna is going to {come thumping down|«гукаться» — простореч.: грохаться, шлёпаться} on them every day, they won’t last long.’
 
 # выбор игрока
 ru: Ехать вслед за театром
-en: 
+en: Follow the theatre
 
 # выбор игрока
 ru: Добыть стулья нынче же ночью
-en: 
+en: Get the chairs this very night
 
 # дописано для игры (не из романа)
 ru: Остап прикинул было, как пробраться ночью за кулисы, но театр стерегли, а в поезде стулья никуда не денутся.
-en: 
+en: Ostap considered how he might slip backstage at night, but the theatre was guarded, and on the train the chairs would not go anywhere.
 
 ru: Молодые люди в фасонных пиджаках, толкаясь и смеясь, вникали в тонкости вещественного и звукового оформления.
-en: 
+en: The young men in stylish jackets, jostling and laughing, were delving into the subtleties of the material design and the sound effects.
 
 # говорит: Остап Бендер
 ru: — Ну, — сказал Остап, — вам, Кисочка, надо бай-бай. Завтра с утра нужно за билетами становиться.
-en: 
+en: ‘Well,’ said Ostap, ‘it’s {bye-byes|«бай-бай» — спать (детское словечко)} for you, Kisochka. First thing tomorrow you must go and queue for tickets.
 
 # говорит: Остап Бендер
 ru: Театр в семь вечера выезжает ускоренным в Нижний. Так что вы берите два жестких места для сиденья до Нижнего, Курской дороги.
-en: 
+en: ‘The theatre leaves at seven in the evening on the {semi-fast|ускоренный поезд} to Nizhny. So you’re to get two hard-class seats, sitting only, as far as Nizhny, on the Kursk line.
 
 # говорит: Остап Бендер
 ru: Не беда — посидим. Всего одна ночь.
-en: 
+en: ‘Never mind — we’ll {sit it out|«посидим» — пересидим, вытерпим (sit out — высидеть до конца)}. It’s only one night.’
 
 # подпись места · заголовок записи в книжке
 ru: Курский вокзал
-en: 
+en: Kursk Station
 
 # дата и время
 ru: Москва · на другой день, к семи вечера
-en: 
+en: Moscow · the next day, towards seven in the evening
 
 ru: На другой день весь театр Колумба сидел в буфете Курского вокзала.
-en: 
+en: The next day the entire Columbus Theatre was sitting in the buffet of Kursk Station.
 
 ru: Симбиевич-Синдиевич, приняв меры к тому, чтобы вещественное оформление пошло этим же поездом, закусывал за столиком.
-en: 
+en: Simbievich-Sindievich, having taken steps to ensure that the material design went on the same train, was having a snack at a little table.
 
 # предмет для осмотра
 ru: Пиво
-en: 
+en: Beer
 
 ru: Вымочив в пиве усы, он тревожно спрашивал монтера:
-en: 
+en: Having soaked his moustache in beer, he was anxiously asking the electrician:
 
 # говорит: Симбиевич-Синдиевич
 ru: — Что, гидравлический пресс не сломают в дороге?
-en: 
+en: ‘Tell me, they won’t break the {hydraulic press|гидравлический пресс} on the way, will they?’
 
 # заголовок записи в книжке
 ru: Монтер Мечников
-en: 
+en: Mechnikov the Electrician
 
 # говорит: Монтер Мечников
 ru: — Беда с этим прессом, — отвечал Мечников, — работает он у нас пять минут, а возить его целое лето придется.
-en: 
+en: ‘It’s a nuisance, this {press|пресс (машина)},’ replied Mechnikov. ‘It works for five minutes in our show, and we’ll have to cart it about the whole summer.’
 
 # говорит: Симбиевич-Синдиевич
 ru: — А с «прожектором времен» тебе легче было, из пьесы «Порошок идеологии»?
-en: 
+en: ‘And was it easier for you with the “Searchlight of the Times” from the play “The Powder of Ideology”?’
 
 # говорит: Монтер Мечников
 ru: — Конечно, легче. Прожектор хоть и больше был, но зато не такой ломкий.
-en: 
+en: ‘Of course it was easier. The searchlight may have been bigger, but at least it wasn’t so fragile.’
 
 ru: За соседним столиком сидела Агафья Тихоновна, молоденькая девушка с ногами твердыми и блестящими, как кегли.
-en: 
+en: At the next table sat Agafya Tikhonovna, a very young girl with legs as hard and shiny as skittles.
 
 ru: Вокруг нее хлопотало звуковое оформление — Галкин, Палкин, Малкин, Чалкин и Залкинд.
-en: 
+en: Around her fussed the sound effects — Galkin, Palkin, Malkin, Chalkin and Zalkind.
 
 # говорит: Агафья Тихоновна
 ru: — Вы вчера мне не в ногу подавали, — жаловалась Агафья Тихоновна, — я так и свалиться могу.
-en: 
+en: ‘Yesterday you gave me my cues out of step,’ complained Agafya Tikhonovna, ‘I could easily fall off like that.’
 
 ru: Звуковое оформление загалдело:
-en: 
+en: The sound effects set up a clamour:
 
 # говорит: Звуковое оформление
 ru: — Что ж делать! Две кружки лопнули!
-en: 
+en: ‘What can we do? Two cans have burst!’
 
 # говорит: Галкин
 ru: — Разве теперь достанешь заграничную кружку Эсмарха? — кричал Галкин.
-en: 
+en: ‘Where are you going to get an imported Esmarch enema can these days?’ shouted Galkin.
 
 # говорит: Палкин
 ru: — Зайдите в Госмедторг. Не то что кружки Эсмарха, термометра купить нельзя! — поддержал Палкин.
-en: 
+en: ‘Just go into the {State Medical Trade store|«Госмедторг» — государственная торговля медицинскими товарами}. Never mind Esmarch enema cans — you can’t even buy a thermometer!’ Palkin chimed in.
 
 # говорит: Агафья Тихоновна
 ru: — А вы разве и на термометрах играете? — ужаснулась девушка.
-en: 
+en: ‘Do you play on thermometers too, then?’ the girl asked in horror.
 
 # говорит: Залкинд
 ru: — На термометрах мы не играем, — заметил Залкинд, — но из-за этих проклятых кружек прямо-таки заболеваешь — приходится мерить температуру.
-en: 
+en: ‘We don’t play on thermometers,’ remarked Zalkind, ‘but those cursed cans are enough to make you downright ill — you end up having to take your temperature.’
 
 # заголовок записи в книжке
 ru: Колумбовцы
-en: 
+en: The Columbus troupe
 
 ru: Автор спектакля и главный режиссер Ник. Сестрин прогуливался с женою по перрону.
-en: 
+en: The author of the production and chief director, Nik. Sestrin, was strolling along the platform with his wife.
 
 ru: Подколесин с Кочкаревым хлопнули по три рюмки и наперебой ухаживали за Жоржеттой Тираспольских.
-en: 
+en: Podkolesin and Kochkaryov had {knocked back|«хлопнули» — выпили залпом (knock back — опрокинуть рюмку)} three glasses apiece and were vying with each other in courting Georgette Tiraspolskikh.
 
 # заголовок записи в книжке
 ru: Муза дальних странствий
 en: The Muse of Distant Wanderings
 
 ru: Концессионеры, пришедшие за два часа до отхода поезда, совершили уже пятый рейс вокруг сквера, разбитого перед вокзалом.
-en: 
+en: The concessionaires, who had arrived two hours before the train was due to leave, had already made their fifth circuit of the little public garden laid out in front of the station.
 
 # выбор игрока
 ru: Кружить у сквера
-en: 
+en: Keep circling the garden
 
 # выбор игрока
 ru: Зайти в буфет к колумбовцам
-en: 
+en: Look in on the Columbus troupe in the buffet
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич заглянул было в буфет, но там сидел весь театр Колумба, и попадаться ему на глаза не стоило.
-en: 
+en: Ippolit Matveyevich looked into the buffet, but the whole Columbus Theatre was sitting there, and it would not do to be seen.
 
 ru: Голова у Ипполита Матвеевича кружилась.
-en: 
+en: Ippolit Matveyevich’s head was spinning.
 
 ru: Погоня за стульями входила в решающую стадию.
-en: 
+en: The hunt for the chairs was entering its decisive stage.
 
 ru: Удлиненные тени лежали на раскаленной мостовой.
-en: 
+en: Lengthening shadows lay on the scorching roadway.
 
 ru: Пыль садилась на мокрые, потные лица.
-en: 
+en: Dust settled on wet, sweaty faces.
 
 ru: Подкатывали пролетки.
-en: 
+en: {Droshkies|«пролётки» — лёгкие извозчичьи экипажи (droshky — от русского «дрожки»)} rolled up.
 
 ru: Пахло бензином.
-en: 
+en: There was a smell of petrol.
 
 ru: Наемные машины высаживали пассажиров.
-en: 
+en: Hired cars were {setting down|высаживали (set down — высадить пассажира)} their passengers.
 
 # предмет для осмотра
 ru: Овальные бляхи
-en: 
+en: Oval badges
 
 # заголовок записи в книжке
 ru: Ермаки Тимофеевичи
 en: The Yermak Timofeyeviches
 
 ru: Навстречу им выбегали Ермаки Тимофеевичи, уносили чемоданы, и овальные бляхи их сияли на солнце.
-en: 
+en: The Yermak Timofeyeviches ran out to meet them, carried off the suitcases, and their oval badges shone in the sun.
 
 # крылатая фраза (кусок строки)
 ru: Муза дальних странствий хватала людей за горло.
-en: 
+en: The Muse of Distant Wanderings was seizing people by the throat.
 
 # говорит: Остап Бендер
 ru: — Ну, пойдем и мы, — сказал Остап.
-en: 
+en: ‘Well, let’s go too,’ said Ostap.
 
 ru: Ипполит Матвеевич покорно согласился.
-en: 
+en: Ippolit Matveyevich meekly agreed.
 
 # заголовок записи в книжке
 ru: Гробовых дел мастер Безенчук
 en: Bezenchuk, master {coffin-maker|«гробовых дел мастер» — гробовщик}
 
 ru: Тут он столкнулся лицом к лицу с гробовых дел мастером Безенчуком.
-en: 
+en: At that moment he came face to face with the master {coffin-maker|«гробовых дел мастер» — гробовщик} Bezenchuk.
 
 # выбор игрока
 ru: Окликнуть земляка
-en: 
+en: Hail your fellow townsman
 
 # выбор игрока
 ru: Пройти мимо, будто не узнал
-en: 
+en: Walk past as if you didn’t recognise him
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было пройти мимо, но удивление оказалось сильнее.
-en: 
+en: Ippolit Matveyevich was about to walk past, but his surprise got the better of him.
 
 # говорит: Ипполит Матвеевич
 ru: — Безенчук! — сказал он в крайнем удивлении. — Ты как сюда попал?
-en: 
+en: ‘Bezenchuk!’ he said in extreme surprise. ‘How did you get here?’
 
 ru: Безенчук снял шапку и радостно остолбенел.
-en: 
+en: Bezenchuk took off his cap and stood rooted to the spot with joy.
 
 # говорит: Безенчук
 ru: — Господин Воробьянинов! — закричал он. — Почет дорогому гостю!
-en: 
+en: ‘Mr Vorobyaninov!’ he cried. ‘Honour to our dear guest!’
 
 # говорит: Ипполит Матвеевич
 ru: — Ну, как дела?
-en: 
+en: ‘Well, how are things?’
 
 # говорит: Безенчук
 ru: — Плохи дела, — ответил гробовых дел мастер.
-en: 
+en: ‘Things are bad,’ replied the master {coffin-maker|гробовщик; «гробовых дел мастер»}.
 
 # говорит: Ипполит Матвеевич
 ru: — Что же так?
-en: 
+en: ‘How’s that?’
 
 # крылатая фраза (кусок строки)
 ru: Клиента ищу. Не идет клиент.
-en: 
+en: I’m looking for a client. The client {isn’t biting|«не идёт» — как рыба, что не клюёт (bite — клевать)}.
 
 # говорит: Безенчук
 ru: — Клиента ищу. Не идет клиент.
-en: 
+en: ‘I’m looking for a client. The client {isn’t biting|«не идёт» — как рыба, что не клюёт (bite — клевать)}.’
 
 # говорит: Ипполит Матвеевич
 ru: — «Нимфа» перебивает?
-en: 
+en: ‘Is the “Nymph” undercutting you?’
 
 # говорит: Безенчук
 ru: — Куды ей! Она меня разве перебьет? Случаев нет. После вашей тещеньки один только «Пьер и Константин» перекинулся.
-en: 
+en: ‘Her? Not a chance! As if she could undercut me! There are no cases. After your dear {mother-in-law|«тёщенька» — ласково: тёща}, only “Pierre and Konstantin” has {keeled over|«перекинулся» (разг.: свалился замертво)}.’
 
 # говорит: Ипполит Матвеевич
 ru: — Да что ты говоришь? Неужели умер?
-en: 
+en: ‘You don’t say! Is he really dead?’
 
 # заголовок записи в книжке
 ru: «Пьер и Константин», он же Андрей Иванович
@@ -1248,142 +1248,142 @@ en: ‘Pierre and Konstantin’, alias Andrei Ivanovich
 
 # говорит: Безенчук
 ru: — Перекинулся, Ипполит Матвеевич. На посту своем перекинулся. Брил аптекаря нашего Леопольда и перекинулся.
-en: 
+en: ‘{Keeled over|«перекинулся» (разг.: свалился замертво)}, Ippolit Matveyevich. Keeled over at his post. He was shaving our chemist Leopold and keeled over.
 
 # говорит: Безенчук
 ru: Люди говорили — разрыв внутренности произошел, а я так думаю, что покойник от этого аптекаря лекарством надышался и не выдержал.
-en: 
+en: ‘People said it was a rupture of the innards, but the way I see it, the deceased breathed in too much medicine off that chemist and couldn’t stand it.’
 
 # говорит: Ипполит Матвеевич
 ru: — Ай-яй-яй, — бормотал Ипполит Матвеевич, — ай-яй-яй! Ну, что ж, значит, ты его и похоронил?
-en: 
+en: ‘{Dear, dear|«ай-яй-яй» (dear me! — ах, боже мой!)},’ muttered Ippolit Matveyevich, ‘{dear, dear|«ай-яй-яй»}! Well, so it was you who buried him, then?’
 
 # говорит: Безенчук
 ru: — Я и похоронил. Кому же другому? Разве «Нимфа», туды ее в качель, кисть дает?
-en: 
+en: ‘Me, of course. Who else? Does the “Nymph”, {swing her to blazes|«туды её в качель» — присказка-ругательство Безенчука (swing — качать; to blazes — к чертям)}, {run to tassels|«кисть даёт»: разве у неё хватит на кисти? (run to — хватать на что-то)}?’
 
 # говорит: Ипполит Матвеевич
 ru: — Одолел, значит?
-en: 
+en: ‘Got the better of them, then?’
 
 # говорит: Безенчук
 ru: — Одолел. Только били меня потом. Чуть сердце у меня не выбили. Милиция отняла. Два дня лежал, спиртом лечился.
-en: 
+en: ‘That I did. Only they beat me up afterwards. Nearly knocked the heart out of me. The militia got me away from them. I spent two days in bed, doctoring myself with spirit.’
 
 # говорит: Ипполит Матвеевич
 ru: — Растирался?
-en: 
+en: ‘Rubbed yourself down with it?’
 
 # говорит: Безенчук
 ru: — Нам растираться не к чему.
-en: 
+en: ‘No call for {the likes of us|нам, таким, как мы} to rub ourselves down.’
 
 # говорит: Ипполит Матвеевич
 ru: — А сюда тебя зачем принесло?
-en: 
+en: ‘And what’s brought you here?’
 
 # говорит: Безенчук
 ru: — Товар привез.
-en: 
+en: ‘I’ve brought goods.’
 
 # говорит: Ипполит Матвеевич
 ru: — Какой же товар?
-en: 
+en: ‘What sort of goods?’
 
 # говорит: Безенчук
 ru: — Свой товар. Проводник знакомый помог провезти задаром в почтовом вагоне. По знакомству.
-en: 
+en: ‘My own goods. An attendant I know helped me bring them free of charge in the mail van. On account of us being acquainted.’
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Штабель гробов
-en: 
+en: A stack of coffins
 
 ru: Ипполит Матвеевич только сейчас заметил, что поодаль Безенчука на земле стоял штабель гробов.
-en: 
+en: Only now did Ippolit Matveyevich notice that a little way off from Bezenchuk a stack of coffins stood on the ground.
 
 ru: Иные были с кистями, иные — так.
-en: 
+en: Some had tassels, others were plain.
 
 # предмет для осмотра
 ru: Дубовый гроб
 en: The oak coffin
 
 ru: Один из них Ипполит Матвеевич быстро опознал.
-en: 
+en: Ippolit Matveyevich quickly recognised one of them.
 
 ru: Это был большой дубовый и пыльный гроб с безенчуковской витрины.
-en: 
+en: It was the big, oaken and dusty coffin from Bezenchuk’s shop window.
 
 # говорит: Безенчук
 ru: — Восемь штук, — сказал Безенчук самодовольно, — один к одному. Как огурчики.
-en: 
+en: ‘Eight pieces,’ said Bezenchuk complacently, ‘each as good as the next. Like little gherkins.’
 
 # говорит: Ипполит Матвеевич
 ru: — А кому тут твой товар нужен? Тут своих мастеров довольно.
-en: 
+en: ‘And who needs your goods here? They’ve plenty of craftsmen of their own.’
 
 # говорит: Безенчук
 ru: — А гриб?
-en: 
+en: ‘And the {influence|«гриб» — Безенчук путает: надо «грипп»; influence — «влияние», а грипп — influenza}?’
 
 # говорит: Ипполит Матвеевич
 ru: — Какой гриб?
-en: 
+en: ‘What {influence|«гриб» — Безенчук путает: надо «грипп» (influenza)}?’
 
 # говорит: Безенчук
 ru: — Эпидемия. Мне Прусис сказал, что в Москве гриб свирепствует, что хоронить людей не в чем.
-en: 
+en: ‘The epidemic. Prusis told me the {influence|«гриб» — Безенчук путает: надо «грипп» (influenza)} is raging in Moscow, that there’s nothing to bury people in.
 
 # говорит: Безенчук
 ru: Весь материал перевели. Вот я и решил дела поправить.
-en: 
+en: ‘They’ve used up all the material. So I made up my mind to {set my affairs to rights|поправить дела (set to rights — привести в порядок)}.’
 
 ru: Остап, прослушавший весь этот разговор с любопытством, вмешался:
-en: 
+en: Ostap, who had listened to this whole conversation with curiosity, intervened:
 
 # выбор игрока
 ru: Посоветовать Париж
-en: 
+en: Recommend Paris
 
 # выбор игрока
 ru: Пройти к поезду, не вмешиваясь
-en: 
+en: Go to the train without interfering
 
 # дописано для игры (не из романа)
 ru: Остап двинулся было к перрону, но такой случай пропустить было нельзя.
-en: 
+en: Ostap made for the platform, but such an opportunity could not be missed.
 
 # крылатая фраза (кусок строки)
 ru: Слушай, ты, папаша, это в Париже грипп свирепствует.
-en: 
+en: Listen here, Pop, it’s in Paris that the influenza is raging.
 
 # говорит: Остап Бендер
 ru: — Слушай, ты, папаша, это в Париже грипп свирепствует.
-en: 
+en: ‘Listen here, Pop, it’s in Paris that the influenza is raging.’
 
 # говорит: Безенчук
 ru: — В Париже?
-en: 
+en: ‘In Paris?’
 
 # говорит: Остап Бендер
 ru: — Ну да. Поезжай в Париж. Там подмолотишь! Правда, будут некоторые затруднения с визой, но ты, папаша, не грусти.
-en: 
+en: ‘Why, yes. Go to Paris. You’ll {make hay|«подмолотишь» — заработаешь (make hay — «сушить сено»: не упускать случая, наживаться)} there! True, there’ll be certain difficulties with the visa, but don’t you fret, Pop.
 
 # говорит: Остап Бендер
 ru: Если Бриан тебя полюбит, ты заживешь недурно: устроишься лейб-гробовщиком при парижском муниципалитете. А здесь и своих гробовщиков хватит.
-en: 
+en: ‘If Briand takes a liking to you, you’ll do very nicely: you’ll set yourself up as {undertaker-in-ordinary|«лейб-гробовщик» — придворный гробовщик (как лейб-медик — physician-in-ordinary)} to the Paris municipality. And here they have enough undertakers of their own.’
 
 ru: Безенчук дико огляделся.
-en: 
+en: Bezenchuk looked round wildly.
 
 ru: Действительно, на площади, несмотря на уверения Прусиса, трупы не валялись, люди бодро держались на ногах, и некоторые из них даже смеялись.
-en: 
+en: And indeed, despite Prusis’s assurances, there were no corpses lying about the square; people were standing firmly and cheerfully on their feet, and some of them were even laughing.
 
 ru: Поезд давно уже унес и концессионеров, и театр Колумба, и прочую публику,
-en: 
+en: The train had long since carried away the concessionaires, the Columbus Theatre and all the rest of the public,
 
 ru: а Безенчук все еще ошалело стоял над своими гробами.
-en: 
+en: but Bezenchuk was still standing dazed over his coffins.
 
 ru: В наступившей темноте его глаза горели желтым неугасимым огнем.
-en: 
+en: In the gathering darkness his eyes burned with a yellow, unquenchable fire.
