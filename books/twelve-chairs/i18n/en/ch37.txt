@@ -3,1214 +3,1214 @@
 
 # подпись места
 ru: Зеленый Мыс
-en: 
+en: Green Cape
 
 # дата и время
 ru: Зеленый Мыс под Батумом · лето 1927 года · перед обедом
-en: 
+en: Green Cape, near Batum · summer 1927 · before lunch
 
 # подпись места · заголовок записи в книжке
 ru: Батум
-en: 
+en: Batum
 
 # заголовок записи в книжке
 ru: Дача на Зеленом Мысу
-en: 
+en: The dacha at Green Cape
 
 ru: Инженер Брунс сидел на каменной веранде дачи на Зеленом Мысу под большой пальмой,
-en: 
+en: Engineer Bruns was sitting on the stone veranda of his dacha at Green Cape, beneath a large palm tree,
 
 # заголовок записи в книжке
 ru: Инженер Брунс
 en: Engineer Bruns
 
 ru: накрахмаленные листья которой бросали острые и узкие тени на бритый затылок инженера, на белую его рубашку и на гамбсовский стул из гарнитура генеральши Поповой,
-en: 
+en: whose starched leaves cast sharp, narrow shadows on the shaven back of the engineer’s head, on his white shirt and on a Gambs chair from the suite of Madame Popova, the general’s wife,
 
 # предмет для осмотра
 ru: Гамбсовский стул
-en: 
+en: The Gambs chair
 
 # заголовок записи в книжке
 ru: Гарнитур генеральши Поповой
-en: 
+en: Madame Popova’s suite
 
 ru: на котором томился инженер, дожидаясь обеда.
-en: 
+en: on which the engineer languished as he waited for lunch.
 
 # выбор игрока
 ru: Позвать Мусика
-en: 
+en: Call Musik
 
 # заголовок записи в книжке
 ru: Мусик
-en: 
+en: Musik
 
 # выбор игрока
 ru: Самому пойти поторопить обед
-en: 
+en: Go and {hurry lunch along|поторопить обед (hurry along — подгонять, торопить)} yourself
 
 # дописано для игры (не из романа)
 ru: Брунс привстал было, но гамбсовский стул не отпускал: инженер томился.
-en: 
+en: Bruns {half rose|привстал}, but the Gambs chair would not let him go: the engineer languished.
 
 ru: Брунс вытянул толстые, наливные губы трубочкой и голосом шаловливого карапуза протянул:
-en: 
+en: Bruns puckered his thick, juicy lips into a tube and drawled in the voice of a mischievous little tot:
 
 # крылатая фраза (кусок строки)
 ru: Му-у-усик!
-en: 
+en: {Mu-u-usik|«Му-у-усик!» — Мусик, нараспев}!
 
 # говорит: Инженер Брунс
 ru: — Му-у-усик!
-en: 
+en: ‘{Mu-u-usik|«Му-у-усик!» — Мусик, нараспев}!’
 
 ru: Дача молчала.
-en: 
+en: The dacha was silent.
 
 # заголовок записи в книжке
 ru: Тропическая флора
-en: 
+en: The tropical flora
 
 ru: Тропическая флора ластилась к инженеру.
-en: 
+en: The tropical flora fawned upon the engineer.
 
 ru: Кактусы протягивали к нему свои ежовые рукавицы.
-en: 
+en: The cacti stretched out their {hedgehog mittens|«ежовые рукавицы» — колючие рукавицы; «держать в ежовых рукавицах» — держать в строгости} towards him.
 
 ru: Драцены гремели листьями.
-en: 
+en: The dracaenas {rattled|гремели (rattle — греметь, трещать)} their leaves.
 
 ru: Бананы и саговые пальмы отгоняли мух с лысины инженера.
-en: 
+en: Banana trees and sago palms {drove the flies off|отгоняли мух (drive off — отгонять)} the engineer’s {bald pate|лысина (pate — макушка, темя)}.
 
 # предмет для осмотра
 ru: Розы у сандалий
-en: 
+en: Roses at his sandals
 
 ru: Розы, обвивающие веранду, падали к его сандалиям.
-en: 
+en: The roses that twined about the veranda fell at his sandals.
 
 ru: Но все было тщетно.
-en: 
+en: But it was all in vain.
 
 ru: Брунс хотел обедать.
-en: 
+en: Bruns wanted his lunch.
 
 # предмет для осмотра
 ru: Бухта
-en: 
+en: The bay
 
 # заголовок записи в книжке
 ru: Перламутровая бухта
-en: 
+en: The {mother-of-pearl|перламутровая (mother-of-pearl — перламутр, букв. «мать жемчуга»)} bay
 
 ru: Он раздраженно смотрел на перламутровую бухту, на далекий мысик Батума и певуче призывал:
-en: 
+en: He gazed irritably at the {mother-of-pearl|перламутровая (mother-of-pearl — перламутр, букв. «мать жемчуга»)} bay, at the distant little cape of Batum, and called out melodiously:
 
 # говорит: Инженер Брунс
 ru: — Му-у-у-усик! Му-у-у-усик!
-en: 
+en: ‘{Mu-u-u-usik|«Му-у-у-усик!» — Мусик, нараспев}! {Mu-u-u-usik|«Му-у-у-усик!» — Мусик, нараспев}!’
 
 ru: Во влажном субтропическом воздухе звук быстро замирал.
-en: 
+en: In the humid subtropical air the sound quickly {died away|замирал (die away — затихать, замирать)}.
 
 ru: Ответа не было.
-en: 
+en: There was no answer.
 
 # выбор: мысль
 ru: Гусь…
-en: 
+en: Goose…
 
 # заголовок записи в книжке
 ru: Гусик
-en: 
+en: The goosey
 
 ru: Брунс представил себе большого коричневого гуся с шипящей жирной кожей и, не в силах сдержать себя, завопил:
-en: 
+en: Bruns pictured to himself a big brown goose with sizzling, fatty skin and, unable to restrain himself, bawled:
 
 # крылатая фраза (кусок строки)
 ru: Мусик!!! Готов гусик?!
-en: 
+en: Musik!!! Is the goosey ready?!
 
 # говорит: Инженер Брунс
 ru: — Мусик!!! Готов гусик?!
-en: 
+en: ‘Musik!!! Is the goosey ready?!’
 
 # говорит: Мусик
 ru: — Андрей Михайлович! — закричал женский голос из комнаты. — Не морочь мне голову!
-en: 
+en: ‘Andrei Mikhailovich!’ cried a woman’s voice from indoors. ‘Stop pestering me!’
 
 # выбор игрока
 ru: Тут же ответить
-en: 
+en: Answer at once
 
 # выбор игрока
 ru: Обидеться и замолчать
-en: 
+en: Take offence and say nothing
 
 # дописано для игры (не из романа)
 ru: Инженер надулся было, но губы сами свернулись в трубочку.
-en: 
+en: The engineer began to sulk, but his lips puckered into a tube {of their own accord|сами собой (of one’s own accord — по своей воле, сам)}.
 
 ru: Инженер, свернувший уже привычные губы в трубочку, немедленно ответил:
-en: 
+en: The engineer, whose practised lips were already puckered into a tube, answered immediately:
 
 # крылатая фраза (кусок строки)
 ru: Мусик! Ты не жалеешь своего маленького мужика!
-en: 
+en: Musik! You have no pity for {your little man|«своего маленького мужика»: мужик (прост.) — муж; little man — и «мужичок», и «малыш»}!
 
 # говорит: Инженер Брунс
 ru: — Мусик! Ты не жалеешь своего маленького мужика!
-en: 
+en: ‘Musik! You have no pity for {your little man|«своего маленького мужика»: мужик (прост.) — муж; little man — и «мужичок», и «малыш»}!’
 
 # крылатая фраза (кусок строки)
 ru: Пошел вон, обжора!
-en: 
+en: {Clear off|пошёл вон, убирайся (clear off — убираться прочь)}, you glutton!
 
 # говорит: Мусик
 ru: — Пошел вон, обжора! — ответили из комнаты.
-en: 
+en: ‘{Clear off|пошёл вон, убирайся (clear off — убираться прочь)}, you glutton!’ came the answer from indoors.
 
 ru: Но инженер не покорился.
-en: 
+en: But the engineer did not submit.
 
 # выбор игрока
 ru: Обернуться на шорох
-en: 
+en: Turn round at the rustle
 
 # выбор игрока
 ru: Не отвлекаться: звать гусика дальше
-en: 
+en: Don’t be distracted: keep calling for the goosey
 
 # дописано для игры (не из романа)
 ru: Инженер набрал было воздуху для нового «Му-у-усик!», но шорох повторился.
-en: 
+en: The engineer {drew breath|набрал воздуху (draw breath — вдохнуть)} for a new ‘{Mu-u-usik|«Му-у-усик!» — Мусик, нараспев}!’, but the rustle came again.
 
 ru: Он собрался было продолжать вызовы гусика, которые он безуспешно вел уже два часа, но неожиданный шорох заставил его обернуться.
-en: 
+en: He was about to go on with his summonses to the goosey, which he had been issuing without success for two hours already, but an unexpected rustle made him turn round.
 
 # заголовок записи в книжке
 ru: Бамбуковые заросли
-en: 
+en: The bamboo thickets
 
 ru: Из черно-зеленых бамбуковых зарослей вышел человек в рваной синей косоворотке, опоясанной потертым витым шнурком с густыми кистями, и в затертых полосатых брюках.
-en: 
+en: Out of the black-green bamboo thickets stepped a man in a torn blue {Russian blouse|«косоворотка» — русская рубаха с застёжкой сбоку, «косым воротом»} girdled with a frayed twisted cord with thick tassels, and in shabby striped trousers.
 
 # заголовок записи в книжке
 ru: Отец Федор Востриков
 en: Father Fyodor Vostrikov
 
 ru: На добром лице незнакомца топорщилась лохматая бородка.
-en: 
+en: A shaggy little beard bristled on the stranger’s {kindly|добром (kindly — добрый, доброжелательный)} face.
 
 ru: В руках он держал пиджак.
-en: 
+en: In his hands he held a jacket.
 
 ru: Человек приблизился и спросил приятным голосом:
-en: 
+en: The man came closer and asked in a pleasant voice:
 
 # говорит: Отец Федор
 ru: — Где здесь находится инженер Брунс?
-en: 
+en: ‘Where is Engineer Bruns to be found here?’
 
 # говорит: Инженер Брунс
 ru: — Я инженер Брунс, — сказал заклинатель гусика неожиданным басом. — Чем могу?
-en: 
+en: ‘I am Engineer Bruns,’ said the goosey charmer in an unexpected bass. ‘What can I do for you?’
 
 # выбор игрока
 ru: Пасть на колени
-en: 
+en: Fall to your knees
 
 # выбор игрока
 ru: Изложить дело стоя, как солидный покупатель
-en: 
+en: State your business standing up, like a respectable buyer
 
 # дописано для игры (не из романа)
 ru: Отец Федор раскрыл было рот, чтобы изложить дело, но колени подогнулись сами.
-en: 
+en: Father Fyodor opened his mouth to state his business, but his knees {gave way|подогнулись (give way — подаваться, подламываться)} {of their own accord|сами собой (of one’s own accord — по своей воле, сам)}.
 
 ru: Человек молча повалился на колени.
-en: 
+en: The man silently dropped to his knees.
 
 ru: Это был отец Федор.
-en: 
+en: It was Father Fyodor.
 
 # говорит: Инженер Брунс
 ru: — Вы с ума сошли! — воскликнул инженер, вскакивая. — Встаньте, пожалуйста!
-en: 
+en: ‘You’re {out of your mind|с ума сошли (out of one’s mind — не в своём уме)}!’ exclaimed the engineer, {jumping up|вскакивая (jump up — вскочить)}. ‘{Get up|встаньте (get up — вставать)}, please!’
 
 # крылатая фраза (кусок строки)
 ru: Не встану
-en: 
+en: I won’t {get up|встану (get up — вставать)}
 
 # говорит: Отец Федор
 ru: — Не встану, — ответил отец Федор, водя головой за инженером и глядя на него ясными глазами.
-en: 
+en: ‘I won’t {get up|встану (get up — вставать)},’ replied Father Fyodor, following the engineer with his head and gazing at him with clear eyes.
 
 # говорит: Инженер Брунс
 ru: — Встаньте!
-en: 
+en: ‘{Get up|встаньте (get up — вставать)}!’
 
 # говорит: Отец Федор
 ru: — Не встану!
-en: 
+en: ‘I won’t {get up|встану (get up — вставать)}!’
 
 ru: И отец Федор осторожно, чтобы не было больно, стал постукивать головой о гравий.
-en: 
+en: And carefully, so that it would not hurt, Father Fyodor began tapping his head against the gravel.
 
 # выбор игрока
 ru: Звать на помощь жену
-en: 
+en: Call your wife for help
 
 # выбор игрока
 ru: Поднять просителя самому
-en: 
+en: Lift the petitioner up yourself
 
 # дописано для игры (не из романа)
 ru: Инженер нагнулся было к просителю, но тот глядел снизу так ясно, что инженеру стало страшно.
-en: 
+en: The engineer {bent down|нагнулся (bend down — нагибаться)} towards the petitioner, but the man gazed up at him so clearly that the engineer {took fright|испугался (take fright — испугаться)}.
 
 # говорит: Инженер Брунс
 ru: — Мусик! Иди сюда! — закричал испуганный инженер. — Смотри, что делается. Встаньте, я вас прошу. Ну, умоляю вас!
-en: 
+en: ‘Musik! Come here!’ shouted the frightened engineer. ‘Look what’s going on. {Get up|встаньте (get up — вставать)}, I beg you. Please, I implore you!’
 
 # говорит: Отец Федор
 ru: — Не встану, — повторил отец Федор.
-en: 
+en: ‘I won’t {get up|встану (get up — вставать)},’ repeated Father Fyodor.
 
 ru: На веранду выбежала Мусик, тонко разбиравшаяся в интонациях мужа.
-en: 
+en: Out onto the veranda ran Musik, who was finely attuned to her husband’s intonations.
 
 # выбор игрока
 ru: Переползти к даме
-en: 
+en: Crawl over to the lady
 
 # выбор игрока
 ru: Остаться на коленях перед инженером
-en: 
+en: Stay on your knees before the engineer
 
 # дописано для игры (не из романа)
 ru: Отец Федор помедлил было перед инженером, но рассудил, что дама сердобольнее.
-en: 
+en: Father Fyodor lingered before the engineer, but reasoned that the lady would be more compassionate.
 
 ru: Завидев даму, отец Федор, не поднимаясь с колен, проворно переполз поближе к ней, поклонился в ноги и зачастил:
-en: 
+en: On catching sight of the lady, Father Fyodor, without rising from his knees, nimbly crawled closer to her, {bowed low|поклонился в ноги (bow low — низко кланяться)} at her feet and began to gabble:
 
 # крылатая фраза (кусок строки)
 ru: На вас, матушка, на вас, голубушка, на вас уповаю.
-en: 
+en: In you, {Mother|«матушка» — почтительное обращение к женщине; так зовут и жену священника}, in you, my dove, in you {I put my trust|уповаю (put one’s trust in — уповать на, довериться)}.
 
 # говорит: Отец Федор
 ru: — На вас, матушка, на вас, голубушка, на вас уповаю.
-en: 
+en: ‘In you, {Mother|«матушка» — почтительное обращение к женщине; так зовут и жену священника}, in you, my dove, in you {I put my trust|уповаю (put one’s trust in — уповать на, довериться)}.’
 
 ru: Тогда инженер Брунс покраснел, схватил просителя под мышки и, натужась, поднял его, чтобы поставить на ноги,
-en: 
+en: Then Engineer Bruns turned red, seized the petitioner under the arms and, straining, lifted him up to set him on his feet,
 
 # выбор игрока
 ru: Поджать ноги
-en: 
+en: {Tuck up|поджать (tuck up — подбирать, подгибать)} your legs
 
 # выбор игрока
 ru: Встать на ноги, как просят
-en: 
+en: {Stand up|встать на ноги (stand up — вставать)}, as they ask
 
 # дописано для игры (не из романа)
 ru: Отец Федор чуть было не встал, но вовремя спохватился.
-en: 
+en: Father Fyodor very nearly {stood up|встал (stand up — вставать)}, but {caught himself|спохватился (catch oneself — спохватиться, удержаться)} {in time|вовремя}.
 
 ru: но отец Федор схитрил и поджал ноги.
-en: 
+en: but Father Fyodor played a trick and {tucked up|поджал (tuck up — подбирать, подгибать)} his legs.
 
 ru: Возмущенный Брунс потащил странного гостя в угол и насильно посадил его в полукресло (гамбсовское, отнюдь не из воробьяниновского особняка, но из гостиной генеральши Поповой).
-en: 
+en: The indignant Bruns dragged his strange guest into a corner and forcibly {sat him down|усадил (sit down — сажать, усаживать)} in a {half-armchair|«полукресло» — стул с подлокотниками} (a Gambs one, {by no means|отнюдь не (by no means — ни в коем случае)} from the Vorobyaninov mansion, but from Madame Popova’s {drawing room|гостиная}).
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Пиджак булочника
-en: 
+en: The baker’s jacket
 
 # говорит: Отец Федор
 ru: — Не смею, — забормотал отец Федор, кладя на колени попахивающий керосином пиджак булочника, — не осмеливаюсь сидеть в присутствии высокопоставленных особ.
-en: 
+en: ‘I dare not,’ mumbled Father Fyodor, laying across his knees the baker’s jacket, which smelt faintly of paraffin, ‘I do not presume to sit in the presence of exalted personages.’
 
 ru: И отец Федор сделал попытку снова пасть на колени.
-en: 
+en: And Father Fyodor made an attempt to fall on his knees again.
 
 ru: Инженер с печальным криком придержал отца Федора за плечи.
-en: 
+en: With a mournful cry the engineer held Father Fyodor back by the shoulders.
 
 # говорит: Инженер Брунс
 ru: — Мусик, — сказал он, тяжело дыша, — поговори с этим гражданином. Тут какое-то недоразумение.
-en: 
+en: ‘Musik,’ he said, breathing heavily, ‘talk to this citizen. There is some sort of misunderstanding here.’
 
 ru: Мусик сразу взяла деловой тон.
-en: 
+en: Musik at once adopted a businesslike tone.
 
 # говорит: Мусик
 ru: — В моем доме, — сказала она грозно, — пожалуйста, не становитесь ни на какие колени!
-en: 
+en: ‘In my house,’ she said menacingly, ‘{kindly|пожалуйста, будьте любезны} do not {go down on any knees whatsoever|не становитесь ни на какие колени (go down on one’s knees — становиться на колени)}!’
 
 # говорит: Отец Федор
 ru: — Голубушка! — умилился отец Федор. — Матушка!
-en: 
+en: ‘My dove!’ said Father Fyodor, deeply moved. ‘{Mother|«матушка» — почтительное обращение к женщине; так зовут и жену священника}!’
 
 # крылатая фраза (кусок строки)
 ru: Никакая я вам не матушка.
-en: 
+en: I am no {mother of yours|«никакая я вам не матушка»: «матушка» — обращение к пожилой женщине или к попадье}.
 
 # говорит: Мусик
 ru: — Никакая я вам не матушка. Что вам угодно?
-en: 
+en: ‘I am no {mother of yours|«никакая я вам не матушка»: «матушка» — обращение к пожилой женщине или к попадье}. What is it you want?’
 
 # выбор игрока
 ru: Просить, как особой милости
-en: 
+en: Beg for it as a special favour
 
 # выбор игрока
 ru: Заговорить по-деловому, без умиления
-en: 
+en: Speak in a businesslike way, without sentiment
 
 # дописано для игры (не из романа)
 ru: Отец Федор начал было по-деловому, но тут же сбился и залопотал.
-en: 
+en: Father Fyodor began in a businesslike way, but at once {lost the thread|сбился (lose the thread — потерять нить)} and started to jabber.
 
 ru: Поп залопотал что-то непонятное, но, видно, умилительное.
-en: 
+en: The priest jabbered something incomprehensible, but evidently touching.
 
 ru: Только после долгих расспросов удалось понять, что он, как особой милости, просит продать ему гарнитур из двенадцати стульев, на одном из которых он в настоящий момент сидит.
-en: 
+en: Only after lengthy questioning did they manage to understand that he was begging, as a special favour, to be sold the suite of twelve chairs, on one of which he was sitting at that very moment.
 
 ru: Инженер от удивления выпустил из рук плечи отца Федора, который немедленно бухнулся на колени и стал по-черепашьи гоняться за инженером.
-en: 
+en: In his astonishment the engineer {let go of|выпустил (let go of — отпустить)} Father Fyodor’s shoulders, and Father Fyodor immediately flopped down on his knees and began to chase the engineer like a tortoise.
 
 # говорит: Инженер Брунс
 ru: — Почему, — кричал инженер, увертываясь от длинных рук отца Федора, — почему я должен продать свои стулья? Сколько вы ни бухайтесь на колени, я ничего не могу понять!
-en: 
+en: ‘Why,’ shouted the engineer, dodging Father Fyodor’s long arms, ‘why should I sell my chairs? However much you flop down on your knees, I can’t understand a thing!’
 
 # говорит: Отец Федор
 ru: — Да ведь это мои стулья, — простонал отец Федор.
-en: 
+en: ‘But these are my chairs,’ groaned Father Fyodor.
 
 # крылатая фраза (кусок строки)
 ru: Это явный псих!
-en: 
+en: He is plainly a loony!
 
 # говорит: Инженер Брунс
 ru: — То есть как это ваши? Откуда ваши? С ума вы спятили? Мусик, теперь для меня все ясно! Это явный псих!
-en: 
+en: ‘What do you mean, yours? How can they be yours? Have you {gone off your head|спятили (go off one’s head — свихнуться)}? Musik, it’s all clear to me now! He is plainly a loony!’
 
 # говорит: Отец Федор
 ru: — Мои, — униженно твердил отец Федор.
-en: 
+en: ‘Mine,’ Father Fyodor kept repeating humbly.
 
 # говорит: Инженер Брунс
 ru: — Что ж, по-вашему, я у вас их украл? — вскипел инженер. — Украл? Слышишь, Мусик! Это какой-то шантаж!
-en: 
+en: ‘So, in your opinion, I stole them from you?’ the engineer {boiled over|вскипел (boil over — вскипеть, выйти из себя)}. ‘Stole them? Do you hear, Musik? This is some sort of blackmail!’
 
 # говорит: Отец Федор
 ru: — Ни боже мой, — шепнул отец Федор.
-en: 
+en: ‘{God forbid|«ни боже мой» — ни в коем случае, упаси бог},’ whispered Father Fyodor.
 
 # говорит: Инженер Брунс
 ru: — Если я их у вас украл, то требуйте судом и не устраивайте в моем доме пандемониума! Слышишь, Мусик! До чего доходит нахальство. Пообедать не дадут по-человечески!
-en: 
+en: ‘If I stole them from you, then claim them through the courts, and don’t {stage|устраивайте (stage — устраивать, инсценировать)} a pandemonium in my house! Do you hear, Musik? The lengths impudence will go to! They won’t even let a man have his lunch like a human being!’
 
 # выбор игрока
 ru: Объясниться: жена, Воронеж, заводик
-en: 
+en: Explain: wife, Voronezh, the little factory
 
 # выбор игрока
 ru: Сказать, что и вправду пойдет в суд
-en: 
+en: Say you really will go to court
 
 # дописано для игры (не из романа)
 ru: Отец Федор заикнулся было о суде, но тут же испуганно замахал руками.
-en: 
+en: Father Fyodor ventured a word about the courts, but at once waved his hands in alarm.
 
 ru: Нет, отец Федор не хотел требовать «свои» стулья судом.
-en: 
+en: No, Father Fyodor had no wish to claim ‘his’ chairs through the courts.
 
 ru: Отнюдь.
-en: 
+en: {By no means|отнюдь (by no means — ни в коем случае)}.
 
 ru: Он знал, что инженер Брунс не крал у него стульев.
-en: 
+en: He knew that Engineer Bruns had not stolen any chairs from him.
 
 ru: О нет!
-en: 
+en: Oh no!
 
 ru: У него и в мыслях этого не было.
-en: 
+en: Such a thought had never even {entered his head|приходила ему в голову (enter one’s head — прийти в голову)}.
 
 ru: Но эти стулья все-таки до революции принадлежали ему, отцу Федору, и они бесконечно дороги его жене, умирающей сейчас в Воронеже.
-en: 
+en: But these chairs had, {after all|всё-таки (after all — в конце концов, всё же)}, belonged before the revolution to him, Father Fyodor, and they were infinitely dear to his wife, who was now dying in Voronezh.
 
 ru: Исполняя ее волю, а никак не по собственной дерзости, он позволил себе узнать местонахождение стульев и явиться к гражданину Брунсу.
-en: 
+en: It was in fulfilment of her will, and {by no means|отнюдь не (by no means — ни в коем случае)} out of any audacity of his own, that he had {taken the liberty|позволил себе (take the liberty — взять на себя смелость)} of {finding out|узнать (find out — выяснять, узнавать)} the whereabouts of the chairs and {presenting himself|явиться (present oneself — явиться, предстать)} to Citizen Bruns.
 
 ru: Отец Федор не просит подаяния.
-en: 
+en: Father Fyodor was not asking for alms.
 
 # заголовок записи в книжке
 ru: Свечной заводик в Самаре
 en: A little candle factory in Samara
 
 ru: Он достаточно обеспечен (небольшой свечной заводик в Самаре), чтобы усладить последние минуты жены покупкой старых стульев.
-en: 
+en: He was sufficiently {well provided for|обеспечен (provide for — обеспечивать, содержать)} (a small candle factory in Samara) to sweeten his wife’s last minutes with the purchase of some old chairs.
 
 # выбор игрока
 ru: Назвать двадцать рублей
-en: 
+en: Name twenty roubles
 
 # выбор игрока
 ru: Сразу дать хорошую цену
-en: 
+en: Offer a good price straight away
 
 # дописано для игры (не из романа)
 ru: Отец Федор хотел было назвать хорошую цену, но язык выговорил другое.
-en: 
+en: Father Fyodor meant to name a good price, but his tongue said something else.
 
 ru: Он готов не поскупиться и уплатить за весь гарнитур рублей двадцать.
-en: 
+en: He {was prepared to|был готов (be prepared to — быть готовым)} {spare no expense|не поскупиться (spare no expense — не жалеть денег)} and pay {something like|около (something like — что-то вроде, примерно)} twenty roubles for the whole suite.
 
 # говорит: Инженер Брунс
 ru: — Что? — крикнул инженер, багровея. — Двадцать рублей? За прекрасный гостиный гарнитур? Мусик! Ты слышишь? Это все-таки псих! Ей-богу, псих!
-en: 
+en: ‘What?’ shouted the engineer, {turning crimson|багровея (turn — становиться)}. ‘Twenty roubles? For a splendid {drawing-room suite|гостиный гарнитур (drawing room — гостиная)}? Musik! Do you hear? He is a loony {after all|всё-таки (after all — в конце концов, всё же)}! {Upon my word|ей-богу (букв. «честное слово»)}, a loony!’
 
 # крылатая фраза (кусок строки)
 ru: Я не псих. А единственно выполняя волю пославшей мя жены…
-en: 
+en: I am not a loony. But solely {carrying out|выполняя (carry out — выполнять)} the will {of the wife that sent me|«пославшей мя жены» — на церковный лад (мя — «меня»): пародия на Евангелие, «волю пославшего Меня» (Ин. 6:38; в английской Библии — the will of him that sent me)}…
 
 # говорит: Отец Федор
 ru: — Я не псих. А единственно выполняя волю пославшей мя жены…
-en: 
+en: ‘I am not a loony. But solely {carrying out|выполняя (carry out — выполнять)} the will {of the wife that sent me|«пославшей мя жены» — на церковный лад (мя — «меня»): пародия на Евангелие, «волю пославшего Меня» (Ин. 6:38; в английской Библии — the will of him that sent me)}…’
 
 # говорит: Инженер Брунс
 ru: — О ч-черт, — сказал инженер, — опять ползать начал! Мусик! Он опять ползает!
-en: 
+en: ‘{Oh, d-damn|«О ч-чёрт» — с заиканием от злости},’ said the engineer, ‘he’s started crawling again! Musik! He’s crawling again!’
 
 # предмет для осмотра
 ru: Ствол араукарии
-en: 
+en: The trunk of the araucaria
 
 # заголовок записи в книжке
 ru: Араукария и драцена
-en: 
+en: The araucaria and the dracaena
 
 # говорит: Отец Федор
 ru: — Назначьте же цену, — стенал отец Федор, осмотрительно биясь головой о ствол араукарии.
-en: 
+en: ‘Name your price, then,’ moaned Father Fyodor, prudently beating his head against the trunk of an araucaria.
 
 # выбор игрока
 ru: Пожалеть чудака
-en: 
+en: Take pity on the funny fellow
 
 # выбор игрока
 ru: Выставить его вон
-en: 
+en: {Throw him out|выставить вон (throw out — выгнать)}
 
 # дописано для игры (не из романа)
 ru: Инженер шагнул было к просителю, чтобы выставить его, но тот бился так осмотрительно и так жалобно, что инженеру стало его жаль.
-en: 
+en: The engineer took a step towards the petitioner to {throw him out|выставить (throw out — выгнать)}, but the man was beating his head so prudently and so piteously that the engineer {felt sorry for him|стало его жаль (feel sorry for — жалеть)}.
 
 # говорит: Инженер Брунс
 ru: — Не портите дерева, чудак вы человек! Мусик, он, кажется, не псих. Просто, как видно, расстроен человек болезнью жены. Продать ему разве стулья, а? Отвяжется, а? А то он лоб разобьет!
-en: 
+en: ‘Don’t {damage|портите (damage — повреждать, портить)} the tree, you funny fellow! Musik, it seems he isn’t a loony. The man is simply upset, evidently, by his wife’s illness. Why not sell him the chairs, eh? He’ll leave us in peace, eh? Or else he’ll {crack his forehead open|лоб разобьёт (crack open — расколоть)}!’
 
 # говорит: Мусик
 ru: — А мы на чем сидеть будем? — спросила Мусик.
-en: 
+en: ‘And what are we going to sit on?’ asked Musik.
 
 # говорит: Инженер Брунс
 ru: — Купим другие.
-en: 
+en: ‘We’ll buy some others.’
 
 # говорит: Мусик
 ru: — Это за двадцать-то рублей?
-en: 
+en: ‘For twenty roubles, is it?’
 
 # говорит: Инженер Брунс
 ru: — За двадцать я, положим, не продам. Положим, не продам я и за двести… А за двести пятьдесят продам.
-en: 
+en: ‘For twenty, {let’s say|положим (let’s say — допустим, скажем)}, I won’t sell. {Let’s say|положим (let’s say — допустим, скажем)} I won’t sell for two hundred either… But for two hundred and fifty I will.’
 
 ru: Ответом послужил страшный удар головой о драцену.
-en: 
+en: The answer was a terrible blow of the head against the dracaena.
 
 # говорит: Инженер Брунс
 ru: — Ну, Мусик, это мне уже надоело.
-en: 
+en: ‘Well, Musik, {I’ve had enough of this|это мне уже надоело (have had enough — быть сытым по горло)}.’
 
 ru: Инженер решительно подошел к отцу Федору и стал диктовать ультиматум:
-en: 
+en: The engineer walked resolutely up to Father Fyodor and began to dictate an ultimatum:
 
 # говорит: Инженер Брунс
 ru: — Во-первых, отойдите от пальмы не менее чем на три шага; во-вторых, немедленно встаньте. В-третьих, мебель я продам за двести пятьдесят рублей, не меньше.
-en: 
+en: ‘Firstly, move away from the palm by no less than three paces; secondly, {get up|встаньте (get up — вставать)} immediately. Thirdly, I will sell the furniture for two hundred and fifty roubles, and no less.’
 
 # говорит: Отец Федор
 ru: — Не корысти ради, — пропел отец Федор, — а токмо во исполнение воли больной жены.
-en: 
+en: ‘{Not for the sake of lucre|«не корысти ради» — не ради наживы},’ intoned Father Fyodor, ‘but solely in fulfilment of the will of my sick wife.’
 
 # говорит: Инженер Брунс
 ru: — Ну, милый, моя жена тоже больна. Правда, Мусик, у тебя легкие не в порядке? Но я не требую на этом основании, чтобы вы… ну… продали мне, положим, ваш пиджак за тридцать копеек.
-en: 
+en: ‘Well, my dear man, my wife is ill too. Your lungs are not in order, are they, Musik? But I don’t demand on those grounds that you… well… sell me, {let’s say|положим (let’s say — допустим, скажем)}, your jacket for thirty kopecks.’
 
 # говорит: Отец Федор
 ru: — Возьмите даром! — воскликнул отец Федор.
-en: 
+en: ‘Take it {for nothing|даром (for nothing — даром, бесплатно)}!’ exclaimed Father Fyodor.
 
 ru: Инженер раздраженно махнул рукой и холодно сказал:
-en: 
+en: The engineer waved his hand irritably and said coldly:
 
 # говорит: Инженер Брунс
 ru: — Вы ваши шутки бросьте. Ни в какие рассуждения я больше не пускаюсь. Стулья оценены мною в двести пятьдесят рублей, и я не уступлю ни копейки.
-en: 
+en: ‘You can {drop your jokes|ваши шутки бросьте (drop — бросить, прекратить)}. I am not entering into any more discussions. The chairs {have been valued|оценены (value — оценивать)} by me at two hundred and fifty roubles, and I shall not {come down|уступлю (come down — снизить цену)} by a single kopeck.’
 
 # выбор игрока
 ru: — Пятьдесят
-en: 
+en: ‘Fifty’
 
 # выбор игрока
 ru: Согласиться на двести пятьдесят
-en: 
+en: Agree to two hundred and fifty
 
 # дописано для игры (не из романа)
 ru: Отец Федор раскрыл было рот, чтобы согласиться, но вспомнил, что таких денег у него нет.
-en: 
+en: Father Fyodor opened his mouth to agree, but remembered that he did not have that kind of money.
 
 # говорит: Отец Федор
 ru: — Пятьдесят, — предложил отец Федор.
-en: 
+en: ‘Fifty,’ offered Father Fyodor.
 
 # крылатая фраза (кусок строки)
 ru: Позови Багратиона.
-en: 
+en: Call Bagration.
 
 # заголовок записи в книжке
 ru: Багратион
-en: 
+en: Bagration
 
 # говорит: Инженер Брунс
 ru: — Мусик! — сказал инженер. — Позови Багратиона. Пусть проводит гражданина!
-en: 
+en: ‘Musik!’ said the engineer. ‘Call Bagration. Let him {see the citizen out|проводит гражданина (see out — проводить до выхода)}!’
 
 # говорит: Отец Федор
 ru: — Не корысти ради…
-en: 
+en: ‘{Not for the sake of lucre|«не корысти ради» — не ради наживы}…’
 
 # говорит: Инженер Брунс
 ru: — Багратион!
-en: 
+en: ‘Bagration!’
 
 ru: Отец Федор в страхе бежал,
-en: 
+en: Father Fyodor fled in terror,
 
 ru: а инженер пошел в столовую и сел за гусика.
-en: 
+en: and the engineer went into the {dining room|столовая} and sat down to his goosey.
 
 ru: Любимая птица произвела на Брунса благотворное действие.
-en: 
+en: The beloved bird had a beneficial effect on Bruns.
 
 ru: Он начал успокаиваться.
-en: 
+en: He began to {calm down|успокаиваться (calm down — успокоиться)}.
 
 # предмет для осмотра
 ru: Гусиная ножка
-en: 
+en: The goose leg
 
 ru: В тот момент, когда инженер, обмотав косточку папиросной бумагой, поднес гусиную ножку к розовому рту,
-en: 
+en: At the very moment when the engineer, having wrapped the bone in {tissue paper|папиросная бумага (тонкая, полупрозрачная)}, raised the goose leg to his pink mouth,
 
 ru: в окне появилось умоляющее лицо отца Федора.
-en: 
+en: the imploring face of Father Fyodor appeared at the window.
 
 # говорит: Отец Федор
 ru: — Не корысти ради, — сказал мягкий голос, — пятьдесят пять рублей.
-en: 
+en: ‘{Not for the sake of lucre|«не корысти ради» — не ради наживы},’ said a soft voice, ‘fifty-five roubles.’
 
 ru: Инженер, не оглядываясь, зарычал.
-en: 
+en: The engineer, without looking round, growled.
 
 ru: Отец Федор исчез.
-en: 
+en: Father Fyodor vanished.
 
 # выбор игрока
 ru: Осаждать дачу
-en: 
+en: Besiege the dacha
 
 # выбор игрока
 ru: Уйти и вернуться назавтра
-en: 
+en: Leave and {come back|вернуться (come back — возвращаться)} the next day
 
 # дописано для игры (не из романа)
 ru: Отец Федор отошел было от окна, но свечной заводик не давал ему покоя.
-en: 
+en: Father Fyodor moved away from the window, but the little candle factory gave him no peace.
 
 # дата и время
 ru: Зеленый Мыс · весь день
-en: 
+en: Green Cape · all day
 
 ru: Весь день потом фигура отца Федора мелькала во всех концах дачи.
-en: 
+en: All day long after that, the figure of Father Fyodor flitted about in every corner of the dacha grounds.
 
 ru: То выбегала она из тени криптомерий,
-en: 
+en: Now it would dart out of the shade of the cryptomerias,
 
 ru: то возникала она в мандариновой роще,
-en: 
+en: now it would appear in the mandarin grove,
 
 ru: то перелетала через черный двор и, трепеща,
-en: 
+en: now it would fly across the {back yard|чёрный двор (задний, хозяйственный)} and, trembling,
 
 ru: уносилась к Ботаническому саду.
-en: 
+en: {speed away|уносилась (speed — мчаться)} towards the Botanical Garden.
 
 # дата и время
 ru: Зеленый Мыс · к вечеру
-en: 
+en: Green Cape · towards evening
 
 ru: Инженер весь день призывал Мусика, жаловался на психа и на головную боль.
-en: 
+en: All day the engineer kept calling for Musik and complaining of the loony and of a headache.
 
 # дата и время
 ru: Зеленый Мыс · ночь
-en: 
+en: Green Cape · night
 
 ru: В наступившей тьме время от времени раздавался голос отца Федора.
-en: 
+en: In the darkness {that had fallen|наступившей (fall — наступать: о темноте, ночи)}, the voice of Father Fyodor rang out from time to time.
 
 # говорит: Отец Федор
 ru: — Сто тридцать восемь! — кричал он откуда-то с неба.
-en: 
+en: ‘A hundred and thirty-eight!’ he shouted from somewhere up in the sky.
 
 # заголовок записи в книжке
 ru: Дача Думбасова
-en: 
+en: Dumbasov’s dacha
 
 ru: А через минуту голос его приходил со стороны дачи Думбасова.
-en: 
+en: And a minute later his voice came from the direction of Dumbasov’s dacha.
 
 # говорит: Отец Федор
 ru: — Сто сорок один, — предлагал отец Федор, — не корысти ради, господин Брунс, а токмо…
-en: 
+en: ‘A hundred and forty-one,’ offered Father Fyodor, ‘{not for the sake of lucre|«не корысти ради» — не ради наживы}, Mr Bruns, but solely…’
 
 # выбор игрока
 ru: Сдаться: «Двести рублей!»
-en: 
+en: {Give in|сдаться (give in — уступить, сдаться)}: ‘Two hundred roubles!’
 
 # выбор игрока
 ru: Послать за милицией
-en: 
+en: Send for the militia
 
 # дописано для игры (не из романа)
 ru: Инженер подумал было о милиции, но милиция была в Батуме, а голос — под самыми окнами.
-en: 
+en: The engineer thought of the militia, but the militia was in Batum, and the voice was right under his windows.
 
 ru: Наконец инженер не выдержал, вышел на середину веранды и, вглядываясь в темноту, начал размеренно кричать:
-en: 
+en: At last the engineer could stand it no longer; he went out into the middle of the veranda and, peering into the darkness, began to shout in measured tones:
 
 # крылатая фраза (кусок строки)
 ru: Черт с вами! Двести рублей! Только отвяжитесь.
-en: 
+en: {The devil take you|«чёрт с вами!»}! Two hundred roubles! Only {leave me alone|отвяжитесь (leave alone — оставить в покое)}.
 
 # говорит: Инженер Брунс
 ru: — Черт с вами! Двести рублей! Только отвяжитесь.
-en: 
+en: ‘{The devil take you|«чёрт с вами!»}! Two hundred roubles! Only {leave me alone|отвяжитесь (leave alone — оставить в покое)}.’
 
 ru: Послышались шорох потревоженных бамбуков, тихий стон и удаляющиеся шаги.
-en: 
+en: There came the rustle of disturbed bamboos, a soft moan and receding footsteps.
 
 ru: Потом все смолкло.
-en: 
+en: Then all fell silent.
 
 ru: В заливе барахтались звезды.
-en: 
+en: Stars floundered in the bay.
 
 ru: Светляки догоняли отца Федора, кружились вокруг головы, обливая лицо его зеленоватым медицинским светом.
-en: 
+en: Fireflies overtook Father Fyodor and circled round his head, bathing his face in a greenish, medicinal light.
 
 # крылатая фраза (кусок строки)
 ru: Ну и гусики теперь пошли
-en: 
+en: {Well, the gooseys you get nowadays|«Ну и гусики теперь пошли»: «гусь» по-русски — ещё и ловкач, пройдоха («ну и гусь!»)}
 
 # говорит: Инженер Брунс
 ru: — Ну и гусики теперь пошли, — пробормотал инженер, входя в комнаты.
-en: 
+en: ‘{Well, the gooseys you get nowadays|«Ну и гусики теперь пошли»: «гусь» по-русски — ещё и ловкач, пройдоха («ну и гусь!»)},’ muttered the engineer, going indoors.
 
 # подпись места · заголовок записи в книжке
 ru: Приморское шоссе
-en: 
+en: The coast road
 
 # дата и время
 ru: Шоссе на Батум · поздний вечер
-en: 
+en: The road to Batum · late evening
 
 # подпись места
 ru: Шоссе на Батум
-en: 
+en: The road to Batum
 
 ru: Между тем отец Федор летел в последнем автобусе вдоль морского берега к Батуму.
-en: 
+en: Meanwhile Father Fyodor was speeding along the seashore towards Batum on the last bus.
 
 ru: Под самым боком, со звуком перелистываемой книги, набегал легкий прибой,
-en: 
+en: Right alongside, with the sound of the pages of a book being turned, a light surf came rolling in,
 
 ru: ветер ударял по лицу,
-en: 
+en: the wind struck him in the face,
 
 ru: и автомобильной сирене отвечало мяуканье шакалов.
-en: 
+en: and the {motor siren|автомобильная сирена} was answered by the miaowing of jackals.
 
 # дата и время
 ru: Батум · в этот же вечер
-en: 
+en: Batum · that same evening
 
 # заголовок записи в книжке
 ru: Матушка Катерина Александровна
 en: Katerina Alexandrovna, the priest’s wife
 
 ru: В этот же вечер отец Федор отправил в город N жене своей Катерине Александровне такую телеграмму:
-en: 
+en: That same evening Father Fyodor sent the following telegram to the town of N, to his wife Katerina Alexandrovna:
 
 # выбор игрока
 ru: Просить двести тридцать
-en: 
+en: Ask for two hundred and thirty
 
 # выбор игрока
 ru: Просить ровно двести
-en: 
+en: Ask for exactly two hundred
 
 # дописано для игры (не из романа)
 ru: Отец Федор вывел было «двести», но вспомнил про фургон и про дорогу и переправил.
-en: 
+en: Father Fyodor {wrote out|вывел (write out — выписать, написать полностью)} ‘two hundred’, but remembered the wagon and the journey, and corrected it.
 
 # заголовок записи в книжке
 ru: Телеграммы
-en: 
+en: Telegrams
 
 # вывеска/табличка: строки через « / »
 ru: Товар нашел вышли двести тридцать / телеграфом продай что хочешь Федя
-en: 
+en: Goods found send two hundred thirty / by telegraph sell anything you like Fedya
 
 # дата и время
 ru: Зеленый Мыс · два дня
-en: 
+en: Green Cape · two days
 
 ru: Два дня он восторженно слонялся у Брунсовой дачи, издали раскланивался с Мусиком и даже время от времени оглашал тропические дали криками:
-en: 
+en: For two days he {hung about|слонялся (hang about — слоняться, околачиваться)} the Bruns dacha in raptures, exchanged bows with Musik from afar and even, from time to time, filled the tropical distances with cries of:
 
 # крылатая фраза (кусок строки)
 ru: Не корысти ради, а токмо волею пославшей мя супруги!
-en: 
+en: {Not for the sake of lucre|«не корысти ради» — не ради наживы}, but solely by the will {of the spouse that sent me|«пославшей мя супруги» — на церковный лад (мя — «меня»)}!
 
 # говорит: Отец Федор
 ru: — Не корысти ради, а токмо волею пославшей мя супруги!
-en: 
+en: ‘{Not for the sake of lucre|«не корысти ради» — не ради наживы}, but solely by the will {of the spouse that sent me|«пославшей мя супруги» — на церковный лад (мя — «меня»)}!’
 
 # дата и время
 ru: Батум · третий день
-en: 
+en: Batum · the third day
 
 ru: На третий день деньги были получены с отчаянной телеграммой:
-en: 
+en: On the third day the money was received, together with a despairing telegram:
 
 # вывеска/табличка: строки через « / »
 ru: Продала все осталась без одной / копейки целую и жду Евстигнеев все / обедает Катя
-en: 
+en: Sold everything left without a single / kopeck kiss you and wait Yevstigneyev still / comes to dinner Katya
 
 ru: Отец Федор пересчитал деньги, истово перекрестился,
-en: 
+en: Father Fyodor counted the money, crossed himself devoutly,
 
 # выбор игрока
 ru: Нанять фургон
-en: 
+en: Hire a wagon
 
 # выбор игрока
 ru: Поехать за стульями на линейке
-en: 
+en: Go for the chairs in an {open carriage|«линейка» — длинный открытый экипаж: седоки сидят боком на продольной скамье}
 
 # дописано для игры (не из романа)
 ru: Отец Федор поглядел было на линейку, но двенадцать стульев на нее не поместились бы.
-en: 
+en: Father Fyodor {eyed|поглядел на (eye — разглядывать, оглядывать)} an {open carriage|«линейка» — длинный открытый экипаж: седоки сидят боком на продольной скамье}, but twelve chairs would never {have fitted on it|поместились бы на неё (fit — помещаться, влезать)}.
 
 # заголовок записи в книжке
 ru: Фургон
-en: 
+en: The wagon
 
 ru: нанял фургон и поехал на Зеленый Мыс.
-en: 
+en: hired a wagon and {set off|поехал (set off — отправиться)} for Green Cape.
 
 # дата и время
 ru: Шоссе на Зеленый Мыс · шторм
-en: 
+en: The road to Green Cape · storm
 
 # дата и время
 ru: Зеленый Мыс · шторм
-en: 
+en: Green Cape · storm
 
 # заголовок записи в книжке
 ru: Черное море
-en: 
+en: The Black Sea
 
 ru: Погода была сумрачная.
-en: 
+en: The weather was gloomy.
 
 ru: С турецкой границы ветер нагонял тучи.
-en: 
+en: The wind was driving clouds in from the Turkish border.
 
 ru: Чорох курился.
-en: 
+en: The Chorokh was steaming.
 
 ru: Голубая прослойка в небе все уменьшалась.
-en: 
+en: The streak of blue in the sky grew smaller and smaller.
 
 ru: Шторм доходил до семи баллов.
-en: 
+en: The storm was reaching {force seven|семь баллов (по шкале ветра Бофорта)}.
 
 ru: Было запрещено купаться и выходить в море на лодках.
-en: 
+en: Bathing and going out to sea in boats were forbidden.
 
 ru: Гул и гром стояли над Батумом.
-en: 
+en: A rumbling and a thundering hung over Batum.
 
 ru: Шторм тряс берега.
-en: 
+en: The storm shook the shores.
 
 # подпись места
 ru: Дача инженера Брунса
-en: 
+en: The dacha of Engineer Bruns
 
 # заголовок записи в книжке
 ru: Возница-аджарец
-en: 
+en: The Adjarian driver
 
 ru: Достигши дачи инженера Брунса, отец Федор велел вознице-аджарцу в башлыке подождать и отправился за мебелью.
-en: 
+en: On reaching the dacha of Engineer Bruns, Father Fyodor told the Adjarian driver in the bashlyk to wait and went to fetch the furniture.
 
 # выбор игрока
 ru: Попробовать выторговать
-en: 
+en: Try to haggle
 
 # выбор игрока
 ru: Молча отдать двести рублей
-en: 
+en: {Hand over|отдать (hand over — вручить, передать)} two hundred roubles without a word
 
 # дописано для игры (не из романа)
 ru: Отец Федор полез было за деньгами, но не удержался.
-en: 
+en: Father Fyodor reached for the money, but {could not help himself|не удержался (cannot help oneself — не удержаться)}.
 
 # говорит: Отец Федор
 ru: — Принес деньги я, — сказал отец Федор, — уступили бы малость.
-en: 
+en: ‘I’ve brought the money,’ said Father Fyodor. ‘You might {knock a little off|уступили бы малость (knock off — сбавить цену)}.’
 
 # говорит: Инженер Брунс
 ru: — Мусик, — застонал инженер, — я не могу больше.
-en: 
+en: ‘Musik,’ groaned the engineer, ‘I can’t bear any more.’
 
 # говорит: Отец Федор
 ru: — Да нет, я деньги принес, — заторопился отец Федор, — двести рублей, как вы говорили.
-en: 
+en: ‘No, no, I have brought the money,’ said Father Fyodor hurriedly, ‘two hundred roubles, as you said.’
 
 # говорит: Инженер Брунс
 ru: — Мусик! Возьми у него деньги! Дай ему стулья. И пусть сделает все это поскорее. У меня мигрень.
-en: 
+en: ‘Musik! Take the money from him! Give him the chairs. And let him get it all done as quickly as possible. I have a migraine.’
 
 ru: Цель всей жизни была достигнута.
-en: 
+en: The goal of his whole life had been attained.
 
 ru: Свечной заводик в Самаре сам лез в руки.
-en: 
+en: The little candle factory in Samara was falling into his hands {of its own accord|сам (of one’s own accord — по своей воле, сам)}.
 
 # крылатая фраза (кусок строки)
 ru: Брильянты сыпались в карманы, как семечки.
-en: 
+en: Diamonds were pouring into his pockets like sunflower seeds.
 
 ru: Двенадцать стульев один за другим были погружены в фургон.
-en: 
+en: The twelve chairs were loaded into the wagon one after another.
 
 # предмет для осмотра
 ru: Обивка стульев
-en: 
+en: The upholstery of the chairs
 
 ru: Они очень походили на воробьяниновские, с тою только разницей, что обивка их была не ситцевая, в цветочках, а репсовая, синяя, в розовую полосочку.
-en: 
+en: They closely resembled the Vorobyaninov chairs, with the sole difference that their upholstery was not flowered chintz but blue rep with thin pink stripes.
 
 ru: Нетерпение охватывало отца Федора.
-en: 
+en: Impatience was {taking hold of|охватывало (take hold of — охватывать, овладевать)} Father Fyodor.
 
 # предмет для осмотра
 ru: Под полою
-en: 
+en: Under the skirt of his blouse
 
 # заголовок записи в книжке
 ru: Топорик
-en: 
+en: The hatchet
 
 ru: Под полою у него за витой шнурок был заткнут топорик.
-en: 
+en: Under the skirt of his blouse a hatchet was tucked into the twisted cord.
 
 ru: Отец Федор сел рядом с кучером и, поминутно оглядываясь на стулья, выехал к Батуму.
-en: 
+en: Father Fyodor sat down beside the driver and, glancing back at the chairs every minute, {set off|выехал (set off — отправиться)} for Batum.
 
 # дата и время
 ru: Шоссе на Батум · шторм
-en: 
+en: The road to Batum · storm
 
 ru: Бодрые кони свезли отца Федора и его сокровища вниз, на шоссейную дорогу,
-en: 
+en: The lively horses carried Father Fyodor and his treasures down to the main road,
 
 # заголовок записи в книжке
 ru: Ресторанчик «Финал»
-en: 
+en: The little ‘Finale’ restaurant
 
 ru: мимо ресторанчика «Финал», по бамбуковым столам и беседкам которого гулял ветер,
-en: 
+en: past the little ‘Finale’ restaurant, over whose bamboo tables and arbours the wind was roaming,
 
 # заголовок записи в книжке
 ru: Туннель
-en: 
+en: The tunnel
 
 ru: мимо туннеля, проглатывавшего последние цистерны нефтяного маршрута,
-en: 
+en: past the tunnel that was swallowing the last {tank wagons|цистерны (железнодорожные)} of an oil train,
 
 # заголовок записи в книжке
 ru: Фотограф
-en: 
+en: The photographer
 
 ru: мимо фотографа, лишенного в этот хмурый денек обычной своей клиентуры,
-en: 
+en: past the photographer, deprived on that sullen day of his usual clientele,
 
 # предмет для осмотра
 ru: Вывеска у дороги
-en: 
+en: The roadside sign
 
 # заголовок записи в книжке
 ru: Батумский ботанический сад
-en: 
+en: The Batum Botanical Garden
 
 ru: мимо вывески «Батумский ботанический сад»
-en: 
+en: past the sign {reading|с надписью (a sign reading — вывеска с надписью)} ‘Batum Botanical Garden’
 
 ru: и повлекли не слишком быстро над самой линией прибоя.
-en: 
+en: and drew them along, {none too fast|не слишком быстро (none too — не очень-то)}, right above the line of the surf.
 
 # заголовок записи в книжке
 ru: Массивы
-en: 
+en: The concrete blocks
 
 ru: В том месте, где дорога соприкасалась с массивами, отца Федора обдавало солеными брызгами.
-en: 
+en: Where the road touched the {concrete blocks|«массивы» — громадные бетонные глыбы, которые защищают берег от волн}, Father Fyodor was drenched with salt spray.
 
 ru: Отбитые массивами от берега, волны оборачивались гейзерами, поднимались к небу и медленно опадали.
-en: 
+en: Beaten back from the shore by the blocks, the waves turned into geysers, rose up to the sky and slowly fell back.
 
 ru: Толчки и взрывы прибоя накаляли смятенный дух отца Федора.
-en: 
+en: The shocks and explosions of the surf inflamed Father Fyodor’s {troubled|смятенный (troubled — встревоженный)} spirit.
 
 # заголовок записи в книжке
 ru: Махинджаури
-en: 
+en: Makhinjauri
 
 ru: Лошади, борясь с ветром, медленно приближались к Махинджаури.
-en: 
+en: Struggling against the wind, the horses were slowly approaching Makhinjauri.
 
 ru: Куда хватал глаз, свистали и пучились мутные зеленые воды.
-en: 
+en: {As far as the eye could reach|куда хватал глаз}, the murky green waters whistled and swelled.
 
 ru: До самого Батума трепалась белая пена прибоя, словно подол нижней юбки, выбившейся из-под платья неряшливой дамочки.
-en: 
+en: All the way to Batum the white foam of the surf fluttered like the hem of a petticoat slipping out from under the dress of a slovenly little lady.
 
 # выбор игрока
 ru: — Стой!
-en: 
+en: ‘Stop!’
 
 # выбор игрока
 ru: Терпеть до самого Батума
-en: 
+en: {Hold out|терпеть, продержаться (hold out — выдержать)} all the way to Batum
 
 # дописано для игры (не из романа)
 ru: Отец Федор крепился было до Батума, но толчки прибоя гнали его с козел.
-en: 
+en: Father Fyodor tried to {hold firm|крепиться (hold firm — держаться стойко)} until Batum, but the shocks of the surf kept driving him off the {box|козлы — сиденье кучера}.
 
 # крылатая фраза (кусок строки)
 ru: Стой, мусульманин!
-en: 
+en: Stop, Mussulman!
 
 # говорит: Отец Федор
 ru: — Стой! — закричал вдруг отец Федор вознице. — Стой, мусульманин!
-en: 
+en: ‘Stop!’ Father Fyodor suddenly shouted to the driver. ‘Stop, Mussulman!’
 
 ru: И он, дрожа и спотыкаясь, стал выгружать стулья на пустынный берег.
-en: 
+en: And, trembling and stumbling, he began to unload the chairs onto the deserted shore.
 
 ru: Равнодушный аджарец получил свою пятерку, хлестнул по лошадям и уехал.
-en: 
+en: The indifferent Adjarian received his fiver, lashed the horses and {drove away|уехал (drive away — уехать)}.
 
 ru: А отец Федор, убедившись, что вокруг никого нет, стащил стулья с обрыва на небольшой, сухой еще кусок пляжа и вынул топорик.
-en: 
+en: And Father Fyodor, having {made sure|убедился (make sure — удостовериться)} that there was nobody about, dragged the chairs down the bluff onto a small, still dry patch of beach and {took out|вынул (take out — вынимать)} his hatchet.
 
 ru: Минуту он находился в сомнении, не знал, с какого стула начать.
-en: 
+en: For a minute he was in doubt, not knowing which chair to begin with.
 
 # выбор игрока
 ru: С третьего
-en: 
+en: Start with the third
 
 # выбор игрока
 ru: С первого с краю
-en: 
+en: Start with the first one at the end
 
 # дописано для игры (не из романа)
 ru: Отец Федор занес было топорик над первым стулом, но, словно лунатик, двинулся дальше.
-en: 
+en: Father Fyodor raised the hatchet over the first chair, but, like a sleepwalker, moved on.
 
 # выбор игрока
 ru: С последнего
-en: 
+en: Start with the last
 
 # дописано для игры (не из романа)
 ru: Отец Федор шагнул было к последнему стулу, но, словно лунатик, повернул назад.
-en: 
+en: Father Fyodor took a step towards the last chair, but, like a sleepwalker, turned back.
 
 ru: Потом, словно лунатик, подошел к третьему стулу и зверски ударил топориком по спинке.
-en: 
+en: Then, like a sleepwalker, he went up to the third chair and struck its back savagely with the hatchet.
 
 ru: Стул опрокинулся, не повредившись.
-en: 
+en: The chair toppled over without being damaged.
 
 # крылатая фраза (кусок строки)
 ru: Я т-тебе покажу!
-en: 
+en: {I’ll show y-you|«Я т-тебе покажу!» — угроза, с заиканием от ярости}!
 
 # говорит: Отец Федор
 ru: — Ага! — крикнул отец Федор. — Я т-тебе покажу!
-en: 
+en: ‘Aha!’ cried Father Fyodor. ‘{I’ll show y-you|«Я т-тебе покажу!» — угроза, с заиканием от ярости}!’
 
 ru: И он бросился на стул, как на живую тварь.
-en: 
+en: And he hurled himself at the chair {as though|как будто} it were a living creature.
 
 ru: Вмиг стул был изрублен в капусту.
-en: 
+en: {In a trice|вмиг (in a trice — в мгновение ока)} the chair had been {chopped to matchwood|«изрублен в капусту» (matchwood — щепа, «спичечное дерево»)}.
 
 ru: Отец Федор не слышал ударов топора о дерево, о репс и о пружины.
-en: 
+en: Father Fyodor did not hear the blows of the axe on the wood, on the rep and on the springs.
 
 ru: В могучем реве шторма глохли, как в войлоке, все посторонние звуки.
-en: 
+en: In the mighty roar of the storm all extraneous sounds were deadened, {as if|как будто} wrapped in felt.
 
 # говорит: Отец Федор
 ru: — Ага! Ага! Ага! — приговаривал отец Федор, рубя сплеча.
-en: 
+en: ‘Aha! Aha! Aha!’ Father Fyodor kept saying as he {hacked away from the shoulder|рубил сплеча (hack away — рубить что есть силы)}.
 
 ru: Стулья выходили из строя один за другим.
-en: 
+en: The chairs {went out of action|выходили из строя (out of action — не в строю, неисправный)} one after another.
 
 ru: Ярость отца Федора все увеличивалась.
-en: 
+en: Father Fyodor’s fury kept growing.
 
 ru: Увеличивался и шторм.
-en: 
+en: The storm was growing too.
 
 ru: Иные волны добирались до самых ног отца Федора.
-en: 
+en: Some of the waves reached the very feet of Father Fyodor.
 
 ru: От Батума до Синопа стоял великий шум.
-en: 
+en: From Batum to Sinope there was a great uproar.
 
 ru: Море бесилось и срывало свое бешенство на каждом суденышке.
-en: 
+en: The sea raged and vented its fury on every little vessel.
 
 # заголовок записи в книжке
 ru: Пароход «Ленин»
-en: 
+en: The steamer ‘Lenin’
 
 ru: Пароход «Ленин», чадя двумя своими трубами и тяжело оседая на корму, подходил к Новороссийску.
-en: 
+en: The steamer ‘Lenin’, {belching smoke|чадя (belch — извергать: дым, пламя)} from both its funnels and settling heavily {by the stern|на корму (stern — корма)}, was approaching Novorossiysk.
 
 ru: Шторм вертелся в Черном море, выбрасывая тысячетонные валы на берега Трапезунда, Ялты, Одессы и Констанцы.
-en: 
+en: The storm whirled about the Black Sea, hurling thousand-ton breakers onto the shores of Trebizond, Yalta, Odessa and Constanta.
 
 ru: За тишиной Босфора и Дарданелл гремело Средиземное море.
-en: 
+en: Beyond the calm of the Bosphorus and the Dardanelles, the Mediterranean thundered.
 
 ru: За Гибралтарским проливом бился о Европу Атлантический океан.
-en: 
+en: Beyond the Strait of Gibraltar the Atlantic Ocean pounded against Europe.
 
 # крылатая фраза (кусок строки)
 ru: Сердитая вода опоясывала земной шар.
-en: 
+en: Angry water girdled the globe.
 
 # заголовок записи в книжке
 ru: Гора ножек, спинок и пружин
-en: 
+en: A mountain of legs, {backs|спинки (стульев)} and springs
 
 ru: А на батумском берегу стоял отец Федор и, обливаясь потом, разрубал последний стул.
-en: 
+en: And on the Batum shore stood Father Fyodor, streaming with sweat, hacking apart the last chair.
 
 ru: Через минуту все было кончено.
-en: 
+en: A minute later it was all over.
 
 ru: Отчаяние охватило отца Федора.
-en: 
+en: Despair seized Father Fyodor.
 
 # предмет для осмотра
 ru: Гора обломков
-en: 
+en: The heap of wreckage
 
 ru: Бросив остолбенелый взгляд на навороченную им гору ножек, спинок и пружин, он отступил.
-en: 
+en: Casting a dumbfounded look at the mountain of legs, {backs|спинки (стульев)} and springs that he had heaped up, he stepped back.
 
 # выбор игрока
 ru: Бежать от воды
-en: 
+en: Run from the water
 
 # выбор игрока
 ru: Перебрать обломки еще раз
-en: 
+en: {Go through|перебрать (go through — перебирать, просматривать)} the wreckage once more
 
 # дописано для игры (не из романа)
 ru: Отец Федор нагнулся было к обломкам, но вода уже шла на него.
-en: 
+en: Father Fyodor {bent down|нагнулся (bend down — нагибаться)} towards the wreckage, but the water was already advancing on him.
 
 ru: Вода схватила его за ноги.
-en: 
+en: The water seized him by the legs.
 
 ru: Он рванулся вперед и, вымокший, бросился на шоссе.
-en: 
+en: He lunged forward and, soaked through, rushed up onto the road.
 
 ru: Большая волна грянулась о то место, где только что стоял отец Федор, и, катясь назад, увлекла с собою весь искалеченный гарнитур генеральши Поповой.
-en: 
+en: A great wave crashed down on the spot where Father Fyodor had just been standing and, rolling back, carried away with it the whole mutilated suite of Madame Popova, the general’s wife.
 
 ru: Отец Федор уже не видел этого.
-en: 
+en: Father Fyodor no longer saw it.
 
 ru: Он брел по шоссе, согнувшись и прижимая к груди мокрый кулак.
-en: 
+en: He was trudging along the road, hunched over and pressing a wet fist to his chest.
 
 # дата и время
 ru: Батум · вечер того же дня
-en: 
+en: Batum · the evening of the same day
 
 ru: Он вошел в Батум, сослепу ничего не видя вокруг.
-en: 
+en: He walked into Batum blindly, seeing nothing around him.
 
 ru: Положение его было самое ужасное.
-en: 
+en: His situation was as dreadful as it could be.
 
 ru: За пять тысяч километров от дома, с двадцатью рублями в кармане, доехать в родной город было положительно невозможно.
-en: 
+en: Five thousand kilometres from home, with twenty roubles in his pocket, it was positively impossible to {get back|вернуться (get back — возвращаться)} to his native town.
 
 # заголовок записи в книжке
 ru: Турецкий базар
-en: 
+en: The Turkish bazaar
 
 ru: Отец Федор миновал турецкий базар, на котором ему идеальным шепотом советовали купить пудру Коти, шелковые чулки и необандероленный сухумский табак,
-en: 
+en: Father Fyodor passed the Turkish bazaar, where, in perfect whispers, he was advised to buy Coty face powder, silk stockings and Sukhum tobacco {without excise bands|«необандероленный» — без бандероли, акцизной ленты: контрабандный},
 
 # заголовок записи в книжке
 ru: Носильщики
-en: 
+en: The porters
 
 ru: потащился к вокзалу и затерялся в толпе носильщиков.
-en: 
+en: dragged himself to the railway station and was lost in a crowd of porters.
