@@ -54,10 +54,10 @@ en: Ippolit Matveyevich was looking out of the window.
 
 # заголовок записи в книжке
 ru: Гербовая карета
-en: A carriage with a coat of arms
+en: A carriage with a {coat of arms|герб}
 
 ru: Там, по кривым переулкам, мимо крошечных московских садов, проносилась гербовая карета.
-en: There, along the crooked lanes, past tiny Moscow gardens, a carriage with a coat of arms was sweeping by.
+en: There, along the crooked lanes, past tiny Moscow gardens, a carriage with a {coat of arms|герб} was sweeping by.
 
 # предмет для осмотра
 ru: Черный лак
@@ -77,7 +77,7 @@ ru: Дощатые стенки
 en: Plank sides
 
 ru: Карета несла на себе герб МКХ, предназначалась для перевозки мусора, и ее дощатые стенки ничего не отражали.
-en: The carriage bore the coat of arms of {Moscow Municipal Services|МКХ — Московское коммунальное хозяйство}, was intended for carting away rubbish, and its plank sides reflected nothing.
+en: The carriage bore the {coat of arms|герб} of {Moscow Municipal Services|МКХ — Московское коммунальное хозяйство}, was intended for carting away rubbish, and its plank sides reflected nothing.
 
 # заголовок записи в книжке
 ru: Граф Алексей Буланов
@@ -96,7 +96,7 @@ en: Hail the coachman
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич открыл было рот, но старик на козлах был ему незнаком, и окликать его было не о чем.
-en: Ippolit Matveyevich opened his mouth, but the old man on the box was a stranger to him, and there was nothing to hail him about.
+en: Ippolit Matveyevich opened his mouth, but the old man {on the box|на козлах} was a stranger to him, and there was nothing to hail him about.
 
 ru: Если бы Ипполит Матвеевич знал, что кучер не кто иной, как граф Алексей Буланов, знаменитый гусар-схимник,
 en: Had Ippolit Matveyevich known that the coachman was {none other than|не кто иной, как} Count Alexei Bulanov, the famous {hussar turned hermit|«гусар-схимник» — гусар, принявший схиму, высший монашеский обет},
@@ -108,7 +108,7 @@ ru: Граф Алексей Буланов был сильно озабочен.
 en: Count Alexei Bulanov was greatly preoccupied.
 
 ru: Нахлестывая лошадей, он грустно размышлял о бюрократизме, разъедающем ассенизационный подотдел, из-за которого графу вот уже полгода как не выдавали положенного по гендоговору спецфартука.
-en: Whipping up the horses, he was sadly pondering the bureaucratism that was eating away at the {sewage-disposal|«ассенизационный» — по вывозу нечистот} subsection, on account of which the count had for six months now not been issued the {regulation apron|«спецфартук» — рабочий фартук, положенная спецодежда} due to him under the {general agreement|«гендоговор» — генеральный (коллективный) договор профсоюза с нанимателем}.
+en: Whipping up the horses, he was sadly pondering the bureaucratism that was eating away at the {sewage-disposal|«ассенизационный» — по вывозу нечистот} subsection, {on account of|из-за (on account of — по причине)} which the count had for six months now not been issued the {regulation apron|«спецфартук» — рабочий фартук, положенная спецодежда} due to him under the {general agreement|«гендоговор» — генеральный (коллективный) договор профсоюза с нанимателем}.
 
 # крылатая фраза (кусок строки)
 ru: Киса
@@ -156,7 +156,7 @@ en: Look at his back
 
 # выбор игрока
 ru: Отговориться жарой
-en: Plead the heat
+en: {Plead the heat|отговориться жарой (plead — ссылаться на)}
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич протер было пенсне, отговариваясь жарой, но Остап уже стягивал рубашку.
@@ -205,7 +205,7 @@ en: ‘I have no further questions. It’s all clear. That cursed pen!
 
 # говорит: Остап Бендер
 ru: Видите, Киса, как я страдаю, каким опасностям подвергаюсь из-за ваших стульев.
-en: ‘You see, Kisa, how I suffer, what dangers I expose myself to on account of your chairs.
+en: ‘You see, Kisa, how I suffer, what dangers I expose myself to {on account of|из-за (on account of — по причине)} your chairs.
 
 # заголовок записи в книжке
 ru: Красная ручка с пером № 86
@@ -257,7 +257,7 @@ en: ‘Now me — that’s another matter! I’ve got the widow’s chair to my 
 
 # говорит: Остап Бендер
 ru: Изнуренковский стул в конечном итоге сделал я! В редакцию и к Ляпису я ходил!
-en: ‘In the end it was I who pulled off the Iznurenkov chair! It was I who went to the editorial office and to Lyapis’s!
+en: ‘In the end it was I who {pulled off|провернул, успешно провёл (pull off — провернуть дело)} the Iznurenkov chair! It was I who went to the editorial office and to Lyapis’s!
 
 # говорит: Остап Бендер
 ru: И только один-единственный стул вы довели до победного конца, да и то при помощи нашего священного врага — архиепископа.
@@ -292,7 +292,7 @@ en: A decision had to be made: whether to stay in Moscow to search for the chair
 
 # выбор игрока
 ru: Склониться к поездке с труппой
-en: Lean towards going with the troupe
+en: {Lean towards|склониться к (lean towards — склоняться к)} going with the troupe
 
 # выбор игрока
 ru: Остаться в Москве — искать пропавший стул
@@ -300,10 +300,10 @@ en: Stay in Moscow — search for the missing chair
 
 # дописано для игры (не из романа)
 ru: Остап прикинул было, как будет рыться в товарном дворе, но четыре верных стула перевешивали один пропавший.
-en: Ostap began to work out how he would rummage about the goods yard, but four sure chairs outweighed a single lost one.
+en: Ostap began to {work out|прикидывать, рассчитывать (work out — продумать, вычислить)} how he would rummage about the goods yard, but four sure chairs outweighed a single lost one.
 
 ru: Остап склонялся к последнему.
-en: Ostap was inclined towards the latter.
+en: Ostap {was inclined towards|склонялся к (be inclined — быть склонным)} the latter.
 
 # говорит: Остап Бендер
 ru: — А то, может быть, разделимся? — спросил Остап. — Я поеду с театром, а вы оставайтесь и проследите за стулом в товарном дворе.
@@ -346,11 +346,11 @@ en: ‘If the chairs are still there and haven’t been sold off to pay debts to
 
 # крылатая фраза (кусок строки)
 ru: Приближается финита-ля-комедия
-en: {Finita la commedia|«финита ля комедия» (итал. finita la commedia) — «комедия окончена»} is drawing near
+en: {Finita la commedia|«финита ля комедия» (итал. finita la commedia) — «комедия окончена»} {is drawing near|приближается (draw near — приближаться)}
 
 # говорит: Остап Бендер
 ru: Помните, Воробьянинов, наступает последний акт комедии «Сокровище моей тещи». Приближается финита-ля-комедия, Воробьянинов!
-en: ‘Remember, Vorobyaninov, the last act of the comedy “{My Mother-in-Law’s Treasure|«Сокровище моей тёщи»}” is beginning. {Finita la commedia|«финита ля комедия» (итал. finita la commedia) — «комедия окончена»} is drawing near, Vorobyaninov!
+en: ‘Remember, Vorobyaninov, the last act of the comedy “{My Mother-in-Law’s Treasure|«Сокровище моей тёщи»}” is beginning. {Finita la commedia|«финита ля комедия» (итал. finita la commedia) — «комедия окончена»} {is drawing near|приближается (draw near — приближаться)}, Vorobyaninov!
 
 # крылатая фраза (кусок строки)
 ru: Не дышите, мой старый друг! Равнение на рампу!
@@ -358,7 +358,7 @@ en: ‘Don’t breathe, my old friend! {Eyes to the footlights|«Равнени�
 
 # говорит: Остап Бендер
 ru: О, моя молодость! О, запах кулис! Сколько воспоминаний! Сколько интриг! Сколько таланту я показал в свое время в роли Гамлета!
-en: ‘Oh, my youth! Oh, the {smell of the wings|«запах кулис» — дух театра (wings — и «крылья», и «кулисы»)}! So many memories! So many intrigues! What talent I displayed in my day in the role of Hamlet!
+en: ‘Oh, my youth! Oh, the {smell of the wings|«запах кулис» — дух театра (wings — и «крылья», и «кулисы»)}! So many memories! So many intrigues! What talent I displayed {in my day|в своё время} in the role of Hamlet!
 
 # крылатая фраза (кусок строки)
 ru: Одним словом, заседание продолжается!
@@ -394,7 +394,7 @@ ru: На глазах у всех погибала весна.
 en: Spring was perishing before everyone’s eyes.
 
 ru: Пыль гнала ее с площадей, жаркий ветерок оттеснял ее в переулок.
-en: The dust drove her out of the squares, the hot breeze pushed her back into the lanes.
+en: The dust {drove her out|гнала её (drive out — выгонять)} of the squares, the hot breeze pushed her back into the lanes.
 
 ru: Там старушки приголубливали красавицу и пили с ней чай во двориках, за круглыми столами.
 en: There little old women petted the beauty and drank tea with her in little courtyards, at round tables.
@@ -410,7 +410,7 @@ ru: А ей так хотелось к памятнику Пушкина,
 en: And how she longed to get to the Pushkin monument,
 
 ru: где уже прогуливались молодые люди в пестреньких кепках, брюках-дудочках, галстуках «собачья радость» и ботиночках «джимми».
-en: where young men were already strolling about in loud little caps, {drainpipe trousers|«брюки-дудочки» — узкие брюки (drainpipe — водосточная труба)}, ‘{dog’s delight|«собачья радость» — так звали пёстрые дешёвые галстуки}’ ties and little ‘{Jimmy|«джимми» — модные в 1920-е узконосые ботинки}’ shoes.
+en: where young men were already strolling about in {loud|пёстрый, кричащий (о расцветке; букв. «громкий»)} little caps, {drainpipe trousers|«брюки-дудочки» — узкие брюки (drainpipe — водосточная труба)}, ‘{dog’s delight|«собачья радость» — шутливое название модных в 1920-е галстуков}’ ties and little ‘{Jimmy|«джимми» — модные в 1920-е узконосые ботинки}’ shoes.
 
 # заголовок записи в книжке
 ru: Девушки, осыпанные лиловой пудрой
@@ -472,7 +472,7 @@ en: Buy a shashlik
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич потянулся было к мангалу, но Остап взял его под руку: в театр опаздывать было нельзя.
-en: Ippolit Matveyevich was drawn towards the brazier, but Ostap took him by the arm: being late for the theatre was out of the question.
+en: Ippolit Matveyevich was drawn towards the brazier, but Ostap took him by the arm: being late for the theatre was {out of the question|исключено, об этом не может быть и речи}.
 
 ru: Горячий и пронзительный дым восходил к светленькому небу.
 en: Hot, pungent smoke rose towards the bright little sky.
@@ -499,7 +499,7 @@ en: The friends stepped into the echoing entrance hall of the Columbus Theatre.
 
 # выбор игрока
 ru: Броситься к кассе
-en: Rush to the box office
+en: Rush to the {box office|театральная касса}
 
 # выбор игрока
 ru: Держаться за Остапом
@@ -507,10 +507,10 @@ en: Keep close behind Ostap
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич шагнул было за Остапом, но увидел окошечко кассы и не утерпел.
-en: Ippolit Matveyevich took a step after Ostap, but he caught sight of the box-office window and could not resist.
+en: Ippolit Matveyevich took a step after Ostap, but he caught sight of the {box-office window|окошечко театральной кассы} and could not resist.
 
 ru: Воробьянинов бросился к кассе и прочел расценку на места.
-en: Vorobyaninov rushed to the box office and read the list of seat prices.
+en: Vorobyaninov rushed to the {box office|театральная касса} and read the list of seat prices.
 
 # предмет для осмотра
 ru: Расценка на места
@@ -522,7 +522,7 @@ en: ‘All the same,’ he said, ‘it’s very dear. Row sixteen — three roub
 
 # говорит: Остап Бендер
 ru: — Как я не люблю, — заметил Остап, — этих мещан, провинциальных простофиль! Куда вы полезли? Разве вы не видите, что это касса?
-en: ‘How I dislike,’ remarked Ostap, ‘these philistines, these provincial simpletons! Where do you think you’re going? Can’t you see that this is the box office?’
+en: ‘How I dislike,’ remarked Ostap, ‘these philistines, these provincial simpletons! Where do you think you’re going? Can’t you see that this is the {box office|театральная касса}?’
 
 # говорит: Ипполит Матвеевич
 ru: — Ну а куда же? Ведь без билета не пустят!
@@ -538,18 +538,18 @@ en: ‘Kisa, you’re a {vulgarian|«пошляк» — человек пошл�
 
 # говорит: Остап Бендер
 ru: В каждом благоустроенном театре есть два окошечка.
-en: ‘In every well-appointed theatre there are two little windows.
+en: ‘In every {well-appointed|благоустроенный, хорошо оборудованный} theatre there are two little windows.
 
 # крылатая фраза (кусок строки)
 ru: В окошечко кассы обращаются только влюбленные и богатые наследники.
-en: ‘Only lovers and rich heirs apply at the box-office window.
+en: ‘Only lovers and rich heirs apply at the {box-office window|окошечко театральной кассы}.
 
 # говорит: Остап Бендер
 ru: Остальные граждане (их, как можете заметить, подавляющее большинство) обращаются непосредственно в окошечко администратора.
 en: ‘All the other citizens (and they, as you may observe, are the overwhelming majority) apply directly at the manager’s window.’
 
 ru: И действительно, перед окошечком кассы стояло человек пять скромно одетых людей.
-en: And indeed, in front of the box-office window stood some five modestly dressed people.
+en: And indeed, in front of the {box-office window|окошечко театральной кассы} stood some five modestly dressed people.
 
 ru: Возможно, это были богатые наследники или влюбленные.
 en: Possibly they were rich heirs or lovers.
@@ -559,13 +559,13 @@ ru: Цветная очередь
 en: A colourful queue
 
 ru: Зато у окошечка администратора господствовало оживление.
-en: At the manager’s window, on the other hand, animation reigned.
+en: At the manager’s window, {on the other hand|зато; с другой стороны}, animation reigned.
 
 ru: Там стояла цветная очередь.
 en: A colourful queue stood there.
 
 ru: Молодые люди, в фасонных пиджаках и брюках того покроя, который провинциалу может только присниться,
-en: Young men in stylish jackets and trousers of a cut that a provincial can only dream of,
+en: Young men in stylish jackets and trousers {of a cut|такого покроя (cut — покрой)} that a provincial can only dream of,
 
 # предмет для осмотра
 ru: Записочки
@@ -586,7 +586,7 @@ en: Push through to the manager’s window
 
 # выбор игрока
 ru: Встать в очередь к кассе
-en: Queue at the box office
+en: Queue at the {box office|театральная касса}
 
 # дописано для игры (не из романа)
 ru: Остап постоял было за скромно одетыми людьми, но влюбленным и богатым наследникам он себя не числил.
@@ -621,7 +621,7 @@ en: ‘Quick,’ he shouted to Ostap, ‘your bit of paper!’
 
 # говорит: Остап Бендер
 ru: — Два места, — сказал Остап тихо, — в партере.
-en: ‘Two seats,’ said Ostap quietly, ‘in the stalls.’
+en: ‘Two seats,’ said Ostap quietly, ‘in the {stalls|партер (брит.; stalls — и «ларьки», и кресла партера)}.’
 
 # говорит: Яков Менелаевич
 ru: — Кому?
@@ -664,7 +664,7 @@ en: But the stranger’s gaze was so pure, so clear, that the manager’s hand {
 
 # говорит: Яков Менелаевич
 ru: — Ходят всякие, — сказал администратор, пожимая плечами, — кто их знает, кто они такие!
-en: ‘All sorts turn up,’ said the manager, shrugging his shoulders, ‘who knows who they are!
+en: ‘All sorts {turn up|являются, приходят (turn up — появляться)},’ said the manager, shrugging his shoulders, ‘who knows who they are!
 
 # говорит: Яков Менелаевич
 ru: Может быть, он из Наркомпроса? Кажется, я его видел в Наркомпросе. Где я его видел?
@@ -674,7 +674,7 @@ ru: И, машинально выдавая пропуска счастливы�
 en: And, mechanically handing out passes to the happy theatre- and film critics, the subdued Yakov Menelayevich went on trying to remember where he had seen those pure eyes.
 
 ru: Когда все пропуска были выданы и в фойе уменьшили свет, Яков Менелаевич вспомнил:
-en: When all the passes had been handed out and the lights in the foyer were dimmed, Yakov Menelayevich remembered:
+en: When all the passes had been handed out and {the lights|свет (lights — огни, освещение)} in the foyer were dimmed, Yakov Menelayevich remembered:
 
 ru: эти чистые глаза, этот уверенный взгляд он видел в Таганской тюрьме в 1922 году, когда и сам сидел там по пустяковому делу.
 en: he had seen those pure eyes, that confident gaze in Taganka Prison in 1922, when he himself had been {doing time|сидел (do time — отбывать срок)} there over some trifling matter.
@@ -694,14 +694,14 @@ ru: Остапу понравилось музыкальное вступлен�
 en: Ostap liked the musical introduction, performed by the musicians on bottles, Esmarch enema cans, saxophones and big regimental drums.
 
 ru: Свистнула флейта, и занавес, навевая прохладу, расступился.
-en: A flute whistled, and the curtain, wafting coolness, parted.
+en: A flute whistled, and the curtain, wafting coolness, {parted|раздвинулся, расступился (part — расходиться в стороны)}.
 
 # заголовок записи в книжке · предмет для осмотра
 ru: Вещественное оформление
-en: Material design
+en: {Material design|«вещественное оформление» — декорации и бутафория спектакля}
 
 ru: К удивлению Воробьянинова, привыкшего к классической интерпретации «Женитьбы», Подколесина на сцене не было.
-en: To the surprise of Vorobyaninov, who was used to the classical interpretation of ‘The Marriage’, Podkolesin was not on the stage.
+en: To the surprise of Vorobyaninov, who {was used to|привык к (be used to — привыкнуть к)} the classical interpretation of ‘The Marriage’, Podkolesin was not on the stage.
 
 # заголовок записи в книжке
 ru: Подколесин
@@ -728,10 +728,10 @@ ru: Степан
 en: Stepan
 
 ru: Подколесин был наряжен в камергерский мундир.
-en: Podkolesin was got up in a {chamberlain’s uniform|камергерский мундир (chamberlain — «камергер»; так же пишется и фамилия Чемберлена)}.
+en: Podkolesin {was got up in|был наряжен в (get up — наряжать)} a {chamberlain’s uniform|камергерский мундир (chamberlain — «камергер»; так же пишется и фамилия Чемберлена)}.
 
 ru: Разогнав дамочек словами, которые в пьесе не значились, Подколесин возопил:
-en: Having dispersed the little ladies with words that did not appear in the play, Podkolesin bellowed:
+en: Having dispersed the little ladies with words that did not appear in the {play|пьеса}, Podkolesin bellowed:
 
 # говорит: Подколесин
 ru: — Степа-ан!
@@ -763,7 +763,7 @@ ru: — Очевидно, я Чемберлена испужался, — отв
 en: ‘Evidently I got {afeared|«испужался» — простонародное «испугался» (afeared — диал. «напуганный»)} of Chamberlain,’ replied Stepan, scratching the skin.
 
 ru: Чувствовалось, что Степан оттеснит Подколесина и станет главным персонажем осовремененной пьесы.
-en: One sensed that Stepan would push Podkolesin aside and become the main character of the modernised play.
+en: One sensed that Stepan would push Podkolesin aside and become the main character of the modernised {play|пьеса}.
 
 # говорит: Подколесин
 ru: — Ну что, шьет портной сюртук?
@@ -811,24 +811,24 @@ ru: — Портной спрашивал, не хочет ли, мол, бар�
 en: ‘The tailor asked whether the master might be wanting to pay {maintenance|«алименты» — деньги на содержание бывшей жены и детей}.’
 
 ru: После этого свет погас, и публика затопала ногами.
-en: After this the lights went out, and the audience began stamping its feet.
+en: After this {the lights went out|свет погас (go out — гаснуть; lights — огни, свет)}, and the audience began stamping its feet.
 
 ru: Топала она до тех пор, покуда со сцены не послышался голос Подколесина:
 en: It went on stamping until the voice of Podkolesin was heard from the stage:
 
 # крылатая фраза (кусок строки)
 ru: Свет потушили нарочно, по ходу действия.
-en: The lights were put out on purpose, as part of the action.
+en: {The lights were put out|свет потушили (put out — гасить; lights — огни, свет)} on purpose, as part of the action.
 
 # говорит: Подколесин
 ru: — Граждане! Не волнуйтесь! Свет потушили нарочно, по ходу действия. Этого требует вещественное оформление.
-en: ‘Citizens! Don’t be alarmed! The lights were put out on purpose, as part of the action. The material design requires it.’
+en: ‘Citizens! Don’t be alarmed! {The lights were put out|свет потушили (put out — гасить; lights — огни, свет)} on purpose, as part of the action. The material design requires it.’
 
 ru: Публика покорилась.
 en: The audience submitted.
 
 ru: Свет так и не зажигался до конца акта.
-en: The lights did not come on again until the end of the act.
+en: {The lights did not come on|свет не зажигался (come on — загораться, включаться)} again until the end of the act.
 
 ru: В полной темноте гремели барабаны.
 en: In total darkness the drums thundered.
@@ -887,7 +887,7 @@ en: {Hydraulic press|гидравлический пресс}
 
 # вывеска/табличка: строки через « / »
 ru: Афиша набрана, сверстана и отпечатана / в школе ФЗУ КРУЛТ
-en: Playbill typeset, laid out and printed / at the {FZU|ФЗУ — фабрично-заводское ученичество: школа рабочих профессий} school of KRULT
+en: Playbill typeset, {laid out|свёрстана (lay out — сверстать: разместить набор на полосе)} and printed / at the {FZU|ФЗУ — фабрично-заводское ученичество: школа рабочих профессий} school of KRULT
 
 # выбор игрока
 ru: Робко спросить, нравится ли
@@ -925,7 +925,7 @@ ru: Четыре стула театра Колумба
 en: The four chairs of the Columbus Theatre
 
 ru: В начале же второго акта все четыре стула были вынесены на сцену неграми в цилиндрах.
-en: At the very beginning of the second act all four chairs were carried onto the stage by Black men in top hats.
+en: At the very beginning of the second act all four chairs were carried onto the stage by Black men in {top hats|цилиндры}.
 
 ru: Сцена сватовства вызвала наибольший интерес зрительного зала.
 en: The matchmaking scene aroused the greatest interest in the auditorium.
@@ -941,7 +941,7 @@ ru: страшный оркестр X. Иванова произвел тако�
 en: X. Ivanov’s terrible orchestra raised such a din that this alone ought to have made Agafya Tikhonovna fall into the audience.
 
 ru: Однако Агафья держалась на сцене прекрасно.
-en: Agafya, however, carried herself splendidly on stage.
+en: Agafya, however, {carried herself|держалась (carry oneself — держаться, вести себя)} splendidly on stage.
 
 ru: Она была в трико телесного цвета и мужском котелке.
 en: She was wearing {flesh-coloured|телесного цвета} tights and a man’s bowler hat.
@@ -963,7 +963,7 @@ ru: Одновременно с этим все негры, Подколесин
 en: At the same moment all the Black men, Podkolesin, Kochkaryov in ballet tutus and the matchmaker in a tram driver’s uniform turned a back somersault.
 
 ru: Затем все отдыхали пять минут, для сокрытия чего был снова погашен свет.
-en: Then everyone rested for five minutes, and to conceal this the lights were put out again.
+en: Then everyone rested for five minutes, and to conceal this {the lights were put out|свет погасили (put out — гасить)} again.
 
 # заголовок записи в книжке
 ru: Женихи
@@ -982,13 +982,13 @@ ru: Напрасно купец Стариков кричал, что его д�
 en: In vain did the merchant Starikov shout that he was being throttled by the {licence fee and the levy|«патент и уравнительный» — налоги нэпманов: плата за торговый патент и уравнительный сбор}.
 
 ru: Он не понравился Агафье Тихоновне.
-en: Agafya Tikhonovna did not care for him.
+en: Agafya Tikhonovna {did not care for him|он ей не понравился (not care for — не любить, не жаловать)}.
 
 ru: Она вышла замуж за Степана.
 en: She married Stepan.
 
 ru: Оба принялись уписывать яичницу, которую подал им обратившийся в лакея Подколесин.
-en: The two of them set about wolfing down the omelette, which was served to them by Podkolesin, now turned footman.
+en: The two of them {set about|принялись (set about — приняться за что-то)} wolfing down the omelette, which was served to them by Podkolesin, now turned footman.
 
 ru: Кочкарев с Феклой спели куплеты про Чемберлена и про алименты, которые британский министр взимает с Германии.
 en: Kochkaryov and Fyokla sang comic couplets about Chamberlain and about the {maintenance|«алименты»: так куплетисты зовут репарации, которые Германия платила победителям в войне} that the British minister was exacting from Germany.
@@ -1046,7 +1046,7 @@ ru: На другой день весь театр Колумба сидел в 
 en: The next day the entire Columbus Theatre was sitting in the buffet of Kursk Station.
 
 ru: Симбиевич-Синдиевич, приняв меры к тому, чтобы вещественное оформление пошло этим же поездом, закусывал за столиком.
-en: Simbievich-Sindievich, having taken steps to ensure that the material design went on the same train, was having a snack at a little table.
+en: Simbievich-Sindievich, {having taken steps|приняв меры (take steps — принимать меры)} to ensure that the material design went on the same train, was having a snack at a little table.
 
 # предмет для осмотра
 ru: Пиво
@@ -1069,7 +1069,7 @@ en: ‘It’s a nuisance, this {press|пресс (машина)},’ replied Mec
 
 # говорит: Симбиевич-Синдиевич
 ru: — А с «прожектором времен» тебе легче было, из пьесы «Порошок идеологии»?
-en: ‘And was it easier for you with the “Searchlight of the Times” from the play “The Powder of Ideology”?’
+en: ‘And was it easier for you with the “Searchlight of the Times” from the {play|пьеса} “The Powder of Ideology”?’
 
 # говорит: Монтер Мечников
 ru: — Конечно, легче. Прожектор хоть и больше был, но зато не такой ломкий.
@@ -1135,7 +1135,7 @@ en: Look in on the Columbus troupe in the buffet
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич заглянул было в буфет, но там сидел весь театр Колумба, и попадаться ему на глаза не стоило.
-en: Ippolit Matveyevich looked into the buffet, but the whole Columbus Theatre was sitting there, and it would not do to be seen.
+en: Ippolit Matveyevich looked into the buffet, but the whole Columbus Theatre was sitting there, and {it would not do|не годилось, не стоило (it won’t do — так не годится)} to be seen.
 
 ru: Голова у Ипполита Матвеевича кружилась.
 en: Ippolit Matveyevich’s head was spinning.
@@ -1147,7 +1147,7 @@ ru: Удлиненные тени лежали на раскаленной мо�
 en: Lengthening shadows lay on the scorching roadway.
 
 ru: Пыль садилась на мокрые, потные лица.
-en: Dust settled on wet, sweaty faces.
+en: Dust {settled|оседала (settle — оседать)} on wet, sweaty faces.
 
 ru: Подкатывали пролетки.
 en: {Droshkies|«пролётки» — лёгкие извозчичьи экипажи (droshky — от русского «дрожки»)} rolled up.
@@ -1197,7 +1197,7 @@ en: Walk past as if you didn’t recognise him
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было пройти мимо, но удивление оказалось сильнее.
-en: Ippolit Matveyevich was about to walk past, but his surprise got the better of him.
+en: Ippolit Matveyevich was about to walk past, but his surprise {got the better of him|взяло верх (get the better of — одолеть, пересилить)}.
 
 # говорит: Ипполит Матвеевич
 ru: — Безенчук! — сказал он в крайнем удивлении. — Ты как сюда попал?
@@ -1264,11 +1264,11 @@ en: ‘Me, of course. Who else? Does the “Nymph”, {swing her to blazes|«т�
 
 # говорит: Ипполит Матвеевич
 ru: — Одолел, значит?
-en: ‘Got the better of them, then?’
+en: ‘{Got the better of them|одолел их (get the better of — одолеть, взять верх)}, then?’
 
 # говорит: Безенчук
 ru: — Одолел. Только били меня потом. Чуть сердце у меня не выбили. Милиция отняла. Два дня лежал, спиртом лечился.
-en: ‘That I did. Only they beat me up afterwards. Nearly knocked the heart out of me. The militia got me away from them. I spent two days in bed, doctoring myself with spirit.’
+en: ‘That I did. Only they beat me up afterwards. Nearly knocked the heart out of me. The militia got me away from them. I spent two days in bed, doctoring myself with {spirit|спирт (spirit — и «дух», и «спирт»)}.’
 
 # говорит: Ипполит Матвеевич
 ru: — Растирался?
@@ -1276,7 +1276,7 @@ en: ‘Rubbed yourself down with it?’
 
 # говорит: Безенчук
 ru: — Нам растираться не к чему.
-en: ‘No call for {the likes of us|нам, таким, как мы} to rub ourselves down.’
+en: ‘{No call for|незачем; ни к чему (no call for — нет нужды)} {the likes of us|нам, таким, как мы} to rub ourselves down.’
 
 # говорит: Ипполит Матвеевич
 ru: — А сюда тебя зачем принесло?
@@ -1292,7 +1292,7 @@ en: ‘What sort of goods?’
 
 # говорит: Безенчук
 ru: — Свой товар. Проводник знакомый помог провезти задаром в почтовом вагоне. По знакомству.
-en: ‘My own goods. An attendant I know helped me bring them free of charge in the mail van. On account of us being acquainted.’
+en: ‘My own goods. An attendant I know helped me bring them free of charge in the mail van. {On account of|по причине (on account of — из-за)} us being acquainted.’
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Штабель гробов
@@ -1336,7 +1336,7 @@ en: ‘The epidemic. Prusis told me the {influence|«гриб» — Безенч
 
 # говорит: Безенчук
 ru: Весь материал перевели. Вот я и решил дела поправить.
-en: ‘They’ve used up all the material. So I made up my mind to {set my affairs to rights|поправить дела (set to rights — привести в порядок)}.’
+en: ‘They’ve used up all the material. So I {made up my mind|решил (make up one’s mind — решиться)} to {set my affairs to rights|поправить дела (set to rights — привести в порядок)}.’
 
 ru: Остап, прослушавший весь этот разговор с любопытством, вмешался:
 en: Ostap, who had listened to this whole conversation with curiosity, intervened:
@@ -1351,7 +1351,7 @@ en: Go to the train without interfering
 
 # дописано для игры (не из романа)
 ru: Остап двинулся было к перрону, но такой случай пропустить было нельзя.
-en: Ostap made for the platform, but such an opportunity could not be missed.
+en: Ostap {made for|направился к (make for — направляться)} the platform, but such an opportunity could not be missed.
 
 # крылатая фраза (кусок строки)
 ru: Слушай, ты, папаша, это в Париже грипп свирепствует.
@@ -1371,7 +1371,7 @@ en: ‘Why, yes. Go to Paris. You’ll {make hay|«подмолотишь» — 
 
 # говорит: Остап Бендер
 ru: Если Бриан тебя полюбит, ты заживешь недурно: устроишься лейб-гробовщиком при парижском муниципалитете. А здесь и своих гробовщиков хватит.
-en: ‘If Briand takes a liking to you, you’ll do very nicely: you’ll set yourself up as {undertaker-in-ordinary|«лейб-гробовщик» — придворный гробовщик (как лейб-медик — physician-in-ordinary)} to the Paris municipality. And here they have enough undertakers of their own.’
+en: ‘If Briand takes a liking to you, you’ll do very nicely: you’ll {set yourself up as|устроишься, обоснуешься (set up as — обосноваться в качестве)} {undertaker-in-ordinary|«лейб-гробовщик» — придворный гробовщик (как лейб-медик — physician-in-ordinary)} to the Paris municipality. And here they have enough undertakers of their own.’
 
 ru: Безенчук дико огляделся.
 en: Bezenchuk looked round wildly.
