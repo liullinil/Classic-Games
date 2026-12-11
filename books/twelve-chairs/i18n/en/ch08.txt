@@ -3,59 +3,59 @@
 
 # подпись места
 ru: 2-й дом Старсобеса
-en: 
+en: {Stargorod Social Security|«Старсобес» — Старгородский отдел социального обеспечения} Home {No.|№ (сокращение от лат. numero — «числом»)} 2
 
 # дата и время
 ru: Вторник, 26 апреля 1927 года · до обеда
-en: 
+en: Tuesday, 26 April 1927 · before lunch
 
 # заголовок записи в книжке
 ru: Александр Яковлевич (Альхен)
-en: 
+en: Alexander Yakovlevich (Alkhen)
 
 ru: Завхоз 2-го дома Старсобеса был застенчивый ворюга.
-en: 
+en: The supplies manager of {Stargorod Social Security|«Старсобес» — Старгородский отдел социального обеспечения} Home {No.|№ (сокращение от лат. numero — «числом»)} 2 was a bashful crook.
 
 ru: Все существо его протестовало против краж, но не красть он не мог.
-en: 
+en: His whole being protested against theft, but he {could not help stealing|не мог не красть (can’t help doing — не мочь не делать)}.
 
 ru: Он крал, и ему было стыдно.
-en: 
+en: He stole, and he felt ashamed.
 
 ru: Крал он постоянно, постоянно стыдился, и поэтому его хорошо бритые щечки всегда горели румянцем смущения, стыдливости, застенчивости и конфуза.
-en: 
+en: He stole constantly, was constantly ashamed, and so his well-shaven little cheeks always burned with the flush of embarrassment, shamefacedness, bashfulness and discomfiture.
 
 # заголовок записи в книжке
 ru: Александра Яковлевна (Сашхен)
-en: 
+en: Alexandra Yakovlevna (Sashkhen)
 
 ru: Завхоза звали Александром Яковлевичем, а жену его — Александрой Яковлевной.
-en: 
+en: The supplies manager’s name was Alexander Yakovlevich, and his wife’s was Alexandra Yakovlevna.
 
 ru: Он называл ее Сашхен, она звала его Альхен.
-en: 
+en: He called her {Sashkhen|Сашхен — «Саша» на немецкий лад (нем. -chen — уменьшительный суффикс, как в Gretchen — Гретхен)}, and she called him {Alkhen|Альхен — «Александр» на немецкий лад (нем. -chen — уменьшительный суффикс)}.
 
 # крылатая фраза (кусок строки)
 ru: Свет не видывал еще такого голубого воришки
-en: 
+en: The world had never yet seen such a {meek little thief|«голубой воришка»: голубой — здесь «кроткий, невинный, ангельский»}
 
 ru: Свет не видывал еще такого голубого воришки, как Александр Яковлевич.
-en: 
+en: The world had never yet seen such a {meek little thief|«голубой воришка»: голубой — здесь «кроткий, невинный, ангельский»} as Alexander Yakovlevich.
 
 ru: Он был не только завхозом, но и вообще заведующим.
-en: 
+en: He was not only the supplies manager, but the general manager as well.
 
 ru: Прежнего за грубое обращение с воспитанницами сняли с работы и назначили капельмейстером симфонического оркестра.
-en: 
+en: His predecessor had been removed from his post for rough treatment of the {pupils|«воспитанницы» — так, как в пансионе для девиц, названы старушки богадельни} and appointed conductor of a symphony orchestra.
 
 ru: Альхен ничем не напоминал своего невоспитанного начальника.
-en: 
+en: Alkhen in no way resembled his {ill-bred|«невоспитанный» (игра слов: воспитанницы — невоспитанный начальник)} chief.
 
 ru: В порядке уплотненного рабочего дня он принял на себя управление домом и с пенсионерками обращался отменно вежливо,
-en: 
+en: {In the interests of the compacted working day|«в порядке уплотнённого рабочего дня» — советский канцелярский оборот: совмещая несколько должностей}, he had taken over the management of the home and treated the pensioners with exquisite politeness,
 
 ru: проводя в доме важные реформы и нововведения.
-en: 
+en: carrying out important reforms and innovations in the home.
 
 # подпись места
 ru: Улица Ленских событий
@@ -63,1115 +63,1115 @@ en: {Lena Events Street|улица Ленских событий — в памя
 
 # выбор игрока
 ru: Потянуть тяжелую дубовую дверь
-en: 
+en: Pull the heavy oak door
 
 # выбор игрока
 ru: Постучать
-en: 
+en: Knock
 
 # дописано для игры (не из романа)
 ru: Остап постучал. Никто не отозвался.
-en: 
+en: Ostap knocked. No one answered.
 
 ru: Остап Бендер потянул тяжелую дубовую дверь воробьяниновского особняка
-en: 
+en: Ostap Bender pulled the heavy oak door of Vorobyaninov’s mansion
 
 # подпись места · заголовок записи в книжке
 ru: Вестибюль
-en: 
+en: The Vestibule
 
 ru: и очутился в вестибюле.
-en: 
+en: and found himself in the vestibule.
 
 ru: Здесь пахло подгоревшей кашей.
-en: 
+en: There was a smell of burnt porridge here.
 
 ru: Из верхних помещений неслась разноголосица, похожая на отдаленное «ура» в цепи.
-en: 
+en: From the upper rooms came a hubbub of voices, like a distant ‘hurrah’ from {a line of skirmishers|«в цепи» — в стрелковой цепи (солдаты, наступающие цепью)}.
 
 ru: Никого не было, и никто не появился.
-en: 
+en: There was no one about, and no one appeared.
 
 # предмет для осмотра
 ru: Лестница
-en: 
+en: Staircase
 
 # заголовок записи в книжке
 ru: Дубовая лестница
-en: 
+en: The Oak Staircase
 
 ru: Вверх двумя маршами вела дубовая лестница с лаковыми некогда ступенями.
-en: 
+en: An oak staircase with once-varnished steps led upwards in two flights.
 
 ru: Теперь в ней торчали только кольца, а медных прутьев, прижимавших когда-то ковер к ступенькам, не было.
-en: 
+en: Now only the rings stuck out of it; the brass {stair rods|медные прутья, прижимающие ковровую дорожку к ступеням} that had once held the carpet to the steps were gone.
 
 # выбор игрока
 ru: Подняться наверх, на голоса
-en: 
+en: Go upstairs, towards the voices
 
 # выбор игрока
 ru: Подождать, не выйдет ли кто
-en: 
+en: Wait and see if anyone comes out
 
 # дописано для игры (не из романа)
 ru: Остап подождал. Голоса неслись только сверху.
-en: 
+en: Ostap waited. The voices came only from above.
 
 # выбор: мысль
 ru: Пошлая роскошь…
-en: 
+en: Vulgar luxury…
 
 # крылатая фраза (кусок строки)
 ru: Предводитель команчей жил, однако, в пошлой роскоши
-en: 
+en: The {Marshal of the Comanches|«предводитель команчей» — прозвище, которое Остап дал бывшему предводителю дворянства (Marshal of the Nobility); команчи — индейское племя} lived in vulgar luxury, though
 
 ru: «Предводитель команчей жил, однако, в пошлой роскоши», — думал Остап, поднимаясь наверх.
-en: 
+en: ‘The {Marshal of the Comanches|«предводитель команчей» — прозвище, которое Остап дал бывшему предводителю дворянства (Marshal of the Nobility); команчи — индейское племя} lived in vulgar luxury, though,’ thought Ostap as he went upstairs.
 
 # подпись места · заголовок записи в книжке
 ru: Комната кружков
-en: 
+en: The Circle Room
 
 ru: В первой же комнате, светлой и просторной, сидели в кружок десятка полтора седеньких старушек в платьях из наидешевейшего туальденора мышиного цвета.
-en: 
+en: In the very first room, bright and spacious, some fifteen little grey-haired old ladies sat in a circle, in dresses of the very cheapest mouse-grey {toile du Nord|«туальденор» — дешёвая хлопчатобумажная ткань (франц. toile du Nord — «северное полотно»)}.
 
 # заголовок записи в книжке
 ru: Старухи-воспитанницы
-en: 
+en: The Elderly Pupils
 
 ru: Напряженно вытянув шеи и глядя на стоявшего в центре цветущего мужчину, старухи пели:
-en: 
+en: Craning their necks tensely and gazing at a man in the bloom of health who stood in the centre, the old women were singing:
 
 # стихи: строки через « / »
 ru: Слышен звон бубенцов издалека. / Это тройки знакомый разбег… / А вдали простирался широ-о-ко / Белым саваном искристый снег!..
-en: 
+en: From afar comes the jingle of sleigh-bells. / That’s the troika’s familiar flight… / And afar there lay, stretching {wi-i-idely|«широ-о-ко» — «широко», протяжно, как поётся}, / Like a white shroud, the snow sparkling bright!…
 
 ru: Предводитель хора, в серой толстовке из того же туальденора и в туальденоровых брюках, отбивал такт обеими руками и, вертясь, покрикивал:
-en: 
+en: The leader of the choir, in a grey {Tolstoy blouse|«толстовка» — длинная блуза с поясом, как у Льва Толстого} of the same toile du Nord and in toile du Nord trousers, was beating time with both hands and, twisting this way and that, kept calling out:
 
 # крылатая фраза (кусок строки)
 ru: Дисканты, тише! Кокушкина, слабее!
-en: 
+en: Trebles, quieter! Kokushkina, softer!
 
 # говорит: Альхен
 ru: — Дисканты, тише! Кокушкина, слабее!
-en: 
+en: ‘Trebles, quieter! Kokushkina, softer!’
 
 ru: Он увидел Остапа, но, не в силах удержать движения своих рук, только недоброжелательно посмотрел на вошедшего и продолжал дирижировать.
-en: 
+en: He saw Ostap but, unable to check the movement of his hands, merely gave the newcomer an unfriendly look and went on conducting.
 
 ru: Хор с усилием загремел, как сквозь подушку:
-en: 
+en: With an effort the choir thundered out, as if through a pillow:
 
 # стихи: строки через « / »
 ru: Та-та-та, та-та-та, та-та-та, / То-ро-ром, ту-ру-рум, ту-ру-рум…
-en: 
+en: {Ta-ta-ta, ta-ta-ta, ta-ta-ta|напев без слов: «та-та-та»}, / {To-ro-rom, tu-ru-rum, tu-ru-rum|напев без слов: «то-ро-ром, ту-ру-рум»}…
 
 # выбор игрока
 ru: Дождаться паузы
-en: 
+en: Wait for a pause
 
 # выбор игрока
 ru: Перекричать хор
-en: 
+en: Shout over the choir
 
 # дописано для игры (не из романа)
 ru: Перекричать хор не удалось. Пришлось ждать паузы.
-en: 
+en: Shouting over the choir proved impossible. He had to wait for a pause.
 
 # говорит: Остап Бендер
 ru: — Скажите, где здесь можно видеть товарища завхоза? — вымолвил Остап, прорвавшись в первую же паузу.
-en: 
+en: ‘Tell me, where might one see the comrade supplies manager here?’ Ostap brought out, breaking in at the very first pause.
 
 # говорит: Альхен
 ru: — А в чем дело, товарищ?
-en: 
+en: ‘What’s the matter, comrade?’
 
 ru: Остап подал дирижеру руку и дружелюбно спросил:
-en: 
+en: Ostap offered the conductor his hand and asked amiably:
 
 # выбор игрока
 ru: Назваться пожарным инспектором
-en: 
+en: Pose as a fire inspector
 
 # выбор игрока
 ru: Назваться покупателем старой мебели
-en: 
+en: Pose as a buyer of old furniture
 
 # дописано для игры (не из романа)
 ru: Остап хотел было назваться покупателем, но передумал: покупателю мебели завхоз ничего не покажет.
-en: 
+en: Ostap was about to {pass himself off as|выдать себя за (pass oneself off as — выдавать себя за кого-то)} a buyer, but {thought better of it|раздумал, передумал}: the supplies manager would show a furniture buyer nothing.
 
 # крылатая фраза (кусок строки)
 ru: Я инспектор пожарной охраны.
-en: 
+en: I’m a fire inspector.
 
 # говорит: Остап Бендер
 ru: — Песни народностей? Очень интересно. Я инспектор пожарной охраны.
-en: 
+en: ‘Songs of the nationalities? Very interesting. I’m a fire inspector.’
 
 ru: Завхоз застыдился.
-en: 
+en: The supplies manager was abashed.
 
 # говорит: Альхен
 ru: — Да, да, — сказал он, конфузясь, — это как раз кстати. Я даже доклад собирался писать.
-en: 
+en: ‘Yes, yes,’ he said in confusion, ‘that comes at just the right moment. I was even meaning to write a report.’
 
 # говорит: Остап Бендер
 ru: — Вам нечего беспокоиться, — великодушно заявил Остап, — я сам напишу доклад. Ну, давайте смотреть помещение.
-en: 
+en: ‘You’ve nothing to worry about,’ Ostap declared magnanimously, ‘I shall write the report myself. Well then, let’s look over the premises.’
 
 ru: Альхен мановением руки распустил хор, и старухи удалились мелкими радостными шажками.
-en: 
+en: With a wave of his hand Alkhen dismissed the choir, and the old women withdrew with tiny, joyful steps.
 
 # говорит: Альхен
 ru: — Пожалуйте за мной, — пригласил завхоз.
-en: 
+en: ‘Kindly follow me,’ the supplies manager invited him.
 
 ru: Прежде чем пройти дальше, Остап уставился на мебель первой комнаты.
-en: 
+en: Before going any further, Ostap fixed his eyes on the furniture of the first room.
 
 # предмет для осмотра
 ru: Скамейка
-en: 
+en: Bench
 
 ru: В комнате стояли: стол, две садовые скамейки на железных ногах (на спинке одной из них было глубоко вырезано имя «Коля»)
-en: 
+en: In the room there stood: a table, two garden benches on iron legs (on the back of one of them the name ‘Kolya’ had been deeply carved)
 
 # предмет для осмотра
 ru: Фисгармония
-en: 
+en: Harmonium
 
 # заголовок записи в книжке
 ru: Рыжая фисгармония
-en: 
+en: The Ginger Harmonium
 
 ru: и рыжая фисгармония.
-en: 
+en: and a ginger harmonium.
 
 # выбор игрока
 ru: Спросить про примусы и печи
-en: 
+en: Ask about Primuses and stoves
 
 # выбор игрока
 ru: Спросить, откуда мебель
-en: 
+en: Ask where the furniture came from
 
 # дописано для игры (не из романа)
 ru: Про мебель Остап спрашивать не стал: пожарного инспектора интересуют печи.
-en: 
+en: Ostap did not ask about the furniture: a fire inspector is interested in stoves.
 
 # говорит: Остап Бендер
 ru: — В этой комнате примусов не зажигают? Временные печи и тому подобное?
-en: 
+en: ‘You don’t light Primus stoves in this room? Makeshift stoves and that sort of thing?’
 
 # говорит: Альхен
 ru: — Нет, нет. Здесь у нас занимаются кружки: хоровой, драматический, изобразительных искусств и музыкальный…
-en: 
+en: ‘No, no. This is where our circles meet: choral, dramatic, fine arts and musical…’
 
 ru: Дойдя до слова «музыкальный», Александр Яковлевич покраснел.
-en: 
+en: On reaching the word ‘musical’, Alexander Yakovlevich blushed.
 
 ru: Сначала запылал подбородок, потом лоб и щеки.
-en: 
+en: First his chin flamed, then his forehead and cheeks.
 
 ru: Альхену было очень стыдно.
-en: 
+en: Alkhen felt very ashamed.
 
 ru: Он давно уже продал все инструменты духовой капеллы.
-en: 
+en: He had long since sold all the instruments of the brass band.
 
 ru: Слабые легкие старух все равно выдували из них только щенячий визг.
-en: 
+en: The old women’s feeble lungs could in any case blow nothing out of them but puppyish squeals.
 
 ru: Было смешно видеть эту громаду металла в таком беспомощном положении.
-en: 
+en: It was comical to see that mass of metal in so helpless a position.
 
 ru: Альхен не мог не украсть капеллу.
-en: 
+en: Alkhen {could not help stealing|не мог не украсть (can’t help doing — не мочь не делать)} the band.
 
 ru: И теперь ему было очень стыдно.
-en: 
+en: And now he felt very ashamed.
 
 # предмет для осмотра
 ru: Лозунг
-en: 
+en: Slogan
 
 # заголовок записи в книжке
 ru: Лозунги Александра Яковлевича
-en: 
+en: Alexander Yakovlevich’s Slogans
 
 # предмет для осмотра
 ru: Лозунги
-en: 
+en: Slogans
 
 ru: На стене, простершись от окна до окна, висел лозунг, написанный белыми буквами на куске туальденора мышиного цвета:
-en: 
+en: On the wall, stretching from window to window, hung a slogan written in white letters on a length of mouse-grey toile du Nord:
 
 # вывеска/табличка: строки через « / »
 ru: «Духовой оркестр — путь к коллективному творчеству».
-en: 
+en: ‘The brass band — the path to collective creativity’.
 
 # говорит: Остап Бендер
 ru: — Очень хорошо, — сказал Остап, — комната для кружковых занятий никакой опасности в пожарном отношении не представляет. Перейдем дальше.
-en: 
+en: ‘Very good,’ said Ostap. ‘The room for circle activities presents no danger whatsoever in respect of fire. Let us move on.’
 
 # заголовок записи в книжке
 ru: Гостиный гарнитур мастера Гамбса
-en: Master Gambs’s {drawing-room|гостиный (drawing room — гостиная)} suite
+en: Master Gambs’s {Drawing-Room|гостиный (drawing room — гостиная)} Suite
 
 ru: Пройдя фасадные комнаты воробьяниновского особняка быстрым аллюром, Остап нигде не заметил орехового стула с гнутыми ножками, обитого светлым английским ситцем в цветочках.
-en: 
+en: Having passed through the front rooms of Vorobyaninov’s mansion at a brisk canter, Ostap nowhere noticed a walnut chair with curved legs, upholstered in light-coloured flowered English chintz.
 
 # предмет для осмотра
 ru: Приказы на стене
-en: 
+en: Orders on the Wall
 
 # заголовок записи в книжке
 ru: Приказы по дому № 2 Старсобеса
-en: 
+en: Orders for {Stargorod Social Security|«Старсобес» — Старгородский отдел социального обеспечения} Home {No.|№ (сокращение от лат. numero — «числом»)} 2
 
 ru: По стенам утюженного мрамора были наклеены приказы по дому № 2 Старсобеса.
-en: 
+en: On the walls of {ironed marble|«утюженный мрамор» — искусственный мрамор: штукатурка, заглаженная горячим утюгом} were pasted orders for {Stargorod Social Security|«Старсобес» — Старгородский отдел социального обеспечения} Home {No.|№ (сокращение от лат. numero — «числом»)} 2.
 
 # выбор игрока
 ru: Спрашивать про дымоходы и печи
-en: 
+en: Ask about chimneys and stoves
 
 # выбор игрока
 ru: Прямо спросить про ореховый стул
-en: 
+en: Ask straight out about the walnut chair
 
 # дописано для игры (не из романа)
 ru: Остап открыл было рот — и прикусил язык: про стул спрашивать было рано.
-en: 
+en: Ostap opened his mouth — and {bit his tongue|прикусил язык (bite one’s tongue — сдержаться, промолчать)}: it was too early to ask about the chair.
 
 ru: Остап читал их, время от времени энергично спрашивая: «Дымоходы прочищаются регулярно? Печи в порядке?»
-en: 
+en: Ostap read them, from time to time asking energetically: ‘Are the chimneys swept regularly? Are the stoves in order?’
 
 ru: И, получая исчерпывающие ответы, двигался дальше.
-en: 
+en: And, on receiving exhaustive answers, he moved on.
 
 ru: Инспектор пожарной охраны усердно искал в доме хотя бы один уголок, представляющий опасность в пожарном отношении, но в этом отношении все было благополучно.
-en: 
+en: The fire inspector zealously searched the house for at least one little corner presenting a danger in respect of fire, but in that respect all was well.
 
 ru: Зато розыски были безуспешны.
-en: 
+en: His searches, on the other hand, were fruitless.
 
 # подпись места · заголовок записи в книжке
 ru: Спальни
-en: 
+en: The Dormitories
 
 ru: Остап входил в спальни.
-en: 
+en: Ostap went into the dormitories.
 
 ru: Старухи при его появлении вставали и низко кланялись.
-en: 
+en: At his appearance the old women rose and bowed low.
 
 # предмет для осмотра
 ru: Одеяла
-en: 
+en: Blankets
 
 ru: Здесь стояли койки, устланные ворсистыми, как собачья шерсть, одеялами, с одной стороны которых фабричным способом было выткано слово «Ноги».
-en: 
+en: Here stood beds spread with blankets as shaggy as a dog’s coat, along one edge of which the word ‘Feet’ had been woven at the factory.
 
 # предмет для осмотра
 ru: Сундучки
-en: 
+en: Little Trunks
 
 ru: Под кроватями стояли сундучки, выдвинутые по инициативе Александра Яковлевича, любившего военную постановку дела, ровно на одну треть.
-en: 
+en: Under the beds stood little trunks, pulled out exactly one third of the way on the initiative of Alexander Yakovlevich, who liked things run on military lines.
 
 ru: Все в доме № 2 поражало глаз своей чрезмерной скромностью: и меблировка, состоявшая исключительно из садовых скамеек, привезенных с Александровского, ныне имени Пролетарских субботников, бульвара, и базарные керосиновые лампочки, и самые одеяла с пугающим словом «Ноги».
-en: 
+en: Everything in Home {No.|№ (сокращение от лат. numero — «числом»)} 2 struck the eye with its excessive modesty: the furnishings, consisting exclusively of garden benches brought from Alexandrovsky (now {Proletarian Voluntary Saturdays|«имени Пролетарских субботников»: субботник — добровольная бесплатная работа в выходной}) Boulevard, the little paraffin lamps from the market, and the very blankets with the alarming word ‘Feet’.
 
 ru: Но одно лишь в доме было сделано крепко и пышно: это были дверные пружины.
-en: 
+en: But one thing alone in the house had been done solidly and splendidly: the door springs.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Дверные пружины
-en: 
+en: Door Springs
 
 ru: Дверные приборы были страстью Александра Яковлевича.
-en: 
+en: Door fittings were Alexander Yakovlevich’s passion.
 
 ru: Положив великие труды, он снабдил все без исключения двери пружинами самых разнообразных систем и фасонов.
-en: 
+en: At the cost of great labours he had furnished every single door without exception with springs of the most varied systems and designs.
 
 ru: Здесь были простейшие пружины в виде железной штанги.
-en: 
+en: Here were the simplest springs, in the form of an iron rod.
 
 ru: Были духовые пружины с медными цилиндрическими насосами.
-en: 
+en: There were pneumatic springs with brass cylindrical pumps.
 
 ru: Были приборы на блоках со спускающимися увесистыми дробовыми мешочками.
-en: 
+en: There were devices on pulleys with weighty little bags of lead shot that came sliding down.
 
 ru: Были еще пружины конструкций таких сложных, что собесовский слесарь только удивленно качал головой.
-en: 
+en: There were also springs of such complicated design that the {Social Security|«собесовский» — от «собес», отдел социального обеспечения} locksmith could only shake his head in amazement.
 
 ru: Все эти цилиндры, пружины и противовесы обладали могучей силой.
-en: 
+en: All these cylinders, springs and counterweights possessed mighty strength.
 
 ru: Двери захлопывались с такою же стремительностью, как дверцы мышеловок.
-en: 
+en: The doors slammed shut as swiftly as the little doors of mousetraps.
 
 ru: От работы механизмов дрожал весь дом.
-en: 
+en: The whole house shook with the working of the mechanisms.
 
 ru: Старухи с печальным писком спасались от набрасывавшихся на них дверей, но убежать удавалось не всегда.
-en: 
+en: With mournful squeaks the old women fled from the doors that hurled themselves upon them, but they did not always manage to escape.
 
 ru: Двери настигали беглянок и толкали их в спину, а сверху с глухим карканьем уже спускался противовес, пролетая мимо виска, как ядро.
-en: 
+en: The doors overtook the fugitives and struck them in the back, while from above, with a muffled croak, a counterweight was already descending, flying past their temples like a cannonball.
 
 ru: Когда Бендер с завхозом проходили по дому, двери салютовали страшными ударами.
-en: 
+en: As Bender and the supplies manager walked through the house, the doors saluted them with terrible bangs.
 
 # подпись места · заголовок записи в книжке
 ru: Кухня
-en: 
+en: The Kitchen
 
 ru: За всем этим крепостным великолепием ничего не скрывалось — стула не было.
-en: 
+en: Behind all this fortress-like splendour nothing lay hidden — the chair was not there.
 
 ru: В поисках пожарной опасности инспектор попал в кухню.
-en: 
+en: In search of a fire hazard, the inspector found his way into the kitchen.
 
 # предмет для осмотра
 ru: Котел
-en: 
+en: Boiler
 
 ru: Там, в большом бельевом котле, варилась каша, запах которой великий комбинатор учуял еще в вестибюле.
-en: 
+en: There, in a large laundry boiler, porridge was cooking — the porridge whose smell the great schemer had caught as far back as the vestibule.
 
 # выбор игрока
 ru: Покрутить носом
-en: 
+en: Wrinkle your nose
 
 # выбор игрока
 ru: Сделать вид, что ничего не учуял
-en: 
+en: Pretend you have smelt nothing
 
 # дописано для игры (не из романа)
 ru: Остап сделал было вид, что ничего не учуял, но каша пахла слишком уж выразительно.
-en: 
+en: Ostap made as if he had smelt nothing, but the porridge smelt all too expressively.
 
 ru: Остап покрутил носом и сказал:
-en: 
+en: Ostap wrinkled his nose and said:
 
 # крылатая фраза (кусок строки)
 ru: Это что, на машинном масле?
-en: 
+en: What’s this, cooked in machine oil?
 
 # говорит: Остап Бендер
 ru: — Это что, на машинном масле?
-en: 
+en: ‘What’s this, cooked in machine oil?’
 
 # говорит: Альхен
 ru: — Ей-богу, на чистом сливочном! — сказал Альхен, краснея до слез. — Мы на ферме покупаем.
-en: 
+en: ‘{Honest to God|«ей-богу» — честное слово, клянусь}, in pure butter!’ said Alkhen, blushing to the point of tears. ‘We buy it at a farm.’
 
 ru: Ему было очень стыдно.
-en: 
+en: He felt very ashamed.
 
 # говорит: Остап Бендер
 ru: — Впрочем, это пожарной опасности не представляет, — заметил Остап.
-en: 
+en: ‘However, that presents no fire hazard,’ Ostap observed.
 
 ru: В кухне стула тоже не было.
-en: 
+en: There was no chair in the kitchen either.
 
 ru: Была только табуретка, на которой сидел повар в переднике и колпаке из туальденора.
-en: 
+en: There was only a stool, on which sat the cook in an apron and a cook’s cap of toile du Nord.
 
 # выбор игрока
 ru: Спросить про серые наряды
-en: 
+en: Ask about the grey outfits
 
 # выбор игрока
 ru: Промолчать
-en: 
+en: Say nothing
 
 # дописано для игры (не из романа)
 ru: Остап хотел было промолчать, но мышиный туальденор лез в глаза со всех сторон.
-en: 
+en: Ostap was going to say nothing, but the mouse-grey toile du Nord assailed his eyes on every side.
 
 # говорит: Остап Бендер
 ru: — Почему это у вас все наряды серого цвета, да и кисейка такая, что ею только окна вытирать?
-en: 
+en: ‘Why is it that all your outfits are grey, and the muslin is the sort that’s only fit for wiping windows?’
 
 ru: Застенчивый Альхен потупился еще больше.
-en: 
+en: The bashful Alkhen hung his head still lower.
 
 # говорит: Альхен
 ru: — Кредитов отпускают в недостаточном количестве.
-en: 
+en: ‘Credits are allocated in insufficient quantities.’
 
 ru: Он был противен самому себе.
-en: 
+en: He disgusted himself.
 
 ru: Остап сомнительно посмотрел на него и сказал:
-en: 
+en: Ostap looked at him doubtfully and said:
 
 # говорит: Остап Бендер
 ru: — К пожарной охране, которую я в настоящий момент представляю, это не относится.
-en: 
+en: ‘That does not concern the fire brigade, which I represent at the present moment.’
 
 ru: Альхен испугался.
-en: 
+en: Alkhen took fright.
 
 # говорит: Альхен
 ru: — Против пожара, — заявил он, — у нас все меры приняты. Есть даже пеногон-огнетушитель «Эклер».
-en: 
+en: ‘Against fire,’ he declared, ‘we have taken every measure. We even have an “{Éclair|«Эклер» — марка огнетушителя (франц. éclair — «молния»; так же называется и пирожное эклер)}” foam fire extinguisher.’
 
 ru: Инспектор, заглядывая по дороге в чуланчики, неохотно проследовал к огнетушителю.
-en: 
+en: The inspector, peering into the little storerooms on the way, reluctantly proceeded to the extinguisher.
 
 # предмет для осмотра
 ru: Огнетушитель
-en: 
+en: Fire Extinguisher
 
 # заголовок записи в книжке
 ru: Пеногон-огнетушитель «Эклер»
-en: 
+en: The ‘Éclair’ Foam Fire Extinguisher
 
 ru: Красный жестяной конус, хотя и являлся единственным в доме предметом, имеющим отношение к пожарной охране, вызвал в инспекторе особое раздражение.
-en: 
+en: The red tin cone, although it was the only object in the house that had anything to do with fire protection, aroused particular irritation in the inspector.
 
 # крылатая фраза (кусок строки)
 ru: На толкучке покупали?
-en: 
+en: Bought it at the flea market, did you?
 
 # говорит: Остап Бендер
 ru: — На толкучке покупали?
-en: 
+en: ‘Bought it at the flea market, did you?’
 
 # выбор игрока
 ru: Испытать огнетушитель
-en: 
+en: Test the extinguisher
 
 # выбор игрока
 ru: Оставить его на гвозде
-en: 
+en: Leave it on its nail
 
 # дописано для игры (не из романа)
 ru: Остап отвернулся было от «Эклера», но раздражение взяло верх.
-en: 
+en: Ostap was about to turn away from the ‘Éclair’, but his irritation {got the better of him|взяло верх (get the better of — одолеть)}.
 
 ru: И, не дождавшись ответа как громом пораженного Александра Яковлевича, снял «Эклер» со ржавого гвоздя, без предупреждения разбил капсулю и быстро повернул конус кверху.
-en: 
+en: And, without waiting for an answer from the thunderstruck Alexander Yakovlevich, he took the ‘Éclair’ down from its rusty nail, broke the capsule without warning and quickly turned the cone upwards.
 
 ru: Но вместо ожидаемой пенной струи конус выбросил из себя тонкое шипение, напоминавшее старинную мелодию «Коль славен наш господь в Сионе».
-en: 
+en: But instead of the expected jet of foam, the cone emitted a thin hiss, reminiscent of the old tune ‘{How Glorious Is Our Lord in Zion|«Коль славен наш Господь в Сионе» — старинный русский духовный гимн (музыка Д. Бортнянского)}’.
 
 # говорит: Остап Бендер
 ru: — Конечно, на толкучке, — подтвердил Остап свое первоначальное мнение и повесил продолжавший петь огнетушитель на прежнее место.
-en: 
+en: ‘The flea market, of course,’ Ostap confirmed his original opinion, and hung the still singing extinguisher back in its former place.
 
 ru: Провожаемые шипением, они пошли дальше.
-en: 
+en: Seen off by the hissing, they went on.
 
 # выбор: мысль
 ru: Где же стул?..
-en: 
+en: So where’s the chair?…
 
 ru: «Где он может быть? — думал Остап. — Это мне начинает не нравиться».
-en: 
+en: ‘Where can it be?’ thought Ostap. ‘I’m beginning not to like this.’
 
 # выбор игрока
 ru: Не уходить, пока не узнает всё
-en: 
+en: Don’t leave until you know everything
 
 # выбор игрока
 ru: Уйти ни с чем
-en: 
+en: Leave empty-handed
 
 # дописано для игры (не из романа)
 ru: Уйти ни с чем? Нет, это было не в правилах великого комбинатора.
-en: 
+en: Leave empty-handed? No, that was against the great schemer’s rules.
 
 ru: И он решил не покидать туальденорового чертога до тех пор, пока не узнает все.
-en: 
+en: And he resolved not to leave the toile du Nord palace until he had found out everything.
 
 # подпись места
 ru: Чердак
-en: 
+en: The Attic
 
 ru: За то время, покуда инспектор и завхоз лазали по чердакам, входя во все детали противопожарной охраны и расположения дымоходов,
-en: 
+en: While the inspector and the supplies manager were clambering about the attics, going into every detail of fire prevention and the arrangement of the chimneys,
 
 ru: 2-й дом Старсобеса жил обыденной своей жизнью.
-en: 
+en: {Stargorod Social Security|«Старсобес» — Старгородский отдел социального обеспечения} Home {No.|№ (сокращение от лат. numero — «числом»)} 2 went on living its everyday life.
 
 # подпись места
 ru: Столовая
-en: 
+en: The Dining Room
 
 # дата и время
 ru: Вторник, 26 апреля 1927 года · обед
-en: 
+en: Tuesday, 26 April 1927 · lunchtime
 
 ru: Обед был готов.
-en: 
+en: Lunch was ready.
 
 ru: Запах подгоревшей каши заметно усилился и перебил все остальные кислые запахи, обитавшие в доме.
-en: 
+en: The smell of burnt porridge had grown noticeably stronger and overpowered all the other sour smells that inhabited the house.
 
 ru: В коридорах зашелестело.
-en: 
+en: A rustling began in the corridors.
 
 ru: Старухи, неся впереди себя в обеих руках жестяные мисочки с кашей, осторожно выходили из кухни
-en: 
+en: The old women, carrying little tin bowls of porridge before them in both hands, came cautiously out of the kitchen
 
 ru: и садились обедать за общий стол,
-en: 
+en: and sat down to lunch at the common table,
 
 ru: стараясь не глядеть на развешанные в столовой лозунги, сочиненные лично Александром Яковлевичем и художественно выполненные Александрой Яковлевной.
-en: 
+en: trying not to look at the slogans hung up in the dining room, composed personally by Alexander Yakovlevich and artistically executed by Alexandra Yakovlevna.
 
 ru: Лозунги были такие:
-en: 
+en: The slogans were as follows:
 
 # вывеска/табличка: строки через « / »
 ru: «ПИЩА — ИСТОЧНИК ЗДОРОВЬЯ»
-en: 
+en: ‘FOOD IS THE SOURCE OF HEALTH’
 
 # вывеска/табличка: строки через « / »
 ru: «ОДНО ЯЙЦО СОДЕРЖИТ СТОЛЬКО ЖЕ ЖИРОВ, / СКОЛЬКО ½ ФУНТА МЯСА»
-en: 
+en: ‘ONE EGG CONTAINS AS MUCH FAT / AS ½ A POUND OF MEAT’
 
 # вывеска/табличка: строки через « / »
 ru: «ТЩАТЕЛЬНО ПЕРЕЖЕВЫВАЯ ПИЩУ, ТЫ ПОМОГАЕШЬ ОБЩЕСТВУ»
-en: 
+en: ‘BY CHEWING YOUR FOOD THOROUGHLY, YOU HELP SOCIETY’
 
 # крылатая фраза (кусок строки)
 ru: МЯСО — ВРЕДНО
-en: 
+en: MEAT IS HARMFUL
 
 # вывеска/табличка: строки через « / »
 ru: «МЯСО — ВРЕДНО»
-en: 
+en: ‘MEAT IS HARMFUL’
 
 ru: Все эти святые слова будили в старухах воспоминания об исчезнувших еще до революции зубах, о яйцах, пропавших приблизительно в ту же пору, о мясе, уступающем в смысле жиров яйцам, а может быть, и об обществе, которому они были лишены возможности помогать, тщательно пережевывая пищу.
-en: 
+en: All these sacred words awakened in the old women memories of the teeth that had vanished even before the revolution, of the eggs that had disappeared at about the same time, of meat, which is inferior to eggs in respect of fat, and perhaps also of society, which they had been deprived of the opportunity to help by chewing their food thoroughly.
 
 # заголовок записи в книжке
 ru: Исидор, Афанасий, Кирилл и Олег Яковлевичи
-en: 
+en: Isidor, Afanasy, Kirill and Oleg Yakovlevich
 
 ru: Кроме старух, за столом сидели Исидор Яковлевич, Афанасий Яковлевич, Кирилл Яковлевич, Олег Яковлевич и Паша Эмильевич.
-en: 
+en: Besides the old women, there sat at the table Isidor Yakovlevich, Afanasy Yakovlevich, Kirill Yakovlevich, Oleg Yakovlevich and Pasha Emilyevich.
 
 # заголовок записи в книжке
 ru: Паша Эмильевич
-en: 
+en: Pasha Emilyevich
 
 ru: Ни возрастом, ни полом эти молодые люди не гармонировали с задачами социального обеспечения, зато четыре Яковлевича были юными братьями Альхена, а Паша Эмильевич — двоюродным племянником Александры Яковлевны.
-en: 
+en: Neither in age nor in sex did these young men harmonise with the aims of social security; but then the four Yakovleviches were Alkhen’s young brothers, and Pasha Emilyevich was Alexandra Yakovlevna’s {first cousin once removed|«двоюродный племянник» — сын двоюродного брата или сестры}.
 
 ru: Молодые люди, самым старшим из которых был тридцтидвухлетний Паша Эмильевич, не считали свою жизнь в доме собеса чем-либо ненормальным.
-en: 
+en: The young men, the eldest of whom was the thirty-two-year-old Pasha Emilyevich, did not consider their life in the social security home in any way abnormal.
 
 ru: Они жили в доме на старушечьих правах, у них тоже были казенные постели с одеялами, на которых было написано «Ноги», облачены они были, как и старухи, в мышиный туальденор, но благодаря молодости и силе они питались лучше воспитанниц.
-en: 
+en: They lived in the home with the same rights as the old women: they too had government-issue beds with blankets on which was written ‘Feet’, and they were clad, like the old women, in mouse-grey toile du Nord; but thanks to their youth and strength they ate better than the pupils.
 
 ru: Они крали в доме все, что не успевал украсть Альхен.
-en: 
+en: They stole everything in the home that Alkhen had not {got round to|успевал (get round to — дойти до чего-то, найти время на что-то)} stealing.
 
 ru: Паша Эмильевич мог слопать в один присест два килограмма тюльки, что он однажды и сделал, оставив весь дом без обеда.
-en: 
+en: Pasha Emilyevich could {wolf down|слопать, проглотить (wolf — волк: есть по-волчьи)} two kilograms of sprats at a sitting, which he had in fact once done, leaving the whole home without lunch.
 
 ru: Не успели старухи основательно распробовать кашу, как Яковлевичи вместе с Эмильевичем, проглотив свои порции и отрыгиваясь, встали из-за стола и пошли в кухню на поиски чего-либо удобоваримого.
-en: 
+en: Before the old women had properly got the taste of the porridge, the Yakovleviches, together with Emilyevich, having bolted their portions, rose belching from the table and went into the kitchen in search of something digestible.
 
 ru: Обед продолжался.
-en: 
+en: Lunch went on.
 
 ru: Старушки загомонили:
-en: 
+en: The old ladies began to clamour:
 
 # говорит: Старушка
 ru: — Сейчас нажрутся, станут песни орать!
-en: 
+en: ‘Now they’ll {stuff their faces|нажрутся (stuff one’s face — обжираться)} and start bawling songs!’
 
 # говорит: Другая старушка
 ru: — А Паша Эмильевич сегодня утром стул из красного уголка продал. С черного хода вынес перекупщику.
-en: 
+en: ‘And this morning Pasha Emilyevich sold a chair from the {Red Corner|«красный уголок» — комната для политпросвещения и досуга в советском учреждении}. Took it out by the back door to a second-hand dealer.’
 
 # говорит: Третья старушка
 ru: — Посмотрите, пьяный сегодня придет…
-en: 
+en: ‘You’ll see, he’ll come home drunk tonight…’
 
 # заголовок записи в книжке
 ru: Громкоговоритель
-en: 
+en: Loudspeaker
 
 ru: В эту минуту разговор воспитанниц был прерван трубным сморканьем, заглушившим даже все продолжающееся пение огнетушителя, и коровий голос начал:
-en: 
+en: At that moment the pupils’ conversation was interrupted by a trumpeting blast of nose-blowing that drowned even the still continuing song of the extinguisher, and a voice like a cow’s began:
 
 # говорит: Громкоговоритель
 ru: — …бретение…
-en: 
+en: ‘…{vention|обрывок слова invention — «изобретение»}…’
 
 ru: Старухи, пригнувшись и не оборачиваясь на стоявший в углу на мытом паркете громкоговоритель, продолжали есть, надеясь, что их минет чаша сия.
-en: 
+en: The old women, ducking their heads and not turning round to look at the loudspeaker that stood in the corner on the washed parquet, went on eating, hoping that {this cup would pass from them|«минует чаша сия» — слова Христа в Гефсиманском саду (Евангелие от Матфея, 26:39)}.
 
 ru: Но громкоговоритель бодро продолжал:
-en: 
+en: But the loudspeaker went on cheerfully:
 
 # говорит: Громкоговоритель
 ru: — Евокрррахххх видусоб… ценное изобретение. Дорожный мастер Мурманской железной дороги товарищ Сокуцкий, — Самара, Орел, Клеопатра, Устинья, Царицын, Клементий, Ифигения, Йорк, — Со-куц-кий…
-en: 
+en: ‘{Yevokrrrakhkhkhkh vidusob|хрип и треск громкоговорителя}… a valuable invention. The track foreman of the Murmansk Railway, Comrade Sokutsky — {Samara, Oryol, Kleopatra, Ustinya, Tsaritsyn, Klementy, Ifigenia, York|фамилию диктуют по буквам — первыми буквами слов: С-о-к-у-ц-к-и-й (Самара, Орёл, Клеопатра, Устинья, Царицын, Клементий, Ифигения, Йорк)} — {So-kuts-ky|«Со-куц-кий» — фамилия по слогам}…’
 
 ru: Труба с хрипом втянула в себя воздух и насморочным голосом возобновила передачу:
-en: 
+en: The horn drew in air with a wheeze and resumed the broadcast in a snuffling voice:
 
 # говорит: Громкоговоритель
 ru: — …изобрел световую сигнализацию на снегоочистителях. Изобретение одобрено Доризулом, — Дарья, Онега, Раймонд…
-en: 
+en: ‘…has invented light signalling for snowploughs. The invention has been approved by {Dorizul|«Доризул» — сокращённое название некоего дорожного ведомства} — {Darya, Onega, Raymond|название диктуют по буквам: Д-о-р… (Дарья, Онега, Раймонд)}…’
 
 ru: Старушки серыми утицами поплыли в свои комнаты.
-en: 
+en: The old ladies sailed off to their rooms like little grey ducks.
 
 ru: Труба, подпрыгивая от собственной мощи, продолжала бушевать в пустой комнате:
-en: 
+en: The horn, bouncing with its own power, went on raging in the empty room:
 
 # говорит: Громкоговоритель
 ru: — …А теперь прослушайте новгородские частушки…
-en: 
+en: ‘…And now listen to some Novgorod chastushki…’
 
 ru: Далеко-далеко, в самом центре земли, кто-то тронул балалаечные струны, и черноземный Баттистини запел:
-en: 
+en: Far, far away, in the very centre of the earth, someone touched the strings of a balalaika, and a {Black Earth Battistini|«черноземный Баттистини» — певец из российской глубинки (Чернозёмный край — плодородная земля средней России); М. Баттистини — знаменитый итальянский баритон} began to sing:
 
 # стихи: строки через « / »
 ru: На стене клопы сидели / И на солнце щурились, / Фининспектора узрели — / Сразу окочурились…
-en: 
+en: Bedbugs sat upon the wall, / In the sunshine squinting, blinking; / Spied the tax inspector — all / {Kicked the bucket|«окочурились» — разг. «померли» (kick the bucket — «сыграть в ящик», букв. «пнуть ведро»)} {quick as winking|в мгновение ока (разг. «быстрее, чем моргнёшь»)}…
 
 ru: В центре земли эти частушки вызвали бурную деятельность.
-en: 
+en: In the centre of the earth these chastushki set off a storm of activity.
 
 ru: В трубе послышался страшный рокот.
-en: 
+en: A terrible rumbling was heard in the horn.
 
 ru: Не то это были громовые аплодисменты, не то начали работать подземные вулканы.
-en: 
+en: It might have been thunderous applause, or it might have been subterranean volcanoes starting up.
 
 ru: Между тем помрачневший инспектор пожарной охраны спустился задом по чердачной лестнице и,
-en: 
+en: Meanwhile the fire inspector, now gloomy, climbed down the attic ladder backwards and,
 
 ru: снова очутившись в кухне, увидел пятерых граждан, которые прямо руками выкапывали из бочки кислую капусту и обжирались ею.
-en: 
+en: finding himself in the kitchen once more, saw five citizens who were digging sauerkraut out of a barrel with their bare hands and gorging themselves on it.
 
 # предмет для осмотра
 ru: Бочка
-en: 
+en: Barrel
 
 ru: Ели они в молчании.
-en: 
+en: They ate in silence.
 
 ru: Один только Паша Эмильевич по-гурмански крутил головой и, снимая с усов капустные водоросли, с трудом говорил:
-en: 
+en: Only Pasha Emilyevich wagged his head like a gourmet and, removing the cabbage seaweed from his moustache, said with difficulty:
 
 # крылатая фраза (кусок строки)
 ru: Такую капусту грешно есть помимо водки.
-en: 
+en: It’s a sin to eat cabbage like this without vodka.
 
 # говорит: Паша Эмильевич
 ru: — Такую капусту грешно есть помимо водки.
-en: 
+en: ‘It’s a sin to eat cabbage like this without vodka.’
 
 # выбор игрока
 ru: Поинтересоваться, кто такие
-en: 
+en: Ask who they are
 
 # выбор игрока
 ru: Не обратить внимания
-en: 
+en: Pay no attention
 
 # дописано для игры (не из романа)
 ru: Остап хотел было пройти мимо, но не удержался.
-en: 
+en: Ostap was about to walk past, but could not resist.
 
 # говорит: Остап Бендер
 ru: — Новая партия старушек? — спросил Остап.
-en: 
+en: ‘A new batch of old ladies?’ asked Ostap.
 
 # говорит: Альхен
 ru: — Это сироты, — ответил Альхен, выжимая плечом инспектора из кухни и исподволь грозя сиротам кулаком.
-en: 
+en: ‘These are orphans,’ answered Alkhen, shouldering the inspector out of the kitchen and surreptitiously shaking his fist at the orphans.
 
 # выбор игрока
 ru: Дожать завхоза
-en: 
+en: Keep pressing the supplies manager
 
 # выбор игрока
 ru: Поверить на слово
-en: 
+en: Take his word for it
 
 # дописано для игры (не из романа)
 ru: Остап кивнул было, но тут же прищурился.
-en: 
+en: Ostap was about to nod, but at once narrowed his eyes.
 
 # говорит: Остап Бендер
 ru: — Дети Поволжья?
-en: 
+en: ‘{Children of the Volga region|«Дети Поволжья» — сироты голода 1921–1922 годов в Поволжье}?’
 
 ru: Альхен замялся.
-en: 
+en: Alkhen hesitated.
 
 # говорит: Остап Бендер
 ru: — Тяжелое наследие царского режима?
-en: 
+en: ‘The heavy legacy of the Tsarist regime?’
 
 ru: Альхен развел руками: мол, ничего не поделаешь, раз такое наследие.
-en: 
+en: Alkhen spread his hands, as if to say: it can’t be helped, if that’s the legacy.
 
 # крылатая фраза (кусок строки)
 ru: Совместное воспитание обоих полов по комплексному методу?
-en: 
+en: {Co-education|совместное воспитание и обучение мальчиков и девочек} of both sexes by the {complex method|«комплексный метод» — модная в 1920-е годы советская система обучения (по темам, а не по предметам)}?
 
 # говорит: Остап Бендер
 ru: — Совместное воспитание обоих полов по комплексному методу?
-en: 
+en: ‘{Co-education|совместное воспитание и обучение мальчиков и девочек} of both sexes by the {complex method|«комплексный метод» — модная в 1920-е годы советская система обучения (по темам, а не по предметам)}?’
 
 ru: Застенчивый Александр Яковлевич тут же, без промедления, пригласил пожарного инспектора отобедать чем бог послал.
-en: 
+en: The bashful Alexander Yakovlevich there and then, without delay, invited the fire inspector to dine on {whatever God had sent|«чем бог послал» — чем богаты, тем и рады; что есть в доме}.
 
 # выбор игрока
 ru: Принять приглашение
-en: 
+en: Accept the invitation
 
 # выбор игрока
 ru: Отказаться: служба
-en: 
+en: Decline: duty calls
 
 # дописано для игры (не из романа)
 ru: Остап начал было отказываться, но завхоз краснел так умоляюще, что отказать было невозможно.
-en: 
+en: Ostap began to decline, but the supplies manager blushed so imploringly that it was impossible to refuse.
 
 # подпись места
 ru: У завхоза
-en: 
+en: At the Supplies Manager’s
 
 # заголовок записи в книжке
 ru: Обед Александра Яковлевича
-en: 
+en: Alexander Yakovlevich’s Lunch
 
 ru: В этот день бог послал Александру Яковлевичу на обед бутылку зубровки, домашние грибки, форшмак из селедки, украинский борщ с мясом первого сорта, курицу с рисом и компот из сушеных яблок.
-en: 
+en: That day God sent Alexander Yakovlevich for lunch a bottle of zubrovka, home-pickled mushrooms, herring forshmak, Ukrainian borscht with first-grade meat, chicken with rice and a compote of dried apples.
 
 # говорит: Альхен
 ru: — Сашхен, — сказал Александр Яковлевич, — познакомься с товарищем из губпожара.
-en: 
+en: ‘Sashkhen,’ said Alexander Yakovlevich, ‘meet the comrade from the {Provincial Fire Department|«губпожар» — губернская пожарная охрана}.’
 
 ru: Остап артистически раскланялся с хозяйкой дома и объявил ей такой длиннющий и двусмысленный комплимент, что даже не смог довести его до конца.
-en: 
+en: Ostap bowed artistically to the lady of the house and paid her such an interminable and equivocal compliment that he could not even bring it to an end.
 
 ru: Сашхен — рослая дама, миловидность которой была несколько обезображена николаевскими полубакенбардами, тихо засмеялась и выпила с мужчинами.
-en: 
+en: Sashkhen — a tall lady whose comeliness was somewhat disfigured by {Nicholas-style half-whiskers|«николаевские полубакенбарды» — короткие бакенбарды, как носили при Николае I} — laughed quietly and drank with the men.
 
 # выбор игрока
 ru: Поднять рюмку за хозяйство
-en: 
+en: Raise a glass to the household
 
 # выбор игрока
 ru: Поднять рюмку за хозяйку
-en: 
+en: Raise a glass to the hostess
 
 # дописано для игры (не из романа)
 ru: Остап поднял было рюмку за хозяйку, но вовремя поправился.
-en: 
+en: Ostap was about to raise his glass to the hostess, but corrected himself in time.
 
 # крылатая фраза (кусок строки)
 ru: Пью за ваше коммунальное хозяйство!
-en: 
+en: I drink to your {communal household|«коммунальное хозяйство» — городское хозяйство, коммунальные службы; Остап пьёт не за хозяйку, а за «хозяйство»}!
 
 # говорит: Остап Бендер
 ru: — Пью за ваше коммунальное хозяйство! — воскликнул Остап.
-en: 
+en: ‘I drink to your {communal household|«коммунальное хозяйство» — городское хозяйство, коммунальные службы; Остап пьёт не за хозяйку, а за «хозяйство»}!’ exclaimed Ostap.
 
 ru: Обед прошел весело, и только за компотом Остап вспомнил о цели своего посещения.
-en: 
+en: Lunch passed merrily, and only over the compote did Ostap remember the purpose of his visit.
 
 # говорит: Остап Бендер
 ru: — Отчего, — спросил он, — в вашем кефирном заведении такой скудный инвентарь?
-en: 
+en: ‘Why is it,’ he asked, ‘that your {kefir establishment|«кефирное заведение» — шутливо о богадельне, где старикам дают кефир} has such a meagre inventory?’
 
 # говорит: Альхен
 ru: — Как же, — заволновался Альхен, — а фисгармония?
-en: 
+en: ‘What do you mean?’ said Alkhen, growing agitated. ‘What about the harmonium?’
 
 # крылатая фраза (кусок строки)
 ru: Знаю, знаю, вокс гуманум.
-en: 
+en: I know, I know, {vox humanum|«вокс гуманум» — Остап путает латынь: регистр органа и фисгармонии называется vox humana — «человеческий голос»}.
 
 # говорит: Остап Бендер
 ru: — Знаю, знаю, вокс гуманум. Но посидеть у вас со вкусом абсолютно не на чем. Одни садовые лоханки.
-en: 
+en: ‘I know, I know, {vox humanum|«вокс гуманум» — Остап путает латынь: регистр органа и фисгармонии называется vox humana — «человеческий голос»}. But there’s absolutely nothing in your place to sit on in style. Nothing but {garden tubs|«садовые лоханки» — насмешливо о садовых скамейках (лохань — корыто)}.’
 
 # говорит: Альхен
 ru: — В красном уголке есть стул, — обиделся Альхен, — английский стул. Говорят, еще от старой обстановки остался.
-en: 
+en: ‘There’s a chair in the Red Corner,’ said Alkhen, offended, ‘an English chair. They say it’s left over from the old furnishings.’
 
 # выбор игрока
 ru: Напроситься в красный уголок
-en: 
+en: Invite yourself to the Red Corner
 
 # выбор игрока
 ru: Спросить прямо, где этот стул
-en: 
+en: Ask straight out where the chair is
 
 # дописано для игры (не из романа)
 ru: Остап хотел было спросить прямо, но пожарному инспектору стулья ни к чему.
-en: 
+en: Ostap was about to ask straight out, but a fire inspector has no use for chairs.
 
 # говорит: Остап Бендер
 ru: — А я, кстати, не видел вашего красного уголка. Как он в смысле пожарной охраны? Не подкачает? Придется посмотреть.
-en: 
+en: ‘By the way, I haven’t seen your Red Corner. How does it stand from the fire-protection point of view? It won’t {let us down|подведёт (let down — подвести)}? I’ll have to take a look.’
 
 # говорит: Альхен
 ru: — Милости просим.
-en: 
+en: ‘{You’re most welcome|«милости просим» — пожалуйста, добро пожаловать}.’
 
 ru: Остап поблагодарил хозяйку за обед и тронулся.
-en: 
+en: Ostap thanked the hostess for the lunch and set off.
 
 # подпись места · заголовок записи в книжке
 ru: Красный уголок
-en: 
+en: The Red Corner
 
 ru: В красном уголке примусов не разводили, временных печей не было, дымоходы были в исправности и прочищались регулярно, но стула, к непомерному удивлению Альхена, не было.
-en: 
+en: In the Red Corner no Primus stoves were lit, there were no makeshift stoves, the chimneys were in good repair and were swept regularly, but the chair, to Alkhen’s inordinate surprise, was not there.
 
 # предмет для осмотра
 ru: Где стоял стул
-en: 
+en: Where the Chair Stood
 
 ru: Бросились искать стул.
-en: 
+en: Everyone rushed to look for the chair.
 
 ru: Заглядывали под кровати и под скамейки, отодвинули для чего-то фисгармонию; допытывались у старушек, которые опасливо поглядывали на Пашу Эмильевича, но стула так и не нашли.
-en: 
+en: They looked under the beds and under the benches, for some reason moved the harmonium aside, and questioned the old ladies closely — they kept glancing warily at Pasha Emilyevich — but the chair was never found.
 
 ru: Паша Эмильевич проявил в розыске стула большое усердие.
-en: 
+en: Pasha Emilyevich showed great zeal in the search for the chair.
 
 ru: Все уже успокоились, а Паша Эмильевич все еще бродил по комнатам, заглядывал под графины, передвигал чайные жестяные кружки и бормотал:
-en: 
+en: Everyone had calmed down by now, but Pasha Emilyevich was still wandering about the rooms, looking under carafes, shifting the tin tea mugs about and muttering:
 
 # говорит: Паша Эмильевич
 ru: — Где же он может быть? Сегодня он был, я видел его собственными глазами! Смешно даже.
-en: 
+en: ‘Where can it be? It was here today, I saw it with my own eyes! It’s quite laughable.’
 
 # говорит: Остап Бендер
 ru: — Грустно, девицы, — ледяным голосом сказал Остап.
-en: 
+en: ‘How sad, girls,’ said Ostap in an icy voice.
 
 # говорит: Паша Эмильевич
 ru: — Это просто смешно! — нагло повторял Паша Эмильевич.
-en: 
+en: ‘It’s simply laughable!’ Pasha Emilyevich kept repeating brazenly.
 
 ru: Но тут певший все время пеногон-огнетушитель «Эклер» взял самое верхнее фа, на что способна одна лишь народная артистка республики Нежданова, смолк на секунду и с криком выпустил первую пенную струю, залившую потолок и сбившую с головы повара туальденоровый колпак.
-en: 
+en: But at this point the ‘Éclair’ foam fire extinguisher, which had been singing all the while, hit the very top F, of which only the {People’s Artist of the Republic|«народная артистка республики» — почётное советское звание} Nezhdanova is capable, fell silent for a second and, with a shriek, let loose its first jet of foam, which drenched the ceiling and knocked the toile du Nord cap off the cook’s head.
 
 ru: За первой струей пеногон-огнетушитель выпустил вторую струю туальденорового цвета, повалившую несовершеннолетнего Исидора Яковлевича.
-en: 
+en: After the first jet the foam fire extinguisher let loose a second jet, the colour of toile du Nord, which knocked down the under-age Isidor Yakovlevich.
 
 ru: После этого работа «Эклера» стала бесперебойной.
-en: 
+en: From then on the ‘Éclair’ worked {without a hitch|без перебоев, без сучка без задоринки (hitch — заминка)}.
 
 ru: К месту происшествия ринулись Паша Эмильевич, Альхен и все уцелевшие Яковлевичи.
-en: 
+en: Pasha Emilyevich, Alkhen and all the surviving Yakovleviches rushed to the scene of the incident.
 
 # говорит: Остап Бендер
 ru: — Чистая работа! — сказал Остап. — Идиотская выдумка!
-en: 
+en: ‘Neat work!’ said Ostap. ‘An idiotic contraption!’
 
 ru: Старухи, оставшись с Остапом наедине, без начальства, сейчас же стали заявлять претензии:
-en: 
+en: The old women, left alone with Ostap, without their superiors, at once began to lodge complaints:
 
 # говорит: Старушка
 ru: — Брательников в доме поселил. Обжираются.
-en: 
+en: ‘He’s gone and settled his brothers in the home. They gorge themselves.’
 
 # говорит: Другая старушка
 ru: — Поросят молоком кормит, а нам кашу сует.
-en: 
+en: ‘He feeds the piglets on milk and shoves porridge at us.’
 
 # говорит: Третья старушка
 ru: — Все из дому повыносил.
-en: 
+en: ‘He’s carted everything out of the house.’
 
 # крылатая фраза (кусок строки)
 ru: Меня сенат не уполномочил.
-en: 
+en: The Senate has not authorised me.
 
 # говорит: Остап Бендер
 ru: — Спокойно, девицы, — сказал Остап, отступая, — это к вам из инспекции труда придут. Меня сенат не уполномочил.
-en: 
+en: ‘Calm down, girls,’ said Ostap, backing away, ‘someone from the labour inspectorate will come to see you about that. The Senate has not authorised me.’
 
 ru: Старухи не слушали.
-en: 
+en: The old women were not listening.
 
 # говорит: Старушка
 ru: — А Пашка-то Мелентьевич, этот стул он сегодня унес и продал. Сама видела.
-en: 
+en: ‘And that {Pashka Melentyevich|«Пашка-то Мелентьевич» — старушка пренебрежительно зовёт Пашу «Пашкой» и путает отчество}, he took that chair away today and sold it. I saw it myself.’
 
 # говорит: Остап Бендер
 ru: — Кому? — закричал Остап.
-en: 
+en: ‘Who to?’ shouted Ostap.
 
 # говорит: Другая старушка
 ru: — Продал — и все. Мое одеяло продать хотел.
-en: 
+en: ‘He sold it, and that’s that. He wanted to sell my blanket too.’
 
 # подпись места
 ru: Коридор
-en: 
+en: The Corridor
 
 ru: В коридоре шла ожесточенная борьба с огнетушителем.
-en: 
+en: In the corridor a fierce battle with the extinguisher was under way.
 
 ru: Наконец человеческий гений победил, и пеногон, растоптанный железными ногами Паши Эмильевича, выпустил последнюю вялую струю и затих навсегда.
-en: 
+en: At last human genius prevailed, and the foam-thrower, trampled by Pasha Emilyevich’s iron feet, let out a last limp jet and fell silent for ever.
 
 ru: Старух послали мыть пол.
-en: 
+en: The old women were sent to wash the floor.
 
 # выбор игрока
 ru: Подойти к Паше Эмильевичу вплотную
-en: 
+en: Go right up to Pasha Emilyevich
 
 # выбор игрока
 ru: Окликнуть его издали
-en: 
+en: Call out to him from a distance
 
 # дописано для игры (не из романа)
 ru: Окликать Пашу издали Остап не стал.
-en: 
+en: Ostap did not call out to Pasha from a distance.
 
 ru: Инспектор пожарной охраны пригнул голову и, слегка покачивая бедрами, подошел к Паше Эмильевичу.
-en: 
+en: The fire inspector lowered his head and, swaying his hips slightly, went up to Pasha Emilyevich.
 
 # заголовок записи в книжке
 ru: Знакомые Остапа Бендера
-en: Ostap Bender’s acquaintances
+en: Ostap Bender’s Acquaintances
 
 # говорит: Остап Бендер
 ru: — Один мой знакомый, — сказал Остап веско, — тоже продавал государственную мебель. Теперь он пошел в монахи — сидит в допре.
-en: 
+en: ‘An acquaintance of mine,’ said Ostap weightily, ‘also used to sell state furniture. Now he’s become a monk — he’s sitting in {the house of correction|«допр» — дом принудительных работ, тюрьма}.’
 
 # говорит: Паша Эмильевич
 ru: — Мне ваши беспочвенные обвинения странны, — заметил Паша Эмильевич, от которого шел сильный запах пенных струй.
-en: 
+en: ‘Your groundless accusations are strange to me,’ remarked Pasha Emilyevich, who gave off a strong smell of foam jets.
 
 # говорит: Остап Бендер
 ru: — Ты кому продал стул? — спросил Остап позванивающим шепотом.
-en: 
+en: ‘Who did you sell the chair to?’ asked Ostap in a faintly ringing whisper.
 
 ru: Здесь Паша Эмильевич, обладавший сверхъестественным чутьем, понял, что сейчас его будут бить, может быть даже ногами.
-en: 
+en: At this point Pasha Emilyevich, who possessed a supernatural instinct, realised that he was about to be beaten, perhaps even kicked.
 
 # говорит: Паша Эмильевич
 ru: — Перекупщику, — ответил он.
-en: 
+en: ‘To a second-hand dealer,’ he replied.
 
 # говорит: Остап Бендер
 ru: — Адрес?
-en: 
+en: ‘Address?’
 
 # говорит: Паша Эмильевич
 ru: — Я его первый раз в жизни видел.
-en: 
+en: ‘It was the first time in my life I’d seen him.’
 
 # говорит: Остап Бендер
 ru: — Первый раз в жизни?
-en: 
+en: ‘The first time in your life?’
 
 # говорит: Паша Эмильевич
 ru: — Ей-богу.
-en: 
+en: ‘{Honest to God|«ей-богу» — честное слово, клянусь}.’
 
 # выбор игрока
 ru: Помечтать о расправе
-en: 
+en: Dream of a good thrashing
 
 # выбор игрока
 ru: Пригрозить милицией
-en: 
+en: Threaten him with the militia
 
 # дописано для игры (не из романа)
 ru: Остап хотел было пригрозить милицией, но пожарному инспектору милиция была ни к чему.
-en: 
+en: Ostap was about to threaten him with the militia, but a fire inspector had no use for the militia.
 
 # крылатая фраза (кусок строки)
 ru: Набил бы я тебе рыло, только Заратустра не позволяет.
-en: 
+en: I’d {smash your snout in|набил бы я тебе рыло (smash in — разбить, расквасить; snout — рыло)}, only Zarathustra won’t allow it.
 
 # говорит: Остап Бендер
 ru: — Набил бы я тебе рыло, — мечтательно сообщил Остап, — только Заратустра не позволяет. Ну, пошел к чертовой матери.
-en: 
+en: ‘I’d {smash your snout in|набил бы я тебе рыло (smash in — разбить, расквасить; snout — рыло)},’ Ostap informed him dreamily, ‘only Zarathustra won’t allow it. Well, {go to the devil|«пошёл к чёртовой матери» — убирайся к чёрту}.’
 
 ru: Паша Эмильевич искательно улыбнулся и стал отходить.
-en: 
+en: Pasha Emilyevich smiled ingratiatingly and began to edge away.
 
 # выбор игрока
 ru: Окликнуть: каков перекупщик?
-en: 
+en: Call him back: what was the dealer like?
 
 # выбор игрока
 ru: Отпустить с миром
-en: 
+en: Let him go in peace
 
 # дописано для игры (не из романа)
 ru: Паша Эмильевич почти скрылся, но Остап вспомнил главное.
-en: 
+en: Pasha Emilyevich had almost disappeared, but Ostap remembered the main thing.
 
 # говорит: Остап Бендер
 ru: — Ну ты, жертва аборта, — высокомерно сказал Остап, — отдай концы, не отчаливай. Перекупщик что, блондин, брюнет?
-en: 
+en: ‘Hey you, {abortion victim|«жертва аборта» — грубое ругательство: недоносок},’ said Ostap haughtily, ‘{cast off — don’t push off|«отдай концы, не отчаливай» — Остап путает морские команды: «отдать концы» — отвязать швартовы (и разг. «умереть»), «отчаливать» — отплывать; а push off — и «отчаливать», и разг. «проваливай»}. Was the dealer fair or dark?’
 
 ru: Паша Эмильевич стал подробно объяснять.
-en: 
+en: Pasha Emilyevich began to explain in detail.
 
 ru: Остап внимательно его выслушал и окончил интервью словами:
-en: 
+en: Ostap {heard him out|выслушал (hear out — выслушать до конца)} attentively and concluded the interview with the words:
 
 # говорит: Остап Бендер
 ru: — Это, безусловно, к пожарной охране не относится.
-en: 
+en: ‘This, undoubtedly, has nothing to do with the fire brigade.’
 
 ru: В коридоре к уходящему Бендеру подошел застенчивый Альхен и дал ему червонец.
-en: 
+en: In the corridor the bashful Alkhen came up to the departing Bender and gave him a chervonets.
 
 # говорит: Остап Бендер
 ru: — Это сто четырнадцатая статья Уголовного кодекса, — сказал Остап, — дача взятки должностному лицу при исполнении служебных обязанностей.
-en: 
+en: ‘That’s Article 114 of the Criminal Code,’ said Ostap. ‘Offering a bribe to an official in the performance of his duties.’
 
 # выбор игрока
 ru: Взять червонец
-en: 
+en: Take the chervonets
 
 # выбор игрока
 ru: Отказаться от взятки
-en: 
+en: Refuse the bribe
 
 # дописано для игры (не из романа)
 ru: Остап отвел было руку завхоза — и передумал: червонец на дороге не валяется.
-en: 
+en: Ostap was about to push the supplies manager’s hand away — and {thought better of it|раздумал, передумал}: a chervonets {doesn’t grow on trees|«на дороге не валяется» (money doesn’t grow on trees — деньги на деревьях не растут)}.
 
 ru: Но деньги взял и, не попрощавшись с Александром Яковлевичем, направился к выходу.
-en: 
+en: But he took the money and, without saying goodbye to Alexander Yakovlevich, headed for the exit.
 
 ru: Дверь, снабженная могучим прибором, с натугой растворилась и дала Остапу под зад толчок в полторы тонны весом.
-en: 
+en: The door, equipped with a mighty device, swung open with a strain and gave Ostap a shove in the backside weighing a ton and a half.
 
 # крылатая фраза (кусок строки)
 ru: Удар состоялся, заседание продолжается!
-en: 
+en: The blow has taken place, the meeting continues!
 
 # говорит: Остап Бендер
 ru: — Удар состоялся, — сказал Остап, потирая ушибленное место, — заседание продолжается!
-en: 
+en: ‘The blow has taken place,’ said Ostap, rubbing the bruised spot, ‘the meeting continues!’
