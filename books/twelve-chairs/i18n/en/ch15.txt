@@ -3,38 +3,38 @@
 
 # заголовок записи в книжке
 ru: Статистика
-en: 
+en: Statistics
 
 # подпись места · заголовок записи в книжке
 ru: Статистическая таблица
-en: 
+en: The statistical chart
 
 # крылатая фраза (кусок строки)
 ru: Статистика знает все.
-en: 
+en: Statistics knows everything.
 
 # выбор игрока
 ru: Поверить статистике на слово
-en: 
+en: {Take statistics at its word|поверить статистике на слово (take someone at their word — поверить кому-то на слово)}
 
 # выбор игрока
 ru: Усомниться: так уж и все?
-en: 
+en: Doubt it: everything, really?
 
 # дописано для игры (не из романа)
 ru: Усомниться можно и потом. Сперва — что ей известно.
-en: 
+en: There will be time for doubts later. First — what it knows.
 
 # предмет для осмотра
 ru: Пашня
-en: 
+en: Ploughland
 
 # заголовок записи в книжке
 ru: Пахотная земля
-en: 
+en: Arable land
 
 ru: Точно учтено количество пахотной земли в СССР с подразделением на чернозем, суглинок и лёсс.
-en: 
+en: The amount of arable land in the USSR has been precisely {accounted for|учтено (account for — учитывать; объяснять)}, {broken down into|с подразделением на (break down into — разбить на части, подразделить)} chernozem, loam and loess.
 
 # предмет для осмотра
 ru: Толстые книги
@@ -42,503 +42,503 @@ en: Thick books
 
 # заголовок записи в книжке
 ru: Аккуратные толстые книги
-en: 
+en: Neat thick books
 
 ru: Все граждане обоего пола записаны в аккуратные толстые книги, так хорошо известные Ипполиту Матвеевичу Воробьянинову — книги загсов.
-en: 
+en: All citizens of both sexes are {entered in|записаны в (enter — и «входить», и «вносить в список»)} neat thick books, so well known to Ippolit Matveyevich Vorobyaninov — the books of the registry offices.
 
 # заголовок записи в книжке
 ru: Средний гражданин
-en: 
+en: The average citizen
 
 ru: Известно, сколько какой пищи съедает в год средний гражданин республики.
-en: 
+en: It is known how much of every kind of food the average citizen of the republic eats in a year.
 
 # предмет для осмотра
 ru: Водка и закуска
-en: 
+en: Vodka and snacks
 
 ru: Известно, сколько этот средний гражданин выпивает в среднем водки, с примерным указанием потребляемой закуски.
-en: 
+en: It is known how much vodka this average citizen drinks {on average|в среднем}, with an approximate indication of the snacks {consumed|потребляемой (consume — потреблять, поглощать)}.
 
 # заголовок записи в книжке
 ru: Точные сведения
-en: 
+en: Precise information
 
 ru: Известно, сколько в стране охотников, балерин, револьверных станков, собак всех пород, велосипедов, памятников, девушек, маяков и швейных машинок.
-en: 
+en: It is known how many hunters, ballerinas, {turret lathes|«револьверные станки» — токарные станки с поворотной головкой на несколько резцов, как барабан у револьвера}, dogs of every breed, bicycles, monuments, girls, lighthouses and sewing machines there are in the country.
 
 # выбор: мысль
 ru: Сколько же в стране маяков?..
-en: 
+en: So how many lighthouses are there in the country?…
 
 # крылатая фраза (кусок строки)
 ru: Как много жизни, полной пыла, страстей и мысли, глядит на нас со статистических таблиц!
-en: 
+en: How much life, full of ardour, passions and thought, {gazes out at|глядит на (gaze out — смотреть, выглядывать)} us from the statistical charts!
 
 # заголовок записи в книжке
 ru: Розовощекий индивид
-en: 
+en: The {rosy-cheeked|розовощёкий} individual
 
 ru: Кто он, розовощекий индивид, сидящий с салфеткой на груди за столиком и с аппетитом уничтожающий дымящуюся снедь?
-en: 
+en: Who is he, this {rosy-cheeked|розовощёкий} individual, sitting at a little table with a napkin on his chest and demolishing the steaming victuals with a hearty appetite?
 
 # выбор игрока
 ru: Уплетать дымящуюся снедь
-en: 
+en: {Tuck into|уплетать (tuck into — с аппетитом приняться за еду; брит.)} the steaming victuals
 
 # выбор игрока
 ru: Отложить вилку
-en: 
+en: {Put down|отложить (put down — положить, опустить)} the fork
 
 # дописано для игры (не из романа)
 ru: Но средний гражданин вилок не откладывает: его порция учтена.
-en: 
+en: But the average citizen never {puts down|откладывает (put down — положить, опустить)} his fork: his portion has been {accounted for|учтена (account for — учитывать; объяснять)}.
 
 # предмет для осмотра
 ru: Быки
-en: 
+en: Oxen
 
 # заголовок записи в книжке
 ru: Стада миниатюрных быков
-en: 
+en: Herds of miniature oxen
 
 ru: Вокруг него лежат стада миниатюрных быков.
-en: 
+en: Around him lie herds of miniature oxen.
 
 # предмет для осмотра
 ru: Свиньи
-en: 
+en: Pigs
 
 # заголовок записи в книжке
 ru: Жирные свиньи
-en: 
+en: Fat pigs
 
 ru: Жирные свиньи сбились в угол таблицы.
-en: 
+en: Fat pigs have huddled in a corner of the chart.
 
 # предмет для осмотра
 ru: Бассейн
-en: 
+en: Pool
 
 # заголовок записи в книжке
 ru: Специальный статистический бассейн
-en: 
+en: Special statistical pool
 
 ru: В специальном статистическом бассейне плещутся бесчисленные осетры, налимы и рыба чехонь.
-en: 
+en: In a special statistical pool countless sturgeon, burbot and sabrefish are {splashing about|плещутся (splash about — плескаться)}.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Куры
-en: 
+en: Hens
 
 ru: На плечах, руках и голове индивида сидят куры.
-en: 
+en: Hens are perched on the individual’s shoulders, arms and head.
 
 # предмет для осмотра
 ru: Гуси, утки, индейки
-en: 
+en: Geese, ducks, turkeys
 
 # заголовок записи в книжке
 ru: Домашние гуси, утки и индейки
-en: 
+en: Domestic geese, ducks and turkeys
 
 ru: В перистых облаках летают домашние гуси, утки и индейки.
-en: 
+en: In feathery {cirrus clouds|перистые облака (лат. cirrus — «завиток»)} fly domestic geese, ducks and turkeys.
 
 # предмет для осмотра
 ru: Под столом
-en: 
+en: Under the table
 
 # заголовок записи в книжке
 ru: Два кролика
-en: 
+en: Two rabbits
 
 ru: Под столом прячутся два кролика.
-en: 
+en: Two rabbits are hiding under the table.
 
 # заголовок записи в книжке
 ru: Пирамиды и вавилоны из печеного хлеба
-en: 
+en: Pyramids and Babylons of baked bread
 
 ru: На горизонте возвышаются пирамиды и вавилоны из печеного хлеба.
-en: 
+en: On the horizon rise pyramids and Babylons of baked bread.
 
 # предмет для осмотра
 ru: Крепость из варенья
-en: 
+en: Fortress of jam
 
 # заголовок записи в книжке
 ru: Небольшая крепость из варенья
-en: 
+en: Small fortress of jam
 
 ru: Небольшая крепость из варенья омывается молочной рекой.
-en: 
+en: A small fortress of jam {is washed|омывается (wash — мыть; омывать — о море, реке)} by a {river of milk|«молочная река» — как в сказках: «молочные реки, кисельные берега» — край изобилия}.
 
 # предмет для осмотра
 ru: Огурец
-en: 
+en: Cucumber
 
 # заголовок записи в книжке
 ru: Огурец величиною в пизанскую башню
-en: 
+en: Cucumber the size of the {Leaning Tower of Pisa|Пизанская башня (leaning — наклонная, «падающая»)}
 
 ru: Огурец, величиною в пизанскую башню, стоит на горизонте.
-en: 
+en: A cucumber the size of the {Leaning Tower of Pisa|Пизанская башня (leaning — наклонная, «падающая»)} stands on the horizon.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Вина, водки и наливки
-en: 
+en: Wines, vodkas and liqueurs
 
 ru: За крепостными валами из соли и перцу пополуротно маршируют вина, водки и наливки.
-en: 
+en: Behind fortress ramparts of salt and pepper, wines, vodkas and liqueurs march {in half-companies|«пополуротно» — строем по полуротам (company — рота)}.
 
 # заголовок записи в книжке
 ru: Безалкогольные напитки
-en: 
+en: {Soft drinks|безалкогольные напитки (soft — мягкий: «мягкие», то есть без спирта)}
 
 ru: В арьергарде жалкой кучкой плетутся безалкогольные напитки: нестроевые нарзаны, лимонады и сифоны в проволочных сетках.
-en: 
+en: In the rearguard {a sorry little band|жалкой кучкой (band — отряд, кучка людей; оркестр)} of {soft drinks|безалкогольные напитки} {straggles along|плетётся (straggle — отставать, тащиться в хвосте)}: {non-combatant|нестроевые (в армии — не участвующие в бою: писари, обозные, санитары)} Narzans, lemonades and siphons in wire netting.
 
 ru: Кто же этот розовощекий индивид — обжора, пьянчуга и сластун?
-en: 
+en: Who, then, is this {rosy-cheeked|розовощёкий} individual — a glutton, a boozer and a lover of sweets?
 
 # заголовок записи в книжке
 ru: Гаргантюа, король дипсодов
-en: 
+en: Gargantua, king of the Dipsodes
 
 ru: Гаргантюа, король дипсодов?
-en: 
+en: Gargantua, king of the Dipsodes?
 
 # заголовок записи в книжке
 ru: Силач Фосс
-en: 
+en: Foss the strongman
 
 ru: Силач Фосс?
-en: 
+en: Foss the strongman?
 
 # заголовок записи в книжке
 ru: Яшка Красная Рубашка
-en: 
+en: {Yashka Red Shirt|«Яшка Красная Рубашка» — прозвище в рифму: Яшка — рубашка}
 
 ru: Легендарный солдат Яшка Красная Рубашка?
-en: 
+en: The legendary soldier {Yashka Red Shirt|«Яшка Красная Рубашка» — прозвище в рифму: Яшка — рубашка}?
 
 # заголовок записи в книжке
 ru: Лукулл
-en: 
+en: Lucullus
 
 ru: Лукулл?
-en: 
+en: Lucullus?
 
 # выбор игрока
 ru: Нет — средний гражданин
-en: 
+en: No — the average citizen
 
 # выбор игрока
 ru: Лукулл!
-en: 
+en: Lucullus!
 
 # выбор игрока
 ru: Гаргантюа!
-en: 
+en: Gargantua!
 
 # дописано для игры (не из романа)
 ru: Нет, и не Гаргантюа.
-en: 
+en: No, and not Gargantua either.
 
 # крылатая фраза (кусок строки)
 ru: Это не Лукулл.
-en: 
+en: This is not Lucullus.
 
 # выбор игрока
 ru: Иван Иванович Сидоров
-en: 
+en: Ivan Ivanovich Sidorov
 
 # выбор игрока
 ru: Сидор Сидорович Иванов
-en: 
+en: Sidor Sidorovich Ivanov
 
 # дописано для игры (не из романа)
 ru: Можно и так: статистике все равно.
-en: 
+en: {That will do as well|можно и так (that will do — сойдёт, годится)}: {it is all the same to|всё равно (it’s all the same to me — мне всё равно)} statistics.
 
 ru: Это — Иван Иванович Сидоров или Сидор Сидорович Иванов; средний гражданин, съедающий в среднем за свою жизнь всю изображенную на таблице снедь.
-en: 
+en: This is Ivan Ivanovich Sidorov or Sidor Sidorovich Ivanov; the average citizen, who {on average|в среднем} eats {in the course of his life|за свою жизнь (in the course of — в течение, за)} all the victuals depicted on the chart.
 
 ru: Это — нормальный потребитель калорий и витаминов, тихий сорокалетний холостяк, служащий в госмагазине галантереи и трикотажа.
-en: 
+en: This is a normal consumer of calories and vitamins, a quiet forty-year-old bachelor employed at a state haberdashery and knitwear shop.
 
 # выбор игрока
 ru: Не прятаться: все равно учтут
-en: 
+en: Don’t hide: you’ll be counted anyway
 
 # выбор игрока
 ru: Попробовать скрыться от статистики
-en: 
+en: Try to hide from statistics
 
 # дописано для игры (не из романа)
 ru: Не вышло: статистика учла и это.
-en: 
+en: {It didn’t work|не вышло (work — и «работать», и «получаться, действовать»)}: statistics has {accounted for|учла (account for — учитывать; объяснять)} that too.
 
 # крылатая фраза (кусок строки)
 ru: От статистики не скроешься никуда.
-en: 
+en: There is nowhere to hide from statistics.
 
 ru: Она имеет точные сведения не только о количестве зубных врачей, колбасных, шприцев, дворников, кинорежиссеров, проституток, соломенных крыш, вдов, извозчиков и колоколов,
-en: 
+en: It has precise information not only on the number of dentists, sausage shops, syringes, caretakers, film directors, prostitutes, thatched roofs, widows, cabmen and bells,
 
 ru: но знает даже, сколько в стране статистиков.
-en: 
+en: but even knows how many statisticians there are in the country.
 
 ru: И одного она не знает.
-en: 
+en: And one thing it does not know.
 
 # крылатая фраза (кусок строки)
 ru: Не знает она, сколько в СССР стульев.
-en: 
+en: It does not know how many chairs there are in the USSR.
 
 # выбор игрока
 ru: Сосчитать стулья самим
-en: 
+en: Count the chairs ourselves
 
 # выбор игрока
 ru: Махнуть рукой: стульев не сосчитать
-en: 
+en: {Throw up your hands|махнуть рукой (throw up one’s hands — всплеснуть руками, сдаться)}: the chairs are {past counting|не сосчитать (past — сверх, за пределом)}
 
 # дописано для игры (не из романа)
 ru: И все же попробуем — хотя бы приблизительно.
-en: 
+en: {And yet|и всё же} let us try — {if only|хотя бы} roughly.
 
 # заголовок записи в книжке
 ru: Двадцать миллионов стульев
-en: 
+en: Twenty million chairs
 
 ru: Стульев очень много.
-en: 
+en: There are {a great many|очень много} chairs.
 
 # заголовок записи в книжке
 ru: Последняя статистическая перепись
-en: 
+en: The latest statistical census
 
 ru: Последняя статистическая перепись определила численность населения союзных республик в сто сорок три миллиона человек.
-en: 
+en: The latest statistical census {put|определила (put the population at … — определить численность населения в …)} the population of the Union republics at a hundred and forty-three million people.
 
 # выбор игрока
 ru: Отбросить крестьян
-en: 
+en: {Leave out|отбросить (leave out — не учитывать, исключать)} the peasants
 
 # выбор игрока
 ru: Сосчитать всех, и крестьян тоже
-en: 
+en: Count everyone, peasants included
 
 # дописано для игры (не из романа)
 ru: Но у крестьян стульев не водится.
-en: 
+en: But chairs are not to be found among the peasants.
 
 # заголовок записи в книжке
 ru: Девяносто миллионов крестьян
-en: 
+en: Ninety million peasants
 
 ru: Если отбросить девяносто миллионов крестьян, предпочитающих стульям лавки, полати, завалинки,
-en: 
+en: If we {leave out|отбросить (leave out — не учитывать, исключать)} the ninety million peasants who prefer benches, {sleeping platforms|«полати» — дощатый настил под потолком избы, где спят} and {earth banks|«завалинки» — земляные насыпи вдоль стен избы снаружи; на них сидят} to chairs,
 
 ru: а на Востоке — истертые ковры и паласы,
-en: 
+en: and, in the East, threadbare carpets and {kilims|«паласы» — безворсовые тканые ковры},
 
 ru: то все же остается пятьдесят миллионов человек, в домашнем обиходе которых стулья являются предметами первой необходимости.
-en: 
+en: there still remain fifty million people in whose domestic life chairs are {articles of prime necessity|предметы первой необходимости}.
 
 # выбор игрока
 ru: Принять во внимание просчеты
-en: 
+en: {Take miscalculations into account|принять во внимание просчёты (take into account — учитывать)}
 
 # выбор игрока
 ru: Поверить переписи до последнего человека
-en: 
+en: Trust the census {down to the last man|до последнего человека}
 
 # дописано для игры (не из романа)
 ru: Но и перепись могла просчитаться.
-en: 
+en: But even the census could have miscounted.
 
 ru: Если же принять во внимание возможные просчеты в исчислениях
-en: 
+en: If, moreover, we {take into account|принимаем во внимание (take into account — учитывать)} possible miscalculations in the reckoning
 
 # выбор игрока
 ru: Учесть и сидящих между двух стульев
-en: 
+en: {Allow for|учесть (allow for — делать поправку на)} those who {sit between two chairs|«сидеть между двух стульев» — угождать и нашим и вашим, ловчить (англ. похоже: fall between two stools — «сесть между двух стульев», остаться ни с чем)} too
 
 # выбор игрока
 ru: Не принимать их в расчет
-en: 
+en: {Leave them out|не принимать их (leave out — не учитывать, исключать)} of the reckoning
 
 # дописано для игры (не из романа)
 ru: Не принимать нельзя: таких граждан в Союзе немало.
-en: 
+en: They cannot be {left out|не приняты в расчёт (leave out — не учитывать, исключать)}: there are {quite a few|немало} such citizens in the Union.
 
 # крылатая фраза (кусок строки)
 ru: Сидеть между двух стульев
-en: 
+en: {Sitting between two chairs|«сидеть между двух стульев» — угождать и нашим и вашим, ловчить (англ. похоже: fall between two stools — «сесть между двух стульев», остаться ни с чем)}
 
 ru: и привычку некоторых граждан Союза сидеть между двух стульев,
-en: 
+en: and the habit some citizens of the Union have of {sitting between two chairs|«сидеть между двух стульев» — угождать и нашим и вашим, ловчить (англ. похоже: fall between two stools — «сесть между двух стульев», остаться ни с чем)},
 
 # выбор игрока
 ru: Сократить вдвое
-en: 
+en: {Cut it in half|сократить вдвое}
 
 # выбор игрока
 ru: Оставить пятьдесят миллионов
-en: 
+en: {Keep|оставить (keep — держать, сохранять)} the fifty million
 
 # дописано для игры (не из романа)
 ru: На всякий случай лучше сократить.
-en: 
+en: Better to cut it, {just in case|на всякий случай}.
 
 ru: то, сократив на всякий случай общее число вдвое,
-en: 
+en: then, having {cut the total in half|сократив общее число вдвое} {just in case|на всякий случай},
 
 ru: найдем, что стульев в стране должно быть не менее двадцати шести с половиной миллионов.
-en: 
+en: we shall find that there must be {no fewer than|не менее} twenty-six and a half million chairs in the country.
 
 # выбор игрока
 ru: Отказаться еще от шести с половиной миллионов
-en: 
+en: {Drop|отказаться от (drop — и «ронять», и «бросать, исключать»)} another six and a half million
 
 # выбор игрока
 ru: Остановиться на двадцати шести с половиной
-en: 
+en: {Settle on|остановиться на (settle on — выбрать, остановиться на)} twenty-six and a half
 
 # дописано для игры (не из романа)
 ru: Для верности лучше отказаться.
-en: 
+en: {To be on the safe side|для верности}, better {drop|отказаться от (drop — и «ронять», и «бросать, исключать»)} them.
 
 ru: Для верности откажемся еще от шести с половиной миллионов.
-en: 
+en: {To be on the safe side|для верности}, let us {drop|откажемся от (drop — и «ронять», и «бросать, исключать»)} another six and a half million.
 
 ru: Оставшиеся двадцать миллионов будут числом минимальным.
-en: 
+en: The remaining twenty million will be the minimum figure.
 
 # заголовок записи в книжке
 ru: Океан стульев
-en: 
+en: The ocean of chairs
 
 # крылатая фраза (кусок строки)
 ru: Среди этого океана стульев
-en: 
+en: Amid this ocean of chairs
 
 ru: Среди этого океана стульев,
-en: 
+en: Amid this ocean of chairs,
 
 # предмет для осмотра
 ru: Стулья разных пород
-en: 
+en: Chairs of various woods
 
 ru: сделанных из ореха, дуба, ясеня, палисандра, красного дерева и карельской березы, среди стульев еловых и сосновых
-en: 
+en: made of walnut, oak, ash, rosewood, mahogany and {Karelian birch|карельская берёза — берёза с узорчатой, «мраморной» древесиной}, amid chairs of spruce and pine
 
 # выбор игрока
 ru: Искать среди них один-единственный
-en: 
+en: Search among them for {the one and only|один-единственный}
 
 # выбор игрока
 ru: Махнуть рукой: двадцать миллионов стульев!
-en: 
+en: {Throw up your hands|махнуть рукой (throw up one’s hands — всплеснуть руками, сдаться)}: twenty million chairs!
 
 # дописано для игры (не из романа)
 ru: Но в одном из них — брильянты мадам Петуховой.
-en: 
+en: But one of them holds Madame Petukhova’s diamonds.
 
 # выбор игрока
 ru: Ореховый, с гнутыми ножками
-en: 
+en: Walnut, with curved legs
 
 # выбор игрока
 ru: Дубовый, на прямых ножках
-en: 
+en: Oak, with straight legs
 
 # дописано для игры (не из романа)
 ru: Не тот: ножки прямые.
-en: 
+en: {Not the one|не тот}: the legs are straight.
 
 # выбор игрока
 ru: Мягкий, обитый кожей
-en: 
+en: Padded, upholstered in leather
 
 # дописано для игры (не из романа)
 ru: Не тот: обит кожей, а не ситцем.
-en: 
+en: {Not the one|не тот}: upholstered in leather, not chintz.
 
 # заголовок записи в книжке
 ru: Ореховый гамбсовский стул
-en: 
+en: The walnut Gambs chair
 
 ru: герои романа должны найти ореховый гамбсовский стул с гнутыми ножками,
-en: 
+en: the heroes of the novel must find a walnut Gambs chair with curved legs,
 
 ru: таящий в своем обитом английским ситцем брюхе сокровища мадам Петуховой.
-en: 
+en: concealing in its belly, upholstered in English chintz, the treasures of Madame Petukhova.
 
 # подпись места
 ru: Московский поезд
-en: 
+en: The Moscow train
 
 # дата и время
 ru: Раннее утро
-en: 
+en: Early morning
 
 # выбор игрока
 ru: Спать на верхних полках
-en: 
+en: Sleep on the upper berths
 
 # выбор игрока
 ru: Просидеть ночь внизу, на лавке
-en: 
+en: {Sit up all night|просидеть ночь (sit up — не ложиться спать)} {below|внизу}, on the bench
 
 # дописано для игры (не из романа)
 ru: Но внизу спали попутчики, и концессионеры забрались наверх.
-en: 
+en: But their {fellow passengers|попутчики (fellow — товарищ; fellow traveller — попутчик)} were asleep {below|внизу}, and the concessionaires climbed {up top|наверх}.
 
 # заголовок записи в книжке
 ru: Концессионеры
-en: 
+en: The concessionaires
 
 ru: Концессионеры лежали на верхних полках
-en: 
+en: The concessionaires were lying on the upper berths
 
 # предмет для осмотра
 ru: Подушка-думка
-en: 
+en: {Little cushion|«подушка-думка» — маленькая подушечка, которую кладут под щёку}
 
 ru: и еще спали,
-en: 
+en: and were still asleep,
 
 # выбор игрока
 ru: Спать дальше
-en: 
+en: {Sleep on|спать дальше (sleep on — продолжать спать)}
 
 # выбор игрока
 ru: Проснуться: не проспать бы Москву
-en: 
+en: {Wake up|проснуться}: don’t {sleep through|проспать (sleep through — проспать что-то, не проснуться)} Moscow
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич приоткрыл было глаза, но вагон качнуло, и он снова уснул.
-en: 
+en: Ippolit Matveyevich half opened his eyes, but the carriage lurched and he {dropped off|уснул (drop off — задремать, уснуть)} again.
 
 # выбор игрока
 ru: Спать до самой Москвы
-en: 
+en: Sleep {all the way|до самой (all the way — всю дорогу, до самого конца)} to Moscow
 
 # выбор игрока
 ru: Свеситься с полки и поглядеть в окно
-en: 
+en: {Lean down from the berth|свеситься с полки (lean — наклоняться, прислоняться)} and {look out of the window|поглядеть в окно}
 
 # дописано для игры (не из романа)
 ru: Остап приподнялся было на локте — и снова уснул.
-en: 
+en: Ostap half raised himself on his elbow — and {fell asleep|уснул (fall asleep — заснуть)} again.
 
 ru: когда поезд осторожно перешел Оку
-en: 
+en: when the train cautiously crossed the Oka
 
 ru: и, усилив ход, стал приближаться к Москве.
-en: 
+en: and, {gathering speed|усилив ход (gather speed — набирать скорость)}, began to approach Moscow.
