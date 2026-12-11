@@ -151,7 +151,7 @@ ru: — Да ничего. Вы бы в милицию все-таки обра�
 en: ‘Oh, nothing. Only you really ought to go to the militia {all the same|всё-таки}.’
 
 ru: Вдова испугалась.
-en: The widow took fright.
+en: The widow {took fright|испугалась (take fright — испугаться)}.
 
 ru: Милиции она страшилась.
 en: She dreaded the militia.
@@ -169,7 +169,7 @@ ru: Вдова открыла было рот, чтобы спросить пр�
 en: The widow opened her mouth to ask about the militia, but the words stuck in her throat.
 
 ru: Провожаемая странными взглядами, вдова ушла.
-en: Followed by strange looks, the widow left.
+en: Followed by strange {looks|взглядами (look — тут: взгляд)}, the widow left.
 
 # предмет для осмотра
 ru: Три номера газеты
@@ -299,7 +299,7 @@ en: {Blurt out|выложить, выболтать (blurt out — сболтн�
 
 # дописано для игры (не из романа)
 ru: Виктор Михайлович уже наклонился было к уху вагоновожатого…
-en: Viktor Mikhailovich had already leaned towards the tram driver’s ear…
+en: Viktor Mikhailovich had already {leaned towards|наклонился к (lean — наклоняться)} the tram driver’s ear…
 
 ru: Однако, вспоминая могучие плечи Остапа, Полесов крепился.
 en: However, remembering Ostap’s mighty shoulders, Polesov held firm.
@@ -468,7 +468,7 @@ ru: Никеша и Владя
 en: Nikesha and Vladya
 
 ru: Никеша и Владя всем своим видом выразили уверенность в быстрой перемене.
-en: {With their whole air|всем своим видом (air — тут: вид)} Nikesha and Vladya expressed their confidence in a speedy change.
+en: {By their whole manner|всем своим видом} Nikesha and Vladya expressed their confidence in a speedy change.
 
 ru: А Кислярский, понявший со слов главы торговой фирмы «Быстроупак», что ему не придется принимать непосредственного участия в вооруженных столкновениях, обрадованно поддакнул.
 en: And Kislyarsky, who {had gathered|понял (gather — тут: заключить, понять)} from the words of the head of the trading firm ‘Quickpack’ that he would not have to take any direct part in armed clashes, {chimed in|поддакнул (chime in — подхватить, поддакнуть)} gladly.
@@ -598,7 +598,7 @@ en: Abstain
 
 # дописано для игры (не из романа)
 ru: Кислярский вывел было фамилию Дядьева, но тут же ее зачеркнул: кто знает, кто будет губернатором?
-en: Kislyarsky wrote out Dyadyev’s name, but immediately {crossed it out|зачеркнул (cross out — зачеркнуть)}: who knows who will be governor?
+en: Kislyarsky wrote out Dyadyev’s name, but immediately {crossed it out|зачеркнул (cross out — зачеркнуть)}: who knew who would be governor?
 
 ru: За Дядьева было подано четыре записки. За Чарушникова — две.
 en: Four slips {were cast|были поданы (cast a vote — подать голос)} for Dyadyev. Two for Charushnikov.
@@ -740,7 +740,7 @@ ru: Попечителем учебного округа наметили быв
 en: For {curator of the educational district|«попечитель учебного округа» — до революции начальник над гимназиями и училищами нескольких губерний} they {put forward|наметили, выдвинули (put forward — выдвинуть)} Raspopov, formerly headmaster of the {Gymnasium|гимназия (англ. gymnasium обычно — спортзал; британская «гимназия» — grammar school)} for the Nobility, now a {second-hand bookseller|букинист}. He was highly praised.
 
 ru: Только Владя, выпивший три рюмки водки, вдруг запротестовал:
-en: Only Vladya, who had drunk three glasses of vodka, suddenly protested:
+en: Only Vladya, who had drunk three {glasses|рюмки (glass — тут: рюмка)} of vodka, suddenly protested:
 
 # выбор игрока
 ru: Запротестовать
@@ -748,7 +748,7 @@ en: Protest
 
 # дописано для игры (не из романа)
 ru: Владя промолчал было, но третья рюмка развязала ему язык.
-en: Vladya kept quiet at first, but the third glass {loosened his tongue|развязала ему язык}.
+en: Vladya {kept quiet|промолчал (keep quiet — молчать)} at first, but the third {glass|рюмка} {loosened his tongue|развязала ему язык}.
 
 # говорит: Владя
 ru: — Его нельзя выбирать. Он мне на выпускном экзамене двойку по логике поставил.
@@ -778,7 +778,7 @@ ru: Губерния по местам
 en: The province, post by post
 
 ru: Перебирая знакомых и родственников, выбрали: полицмейстера, заведующего пробирной палатой, акцизного, податного и фабричного инспектора;
-en: {Going through|перебирая (go through — перебирать, просматривать)} their acquaintances and relatives, they elected: a police chief, a head of the {Assay Office|«пробирная палата» — казённое учреждение, проверявшее и клеймившее золото и серебро}, and the excise, revenue and factory inspectors;
+en: {Going through|перебирая (go through — перебирать, просматривать)} their acquaintances and relatives, they elected: a {police chief|полицмейстер — начальник городской полиции до революции}, a head of the {Assay Office|«пробирная палата» — казённое учреждение, проверявшее и клеймившее золото и серебро}, and the excise, revenue and factory inspectors;
 
 ru: заполнили вакансии окружного прокурора, председателя, секретаря и членов суда;
 en: filled the vacancies of district prosecutor and of president, secretary and members of the court;
@@ -895,7 +895,7 @@ en: and kissed the aristocratic locksmith on his sooty forehead.
 
 # говорит: Елена Станиславовна
 ru: — Неужели же, господа, Виктор Михайлович не сможет быть достойным попечителем учебного округа или полицмейстером?
-en: ‘Surely, gentlemen, Viktor Mikhailovich could be a worthy {curator of the educational district|попечитель учебного округа} or police chief?’
+en: ‘Surely, gentlemen, Viktor Mikhailovich could be a worthy {curator of the educational district|попечитель учебного округа} or {police chief|полицмейстер}?’
 
 # говорит: Дядьев
 ru: — А, Виктор Михайлович? — спросил губернатор. — Хотите быть попечителем?
@@ -996,14 +996,14 @@ ru: — Левый, левый, не скрывайте!
 en: ‘Leftist, leftist, don’t try to hide it!’
 
 ru: — Ночью спит и видит во сне Милюкова!
-en: ‘At night he sleeps and dreams of Milyukov!’
+en: ‘At night he sleeps and {dreams of|видит во сне (dream of — видеть во сне)} Milyukov!’
 
 ru: — Кадет! Кадет!
 en: ‘Kadet! Kadet!’
 
 # говорит: Чарушников
 ru: — Кадеты Финляндию продали, — замычал вдруг Чарушников, — у японцев деньги брали! Армяшек разводили.
-en: ‘The Kadets sold Finland,’ Charushnikov suddenly mooed, ‘they took money from the Japanese! They {bred Armenians|«армяшек разводили» — пренебрежительно: «армян расплодили»; Чарушников повторяет черносотенные попрёки кадетам}.’
+en: ‘The Kadets sold Finland,’ Charushnikov suddenly mooed, ‘they took money from the Japanese! They {bred Armenians|«армяшек разводили» — пренебрежительно: «армян расплодили»; Чарушников твердит обычные попрёки правых кадетам}.’
 
 ru: Кислярский не вынес потока неосновательных обвинений.
 en: Kislyarsky could not bear the torrent of groundless accusations.
@@ -1165,7 +1165,7 @@ en: ‘I shall be a {civilian general|«штатский генерал» — г
 
 # говорит: Чарушников
 ru: — Меня нельзя посадить. Я баллотированный, облеченный доверием.
-en: ‘I can’t be put in prison. I’m balloted — invested with trust.’
+en: ‘I can’t be {put in prison|посажен в тюрьму (put in prison — посадить в тюрьму)}. I’m balloted — invested with trust.’
 
 # крылатая фраза (кусок строки)
 ru: За баллотированного двух небаллотированных дают.
