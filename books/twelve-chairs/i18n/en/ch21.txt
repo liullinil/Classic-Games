@@ -84,7 +84,7 @@ ru: Аукционист
 en: Auctioneer
 
 ru: когда на кафедру взобрался аукционист в клетчатых брюках «столетье» и бороде, ниспадавшей на толстовку русского коверкота.
-en: when the auctioneer clambered up on to the rostrum, in {check ‘centenary’ trousers|клетчатые брюки «столетье» — так назывался тогда сорт брюк} and with a beard that flowed down over a {tolstovka|«толстовка» — длинная блуза навыпуск с поясом, какую носил Лев Толстой} of Russian {covert cloth|«коверкот» — плотная шерстяная ткань (от англ. covert coat — короткое пальто для верховой езды и охоты)}.
+en: when the auctioneer clambered up on to the rostrum, in {check ‘centenary’ trousers|клетчатые брюки «столетье» (check — клетка, клетчатый; centenary — столетие)} and with a beard that flowed down over a {tolstovka|«толстовка» — длинная блуза навыпуск с поясом, какую носил Лев Толстой} of Russian {covert cloth|«коверкот» — плотная шерстяная ткань (от англ. covert coat — короткое пальто для верховой езды и охоты)}.
 
 # заголовок записи в книжке
 ru: Аукционный зал
@@ -167,7 +167,7 @@ ru: Барышня с квитанциями
 en: The young lady with the receipts
 
 ru: К гражданину из первого ряда сейчас же понеслась девица с квитанцией для получения денег.
-en: A girl with a receipt for collecting the money at once dashed over to the citizen in the front row.
+en: At once a girl with a receipt dashed over to the citizen in the front row to collect the money.
 
 ru: Стучал молоточек аукциониста.
 en: The auctioneer’s little hammer kept knocking.
@@ -1079,7 +1079,7 @@ ru: Беспрерывно блея и все время находясь в д�
 en: Bleating incessantly and constantly on the move, the stranger loaded the chair onto a cab and rolled away.
 
 ru: По его следам бежал беспризорный.
-en: A street urchin ran in his tracks.
+en: A street urchin was running on his trail.
 
 ru: Мало-помалу разошлись и разъехались все новые собственники стульев.
 en: Little by little all the new owners of the chairs went their ways, on foot or by cab.
@@ -1094,7 +1094,7 @@ ru: Ипполит Матвеевич боязливо следовал поза
 en: Ippolit Matveyevich followed timidly behind.
 
 ru: Сегодняшний день казался ему сном.
-en: The whole of that day seemed like a dream to him.
+en: The whole day seemed like a dream to him.
 
 ru: Все произошло быстро и совсем не так, как ожидалось.
 en: Everything had happened quickly and not at all as expected.
@@ -1221,7 +1221,7 @@ ru: Гигант мысли и отец русской демократии
 en: The giant of thought and father of Russian democracy
 
 ru: Если бы старгородские заговорщики видели гиганта мысли и отца русской демократии в эту критическую для него минуту, то, надо думать, тайный союз «Меча и орала» прекратил бы свое существование.
-en: Had the Stargorod conspirators seen the giant of thought and father of Russian democracy at this critical moment for him, the secret Union of ‘Sword and Plough’ would, one must suppose, have ceased to exist.
+en: Had the Stargorod conspirators seen the giant of thought and father of Russian democracy at this critical moment for him, the secret ‘Union of Sword and Plough’ would, one must suppose, have ceased to exist.
 
 # говорит: Коля
 ru: — Ну, кажется, хватит, — сказал Коля, пряча руку в карман.
@@ -1351,7 +1351,7 @@ ru: Шикарная чмара
 en: A swanky {bit of skirt|«чмара» (жарг.) — девица, бабёнка}
 
 ru: Два стула увезла на извозчике, как сказал другой юный следопыт, «шикарная чмара».
-en: Two chairs had been driven off in a cab by, as another young pathfinder {put it|выразился (put it — выразиться)}, ‘a swanky {bit of skirt|«чмара» (жарг.) — девица, бабёнка}’.
+en: Two chairs, as another young pathfinder {put it|выразился (put it — выразиться)}, had been driven off in a cab by ‘a swanky {bit of skirt|«чмара» (жарг.) — девица, бабёнка}’.
 
 ru: Мальчишка, как видно, большими способностями не отличался.
 en: The boy was evidently not {blessed with|наделён (be blessed with — быть наделённым, обладать)} any great abilities.
