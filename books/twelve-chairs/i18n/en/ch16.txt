@@ -166,7 +166,7 @@ ru: Поезд выскочил из коридора.
 en: The train {shot out of|выскочил из (shoot out — вылететь, выскочить)} the corridor.
 
 ru: Ударило солнце.
-en: Sunlight struck.
+en: Sunlight burst upon them.
 
 ru: Низко, по самой земле, разбегались стрелочные фонари, похожие на топорики.
 en: Low down, right at ground level, points lamps shaped like little hatchets scattered in all directions.
@@ -289,7 +289,7 @@ ru: Павелецкий
 en: Pavelets Station
 
 ru: Из Саратова, Аткарска, Тамбова, Ртищева и Козлова в Москву приезжают с Павелецкого вокзала.
-en: People from Saratov, Atkarsk, Tambov, Rtishchevo and Kozlov arrive in Moscow at Pavelets Station.
+en: People from Saratov, Atkarsk, Tambov, Rtishchevo and {Kozlov|Козлов — город Тамбовской губернии (с 1932 года — Мичуринск)} arrive in Moscow at Pavelets Station.
 
 # предмет для осмотра
 ru: Савеловский
@@ -560,7 +560,7 @@ en: ‘Don’t be alarmed,’ remarked Ostap, ‘it isn’t in the corridor. It�
 
 # крылатая фраза (кусок строки)
 ru: Фанера, как известно из физики, — лучший проводник звука.
-en: ‘Plywood, as is well known from physics, is the best conductor of sound.’
+en: ‘Plywood, as is well known from physics, is the best conductor of sound.
 
 # говорит: Остап Бендер
 ru: Осторожнее! Держитесь за меня! Тут где-то должен быть несгораемый шкаф.
@@ -587,11 +587,11 @@ en: The yell which Vorobyaninov {let out|издал (let out — выпусти�
 
 # говорит: Остап Бендер
 ru: — Что, больно? — осведомился Остап. — Это еще ничего.
-en: ‘What, does it hurt?’ inquired Ostap. ‘That’s nothing yet.
+en: ‘What, does it hurt?’ inquired Ostap. ‘That’s nothing.
 
 # говорит: Остап Бендер
 ru: Это — физические мучения. Зато сколько здесь было моральных мучений — жутко вспомнить.
-en: ‘These are physical torments. But the moral torments there have been here — it’s dreadful to remember.
+en: ‘These are physical torments. But the moral torments this place has seen — it’s dreadful to remember.
 
 # заголовок записи в книжке
 ru: Скелет студента Иванопуло
@@ -684,7 +684,7 @@ ru: Примус Зверевых
 en: The Zverevs’ Primus
 
 ru: Там ржал примус и целовались.
-en: In there a Primus was neighing and someone was kissing.
+en: In there a Primus was neighing and people were kissing.
 
 # выбор игрока
 ru: Толкнуть дверь ногою
@@ -741,7 +741,7 @@ ru: Это любовницы или, еще хуже, это жены — и ж
 en: They are mistresses or, worse still, wives — and beloved wives {at that|к тому же, вдобавок}.
 
 ru: И действительно, Коля называл создание Лизой, говорил ей «ты» и показывал ей рожки.
-en: And {sure enough|и действительно; так и есть}, Kolya called the creature Liza, addressed her as {‘ty’|«ты» — в английском нет разницы между «ты» и «вы»: всем говорят you} and {made little horns at her|«показывал рожки» — шутливо выставлял два пальца рожками, как в детской игре «идёт коза рогатая»}.
+en: And {sure enough|и действительно; так и есть}, Kolya called the creature Liza, {addressed her with the familiar ‘you’|говорил ей «ты» — по-английски различия нет: и «ты», и «вы» — you} and {made little horns at her|«показывал рожки» — шутливо выставлял два пальца рожками, как в детской игре «идёт коза рогатая»}.
 
 # выбор игрока
 ru: Снять касторовую шляпу
@@ -843,7 +843,7 @@ en: ‘We don’t keep a Primus. What for? We go to the vegetarian canteen for l
 
 # говорит: Лиза
 ru: Но когда мы с Колей поженились, он мечтал о том, как мы вместе будем ходить в вегетарианку. Ну вот мы и ходим.
-en: ‘But when Kolya and I got married, he dreamed of how we would go to {the vegetarian|«вегетарианка» — разговорное: вегетарианская столовая} together. So now we go.
+en: ‘But when Kolya and I got married, he dreamed of how we would go to {the vegetarian place|«вегетарианка» — разг.: вегетарианская столовая} together. So now we go.
 
 # крылатая фраза (кусок строки)
 ru: А там котлеты из лапши.
@@ -930,11 +930,11 @@ en: {Strike a match|зажечь спичку (strike a match — чиркнут
 
 # выбор игрока
 ru: Шарить по двери в темноте
-en: Fumble over the door in the dark
+en: Fumble at the door in the dark
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич пошарил было по двери в темноте, но ничего не нащупал.
-en: Ippolit Matveyevich fumbled over the door in the dark, but could feel nothing.
+en: Ippolit Matveyevich fumbled at the door in the dark, but found nothing.
 
 ru: Ипполит Матвеевич зажег спичку.
 en: Ippolit Matveyevich {struck a match|зажёг спичку (strike a match — чиркнуть спичкой)}.
@@ -944,7 +944,7 @@ ru: Записка на двери
 en: The note on the door
 
 ru: На дверях висела записка: «Буду не раньше 9 ч. Пантелей».
-en: On the door hung a note: ‘Back not before 9 o’clock. Pantelei.’
+en: On the door hung a note: ‘Won’t be back before 9 o’clock. Pantelei.’
 
 # говорит: Остап Бендер
 ru: — Не беда, — сказал Остап, — я знаю, где ключ.
