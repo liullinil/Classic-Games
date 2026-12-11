@@ -36,7 +36,7 @@ en: Ostap was dozing at the rudder.
 
 # выбор игрока
 ru: Грести дальше, хоть и сонно
-en: {Row on|греби дальше (row [rəʊ] — грести)}, however sleepily
+en: {Row on|греби дальше (row [rəʊ] — грести)}, though sleepily
 
 # выбор игрока
 ru: Бросить весла и задремать самому
@@ -128,7 +128,7 @@ en: Doze a little longer in the sunshine
 
 # дописано для игры (не из романа)
 ru: Остап зажмурился было, подставив лицо солнцу, но лодку качнуло, и дрема прошла.
-en: Ostap shut his eyes again, turning his face to the sun, but the boat rocked, and his drowsiness passed.
+en: Ostap had just shut his eyes, turning his face up to the sun, when the boat rocked and his drowsiness passed.
 
 ru: Остап раскрыл глаза и вытянулся, накреня лодку и треща костями.
 en: Ostap opened his eyes and stretched himself out, tilting the boat and {cracking his joints|треща костями (crack one’s joints — хрустеть суставами)}.
@@ -143,7 +143,7 @@ en: ‘Good morning, Kisa,’ he said, choking on a yawn. ‘{I have come to you
 
 # выбор игрока
 ru: Доложить о пристани
-en: Report the pier
+en: Report a pier ahead
 
 # выбор игрока
 ru: Промолчать — пусть гроссмейстер сам увидит
@@ -288,7 +288,7 @@ en: {Fish the chair out|выловить стул (fish out — выудить, 
 
 # дописано для игры (не из романа)
 ru: Остап потянулся было к стулу, но вспомнил, что внутри у него пусто, как в кассе васюкинской шахсекции.
-en: Ostap reached out for the chair, but remembered that it was as empty inside as the cash box of the Vasyuki chess section.
+en: Ostap {made to|потянулся было (make to — собраться, сделать движение, чтобы…)} reach for the chair, but remembered that it was as empty inside as the cash box of the Vasyuki chess section.
 
 # крылатая фраза (кусок строки)
 ru: Здорово, приятель! Давненько не виделись!
@@ -316,7 +316,7 @@ en: ‘You know, Vorobyaninov, this chair reminds me of our life.
 
 # говорит: Остап Бендер
 ru: Нас топят, мы выплываем, хотя, кажется, никого этим не радуем.
-en: ‘They try to drown us, we bob up again, though it seems we give nobody any joy by it.
+en: ‘They try to drown us, we bob up again, though it seems that makes nobody happy.
 
 # крылатая фраза (кусок строки)
 ru: Нас никто не любит, если не считать Уголовного розыска
@@ -483,7 +483,7 @@ en: Stalingrad
 
 # дописано для игры (не из романа)
 ru: До Сталинграда на веслах было не догрести и к осени. Лодку решено было продать.
-en: Even by the autumn they would not have rowed {as far as|до (as far as — вплоть до)} Stalingrad. It was decided to sell the boat.
+en: They could not have rowed {as far as|до (as far as — вплоть до)} Stalingrad even by the autumn. It was decided to sell the boat.
 
 # дата и время
 ru: Четверг, 23 июня 1927 года · вечер
@@ -809,7 +809,7 @@ ru: Новенькие дачные вагончики
 en: {Brand-new|новенькие (brand-new — совсем новый, «с иголочки»)} little suburban carriages
 
 ru: Давно уже театр уехал в Пятигорск, разместясь в новеньких дачных вагончиках,
-en: The theatre {had long since left|давно уже уехал (long since — давным-давно)} for Pyatigorsk, {settling into|разместившись в (settle into — устроиться в)} {brand-new|новенькие (brand-new — совсем новый, «с иголочки»)} little suburban carriages,
+en: The theatre {had long since left|давно уже уехал (long since — давным-давно)} for Pyatigorsk, {having settled into|разместившись в (settle into — устроиться в)} {brand-new|новенькие (brand-new — совсем новый, «с иголочки»)} little suburban carriages,
 
 # предмет для осмотра
 ru: Дачные вагончики
