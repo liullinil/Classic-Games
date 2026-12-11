@@ -1152,7 +1152,7 @@ ru: Острая длинная борода росла у мужчины пря
 en: A long pointed beard grew straight out of the man’s {Adam’s apple|адамово яблоко, кадык}.
 
 ru: Второй мужчина тащил киноаппарат, путаясь в длинном шарфе того стиля, который Остап Бендер обычно называл «шик-модерн».
-en: The second man was lugging a film camera, getting tangled in a long scarf of the style that Ostap Bender usually called ‘{chic moderne|«шик-модерн» — шутл. «модный шик» (франц. chic — шик, moderne — современный)}’.
+en: The second man was lugging a film camera, getting tangled in a long scarf of the style that Ostap Bender usually called ‘{chic-moderne|«шик-модерн» — шутл. «модный шик» (франц. chic — шик, moderne — современный)}’.
 
 ru: Затем из грузовичка поползли ассистенты, юпитера и девушки.
 en: Then out of the little lorry crawled assistants, {arc lights|«юпитера» — мощные лампы для киносъёмки (по немецкой фирме Jupiter)} and girls.
