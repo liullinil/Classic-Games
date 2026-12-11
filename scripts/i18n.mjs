@@ -602,7 +602,7 @@ async function run(vite, bookId, def) {
       if (r.words.size && (isReady || cmd === 'check')) console.log(`      без подсказки: ${[...r.words.keys()].slice(0, 20).join(', ')}${r.words.size > 20 ? ' …' : ''}`)
       if (isReady && !complete) ok = false
       if (r.problems.length) ok = ok && !isReady
-      if (cmd === 'build' && (isReady || DEV)) {
+      if (cmd === 'build' && (isReady || (DEV && r.done > 0))) {
         const { pairs } = readPairs(chFile(ch), LANG)
         const lines = {}
         for (const [k, v] of pairs) if (v) lines[k] = v

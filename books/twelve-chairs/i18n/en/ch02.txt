@@ -102,7 +102,7 @@ en: Friday, 15 April 1927 · dusk
 
 # заголовок записи в книжке
 ru: Гробовых дел мастер Безенчук
-en: Bezenchuk, Master {Coffin-Maker|гробовщик; «гробовых дел мастер»}
+en: Bezenchuk, master {coffin-maker|«гробовых дел мастер» — гробовщик}
 
 ru: Было уже почти темно. На фоне иссякающей зари виднелась тщедушная фигура гробовых дел мастера Безенчука, который, прислонясь к еловым воротам, закусывал хлебом и луком.
 en: It was already almost dark. Against the fading glow of sunset could be seen the puny figure of the master {coffin-maker|гробовщик; «гробовых дел мастер»} Bezenchuk, who, leaning against a spruce-wood gate, was having a snack of bread and onion.
