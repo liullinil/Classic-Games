@@ -173,7 +173,7 @@ en: All the contraband is made in Odessa, in Malaya Arnautskaya Street
 
 # говорит: Остап Бендер
 ru: — Контрабандный? Всю контрабанду делают в Одессе, на Малой Арнаутской улице. Покажите флакон… И потом посмотрите. Вы читали это?
-en: ‘Contraband? All the contraband is made in Odessa, in Malaya Arnautskaya Street. Show me the bottle… And then — look here. Have you read this?’
+en: ‘Contraband? All the contraband is made in Odessa, in Malaya Arnautskaya Street. Show me the bottle… And another thing — look here. Have you read this?’
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Флакон «Титаника»
@@ -256,7 +256,7 @@ en: {Drawing-room|гостиный (drawing room — гостиная)} chair
 
 # говорит: Дворник Тихон
 ru: — Здесь и стоит.
-en: ‘Right here it stands.’
+en: ‘It’s standing right here.’
 
 # выбор игрока
 ru: Спросить, не чинил ли он стул
