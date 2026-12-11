@@ -153,6 +153,7 @@ das Rote Tor, die Georgische Heerstraße, der Kreuzpass, Lermontow, Gogol; ин�
 написании (José Raúl Capablanca, Vanderbilt, Berthold Schwarz, Gambs, Henriette, Pfefferkorn — немецкая фамилия,
 поэтому ff, хотя по-русски «Пфеферкорн»). Альхен и Сашхен — русские переделки немецких уменьшительных на
 -chen: Alchen, Saschchen.
+Имена, у которых есть привычная немецкая форма, — в ней: Alexander, Viktor, Konstantin (не Wiktor).
 
 **Склонение имён.** Имена в немецком не склоняются, кроме родительного падежа: одно имя или фамилия — **-s**
 вплотную, без апострофа: `Ostaps Plan`, `Benders Mütze`, `Lisas Mann`, `Moskaus Straßen`; имя на -s, -ß, -x,
