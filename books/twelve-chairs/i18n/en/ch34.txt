@@ -3,450 +3,450 @@
 
 # заголовок записи в книжке
 ru: Междупланетный шахматный конгресс
-en: 
+en: The Interplanetary Chess Congress
 
 # подпись места · заголовок записи в книжке
 ru: Васюки
-en: 
+en: Vasyuki
 
 # дата и время
 ru: Среда, 22 июня 1927 года · утро
-en: 
+en: Wednesday, 22 June 1927 · morning
 
 # заголовок записи в книжке
 ru: Высокий, худой старик в золотом пенсне
-en: 
+en: A tall, thin old man in a gold {pince-nez|пенсне (франц. pince-nez — «щиплет нос»)}
 
 ru: С утра по Васюкам ходил высокий, худой старик в золотом пенсне и в коротких, очень грязных, испачканных красками сапогах.
-en: 
+en: Since morning a tall, thin old man in a gold {pince-nez|пенсне (франц. pince-nez — «щиплет нос»)} and short, very dirty boots smeared with paint had been going about Vasyuki.
 
 ru: Он налепливал на стены рукописные афиши:
-en: 
+en: He was pasting handwritten posters on the walls:
 
 # предмет для осмотра
 ru: Афиша
-en: 
+en: Poster
 
 # заголовок записи в книжке
 ru: Рукописная афиша
-en: 
+en: A handwritten poster
 
 # крылатая фраза (кусок строки)
 ru: «Плодотворная дебютная идея»
-en: 
+en: ‘A fruitful {opening|дебют (шахм.) — начало партии} idea’
 
 # вывеска/табличка: строки через « / »
 ru: 22 июня 1927 г. / В помещении клуба «Картонажник» / состоится / лекция на тему: / «Плодотворная дебютная идея» / и / сеанс одновременной игры в шахматы / на 160 досках / гроссмейстера (старший мастер) О. Бендера
-en: 
+en: 22 June 1927 / On the premises of the ‘Cardboard Worker’ club / there will take place / a lecture on the subject: / ‘A fruitful {opening|дебют (шахм.) — начало партии} idea’ / and / a {simultaneous display|сеанс одновременной игры: один сильный шахматист играет сразу со многими} of chess / on 160 boards / by Grandmaster (Senior Master) {O.|О. — инициал: Остап} Bender
 
 # крылатая фраза (кусок строки)
 ru: Все приходят со своими досками.
-en: 
+en: Everyone to bring their own boards.
 
 # вывеска/табличка: строки через « / »
 ru: Все приходят со своими досками. / Плата за игру — 50 коп. Плата за вход — 20 коп. / Начало ровно в 6 час. вечера / Администрация К. Михельсон.
-en: 
+en: Everyone to bring their own boards. / Charge for playing — 50 {kop.|коп. — копеек}. Admission — 20 {kop.|коп. — копеек}. / Start at 6 {p.m.|вечера (лат. post meridiem — «после полудня»)} sharp / Management: {K.|К. — инициал: Конрад (Конрад Карлович Михельсон — имя по профсоюзной книжке)} Mikhelson.
 
 # выбор игрока
 ru: Подписаться «К. Михельсон»
-en: 
+en: Sign it ‘{K.|К. — инициал: Конрад} Mikhelson’
 
 # выбор игрока
 ru: Подписаться своим именем
-en: 
+en: Sign it with your own name
 
 # дописано для игры (не из романа)
 ru: Но фамилия бывшего предводителя в Васюках была ни к чему: афиша осталась за К. Михельсоном.
-en: 
+en: But the former Marshal’s surname would be no use in Vasyuki: the poster stayed in the name of {K.|К. — инициал: Конрад} Mikhelson.
 
 # заголовок записи в книжке · подпись места
 ru: Клуб «Картонажник»
-en: 
+en: The ‘Cardboard Worker’ club
 
 ru: Сам гроссмейстер тоже не терял времени.
-en: 
+en: The grandmaster himself was not wasting time either.
 
 ru: Заарендовав клуб за три рубля,
-en: 
+en: Having rented the club for three roubles,
 
 # заголовок записи в книжке · подпись места
 ru: Шахсекция
-en: 
+en: The chess section
 
 ru: он перебросился в шахсекцию, которая почему-то помещалась в коридоре управления коннозаводством.
-en: 
+en: he dashed over to the chess section, which for some reason was housed in the corridor of the {Horse Breeding Administration|«управление коннозаводством» — ведомство, ведавшее конными заводами}.
 
 # заголовок записи в книжке
 ru: Роман Шпильгагена в пантелеевском издании
-en: 
+en: A Spielhagen novel in the Panteleyev edition
 
 # предмет для осмотра
 ru: Роман
-en: 
+en: Novel
 
 ru: В шахсекции сидел одноглазый человек
-en: 
+en: In the chess section sat a one-eyed man
 
 ru: и читал роман Шпильгагена в пантелеевском издании.
-en: 
+en: reading a novel by Spielhagen in the Panteleyev edition.
 
 # выбор игрока
 ru: Назваться гроссмейстером
-en: 
+en: Introduce yourself as a grandmaster
 
 # выбор игрока
 ru: Назваться скромно — любителем
-en: 
+en: Introduce yourself modestly — as an amateur
 
 # дописано для игры (не из романа)
 ru: Скромность была не к лицу человеку, которому нужно было тридцать рублей к вечеру.
-en: 
+en: Modesty {ill became|была не к лицу (become — и «становиться», и «быть к лицу»)} a man who needed thirty roubles by the evening.
 
 # заголовок записи в книжке
 ru: Гроссмейстер О. Бендер
-en: 
+en: Grandmaster {O.|О. — инициал: Остап} Bender
 
 # говорит: Остап Бендер
 ru: — Гроссмейстер О. Бендер! — заявил Остап, присаживаясь на стол. — Устраиваю у вас сеанс одновременной игры.
-en: 
+en: ‘Grandmaster {O.|О. — инициал: Остап} Bender!’ Ostap announced, perching on the table. ‘I am giving a {simultaneous display|сеанс одновременной игры} here.’
 
 # заголовок записи в книжке
 ru: Одноглазый
-en: 
+en: The One-Eyed Man
 
 ru: Единственный глаз васюкинского шахматиста раскрылся до пределов, дозволенных природой.
-en: 
+en: The Vasyuki chess player’s single eye opened to the limits permitted by nature.
 
 # говорит: Одноглазый
 ru: — Сию минуточку, товарищ гроссмейстер! — крикнул одноглазый. — Присядьте, пожалуйста. Я сейчас.
-en: 
+en: ‘Just one tiny minute, Comrade Grandmaster!’ cried the one-eyed man. ‘Do sit down, please. I’ll be right back.’
 
 ru: И одноглазый убежал.
-en: 
+en: And the one-eyed man ran off.
 
 ru: Остап осмотрел помещение шахматной секции.
-en: 
+en: Ostap inspected the premises of the chess section.
 
 # предмет для осмотра
 ru: Фотографии на стенах
-en: 
+en: Photographs on the walls
 
 # заголовок записи в книжке
 ru: Фотографии беговых лошадей
-en: 
+en: Photographs of trotting horses
 
 ru: На стенах висели фотографии беговых лошадей,
-en: 
+en: On the walls hung photographs of trotting horses,
 
 # предмет для осмотра
 ru: Книга на столе
-en: 
+en: Book on the table
 
 # заголовок записи в книжке
 ru: Конторская книга
-en: 
+en: The office ledger
 
 ru: а на столе лежала запыленная конторская книга с заголовком: «Достижения Васюкинской шахсекции за 1925 год».
-en: 
+en: and on the table lay a dusty office ledger with the heading: ‘Achievements of the Vasyuki Chess Section for 1925’.
 
 # заголовок записи в книжке
 ru: Васюкинские шахматисты
-en: 
+en: The Vasyuki chess players
 
 ru: Одноглазый вернулся с дюжиной граждан разного возраста.
-en: 
+en: The one-eyed man came back with a dozen citizens of various ages.
 
 ru: Все они по очереди подходили знакомиться, называли фамилии и почтительно жали руку гроссмейстера.
-en: 
+en: One by one they all came up to be introduced, gave their surnames and respectfully shook the grandmaster’s hand.
 
 # крылатая фраза (кусок строки)
 ru: Проездом в Казань
-en: 
+en: {Passing through|проездом (pass through — проезжать через)} on my way to Kazan
 
 # говорит: Остап Бендер
 ru: — Проездом в Казань, — говорил Остап отрывисто, — да, да, сеанс сегодня вечером, приходите. А сейчас, простите, не в форме: устал после карлсбадского турнира.
-en: 
+en: ‘{Passing through|проездом (pass through — проезжать через)} on my way to Kazan,’ Ostap kept saying curtly, ‘yes, yes, the {display|сеанс (одновременной игры)} is this evening, do come. But just now, forgive me, I’m not {on form|в форме (о спортсмене)}: I’m tired after the {Carlsbad|Карлсбад (ныне Карловы Вары) — курорт, где в 1907, 1911 и 1923 годах проходили международные шахматные турниры} tournament.’
 
 ru: Васюкинские шахматисты внимали Остапу с сыновней любовью.
-en: 
+en: The Vasyuki chess players hearkened to Ostap with filial love.
 
 # крылатая фраза (кусок строки)
 ru: Остапа понесло.
-en: 
+en: Ostap {got carried away|«Остапа понесло»: увлёкся и не мог остановиться (be carried away — увлечься)}.
 
 ru: Он почувствовал прилив новых сил и шахматных идей.
-en: 
+en: He felt a surge of new strength and chess ideas.
 
 # говорит: Остап Бендер
 ru: — Вы не поверите, — говорил он, — как далеко двинулась шахматная мысль.
-en: 
+en: ‘You wouldn’t believe,’ he said, ‘how far chess thought has advanced.
 
 # крылатая фраза (кусок строки)
 ru: Ласкер дошел до пошлых вещей, с ним стало невозможно играть.
-en: 
+en: Lasker has {stooped to|опустился до (stoop to — унизиться до)} vulgar tricks — it’s become impossible to play against him.
 
 # говорит: Остап Бендер
 ru: Вы знаете, Ласкер дошел до пошлых вещей, с ним стало невозможно играть. Он обкуривает своих противников сигарами. И нарочно курит дешевые, чтобы дым противней был. Шахматный мир в беспокойстве.
-en: 
+en: ‘You know, Lasker has {stooped to|опустился до (stoop to — унизиться до)} vulgar tricks — it’s become impossible to play against him. He fumigates his opponents with cigars. And he deliberately smokes cheap ones, so that the smoke is nastier. The chess world is in a state of alarm.’
 
 ru: Гроссмейстер перешел на местные темы.
-en: 
+en: The grandmaster moved on to local topics.
 
 # крылатая фраза (кусок строки)
 ru: Скучно, девушки!
-en: 
+en: How dull, {girls|«девушки» — шутливое обращение Остапа к мужчинам-шахматистам}!
 
 # говорит: Остап Бендер
 ru: — Почему в провинции нет никакой игры мысли? Например, вот ваша шахсекция. Так она и называется: шахсекция. Скучно, девушки!
-en: 
+en: ‘Why is there no play of ideas at all in the provinces? Take your chess section, for example. That’s exactly what it’s called: the {chess section|«шахсекция» — по-советски сокращённое «шахматная секция»}. How dull, {girls|«девушки» — шутливое обращение Остапа к мужчинам-шахматистам}!
 
 # говорит: Остап Бендер
 ru: Почему бы вам, в самом деле, не назвать ее как-нибудь красиво, истинно по-шахматному. Это вовлекло бы в секцию союзную массу.
-en: 
+en: ‘Why don’t you, indeed, give it some beautiful name, something truly chess-like? That would draw the {union masses|«союзная масса» — рядовые члены профсоюзов (советский канцелярит)} into the section.’
 
 # выбор игрока
 ru: Предложить красивые названия
-en: 
+en: Suggest some beautiful names
 
 # выбор игрока
 ru: Предложить назвать секцию именем гроссмейстера
-en: 
+en: Suggest naming the section after the grandmaster
 
 # дописано для игры (не из романа)
 ru: Но Остап был скромен и предложил названия чисто шахматные.
-en: 
+en: But Ostap was modest and suggested names drawn purely from chess.
 
 # говорит: Остап Бендер
 ru: Назвали бы, например, вашу секцию: «Шахматный клуб четырех коней», или «Красный эндшпиль», или «Потеря качества при выигрыше темпа». Хорошо было бы! Звучно!
-en: 
+en: ‘You might call your section, for instance, “The Four Knights Chess Club”, or “The Red Endgame”, or “Losing {the Exchange|«качество» (шахм.): потерять качество — отдать ладью за коня или слона} While Gaining {a Tempo|«темп» (шахм.): выиграть темп — выгадать лишний ход}”. That would be fine! Sonorous!’
 
 ru: Идея имела успех.
-en: 
+en: The idea was a success.
 
 # говорит: Васюкинские любители
 ru: — И в самом деле, — сказали васюкинцы, — почему бы не переименовать нашу секцию в «Клуб четырех коней».
-en: 
+en: ‘Indeed,’ said the people of Vasyuki, ‘why not rename our section “The Four Knights Club”?’
 
 ru: Так как бюро шахсекции было тут же, Остап организовал под своим почетным председательством минутное заседание, на котором секцию единогласно переименовали в «Шахклуб четырех коней».
-en: 
+en: Since the bureau of the chess section was right there, Ostap organised a one-minute meeting under his honorary chairmanship, at which the section was unanimously renamed ‘The Four Knights {Chess Club|«Шахклуб» — по-советски сокращённое «шахматный клуб»}’.
 
 # выбор игрока
 ru: Написать вывеску собственноручно
-en: 
+en: Paint the sign yourself
 
 # выбор игрока
 ru: Поручить вывеску васюкинцам
-en: 
+en: Leave the sign to the people of Vasyuki
 
 # дописано для игры (не из романа)
 ru: Васюкинцы рисовать не умели, а у гроссмейстера были уроки «Скрябина».
-en: 
+en: The people of Vasyuki could not draw, whereas the grandmaster had his lessons from the ‘{Skryabin|«Скрябин» — тиражный пароход, на котором Остап служил художником}’.
 
 # заголовок записи в книжке
 ru: Вывеска «Шахклуб четырех коней»
-en: 
+en: The sign ‘The Four Knights Chess Club’
 
 # предмет для осмотра
 ru: Вывеска
 en: Signboard
 
 ru: Гроссмейстер собственноручно, пользуясь уроками «Скрябина», художественно выполнил на листе картона вывеску с четырьмя конями и соответствующей надписью.
-en: 
+en: With his own hands, drawing on his lessons from the ‘{Skryabin|«Скрябин» — тиражный пароход, на котором Остап служил художником}’, the grandmaster artistically executed on a sheet of cardboard a sign with four knights and an appropriate inscription.
 
 ru: Это важное мероприятие сулило расцвет шахматной мысли в Васюках.
-en: 
+en: This important undertaking promised a flowering of chess thought in Vasyuki.
 
 # крылатая фраза (кусок строки)
 ru: Знаете ли вы, что такое шахматы? Они двигают вперед не только культуру, но и экономику!
-en: 
+en: Do you know what chess is? It drives forward not only culture but the economy as well!
 
 # говорит: Остап Бендер
 ru: — Шахматы! — говорил Остап. — Знаете ли вы, что такое шахматы? Они двигают вперед не только культуру, но и экономику!
-en: 
+en: ‘Chess!’ Ostap was saying. ‘Do you know what chess is? It drives forward not only culture but the economy as well!
 
 # говорит: Остап Бендер
 ru: Знаете ли вы, что ваш «Шахклуб четырех коней», при правильной постановке дела, сможет совершенно преобразить город Васюки?
-en: 
+en: ‘Do you know that your “Four Knights Chess Club”, if things are properly organised, could completely transform the town of Vasyuki?’
 
 ru: Остап со вчерашнего дня еще ничего не ел.
-en: 
+en: Ostap had eaten nothing since the day before.
 
 ru: Поэтому красноречие его было необыкновенно.
-en: 
+en: That was why his eloquence was extraordinary.
 
 # крылатая фраза (кусок строки)
 ru: спускаться из города на пристань вы будете по мраморным лестницам!
-en: 
+en: you will go down from the town to the pier by marble staircases!
 
 # говорит: Остап Бендер
 ru: — Да! — кричал он. — Шахматы обогащают страну! Если вы согласитесь на мой проект, то спускаться из города на пристань вы будете по мраморным лестницам!
-en: 
+en: ‘Yes!’ he cried. ‘Chess enriches the country! If you agree to my project, you will go down from the town to the pier by marble staircases!
 
 # говорит: Остап Бендер
 ru: Васюки станут центром десяти губерний! Что вы раньше слышали о городе Земмеринге? Ничего! А теперь этот городишко богат и знаменит только потому, что там был организован международный турнир.
-en: 
+en: ‘Vasyuki will become the centre of ten provinces! What had you heard of the town of {Semmering|Земмеринг — горный курорт в Австрии; в 1926 году там прошёл международный шахматный турнир} before? Nothing! And now that little town is rich and famous only because an international tournament was organised there.’
 
 # выбор игрока
 ru: Предложить международный турнир
-en: 
+en: Propose an international tournament
 
 # выбор игрока
 ru: Предложить скромный губернский турнир
-en: 
+en: Propose a modest provincial tournament
 
 # дописано для игры (не из романа)
 ru: Но голодное красноречие уже не знало удержу.
-en: 
+en: But hungry eloquence already {knew no bounds|не знало удержу}.
 
 # говорит: Остап Бендер
 ru: Поэтому я говорю: в Васюках надо устроить международный шахматный турнир.
-en: 
+en: ‘That is why I say: an international chess tournament must be held in Vasyuki.’
 
 # говорит: Васюкинские любители
 ru: — Как? — закричали все.
-en: 
+en: ‘What?’ everyone cried.
 
 # говорит: Остап Бендер
 ru: — Вполне реальная вещь, — ответил гроссмейстер, — мои личные связи и ваша самодеятельность — вот все необходимое и достаточное для организации международного васюкинского турнира.
-en: 
+en: ‘Perfectly feasible,’ replied the grandmaster. ‘My personal connections and your own initiative — that is everything necessary and sufficient for organising an international Vasyuki tournament.
 
 # говорит: Остап Бендер
 ru: Подумайте над тем, как красиво будет звучать: «Международный васюкинский турнир 1927 года».
-en: 
+en: ‘Just think how beautiful it will sound: “The Vasyuki International Tournament of 1927”.
 
 # говорит: Остап Бендер
 ru: Приезд Хозе-Рауля Капабланки, Эммануила Ласкера, Алехина, Нимцовича, Рети, Рубинштейна, Мароци, Тарраша, Видмара и доктора Григорьева обеспечен. Кроме того, обеспечено и мое участие!
-en: 
+en: ‘The arrival of José Raúl Capablanca, Emanuel Lasker, Alekhine, Nimzowitsch, Réti, Rubinstein, Maróczy, Tarrasch, Vidmar and Dr Grigoryev is assured. {What is more|более того}, my own participation is assured as well!’
 
 # говорит: Васюкинские любители
 ru: — Но деньги! — застонали васюкинцы. — Им же всем нужно деньги платить! Много тысяч денег! Где же их взять.
-en: 
+en: ‘But the money!’ groaned the people of Vasyuki. ‘They’ll all need to be paid! Many thousands in cash! Where are we to get it?’
 
 # крылатая фраза (кусок строки)
 ru: Все учтено могучим ураганом
-en: 
+en: Everything has been foreseen by {the mighty hurricane|«Всё учтено могучим ураганом» — высокопарная фраза Остапа: всё предусмотрено}
 
 # говорит: Остап Бендер
 ru: — Все учтено могучим ураганом, — сказал О. Бендер, — деньги дадут сборы.
-en: 
+en: ‘Everything has been foreseen by {the mighty hurricane|«Всё учтено могучим ураганом» — высокопарная фраза Остапа: всё предусмотрено},’ said {O.|О. — инициал: Остап} Bender. ‘The takings will provide the money.’
 
 # говорит: Васюкинские любители
 ru: — Кто же у нас будет платить такие бешеные деньги? Васюкинцы…
-en: 
+en: ‘But who here is going to pay such insane sums? The people of Vasyuki…’
 
 # крылатая фраза (кусок строки)
 ru: Васюкинцы денег платить не будут. Они будут их по-лу-чать!
-en: 
+en: The people of Vasyuki won’t be paying money. They’ll be {re-ceiv-ing|«по-лу-чать» — по слогам, с нажимом: получать} it!
 
 # говорит: Остап Бендер
 ru: — Какие там васюкинцы! Васюкинцы денег платить не будут. Они будут их по-лу-чать! Это же все чрезвычайно просто.
-en: 
+en: ‘{Never mind|«Какие там…»: при чём тут, бросьте} the people of Vasyuki! The people of Vasyuki won’t be paying money. They’ll be {re-ceiv-ing|«по-лу-чать» — по слогам, с нажимом: получать} it! It’s all extraordinarily simple.
 
 # говорит: Остап Бендер
 ru: Ведь на турнир с участием таких величайших вельтмейстеров съедутся любители шахмат всего мира. Сотни тысяч людей, богато обеспеченных людей, будут стремиться в Васюки.
-en: 
+en: ‘Why, chess lovers from all over the world will flock to a tournament with the participation of such supreme {Weltmeisters|«вельтмейстеры» (нем. Weltmeister) — чемпионы мира}. Hundreds of thousands of people, people of ample means, will be striving to reach Vasyuki.
 
 # говорит: Остап Бендер
 ru: Во-первых, речной транспорт такого количества пассажиров поднять не сможет. Следовательно, НКПС построит железнодорожную магистраль Москва — Васюки. Это — раз.
-en: 
+en: ‘Firstly, river transport won’t be able to carry such a number of passengers. Consequently, the {People’s Commissariat of Transport|НКПС — Народный комиссариат путей сообщения} will build a Moscow — Vasyuki main railway line. That’s one.
 
 # говорит: Остап Бендер
 ru: Два — это гостиницы и небоскребы для размещения гостей.
-en: 
+en: ‘Two — hotels and skyscrapers to accommodate the guests.
 
 # говорит: Остап Бендер
 ru: Три — поднятие сельского хозяйства в радиусе на тысячи километров: гостей нужно снабжать — овощи, фрукты, икра, шоколадные конфеты.
-en: 
+en: ‘Three — the boosting of agriculture within a radius of thousands of kilometres: the guests have to be supplied — vegetables, fruit, caviar, chocolates.
 
 # говорит: Остап Бендер
 ru: Дворец, в котором будет происходить турнир, — четыре. Пять — постройка гаражей для гостевого автотранспорта.
-en: 
+en: ‘The palace in which the tournament will take place — four. Five — the construction of garages for the guests’ motor transport.
 
 # говорит: Остап Бендер
 ru: Для передачи всему миру сенсационных результатов турнира придется построить сверхмощную радиостанцию. Это — в-шестых.
-en: 
+en: ‘To transmit the sensational results of the tournament to the whole world, a {super-powerful|сверхмощная} radio station will have to be built. That’s sixthly.
 
 # говорит: Остап Бендер
 ru: Теперь относительно железнодорожной магистрали Москва — Васюки. Несомненно, таковая не будет обладать такой пропускной способностью, чтобы перевезти в Васюки всех желающих.
-en: 
+en: ‘Now, regarding the Moscow — Vasyuki main line. Undoubtedly, the said line will not possess sufficient carrying capacity to convey to Vasyuki all who wish to come.
 
 # говорит: Остап Бендер
 ru: Отсюда вытекает аэропорт «Большие Васюки» — регулярное отправление почтовых самолетов и дирижаблей во все концы света, включая Лос-Анжелос и Мельбурн.
-en: 
+en: ‘From this there follows the “Greater Vasyuki” airport — regular departures of mail planes and airships to every corner of the world, including Los Angeles and Melbourne.’
 
 ru: Ослепительные перспективы развернулись перед васюкинскими любителями.
-en: 
+en: Dazzling prospects unfolded before the Vasyuki enthusiasts.
 
 ru: Пределы комнаты расширились.
-en: 
+en: The confines of the room widened.
 
 ru: Гнилые стены коннозаводского гнезда рухнули,
-en: 
+en: The rotten walls of the horse breeders’ nest came crashing down,
 
 # подпись места · заголовок записи в книжке
 ru: Нью-Москва
-en: 
+en: New Moscow
 
 # заголовок записи в книжке
 ru: Дворец шахматной мысли
-en: 
+en: The palace of chess thought
 
 ru: и вместо них в голубое небо ушел стеклянный тридцатитрехэтажный дворец шахматной мысли.
-en: 
+en: and in their place a glass palace of chess thought, thirty-three storeys high, soared into the blue sky.
 
 # предмет для осмотра
 ru: Лифты
-en: 
+en: Lifts
 
 ru: В каждом его зале, в каждой комнате и даже в проносящихся пулей лифтах
-en: 
+en: In each of its halls, in every room and even in the lifts that {shot past|проносились (shoot past — промчаться мимо)} like bullets
 
 # предмет для осмотра
 ru: Малахитовые доски
-en: 
+en: Malachite boards
 
 ru: сидели вдумчивые люди и играли в шахматы на инкрустированных малахитом досках…
-en: 
+en: thoughtful people sat playing chess on boards inlaid with malachite…
 
 # заголовок записи в книжке
 ru: Мраморные лестницы
-en: 
+en: Marble staircases
 
 ru: Мраморные лестницы ниспадали в синюю Волгу.
-en: 
+en: Marble staircases cascaded down into the blue Volga.
 
 ru: На реке стояли океанские пароходы.
-en: 
+en: {Ocean-going|океанские (ocean-going — для плавания в океане)} steamers {lay at anchor|стояли на якоре} on the river.
 
 # заголовок записи в книжке
 ru: Мордатые иностранцы
-en: 
+en: Jowly foreigners
 
 ru: По фуникулерам подымались в город мордатые иностранцы, шахматные леди, австралийские поклонники индийской защиты, индусы в белых тюрбанах, приверженцы испанской партии, немцы, французы, новозеландцы, жители бассейна реки Амазонки
-en: 
+en: Up the funiculars into the town rode jowly foreigners, chess ladies, Australian admirers of the {Indian Defence|индийская защита — шахматный дебют}, Indians in white turbans, devotees of the {Spanish Game|испанская партия — шахматный дебют, он же «партия Руи Лопеса»}, Germans, Frenchmen, {New Zealanders|новозеландцы}, inhabitants of the Amazon basin
 
 ru: и завидующие васюкинцам — москвичи, ленинградцы, киевляне, сибиряки и одесситы.
-en: 
+en: and — envying the people of Vasyuki — Muscovites, Leningraders, Kievans, Siberians and Odessans.
 
 ru: Автомобили конвейером двигались среди мраморных отелей.
-en: 
+en: Motor cars moved along like a conveyor belt among the marble hotels.
 
 ru: Но вот — все остановилось.
-en: 
+en: But then — everything stopped.
 
 # заголовок записи в книжке
 ru: Гостиница «Проходная пешка»
-en: 
+en: The ‘{Passed Pawn|«Проходная пешка» (шахм.) — пешка, которой на пути к последней горизонтали не мешают пешки противника}’ hotel
 
 ru: Из фешенебельной гостиницы «Проходная пешка» вышел чемпион мира Хозе-Рауль Капабланка-и-Граупера.
-en: 
+en: Out of the fashionable ‘{Passed Pawn|«Проходная пешка» (шахм.) — пешка, которой на пути к последней горизонтали не мешают пешки противника}’ hotel came the world champion José Raúl Capablanca y Graupera.
 
 # заголовок записи в книжке
 ru: Хозе-Рауль Капабланка-и-Граупера
-en: 
+en: José Raúl Capablanca y Graupera
 
 ru: Его окружали дамы.
-en: 
+en: He was surrounded by ladies.
 
 # предмет для осмотра
 ru: Милиционер
@@ -454,473 +454,473 @@ en: The militiaman
 
 # заголовок записи в книжке
 ru: Милиционер в шахматной форме
-en: 
+en: The militiaman in chess uniform
 
 ru: Милиционер, одетый в специальную шахматную форму (галифе в клетку и слоны на петлицах), вежливо откозырял.
-en: 
+en: A militiaman dressed in a special chess uniform (chequered riding breeches and {bishops|«слоны» — шахматные слоны; по-английски bishop — «епископ»} on his collar tabs) saluted politely.
 
 ru: К чемпиону с достоинством подошел одноглазый председатель васюкинского «Клуба четырех коней».
-en: 
+en: The one-eyed chairman of the Vasyuki ‘Four Knights Club’ approached the champion with dignity.
 
 # заголовок записи в книжке
 ru: Доктор Григорьев и Алехин
-en: 
+en: Dr Grigoryev and Alekhine
 
 ru: Беседа двух светил, ведшаяся на английском языке, была прервана прилетом доктора Григорьева и будущего чемпиона мира Алехина.
-en: 
+en: The conversation between the two luminaries, conducted in English, was interrupted by the arrival by air of Dr Grigoryev and the future world champion Alekhine.
 
 ru: Приветственные крики потрясли город.
-en: 
+en: Cries of welcome shook the town.
 
 ru: Хозе-Рауль Капабланка-и-Граупера поморщился.
-en: 
+en: José Raúl Capablanca y Graupera winced.
 
 ru: По мановению руки одноглазого к аэроплану была подана мраморная лестница.
-en: 
+en: At a wave of the one-eyed man’s hand, a marble staircase was {brought up to|подана к (bring up to — подвести, подать к)} the aeroplane.
 
 ru: Доктор Григорьев сбежал по ней, приветственно размахивая новой шляпой и комментируя на ходу возможную ошибку Капабланки в предстоящем его матче с Алехиным.
-en: 
+en: Dr Grigoryev ran down it, waving his new hat in greeting and commenting as he went on a possible mistake by Capablanca in his forthcoming match with Alekhine.
 
 ru: Вдруг на горизонте была усмотрена черная точка.
-en: 
+en: Suddenly a black dot was spotted on the horizon.
 
 # заголовок записи в книжке
 ru: Изумрудный парашют
-en: 
+en: The emerald parachute
 
 ru: Она быстро приближалась и росла, превратившись в большой изумрудный парашют.
-en: 
+en: It rapidly drew nearer and grew, turning into a large emerald parachute.
 
 # предмет для осмотра
 ru: Парашют
-en: 
+en: Parachute
 
 # заголовок записи в книжке
 ru: Доктор Ласкер
-en: 
+en: Dr Lasker
 
 ru: Как большая редька, висел на парашютном кольце человек с чемоданчиком.
-en: 
+en: Like a large radish, a man with a little suitcase hung from the parachute ring.
 
 # говорит: Одноглазый
 ru: — Это он! — закричал одноглазый. — Ура! Ура! Ура! Я узнаю великого философа-шахматиста, доктора Ласкера.
-en: 
+en: ‘It’s him!’ cried the one-eyed man. ‘Hurrah! Hurrah! Hurrah! I recognise the great chess philosopher, Dr Lasker.’
 
 # предмет для осмотра
 ru: Носочки
-en: 
+en: Socks
 
 # крылатая фраза (кусок строки)
 ru: Только он один во всем мире носит такие зеленые носочки.
-en: 
+en: ‘He alone in the whole world wears such little green socks.’
 
 ru: Хозе-Рауль Капабланка-и-Граупера снова поморщился.
-en: 
+en: José Raúl Capablanca y Graupera winced again.
 
 ru: Ласкеру проворно подставили мраморную лестницу, и бодрый экс-чемпион, сдувая с левого рукава пылинку, севшую на него во время полета над Силезией, упал в объятия одноглазого.
-en: 
+en: A marble staircase was nimbly {set up|подставлена (set up — установить, поставить)} for Lasker, and the sprightly {ex-champion|экс-чемпион, бывший чемпион}, blowing off his left sleeve a speck of dust that had settled on it during his flight over Silesia, fell into the arms of the one-eyed man.
 
 ru: Одноглазый взял Ласкера за талию, подвел его к чемпиону и сказал:
-en: 
+en: The one-eyed man took Lasker by the waist, led him up to the champion and said:
 
 # говорит: Одноглазый
 ru: — Помиритесь! Прошу вас от имени широких васюкинских масс! Помиритесь!
-en: 
+en: ‘{Make it up|помиритесь (make it up — помириться)}! I beg you in the name of the broad masses of Vasyuki! {Make it up|помиритесь (make it up — помириться)}!’
 
 ru: Хозе-Рауль шумно вздохнул и, потрясая руку старого ветерана, сказал:
-en: 
+en: José Raúl sighed noisily and, pumping the old veteran’s hand, said:
 
 # говорит: Хозе-Рауль Капабланка
 ru: — Я всегда преклонялся перед вашей идеей перевода слона в испанской партии с b5 на c4.
-en: 
+en: ‘I have always revered your idea of moving the bishop in the {Spanish Game|испанская партия — шахматный дебют, он же «партия Руи Лопеса»} from {b5|b5 — поле шахматной доски: вертикаль b, пятая горизонталь} to {c4|c4 — поле шахматной доски: вертикаль c, четвёртая горизонталь}.’
 
 # крылатая фраза (кусок строки)
 ru: Просто и убедительно, в стиле чемпиона!
-en: 
+en: Simple and convincing, in the style of a champion!
 
 # говорит: Одноглазый
 ru: — Ура! — воскликнул одноглазый. — Просто и убедительно, в стиле чемпиона!
-en: 
+en: ‘Hurrah!’ exclaimed the one-eyed man. ‘Simple and convincing, in the style of a champion!’
 
 ru: И вся невообразимая толпа подхватила:
-en: 
+en: And the whole unimaginable crowd {took it up|подхватила (take up — подхватить)}:
 
 # говорит: Невообразимая толпа
 ru: — Ура! Виват! Банзай! Просто и убедительно, в стиле чемпиона!!!
-en: 
+en: ‘Hurrah! {Vivat|«виват» (лат. vivat — «да живёт») — да здравствует!}! {Banzai|«банзай» — японский клич «десять тысяч лет!», т. е. да здравствует!}! Simple and convincing, in the style of a champion!!!’
 
 ru: Экспрессы подкатывали к двенадцати васюкинским вокзалам, высаживая все новые и новые толпы шахматных любителей.
-en: 
+en: Express trains rolled up to the twelve Vasyuki railway stations, {setting down|высаживая (set down — высадить)} more and more crowds of chess enthusiasts.
 
 ru: Уже небо запылало от светящихся реклам,
-en: 
+en: The sky was already ablaze with illuminated advertisements,
 
 # заголовок записи в книжке
 ru: Белая лошадь
 en: The white horse
 
 ru: когда по улицам города провели белую лошадь.
-en: 
+en: when a white horse was led through the streets of the town.
 
 ru: Это была единственная лошадь, уцелевшая после механизации васюкинского транспорта.
-en: 
+en: It was the only horse to have survived the mechanisation of Vasyuki transport.
 
 ru: Особым постановлением она была переименована в коня, хотя и считалась всю жизнь кобылой.
-en: 
+en: By special resolution she had been renamed a {knight|«конь» — и шахматная фигура (knight), и лошадь-самец, жеребец}, although all her life she had been considered a mare.
 
 # предмет для осмотра
 ru: Лошадь
-en: 
+en: Horse
 
 ru: Почитатели шахмат приветствовали ее, размахивая пальмовыми ветвями и шахматными досками.
-en: 
+en: Admirers of chess greeted her, waving palm branches and chessboards.
 
 # говорит: Остап Бендер
 ru: — Не беспокойтесь, — сказал Остап, — мой проект гарантирует вашему городу неслыханный расцвет производительных сил.
-en: 
+en: ‘Don’t worry,’ said Ostap, ‘my project guarantees your town an {unheard-of|неслыханный} flowering of the productive forces.
 
 # говорит: Остап Бендер
 ru: Подумайте, что будет, когда турнир окончится и когда уедут все гости.
-en: 
+en: ‘Just think what will happen when the tournament is over and all the guests have gone.
 
 # говорит: Остап Бендер
 ru: Жители Москвы, стесненные жилищным кризисом, бросятся в ваш великолепный город.
-en: 
+en: ‘The inhabitants of Moscow, cramped by the housing crisis, will rush to your magnificent town.
 
 # говорит: Остап Бендер
 ru: Столица автоматически переходит в Васюки. Сюда приезжает правительство.
-en: 
+en: ‘The capital automatically moves to Vasyuki. The government arrives here.
 
 # крылатая фраза (кусок строки)
 ru: Васюки переименовываются в Нью-Москву, Москва — в Старые Васюки.
-en: 
+en: ‘Vasyuki is renamed New Moscow, and Moscow — Old Vasyuki.
 
 # говорит: Остап Бендер
 ru: Ленинградцы и харьковчане скрежещут зубами, но ничего не могут поделать.
-en: 
+en: ‘Leningraders and the people of Kharkov gnash their teeth, but there is nothing they can do.
 
 # говорит: Остап Бендер
 ru: Нью-Москва становится элегантнейшим центром Европы, а скоро и всего мира.
-en: 
+en: ‘New Moscow becomes the most elegant centre in Europe, and soon in the whole world.’
 
 # говорит: Васюкинские любители
 ru: — Всего мира!!! — застонали оглушенные васюкинцы.
-en: 
+en: ‘The whole world!!!’ groaned the stunned people of Vasyuki.
 
 # говорит: Остап Бендер
 ru: — Да! А впоследствии и вселенной.
-en: 
+en: ‘Yes! And subsequently of the universe.
 
 # говорит: Остап Бендер
 ru: Шахматная мысль, превратившая уездный город в столицу земного шара, превратится в прикладную науку и изобретет способы междупланетного сообщения.
-en: 
+en: ‘Chess thought, having transformed a district town into the capital of the globe, will itself turn into an applied science and will invent means of interplanetary communication.
 
 # говорит: Остап Бендер
 ru: Из Васюков полетят сигналы на Марс, Юпитер и Нептун.
-en: 
+en: ‘Signals will fly from Vasyuki to Mars, Jupiter and Neptune.
 
 # говорит: Остап Бендер
 ru: Сообщение с Венерой сделается таким же легким, как переезд из Рыбинска в Ярославль.
-en: 
+en: ‘Communication with Venus will become as easy as a trip from Rybinsk to Yaroslavl.
 
 # крылатая фраза (кусок строки)
 ru: лет через восемь в Васюках состоится первый в истории мироздания междупланетный шахматный конгресс!
-en: 
+en: in about eight years’ time the first interplanetary chess congress in the history of the universe will take place in Vasyuki!
 
 # говорит: Остап Бендер
 ru: А там, как знать, может быть, лет через восемь в Васюках состоится первый в истории мироздания междупланетный шахматный конгресс!
-en: 
+en: ‘And then, who knows, perhaps in about eight years’ time the first interplanetary chess congress in the history of the universe will take place in Vasyuki!’
 
 # дата и время
 ru: Среда, 22 июня 1927 года · день
-en: 
+en: Wednesday, 22 June 1927 · day
 
 ru: Остап вытер свой благородный лоб.
-en: 
+en: Ostap wiped his noble brow.
 
 ru: Ему хотелось есть до такой степени, что он охотно съел бы зажаренного шахматного коня.
-en: 
+en: He was hungry to such a degree that he would gladly have eaten a roasted chess {knight|«конь» (шахм.); по-английски knight — «рыцарь»}.
 
 # говорит: Одноглазый
 ru: — Да-а, — выдавил из себя одноглазый, обводя пыльное помещение сумасшедшим взором. — Но как же практически провести мероприятие в жизнь, подвести, так сказать, базу?
-en: 
+en: ‘{Ye-es|«Да-а» — протяжное «да»},’ the one-eyed man forced out, casting a crazed glance round the dusty room. ‘But how are we to put the undertaking into practice — to lay the groundwork, {so to speak|так сказать}?’
 
 ru: Присутствующие напряженно смотрели на гроссмейстера.
-en: 
+en: Those present gazed tensely at the grandmaster.
 
 # говорит: Остап Бендер
 ru: — Повторяю, что практически дело зависит только от вашей самодеятельности. Всю организацию, повторяю, я беру на себя. Материальных затрат никаких, если не считать расходов на телеграммы.
-en: 
+en: ‘I repeat that in practice the matter depends solely on your own initiative. All the organising, I repeat, I take upon myself. No material outlay whatsoever, not counting the cost of telegrams.’
 
 ru: Одноглазый подталкивал своих соратников.
-en: 
+en: The one-eyed man was nudging his {comrades-in-arms|соратники}.
 
 # говорит: Одноглазый
 ru: — Ну! — спрашивал он. — Что вы скажете?
-en: 
+en: ‘Well?’ he kept asking. ‘What do you say?’
 
 # говорит: Васюкинские любители
 ru: — Устроим! Устроим! — гомонили васюкинцы.
-en: 
+en: ‘We’ll organise it! We’ll organise it!’ clamoured the people of Vasyuki.
 
 # говорит: Одноглазый
 ru: — Сколько же нужно денег на… это… телеграммы?
-en: 
+en: ‘So how much money is needed for… er… the telegrams?’
 
 # выбор игрока
 ru: Назвать сто рублей
-en: 
+en: Name a hundred roubles
 
 # выбор игрока
 ru: Назвать тысячу
-en: 
+en: Name a thousand
 
 # дописано для игры (не из романа)
 ru: Но тысяча испугала бы васюкинцев. Остап назвал цифру поскромнее.
-en: 
+en: But a thousand would have frightened the people of Vasyuki. Ostap named a more modest figure.
 
 # крылатая фраза (кусок строки)
 ru: Смешная цифра
-en: 
+en: A laughable figure
 
 # говорит: Остап Бендер
 ru: — Смешная цифра, — сказал Остап, — сто рублей.
-en: 
+en: ‘A laughable figure,’ said Ostap, ‘a hundred roubles.’
 
 # предмет для осмотра
 ru: Касса
-en: {Cash desk|касса (в магазине)}
+en: {Cash box|касса — денежный ящик (здесь — касса шахсекции)}
 
 # заголовок записи в книжке
 ru: Касса шахсекции
-en: 
+en: The chess section’s cash box
 
 # говорит: Одноглазый
 ru: — У нас в кассе только двадцать один рубль шестнадцать копеек. Этого, конечно, мы понимаем, далеко не достаточно…
-en: 
+en: ‘We have only twenty-one roubles sixteen kopecks in the cash box. That, of course, we understand, is far from enough…’
 
 # выбор игрока
 ru: Согласиться на двадцать рублей
-en: 
+en: Agree to twenty roubles
 
 # выбор игрока
 ru: Требовать всю сотню
-en: 
+en: Demand the whole hundred
 
 # дописано для игры (не из романа)
 ru: Требовать было не из чего: в кассе было двадцать один рубль шестнадцать копеек.
-en: 
+en: There was nowhere to get it from: the cash box held twenty-one roubles sixteen kopecks.
 
 ru: Но гроссмейстер оказался покладистым организатором.
-en: 
+en: But the grandmaster proved an accommodating organiser.
 
 # говорит: Остап Бендер
 ru: — Ладно, — сказал он, — давайте ваши двадцать рублей.
-en: 
+en: ‘All right,’ he said, ‘let’s have your twenty roubles.’
 
 # говорит: Одноглазый
 ru: — А хватит? — спросил одноглазый.
-en: 
+en: ‘But will it be enough?’ asked the one-eyed man.
 
 # говорит: Остап Бендер
 ru: — На первичные телеграммы хватит. А потом начнутся пожертвования, и денег некуда будет девать.
-en: 
+en: ‘It’ll be enough for the preliminary telegrams. And then the donations will start, and we won’t know what to do with all the money.’
 
 ru: Упрятав деньги в зеленый походный пиджак, гроссмейстер напомнил собравшимся о своей лекции и сеансе одновременной игры на ста шестидесяти досках,
-en: 
+en: Having tucked the money away in his green travelling jacket, the grandmaster reminded the assembled company of his lecture and of the {simultaneous display|сеанс одновременной игры} on a hundred and sixty boards,
 
 ru: любезно распрощался до вечера и отправился в клуб «Картонажник» на свидание с Ипполитом Матвеевичем.
-en: 
+en: {took his leave|распрощался (take one’s leave — откланяться)} courteously until the evening and set off for the ‘Cardboard Worker’ club to meet Ippolit Matveyevich.
 
 # говорит: Ипполит Матвеевич
 ru: — Я голодаю, — сказал Воробьянинов трескучим голосом.
-en: 
+en: ‘I’m starving,’ said Vorobyaninov in a crackling voice.
 
 ru: Он уже сидел за кассовым окошечком, но не собрал еще ни одной копейки и не мог купить даже фунта хлеба.
-en: 
+en: He was already sitting at the little ticket window, but had not yet collected a single kopeck and could not buy even a pound of bread.
 
 # предмет для осмотра
 ru: Корзиночка
-en: 
+en: Little basket
 
 # заголовок записи в книжке
 ru: Проволочная зеленая корзиночка
-en: 
+en: The little green wire basket
 
 ru: Перед ним лежала проволочная зеленая корзиночка, предназначенная для сбора.
-en: 
+en: In front of him lay a little green wire basket intended for the takings.
 
 ru: В такие корзиночки в домах средней руки кладут ножи и вилки.
-en: 
+en: In households of the middling sort, knives and forks are kept in little baskets like that.
 
 # говорит: Остап Бендер
 ru: — Слушайте, Воробьянинов, — закричал Остап, — прекратите часа на полтора кассовые операции! Идем обедать в нарпит.
-en: 
+en: ‘Listen, Vorobyaninov,’ cried Ostap, ‘suspend your cash operations for an hour and a half or so! We’re off to lunch at a {public catering|«нарпит» — народное питание: советская общедоступная столовая} canteen.
 
 # говорит: Остап Бендер
 ru: По дороге обрисую ситуацию. Кстати, вам нужно побриться и почиститься. У вас просто босяцкий вид. У гроссмейстера не может быть таких подозрительных знакомых.
-en: 
+en: ‘I’ll outline the situation on the way. By the way, you need a shave and a {brush-up|почиститься (brush up — почистить щёткой, привести себя в порядок)}. You look a downright tramp. A grandmaster cannot have such suspicious acquaintances.’
 
 # говорит: Ипполит Матвеевич
 ru: — Ни одного билета не продал, — сообщил Ипполит Матвеевич.
-en: 
+en: ‘I haven’t sold a single ticket,’ Ippolit Matveyevich reported.
 
 # говорит: Остап Бендер
 ru: — Не беда. К вечеру набегут. Город мне уже пожертвовал двадцать рублей на организацию международного шахматного турнира.
-en: 
+en: ‘No matter. They’ll come running by the evening. The town has already donated twenty roubles to me for the organisation of an international chess tournament.’
 
 # выбор игрока
 ru: Уговорить Остапа бежать на пароходе
-en: 
+en: Persuade Ostap to escape by steamer
 
 # выбор игрока
 ru: Обрадоваться и промолчать
-en: 
+en: Rejoice and say nothing
 
 # дописано для игры (не из романа)
 ru: Радость быстро прошла: Ипполит Матвеевич вспомнил о сеансе.
-en: 
+en: The joy soon passed: Ippolit Matveyevich remembered the {display|сеанс (одновременной игры)}.
 
 # говорит: Ипполит Матвеевич
 ru: — Так зачем же нам сеанс одновременной игры? — зашептал администратор. — Ведь побить могут.
-en: 
+en: ‘Then why do we need a {simultaneous display|сеанс одновременной игры}?’ whispered the manager. ‘They might beat us up, you know.
 
 # говорит: Ипполит Матвеевич
 ru: А с двадцатью рублями мы сейчас же сможем сесть на пароход, — как раз «Карл Либкнехт» сверху пришел, — спокойно ехать в Сталинград и ждать там приезда театра. Авось там удастся вскрыть стулья. Тогда мы — богачи, и все принадлежит нам.
-en: 
+en: ‘Whereas with twenty roubles we can board a steamer straight away — the “Karl Liebknecht” has just come down from upriver — travel peacefully to Stalingrad and wait there for the theatre to arrive. With any luck we’ll manage to open the chairs there. Then we’re rich men, and everything belongs to us.’
 
 # выбор игрока
 ru: Отказаться: сеанс состоится
-en: 
+en: Refuse: the {display|сеанс (одновременной игры)} will take place
 
 # выбор игрока
 ru: Согласиться плыть на «Карле Либкнехте»
-en: 
+en: Agree to sail on the ‘Karl Liebknecht’
 
 # дописано для игры (не из романа)
 ru: Остап подумал было о пароходе — и вспомнил о витаминах.
-en: 
+en: Ostap did think of the steamer for a moment — and then remembered vitamins.
 
 # говорит: Остап Бендер
 ru: — На голодный желудок нельзя говорить такие глупые вещи. Это отрицательно влияет на мозг.
-en: 
+en: ‘One mustn’t say such stupid things on an empty stomach. It has a negative effect on the brain.
 
 # крылатая фраза (кусок строки)
 ru: Витамины, дорогой товарищ предводитель, даром никому не даются.
-en: 
+en: Vitamins, my dear Comrade Marshal, don’t come to anyone for nothing.
 
 # говорит: Остап Бендер
 ru: За двадцать рублей мы, может быть, до Сталинграда и доедем… А питаться на какие деньги? Витамины, дорогой товарищ предводитель, даром никому не даются.
-en: 
+en: ‘For twenty roubles we might perhaps get as far as Stalingrad… But what are we to eat on? Vitamins, my dear Comrade Marshal, don’t come to anyone for nothing.
 
 # говорит: Остап Бендер
 ru: Зато с экспансивных васюкинцев можно будет сорвать за лекцию и сеанс рублей тридцать.
-en: 
+en: ‘Whereas from the expansive people of Vasyuki we can {rake in|сорвать, загрести (rake in — загребать деньги)} some thirty roubles for the lecture and the {display|сеанс (одновременной игры)}.’
 
 # говорит: Ипполит Матвеевич
 ru: — Побьют! — горько сказал Воробьянинов.
-en: 
+en: ‘They’ll beat us up!’ said Vorobyaninov bitterly.
 
 # крылатая фраза (кусок строки)
 ru: Могут баки набить.
-en: 
+en: They may well {give us a hiding|«набить баки» — поколотить (give a hiding — задать трёпку)}.
 
 # говорит: Остап Бендер
 ru: — Конечно, риск есть. Могут баки набить. Впрочем, у меня есть одна мыслишка, которая вас-то обезопасит во всяком случае.
-en: 
+en: ‘Of course, there is a risk. They may well {give us a hiding|«набить баки» — поколотить (give a hiding — задать трёпку)}. However, I have one little idea that will keep you, at any rate, {out of harm’s way|в безопасности (out of harm’s way — подальше от беды)}.
 
 # говорит: Остап Бендер
 ru: Но об этом после. Пока что идем вкусить от местных блюд.
-en: 
+en: ‘But more about that later. For now, let us go and partake of the local dishes.’
 
 # дата и время
 ru: Среда, 22 июня 1927 года · шесть часов вечера
-en: 
+en: Wednesday, 22 June 1927 · six o’clock in the evening
 
 ru: К шести часам вечера сытый, выбритый и пахнущий одеколоном гроссмейстер вошел в кассу клуба «Картонажник».
-en: 
+en: By six o’clock in the evening the grandmaster, well fed, shaven and smelling of eau de Cologne, walked into the box office of the ‘Cardboard Worker’ club.
 
 ru: Сытый и выбритый Воробьянинов бойко торговал билетами.
-en: 
+en: A {well-fed|сытый} and shaven Vorobyaninov was briskly selling tickets.
 
 # говорит: Остап Бендер
 ru: — Ну, как? — тихо спросил гроссмейстер.
-en: 
+en: ‘Well, how is it going?’ the grandmaster asked quietly.
 
 # говорит: Ипполит Матвеевич
 ru: — Входных — тридцать и для игры — двадцать, — ответил администратор.
-en: 
+en: ‘Thirty for admission and twenty for playing,’ replied the manager.
 
 # говорит: Остап Бендер
 ru: — Шестнадцать рублей. Слабо, слабо!
-en: 
+en: ‘Sixteen roubles. Feeble, feeble!’
 
 # говорит: Ипполит Матвеевич
 ru: — Что вы, Бендер, смотрите, какая очередь стоит! Неминуемо побьют.
-en: 
+en: ‘Come now, Bender, look at the queue standing there! They’re bound to beat us up.’
 
 # крылатая фраза (кусок строки)
 ru: Учитесь торговать!
-en: 
+en: Learn to sell!
 
 # говорит: Остап Бендер
 ru: — Об этом не думайте. Когда будут бить, будете плакать, а пока что не задерживайтесь! Учитесь торговать!
-en: 
+en: ‘Don’t think about that. When they beat you, then you can cry; but for now, don’t {hold things up|задерживайтесь (hold up — задерживать)}! Learn to sell!’
 
 ru: Через час в кассе было тридцать пять рублей.
-en: 
+en: An hour later there were thirty-five roubles in the {till|касса (денежный ящик)}.
 
 ru: Публика волновалась в зале.
-en: 
+en: The audience was growing restless in the hall.
 
 # говорит: Остап Бендер
 ru: — Закрывайте окошечко! Давайте деньги! — сказал Остап.
-en: 
+en: ‘Shut the little window! {Hand over|давайте (hand over — отдать, передать)} the money!’ said Ostap.
 
 # говорит: Остап Бендер
 ru: Теперь вот что. Нате вам пять рублей, идите на пристань, наймите лодку часа на два и ждите меня на берегу, пониже амбара.
-en: 
+en: ‘Now, here’s the thing. Here are five roubles for you: go down to the pier, hire a boat for a couple of hours and wait for me on the bank, a little below the granary.
 
 # крылатая фраза (кусок строки)
 ru: Я сегодня в форме.
-en: 
+en: I’m {on form|в форме (о спортсмене)} today.
 
 # говорит: Остап Бендер
 ru: Мы с вами совершим вечернюю прогулку. Обо мне не беспокойтесь. Я сегодня в форме.
-en: 
+en: ‘You and I are going for an evening outing. Don’t worry about me. I’m {on form|в форме (о спортсмене)} today.’
 
 # выбор игрока
 ru: Идти нанимать лодку
-en: 
+en: Go and hire a boat
 
 # выбор игрока
 ru: Остаться посмотреть на сеанс
-en: 
+en: Stay and watch the {display|сеанс (одновременной игры)}
 
 # дописано для игры (не из романа)
 ru: Посмотреть на гроссмейстера за доской Ипполиту Матвеевичу так и не довелось: Остап был непреклонен.
-en: 
+en: Ippolit Matveyevich {never did get to see|так и не довелось увидеть (get to do — получить возможность)} the grandmaster at the board: Ostap was adamant.
 
 ru: Гроссмейстер вошел в зал.
-en: 
+en: The grandmaster entered the hall.
 
 ru: Он чувствовал себя бодрым и твердо знал, что первый ход e2-e4 не грозит ему никакими осложнениями.
-en: 
+en: He felt full of vigour and knew for certain that the first move, {e2-e4|e2–e4 — ход королевской пешкой на два поля вперёд}, held no threat of any complications for him.
 
 ru: Остальные ходы, правда, рисовались в совершенном уже тумане, но это нисколько не смущало великого комбинатора.
-en: 
+en: The remaining moves, it is true, appeared to him in a complete fog, but this did not in the least disconcert the great schemer.
 
 ru: У него был приготовлен совершенно неожиданный выход для спасения даже самой безнадежной партии.
-en: 
+en: He had in readiness a completely unexpected way out that would save even the most hopeless game.
 
 ru: Гроссмейстера встретили рукоплесканиями.
-en: 
+en: The grandmaster was greeted with applause.
 
 ru: Небольшой клубный зал был увешан разноцветными флажками.
-en: 
+en: The small club hall was hung with little multicoloured flags.
 
 ru: Неделю тому назад состоялся вечер «Общества спасания на водах», о чем свидетельствовал также лозунг на стене:
-en: 
+en: A week before, an evening of the ‘Society for Rescue on the Waters’ had been held there, as the slogan on the wall also testified:
 
 # предмет для осмотра
 ru: Лозунг
@@ -928,743 +928,743 @@ en: Slogan
 
 # заголовок записи в книжке
 ru: Лозунг «Общества спасания на водах»
-en: 
+en: The slogan of the ‘Society for Rescue on the Waters’
 
 # крылатая фраза (кусок строки)
 ru: Дело помощи утопающим — дело рук самих утопающих
-en: 
+en: {The rescue of the drowning is in the hands of the drowning themselves|«Дело помощи утопающим — дело рук самих утопающих» — пародия на лозунг «Освобождение рабочих — дело самих рабочих»}
 
 # вывеска/табличка: строки через « / »
 ru: ДЕЛО ПОМОЩИ УТОПАЮЩИМ — / ДЕЛО РУК САМИХ УТОПАЮЩИХ
-en: 
+en: {THE RESCUE OF THE DROWNING|дело помощи утопающим} — / {IS IN THE HANDS OF THE DROWNING THEMSELVES|дело рук самих утопающих}
 
 ru: Остап поклонился, протянул вперед руки, как бы отвергая не заслуженные им аплодисменты, и взошел на эстраду.
-en: 
+en: Ostap bowed, stretched out his hands as though declining applause he had not earned, and mounted the platform.
 
 # говорит: Остап Бендер
 ru: — Товарищи! — сказал он прекрасным голосом. — Товарищи и братья по шахматам, предметом моей сегодняшней лекции служит то, о чем я читал, и, должен признаться, не без успеха, в Нижнем-Новгороде неделю тому назад.
-en: 
+en: ‘Comrades!’ he said in a splendid voice. ‘Comrades and brothers in chess, the subject of my lecture today is one on which I lectured, not without success, I must confess, in Nizhny Novgorod a week ago.
 
 # крылатая фраза (кусок строки)
 ru: Предмет моей лекции — плодотворная дебютная идея.
-en: 
+en: ‘The subject of my lecture is a fruitful {opening|дебют (шахм.) — начало партии} idea.
 
 # крылатая фраза (кусок строки)
 ru: Дебют, товарищи, — это «Quasi una fantasia».
-en: 
+en: An {opening|дебют (шахм.) — начало партии}, comrades, is ‘{Quasi una fantasia|«Квази уна фантазия» (итал.) — «словно фантазия»: так Бетховен назвал свою «Лунную сонату»}’.
 
 # говорит: Остап Бендер
 ru: Что такое, товарищи, дебют и что такое, товарищи, идея? Дебют, товарищи, — это «Quasi una fantasia».
-en: 
+en: ‘What, comrades, is an {opening|дебют (шахм.) — начало партии}, and what, comrades, is an idea? An {opening|дебют (шахм.) — начало партии}, comrades, is “{Quasi una fantasia|«Квази уна фантазия» (итал.) — «словно фантазия»: так Бетховен назвал свою «Лунную сонату»}”.
 
 # говорит: Остап Бендер
 ru: А что такое, товарищи, значит идея? Идея, товарищи, — это человеческая мысль, облеченная в логическую шахматную форму. Даже с ничтожными силами можно овладеть всей доской. Все зависит от каждого индивидуума в отдельности.
-en: 
+en: ‘And what, comrades, does an idea mean? An idea, comrades, is human thought clothed in logical chess form. Even with negligible forces one can take command of the whole board. Everything depends on each individual taken separately.’
 
 # выбор игрока
 ru: Указать на блондинчика
-en: 
+en: Point to the little fair-haired fellow
 
 # выбор игрока
 ru: Указать на брюнета
-en: 
+en: Point to the dark-haired man
 
 # дописано для игры (не из романа)
 ru: Но начать Остап решил с хорошего.
-en: 
+en: But Ostap decided to start with the good player.
 
 # говорит: Остап Бендер
 ru: Например, вон тот блондинчик в третьем ряду. Положим, он играет хорошо…
-en: 
+en: ‘For example, that little fair-haired fellow over there in the third row. Let us suppose he plays well…’
 
 # заголовок записи в книжке
 ru: Блондин в третьем ряду
-en: 
+en: The fair-haired man in the third row
 
 ru: Блондин в третьем ряду зарделся.
-en: 
+en: The fair-haired man in the third row blushed.
 
 # говорит: Остап Бендер
 ru: — А вон тот брюнет, допустим, хуже.
-en: 
+en: ‘Whereas that dark-haired man over there, let’s say, plays worse.’
 
 # заголовок записи в книжке
 ru: Брюнет
-en: 
+en: Dark-Haired Man
 
 ru: Все повернулись и осмотрели также брюнета.
-en: 
+en: Everyone turned round and examined the dark-haired man as well.
 
 # говорит: Остап Бендер
 ru: — Что же мы видим, товарищи? Мы видим, что блондин играет хорошо, а брюнет играет плохо.
-en: 
+en: ‘So what do we see, comrades? We see that the fair-haired man plays well, while the dark-haired man plays badly.
 
 # крылатая фраза (кусок строки)
 ru: в шашк… то есть я хотел сказать — в шахматах…
-en: 
+en: at {dra|«в шашк…» — оговорка: Остап чуть не сказал «в шашки» (англ. draughts — шашки)}… that is, I meant to say — at chess…
 
 # говорит: Остап Бендер
 ru: И никакие лекции не изменят этого соотношения сил, если каждый индивидуум в отдельности не будет постоянно тренироваться в шашк… то есть я хотел сказать — в шахматах…
-en: 
+en: ‘And no lectures will alter this balance of forces unless each individual taken separately keeps constantly practising at {dra|«в шашк…» — оговорка: Остап чуть не сказал «в шашки» (англ. draughts — шашки)}… that is, I meant to say — at chess…
 
 # говорит: Остап Бендер
 ru: А теперь, товарищи, я расскажу вам несколько поучительных историй из практики наших уважаемых гипермодернистов Капабланки, Ласкера и доктора Григорьева.
-en: 
+en: ‘And now, comrades, I shall tell you a few instructive stories from the practice of our esteemed {hypermodernists|«гипермодернисты» — новое шахматное течение 1920-х годов (Нимцович, Рети); Капабланка и Ласкер к нему не принадлежали} Capablanca, Lasker and Dr Grigoryev.’
 
 ru: Остап рассказал аудитории несколько ветхозаветных анекдотов, почерпнутых еще в детстве из «Синего журнала», и этим закончил интермедию.
-en: 
+en: Ostap told the audience a few antediluvian jokes that he had {picked up|почерпнул (pick up — подхватить, нахвататься)} as a child from the ‘{Blue Magazine|«Синий журнал» — дореволюционный иллюстрированный юмористический еженедельник}’, and with that brought the interlude to a close.
 
 ru: Краткостью лекции все были слегка удивлены.
-en: 
+en: Everyone was slightly surprised at the brevity of the lecture.
 
 # предмет для осмотра
 ru: Обувь гроссмейстера
-en: 
+en: The grandmaster’s footwear
 
 ru: И одноглазый не сводил своего единственного ока с гроссмейстеровой обуви.
-en: 
+en: And the one-eyed man kept his single orb fixed on the grandmaster’s footwear.
 
 ru: Однако начавшийся сеанс одновременной игры задержал растущее подозрение одноглазого шахматиста.
-en: 
+en: However, the start of the {simultaneous display|сеанс одновременной игры} {held back|задержал (hold back — сдерживать)} the one-eyed chess player’s growing suspicion.
 
 ru: Вместе со всеми он расставлял столы покоем.
-en: 
+en: Together with everyone else he arranged the tables {in a horseshoe|«покоем» — буквой П (старое название этой буквы — «покой»)}.
 
 ru: Всего против гроссмейстера сели играть тридцать любителей.
-en: 
+en: In all, thirty enthusiasts sat down to play against the grandmaster.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Шахматные учебники
-en: 
+en: Chess manuals
 
 ru: Многие из них были совершенно растеряны и поминутно глядели в шахматные учебники, освежая в памяти сложные варианты, при помощи которых надеялись сдаться гроссмейстеру хотя бы после двадцать второго хода.
-en: 
+en: Many of them were completely flustered and kept glancing into chess manuals every minute, refreshing their memories of the complicated variations with the help of which they hoped to {hold out|продержаться (hold out — держаться, не сдаваться)} until at least the twenty-second move before surrendering to the grandmaster.
 
 ru: Остап скользнул взглядом по шеренгам «черных», которые окружали его со всех сторон, по закрытой двери и неустрашимо принялся за работу.
-en: 
+en: Ostap ran his eye over the ranks of ‘{Black|«чёрные» — шахматисты, игравшие чёрными фигурами}’, who surrounded him on all sides, over the closed door, and fearlessly set to work.
 
 # выбор игрока
 ru: Начать с e2-e4
-en: 
+en: Open with {e2-e4|e2–e4 — ход королевской пешкой на два поля вперёд}
 
 # выбор игрока
 ru: Начать с чего-нибудь помудренее
-en: 
+en: Open with something cleverer
 
 # дописано для игры (не из романа)
 ru: Но никаких других ходов гроссмейстер не знал.
-en: 
+en: But the grandmaster knew no other moves.
 
 ru: Он подошел к одноглазому, сидевшему за первой доской, и передвинул королевскую пешку с клетки e2 на клетку e4.
-en: 
+en: He went up to the one-eyed man, who was sitting at the first board, and moved the king’s pawn from {square|поле, клетка (шахм.)} {e2|e2 — поле шахматной доски: вертикаль e, вторая горизонталь} to {square|поле, клетка (шахм.)} {e4|e4 — поле шахматной доски: вертикаль e, четвёртая горизонталь}.
 
 ru: Одноглазый сейчас же схватил свои уши руками и стал напряженно думать.
-en: 
+en: The one-eyed man immediately clutched his ears in his hands and began to think hard.
 
 ru: По рядам любителей прошелестело:
-en: 
+en: A whisper rustled along the rows of enthusiasts:
 
 # крылатая фраза (кусок строки)
 ru: Гроссмейстер сыграл e2-e4.
-en: 
+en: The grandmaster has played {e2-e4|e2–e4 — ход королевской пешкой на два поля вперёд}.
 
 # говорит: Васюкинские любители
 ru: — Гроссмейстер сыграл e2-e4.
-en: 
+en: ‘The grandmaster has played {e2-e4|e2–e4 — ход королевской пешкой на два поля вперёд}.’
 
 ru: Остап не баловал своих противников разнообразием дебютов.
-en: 
+en: Ostap did not spoil his opponents with a variety of {openings|дебюты (шахм.)}.
 
 ru: На остальных двадцати девяти досках он проделал ту же операцию: перетащил королевскую пешку с e2 на e4.
-en: 
+en: On the remaining twenty-nine boards he performed the same operation: he dragged the king’s pawn from {e2|e2 — поле шахматной доски: вертикаль e, вторая горизонталь} to {e4|e4 — поле шахматной доски: вертикаль e, четвёртая горизонталь}.
 
 ru: Один за другим любители хватались за волосы и погружались в лихорадочные рассуждения.
-en: 
+en: One after another the enthusiasts clutched at their hair and sank into feverish deliberations.
 
 ru: Неиграющие переводили взоры за гроссмейстером.
-en: 
+en: Those not playing followed the grandmaster with their eyes.
 
 # заголовок записи в книжке
 ru: Единственный в городе фотолюбитель
-en: 
+en: The town’s only amateur photographer
 
 ru: Единственный в городе фотолюбитель уже взгромоздился было на стул и собирался поджечь магний, но Остап сердито замахал руками и, прервав свое течение вдоль досок, громко закричал:
-en: 
+en: The town’s only amateur photographer had already clambered onto a chair and was about to ignite the magnesium, but Ostap waved his arms angrily and, {breaking off|прервав (break off — прервать)} his progress along the boards, shouted loudly:
 
 # выбор игрока
 ru: Прогнать фотографа
-en: 
+en: Chase the photographer away
 
 # выбор игрока
 ru: Позировать для снимка
-en: 
+en: Pose for the picture
 
 # дописано для игры (не из романа)
 ru: Остап выставил было ногу для снимка — и вовремя спохватился.
-en: 
+en: Ostap had put one foot forward for the photograph — and {checked himself|спохватился (check oneself — сдержаться)} just in time.
 
 # крылатая фраза (кусок строки)
 ru: Уберите фотографа! Он мешает моей шахматной мысли!
-en: 
+en: Remove the photographer! He is interfering with my chess thought!
 
 # говорит: Остап Бендер
 ru: — Уберите фотографа! Он мешает моей шахматной мысли!
-en: 
+en: ‘Remove the photographer! He is interfering with my chess thought!’
 
 ru: «С какой стати оставлять свою фотографию в этом жалком городишке. Я не люблю иметь дело с милицией», — решил он про себя.
-en: 
+en: ‘{Why on earth|с какой стати} leave my photograph behind in this miserable little town? {I don’t care to|я не люблю, не желаю (not care to — не хотеть)} have dealings with the militia,’ he decided inwardly.
 
 ru: Негодующее шиканье любителей заставило фотографа отказаться от своей попытки.
-en: 
+en: The indignant shushing of the enthusiasts forced the photographer to abandon his attempt.
 
 ru: Возмущение было так велико, что фотографа даже выперли из помещения.
-en: 
+en: The indignation was so great that the photographer was actually chucked out of the premises.
 
 ru: На третьем ходу выяснилось, что гроссмейстер играет восемнадцать испанских партий.
-en: 
+en: By the third move it had become clear that the grandmaster was playing eighteen {Spanish Games|испанские партии — шахматный дебют, он же «партия Руи Лопеса»}.
 
 ru: В остальных двенадцати черные применили хотя и устаревшую, но довольно верную защиту Филидора.
-en: 
+en: In the remaining twelve, Black had employed the {Philidor Defence|защита Филидора — дебют, названный по имени французского шахматиста и композитора XVIII века Франсуа-Андре Филидора}, which, though out of date, was fairly sound.
 
 ru: Если б Остап узнал, что он играет такие мудреные партии и сталкивается с такой испытанной защитой, он крайне бы удивился.
-en: 
+en: Had Ostap learnt that he was playing such abstruse games and was {up against|сталкивается с (be up against — иметь дело с)} so well tried a defence, he would have been extremely surprised.
 
 ru: Дело в том, что великий комбинатор играл в шахматы второй раз в жизни.
-en: 
+en: The fact was that the great schemer was playing chess for the second time in his life.
 
 ru: Сперва любители, и первый среди них — одноглазый, пришли в ужас.
-en: 
+en: At first the enthusiasts, and first among them the one-eyed man, were horrified.
 
 ru: Коварство гроссмейстера было несомненно.
-en: 
+en: The grandmaster’s guile was beyond doubt.
 
 ru: С необычайной легкостью и безусловно ехидничая в душе над отсталыми любителями города Васюки, гроссмейстер жертвовал пешки, тяжелые и легкие фигуры направо и налево.
-en: 
+en: With extraordinary ease, and no doubt sneering inwardly at the backward enthusiasts of the town of Vasyuki, the grandmaster sacrificed pawns and {major and minor pieces|«тяжёлые и лёгкие фигуры» (шахм.): ферзь и ладьи; кони и слоны} right and left.
 
 # выбор игрока
 ru: Пожертвовать брюнету ферзя
-en: 
+en: Sacrifice the queen to the dark-haired man
 
 # выбор игрока
 ru: Поберечь ферзя
-en: 
+en: Spare the queen
 
 # дописано для игры (не из романа)
 ru: Но беречь ферзя гроссмейстер не умел.
-en: 
+en: But the grandmaster did not know how to {look after|беречь (look after — заботиться, присматривать)} his queen.
 
 ru: Обхаянному на лекции брюнету он пожертвовал даже ферзя.
-en: 
+en: To the dark-haired man, whom he had {run down|обхаял (run down — хаять, принижать)} in the lecture, he even sacrificed his queen.
 
 ru: Брюнет пришел в ужас и хотел было немедленно сдаться, но только страшным усилием воли заставил себя продолжать игру.
-en: 
+en: The dark-haired man was horrified and was about to {resign|сдаться (в шахматах resign — сдать партию)} at once, but by a tremendous effort of will forced himself to go on playing.
 
 ru: Гром среди ясного неба раздался через пять минут.
-en: 
+en: Five minutes later came a {bolt from the blue|гром среди ясного неба}.
 
 # говорит: Брюнет
 ru: — Мат! — пролепетал насмерть перепуганный брюнет. — Вам мат, товарищ гроссмейстер.
-en: 
+en: ‘Checkmate!’ babbled the dark-haired man, frightened to death. ‘You’re checkmated, Comrade Grandmaster.’
 
 ru: Остап проанализировал положение, позорно назвал «ферзя» «королевой» и высокопарно поздравил брюнета с выигрышем.
-en: 
+en: Ostap analysed the position, shamefully called the {‘ferz’|«ферзь» — правильное русское шахматное название фигуры (по-английски — queen)} a {‘koroleva’|«королева» — так ферзя зовут лишь профаны}, and grandiloquently congratulated the dark-haired man on his win.
 
 ru: Гул пробежал по рядам любителей.
-en: 
+en: A murmur ran through the rows of enthusiasts.
 
 # выбор: мысль
 ru: Пора удирать…
-en: 
+en: Time to {clear out|удирать (clear out — убраться, смыться)}…
 
 ru: «Пора удирать», — подумал Остап, спокойно расхаживая среди столов и небрежно переставляя фигуры.
-en: 
+en: ‘Time to {clear out|удирать (clear out — убраться, смыться)},’ thought Ostap, calmly strolling among the tables and carelessly moving the {pieces|фигуры (шахм.)} about.
 
 # говорит: Одноглазый
 ru: — Вы неправильно коня поставили, товарищ гроссмейстер, — залебезил одноглазый. — Конь так не ходит.
-en: 
+en: ‘You’ve put the knight in the wrong place, Comrade Grandmaster,’ said the one-eyed man fawningly. ‘A knight doesn’t move like that.’
 
 # говорит: Остап Бендер
 ru: — Пардон, пардон, извиняюсь, — ответил гроссмейстер, — после лекции я несколько устал.
-en: 
+en: ‘Pardon, pardon, my apologies,’ answered the grandmaster. ‘I’m somewhat tired after the lecture.’
 
 ru: В течение ближайших десяти минут гроссмейстер проиграл еще десять партий.
-en: 
+en: In the course of the next ten minutes the grandmaster lost another ten games.
 
 ru: Удивленные крики раздавались в помещении клуба «Картонажник».
-en: 
+en: Cries of astonishment rang out in the premises of the ‘Cardboard Worker’ club.
 
 ru: Назревал конфликт.
-en: 
+en: A conflict was brewing.
 
 ru: Остап проиграл подряд пятнадцать партий, а вскоре еще три.
-en: 
+en: Ostap lost fifteen games in a row, and soon afterwards another three.
 
 ru: Оставался один одноглазый.
-en: 
+en: Only the one-eyed man was left.
 
 ru: В начале партии он от страха наделал множество ошибок и теперь с трудом вел игру к победному концу.
-en: 
+en: At the beginning of the game he had made a great many mistakes out of fear, and now he was steering the game, with difficulty, towards a victorious end.
 
 # выбор игрока
 ru: Украсть ладью
-en: 
+en: Steal the rook
 
 # выбор игрока
 ru: Доиграть честно
-en: 
+en: Play the game out honestly
 
 # дописано для игры (не из романа)
 ru: Честная игра грозила поражением, и Остап решился.
-en: 
+en: Honest play threatened defeat, and Ostap {made up his mind|решился (make up one’s mind — решиться)}.
 
 # заголовок записи в книжке
 ru: Черная ладья
-en: 
+en: The black rook
 
 ru: Остап, незаметно для окружающих, украл с доски черную ладью и спрятал ее в карман.
-en: 
+en: Unnoticed by those around him, Ostap stole a black rook from the board and hid it in his pocket.
 
 ru: Толпа тесно сомкнулась вокруг играющих.
-en: 
+en: The crowd {closed in|сомкнулась (close in — смыкаться, окружать)} tightly around the players.
 
 # говорит: Одноглазый
 ru: — Только что на этом месте стояла моя ладья! — закричал одноглазый, осмотревшись, — а теперь ее уже нет!
-en: 
+en: ‘My rook was standing on this very square just now!’ cried the one-eyed man, looking round, ‘and now it isn’t there!’
 
 # крылатая фраза (кусок строки)
 ru: Нет, значит, и не было!
-en: 
+en: If it isn’t there, it never was!
 
 # говорит: Остап Бендер
 ru: — Нет, значит, и не было! — грубовато ответил Остап.
-en: 
+en: ‘If it isn’t there, it never was!’ Ostap replied rather rudely.
 
 # говорит: Одноглазый
 ru: — Как же не было? Я ясно помню!
-en: 
+en: ‘What do you mean, it never was? I remember it clearly!’
 
 # говорит: Остап Бендер
 ru: — Конечно, не было!
-en: 
+en: ‘Of course it never was!’
 
 # говорит: Одноглазый
 ru: — Куда же она девалась? Вы ее выиграли?
-en: 
+en: ‘Then {where has it got to|куда же она девалась (get to — деваться)}? Did you win it?’
 
 # говорит: Остап Бендер
 ru: — Выиграл.
-en: 
+en: ‘I did.’
 
 # говорит: Одноглазый
 ru: — Когда? На каком ходу?
-en: 
+en: ‘When? On which move?’
 
 # говорит: Остап Бендер
 ru: — Что вы мне морочите голову с вашей ладьей? Если сдаетесь, то так и говорите!
-en: 
+en: ‘Why are you pestering me with your rook? If you’re resigning, then say so!’
 
 # предмет для осмотра
 ru: Запись ходов
-en: 
+en: Record of the moves
 
 # крылатая фраза (кусок строки)
 ru: у меня все ходы записаны!
-en: 
+en: I have all the moves written down!
 
 # говорит: Одноглазый
 ru: — Позвольте, товарищи, у меня все ходы записаны!
-en: 
+en: ‘Excuse me, comrades, I have all the moves written down!’
 
 # крылатая фраза (кусок строки)
 ru: Контора пишет
-en: 
+en: {The office keeps scribbling|«Контора пишет» — насмешливое: пусть себе пишут, канцелярия скрипит перьями}
 
 # говорит: Остап Бендер
 ru: — Контора пишет, — сказал Остап.
-en: 
+en: ‘{The office keeps scribbling|«Контора пишет» — насмешливое: пусть себе пишут, канцелярия скрипит перьями},’ said Ostap.
 
 # говорит: Одноглазый
 ru: — Это возмутительно! — заорал одноглазый. — Отдайте мою ладью.
-en: 
+en: ‘This is outrageous!’ bawled the one-eyed man. ‘Give me back my rook.’
 
 # говорит: Остап Бендер
 ru: — Сдавайтесь, сдавайтесь, что это за кошки-мышки такие!
-en: 
+en: ‘{Resign|сдавайтесь (в шахматах resign — сдать партию)}, {resign|сдавайтесь (в шахматах resign — сдать партию)}, what’s all this {cat-and-mouse|«кошки-мышки» (play cat and mouse — играть в кошки-мышки)} business!’
 
 # говорит: Одноглазый
 ru: — Отдайте ладью!
-en: 
+en: ‘Give back the rook!’
 
 # выбор игрока
 ru: Швырнуть фигуры
-en: 
+en: Hurl the {pieces|фигуры (шахм.)}
 
 # выбор игрока
 ru: Вернуть ладью
-en: 
+en: Give back the rook
 
 # дописано для игры (не из романа)
 ru: Вернуть ладью значило сознаться. Промедление было смерти подобно.
-en: 
+en: To give back the rook would mean {owning up|сознаться (own up — признаться)}. Delay was akin to death.
 
 # крылатая фраза (кусок строки)
 ru: промедление смерти подобно
-en: 
+en: {delay is akin to death|«промедление смерти подобно» — крылатое выражение: медлить гибельно}
 
 ru: С этими словами гроссмейстер, поняв, что промедление смерти подобно, зачерпнул в горсть несколько фигур и швырнул их в голову одноглазого противника.
-en: 
+en: With these words the grandmaster, realising that {delay is akin to death|«промедление смерти подобно» — крылатое выражение: медлить гибельно}, scooped up a handful of {pieces|фигуры (шахм.)} and hurled them at his one-eyed opponent’s head.
 
 # крылатая фраза (кусок строки)
 ru: Любителя бьют!
-en: 
+en: They’re beating up an amateur!
 
 # говорит: Одноглазый
 ru: — Товарищи! — заверещал одноглазый. — Смотрите все! Любителя бьют!
-en: 
+en: ‘Comrades!’ squealed the one-eyed man. ‘Look, everyone! They’re beating up an amateur!’
 
 ru: Шахматисты города Васюки опешили.
-en: 
+en: The chess players of the town of Vasyuki were dumbfounded.
 
 ru: Не теряя драгоценного времени, Остап швырнул шахматной доской в лампу
-en: 
+en: Without wasting precious time, Ostap hurled a chessboard at the lamp
 
 ru: и, ударяя в наступившей темноте по чьим-то челюстям и лбам, выбежал на улицу.
-en: 
+en: and, {dealing blows|нанося удары (deal a blow — нанести удар)} in the ensuing darkness to unknown jaws and foreheads, ran out into the street.
 
 ru: Васюкинские любители, падая друг на друга, ринулись за ним.
-en: 
+en: The Vasyuki enthusiasts, falling over one another, rushed after him.
 
 # подпись места
 ru: Лунная улица
-en: 
+en: A moonlit street
 
 # дата и время
 ru: 22 июня 1927 года · лунный вечер
-en: 
+en: 22 June 1927 · a moonlit evening
 
 ru: Был лунный вечер.
-en: 
+en: It was a moonlit evening.
 
 # крылатая фраза (кусок строки)
 ru: Остап несся по серебряной улице легко, как ангел, отталкиваясь от грешной земли.
-en: 
+en: Ostap sped along the silver street as lightly as an angel, {pushing off|отталкиваясь (push off — оттолкнуться)} from the sinful earth.
 
 ru: Ввиду несостоявшегося превращения Васюков в центр мироздания, бежать пришлось не среди дворцов, а среди бревенчатых домиков с наружными ставнями.
-en: 
+en: Since Vasyuki had failed to turn into the centre of the universe, he had to run not among palaces but among little log houses with outside shutters.
 
 # предмет для осмотра
 ru: Ставни
-en: 
+en: Shutters
 
 ru: Сзади неслись шахматные любители.
-en: 
+en: Behind him raced the chess enthusiasts.
 
 # крылатая фраза (кусок строки)
 ru: Держите гроссмейстера!
-en: 
+en: Stop the grandmaster!
 
 # говорит: Одноглазый
 ru: — Держите гроссмейстера! — ревел одноглазый.
-en: 
+en: ‘Stop the grandmaster!’ roared the one-eyed man.
 
 # говорит: Васюкинские любители
 ru: — Жулье! — поддерживали остальные.
-en: 
+en: ‘Crooks!’ the others {chimed in|подхватили (chime in — вставить слово, поддакнуть)}.
 
 # крылатая фраза (кусок строки)
 ru: Пижоны!
-en: 
+en: {Dandies|«пижоны» — у Остапа бранное: пустые франты, простофили}!
 
 # говорит: Остап Бендер
 ru: — Пижоны! — огрызался гроссмейстер, увеличивая скорость.
-en: 
+en: ‘{Dandies|«пижоны» — у Остапа бранное: пустые франты, простофили}!’ the grandmaster {snapped back|огрызнулся (snap back — резко огрызнуться)}, increasing his speed.
 
 # говорит: Васюкинские любители
 ru: — Караул! — кричали изобиженные шахматисты.
-en: 
+en: ‘Help!’ cried the aggrieved chess players.
 
 # заголовок записи в книжке
 ru: Лестница на пристань
-en: 
+en: The staircase down to the pier
 
 # предмет для осмотра
 ru: Лестница
 en: Staircase
 
 ru: Остап запрыгал по лестнице, ведущей на пристань.
-en: 
+en: Ostap went bounding down the staircase leading to the pier.
 
 ru: Ему предстояло пробежать четыреста ступенек.
-en: 
+en: He had four hundred steps to run down.
 
 ru: На шестой площадке его уже поджидали два любителя, пробравшиеся сюда окольной тропинкой прямо по склону.
-en: 
+en: On the sixth landing two enthusiasts were already {lying in wait for|поджидали (lie in wait — подстерегать, сидеть в засаде)} him, having made their way there by a roundabout path straight across the slope.
 
 ru: Остап оглянулся.
-en: 
+en: Ostap looked back.
 
 ru: Сверху катилась собачьей стаей тесная группа разъяренных поклонников защиты Филидора.
-en: 
+en: From above, like a pack of dogs, came rolling a tight bunch of furious admirers of the {Philidor Defence|защита Филидора — шахматный дебют}.
 
 ru: Отступления не было.
-en: 
+en: There was no retreat.
 
 # выбор игрока
 ru: Бежать вперед
-en: 
+en: Run straight on
 
 # выбор игрока
 ru: Свернуть на склон
-en: 
+en: Turn off onto the slope
 
 # дописано для игры (не из романа)
 ru: Склон был крут и темен, а внизу ждала лодка.
-en: 
+en: The slope was steep and dark, and the boat was waiting below.
 
 ru: Поэтому Остап побежал вперед.
-en: 
+en: So Ostap ran straight on.
 
 # говорит: Остап Бендер
 ru: — Вот я вас сейчас, сволочей! — гаркнул он храбрецам-разведчикам, бросаясь с пятой площадки.
-en: 
+en: ‘I’ll show you now, you scum!’ he bellowed at the brave scouts, hurling himself down from the fifth landing.
 
 ru: Испуганные пластуны ухнули, перевалились за перила и покатились куда-то в темноту бугров и склонов.
-en: 
+en: The frightened {skirmishers|«пластуны» — казаки-разведчики, умевшие ползать по-пластунски} {let out|издали (let out — издать звук)} a yelp, toppled over the railings and rolled away somewhere into the darkness of the hummocks and slopes.
 
 ru: Путь был свободен.
-en: 
+en: The way was clear.
 
 # говорит: Васюкинские любители
 ru: — Держите гроссмейстера! — катилось сверху.
-en: 
+en: ‘Stop the grandmaster!’ came rolling down from above.
 
 ru: Преследователи бежали, стуча по деревянной лестнице, как падающие кегельные шары.
-en: 
+en: The pursuers ran, clattering down the wooden staircase like tumbling skittle balls.
 
 ru: Выбежав на берег, Остап уклонился вправо, ища глазами лодку с верным ему администратором.
-en: 
+en: Running out onto the bank, Ostap veered to the right, searching with his eyes for the boat with his faithful manager in it.
 
 # подпись места
 ru: На Волге
-en: 
+en: On the Volga
 
 ru: Ипполит Матвеевич идиллически сидел в лодочке.
-en: 
+en: Ippolit Matveyevich was sitting idyllically in the little boat.
 
 ru: Остап бухнулся на скамейку и яростно стал выгребать от берега.
-en: 
+en: Ostap flopped down on the seat and began furiously rowing away from the bank.
 
 ru: Через минуту в лодку полетели камни.
-en: 
+en: A minute later stones came flying into the boat.
 
 ru: Одним из них был подбит Ипполит Матвеевич.
-en: 
+en: Ippolit Matveyevich {was winged|был подбит (wing — подстрелить, ранить в крыло)} by one of them.
 
 # предмет для осмотра
 ru: Желвак
-en: 
+en: Lump
 
 ru: Немного повыше вулканического прыща у него вырос темный желвак.
-en: 
+en: A little above his volcanic pimple a dark lump sprang up.
 
 ru: Ипполит Матвеевич упрятал голову в плечи и захныкал.
-en: 
+en: Ippolit Matveyevich drew his head down into his shoulders and began to whimper.
 
 # говорит: Остап Бендер
 ru: — Вот еще шляпа! Мне чуть голову не оторвали, и я ничего: бодр и весел.
-en: 
+en: ‘What a {drip|«шляпа» — растяпа, размазня (drip — «капля»; разг. — слабак, зануда)} you are! They nearly tore my head off, and I’m all right: {hale and hearty|бодр и весел; жив-здоров}.
 
 # говорит: Остап Бендер
 ru: А если принять во внимание еще пятьдесят рублей чистой прибыли, то за одну гулю на вашей голове — гонорар довольно приличный.
-en: 
+en: ‘And if you take into account the fifty roubles of clear profit as well, then for one bump on your head that’s a pretty decent fee.’
 
 # заголовок записи в книжке
 ru: Барка
-en: 
+en: The barge
 
 ru: Между тем преследователи, которые только сейчас поняли, что план превращения Васюков в Нью-Москву рухнул и что гроссмейстер увозит из города пятьдесят кровных васюкинских рублей, погрузились в большую лодку и с криками выгребали на середину реки.
-en: 
+en: Meanwhile the pursuers, who had only now realised that the plan to turn Vasyuki into New Moscow had collapsed and that the grandmaster was carrying off fifty of Vasyuki’s {hard-earned|кровные (заработанные тяжким трудом)} roubles, had {piled into|набились в (pile into — ввалиться, набиться)} a big boat and were rowing out with shouts into the middle of the river.
 
 ru: В лодку набилось человек тридцать.
-en: 
+en: About thirty people had crammed into the boat.
 
 ru: Всем хотелось принять личное участие в расправе с гроссмейстером.
-en: 
+en: Everyone wanted a personal share in settling accounts with the grandmaster.
 
 ru: Экспедицией командовал одноглазый.
-en: 
+en: The expedition was commanded by the one-eyed man.
 
 # предмет для осмотра
 ru: Глаз одноглазого
-en: 
+en: The one-eyed man’s eye
 
 # крылатая фраза (кусок строки)
 ru: Единственное его око сверкало в ночи, как маяк.
-en: 
+en: His single orb gleamed in the night like a lighthouse.
 
 # говорит: Васюкинские любители
 ru: — Держи гроссмейстера! — вопили в перегруженной барке.
-en: 
+en: ‘Stop the grandmaster!’ they yelled in the overloaded barge.
 
 # крылатая фраза (кусок строки)
 ru: Ходу, Киса!
-en: 
+en: {Get a move on|ходу! — пошевеливайтесь (get a move on — поторапливаться)}, Kisa!
 
 # говорит: Остап Бендер
 ru: — Ходу, Киса! — сказал Остап. — Если они нас догонят, не смогу поручиться за целость вашего пенсне.
-en: 
+en: ‘{Get a move on|ходу! — пошевеливайтесь (get a move on — поторапливаться)}, Kisa!’ said Ostap. ‘If they catch up with us, I can’t vouch for the safety of your {pince-nez|пенсне}.’
 
 ru: Обе лодки шли вниз по течению.
-en: 
+en: Both boats were moving downstream.
 
 ru: Расстояние между ними все уменьшалось.
-en: 
+en: The distance between them kept shrinking.
 
 ru: Остап выбивался из сил.
-en: 
+en: Ostap was rowing himself to exhaustion.
 
 # говорит: Васюкинские любители
 ru: — Не уйдете, сволочи! — кричали из барки.
-en: 
+en: ‘You won’t get away, you scum!’ they shouted from the barge.
 
 # предмет для осмотра
 ru: Вёсла
-en: 
+en: Oars
 
 ru: Остап не отвечал: было некогда.
-en: 
+en: Ostap did not answer: he had no time.
 
 ru: Весла вырывались из воды.
-en: 
+en: The oars kept tearing free of the water.
 
 ru: Вода потоками вылетала из-под беснующихся весел и попадала в лодку.
-en: 
+en: Water flew in torrents from under the raging oars and splashed into the boat.
 
 # говорит: Остап Бендер
 ru: — Валяй, — шептал Остап самому себе.
-en: 
+en: ‘{Keep at it|валяй, жми (keep at it — не отступаться)},’ Ostap was whispering to himself.
 
 ru: Ипполит Матвеевич маялся.
-en: 
+en: Ippolit Matveyevich was in torment.
 
 ru: Барка торжествовала.
-en: 
+en: The barge was triumphant.
 
 ru: Высокий ее корпус уже обходил лодочку концессионеров с левой руки, чтобы прижать гроссмейстера к берегу.
-en: 
+en: Its tall hull was already overtaking the concessionaires’ little boat on the left, so as to pin the grandmaster against the bank.
 
 ru: Концессионеров ждала плачевная участь.
-en: 
+en: A lamentable fate awaited the concessionaires.
 
 ru: Радость на барке была так велика, что все шахматисты перешли на правый борт, чтобы, поравнявшись с лодочкой, превосходными силами обрушиться на злодея-гроссмейстера.
-en: 
+en: The joy on the barge was so great that all the chess players moved over to the {starboard|правый борт (морск.)} side, so that, on drawing level with the little boat, they could {fall upon|обрушиться на (fall upon — напасть)} the villainous grandmaster with superior forces.
 
 # крылатая фраза (кусок строки)
 ru: Берегите пенсне, Киса!
-en: 
+en: Mind your {pince-nez|пенсне}, Kisa!
 
 # говорит: Остап Бендер
 ru: — Берегите пенсне, Киса! — в отчаянии крикнул Остап, бросая весла. — Сейчас начнется!
-en: 
+en: ‘Mind your {pince-nez|пенсне}, Kisa!’ Ostap cried in despair, dropping the oars. ‘Here it comes!’
 
 # выбор игрока
 ru: Воззвать к васюкинцам
-en: 
+en: Appeal to the people of Vasyuki
 
 # выбор игрока
 ru: Прыгнуть за борт
-en: 
+en: Jump overboard
 
 # дописано для игры (не из романа)
 ru: Вода была черна и холодна. Ипполит Матвеевич привстал было — и только воскликнул:
-en: 
+en: The water was black and cold. Ippolit Matveyevich half rose — and could only exclaim:
 
 # говорит: Ипполит Матвеевич
 ru: — Господа! — воскликнул вдруг Ипполит Матвеевич петушиным голосом. — Неужели вы будете нас бить?
-en: 
+en: ‘Gentlemen!’ Ippolit Matveyevich suddenly exclaimed in a voice like a cockerel’s. ‘Surely you aren’t going to beat us?’
 
 # говорит: Васюкинские любители
 ru: — Еще как! — загремели васюкинские любители, собираясь прыгать в лодку.
-en: 
+en: ‘{Not half|«Ещё как!» (брит. разг. not half — «ещё бы!», а вовсе не «не наполовину»)}!’ thundered the Vasyuki enthusiasts, getting ready to jump into the boat.
 
 ru: Но в это время произошло крайне обидное для честных шахматистов всего мира происшествие.
-en: 
+en: But at that moment there occurred an incident extremely mortifying for honest chess players all over the world.
 
 ru: Барка неожиданно накренилась и правым бортом зачерпнула воду.
-en: 
+en: The barge suddenly heeled over and shipped water over its {starboard|правый борт (морск.)} side.
 
 # говорит: Одноглазый
 ru: — Осторожней! — пискнул одноглазый капитан.
-en: 
+en: ‘Careful!’ squeaked the one-eyed captain.
 
 ru: Но было уже поздно.
-en: 
+en: But it was already too late.
 
 ru: Слишком много любителей скопилось на правом борту васюкинского дредноута.
-en: 
+en: Too many enthusiasts had crowded onto the {starboard|правый борт (морск.)} side of the Vasyuki dreadnought.
 
 ru: Переменив центр тяжести, барка не стала колебаться и в полном соответствии с законами физики перевернулась.
-en: 
+en: Its centre of gravity having shifted, the barge {did not waver|«не стала колебаться» — игра слов: и не раздумывала, и не раскачивалась (waver — и «колебаться», и «качаться»)} and, in full accordance with the laws of physics, capsized.
 
 ru: Общий вопль нарушил спокойствие реки.
-en: 
+en: A general howl broke the peace of the river.
 
 # говорит: Васюкинские любители
 ru: — Уау! — протяжно стонали шахматисты.
-en: 
+en: ‘{Wa-a-ow|«Уау!» — протяжный вопль}!’ the chess players moaned long and loud.
 
 ru: Целых тридцать любителей очутились в воде.
-en: 
+en: No fewer than thirty enthusiasts found themselves in the water.
 
 ru: Они быстро выплывали на поверхность и один за другим цеплялись за перевернутую барку.
-en: 
+en: They swiftly bobbed up to the surface and one after another clung to the overturned barge.
 
 ru: Последним причалил одноглазый.
-en: 
+en: Last of all, the one-eyed man moored alongside.
 
 # говорит: Остап Бендер
 ru: — Пижоны! — в восторге кричал Остап. — Что же вы не бьете вашего гроссмейстера? Вы, если не ошибаюсь, хотели меня бить?
-en: 
+en: ‘{Dandies|«пижоны» — у Остапа бранное: пустые франты, простофили}!’ Ostap shouted in delight. ‘Why aren’t you beating your grandmaster? You wanted to beat me, if I’m not mistaken?’
 
 # выбор игрока
 ru: Описать круг около потерпевших
-en: 
+en: Describe a circle round the shipwrecked
 
 # выбор игрока
 ru: Подать весло утопающим
-en: 
+en: {Hold out|протянуть (hold out — протягивать)} an oar to the drowning
 
 # дописано для игры (не из романа)
 ru: Утопающие уже держались за барку: дело помощи утопающим было делом их собственных рук.
-en: 
+en: The drowning were already clinging to the barge: the rescue of the drowning was in their own hands.
 
 ru: Остап описал вокруг потерпевших крушение круг.
-en: 
+en: Ostap described a circle around the shipwrecked men.
 
 # говорит: Остап Бендер
 ru: — Вы же понимаете, васюкинские индивидуумы, что я мог бы вас поодиночке утопить, но я дарую вам жизнь.
-en: 
+en: ‘You do understand, individuals of Vasyuki, that I could drown you one by one, but I grant you your lives.
 
 # крылатая фраза (кусок строки)
 ru: Живите, граждане! Только, ради создателя, не играйте в шахматы!
-en: 
+en: Live, citizens! Only, for the Creator’s sake, don’t play chess!
 
 # говорит: Остап Бендер
 ru: Живите, граждане! Только, ради создателя, не играйте в шахматы! Вы же просто не умеете играть!
-en: 
+en: ‘Live, citizens! Only, for the Creator’s sake, don’t play chess! You simply don’t know how to play!
 
 # говорит: Остап Бендер
 ru: Эх вы, пижоны, пижоны… Едем, Ипполит Матвеевич, дальше.
-en: 
+en: ‘Oh, you {dandies|«пижоны» — у Остапа бранное: пустые франты, простофили}, you {dandies|«пижоны» — у Остапа бранное: пустые франты, простофили}… Let’s move on, Ippolit Matveyevich.
 
 # говорит: Остап Бендер
 ru: Прощайте, одноглазые любители! Боюсь, что Васюки центром мироздания не станут. Я не думаю, чтобы мастера шахмат приехали к таким дуракам, как вы, даже если бы я их об этом просил.
-en: 
+en: ‘Farewell, one-eyed enthusiasts! I fear that Vasyuki will not become the centre of the universe. I don’t think the chess masters would come to such fools as you, even if I asked them to.
 
 # крылатая фраза (кусок строки)
 ru: Да здравствует «Клуб четырех коней»!
-en: 
+en: {Long live|да здравствует} ‘The Four Knights Club’!
 
 # говорит: Остап Бендер
 ru: Прощайте, любители сильных шахматных ощущений! Да здравствует «Клуб четырех коней»!
-en: 
+en: ‘Farewell, lovers of strong chess sensations! {Long live|да здравствует} “The Four Knights Club”!’
