@@ -3,1175 +3,1175 @@
 
 # подпись места
 ru: Под облаками
-en: 
+en: Beneath the Clouds
 
 # подпись места · заголовок записи в книжке
 ru: Пятигорск
-en: 
+en: Pyatigorsk
 
 # дата и время
 ru: Пятигорск · через три дня после сделки с монтером
-en: 
+en: Pyatigorsk · three days after the deal with the electrician
 
 # заголовок записи в книжке
 ru: Театр Колумба
 en: The Columbus Theatre
 
 ru: Через три дня после сделки концессионеров с монтером Мечниковым театр Колумба выехал по железной дороге через Махач-Кала и Баку.
-en: 
+en: Three days after the concessionaires’ deal with Mechnikov the electrician, the Columbus Theatre left by rail via {Makhach-Kala|Махач-Кала (ныне Махачкала) — город на Каспийском море, столица Дагестана} and Baku.
 
 # выбор: мысль
 ru: Все эти три дня…
-en: 
+en: All those three days…
 
 # дата и время
 ru: Три дня ожидания
-en: 
+en: Three days of waiting
 
 # заголовок записи в книжке
 ru: Третий стул
-en: 
+en: The third chair
 
 ru: Все эти три дня концессионеры, не удовлетворившиеся содержимым вскрытых на Машуке двух стульев, ждали от Мечникова третьего, последнего из колумбовских стульев.
-en: 
+en: For all those three days the concessionaires, dissatisfied with the contents of the two chairs they had {cut open|вскрыли (cut open — вспороть, вскрыть)} on Mashuk, had been expecting the third from Mechnikov — the last of the Columbus chairs.
 
 # предмет для осмотра
 ru: Дверь бутафорской
-en: 
+en: The door of the {property room|«бутафорская» — театральная кладовая для бутафории и реквизита}
 
 # заголовок записи в книжке
 ru: Монтер Мечников
-en: 
+en: Mechnikov the Electrician
 
 ru: Но монтер, измученный нарзаном, обратил все двадцать рублей на покупку простой водки и дошел до такого состояния, что содержался взаперти в бутафорской.
-en: 
+en: But the electrician, tormented by Narzan, had devoted all twenty roubles to the purchase of plain vodka and had reached such a state that he was being kept {under lock and key|взаперти, под замком} in the {property room|«бутафорская» — театральная кладовая для бутафории и реквизита}.
 
 # дата и время
 ru: Пятигорск · театр уехал
-en: 
+en: Pyatigorsk · the theatre has left
 
 # выбор: мысль
 ru: Пустое закулисье…
-en: 
+en: The empty backstage…
 
 # крылатая фраза (кусок строки)
 ru: Имей после этого дело с теаработниками!
-en: 
+en: Just try {doing business with|иметь дело с} {theatre workers|«теаработники» — советское словечко: театральные работники} after that!
 
 # говорит: Остап Бендер
 ru: — Вот вам и Кислые воды! — заявил Остап, узнав об отъезде театра. — Сучья лапа этот монтер! Имей после этого дело с теаработниками!
-en: 
+en: ‘{So much for|«вот вам и…» — вот и надейся на…} the {Sour Waters|«Кислые воды» — Кисловодск, курорт по соседству с Пятигорском}!’ declared Ostap on learning of the theatre’s departure. ‘{A dirty dog|«сучья лапа» — бранное: подлец, собака}, that electrician! Just try {doing business with|иметь дело с} {theatre workers|«теаработники» — советское словечко: театральные работники} after that!’
 
 # заголовок записи в книжке
 ru: Остап Бендер
 en: Ostap Bender
 
 ru: Остап стал гораздо суетливее, чем прежде.
-en: 
+en: Ostap began to {bustle about|суетиться} far more than before.
 
 ru: Шансы на отыскание сокровищ увеличились безмерно.
-en: 
+en: The chances of finding the treasure had increased immeasurably.
 
 # выбор игрока
 ru: Догонять театр — через Владикавказ
-en: 
+en: {Catch up with|догонять (catch up with — догнать)} the theatre — via Vladikavkaz
 
 # подпись места · заголовок записи в книжке
 ru: Владикавказ
-en: 
+en: Vladikavkaz
 
 # выбор игрока
 ru: Дождаться монтера: вдруг третий стул остался
-en: 
+en: Wait for the electrician: perhaps the third chair is still here
 
 # дописано для игры (не из романа)
 ru: Остап заглянул было в пустую бутафорскую, но третий стул уехал вместе с театром.
-en: 
+en: Ostap peeped into the empty {property room|«бутафорская» — театральная кладовая для бутафории и реквизита}, but the third chair had left together with the theatre.
 
 # говорит: Остап Бендер
 ru: — Нужны деньги на поездку во Владикавказ, — сказал Остап. — Оттуда мы поедем в Тифлис на автомобиле по Военно-Грузинской дороге.
-en: 
+en: ‘We need money for the journey to Vladikavkaz,’ said Ostap. ‘From there we’ll go to Tiflis by car along the Georgian Military Road.
 
 # крылатая фраза (кусок строки)
 ru: Очаровательные виды! Захватывающий пейзаж! Чудный горный воздух!
-en: 
+en: ‘Charming views! Breathtaking scenery! Wonderful mountain air!
 
 # крылатая фраза (кусок строки)
 ru: Есть смысл продолжать заседание.
-en: 
+en: It’s worth {continuing the meeting|«продолжать заседание» — любимая шутка Остапа: «Заседание продолжается», то есть дело идёт дальше}.
 
 # говорит: Остап Бендер
 ru: И в финале всего — сто пятьдесят тысяч рублей ноль ноль копеек. Есть смысл продолжать заседание.
-en: 
+en: ‘And as the finale to it all — a hundred and fifty thousand roubles and {nought nought kopecks|«ноль ноль копеек» — ровно, без копеек (nought — ноль, брит.)}. It’s worth {continuing the meeting|«продолжать заседание» — любимая шутка Остапа: «Заседание продолжается», то есть дело идёт дальше}.’
 
 # дата и время
 ru: Минеральные Воды · дачный поезд
-en: 
+en: Mineralnye Vody · the suburban train
 
 ru: Но выехать из Минеральных Вод было не так-то легко.
-en: 
+en: But getting out of Mineralnye Vody was not all that easy.
 
 # выбор игрока
 ru: Сесть в поезд без билета
-en: 
+en: Board the train without a ticket
 
 # выбор игрока
 ru: Попросить у Остапа денег на билет
-en: 
+en: Ask Ostap for money for a ticket
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич заикнулся было о билете, но у Остапа не было ни копейки.
-en: 
+en: Ippolit Matveyevich timidly mentioned a ticket, but Ostap had not a single kopeck.
 
 # заголовок записи в книжке
 ru: Ипполит Матвеевич Воробьянинов
 en: Ippolit Matveyevich Vorobyaninov
 
 ru: Воробьянинов оказался бездарным железнодорожным зайцем,
-en: 
+en: Vorobyaninov proved to be a talentless railway {fare-dodger|«заяц» — безбилетный пассажир (fare — плата за проезд, dodge — увиливать)},
 
 ru: и так как попытки его сесть в поезд оказались безуспешными,
-en: 
+en: and since his attempts to board the train had proved unsuccessful,
 
 # подпись места
 ru: «Цветник»
-en: 
+en: The ‘{Flower Garden|«Цветник» — парк в центре Пятигорска}’
 
 # дата и время
 ru: Пятигорск · с утра до вечера
-en: 
+en: Pyatigorsk · from morning till evening
 
 # выбор игрока
 ru: Просить как бывший попечитель учебного округа
-en: 
+en: Beg as a former curator of the educational district
 
 # выбор игрока
 ru: Снова назваться депутатом Государственной думы
-en: 
+en: Claim to be a member of the State Duma again
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич начал было про Государственную думу, но депутаты у «Цветника» уже примелькались.
-en: 
+en: Ippolit Matveyevich began on the subject of the State Duma, but Duma deputies had already become an all-too-familiar sight at the ‘Flower Garden’.
 
 ru: то ему пришлось выступить около «Цветника» в качестве бывшего попечителя учебного округа.
-en: 
+en: he had to perform outside the ‘{Flower Garden|«Цветник» — парк в центре Пятигорска}’ in the capacity of a former curator of the educational district.
 
 ru: Это имело весьма малый успех.
-en: 
+en: This met with very scant success.
 
 # предмет для осмотра
 ru: Медяки в шляпе
-en: 
+en: Coppers in the hat
 
 ru: Два рубля за двенадцать часов тяжелой и унизительной работы.
-en: 
+en: Two roubles for twelve hours of hard and humiliating work.
 
 ru: Сумма, однако, достаточная для проезда во Владикавказ.
-en: 
+en: A sum, however, sufficient for the fare to Vladikavkaz.
 
 # подпись места
 ru: Беслан
-en: 
+en: Beslan
 
 # дата и время
 ru: Ночь · станция Беслан
-en: 
+en: Night · Beslan station
 
 ru: В Беслане Остапа, ехавшего без билета, согнали с поезда,
-en: 
+en: At Beslan Ostap, who was travelling without a ticket, was {put off the train|согнали с поезда (put off — высадить)},
 
 # выбор игрока
 ru: Бежать за поездом
-en: 
+en: Run after the train
 
 # выбор игрока
 ru: Дождаться на станции следующего поезда
-en: 
+en: Wait at the station for the next train
 
 # дописано для игры (не из романа)
 ru: Остап оглядел было пустую станцию, но поезд с Ипполитом Матвеевичем уже трогался.
-en: 
+en: Ostap cast a glance round the empty station, but the train with Ippolit Matveyevich on board was already {moving off|трогался (move off — тронуться с места)}.
 
 ru: и великий комбинатор дерзко бежал за поездом версты три, грозя ни в чем не виновному Ипполиту Матвеевичу кулаком.
-en: 
+en: and the great schemer boldly ran after the train for three versts or so, shaking his fist at the entirely blameless Ippolit Matveyevich.
 
 # выбор игрока
 ru: Вскочить на ступеньку
-en: 
+en: Jump onto the footboard
 
 # выбор игрока
 ru: Отстать и брести по шпалам
-en: 
+en: {Fall behind|отстать} and trudge along the sleepers
 
 # дописано для игры (не из романа)
 ru: Остап сбавил было шаг, но поезд полз к горам так медленно, что грех было не вскочить.
-en: 
+en: Ostap slackened his pace, but the train was crawling towards the mountains so slowly that it would have been a sin not to {jump on|вскочить (в поезд, на подножку)}.
 
 ru: После этого Остапу удалось вскочить на ступеньку медленно подтягивающегося к Кавказскому хребту поезда.
-en: 
+en: After that Ostap managed to jump onto the footboard of the train, which was slowly {hauling itself up|подтягивающийся (haul — тянуть, тащить)} towards the Caucasus Range.
 
 # заголовок записи в книжке
 ru: Кавказский хребет
-en: 
+en: The Caucasus Range
 
 ru: С этой позиции Остап с любопытством взирал на развернувшуюся перед ним панораму Кавказской горной цепи.
-en: 
+en: From this position Ostap gazed with curiosity at the panorama of the Caucasian mountain chain unfolding before him.
 
 # дата и время
 ru: Четвертый час утра
-en: 
+en: Past three in the morning
 
 ru: Был четвертый час утра.
-en: 
+en: It was past three in the morning.
 
 ru: Горные вершины осветились темно-розовым солнечным светом.
-en: 
+en: The mountain peaks {lit up|осветились (light up — озариться)} with deep pink sunlight.
 
 ru: Горы не понравились Остапу.
-en: 
+en: Ostap did not like the mountains.
 
 # крылатая фраза (кусок строки)
 ru: Дикая красота. Воображение идиота.
-en: 
+en: Wild beauty. An idiot’s imagination.
 
 # говорит: Остап Бендер
 ru: — Слишком много шику, — сказал он. — Дикая красота. Воображение идиота. Никчемная вещь.
-en: 
+en: ‘Too much chic,’ he said. ‘Wild beauty. An idiot’s imagination. A worthless thing.’
 
 # дата и время
 ru: Владикавказ · утро
-en: 
+en: Vladikavkaz · morning
 
 # предмет для осмотра
 ru: Открытый автобус
-en: 
+en: The open bus
 
 # заголовок записи в книжке
 ru: Автобус Закавтопромторга
-en: 
+en: The {Transcaucasian Motor Trade|«Закавтопромторг» — советское сокращение: закавказская автомобильная промышленность и торговля} bus
 
 ru: У владикавказского вокзала приезжающих ждал большой открытый автобус Закавтопромторга, и ласковые люди говорили:
-en: 
+en: Outside the Vladikavkaz station a large open bus belonging to {Transcaucasian Motor Trade|«Закавтопромторг» — советское сокращение: закавказская автомобильная промышленность и торговля} was waiting for new arrivals, and gentle people were saying:
 
 # заголовок записи в книжке
 ru: Ласковые люди
-en: 
+en: Gentle People
 
 # говорит: Ласковые люди
 ru: — Кто поедет по Военно-Грузинской дороге, тех в город везем бесплатно.
-en: 
+en: ‘Whoever is going by the Georgian Military Road — we take them into town for free.’
 
 # выбор игрока
 ru: Сесть в бесплатный автобус
-en: 
+en: {Get on|сесть (в автобус, поезд)} the free bus
 
 # выбор игрока
 ru: Идти в город пешком
-en: 
+en: Walk into town
 
 # дописано для игры (не из романа)
 ru: Остап шагнул было вслед за Ипполитом Матвеевичем, но слово «бесплатно» его остановило.
-en: 
+en: Ostap took a step after Ippolit Matveyevich, but the word ‘free’ stopped him.
 
 # крылатая фраза (кусок строки)
 ru: Пусть везут нас бесплатно.
-en: 
+en: Let them take us for free.
 
 # говорит: Остап Бендер
 ru: — Куда же вы, Киса? — сказал Остап. — Нам в автобус. Пусть везут нас бесплатно.
-en: 
+en: ‘{Where are you off to|куда же вы? (be off — уходить, отправляться)}, Kisa?’ said Ostap. ‘We want the bus. Let them take us for free.’
 
 # кнопка «дальше»
 ru: Ехать в город
-en: 
+en: Ride into town
 
 # подпись места
 ru: Контора Закавтопромторга
-en: 
+en: The {Transcaucasian Motor Trade|«Закавтопромторг» — советское сокращение: закавказская автомобильная промышленность и торговля} office
 
 ru: Подвезенный автобусом к конторе Закавтопромторга, Остап, однако, не поспешил записаться на место в машине.
-en: 
+en: Having been brought by the bus to the {Transcaucasian Motor Trade|«Закавтопромторг» — советское сокращение: закавказская автомобильная промышленность и торговля} office, Ostap, however, was in no hurry to book a seat in a car.
 
 # выбор игрока
 ru: Не записываться на место
-en: 
+en: Don’t book a seat
 
 # выбор игрока
 ru: Записаться на место в машине
-en: 
+en: Book a seat in a car
 
 # дописано для игры (не из романа)
 ru: Остап шагнул было к двери конторы, но вспомнил, что место в машине стоит денег.
-en: 
+en: Ostap took a step towards the office door, but remembered that a seat in a car cost money.
 
 ru: Оживленно беседуя с Ипполитом Матвеевичем, он любовался опоясанной облаком Столовой горой и,
-en: 
+en: Chatting animatedly with Ippolit Matveyevich, he admired {Table Mountain|Столовая гора — гора над Владикавказом с плоской, как стол, вершиной}, girdled by a cloud, and,
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Столовая гора
-en: 
+en: {Table Mountain|Столовая гора — гора над Владикавказом с плоской, как стол, вершиной}
 
 ru: находя, что гора действительно похожа на стол,
-en: 
+en: finding that the mountain really did look like a table,
 
 ru: быстро удалился.
-en: 
+en: swiftly withdrew.
 
 # подпись места
 ru: Набережная Терека
-en: 
+en: The Terek embankment
 
 # дата и время
 ru: Владикавказ · несколько дней
-en: 
+en: Vladikavkaz · several days
 
 ru: Во Владикавказе пришлось просидеть несколько дней.
-en: 
+en: In Vladikavkaz they had to {kick their heels|сидеть без дела в ожидании (букв. «бить каблуками»)} for several days.
 
 ru: Но все попытки достать деньги на проезд по Военно-Грузинской дороге или совершенно не приносили плодов, или давали средства, достаточные лишь для дневного пропитания.
-en: 
+en: But all their attempts to obtain money for the journey along the Georgian Military Road either bore no fruit whatsoever or yielded means sufficient only for a day’s food.
 
 # выбор игрока
 ru: Брать гривенники за вид на хребет
-en: 
+en: Charge ten-kopeck pieces for the view of the range
 
 # выбор игрока
 ru: Продать квитанционную книжку
-en: 
+en: Sell the receipt book
 
 # дописано для игры (не из романа)
 ru: Остап повертел было в руках квитанционную книжку, но покупателя на нее не нашлось.
-en: 
+en: Ostap {turned the receipt book over|повертел квитанционную книжку (turn over — переворачивать)} in his hands, but no buyer could be found for it.
 
 ru: Попытка взимать с граждан гривенники не удалась.
-en: 
+en: The attempt to levy ten-kopeck pieces from the citizens failed.
 
 # крылатая фраза (кусок строки)
 ru: Кавказский хребет был настолько высок и виден, что брать за его показ деньги не представлялось возможным.
-en: 
+en: The Caucasus Range was so high and so visible that charging money for showing it did not appear feasible.
 
 ru: Его было видно почти отовсюду.
-en: 
+en: It could be seen from almost everywhere.
 
 ru: Других же красот во Владикавказе не было.
-en: 
+en: And Vladikavkaz had no other beauties to offer.
 
 # предмет для осмотра
 ru: «Трек»
-en: 
+en: The ‘{Trek|«Трек» — городской парк Владикавказа на берегу Терека (русское «трек» — от англ. track «беговая дорожка»)}’
 
 # заголовок записи в книжке
 ru: Терек и «Трек»
-en: 
+en: The Terek and the ‘{Trek|«Трек» — городской парк Владикавказа на берегу Терека}’
 
 ru: Что же касается Терека, то протекал он мимо «Трека», за вход в который деньги взимал город без помощи Остапа.
-en: 
+en: As for the Terek, it flowed past the ‘{Trek|«Трек» — городской парк Владикавказа на берегу Терека}’, admission to which was charged by the town without Ostap’s assistance.
 
 ru: Сбор подаяний, произведенный Ипполитом Матвеевичем, принес за два дня тринадцать копеек.
-en: 
+en: The collection of alms made by Ippolit Matveyevich yielded thirteen kopecks in two days.
 
 # выбор игрока
 ru: Идти в Тифлис пешком
-en: 
+en: Walk to Tiflis
 
 # выбор игрока
 ru: Ждать попутной машины
-en: 
+en: Wait for a passing car
 
 # дописано для игры (не из романа)
 ru: Остап постоял было у шоссе, но машины шли мимо, полные платных пассажиров.
-en: 
+en: Ostap stood for a while by the highway, but the cars drove past full of paying passengers.
 
 # говорит: Остап Бендер
 ru: — Довольно, — сказал Остап, — выход один: идти в Тифлис пешком. В пять дней мы пройдем двести верст.
-en: 
+en: ‘Enough,’ said Ostap, ‘there’s only one way out: to walk to Tiflis. We’ll cover two hundred versts in five days.
 
 # говорит: Остап Бендер
 ru: Ничего, папаша, очаровательные горные виды, свежий воздух!.. Нужны деньги на хлеб и любительскую колбасу.
-en: 
+en: ‘Never mind, {Pop|«папаша» — фамильярное обращение к пожилому мужчине} — charming mountain views, fresh air!… We need money for bread and {amateur sausage|«любительская колбаса» — сорт колбасы (amateur — любитель)}.
 
 # крылатая фраза (кусок строки)
 ru: Можете прибавить к своему лексикону несколько итальянских фраз
-en: 
+en: You may add a few Italian phrases to your lexicon
 
 # говорит: Остап Бендер
 ru: Можете прибавить к своему лексикону несколько итальянских фраз, это уж как хотите, но к вечеру вы должны насбирать не меньше двух рублей!
-en: 
+en: ‘You may add a few Italian phrases to your lexicon — that’s entirely up to you — but by evening you must have {scraped together|насобирать (scrape together — наскрести)} no less than two roubles!
 
 # говорит: Остап Бендер
 ru: Обедать сегодня не придется, дорогой товарищ. Увы! Плохие шансы…
-en: 
+en: ‘There’ll be no lunch today, my dear comrade. Alas! Slim chances…’
 
 # подпись места · заголовок записи в книжке
 ru: Военно-Грузинская дорога
-en: 
+en: The Georgian Military Road
 
 # дата и время
 ru: Спозаранку
-en: 
+en: {At the crack of dawn|спозаранку, чуть свет (crack of dawn — первый проблеск зари)}
 
 ru: Спозаранку концессионеры перешли мостик через Терек,
-en: 
+en: {At the crack of dawn|спозаранку, чуть свет (crack of dawn — первый проблеск зари)} the concessionaires crossed the little bridge over the Terek,
 
 ru: обошли казармы
-en: 
+en: skirted the barracks
 
 ru: и углубились в зеленую долину, по которой шла Военно-Грузинская дорога.
-en: 
+en: and plunged into the green valley along which ran the Georgian Military Road.
 
 # подпись места
 ru: Зеленая долина
-en: 
+en: The green valley
 
 # говорит: Остап Бендер
 ru: — Нам повезло, Киса, — сказал Остап, — ночью шел дождь, и нам не придется глотать пыль.
-en: 
+en: ‘{We’re in luck|нам повезло}, Kisa,’ said Ostap, ‘it rained in the night, and we won’t have to swallow dust.
 
 # крылатая фраза (кусок строки)
 ru: Вдыхайте, предводитель, чистый воздух.
-en: 
+en: {Breathe in|вдыхайте} the clean air, Marshal.
 
 # говорит: Остап Бендер
 ru: Вдыхайте, предводитель, чистый воздух. Пойте. Вспоминайте кавказские стихи. Ведите себя как полагается!..
-en: 
+en: ‘{Breathe in|вдыхайте} the clean air, Marshal. Sing. Recall Caucasian verse. Behave as one should!…’
 
 # выбор игрока
 ru: Плестись молча
-en: 
+en: Trudge along in silence
 
 # выбор игрока
 ru: Запеть кавказские стихи
-en: 
+en: Start singing Caucasian verse
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич набрал было воздуху, чтобы запеть, но в боку закололо.
-en: 
+en: Ippolit Matveyevich drew a breath to start singing, but got a {stitch in his side|колотьё в боку}.
 
 ru: Но Ипполит Матвеевич не пел и не вспоминал стихов.
-en: 
+en: But Ippolit Matveyevich neither sang nor recalled any verse.
 
 ru: Дорога шла на подъем.
-en: 
+en: The road went uphill.
 
 ru: Ночи, проведенные под открытым небом, напоминали о себе колотьем в боку, тяжестью в ногах, а любительская колбаса — постоянной и мучительной изжогой.
-en: 
+en: The nights spent {in the open|под открытым небом} {made themselves felt|напоминали о себе (make oneself felt — давать о себе знать)} with a {stitch in the side|колотьё в боку} and heaviness in the legs, and the amateur sausage with constant, agonising heartburn.
 
 # предмет для осмотра
 ru: Хлеб в газете
-en: 
+en: A loaf in a newspaper
 
 # заголовок записи в книжке
 ru: Пятифунтовый хлеб
-en: 
+en: The five-pound loaf
 
 ru: Он шел, склонившись набок, держа в руке пятифунтовый хлеб, завернутый во владикавказскую газету, и чуть волоча левую ногу.
-en: 
+en: He walked leaning to one side, holding in his hand a five-pound loaf wrapped in a Vladikavkaz newspaper and slightly dragging his left leg.
 
 ru: Опять идти!
-en: 
+en: Walking again!
 
 ru: На этот раз в Тифлис, на этот раз по красивейшей в мире дороге.
-en: 
+en: This time to Tiflis, this time along the most beautiful road in the world.
 
 ru: Ипполиту Матвеевичу было все равно.
-en: 
+en: It was all the same to Ippolit Matveyevich.
 
 ru: Он не смотрел по сторонам, как Остап.
-en: 
+en: He did not look about him as Ostap did.
 
 ru: Он решительно не замечал Терека, который начинал уже погромыхивать на дне долины.
-en: 
+en: He utterly failed to notice the Terek, which was already beginning to rumble faintly at the bottom of the valley.
 
 # выбор: мысль
 ru: Ледяные вершины…
-en: 
+en: Icy peaks…
 
 ru: И только сияющие под солнцем ледяные вершины что-то смутно ему напоминали:
-en: 
+en: And only the icy peaks shining in the sun vaguely reminded him of something:
 
 # крылатая фраза (кусок строки)
 ru: …не то блеск брильянтов, не то лучшие глазетовые гробы мастера Безенчука.
-en: 
+en: …either the sparkle of diamonds or the finest {brocade|«глазет» — парча с золотой или серебряной нитью для обивки гробов} coffins of Master Bezenchuk.
 
 ru: не то блеск брильянтов, не то лучшие глазетовые гробы мастера Безенчука.
-en: 
+en: either the sparkle of diamonds or the finest {brocade|«глазет» — парча с золотой или серебряной нитью для обивки гробов} coffins of Master Bezenchuk.
 
 # подпись места
 ru: Ущелье за Балтой
-en: 
+en: The gorge beyond Balta
 
 # дата и время
 ru: Вечер
-en: 
+en: Evening
 
 ru: После Балты дорога вошла в ущелье и двинулась узким карнизом, высеченным в темных отвесных скалах.
-en: 
+en: After Balta the road entered a gorge and moved along a narrow ledge hewn in the dark, sheer cliffs.
 
 ru: Спираль дороги завивалась кверху,
-en: 
+en: The spiral of the road coiled upwards,
 
 # подпись места · заголовок записи в книжке
 ru: Станция Ларс
-en: 
+en: Lars station
 
 # дата и время
 ru: Вечер · станция Ларс
-en: 
+en: Evening · Lars station
 
 ru: и вечером концессионеры очутились на станции Ларс, в тысяче метров над уровнем моря.
-en: 
+en: and in the evening the concessionaires found themselves at Lars Station, a thousand metres above sea level.
 
 # выбор игрока
 ru: Расплатиться карточными фокусами
-en: 
+en: Pay with card tricks
 
 # выбор игрока
 ru: Ночевать под открытым небом, как прежде
-en: 
+en: Sleep under the open sky, as before
 
 # дописано для игры (не из романа)
 ru: Остап поглядел было на холодные звезды над ущельем, но в окошке духана светился огонь.
-en: 
+en: Ostap glanced up at the cold stars above the gorge, but a light was glowing in the little window of the dukhan.
 
 # заголовок записи в книжке
 ru: Бедный духан
-en: 
+en: A poor dukhan
 
 ru: Переночевали в бедном духане бесплатно
-en: 
+en: They spent the night in a poor dukhan free of charge
 
 # предмет для осмотра
 ru: Стакан молока
-en: 
+en: A glass of milk
 
 ru: и даже получили по стакану молока,
-en: 
+en: and even got a glass of milk each,
 
 # заголовок записи в книжке
 ru: Хозяин духана и его гости
-en: 
+en: The owner of the dukhan and his guests
 
 ru: прельстив хозяина и его гостей карточными фокусами.
-en: 
+en: having beguiled the owner and his guests with card tricks.
 
 # дата и время
 ru: Утро
-en: 
+en: Morning
 
 ru: Утро было так прелестно, что даже Ипполит Матвеевич, спрыснутый горным воздухом, зашагал бодрее вчерашнего.
-en: 
+en: The morning was so lovely that even Ippolit Matveyevich, sprinkled with mountain air, marched along more briskly than the day before.
 
 # подпись места · заголовок записи в книжке · дата и время
 ru: Дарьяльское ущелье
-en: 
+en: The Daryal Gorge
 
 # дата и время
 ru: Утро · Дарьяльское ущелье
-en: 
+en: Morning · the Daryal Gorge
 
 ru: За станцией Ларс сейчас же встала грандиозная стена Бокового хребта.
-en: 
+en: Immediately beyond Lars Station there rose the grandiose wall of the {Lateral Range|Боковой хребет — горная цепь Большого Кавказа, параллельная Главному хребту}.
 
 ru: Долина Терека замкнулась тут узкими теснинами.
-en: 
+en: Here the Terek valley narrowed into tight defiles.
 
 ru: Пейзаж становился все мрачнее, а надписи на скалах многочисленнее.
-en: 
+en: The landscape grew ever gloomier, and the inscriptions on the rocks ever more numerous.
 
 ru: Там, где скалы так сдавили течение Терека, что пролет моста равен всего десяти саженям,
-en: 
+en: At the point where the rocks squeezed the course of the Terek so tightly that the span of the bridge was a mere ten sazhens,
 
 ru: концессионеры увидели столько надписей на скалистых стенках ущелья, что Остап, забыв о величественности Дарьяльского ущелья, закричал, стараясь перебороть грохот и стоны Терека:
-en: 
+en: the concessionaires saw so many inscriptions on the rocky walls of the gorge that Ostap, forgetting the majesty of the Daryal Gorge, shouted, trying to overpower the roar and groans of the Terek:
 
 # говорит: Остап Бендер
 ru: — Великие люди! Обратите внимание, предводитель. Видите? Чуть повыше облака и несколько ниже орла!
-en: 
+en: ‘Great men! Take note, Marshal. See? Just a little above the cloud and somewhat below the eagle!’
 
 # предмет для осмотра
 ru: Надпись на скале
-en: 
+en: The inscription on the rock
 
 # заголовок записи в книжке
 ru: «Коля и Мика, июль 1914 г.»
-en: 
+en: ‘Kolya and Mika, July 1914’
 
 # говорит: Остап Бендер
 ru: Надпись: «Коля и Мика, июль 1914 г.» Незабываемое зрелище! Обратите внимание на художественность исполнения! Каждая буква величиною в метр и нарисована масляной краской!
-en: 
+en: ‘The inscription reads: “Kolya and Mika, July 1914.” An unforgettable sight! Note the artistry of the execution! Every letter is a metre high and painted in oils!
 
 # крылатая фраза (кусок строки)
 ru: Где вы сейчас, Коля и Мика?
-en: 
+en: ‘Where are you now, Kolya and Mika?’
 
 # выбор игрока
 ru: Увековечиться на скале
-en: 
+en: Immortalise yourself on the rock
 
 # выбор игрока
 ru: Идти дальше, не тратя сил
-en: 
+en: Walk on without wasting your strength
 
 # дописано для игры (не из романа)
 ru: Остап сделал было шаг дальше по шоссе, но надписи не давали ему покоя.
-en: 
+en: Ostap took a step further along the highway, but the inscriptions gave him no peace.
 
 # говорит: Остап Бендер
 ru: — Киса, — продолжал Остап, — давайте и мы увековечимся. Забьем Мике баки.
-en: 
+en: ‘Kisa,’ Ostap continued, ‘let’s immortalise ourselves too. We’ll {put Mika’s nose out of joint|«забьём Мике баки» — утрём Мике нос, обставим его (put someone’s nose out of joint — задеть, обойдя)}.
 
 # крылатая фраза (кусок строки)
 ru: Киса и Ося здесь были
-en: 
+en: Kisa and Osya were here
 
 # говорит: Остап Бендер
 ru: У меня, кстати, и мел есть! Ей-богу, полезу сейчас и напишу: «Киса и Ося здесь были».
-en: 
+en: ‘{As it happens|кстати; как раз}, I’ve even got some chalk! {Honest to God|ей-богу}, I’ll climb up this minute and write: “Kisa and Osya were here.”’
 
 # заголовок записи в книжке
 ru: Любительская колбаса
-en: 
+en: Amateur sausage
 
 ru: И Остап недолго думая сложил на парапет, ограждавший шоссе от кипучей бездны Терека, запасы любительской колбасы
-en: 
+en: And {without a second thought|недолго думая} Ostap stacked their supplies of amateur sausage on the parapet that guarded the highway from the seething abyss of the Terek
 
 ru: и стал подниматься на скалу.
-en: 
+en: and began to climb the rock.
 
 ru: Ипполит Матвеевич сначала следил за подъемом великого комбинатора,
-en: 
+en: At first Ippolit Matveyevich followed the great schemer’s ascent,
 
 # выбор игрока
 ru: Разглядывать замок Тамары
-en: 
+en: Study {Tamara’s Castle|замок Тамары — развалины крепости в Дарьяльском ущелье; по преданию (и у Лермонтова в «Тамаре»), здесь жила царица Тамара}
 
 # выбор игрока
 ru: Не сводить глаз с Остапа
-en: 
+en: Keep your eyes on Ostap
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич следил было за Остапом, но от высоты у него закружилась голова.
-en: 
+en: Ippolit Matveyevich kept watching Ostap, but the height made his head spin.
 
 ru: но потом рассеялся и, обернувшись, принялся разглядывать фундамент замка Тамары,
-en: 
+en: but then his attention wandered and, turning round, he began to study the foundations of {Tamara’s Castle|замок Тамары — развалины крепости в Дарьяльском ущелье; по преданию (и у Лермонтова в «Тамаре»), здесь жила царица Тамара},
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Замок Тамары
-en: 
+en: {Tamara’s Castle|замок Тамары — развалины крепости в Дарьяльском ущелье; по преданию (и у Лермонтова в «Тамаре»), здесь жила царица Тамара}
 
 ru: сохранившийся на скале, похожей на лошадиный зуб.
-en: 
+en: which has survived on a rock resembling a horse’s tooth.
 
 # заголовок записи в книжке
 ru: Отец Федор
 en: Father Fyodor
 
 ru: В это время, в двух верстах от концессионеров, со стороны Тифлиса в Дарьяльское ущелье вошел отец Федор.
-en: 
+en: At that moment, two versts from the concessionaires, Father Fyodor entered the Daryal Gorge from the direction of Tiflis.
 
 # предмет для осмотра
 ru: Клюка
-en: 
+en: The stick
 
 # заголовок записи в книжке
 ru: Клюка с загнутым концом
-en: 
+en: A stick with a hooked end
 
 ru: Он шел мерным солдатским шагом, глядя вперед себя твердыми алмазными глазами и опираясь на высокую клюку с загнутым концом.
-en: 
+en: He walked with a measured, soldierly stride, looking straight ahead of him with hard, diamond eyes and leaning on a tall stick with a hooked end.
 
 ru: На последние деньги отец Федор доехал до Тифлиса и теперь шагал на родину пешком, питаясь доброхотными даяниями.
-en: 
+en: With the last of his money Father Fyodor had travelled as far as Tiflis, and now he was tramping home on foot, living on {freewill offerings|«доброхотные даяния» — добровольные пожертвования (церк.)}.
 
 # дата и время · заголовок записи в книжке
 ru: Крестовый перевал
-en: 
+en: The Cross Pass
 
 ru: При переходе через Крестовый перевал (2345 метров над уровнем моря) его укусил орел.
-en: 
+en: While going over the {Cross Pass|Крестовый перевал — высшая точка Военно-Грузинской дороги} (2,345 metres above sea level) he was bitten by an eagle.
 
 ru: Отец Федор замахнулся на дерзкую птицу клюкою и пошел дальше.
-en: 
+en: Father Fyodor swung his stick at the insolent bird and walked on.
 
 ru: Он шел, запутавшись в облаках, и бормотал:
-en: 
+en: He walked, entangled in the clouds, and muttered:
 
 # крылатая фраза (кусок строки)
 ru: Не корысти ради, а токмо волею пославшей мя жены!
-en: 
+en: Not {for the sake of lucre|«корысти ради» — ради наживы (lucre — барыш, нажива; книжн.)}, but solely by the will of the wife that sent me!
 
 # говорит: Отец Федор
 ru: — Не корысти ради, а токмо волею пославшей мя жены!
-en: 
+en: ‘Not {for the sake of lucre|«корысти ради» — ради наживы (lucre — барыш, нажива; книжн.)}, but solely by the will of the wife that sent me!’
 
 ru: Расстояние между врагами сокращалось.
-en: 
+en: The distance between the enemies was shrinking.
 
 ru: Поворотив за острый выступ, отец Федор налетел на старика в золотом пенсне.
-en: 
+en: Rounding a sharp spur of rock, Father Fyodor {ran straight into|налетел на (run into — наткнуться)} an old man in gold {pince-nez|пенсне (франц. pince-nez — «щиплет нос»)}.
 
 ru: Ущелье раскололось в глазах отца Федора.
-en: 
+en: The gorge split in two before Father Fyodor’s eyes.
 
 ru: Терек прекратил свой тысячелетний крик.
-en: 
+en: The Terek ceased its thousand-year-old cry.
 
 ru: Отец Федор узнал Воробьянинова.
-en: 
+en: Father Fyodor recognised Vorobyaninov.
 
 ru: После страшной неудачи в Батуме, после того как все надежды рухнули, новая возможность заполучить богатство повлияла на отца Федора необыкновенным образом.
-en: 
+en: After the terrible failure in Batum, after all his hopes had collapsed, this new chance of grabbing a fortune affected Father Fyodor in an extraordinary way.
 
 # выбор игрока
 ru: Схватить Воробьянинова за кадык
-en: 
+en: Seize Vorobyaninov by the {Adam’s apple|кадык (букв. «адамово яблоко»)}
 
 # выбор игрока
 ru: Пройти мимо, будто не узнал
-en: 
+en: Walk past as if you didn’t recognise him
 
 # дописано для игры (не из романа)
 ru: Отец Федор хотел было пройти мимо, но золотое пенсне блеснуло слишком знакомо.
-en: 
+en: Father Fyodor was about to walk past, but the gold {pince-nez|пенсне} glinted all too familiarly.
 
 ru: Он схватил Ипполита Матвеевича за тощий кадык и, сжимая пальцы, закричал охрипшим голосом:
-en: 
+en: He seized Ippolit Matveyevich by his scrawny {Adam’s apple|кадык (букв. «адамово яблоко»)} and, tightening his fingers, cried in a hoarse voice:
 
 # крылатая фраза (кусок строки)
 ru: Куда девал сокровища убиенной тобою тещи?
-en: 
+en: Where have you stashed the treasure of the {mother-in-law|тёща (мать жены)} {slain by thy hand|«убиенной тобою» — на церковный лад: «убитой тобой» (thy — устар. «твой»)}?
 
 # говорит: Отец Федор
 ru: — Куда девал сокровища убиенной тобою тещи?
-en: 
+en: ‘Where have you stashed the treasure of the {mother-in-law|тёща (мать жены)} {slain by thy hand|«убиенной тобою» — на церковный лад: «убитой тобой» (thy — устар. «твой»)}?’
 
 ru: Ипполит Матвеевич, ничего подобного не ждавший, молчал, выкатив глаза так, что они почти соприкасались со стеклами пенсне.
-en: 
+en: Ippolit Matveyevich, who had expected nothing of the kind, was silent, his eyes bulging so far that they almost touched the lenses of his {pince-nez|пенсне}.
 
 # крылатая фраза (кусок строки)
 ru: Покайся, грешник!
-en: 
+en: Repent, sinner!
 
 # говорит: Отец Федор
 ru: — Говори! — приказывал отец Федор. — Покайся, грешник!
-en: 
+en: ‘Speak!’ ordered Father Fyodor. ‘Repent, sinner!’
 
 ru: Воробьянинов почувствовал, что теряет дыхание.
-en: 
+en: Vorobyaninov felt that he was losing his breath.
 
 ru: Тут отец Федор, уже торжествовавший победу, увидел прыгавшего по скале Бендера.
-en: 
+en: At this point Father Fyodor, who was already exulting in his victory, saw Bender leaping down the cliff.
 
 ru: Технический директор спускался вниз, крича во все горло:
-en: 
+en: The technical director was coming down, shouting {at the top of his voice|во всё горло}:
 
 # стихи: строки через « / »
 ru: Дробясь о мрачные скалы, / Кипят и пенятся валы…
-en: 
+en: {On gloomy rocks they break in spray|Пушкин, «Обвал» (1829) — о Дарьяльском ущелье; у Пушкина: «Шумят и пенятся валы»}, / The billows seethe and foam away…
 
 ru: Великий испуг поразил сердце отца Федора.
-en: 
+en: A great terror smote Father Fyodor’s heart.
 
 ru: Он машинально продолжал держать предводителя за горло, но колени у него затряслись.
-en: 
+en: He mechanically continued to hold the Marshal by the throat, but his knees began to shake.
 
 # крылатая фраза (кусок строки)
 ru: Конкурирующая организация!
-en: 
+en: The rival organisation!
 
 # говорит: Остап Бендер
 ru: — А, вот это кто?! — дружелюбно закричал Остап. — Конкурирующая организация!
-en: 
+en: ‘Aha, so that’s who it is?!’ Ostap shouted amiably. ‘The rival organisation!’
 
 # выбор игрока
 ru: Схватить колбасу и бежать
-en: 
+en: Grab the sausage and run
 
 # выбор игрока
 ru: Отбиваться клюкой
-en: 
+en: {Fight back|отбиваться} with the stick
 
 # дописано для игры (не из романа)
 ru: Отец Федор поискал было клюку, но она валялась на шоссе, а Бендер был уже рядом.
-en: 
+en: Father Fyodor looked about for his stick, but it was lying on the highway, and Bender was already close.
 
 ru: Отец Федор не стал медлить.
-en: 
+en: Father Fyodor did not linger.
 
 ru: Повинуясь благодетельному инстинкту, он схватил концессионную колбасу и хлеб и побежал прочь.
-en: 
+en: Obeying a beneficent instinct, he grabbed the concessionary sausage and bread and ran away.
 
 # выбор игрока
 ru: — Бейте его, товарищ Бендер!
-en: 
+en: ‘Hit him, Comrade Bender!’
 
 # выбор игрока
 ru: Отползти подальше от дороги
-en: 
+en: Crawl away from the road
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич отполз было к парапету, но, отдышавшись, закричал.
-en: 
+en: Ippolit Matveyevich crawled off towards the parapet, but, having {got his breath back|отдышался}, began to shout.
 
 # говорит: Ипполит Матвеевич
 ru: — Бейте его, товарищ Бендер! — кричал с земли отдышавшийся Ипполит Матвеевич.
-en: 
+en: ‘Hit him, Comrade Bender!’ shouted Ippolit Matveyevich from the ground, having {got his breath back|отдышался}.
 
 # говорит: Ипполит Матвеевич
 ru: — Лови его! Держи!
-en: 
+en: ‘Catch him! Stop him!’
 
 ru: Остап засвистал и заулюлюкал.
-en: 
+en: Ostap began to whistle and {halloo|«улюлюкать» — травить зверя криком «улю-лю!» (halloo — клич охотников)}.
 
 # крылатая фраза (кусок строки)
 ru: Битва при пирамидах, или Бендер на охоте!
-en: 
+en: The {Battle of the Pyramids|битва у пирамид — победа Наполеона над мамлюками в Египте (1798)}, or Bender on the Hunt!
 
 # говорит: Остап Бендер
 ru: — Тю-у-у! — кричал он, пускаясь вдогонку. — Битва при пирамидах, или Бендер на охоте! Куда же вы бежите, клиент? Могу вам предложить хорошо выпотрошенный стул!
-en: 
+en: ‘{Tally-ho-o-o|«Тю-у-у!» — охотничий клич (англ. tally-ho — клич охотников при виде лисы)}!’ he shouted, {setting off in pursuit|пускаясь вдогонку (set off — пускаться в путь; pursuit — погоня)}. ‘The {Battle of the Pyramids|битва у пирамид — победа Наполеона над мамлюками в Египте (1798)}, or Bender on the Hunt! Where are you running to, client? I can offer you a well-gutted chair!’
 
 # выбор игрока
 ru: Лезть на отвесную скалу
-en: 
+en: Climb the sheer cliff
 
 # выбор игрока
 ru: Бежать по шоссе обратно к Тифлису
-en: 
+en: Run back along the highway towards Tiflis
 
 # дописано для игры (не из романа)
 ru: Отец Федор метнулся было по шоссе, но топот Бендера настигал его.
-en: 
+en: Father Fyodor dashed along the highway, but the pounding of Bender’s feet {was gaining on him|настигал его (gain on — нагонять)}.
 
 ru: Отец Федор не выдержал муки преследования и полез на совершенно отвесную скалу.
-en: 
+en: Father Fyodor could not bear the torment of the chase and began to climb an utterly sheer cliff.
 
 ru: Его толкало вверх сердце, поднимавшееся к самому горлу, и особенный, известный только одним трусам, зуд в пятках.
-en: 
+en: He was driven upwards by his heart, which had risen right into his throat, and by a peculiar itch in the heels, known only to cowards.
 
 ru: Ноги сами отрывались от гранитов и несли своего повелителя вверх.
-en: 
+en: His legs tore themselves away from the granite {of their own accord|сами, по своей воле} and carried their {lord and master|повелитель (шутл.: «господин и повелитель»)} upwards.
 
 # говорит: Остап Бендер
 ru: — У-у-у! — кричал Остап снизу. — Держи его!
-en: 
+en: ‘{Whoo-oo-oo|«У-у-у!» — охотничье улюлюканье}!’ Ostap was shouting from below. ‘Stop him!’
 
 # говорит: Ипполит Матвеевич
 ru: — Он унес наши припасы! — завопил Ипполит Матвеевич, подбегая к Остапу.
-en: 
+en: ‘He’s {made off with|унёс (make off with — удрать, прихватив чужое)} our provisions!’ wailed Ippolit Matveyevich, running up to Ostap.
 
 # говорит: Остап Бендер
 ru: — Стой! — загремел Остап. — Стой, тебе говорю!
-en: 
+en: ‘Stop!’ thundered Ostap. ‘Stop, I tell you!’
 
 ru: Но это придало только новые силы изнемогшему было отцу Федору.
-en: 
+en: But this only lent fresh strength to Father Fyodor, who had been {on the point of|вот-вот; на грани (on the point of — готовый вот-вот)} collapse.
 
 ru: Он взвился и в несколько скачков очутился сажен на десять выше самой высокой надписи.
-en: 
+en: He soared upwards and in a few bounds found himself some ten sazhens above the highest inscription.
 
 # крылатая фраза (кусок строки)
 ru: Отдай колбасу! Я все прощу!
-en: 
+en: {Give back|отдай (give back — вернуть)} the sausage! I’ll forgive everything!
 
 # говорит: Остап Бендер
 ru: — Отдай колбасу! — взывал Остап. — Отдай колбасу, дурак! Я все прощу!
-en: 
+en: ‘{Give back|отдай (give back — вернуть)} the sausage!’ Ostap implored. ‘{Give back|отдай} the sausage, you fool! I’ll forgive everything!’
 
 # дата и время
 ru: Дарьяльское ущелье · на скале
-en: 
+en: The Daryal Gorge · on the cliff
 
 # заголовок записи в книжке
 ru: Площадка под облаками
-en: 
+en: The ledge beneath the clouds
 
 ru: Отец Федор уже ничего не слышал.
-en: 
+en: Father Fyodor could no longer hear anything.
 
 ru: Он очутился на ровной площадке, забраться на которую не удавалось до сих пор ни одному человеку.
-en: 
+en: He found himself on a level ledge which no human being had ever yet managed to reach.
 
 ru: Отцом Федором овладел тоскливый ужас.
-en: 
+en: A desolate horror seized Father Fyodor.
 
 ru: Он понял, что слезть вниз ему никак не удастся.
-en: 
+en: He realised that there was no way he could {get down|слезть; спуститься}.
 
 ru: Скала опускалась на шоссе перпендикулярно, и об обратном спуске нечего было и думать.
-en: 
+en: The cliff dropped perpendicularly to the highway, and a descent back down was not even to be thought of.
 
 ru: Он посмотрел вниз.
-en: 
+en: He looked down.
 
 # заголовок записи в книжке
 ru: Золотое пенсне
-en: 
+en: The gold {pince-nez|пенсне (франц. pince-nez — «щиплет нос»)}
 
 ru: Там бесновался Остап, и на дне ущелья поблескивало золотое пенсне предводителя.
-en: 
+en: Down there Ostap was raging, and at the bottom of the gorge the Marshal’s gold {pince-nez|пенсне} glinted.
 
 # выбор: мысль
 ru: Отдать колбасу…
-en: 
+en: {Give back|отдать (give back — вернуть)} the sausage…
 
 # крылатая фраза (кусок строки)
 ru: Я отдам колбасу! Снимите меня!
-en: 
+en: I’ll {give back|отдам} the sausage! {Get me down|снимите меня (get down — спустить)}!
 
 # говорит: Отец Федор
 ru: — Я отдам колбасу! — закричал отец Федор. — Снимите меня!
-en: 
+en: ‘I’ll {give back|отдам} the sausage!’ shouted Father Fyodor. ‘{Get me down|снимите меня (get down — спустить)}!’
 
 ru: В ответ грохотал Терек и из замка Тамары неслись страстные крики.
-en: 
+en: In reply the Terek thundered, and passionate cries came from Tamara’s Castle.
 
 # предмет для осмотра
 ru: Руины замка
-en: 
+en: The castle ruins
 
 ru: Там жили совы.
-en: 
+en: Owls lived there.
 
 # говорит: Отец Федор
 ru: — Сними-ите меня! — жалобно кричал отец Федор.
-en: 
+en: ‘{Get me do-o-own|«Сними-ите меня!» — протяжно (get down — спустить)}!’ Father Fyodor cried plaintively.
 
 ru: Он видел все маневры концессионеров.
-en: 
+en: He could see all the concessionaires’ manoeuvres.
 
 ru: Они бегали под скалой и, судя по жестам, мерзко сквернословили.
-en: 
+en: They were running about at the foot of the cliff and, judging by their gestures, swearing foully.
 
 # выбор игрока
 ru: Лечь на живот и свесить голову
-en: 
+en: Lie on your stomach and hang your head over the edge
 
 # выбор игрока
 ru: Отползти от страшного края
-en: 
+en: Crawl away from the terrible edge
 
 # дописано для игры (не из романа)
 ru: Отец Федор отполз было от края, но остаться одному было еще страшнее, и он пополз обратно.
-en: 
+en: Father Fyodor crawled away from the edge, but being left alone was even more frightening, and he crawled back.
 
 # дата и время
 ru: Через час
-en: 
+en: An hour later
 
 ru: Через час легший на живот и спустивший голову вниз отец Федор
-en: 
+en: An hour later Father Fyodor, who had lain down on his stomach and let his head hang over the edge,
 
 ru: увидел, что Бендер и Воробьянинов уходят в сторону Крестового перевала.
-en: 
+en: saw Bender and Vorobyaninov walking away towards the Cross Pass.
 
 # дата и время
 ru: Первая ночь на скале
-en: 
+en: The first night on the cliff
 
 ru: Спустилась быстрая ночь.
-en: 
+en: A swift night descended.
 
 ru: В кромешной тьме и в адском гуле под самым облаком дрожал и плакал отец Федор.
-en: 
+en: In the pitch darkness and the infernal din, right beneath the cloud, Father Fyodor trembled and wept.
 
 ru: Ему уже не нужны были земные сокровища.
-en: 
+en: He no longer had any need of earthly treasures.
 
 ru: Он хотел только одного: вниз, на землю.
-en: 
+en: He wanted only one thing: down, back to earth.
 
 ru: Ночью он ревел так, что временами заглушал Терек,
-en: 
+en: At night he bellowed so loudly that at times he {drowned out|заглушал (drown out — заглушить)} the Terek,
 
 ru: а утром подкрепился любительской колбасой с хлебом
-en: 
+en: and in the morning he fortified himself with the amateur sausage and bread
 
 ru: и сатанински хохотал над пробегавшими внизу автомобилями.
-en: 
+en: and laughed satanically at the motor cars speeding past below.
 
 # дата и время
 ru: День
-en: 
+en: Day
 
 ru: Остаток дня он провел в созерцании гор и небесного светила — солнца.
-en: 
+en: He spent the rest of the day contemplating the mountains and the heavenly luminary — the sun.
 
 # дата и время
 ru: Следующая ночь
-en: 
+en: The next night
 
 # заголовок записи в книжке
 ru: Царица Тамара
-en: 
+en: Queen Tamara
 
 ru: А следующей ночью он увидел царицу Тамару.
-en: 
+en: And the following night he saw Queen Tamara.
 
 ru: Царица прилетела к нему из своего замка и кокетливо сказала:
-en: 
+en: The Queen came flying to him from her castle and said coquettishly:
 
 # крылатая фраза (кусок строки)
 ru: Соседями будем.
-en: 
+en: We’ll be neighbours.
 
 # говорит: Царица Тамара
 ru: — Соседями будем.
-en: 
+en: ‘We’ll be neighbours.’
 
 # выбор игрока
 ru: Ответить царице с чувством
-en: 
+en: Answer the Queen with feeling
 
 # выбор игрока
 ru: Перекреститься и промолчать
-en: 
+en: Cross yourself and say nothing
 
 # дописано для игры (не из романа)
 ru: Отец Федор поднял было руку перекреститься, но царица смотрела так ласково, что рука опустилась.
-en: 
+en: Father Fyodor raised his hand to cross himself, but the Queen was looking at him so tenderly that his hand dropped.
 
 # говорит: Отец Федор
 ru: — Матушка! — с чувством сказал отец Федор. — Не корысти ради…
-en: 
+en: ‘{Little Mother|«Матушка!» — почтительное обращение к женщине; так величали и царицу}!’ said Father Fyodor with feeling. ‘Not {for the sake of lucre|«корысти ради» — ради наживы (lucre — барыш, нажива; книжн.)}…’
 
 # говорит: Царица Тамара
 ru: — Знаю, знаю, — заметила царица, — а токмо волею пославшей тя жены.
-en: 
+en: ‘I know, I know,’ remarked the Queen, ‘but solely by the will of the wife that sent {thee|«тя» — тебя (thee — устар. «тебя»; ср. me — «мя»)}.’
 
 # говорит: Отец Федор
 ru: — Откуда ж вы знаете? — удивился отец Федор.
-en: 
+en: ‘But how do you know?’ asked Father Fyodor in astonishment.
 
 # крылатая фраза (кусок строки)
 ru: В шестьдесят шесть поиграем!
-en: 
+en: We’ll play {sixty-six|«шестьдесят шесть» — карточная игра: выигрывает тот, кто первым наберёт 66 очков}!
 
 # говорит: Царица Тамара
 ru: — Да уж знаю. Заходили бы, сосед. В шестьдесят шесть поиграем! А?
-en: 
+en: ‘Oh, I just know. You should {drop in|заходить (drop in — заглянуть в гости)}, neighbour. We’ll play {sixty-six|«шестьдесят шесть» — карточная игра: выигрывает тот, кто первым наберёт 66 очков}! Eh?’
 
 ru: Она засмеялась и улетела, пуская в ночное небо шутихи.
-en: 
+en: She laughed and flew away, {letting off|пуская (let off — запускать фейерверк)} squibs into the night sky.
 
 # дата и время
 ru: Третий день
-en: 
+en: The third day
 
 ru: На третий день отец Федор стал проповедовать птицам.
-en: 
+en: On the third day Father Fyodor began to preach to the birds.
 
 ru: Он почему-то склонял их к лютеранству.
-en: 
+en: For some reason he was urging them to embrace Lutheranism.
 
 # крылатая фраза (кусок строки)
 ru: Птицы, покайтесь в своих грехах публично!
-en: 
+en: Birds, repent of your sins publicly!
 
 # говорит: Отец Федор
 ru: — Птицы, — говорил он им звучным голосом, — покайтесь в своих грехах публично!
-en: 
+en: ‘Birds,’ he told them in a sonorous voice, ‘repent of your sins publicly!’
 
 # дата и время
 ru: Четвертый день
-en: 
+en: The fourth day
 
 # заголовок записи в книжке
 ru: Экскурсанты и проводники
-en: 
+en: Sightseers and guides
 
 ru: На четвертый день его показывали уже снизу экскурсантам.
-en: 
+en: By the fourth day he was already being shown from below to sightseers.
 
 # крылатая фраза (кусок строки)
 ru: …а налево живой человек стоит, а чем живет и как туда попал, тоже неизвестно.
-en: 
+en: …and on the left there’s a living man standing, and what he lives on and how he got there is also unknown.
 
 # говорит: Опытные проводники
 ru: — Направо — замок Тамары, — говорили опытные проводники, — а налево живой человек стоит, а чем живет и как туда попал, тоже неизвестно.
-en: 
+en: ‘On the right is {Tamara’s Castle|замок Тамары — развалины крепости в Дарьяльском ущелье; по преданию (и у Лермонтова в «Тамаре»), здесь жила царица Тамара},’ the experienced guides would say, ‘and on the left there’s a living man standing, and what he lives on and how he got there is also unknown.’
 
 # крылатая фраза (кусок строки)
 ru: И дикий же народ! Дети гор!
-en: 
+en: What a wild people! Children of the mountains!
 
 # говорит: Экскурсанты
 ru: — И дикий же народ! — удивлялись экскурсанты. — Дети гор!
-en: 
+en: ‘What a wild people!’ marvelled the sightseers. ‘Children of the mountains!’
 
 ru: Шли облака.
-en: 
+en: Clouds drifted by.
 
 # заголовок записи в книжке
 ru: Орел
-en: 
+en: The eagle
 
 ru: Над отцом Федором кружились орлы.
-en: 
+en: Eagles circled above Father Fyodor.
 
 ru: Самый смелый из них украл остаток любительской колбасы и взмахом крыла сбросил в пенящийся Терек фунта полтора хлеба.
-en: 
+en: The boldest of them stole the rest of the amateur sausage and with a sweep of its wing knocked a pound and a half or so of bread into the foaming Terek.
 
 # выбор игрока
 ru: Погрозить орлу пальцем
-en: 
+en: Wag a finger at the eagle
 
 # выбор игрока
 ru: Замахнуться клюкой
-en: 
+en: Swing the stick at it
 
 # дописано для игры (не из романа)
 ru: Отец Федор хватился было клюки, но клюка осталась внизу, на шоссе.
-en: 
+en: Father Fyodor reached for his stick, but the stick had been left down below, on the highway.
 
 ru: Отец Федор погрозил орлу пальцем и, лучезарно улыбаясь, прошептал:
-en: 
+en: Father Fyodor wagged a finger at the eagle and, smiling radiantly, whispered:
 
 # стихи: строки через « / »
 ru: Птичка божия не знает / Ни заботы, ни труда, / Хлопотливо не свивает / Долговечного гнезда.
-en: 
+en: {God’s own little bird|«Птичка божия» — из поэмы Пушкина «Цыганы» (1824)} knows nothing / Of a worry or a chore, / Never fussily goes weaving / Any nest for evermore.
 
 ru: Орел покосился на отца Федора, закричал «ку-ку-ре-ку» и улетел.
-en: 
+en: The eagle gave Father Fyodor a sidelong look, cried ‘{cock-a-doodle-doo|«ку-ку-ре-ку» — петушиный крик; по-английски петух кричит cock-a-doodle-doo}’ and flew away.
 
 # крылатая фраза (кусок строки)
 ru: Ах, орлуша, орлуша, большая ты стерва!
-en: 
+en: Ah, {little eagle|«орлуша» — ласково: орёлик, орлик}, {little eagle|«орлуша» — ласково: орёлик, орлик}, what a big {brute|«стерва» — бранное: тварь, дрянь} you are!
 
 # говорит: Отец Федор
 ru: — Ах, орлуша, орлуша, большая ты стерва!
-en: 
+en: ‘Ah, {little eagle|«орлуша» — ласково: орёлик, орлик}, {little eagle|«орлуша» — ласково: орёлик, орлик}, what a big {brute|«стерва» — бранное: тварь, дрянь} you are!’
 
 # заголовок записи в книжке
 ru: Пожарная команда
-en: 
+en: The fire brigade
 
 # дата и время
 ru: Через десять дней
-en: 
+en: Ten days later
 
 ru: Через десять дней из Владикавказа прибыла пожарная команда с надлежащим обозом и принадлежностями и сняла отца Федора.
-en: 
+en: Ten days later a fire brigade arrived from Vladikavkaz with the appropriate wagons and appliances and {took Father Fyodor down|сняла отца Фёдора (take down — снять)}.
 
 # предмет для осмотра
 ru: Пожарная лестница
-en: 
+en: The fire ladder
 
 ru: Когда его снимали, он хлопал руками и пел лишенным приятности голосом:
-en: 
+en: While they were {getting him down|снимали его (get down — спускать)}, he flapped his arms and sang in a voice devoid of all charm:
 
 # стихи: строки через « / »
 ru: И будешь ты царицей ми-и-и-и-рра, / Подр-р-руга ве-е-чная моя!
-en: 
+en: And you shall be the queen of the {wo-o-o-o-rrld|«ми-и-и-и-рра» — «мира», протяжно (world — мир)}, / My {e-e-ternal|«ве-е-чная» — «вечная», нараспев (eternal — вечный)} {fr-r-riend|«подр-р-руга» — «подруга», с раскатистым «р» (friend — друг, подруга)}!
 
 ru: И суровый Кавказ многократно повторил слова М. Ю. Лермонтова и музыку А. Рубинштейна.
-en: 
+en: And the stern Caucasus repeated many times over the words of M. Yu. Lermontov and the music of {A|А. — инициал: Антон (Антон Григорьевич Рубинштейн)}. Rubinstein.
 
 # говорит: Отец Федор
 ru: — Не корысти ради, — сказал отец Федор брандмейстеру, — а токмо…
-en: 
+en: ‘Not {for the sake of lucre|«корысти ради» — ради наживы (lucre — барыш, нажива; книжн.)},’ said Father Fyodor to the fire chief, ‘but solely…’
 
 ru: Хохочущего священника на пожарной лестнице увезли в психиатрическую лечебницу.
-en: 
+en: The guffawing priest was {carted off|увезли (cart off — увезти, утащить)} on the fire ladder to a psychiatric hospital.
