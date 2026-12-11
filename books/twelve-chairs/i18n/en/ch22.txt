@@ -3,777 +3,777 @@
 
 # подпись места
 ru: Комната Щукиных в Варсонофьевском переулке
-en: 
+en: The Shchukins’ room in Varsonofyevsky Lane
 
 # подпись места · заголовок записи в книжке
 ru: Комната Щукиных
-en: 
+en: The Shchukins’ room
 
 # дата и время
 ru: Москва · Варсонофьевский переулок
-en: 
+en: Moscow · Varsonofyevsky Lane
 
 # подпись места · заголовок записи в книжке · вывеска/табличка: строки через « / »
 ru: Варсонофьевский переулок
-en: 
+en: Varsonofyevsky Lane
 
 ru: Словарь Вильяма Шекспира по подсчету исследователей составляет двенадцать тысяч слов.
-en: 
+en: The vocabulary of William Shakespeare, by the reckoning of scholars, amounts to twelve thousand words.
 
 # заголовок записи в книжке
 ru: Людоед Мумбо-Юмбо
-en: 
+en: The cannibal {Mumbo-Jumbo|«Мумбо-Юмбо» (по-английски mumbo jumbo — ещё и «тарабарщина, бессмысленный обряд»)}
 
 ru: Словарь негра из людоедского племени «Мумбо-Юмбо» составляет триста слов.
-en: 
+en: The vocabulary of an African from the ‘{Mumbo-Jumbo|«Мумбо-Юмбо» (по-английски mumbo jumbo — ещё и «тарабарщина, бессмысленный обряд»)}’ cannibal tribe amounts to three hundred words.
 
 # заголовок записи в книжке
 ru: Эллочка Щукина
-en: 
+en: Ellochka Shchukina
 
 # крылатая фраза (кусок строки)
 ru: Эллочка Щукина легко и свободно обходилась тридцатью.
-en: 
+en: Ellochka Shchukina {got by|обходилась (get by on — обходиться чем-то, перебиваться)} easily and freely on thirty.
 
 # кнопка «дальше»
 ru: Тридцать слов…
-en: 
+en: Thirty words…
 
 # заголовок записи в книжке
 ru: Словарь Эллочки Щукиной
-en: 
+en: Ellochka Shchukina’s vocabulary
 
 ru: Вот слова, фразы и междометия, придирчиво выбранные ею из всего великого, многословного и могучего русского языка:
-en: 
+en: Here are the words, phrases and interjections fastidiously selected by her from the whole of the {great, wordy and mighty Russian language|«великий, многословный и могучий русский язык» — насмешка над тургеневским «великий, могучий, правдивый и свободный русский язык»}:
 
 ru: 1. Хамите.
-en: 
+en: 1. Don’t be rude.
 
 ru: 2. Хо-хо! (Выражает, в зависимости от обстоятельств: иронию, удивление, восторг, ненависть, радость, презрение и удовлетворенность.)
-en: 
+en: 2. Ho-ho! (Expresses, depending on the circumstances: irony, surprise, delight, hatred, joy, contempt and satisfaction.)
 
 ru: 3. Знаменито.
-en: 
+en: 3. {Famous|«знаменито» — отлично, здорово (famous — устар. брит. «превосходный»)}.
 
 ru: 4. Мрачный. (По отношению ко всему. Например: «мрачный Петя пришел», «мрачная погода», «мрачный случай», «мрачный кот» и т. д.)
-en: 
+en: 4. Gloomy. ({Applied to|«по отношению к» — применяется к (apply to — применять к)} everything. For example: ‘gloomy Petya has come’, ‘gloomy weather’, ‘a gloomy incident’, ‘a gloomy cat’, etc.)
 
 ru: 5. Мрак.
-en: 
+en: 5. Gloom.
 
 ru: 6. Жуть. (Жуткий. Например, при встрече с доброй знакомой: «жуткая встреча».)
-en: 
+en: 6. Horror. (Horrible. For example, on meeting a good friend: ‘a horrible meeting’.)
 
 ru: 7. Парниша. (По отношению ко всем знакомым мужчинам, независимо от возраста и общественного положения.)
-en: 
+en: 7. Laddie. ({Applied to|«по отношению к» — применяется к (apply to — применять к)} all male acquaintances, regardless of age and social position.)
 
 ru: 8. Не учите меня жить.
-en: 
+en: 8. Don’t teach me how to live.
 
 ru: 9. Как ребенка. («Я бью его, как ребенка», — при игре в карты. «Я его срезала, как ребенка», — как видно, в разговоре с ответственным съемщиком.)
-en: 
+en: 9. Like a baby. (‘I’m {beating|бью, обыгрываю (beat — бить; обыгрывать)} him like a baby’ — when playing cards. ‘I {cut him down|«срезала» — осадила, поставила на место (cut down — осадить; срубить)} like a baby’ — evidently in a conversation with the {principal tenant|«ответственный съёмщик» — жилец, на которого записана квартира}.)
 
 ru: 10. Кр-р-расота!
-en: 
+en: 10. {Lo-o-ovely|«кр-р-расота!» — красота (с раскатистым «р»)}!
 
 ru: 11. Толстый и красивый. (Употребляется как характеристика неодушевленных и одушевленных предметов.)
-en: 
+en: 11. Fat and handsome. (Used to describe inanimate and animate objects alike.)
 
 ru: 12. Поедем на извозчике. (Говорится мужу.)
-en: 
+en: 12. Let’s take a cab. (Said to her husband.)
 
 ru: 13. Поедем в таксо. (Знакомым мужского пола.)
-en: 
+en: 13. Let’s take a taxo. (To male acquaintances.)
 
 ru: 14. У вас вся спина белая. (Шутка.)
-en: 
+en: 14. {Your whole back is white|«у вас вся спина белая» — старый розыгрыш: человек оглядывается, а спина чистая}. (A joke.)
 
 ru: 15. Подумаешь.
-en: 
+en: 15. {Big deal|«подумаешь!» — эка важность! (big deal — «большое дело», с насмешкой)}.
 
 ru: 16. Уля. (Ласкательное окончание имен. Например: Мишуля, Зинуля.)
-en: 
+en: 16. Ulya. (An affectionate ending for names. For example: Mishulya, Zinulya.)
 
 ru: 17. Ого! (Ирония, удивление, восторг, ненависть, радость, презрение и удовлетворенность.)
-en: 
+en: 17. Oho! (Irony, surprise, delight, hatred, joy, contempt and satisfaction.)
 
 ru: Оставшиеся в крайне незначительном количестве слова служили передаточным звеном между Эллочкой и приказчиками универсальных магазинов.
-en: 
+en: The remaining words, extremely insignificant in number, served as a {transmission link|«передаточное звено» — деталь механизма, передающая движение} between Ellochka and the {shop assistants|«приказчики» — продавцы в магазине} in {department stores|«универсальные магазины» — универмаги}.
 
 # предмет для осмотра
 ru: Фотографии над постелью
-en: 
+en: Photographs above the bed
 
 # заголовок записи в книжке
 ru: Фотографии над постелью мужа
-en: 
+en: Photographs above her husband’s bed
 
 ru: Если рассмотреть фотографии Эллочки Щукиной, висящие над постелью ее мужа, инженера Эрнеста Павловича Щукина (одна — анфас, другая — в профиль),
-en: 
+en: If one examines the photographs of Ellochka Shchukina that hang above the bed of her husband, the engineer Ernest Pavlovich Shchukin (one {full face|анфас — прямо, лицом к зрителю (франц. en face)}, the other in profile),
 
 ru: то не трудно заметить лоб приятной высоты и выпуклости, большие влажные глаза, милейший в Московской губернии носик и подбородок с маленьким, нарисованным тушью пятнышком.
-en: 
+en: it is not difficult to {make out|разглядеть (make out — различить, разобрать)} a forehead of pleasing height and convexity, large moist eyes, the sweetest little nose in the whole of Moscow Province and a chin with a small spot drawn on in {Indian ink|тушь (брит.; амер. India ink)}.
 
 ru: Рост Эллочки льстил мужчинам.
-en: 
+en: Ellochka’s height {flattered|льстил (flatter — льстить)} men.
 
 ru: Она была маленькая, и даже самые плюгавые мужчины рядом с нею выглядели большими и могучими мужами.
-en: 
+en: She was small, and beside her even the puniest of men looked big and mighty.
 
 ru: Что же касается особых примет, то их не было.
-en: 
+en: As for distinguishing marks, there were none.
 
 ru: Эллочка и не нуждалась в них.
-en: 
+en: Nor did Ellochka need any.
 
 ru: Она была красива.
-en: 
+en: She was beautiful.
 
 # заголовок записи в книжке
 ru: Эрнест Павлович Щукин
-en: 
+en: Ernest Pavlovich Shchukin
 
 ru: Двести рублей, которые ежемесячно получал ее муж на заводе «Электролюстра», для Эллочки были оскорблением.
-en: 
+en: The two hundred roubles that her husband received every month at the ‘Electrolustre’ {works|завод (works — здесь «завод, фабрика»)} were an insult to Ellochka.
 
 ru: Они никак не могли помочь той грандиозной борьбе, которую Эллочка вела уже четыре года, с тех пор как заняла общественное положение домашней хозяйки, жены Щукина.
-en: 
+en: They could in no way assist the grandiose struggle that Ellochka had been waging for four years now, ever since she had assumed the social position of a housewife, the wife of Shchukin.
 
 ru: Борьба велась с полным напряжением сил.
-en: 
+en: The struggle was waged with all forces strained to the utmost.
 
 ru: Она поглощала все ресурсы.
-en: 
+en: It {swallowed up|поглощала (swallow up — поглотить)} all the resources.
 
 ru: Эрнест Павлович брал на дом вечернюю работу, отказался от прислуги,
-en: 
+en: Ernest Pavlovich took evening work home, {dispensed with|отказался от (dispense with — обходиться без)} the maid,
 
 ru: разводил примус,
-en: 
+en: lit the Primus stove,
 
 ru: выносил мусор
-en: 
+en: {took out|выносил (take out — выносить)} the rubbish
 
 ru: и даже жарил котлеты.
-en: 
+en: and even fried cutlets.
 
 ru: Но все было бесплодно.
-en: 
+en: But it was all fruitless.
 
 ru: Опасный враг уже разрушал хозяйство с каждым годом все больше.
-en: 
+en: A dangerous enemy was already wrecking the household more and more with every year.
 
 # заголовок записи в книжке
 ru: Дочь миллиардера Вандербильда
-en: 
+en: The daughter of Vanderbilt the billionaire
 
 ru: Эллочка четыре года тому назад заметила, что у нее есть соперница за океаном.
-en: 
+en: Four years ago Ellochka had noticed that she had a rival across the ocean.
 
 # кнопка «дальше»
 ru: Четыре года назад…
-en: 
+en: Four years ago…
 
 # подпись места
 ru: Четыре года назад
-en: 
+en: Four years ago
 
 # дата и время
 ru: Четыре года назад · январь, вечер
-en: 
+en: Four years ago · January, evening
 
 ru: Несчастье посетило Эллочку в тот радостный вечер, когда она примеряла очень миленькую крепдешиновую кофточку.
-en: 
+en: Misfortune visited Ellochka on that joyous evening when she was {trying on|примеряла (try on — примерять)} a very sweet little {crêpe de Chine|крепдешин (франц. crêpe de Chine — «китайский креп»: лёгкая шёлковая ткань)} blouse.
 
 ru: В этом наряде она казалась почти богиней.
-en: 
+en: In this outfit she seemed almost a goddess.
 
 # говорит: Эллочка Щукина
 ru: — Хо-хо! — воскликнула она, сведя к этому людоедскому крику поразительно сложные чувства, захватившие ее.
-en: 
+en: ‘Ho-ho!’ she exclaimed, reducing to this cannibal cry the astonishingly complex feelings that had seized her.
 
 # говорит: Эллочка Щукина
 ru: — Хо-хо!
-en: 
+en: ‘Ho-ho!’
 
 ru: Упрощенно чувства эти можно было бы выразить в следующей фразе:
-en: 
+en: In simplified form, these feelings might be expressed in the following phrase:
 
 ru: «Увидев меня такой, мужчины взволнуются. Они задрожат. Они пойдут за мной на край света, заикаясь от любви.
-en: 
+en: ‘Seeing me like this, men will be stirred. They will tremble. They will follow me {to the ends of the earth|на край света}, stammering with love.
 
 ru: Но я буду холодна. Разве они стоят меня? Я самая красивая. Такой элегантной кофточки нет ни у кого на земном шаре».
-en: 
+en: ‘But I shall be cold. Are they really worthy of me? I am the most beautiful. No one {on the face of the globe|на земном шаре, на всём свете (on the face of the earth — на всём белом свете)} has such an elegant blouse.’
 
 ru: Но слов было всего тридцать, и Эллочка выбрала из них наиболее выразительное — «хо-хо».
-en: 
+en: But there were only thirty words, and Ellochka chose the most expressive of them — ‘ho-ho’.
 
 # заголовок записи в книжке
 ru: Фима Собак
-en: 
+en: Fima Sobak
 
 ru: В такой великий час к ней пришла Фима Собак.
-en: 
+en: In that great hour Fima Sobak came to see her.
 
 ru: Она принесла с собой морозное дыхание января и французский журнал мод.
-en: 
+en: She brought with her the frosty breath of January and a French fashion magazine.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Французский журнал мод
-en: 
+en: French fashion magazine
 
 ru: На первой странице Эллочка остановилась.
-en: 
+en: Ellochka stopped at the first page.
 
 ru: Сверкающая фотография изображала дочь американского миллиардера Вандербильда в вечернем платье.
-en: 
+en: A glittering photograph depicted the daughter of the American billionaire Vanderbilt in an evening dress.
 
 ru: Там были меха и перья, шелк и жемчуг, необыкновенная легкость покроя и умопомрачительная прическа.
-en: 
+en: There were furs and feathers, silk and pearls, an extraordinary lightness of {cut|покрой (сущ.)} and a breathtaking hairstyle.
 
 ru: Это решило все.
-en: 
+en: That decided everything.
 
 # выбор игрока
 ru: — Ого!
-en: 
+en: ‘Oho!’
 
 # выбор игрока
 ru: Отложить журнал
-en: 
+en: Put the magazine aside
 
 # дописано для игры (не из романа)
 ru: Эллочка хотела было отложить журнал, но дочь миллиардера смотрела с первой страницы слишком надменно.
-en: 
+en: Ellochka was about to put the magazine aside, but the billionaire’s daughter was gazing out from the first page far too haughtily.
 
 # говорит: Эллочка Щукина
 ru: — Ого! — сказала Эллочка сама себе.
-en: 
+en: ‘Oho!’ Ellochka said to herself.
 
 # крылатая фраза (кусок строки)
 ru: Или я, или она.
-en: 
+en: Either me or her.
 
 ru: Это значило: «Или я, или она».
-en: 
+en: This meant: ‘Either me or her.’
 
 # выбор игрока
 ru: Наутро — в парикмахерскую
-en: 
+en: Next morning — to the hairdresser’s
 
 # выбор игрока
 ru: Пожалеть косу
-en: 
+en: Spare the plait
 
 # дописано для игры (не из романа)
 ru: Эллочка пожалела было прекрасную черную косу, но умопомрачительная прическа миллиардерши не давала ей покоя.
-en: 
+en: Ellochka felt a pang of pity for her beautiful black plait, but the breathtaking hairstyle of the billionairess gave her no peace.
 
 # подпись места
 ru: Утро другого дня
-en: 
+en: The next morning
 
 # кнопка «дальше»
 ru: Утро
-en: 
+en: Morning
 
 # дата и время
 ru: Четыре года назад · январь, утро
-en: 
+en: Four years ago · January, morning
 
 ru: Утро другого дня застало Эллочку в парикмахерской.
-en: 
+en: The next morning found Ellochka at the hairdresser’s.
 
 # заголовок записи в книжке
 ru: Прекрасная черная коса
-en: 
+en: A beautiful black plait
 
 ru: Здесь она потеряла прекрасную черную косу и перекрасила волосы в рыжий цвет.
-en: 
+en: Here she lost her beautiful black plait and had her hair dyed red.
 
 ru: Затем удалось подняться еще на одну ступеньку той лестницы, которая приближала Эллочку к сияющему раю, где прогуливаются дочки миллиардеров, не годящиеся домашней хозяйке Щукиной даже в подметки.
-en: 
+en: Then she succeeded in climbing one more rung of the ladder that was bringing Ellochka closer to the radiant paradise where there stroll the daughters of billionaires, who {could not even hold a candle to|«не годятся даже в подмётки» — им далеко до… (hold a candle to — сравниться с)} the housewife Shchukina.
 
 # предмет для осмотра
 ru: Вечерний туалет
-en: 
+en: Evening toilette
 
 # кнопка «дальше»
 ru: Вечер
-en: 
+en: Evening
 
 # заголовок записи в книжке
 ru: Собачья шкура, изображавшая выхухоль
-en: 
+en: A dog skin posing as desman
 
 ru: По рабкредиту была куплена собачья шкура, изображавшая выхухоль.
-en: 
+en: A dog skin posing as desman was bought on {workers’ credit|«рабкредит» — рабочий кредит: покупка в рассрочку для рабочих и служащих}.
 
 ru: Она была употреблена на отделку вечернего туалета.
-en: 
+en: It was put to use as {trimming|отделка (сущ.)} for an evening toilette.
 
 ru: Мистер Щукин, давно лелеявший мечту о покупке новой чертежной доски, несколько приуныл.
-en: 
+en: Mr Shchukin, who had long {cherished|лелеял (cherish — лелеять, хранить в душе)} the dream of buying a new {drawing board|чертёжная доска}, grew somewhat crestfallen.
 
 ru: Платье, отороченное собакой, нанесло заносчивой Вандербильдихе первый меткий удар.
-en: 
+en: The dress trimmed with dog {dealt|нанесло (deal a blow — нанести удар)} the arrogant Vanderbilt woman the first well-aimed blow.
 
 ru: Потом гордой американке были нанесены три удара подряд.
-en: 
+en: Then three blows {in a row|подряд} {were dealt|были нанесены (deal a blow — нанести удар)} to the proud American.
 
 # предмет для осмотра
 ru: Палантин и шляпа
-en: 
+en: Stole and hat
 
 # заголовок записи в книжке
 ru: Шиншилловый палантин
-en: 
+en: A chinchilla stole
 
 ru: Эллочка приобрела у домашнего скорняка Фимочки Собак шиншилловый палантин (русский заяц, умерщвленный в Тульской губернии),
-en: 
+en: From her home furrier Fimochka Sobak, Ellochka acquired a chinchilla stole (a Russian hare {done to death|умерщвлённый (do to death — умертвить)} in Tula Province),
 
 ru: завела себе голубиную шляпу из аргентинского фетра
-en: 
+en: got herself a {dove-grey|«голубиная» — сизая, цвета голубиного пера} hat of Argentine felt
 
 # заголовок записи в книжке
 ru: Модный дамский жакет
-en: 
+en: A fashionable ladies’ jacket
 
 ru: и перешила новый пиджак мужа в модный дамский жакет.
-en: 
+en: and had her husband’s new jacket remade into a fashionable ladies’ jacket.
 
 ru: Миллиардерша покачнулась, но ее, как видно, спас любвеобильный папа Вандербильд.
-en: 
+en: The billionairess tottered, but evidently she was saved by her doting papa Vanderbilt.
 
 ru: Очередной номер журнала мод заключал в себе портреты проклятой соперницы в четырех видах:
-en: 
+en: The next issue of the fashion magazine contained portraits of the accursed rival in four guises:
 
 ru: 1) в чернобурых лисах, 2) с брильянтовой звездой во лбу,
-en: 
+en: 1) in {silver foxes|чернобурые лисы (silver fox — чернобурка)}, 2) with a diamond star on her brow,
 
 ru: 3) в авиационном костюме (высокие сапожки, тончайшая зеленая куртка и перчатки, раструбы которых были инкрустированы изумрудами средней величины)
-en: 
+en: 3) in an aviator’s costume (tall boots, the thinnest green jacket imaginable, and gloves whose {flared cuffs|раструбы (flared — расширяющийся, «клёш»; cuffs — манжеты)} were inlaid with emeralds of medium size)
 
 ru: и 4) в бальном туалете (каскады драгоценностей и немножко шелку).
-en: 
+en: and 4) in a ball toilette (cascades of jewels and a tiny bit of silk).
 
 ru: Эллочка произвела мобилизацию.
-en: 
+en: Ellochka {carried out|произвела (carry out — проводить, выполнять)} a mobilisation.
 
 ru: Папа-Щукин взял ссуду в кассе взаимопомощи.
-en: 
+en: Papa Shchukin {took out a loan|взял ссуду (take out a loan — взять заём, ссуду)} from the mutual aid fund.
 
 ru: Больше тридцати рублей ему не дали.
-en: 
+en: They would not give him more than thirty roubles.
 
 ru: Новое мощное усилие в корне подрезало хозяйство.
-en: 
+en: This new, mighty effort {struck at the very root of|в корне подрезало (strike at the root of — подрубить под корень)} the household.
 
 ru: Приходилось бороться во всех областях жизни.
-en: 
+en: The struggle had to be waged in every sphere of life.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Два мягких стула
-en: 
+en: Two upholstered chairs
 
 # дата и время
 ru: Москва · пятое число
-en: 
+en: Moscow · the 5th of the month
 
 ru: Недавно были получены фотографии мисс в ее новом замке во Флориде.
-en: 
+en: Photographs had recently arrived of the miss in her new castle in Florida.
 
 ru: Пришлось и Эллочке обзавестись новой мебелью.
-en: 
+en: Ellochka, too, had to acquire new furniture.
 
 # выбор игрока
 ru: Купить на аукционе два мягких стула
-en: 
+en: Buy two upholstered chairs at an auction
 
 # выбор игрока
 ru: Не трогать обеденных денег
-en: 
+en: Don’t touch the lunch money
 
 # дописано для игры (не из романа)
 ru: Эллочка подумала было об обеденных деньгах, но замок во Флориде не давал покоя.
-en: 
+en: Ellochka spared a thought for the lunch money, but the castle in Florida gave her no peace.
 
 ru: Она купила на аукционе два мягких стула.
-en: 
+en: She bought two upholstered chairs at an auction.
 
 ru: (Удачная покупка! Никак нельзя было пропустить!)
-en: 
+en: (A lucky purchase! It simply couldn’t be missed!)
 
 ru: Не спросясь мужа, Эллочка взяла деньги из обеденных сумм.
-en: 
+en: Without asking her husband, Ellochka took the money from the lunch funds.
 
 # предмет для осмотра
 ru: Календарь
-en: 
+en: Calendar
 
 ru: До пятнадцатого осталось десять дней и четыре рубля.
-en: 
+en: Ten days and four roubles were left until the fifteenth.
 
 # дата и время
 ru: Москва · пятое число, вечер
-en: 
+en: Moscow · the 5th of the month, evening
 
 ru: Эллочка с шиком провезла стулья по Варсонофьевскому переулку.
-en: 
+en: Ellochka drove the chairs along Varsonofyevsky Lane in fine style.
 
 # кнопка «дальше»
 ru: Домой
-en: 
+en: Home
 
 # крылатая фраза (кусок строки)
 ru: Мрачный муж пришел
-en: 
+en: Gloomy husband has come
 
 ru: Мужа дома не было.
-en: 
+en: Her husband was not at home.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Портфель-сундук
-en: 
+en: {A trunk of a briefcase|«портфель-сундук» — портфель величиной с сундук}
 
 ru: Впрочем, он скоро явился, таща с собой портфель-сундук.
-en: 
+en: However, he soon {turned up|явился (turn up — появиться, явиться)}, lugging {a trunk of a briefcase|«портфель-сундук» — портфель величиной с сундук}.
 
 # говорит: Эллочка Щукина
 ru: — Мрачный муж пришел, — отчетливо сказала Эллочка.
-en: 
+en: ‘Gloomy husband has come,’ Ellochka said distinctly.
 
 ru: Все слова произносились ею отчетливо и выскакивали бойко, как горошины.
-en: 
+en: All her words were pronounced distinctly and {popped out|выскакивали (pop out — выскочить)} briskly, like peas.
 
 # говорит: Эрнест Павлович Щукин
 ru: — Здравствуй, Еленочка, а это что такое? Откуда стулья?
-en: 
+en: ‘Hello, Yelenochka, and what’s this? Where did the chairs come from?’
 
 # говорит: Эрнест Павлович Щукин
 ru: — Нет, в самом деле?
-en: 
+en: ‘No, really?’
 
 # говорит: Эллочка Щукина
 ru: — Кр-расота!
-en: 
+en: ‘{Lo-ovely|«кр-расота!» — красота (с раскатистым «р»)}!’
 
 # говорит: Эрнест Павлович Щукин
 ru: — Да. Стулья хорошие.
-en: 
+en: ‘Yes. The chairs are good.’
 
 # говорит: Эллочка Щукина
 ru: — Зна-ме-ни-тые!
-en: 
+en: ‘{Fa-mous|«зна-ме-ни-тые!» — знаменитые, по слогам (у Эллочки — «отличные»)}!’
 
 # говорит: Эрнест Павлович Щукин
 ru: — Подарил кто-нибудь?
-en: 
+en: ‘Did somebody give them to you?’
 
 # говорит: Эллочка Щукина
 ru: — Ого?
-en: 
+en: ‘Oho?’
 
 # говорит: Эрнест Павлович Щукин
 ru: — Как?! Неужели ты купила? На какие же средства? Неужели на хозяйственные? Ведь я тебе тысячу раз говорил…
-en: 
+en: ‘What?! You don’t mean you bought them? With what money? Surely not with the housekeeping money? I’ve told you a thousand times…’
 
 # крылатая фраза (кусок строки)
 ru: Эрнестуля! Хамишь!
-en: 
+en: Ernestulya! You’re rude!
 
 # говорит: Эллочка Щукина
 ru: — Эрнестуля! Хамишь!
-en: 
+en: ‘Ernestulya! You’re rude!’
 
 # говорит: Эрнест Павлович Щукин
 ru: — Ну, как же так можно делать?! Ведь нам же есть нечего будет!
-en: 
+en: ‘But how can you do such a thing?! Why, we’ll have nothing to eat!’
 
 # говорит: Эллочка Щукина · выбор игрока
 ru: — Подумаешь!
-en: 
+en: ‘{Big deal|«подумаешь!» — эка важность! (big deal — «большое дело», с насмешкой)}!’
 
 # говорит: Эрнест Павлович Щукин
 ru: — Но ведь это возмутительно! Ты живешь не по средствам!
-en: 
+en: ‘But this is outrageous! You’re {living beyond your means|живёшь не по средствам (means — средства, доходы)}!’
 
 # говорит: Эллочка Щукина
 ru: — Шутите!
-en: 
+en: ‘You’re joking!’
 
 # говорит: Эрнест Павлович Щукин
 ru: — Да, да. Вы живете не по средствам…
-en: 
+en: ‘Yes, yes. {You are|«вы» — вслед за Эллочкиным «Шутите!» Эрнест Павлович тоже переходит на «вы»} {living beyond your means|живёте не по средствам (means — средства, доходы)}…’
 
 # крылатая фраза (кусок строки)
 ru: Не учите меня жить!
-en: 
+en: Don’t teach me how to live!
 
 # говорит: Эллочка Щукина
 ru: — Не учите меня жить!
-en: 
+en: ‘Don’t teach me how to live!’
 
 # говорит: Эрнест Павлович Щукин
 ru: — Нет, давай поговорим серьезно. Я получаю двести рублей…
-en: 
+en: ‘No, let’s talk seriously. I earn two hundred roubles…’
 
 # говорит: Эллочка Щукина
 ru: — Мрак!
-en: 
+en: ‘Gloom!’
 
 # говорит: Эрнест Павлович Щукин
 ru: — Взяток не беру, денег не краду и подделывать их не умею…
-en: 
+en: ‘I don’t take bribes, I don’t steal money, and I don’t know how to forge it…’
 
 # говорит: Эллочка Щукина
 ru: — Жуть!
-en: 
+en: ‘Horror!’
 
 ru: Эрнест Павлович замолчал.
-en: 
+en: Ernest Pavlovich fell silent.
 
 # говорит: Эрнест Павлович Щукин
 ru: — Вот что, — сказал он наконец, — так жить нельзя.
-en: 
+en: ‘{Look here|вот что; послушай (look here — послушай-ка)},’ he said at last, ‘it’s impossible to live like this.’
 
 # говорит: Эллочка Щукина
 ru: — Хо-хо, — сказала Эллочка, садясь на новый стул.
-en: 
+en: ‘Ho-ho,’ said Ellochka, sitting down on a new chair.
 
 # выбор игрока
 ru: — Нам надо разойтись.
-en: 
+en: ‘We must {separate|разойтись, расстаться (о супругах)}.’
 
 # выбор игрока
 ru: Смириться, как все четыре года
-en: 
+en: {Put up with it|смириться (put up with — мириться, терпеть)}, as for the past four years
 
 # дописано для игры (не из романа)
 ru: Эрнест Павлович хотел было смириться, как смирялся все четыре года, но вспомнил про обеденные суммы.
-en: 
+en: Ernest Pavlovich was about to {put up with|смириться с (put up with — мириться, терпеть)} it, as he had {put up with|мирился с (put up with — мириться, терпеть)} everything for four years, but then he remembered the lunch funds.
 
 # говорит: Эрнест Павлович Щукин
 ru: — Мы не сходимся характерами. Я…
-en: 
+en: ‘We are incompatible in character. I…’
 
 # говорит: Эллочка Щукина
 ru: — Ты толстый и красивый парниша.
-en: 
+en: ‘You’re a fat and handsome laddie.’
 
 # говорит: Эрнест Павлович Щукин
 ru: — Сколько раз я просил не называть меня парнишей!
-en: 
+en: ‘How many times have I asked you not to call me laddie!’
 
 # говорит: Эрнест Павлович Щукин
 ru: — И откуда у тебя этот идиотский жаргон!
-en: 
+en: ‘And where did you {pick up|подцепила, нахваталась (pick up — подобрать; перенять)} this idiotic jargon!’
 
 # говорит: Эрнест Павлович Щукин
 ru: — О, черт! — крикнул инженер.
-en: 
+en: ‘Oh, the devil!’ cried the engineer.
 
 # говорит: Эллочка Щукина
 ru: — Хамите, Эрнестуля.
-en: 
+en: ‘Don’t be rude, Ernestulya.’
 
 # говорит: Эрнест Павлович Щукин
 ru: — Давай разойдемся мирно.
-en: 
+en: ‘Let’s {separate|разойдёмся, расстанемся (о супругах)} peacefully.’
 
 # говорит: Эрнест Павлович Щукин
 ru: — Ты мне ничего не докажешь! Этот спор…
-en: 
+en: ‘You won’t prove anything to me! This argument…’
 
 # крылатая фраза (кусок строки)
 ru: Я побью тебя, как ребенка.
-en: 
+en: I’ll beat you like a baby.
 
 # говорит: Эллочка Щукина
 ru: — Я побью тебя, как ребенка.
-en: 
+en: ‘I’ll beat you like a baby.’
 
 # выбор игрока
 ru: Идти за ломовиком
-en: 
+en: Go and fetch a drayman
 
 # выбор игрока
 ru: Уступить: спора все равно не выиграть
-en: 
+en: {Give in|уступить (give in — сдаться, уступить)}: the argument can’t be won anyway
 
 # дописано для игры (не из романа)
 ru: Эрнест Павлович хотел было уступить — спорить с тридцатью словами было бесполезно, — но тут же снова вскипел.
-en: 
+en: Ernest Pavlovich was about to {give in|уступить (give in — сдаться, уступить)} — it was useless arguing with thirty words — but at once he flared up again.
 
 # говорит: Эрнест Павлович Щукин
 ru: — Нет, это совершенно невыносимо. Твои доводы не могут меня удержать от того шага, который я вынужден сделать. Я сейчас же иду за ломовиком.
-en: 
+en: ‘No, this is utterly unbearable. Your arguments cannot {hold me back|удержать меня (hold back — удерживать)} from the step that I am compelled to take. I am going to fetch a drayman this minute.’
 
 # говорит: Эрнест Павлович Щукин
 ru: — Мебель мы делим поровну.
-en: 
+en: ‘We’ll divide the furniture equally.’
 
 # говорит: Эрнест Павлович Щукин
 ru: — Ты будешь получать сто рублей в месяц. Даже сто двадцать. Комната останется у тебя. Живи, как тебе хочется, а я так не могу…
-en: 
+en: ‘You will get a hundred roubles a month. Even a hundred and twenty. You can keep the room. Live as you please, but I can’t go on like this…’
 
 # говорит: Эллочка Щукина
 ru: — Знаменито, — сказала Эллочка презрительно.
-en: 
+en: ‘{Famous|«знаменито» — отлично, здорово (famous — устар. брит. «превосходный»)},’ said Ellochka contemptuously.
 
 # заголовок записи в книжке
 ru: Иван Алексеевич
-en: 
+en: Ivan Alexeyevich
 
 # говорит: Эрнест Павлович Щукин
 ru: — А я перееду к Ивану Алексеевичу.
-en: 
+en: ‘And I shall move to {Ivan Alexeyevich’s place|к Ивану Алексеевичу (someone’s place — чей-то дом, квартира)}.’
 
 # говорит: Эрнест Павлович Щукин
 ru: — Он уехал на дачу и оставил мне на лето всю свою квартиру. Ключ у меня… Только мебели нет.
-en: 
+en: ‘He has gone to his dacha and left me his whole flat for the summer. I have the key… Only there’s no furniture.’
 
 # заголовок записи в книжке
 ru: Узел и сапоги в газете
-en: 
+en: A bundle, and boots in newspaper
 
 ru: Эрнест Павлович через пять минут вернулся с дворником.
-en: 
+en: Five minutes later Ernest Pavlovich came back with the caretaker.
 
 # говорит: Эрнест Павлович Щукин
 ru: — Ну, гардероб я не возьму, он тебе нужнее, а вот письменный стол, уж будь так добра…
-en: 
+en: ‘Well, I won’t take the wardrobe, you need it more, but the {writing desk|письменный стол} — do be so kind…’
 
 # выбор игрока
 ru: Взять один стул
-en: 
+en: Take one chair
 
 # выбор игрока
 ru: Забрать оба стула
-en: 
+en: Take both chairs
 
 # дописано для игры (не из романа)
 ru: Эрнест Павлович взялся было за оба стула, но совесть инженера взяла свое.
-en: 
+en: Ernest Pavlovich took hold of both chairs, but the engineer’s conscience {got the upper hand|взяла своё (get the upper hand — одержать верх)}.
 
 # говорит: Эрнест Павлович Щукин
 ru: И один этот стул возьмите, дворник. Я возьму один из этих двух стульев. Я думаю, что имею на это право?!
-en: 
+en: ‘And take this one chair, caretaker. I shall take one of these two chairs. I believe I have a right to that?!’
 
 ru: Эрнест Павлович связал свои вещи в большой узел, завернул сапоги в газету и повернулся к дверям.
-en: 
+en: Ernest Pavlovich tied his things up in a big bundle, wrapped his boots in newspaper and turned towards the door.
 
 # говорит: Эллочка Щукина
 ru: — У тебя вся спина белая, — сказала Эллочка граммофонным голосом.
-en: 
+en: ‘{Your whole back is white|«у тебя вся спина белая» — старый розыгрыш: человек оглядывается, а спина чистая},’ said Ellochka in a gramophone voice.
 
 # говорит: Эрнест Павлович Щукин
 ru: — До свидания, Елена.
-en: 
+en: ‘Goodbye, Yelena.’
 
 ru: Он ждал, что жена хоть в этом случае воздержится от обычных, металлических словечек.
-en: 
+en: He expected that on this occasion at least his wife would refrain from her usual metallic little words.
 
 ru: Эллочка также почувствовала всю важность минуты.
-en: 
+en: Ellochka, too, felt the full importance of the moment.
 
 ru: Она напряглась и стала искать подходящие для разлуки слова.
-en: 
+en: She {strained every nerve|напряглась (strain every nerve — напрячь все силы)} and began searching for words suitable for a parting.
 
 ru: Они быстро нашлись:
-en: 
+en: They were soon found:
 
 # выбор игрока
 ru: — Поедешь в таксо? Кр-расота!
-en: 
+en: ‘Taking a taxo? {Lo-ovely|«кр-расота!» — красота (с раскатистым «р»)}!’
 
 # крылатая фраза (кусок строки)
 ru: Поедешь в таксо? Кр-расота!
-en: 
+en: Taking a taxo? {Lo-ovely|«кр-расота!» — красота (с раскатистым «р»)}!
 
 # выбор игрока
 ru: Удержать мужа
-en: 
+en: {Hold your husband back|удержать мужа (hold back — удерживать)}
 
 # дописано для игры (не из романа)
 ru: Эллочка хотела было удержать мужа, но удерживающих слов в ее словаре не нашлось.
-en: 
+en: Ellochka wanted to {hold her husband back|удержать мужа (hold back — удерживать)}, but no words for {holding back|удерживать (hold back — удерживать)} were to be found in her vocabulary.
 
 # кнопка «дальше»
 ru: На лестницу
-en: 
+en: To the stairs
 
 ru: Инженер лавиной скатился по лестнице.
-en: 
+en: The engineer rolled down the stairs like an avalanche.
 
 # подпись места
 ru: Вечер с Фимой Собак
-en: 
+en: An evening with Fima Sobak
 
 ru: Вечер Эллочка провела с Фимой Собак.
-en: 
+en: Ellochka spent the evening with Fima Sobak.
 
 ru: Они обсуждали необычайно важное событие, грозившее опрокинуть мировую экономику.
-en: 
+en: They were discussing an extraordinarily important event that threatened to overturn the world economy.
 
 # крылатая фраза (кусок строки)
 ru: Кажется, будут носить длинное и широкое
-en: 
+en: It seems long and wide {will be worn|будут носить (wear — носить; worn — 3-я ф.)}
 
 # говорит: Фима Собак
 ru: — Кажется, будут носить длинное и широкое, — говорила Фима, по-куриному окуная голову в плечи.
-en: 
+en: ‘It seems long and wide {will be worn|будут носить (wear — носить; worn — 3-я ф.)},’ Fima was saying, dipping her head into her shoulders like a hen.
 
 # выбор игрока
 ru: — Мрак.
-en: 
+en: ‘Gloom.’
 
 # дописано для игры (не из романа)
 ru: «Подумаешь!» — хотела было ответить Эллочка, но длинное и широкое — это было серьезно.
-en: 
+en: ‘{Big deal|«подумаешь!» — эка важность! (big deal — «большое дело», с насмешкой)}!’ Ellochka was about to reply, but long and wide — that was serious.
 
 ru: И Эллочка с уважением посмотрела на Фиму Собак.
-en: 
+en: And Ellochka looked at Fima Sobak with respect.
 
 ru: Мадмуазель Собак слыла культурной девушкой: в ее словаре было около ста восьмидесяти слов.
-en: 
+en: Mademoiselle Sobak was reputed to be a cultured girl: her vocabulary contained about a hundred and eighty words.
 
 ru: При этом ей было известно одно такое слово, которое Эллочке даже не могло присниться.
-en: 
+en: Moreover, she knew one word such as Ellochka could never even have dreamt of.
 
 ru: Это было богатое слово: гомосексуализм.
-en: 
+en: It was a rich word: homosexuality.
 
 ru: Фима Собак, несомненно, была культурной девушкой.
-en: 
+en: Fima Sobak was undoubtedly a cultured girl.
 
 # дата и время
 ru: Москва · далеко за полночь
-en: 
+en: Moscow · long after midnight
 
 ru: Оживленная беседа затянулась далеко за полночь.
-en: 
+en: The lively conversation {dragged on|затянулась (drag on — тянуться, затягиваться)} until long after midnight.
 
 # дата и время
 ru: Москва · на другой день, десять часов утра
-en: 
+en: Moscow · the next day, ten o’clock in the morning
 
 # заголовок записи в книжке
 ru: Остап Бендер
 en: Ostap Bender
 
 ru: В десять часов утра великий комбинатор вошел в Варсонофьевский переулок.
-en: 
+en: At ten o’clock in the morning the great schemer entered Varsonofyevsky Lane.
 
 # заголовок записи в книжке
 ru: Беспризорный мальчик
-en: 
+en: The street urchin boy
 
 ru: Впереди бежал давешний беспризорный мальчик.
-en: 
+en: Ahead of him ran the street urchin boy from the day before.
 
 ru: Он указал дом.
-en: 
+en: He pointed out the house.
 
 # предмет для осмотра
 ru: Табличка на углу
@@ -781,366 +781,366 @@ en: The sign on the corner
 
 # говорит: Остап Бендер
 ru: — Не врешь?
-en: 
+en: ‘Not lying, are you?’
 
 # говорит: Беспризорный
 ru: — Что вы, дядя… Вот сюда, в парадное.
-en: 
+en: ‘{Honest|честно! (разг.: honest — честное слово)}, mister… This way, through the {front entrance|парадное, главный подъезд}.’
 
 # выбор игрока
 ru: Выдать мальчику рубль
-en: 
+en: Give the boy a rouble
 
 # выбор игрока
 ru: Расплатиться потом, когда дом подтвердится
-en: 
+en: Pay later, once the house is confirmed
 
 # дописано для игры (не из романа)
 ru: Остап хотел было отложить расчет, но мальчик смотрел так честно, что великий комбинатор полез в карман.
-en: 
+en: Ostap was about to {put off|отложить (put off — откладывать)} paying, but the boy looked at him so honestly that the great schemer reached into his pocket.
 
 ru: Бендер выдал мальчику честно заработанный рубль.
-en: 
+en: Bender handed the boy his honestly earned rouble.
 
 # говорит: Беспризорный
 ru: — Прибавить надо, — сказал мальчик по-извозчичьи.
-en: 
+en: ‘You ought to add a bit,’ said the boy, like a cabman.
 
 # выбор игрока
 ru: Отказать
-en: 
+en: Refuse
 
 # выбор игрока
 ru: Прибавить гривенник
-en: 
+en: Add a ten-kopeck piece
 
 # дописано для игры (не из романа)
 ru: Остап сунул было руку в карман за гривенником, но раздумал.
-en: 
+en: Ostap thrust his hand into his pocket for a ten-kopeck piece, but {thought better of it|раздумал (think better of — передумать)}.
 
 # крылатая фраза (кусок строки)
 ru: От мертвого осла уши.
-en: 
+en: {The ears off a dead donkey|«от мёртвого осла уши» — шутливое «ничего, шиш»}.
 
 # говорит: Остап Бендер
 ru: — От мертвого осла уши. Получишь у Пушкина. До свидания, дефективный.
-en: 
+en: ‘{The ears off a dead donkey|«от мёртвого осла уши» — шутливое «ничего, шиш»}. {You’ll get it from Pushkin|«получишь у Пушкина» — то есть ни у кого: Пушкин тут — «кто угодно, только не я»}. Goodbye, {defective|«дефективный» — в 1920-е так называли трудных, отсталых детей; здесь — насмешливое прозвище}.’
 
 # выбор игрока
 ru: Постучать, не думая о предлоге
-en: 
+en: Knock without thinking of a pretext
 
 # выбор игрока
 ru: Сочинить предлог: «из газового треста»
-en: 
+en: Make up a pretext: ‘from the gas trust’
 
 # дописано для игры (не из романа)
 ru: Остап начал было сочинять историю про газовый трест, но бросил: для дамочек годится только вдохновение.
-en: 
+en: Ostap began to concoct a story about the gas trust, but {gave it up|бросил (give up — бросать)}: with little ladies, only inspiration will do.
 
 # предмет для осмотра
 ru: Дверь квартиры 17
-en: 
+en: Door of flat 17
 
 ru: Остап постучал в дверь, совершенно не думая о том, под каким предлогом он войдет.
-en: 
+en: Ostap knocked at the door without giving the slightest thought to the pretext under which he would enter.
 
 # крылатая фраза (кусок строки)
 ru: Для разговоров с дамочками он предпочитал вдохновение.
-en: 
+en: For conversations with little ladies he preferred inspiration.
 
 # говорит: Эллочка Щукина
 ru: — Ого? — спросили из-за двери.
-en: 
+en: ‘Oho?’ someone asked from behind the door.
 
 # говорит: Остап Бендер
 ru: — По делу, — ответил Остап.
-en: 
+en: ‘On business,’ replied Ostap.
 
 ru: Дверь открылась.
-en: 
+en: The door opened.
 
 # кнопка «дальше»
 ru: В комнату
-en: 
+en: Into the room
 
 # дата и время
 ru: Москва · десять часов утра
-en: 
+en: Moscow · ten o’clock in the morning
 
 # крылатая фраза (кусок строки)
 ru: Существо с воображением дятла
-en: 
+en: A creature with the imagination of a woodpecker
 
 ru: Остап прошел в комнату, которая могла быть обставлена только существом с воображением дятла.
-en: 
+en: Ostap went into a room that could only have been furnished by a creature with the imagination of a woodpecker.
 
 # предмет для осмотра
 ru: Стены
-en: 
+en: Walls
 
 # заголовок записи в книжке
 ru: Кинооткрыточки, куколки и тамбовские гобелены
-en: 
+en: Film-star postcards, little dolls and Tambov tapestries
 
 ru: На стенах висели кинооткрыточки, куколки и тамбовские гобелены.
-en: 
+en: On the walls hung film-star postcards, little dolls and {Tambov tapestries|«тамбовские гобелены» — дешёвые провинциальные ковры-картинки (Тамбов — губернский город, не Париж)}.
 
 ru: На этом пестром фоне, от которого рябило в глазах, трудно было заметить маленькую хозяйку комнаты.
-en: 
+en: Against this motley background, which {made one’s eyes swim|рябило в глазах (one’s eyes swim — в глазах рябит)}, it was hard to {make out|разглядеть (make out — различить, разобрать)} the little hostess of the room.
 
 # предмет для осмотра
 ru: Халатик
-en: 
+en: Little dressing gown
 
 # заголовок записи в книжке
 ru: Мексиканский тушкан
-en: 
+en: Mexican jerboa
 
 ru: На ней был халатик, переделанный из толстовки Эрнеста Павловича и отороченный загадочным мехом.
-en: 
+en: She was wearing a little dressing gown, {made over|переделанный (make over — переделать)} from Ernest Pavlovich’s {Tolstoy blouse|«толстовка» — длинная блуза с поясом, как у Льва Толстого} and trimmed with a mysterious fur.
 
 ru: Остап сразу понял, как вести себя в светском обществе.
-en: 
+en: Ostap understood at once how to behave in {high society|светское общество, высший свет}.
 
 # выбор игрока
 ru: Зажмуриться, будто ослеплен
-en: 
+en: {Screw up your eyes|зажмуриться (screw up one’s eyes — зажмуриться, прищуриться)} as if dazzled
 
 # выбор игрока
 ru: Сразу заговорить о деле
-en: 
+en: {Get straight down to business|сразу заговорить о деле (get down to business — перейти к делу)}
 
 # дописано для игры (не из романа)
 ru: Остап раскрыл было рот, чтобы заговорить о деле, но вовремя вспомнил, что для дамочек годится только вдохновение.
-en: 
+en: Ostap opened his mouth to talk business, but remembered in time that with little ladies, only inspiration will do.
 
 ru: Он закрыл глаза и сделал шаг назад.
-en: 
+en: He closed his eyes and took a step back.
 
 # говорит: Остап Бендер
 ru: — Прекрасный мех! — воскликнул он.
-en: 
+en: ‘What splendid fur!’ he exclaimed.
 
 # говорит: Эллочка Щукина
 ru: — Шутите! — сказала Эллочка нежно. — Это мексиканский тушкан.
-en: 
+en: ‘You’re joking!’ said Ellochka tenderly. ‘It’s Mexican jerboa.’
 
 # выбор игрока
 ru: Перехвалить: «Это шанхайские барсы!»
-en: 
+en: {Praise it to the skies|перехвалить, расхвалить до небес}: ‘These are Shanghai leopards!’
 
 # выбор игрока
 ru: Согласиться: тушкан так тушкан
-en: 
+en: Agree: jerboa it is
 
 # дописано для игры (не из романа)
 ru: Остап хотел было согласиться на тушкана, но такой мех заслуживал большего.
-en: 
+en: Ostap was about to settle for jerboa, but such a fur deserved better.
 
 # говорит: Остап Бендер
 ru: — Быть этого не может. Вас обманули. Вам дали гораздо лучший мех. Это шанхайские барсы. Ну да! Барсы!
-en: 
+en: ‘That simply cannot be. You have been deceived. They gave you a far better fur. These are Shanghai leopards. Why, yes! Leopards!
 
 # говорит: Остап Бендер
 ru: Я знаю их по оттенку. Видите, как мех играет на солнце!.. Изумруд! Изумруд!
-en: 
+en: ‘I know them by the shade. Do you see how the fur shimmers in the sun!… Emerald! Emerald!’
 
 # предмет для осмотра
 ru: Коробка акварели
-en: 
+en: Box of watercolours
 
 ru: Эллочка сама красила мексиканского тушкана зеленой акварелью, и потому похвала утреннего посетителя была ей особенно приятна.
-en: 
+en: Ellochka had painted the Mexican jerboa with green watercolour herself, and so the praise of her morning visitor was particularly pleasing to her.
 
 ru: Не давая хозяйке опомниться, великий комбинатор вывалил все, что слышал когда-либо о мехах.
-en: 
+en: Without giving the hostess a moment to {collect herself|опомниться (collect oneself — прийти в себя)}, the great schemer unloaded everything he had ever heard about furs.
 
 ru: После этого заговорили о шелке, и Остап обещал подарить очаровательной хозяйке несколько сот шелковых коконов, якобы привезенных ему председателем ЦИК Узбекистана.
-en: 
+en: After that they talked of silk, and Ostap promised to present the charming hostess with several hundred silk cocoons, allegedly brought to him by the Chairman of the {Central Executive Committee|«ЦИК» — Центральный исполнительный комитет: высший орган власти союзной республики} of Uzbekistan.
 
 # говорит: Эллочка Щукина
 ru: — Вы — парниша что надо, — заметила Эллочка после первых минут знакомства.
-en: 
+en: ‘You’re {a laddie and a half|«парниша что надо» — отличный парень (… and a half — «что надо», каких мало)},’ Ellochka remarked after the first few minutes of their acquaintance.
 
 # говорит: Остап Бендер
 ru: — Вас, конечно, удивил ранний визит неизвестного мужчины?
-en: 
+en: ‘{No doubt|конечно, несомненно} you were surprised by an early visit from an unknown man?’
 
 # говорит: Остап Бендер
 ru: — Но я к вам по одному деликатному делу.
-en: 
+en: ‘But I have come to you on a certain delicate matter.’
 
 # говорит: Остап Бендер
 ru: — Вы вчера были на аукционе и произвели на меня чрезвычайное впечатление.
-en: 
+en: ‘Yesterday you were at the auction and made an extraordinary impression on me.’
 
 # говорит: Эллочка Щукина
 ru: — Хамите!
-en: 
+en: ‘Don’t be rude!’
 
 # говорит: Остап Бендер
 ru: — Помилуйте! Хамить такой очаровательной женщине бесчеловечно.
-en: 
+en: ‘Heaven forbid! To be rude to such a charming woman would be inhuman.’
 
 ru: Беседа продолжалась дальше в таком же направлении, дающем, однако, в некоторых случаях чудесные плоды.
-en: 
+en: The conversation went on {in the same vein|в таком же направлении, в том же духе (vein — жилка; тон, настрой)} — a {vein|направление, тон (беседы)} which does, however, in some cases {yield wonderful fruit|даёт чудесные плоды (yield — приносить, давать урожай)}.
 
 ru: Но комплименты Остапа раз от разу становились все водянистее и короче.
-en: 
+en: But Ostap’s compliments grew more and more watery and brief.
 
 ru: Он заметил, что второго стула в комнате не было.
-en: 
+en: He had noticed that there was no second chair in the room.
 
 ru: Пришлось нащупывать след.
-en: 
+en: He had to {feel about for the trail|нащупывать след (feel about — шарить, нащупывать)}.
 
 # выбор игрока
 ru: Расспрашивать, мешая вопросы с восточной лестью
-en: 
+en: Ask questions, mixing them with oriental flattery
 
 # выбор игрока
 ru: Спросить прямо, где второй стул
-en: 
+en: Ask straight out where the second chair is
 
 # дописано для игры (не из романа)
 ru: Остап хотел было спросить напрямик, но с дамочками напрямик не выходит.
-en: 
+en: Ostap was about to ask straight out, but with little ladies straight out {never works|не выходит, не срабатывает (work — работать; срабатывать)}.
 
 ru: Перемежая свои расспросы цветистой восточной лестью, Остап узнал о событиях, происшедших вчера в Эллочкиной жизни.
-en: 
+en: Interspersing his questions with flowery oriental flattery, Ostap learned of the events that {had taken place|произошли (take place — происходить)} in Ellochka’s life the day before.
 
 # выбор: мысль
 ru: «Новое дело…»
-en: 
+en: ‘That’s a new one…’
 
 # крылатая фраза (кусок строки)
 ru: Стулья расползаются, как тараканы
-en: 
+en: The chairs are crawling away like cockroaches
 
 ru: «Новое дело, — подумал он, — стулья расползаются, как тараканы».
-en: 
+en: ‘That’s a new one,’ he thought. ‘The chairs are crawling away like cockroaches.’
 
 # выбор игрока
 ru: Предложить денег
-en: 
+en: Offer money
 
 # выбор игрока
 ru: Разыграть любовную интригу
-en: 
+en: {Stage|разыграть, устроить (stage — ставить на сцене; устраивать)} a love intrigue
 
 # дописано для игры (не из романа)
 ru: Остап примерился было к любовной интриге, но время было дорого.
-en: 
+en: Ostap {weighed up|прикинул (weigh up — взвесить, прикинуть)} a love intrigue, but time was precious.
 
 # говорит: Остап Бендер
 ru: — Милая девушка, — неожиданно сказал Остап, — продайте мне этот стул. Он мне очень нравится.
-en: 
+en: ‘My dear girl,’ Ostap said unexpectedly, ‘sell me this chair. I like it very much.
 
 # говорит: Остап Бендер
 ru: Только вы с вашим женским чутьем могли выбрать такую художественную вещь. Продайте, девочка, а я вам дам семь рублей.
-en: 
+en: ‘Only you, with your feminine intuition, could have chosen such an artistic thing. Sell it, little girl, and I’ll give you seven roubles.’
 
 # говорит: Эллочка Щукина
 ru: — Хамите, парниша, — лукаво сказала Эллочка.
-en: 
+en: ‘Don’t be rude, laddie,’ said Ellochka slyly.
 
 # говорит: Остап Бендер
 ru: — Хо-хо, — втолковывал Остап.
-en: 
+en: ‘Ho-ho,’ Ostap explained patiently.
 
 # выбор: мысль
 ru: «С ней нужно действовать иначе…»
-en: 
+en: ‘With her one must act differently…’
 
 ru: «С ней нужно действовать иначе, — решил он, — предложим обмен».
-en: 
+en: ‘With her one must act differently,’ he decided. ‘Let’s offer an exchange.’
 
 # выбор игрока
 ru: Предложить обмен
-en: 
+en: Offer an exchange
 
 # выбор игрока
 ru: Набавить цену
-en: 
+en: Raise the price
 
 # дописано для игры (не из романа)
 ru: Остап хотел было набавить цену, но денег было мало.
-en: 
+en: Ostap was about to raise the price, but {money was short|денег было мало (be short — не хватать)}.
 
 # предмет для осмотра
 ru: Ситечко
-en: 
+en: Tea strainer
 
 # говорит: Остап Бендер
 ru: — Вы знаете, сейчас в Европе и в лучших домах Филадельфии возобновили старинную моду — разливать чай через ситечко. Необычайно эффектно и очень элегантно.
-en: 
+en: ‘You know, in Europe now, and in the best houses of Philadelphia, they have revived the old fashion of pouring tea through a strainer. Extraordinarily striking and very elegant.’
 
 ru: Эллочка насторожилась.
-en: 
+en: Ellochka {pricked up her ears|насторожилась (prick up one’s ears — навострить уши)}.
 
 # говорит: Остап Бендер
 ru: — Ко мне как раз знакомый дипломат приехал из Вены и привез в подарок. Забавная вещь.
-en: 
+en: ‘{As it happens|как раз (as it happens — так случилось, кстати)}, a diplomat I know has just come to me from Vienna and brought one as a present. An amusing thing.’
 
 # говорит: Эллочка Щукина
 ru: — Должно быть, знаменито, — заинтересовалась Эллочка.
-en: 
+en: ‘Must be {famous|«знаменито» — отлично, здорово (famous — устар. брит. «превосходный»)},’ said Ellochka, her interest aroused.
 
 # крылатая фраза (кусок строки)
 ru: Вы мне — стул, а я вам — ситечко.
-en: 
+en: You give me the chair, and I give you the tea strainer.
 
 # говорит: Остап Бендер
 ru: — Ого! Хо-хо! Давайте обменяемся. Вы мне — стул, а я вам — ситечко. Хотите?
-en: 
+en: ‘Oho! Ho-ho! Let’s swap. You give me the chair, and I give you the tea strainer. How about it?’
 
 # заголовок записи в книжке
 ru: Маленькое позолоченное ситечко
-en: 
+en: A small gilded tea strainer
 
 ru: И Остап вынул из кармана маленькое позолоченное ситечко.
-en: 
+en: And Ostap took a small gilded tea strainer out of his pocket.
 
 # крылатая фраза (кусок строки)
 ru: Солнце каталось в ситечке, как яйцо.
-en: 
+en: The sun rolled about in the tea strainer like an egg.
 
 ru: По потолку сигали зайчики.
-en: 
+en: {Patches of reflected sunlight|«солнечные зайчики» — отблески солнца (зайчики — «маленькие зайцы»)} went hopping across the ceiling.
 
 ru: Неожиданно осветился темный угол комнаты.
-en: 
+en: Unexpectedly, a dark corner of the room lit up.
 
 ru: На Эллочку вещь произвела такое же неотразимое впечатление, какое производит старая банка из-под консервов на людоеда Мумбо-Юмбо.
-en: 
+en: The object made the same irresistible impression on Ellochka as an old empty tin makes on the cannibal {Mumbo-Jumbo|«Мумбо-Юмбо» (по-английски mumbo jumbo — ещё и «тарабарщина, бессмысленный обряд»)}.
 
 ru: В таких случаях людоед кричит полным голосом, Эллочка же тихо застонала:
-en: 
+en: In such cases the cannibal {shouts|кричит (shout — кричать)} {at the top of his voice|во весь голос}, whereas Ellochka moaned softly:
 
 # выбор игрока
 ru: Тихо застонать: «Хо-хо!»
-en: 
+en: Moan softly: ‘Ho-ho!’
 
 # выбор игрока
 ru: Поторговаться
-en: 
+en: Haggle
 
 # дописано для игры (не из романа)
 ru: Эллочка хотела было поторговаться, но таких слов в ее словаре не было.
-en: 
+en: Ellochka was about to haggle, but there were no such words in her vocabulary.
 
 # выбор игрока
 ru: Взять стул и откланяться
-en: 
+en: Take the chair and {bow out|откланяться (bow out — раскланяться и уйти)}
 
 # выбор игрока
 ru: Остаться на чай через ситечко
-en: 
+en: Stay for tea poured through the strainer
 
 # дописано для игры (не из романа)
 ru: Остап примерился было остаться на чай через ситечко, но стул был важнее.
-en: 
+en: Ostap {toyed with the idea|примерился было (toy with an idea — подумывать о чём-то)} of staying for tea poured through the strainer, but the chair mattered more.
 
 ru: Не дав ей опомниться, Остап положил ситечко на стол, взял стул и, узнав у очаровательной женщины адрес мужа, галантно раскланялся.
-en: 
+en: Without giving her a moment to {collect herself|опомниться (collect oneself — прийти в себя)}, Ostap put the tea strainer on the table, took the chair and, having learnt her husband’s address from the charming woman, bowed gallantly and {took his leave|откланялся (take one’s leave — попрощаться)}.
