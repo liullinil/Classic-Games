@@ -7,7 +7,7 @@ en: {Lena Events Street|улица Ленских событий — в памя
 
 # дата и время
 ru: Вторник, 26 апреля 1927 года · день
-en: Tuesday, 26 April 1927 · afternoon
+en: Tuesday, 26 April 1927 · day
 
 ru: В то время как Остап осматривал 2-й дом Старсобеса,
 en: While Ostap was inspecting {Stargorod Social Security Home No. 2|«2-й дом Старсобеса» — второй дом старгородского собеса (отдела социального обеспечения): богадельня для старушек},
@@ -55,7 +55,7 @@ ru: Мокрые объявления
 en: Wet Notices
 
 ru: На сырых телеграфных столбах ежились мокрые объявления с расплывшимися буквами: «Обучаю игре на гитаре по цифровой системе» и «Даю уроки обществоведения для готовящихся в народную консерваторию».
-en: On the damp telegraph poles, wet notices whose letters had run huddled and shivered: ‘I teach the guitar {by the numerical system|«по цифровой системе» — по цифрам вместо нот}’ and ‘I give lessons in social studies to those preparing for the {People’s Conservatoire|«народная консерватория» — общедоступная музыкальная школа для взрослых}’.
+en: On the damp telegraph poles wet notices huddled and shivered, their letters smudged and running: ‘I teach the guitar {by the numerical system|«по цифровой системе» — по цифрам вместо нот}’ and ‘I give lessons in social studies to those preparing for the {People’s Conservatoire|«народная консерватория» — общедоступная музыкальная школа для взрослых}’.
 
 # заголовок записи в книжке
 ru: Взвод красноармейцев
@@ -84,7 +84,7 @@ ru: Под ноги Ипполит Матвеевич глядел недолг�
 en: Ippolit Matveyevich did not look at his feet for long: his native town drew his gaze of its own accord.
 
 ru: Ипполит Матвеевич шел, с интересом посматривая на встречных и поперечных прохожих.
-en: Ippolit Matveyevich walked on, glancing with interest at {all and sundry|«встречные и поперечные» — все подряд (букв. «идущие навстречу и поперёк»)} among the passers-by.
+en: Ippolit Matveyevich walked on, glancing with interest at the passers-by, {all and sundry|«встречные и поперечные» — все подряд (букв. «идущие навстречу и поперёк»)}.
 
 ru: Он, который прожил в России всю жизнь и революцию, видел, как ломался, перелицовывался и менялся быт.
 en: He, who had lived in Russia all his life and through the revolution, had seen everyday life being broken, {turned inside out|«перелицовывался» — перешивался наизнанку, как старое пальто (turn inside out — вывернуть наизнанку)} and changed.
@@ -262,10 +262,10 @@ ru: Незнакомец с добрым лицом
 en: The Stranger with a Kind Face
 
 ru: Прямо на него шел незнакомый гражданин с добрым лицом, держа на весу, как виолончель, стул.
-en: Straight towards him came an unknown citizen with a kind face, holding a chair off the ground in front of him like a cello.
+en: Straight towards him came an unknown citizen with a kind face, holding a chair off the ground, like a cello.
 
 ru: Ипполит Матвеевич, которым неожиданно овладела икота, всмотрелся и сразу узнал свой стул.
-en: Ippolit Matveyevich, who had suddenly been seized by hiccups, peered hard and at once recognised his own chair.
+en: Ippolit Matveyevich, who had suddenly been seized with hiccups, peered hard and at once recognised his own chair.
 
 # заголовок записи в книжке
 ru: Стул из богадельни
@@ -283,7 +283,7 @@ en: Knife-Grinder
 
 # говорит: Точильщик
 ru: — Точить ножи, ножницы, бритвы править! — закричал вблизи баритональный бас.
-en: ‘Knives, scissors to grind, {razors to set|«бритвы править» — точить бритвы (set a razor — навести бритву)}!’ a baritone bass bawled close by.
+en: ‘Knives and scissors to grind, {razors to set|«бритвы править» — точить бритвы (set a razor — навести бритву)}!’ a baritone bass bawled close by.
 
 ru: И сейчас же донеслось тонкое эхо:
 en: And at once a thin echo came floating back:
@@ -455,7 +455,7 @@ ru: — Ка-ра-ул! — еле слышно воскликнул незна�
 en: ‘{He-e-elp|«Ка-ра-ул!» — старинный крик о помощи (караул — стража), растянутый по слогам}!’ the stranger cried, barely audibly.
 
 ru: И так как руки у обоих были заняты стулом, они стали пинать друг друга ногами.
-en: And since both of them had their hands taken up with the chair, they began kicking each other.
+en: And since both of them {had their hands full|«руки были заняты» (have one’s hands full — руки заняты; быть занятым по горло)} with the chair, they began kicking each other.
 
 # предмет для осмотра
 ru: Сапоги незнакомца
@@ -558,7 +558,7 @@ ru: Объясняться с духовной особой Ипполит Ма�
 en: Ippolit Matveyevich considered it beneath his dignity to {have it out|объясняться, выяснять отношения (have it out with — объясниться начистоту)} with a {man of the cloth|«духовная особа» — священник (cloth — сукно; здесь — облачение духовенства)}.
 
 ru: Он окатил отца Федора взглядом необыкновенного благородства и, взяв под мышку стул, повернулся, чтобы уйти.
-en: He {drenched|«окатил» — облил (окатить взглядом — смерить взглядом)} Father Fyodor in a look of extraordinary nobility and, tucking the chair under his arm, turned to go.
+en: He {drenched|«окатил» — облил (окатить взглядом — смерить взглядом)} Father Fyodor with a look of extraordinary nobility and, tucking the chair under his arm, turned to go.
 
 ru: Но отец Федор, уже оправившийся от смущения, не дал Воробьянинову такой легкой победы.
 en: But Father Fyodor, who had already recovered from his confusion, would not allow Vorobyaninov so easy a victory.
@@ -912,7 +912,7 @@ en: Once it was the camels did this thing, / Once the {Bo-to-cu-dos|«ба-та-
 
 # говорит: Остап Бендер
 ru: — Ну, как жилотдел? — спросил он деловито и сейчас же добавил: — Подождите, не рассказывайте, вы слишком взволнованы, прохладитесь.
-en: ‘Well, how about the housing department?’ he asked in a businesslike way, and immediately added: ‘Wait, don’t tell me, you’re too agitated — {cool off|«прохладитесь» — остыньте, успокойтесь (cool off — остыть)}.’
+en: ‘Well, what about the housing department?’ he asked in a businesslike way, and immediately added: ‘Wait, don’t tell me, you’re too agitated — {cool off|«прохладитесь» — остыньте, успокойтесь (cool off — остыть)}.’
 
 # выбор игрока
 ru: Выдать чистильщику семь копеек
