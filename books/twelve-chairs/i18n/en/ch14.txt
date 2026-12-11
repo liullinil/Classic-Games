@@ -1520,7 +1520,7 @@ en: Polesov was shouting ‘{Help|«Караул!» — крик о помощи
 
 # подпись места · заголовок записи в книжке
 ru: Старгородский вокзал
-en: Stargorod Station
+en: Stargorod station
 
 # выбор игрока
 ru: Переждать в уборной

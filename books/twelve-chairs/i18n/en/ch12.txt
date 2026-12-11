@@ -34,7 +34,7 @@ en: The sky was full of little dumplings of cloud,
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Мусорный ящик
-en: The dustbin
+en: Dustbin
 
 ru: из мусорного ящика несло запахом фиалки и супа пейзан.
 en: and from the dustbin came a smell of violets and {soupe paysanne|«суп пейзан» (франц. soupe paysanne) — крестьянский суп}.
@@ -97,7 +97,7 @@ en: and Viktor Mikhailovich Polesov, who had arrived at the scene of the acciden
 
 # заголовок записи в книжке
 ru: Номер за рубль восемьдесят
-en: A room at one rouble eighty
+en: The room at one rouble eighty
 
 ru: В номере, обставленном с деловой роскошью (две кровати и ночной столик),
 en: In the room, which was furnished with businesslike luxury (two beds and a bedside table),
@@ -348,7 +348,7 @@ en: Buying old things? Chairs? {Innards|«потроха» — внутренн�
 
 # предмет для осмотра
 ru: Стул
-en: The chair
+en: Chair
 
 # говорит: Остап Бендер
 ru: — Покупаете старые вещи? — спросил Остап грозно. — Стулья? Потроха? Коробочки от ваксы?
@@ -516,7 +516,7 @@ en: ran out into the corridor, lowered the pencil into the {keyhole embrasure|«
 
 # предмет для осмотра
 ru: Ордера
-en: The orders
+en: Orders
 
 ru: Друзья вытащили на свет зеленые корешки ордеров и принялись их тщательно изучать.
 en: The friends brought out the green counterfoils of the orders and set about studying them carefully.
