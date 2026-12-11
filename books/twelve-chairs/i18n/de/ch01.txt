@@ -196,7 +196,7 @@ ru: Пятница, 15 апреля 1927 года · утро
 de: Freitag, 15. April 1927 · Morgen
 
 ru: По утрам, выпив из морозного, с жилкой, стакана свою порцию горячего молока, поданного Клавдией Ивановной, он выходил из полутемного домика на просторную, полную диковинного весеннего света улицу имени товарища Губернского.
-de: Morgens, nachdem er aus dem bereiften Glas mit dem Äderchen seine Portion heißer Milch getrunken hatte, die ihm Klawdija Iwanowna reichte, trat er aus dem halbdunklen Häuschen auf die weite, von wundersamem Frühlingslicht erfüllte Genosse-Gubernski-Straße.
+de: Morgens, nachdem er aus dem Eisblumenglas mit dem Äderchen seine Portion heißer Milch getrunken hatte, die ihm Klawdija Iwanowna reichte, trat er aus dem halbdunklen Häuschen auf die weite, von wundersamem Frühlingslicht erfüllte Genosse-Gubernski-Straße.
 
 ru: Это была приятнейшая из улиц, какие встречаются в уездных городах.
 de: Es war die angenehmste aller Straßen, die man in Kreisstädten antrifft.
@@ -249,7 +249,7 @@ ru: Хотя похоронных депо было множество, но к�
 de: Obwohl es eine Menge Bestattungsdepots gab, war ihre Kundschaft doch nicht wohlhabend.
 
 ru: «Милости просим» лопнуло еще за три года до того, как Ипполит Матвеевич осел в городе N, а мастер Безенчук пил горькую и даже однажды пытался заложить в ломбарде свой лучший выставочный гроб.
-de: „{Herzlich willkommen|«Милости просим» — «добро пожаловать»: так называлась погребальная контора}“ war schon drei Jahre, bevor sich Ippolit Matwejewitsch in der Stadt N niederließ, {pleitegegangen|«лопнуло» — разорилось (pleitegehen — обанкротиться)}, und Meister Besentschuk {trank wie ein Loch|«пил горькую» — пил запоем} und hatte sogar einmal versucht, seinen besten Ausstellungssarg im Pfandhaus zu versetzen.
+de: „{Herzlich willkommen|«Милости просим» — «добро пожаловать»: так называлась погребальная контора}“ war schon drei Jahre, bevor sich Ippolit Matwejewitsch in der Stadt N niederließ, {pleitegegangen|«лопнуло» — разорилось (pleitegehen — обанкротиться)}, und Meister Besentschuk {soff wie ein Loch|«пил горькую» — пил запоем (saufen wie ein Loch — пить как сапожник)} und hatte sogar einmal versucht, seinen besten Ausstellungssarg im Pfandhaus zu versetzen.
 
 # кнопка «дальше»
 ru: Идти на службу
@@ -360,7 +360,7 @@ ru: Люди в городе N умирали редко, и Ипполит Ма
 de: Die Menschen in der Stadt N starben selten, und Ippolit Matwejewitsch wusste das besser als irgendwer sonst, denn er diente im Standesamt, wo er dem {Tisch|«стол» — здесь отдел учреждения; по-немецки так говорят только в шутку, обычно Abteilung} für die Registrierung von Sterbefällen und Eheschließungen vorstand.
 
 ru: Все эти разговоры задержали Ипполита Матвеевича в пути, и он, против обыкновения, пришел на службу тогда, когда часы, висевшие над лозунгом «Сделал свое дело — и уходи», показывали пять минут десятого.
-de: All diese Gespräche hatten Ippolit Matwejewitsch unterwegs aufgehalten, und er erschien entgegen seiner Gewohnheit erst zum Dienst, als die Uhr, die über der Losung „{Sache erledigt – und geh|«Сделал свое дело — и уходи»: лозунг, чтобы посетители не задерживались}“ hing, fünf nach neun zeigte.
+de: All diese Gespräche hatten Ippolit Matwejewitsch unterwegs aufgehalten, und er erschien entgegen seiner Gewohnheit erst dann zum Dienst, als die Uhr, die über der Losung „{Sache erledigt – und geh|«Сделал свое дело — и уходи»: лозунг, чтобы посетители не задерживались}“ hing, fünf nach neun zeigte.
 
 ru: Ипполита Матвеевича за большой рост, а особенно за усы, прозвали в учреждении Мацистом, хотя у настоящего Мациста никаких усов не было.
 de: Wegen seiner Größe und besonders wegen des Schnurrbarts nannte man Ippolit Matwejewitsch im Amt {Maciste|Мацист (Мачисте) — силач-великан итальянского немого кино}, obwohl der echte Maciste überhaupt keinen Schnurrbart hatte.
@@ -582,7 +582,7 @@ ru: Служебный день подходил к концу. На сосед�
 de: Die Dienstzeit ging zu Ende. Auf dem benachbarten, gelb und weiß gestrichenen Glockenturm begann man {aus Leibeskräften|что есть мочи} die Glocken zu läuten. Die Scheiben zitterten.
 
 ru: С колокольни посыпались галки, помитинговали над площадью и унеслись. Вечернее небо леденело над опустевшей площадью.
-de: Vom Glockenturm rieselten Dohlen, veranstalteten über dem Platz eine kleine {Kundgebung|митинг (в подлиннике «помитинговали» — пошумели, как на митинге)} und entschwanden. Der Abendhimmel vereiste über dem verödeten Platz.
+de: Vom Glockenturm stoben Dohlen, veranstalteten über dem Platz eine kleine {Kundgebung|митинг (в подлиннике «помитинговали» — пошумели, как на митинге)} und entschwanden. Der Abendhimmel vereiste über dem verödeten Platz.
 
 ru: Ипполиту Матвеевичу пора было уходить. Все, что имело родиться в этот день, родилось и было записано в толстые книги. Все желающие повенчаться были повенчаны и тоже записаны в толстые книги.
 de: Für Ippolit Matwejewitsch war es Zeit zu gehen. Alles, was an diesem Tag geboren werden sollte, war geboren und in die dicken Bücher eingetragen. Alle, die sich trauen lassen wollten, waren getraut und ebenfalls in die dicken Bücher eingetragen.
