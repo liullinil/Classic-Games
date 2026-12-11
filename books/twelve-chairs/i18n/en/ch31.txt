@@ -109,7 +109,7 @@ ru: Пароход «Скрябин», заарендованный Нарком
 en: The steamer ‘Skryabin’, chartered by the People’s Commissariat of Finance, was to make a voyage from Nizhny to Tsaritsyn, stopping at every pier and {holding|проводя (hold — и «держать», и «проводить»: hold a meeting — проводить собрание)} {the draw of a lottery loan|«тираж выигрышного займа» — розыгрыш выигрышей по облигациям государственного займа}.
 
 ru: Для этого из Москвы выехало целое учреждение: тиражная комиссия, канцелярия, духовой оркестр, кинооператор, корреспонденты центральных газет и театр Колумба.
-en: For this purpose a whole institution had {set out|выехало (set out — отправиться в путь)} from Moscow: the {draw commission|тиражная комиссия — проводит розыгрыш займа}, an office staff, a brass band, a cameraman, correspondents of the central newspapers and the Columbus Theatre.
+en: For this purpose a whole institution had {set out|выехало (set out — отправиться в путь)} from Moscow: the {draw commission|тиражная комиссия — проводит розыгрыш займа}, office staff, a brass band, a cameraman, correspondents of the central newspapers and the Columbus Theatre.
 
 ru: Театру предстояло в пути показывать пьесы, в которых популяризовалась идея госзаймов.
 en: On the way the theatre was to {put on|ставить, показывать (put on a play — поставить пьесу)} plays which popularised the idea of state loans.
@@ -256,7 +256,7 @@ ru: Ипполит Матвеевич остался было возле Ост�
 en: For a moment Ippolit Matveyevich stayed close to Ostap, but the chairs were standing so very near.
 
 ru: В общей свалке Ипполит Матвеевич пробрался к стульям и, будучи вне себя, поволок было один стул в сторонку.
-en: In the general scramble Ippolit Matveyevich pushed through to the chairs and, {beside himself|вне себя}, had begun to drag one of them off to the side.
+en: In the general scramble Ippolit Matveyevich pushed through to the chairs and, {beside himself|вне себя}, started to drag one of them aside.
 
 # выбор игрока
 ru: Остановить Кису
@@ -272,11 +272,11 @@ en: Ostap had already {taken hold of|взялся за (take hold of — ухв�
 
 # крылатая фраза (кусок строки)
 ru: Один стул возьмем, а остальные пропадут для нас навсегда.
-en: We take one chair, and the rest are lost to us {for ever|навсегда}.
+en: We’ll take one chair, and the rest will be lost to us {for ever|навсегда}.
 
 # говорит: Остап Бендер
 ru: — Бросьте стул! — завопил Бендер. — Вы что, с ума спятили? Один стул возьмем, а остальные пропадут для нас навсегда.
-en: ‘{Drop|брось(те)} that chair!’ yelled Bender. ‘Have you {gone off your head|с ума спятили (go off one’s head — свихнуться)}? We take one chair, and the rest are lost to us {for ever|навсегда}.
+en: ‘{Drop|брось(те)} that chair!’ yelled Bender. ‘Have you {gone off your head|с ума спятили (go off one’s head — свихнуться)}? We’ll take one chair, and the rest will be lost to us {for ever|навсегда}.
 
 # говорит: Остап Бендер
 ru: Подумали бы лучше о том, как попасть на пароход.
