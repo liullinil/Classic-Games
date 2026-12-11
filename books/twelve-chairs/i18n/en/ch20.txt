@@ -3,150 +3,150 @@
 
 # подпись места · заголовок записи в книжке
 ru: Станция Попасная
-en: 
+en: Popasnaya Station
 
 # дата и время
 ru: Донецкие дороги · лето
-en: 
+en: The {Donets Railways|«Донецкие дороги» — Донецкие железные дороги (в Донбассе)} · summer
 
 ru: Позвольте, а где же отец Федор?
-en: 
+en: Excuse me, but where is Father Fyodor?
 
 ru: Где стриженый священник церкви Фрола и Лавра?
-en: 
+en: Where is the shorn priest of the Church of Florus and Laurus?
 
 # заголовок записи в книжке
 ru: Инженер Брунс
-en: 
+en: Engineer Bruns
 
 ru: Он, кажется, собирался пойти на Виноградную улицу, в дом № 34, к гражданину Брунсу?
-en: 
+en: He was about to go, I believe, to Vinogradnaya Street, to house {No.|№ — номер} 34, to see Citizen Bruns?
 
 ru: Где же этот кладоискатель в образе ангела и заклятый враг Ипполита Матвеевича Воробьянинова, дежурящего ныне в темном коридоре у несгораемого шкафа?
-en: 
+en: Where, then, is this {treasure-hunter|кладоискатель} in the guise of an angel, this sworn enemy of Ippolit Matveyevich Vorobyaninov, who is at this moment keeping watch in a dark corridor beside a fireproof safe?
 
 # заголовок записи в книжке
 ru: Отец Федор
 en: Father Fyodor
 
 ru: Исчез отец Федор.
-en: 
+en: Father Fyodor has vanished.
 
 ru: Завертела его нелегкая.
-en: 
+en: {Old Nick|«нелёгкая» — иносказательно о нечистой силе, о чёрте (Old Nick — шутл. «старина Ник», чёрт)} has set him spinning.
 
 ru: Говорят, что видели его на станции Попасная, Донецких дорог.
-en: 
+en: They say he was seen at Popasnaya Station, on the {Donets Railways|«Донецкие дороги» — Донецкие железные дороги (в Донбассе)}.
 
 # предмет для осмотра
 ru: Будка «Кипяток»
-en: 
+en: ‘{Boiling Water|«Кипяток» — на станциях стояла будка, где пассажиры набирали кипяток для чая}’ booth
 
 # выбор игрока
 ru: Бежать с чайником к поезду
-en: 
+en: Run to the train with the kettle
 
 # выбор игрока
 ru: Напиться кипятку тут же, у будки
-en: 
+en: Drink some boiling water right there at the booth
 
 # дописано для игры (не из романа)
 ru: Отец Федор хотел было напиться кипятку тут же, у будки, но колокол уже звонил третий раз.
-en: 
+en: Father Fyodor was about to drink some boiling water right there at the booth, but the bell was already ringing {for the third time|третий звонок — сигнал к отправлению поезда}.
 
 ru: Бежал он по перрону с чайником кипятку…
-en: 
+en: He was running along the platform with a kettle of boiling water…
 
 # крылатая фраза (кусок строки)
 ru: Взалкал отец Федор. Захотелось ему богатства.
-en: 
+en: Father Fyodor {hungered|«взалкал» — возжаждал (церковнослав. «алкать» — голодать, жаждать)}. He began to crave riches.
 
 ru: Понесло его по России за гарнитуром генеральши Поповой, в котором, надо признаться, ни черта нет.
-en: 
+en: He was swept off across Russia in pursuit of Madame Popova’s suite, in which, it must be admitted, there is not a damned thing.
 
 # крылатая фраза (кусок строки)
 ru: Едет отец по России. Только письма жене пишет.
-en: 
+en: On goes the father across Russia. All he does is write letters to his wife.
 
 # заголовок записи в книжке
 ru: Харьков
-en: 
+en: Kharkov
 
 # подпись места · заголовок записи в книжке
 ru: Письмо отца Федора
-en: 
+en: Father Fyodor’s letter
 
 # дата и время
 ru: Харьков · вокзал
-en: 
+en: Kharkov · the station
 
 # вывеска/табличка: строки через « / »
 ru: Письмо отца Федора, / писанное им в Харькове, на вокзале, / своей жене в уездный город N
-en: 
+en: A letter from Father Fyodor, / written by him in Kharkov, at the station, / to his wife in the district town of N
 
 # предмет для осмотра
 ru: Лист письма
-en: 
+en: A sheet of the letter
 
 # говорит: Отец Федор
 ru: Голубушка моя, Катерина Александровна!
-en: 
+en: {My dove|«Голубушка моя» — ласковое обращение (от «голубка»)}, Katerina Alexandrovna!
 
 # говорит: Отец Федор
 ru: Весьма перед тобою виноват. Бросил тебя, бедную, одну в такое время.
-en: 
+en: I am greatly at fault before you. I left you, my poor dear, all alone at such a time.
 
 # говорит: Отец Федор
 ru: Должен тебе все рассказать. Ты меня поймешь и, можно надеяться, согласишься.
-en: 
+en: I must tell you everything. You will understand me and, I may hope, agree with me.
 
 # говорит: Отец Федор
 ru: Ни в какие живоцерковцы я, конечно, не пошел и идти не думал, и боже меня от этого упаси.
-en: 
+en: Of course I have not {gone over to|перешёл к (go over to — перейти на сторону)} any {Living Churchmen|«живоцерковцы» — сторонники «Живой церкви», одной из групп обновленцев в православии 1920-х годов}, nor did I ever think of going, and God preserve me from it.
 
 # говорит: Отец Федор
 ru: Теперь читай внимательно. Мы скоро заживем иначе.
-en: 
+en: Now read carefully. Soon we shall be living quite differently.
 
 # заголовок записи в книжке
 ru: Свечной заводик
-en: 
+en: The little candle factory
 
 # крылатая фраза (кусок строки)
 ru: Помнишь, я тебе говорил про свечной заводик.
-en: 
+en: You remember I told you about the little candle factory.
 
 # говорит: Отец Федор
 ru: Будет он у нас, и еще кое-что, может быть, будет.
-en: 
+en: We shall have it, and perhaps something else besides.
 
 # говорит: Отец Федор
 ru: И не придется уже тебе самой обеды варить да еще столовников держать.
-en: 
+en: And you will no longer have to cook the dinners yourself and keep {paying diners|«столовники» — посторонние, которые за плату обедают у вас дома} {into the bargain|вдобавок, в придачу}.
 
 # говорит: Отец Федор
 ru: В Самару поедем и наймем прислугу.
-en: 
+en: We shall go to Samara and hire a servant.
 
 # выбор игрока
 ru: Открыть жене тайну клада
-en: 
+en: Reveal the secret of the treasure to your wife
 
 # выбор игрока
 ru: Не писать о кладе: мало ли кто прочтет
-en: 
+en: Don’t write about the treasure: you never know who might read it
 
 # дописано для игры (не из романа)
 ru: Отец Федор занес было перо, чтобы зачеркнуть про клад, — но кому же и открыться, как не жене?
-en: 
+en: Father Fyodor raised his pen to strike out the part about the treasure — but whom should a man confide in, if not his wife?
 
 # говорит: Отец Федор
 ru: Тут дело такое, но ты его держи в большом секрете, никому, даже Марье Ивановне, не говори.
-en: 
+en: This is how matters stand, but you must keep it a great secret and tell no one, not even Marya Ivanovna.
 
 # говорит: Отец Федор
 ru: Я ищу клад.
-en: 
+en: I am looking for treasure.
 
 # заголовок записи в книжке
 ru: Клавдия Ивановна Петухова
@@ -154,35 +154,35 @@ en: Klavdia Ivanovna Petukhova
 
 # говорит: Отец Федор
 ru: Помнишь покойную Клавдию Ивановну Петухову, воробьяниновскую тещу?
-en: 
+en: You remember the late Klavdia Ivanovna Petukhova, Vorobyaninov’s {mother-in-law|тёща (мать жены)}?
 
 # говорит: Отец Федор
 ru: Перед смертью Клавдия Ивановна открылась мне, что в ее доме, в Старгороде,
-en: 
+en: Before she died, Klavdia Ivanovna confided to me that in her house in Stargorod,
 
 # предмет для осмотра
 ru: Двенадцать стульев
-en: 
+en: Twelve chairs
 
 # говорит: Отец Федор
 ru: в одном из гостиных стульев (их всего двенадцать) запрятаны ее брильянты.
-en: 
+en: in one of the {drawing-room|гостиный (drawing room — гостиная)} chairs (there are twelve of them altogether), her diamonds are hidden away.
 
 # говорит: Отец Федор
 ru: Ты, Катенька, не подумай, что я вор какой-нибудь.
-en: 
+en: Now don’t you think, Katenka, that I am some sort of thief.
 
 # говорит: Отец Федор
 ru: Эти брильянты она завещала мне и велела их стеречь от Ипполита Матвеевича, ее давнишнего мучителя.
-en: 
+en: She bequeathed these diamonds to me and told me to guard them from Ippolit Matveyevich, her tormentor of many years.
 
 # говорит: Отец Федор
 ru: Вот почему я тебя, бедную, бросил так неожиданно.
-en: 
+en: That is why I left you, my poor dear, so unexpectedly.
 
 # говорит: Отец Федор
 ru: Ты уж меня не виновать.
-en: 
+en: So {don’t you go blaming me|«не виновать» — просторечное «не вини»}.
 
 # заголовок записи в книжке
 ru: Ипполит Матвеевич Воробьянинов
@@ -190,11 +190,11 @@ en: Ippolit Matveyevich Vorobyaninov
 
 # говорит: Отец Федор
 ru: Приехал я в Старгород, и представь себе — этот старый женолюб тоже там очутился.
-en: 
+en: I arrived in Stargorod and, just imagine — that old philanderer had turned up there too.
 
 # говорит: Отец Федор
 ru: Узнал как-то. Видно, старуху перед смертью пытал. Ужасный человек!
-en: 
+en: He found out somehow. He must have tortured the old woman before she died. A terrible man!
 
 # заголовок записи в книжке
 ru: Остап Бендер
@@ -202,75 +202,75 @@ en: Ostap Bender
 
 # говорит: Отец Федор
 ru: И с ним ездит какой-то уголовный преступник, — нанял себе бандита.
-en: 
+en: And some common criminal or other is travelling about with him — he has hired himself a bandit.
 
 # говорит: Отец Федор
 ru: Они на меня прямо набросились, сжить со свету хотели.
-en: 
+en: They simply flew at me; they wanted to {hound me into my grave|«сжить со свету» — довести до могилы, извести}.
 
 # крылатая фраза (кусок строки)
 ru: Мне пальца в рот не клади
-en: 
+en: {I’m nobody’s fool|«мне пальца в рот не клади» — меня не проведёшь (сунешь палец в рот — откушу)}
 
 # говорит: Отец Федор
 ru: Да я не такой, мне пальца в рот не клади, не дался.
-en: 
+en: But I’m not that sort — {I’m nobody’s fool|«мне пальца в рот не клади» — меня не проведёшь (сунешь палец в рот — откушу)} — I didn’t give in.
 
 # говорит: Отец Федор
 ru: Сперва я попал на ложный путь.
-en: 
+en: At first I got onto the wrong track.
 
 # говорит: Отец Федор
 ru: Один стул только нашел в воробьяниновском доме (там ныне богоугодное заведение); несу я мою мебель к себе в номера «Сорбонна», и вдруг из-за угла с рыканьем человек на меня лезет, как лев, набросился и схватился за стул.
-en: 
+en: I found only one chair in the Vorobyaninov house (there is a {charitable institution|«богоугодное заведение» — старинное название приюта для бедных и стариков, богадельни (букв. «угодное Богу»)} there now); I am carrying my furniture home to the Sorbonne rooms when suddenly, from round the corner, a man comes at me with a roar, like a lion, falls upon me and seizes hold of the chair.
 
 # говорит: Отец Федор
 ru: Чуть до драки не дошло. Осрамить меня хотели.
-en: 
+en: It very nearly {came to blows|дошло до драки (come to blows — подраться)}. They wanted to disgrace me.
 
 # говорит: Отец Федор
 ru: Потом я пригляделся, смотрю — Воробьянинов.
-en: 
+en: Then I took a closer look, and what do I see — Vorobyaninov.
 
 # говорит: Отец Федор
 ru: Побрился, представь себе, и голову оголил, аферист, позорится на старости лет.
-en: 
+en: He has shaved, just imagine, and bared his head, the swindler — disgracing himself in his old age.
 
 # говорит: Отец Федор
 ru: Разломали мы стул — ничего там нету.
-en: 
+en: We broke the chair apart — and there was nothing in it.
 
 # говорит: Отец Федор
 ru: Это потом я понял, что на ложный путь попал. А в то время очень огорчался.
-en: 
+en: It was only later that I realised I had got onto the wrong track. But at the time I was very much upset.
 
 # выбор игрока
 ru: Описать, как отчитал «развратника»
-en: 
+en: Describe how you {told off|отчитал (tell off — отругать, сделать выговор)} the ‘libertine’
 
 # выбор игрока
 ru: Не писать про ссору: стыдно
-en: 
+en: Don’t write about the quarrel: it’s shameful
 
 # дописано для игры (не из романа)
 ru: Отец Федор хотел было умолчать о ссоре, но обида взяла свое, и перо побежало дальше.
-en: 
+en: Father Fyodor was going to say nothing about the quarrel, but his sense of injury {got the upper hand|взяла своё (get the upper hand — взять верх)}, and the pen ran on.
 
 # говорит: Отец Федор
 ru: Стало мне обидно, и я этому развратнику всю правду в лицо выложил.
-en: 
+en: I felt hurt, and I told that libertine the whole truth to his face.
 
 # говорит: Отец Федор
 ru: «Какой, говорю, срам на старости лет, какая, говорю, дикость в России теперь настала: чтобы предводитель дворянства на священнослужителя, аки лев, бросался и за беспартийность упрекал!
-en: 
+en: ‘What a disgrace, I say, at your age; what savagery, I say, has now come upon Russia: that a Marshal of the Nobility should fling himself upon a clergyman {like unto a lion|«аки лев» — «как лев» по-церковнославянски (like unto — книжн., библ. «подобно»)} and reproach him for being non-Party!
 
 # говорит: Отец Федор
 ru: Вы, говорю, низкий человек, мучитель Клавдии Ивановны и охотник за чужим добром, которое теперь государственное, а не его».
-en: 
+en: ‘You, I say, are a base man, the tormentor of Klavdia Ivanovna and a hunter after other people’s goods, which now belong to the state and not to him.’
 
 # говорит: Отец Федор
 ru: Стыдно ему стало, и он ушел от меня прочь, в публичный дом, должно быть.
-en: 
+en: He felt ashamed and went away from me — to a {house of ill repute|«публичный дом» (house of ill repute — «дом дурной славы»)}, I expect.
 
 # заголовок записи в книжке
 ru: Варфоломеич
@@ -278,123 +278,123 @@ en: Varfolomeich
 
 # говорит: Отец Федор
 ru: А я пошел к себе в номера «Сорбонна» и стал обдумывать дальнейший план.
-en: 
+en: And I went home to the Sorbonne rooms and set about thinking out my next plan.
 
 # говорит: Отец Федор
 ru: И сообразил я то, что дураку этому бритому никогда бы в голову не пришло: я решил найти человека, который распределял реквизированную мебель.
-en: 
+en: And I {hit upon|додумался до (hit upon — напасть на мысль)} something that would never have entered that shaven fool’s head: I decided to find the man who had distributed the requisitioned furniture.
 
 # говорит: Отец Федор
 ru: Представь себе, Катенька, недаром я на юридическом факультете обучался — пошло на пользу.
-en: 
+en: Just imagine, Katenka, it was not for nothing that I studied at the law faculty — it has {stood me in good stead|пошло на пользу, пригодилось}.
 
 # говорит: Отец Федор
 ru: Нашел я этого человека. На другой же день нашел.
-en: 
+en: I found that man. I found him the very next day.
 
 # говорит: Отец Федор
 ru: Варфоломеич — очень порядочный старичок.
-en: 
+en: Varfolomeich is a very decent little old man.
 
 # говорит: Отец Федор
 ru: Живет себе со старухой бабушкой, тяжелым трудом хлеб добывает.
-en: 
+en: He lives quietly with his old granny and earns his bread by hard toil.
 
 # говорит: Отец Федор
 ru: Он мне все документы дал.
-en: 
+en: He gave me all the documents.
 
 # говорит: Отец Федор
 ru: Пришлось, правда, вознаградить за такую услугу.
-en: 
+en: True, I had to reward him for such a service.
 
 # говорит: Отец Федор
 ru: Остался без денег (но об этом после).
-en: 
+en: I am left without money (but more of that later).
 
 # говорит: Отец Федор
 ru: Оказалось, что все двенадцать гостиных стульев из воробьяниновского дома попали к инженеру Брунсу, на Виноградную улицу, дом № 34.
-en: 
+en: It turned out that all twelve {drawing-room|гостиный (drawing room — гостиная)} chairs from the Vorobyaninov house had gone to Engineer Bruns, Vinogradnaya Street, house {No.|№ — номер} 34.
 
 # говорит: Отец Федор
 ru: Заметь, что все стулья попали к одному человеку, чего я никак не ожидал (боялся, что стулья попадут в разные места).
-en: 
+en: Note that all the chairs went to one man, which I had by no means expected (I was afraid the chairs would have ended up in different places).
 
 # говорит: Отец Федор
 ru: Я очень этому обрадовался.
-en: 
+en: I was very glad of it.
 
 # говорит: Отец Федор
 ru: Тут как раз в «Сорбонне» я снова встретился с мерзавцем Воробьяниновым.
-en: 
+en: Just then, at the ‘Sorbonne’, I ran into that scoundrel Vorobyaninov again.
 
 # говорит: Отец Федор
 ru: Я хорошенько отчитал его и его друга, бандита, не пожалел.
-en: 
+en: I gave him and his friend, the bandit, a good {telling-off|выговор, нагоняй (tell off — отчитать)} — I didn’t spare them.
 
 # говорит: Отец Федор
 ru: Я очень боялся, что они проведают мой секрет, и затаился в гостинице до тех пор, покуда они не съехали.
-en: 
+en: I was very much afraid they would find out my secret, and I {lay low|затаился (lie low — притаиться)} in the hotel until they had moved out.
 
 # говорит: Отец Федор
 ru: Брунс, оказывается, из Старгорода выехал в 1923 году в Харьков, куда его назначили служить.
-en: 
+en: Bruns, it turns out, left Stargorod in 1923 for Kharkov, where he had been posted to work.
 
 # говорит: Отец Федор
 ru: От дворника я выведал, что он увез с собою всю мебель и очень ее сохраняет.
-en: 
+en: I {wormed it out of|выведал у (worm out of — выпытать хитростью)} the caretaker that he had taken all the furniture with him and looks after it very carefully.
 
 # говорит: Отец Федор
 ru: Человек он, говорят, степенный.
-en: 
+en: He is, they say, a staid sort of man.
 
 # говорит: Отец Федор
 ru: Сижу теперь в Харькове на вокзале и пишу вот по какому случаю.
-en: 
+en: I am now sitting at the station in Kharkov, and I am writing for the following reason.
 
 # говорит: Отец Федор
 ru: Во-первых, очень тебя люблю и вспоминаю, а во-вторых, Брунса здесь уже нет.
-en: 
+en: Firstly, I love you very much and think of you, and secondly, Bruns is no longer here.
 
 # говорит: Отец Федор
 ru: Но ты не огорчайся.
-en: 
+en: But don’t you be upset.
 
 # говорит: Отец Федор
 ru: Брунс служит теперь в Ростове, в «Новоросцементе», как я узнал.
-en: 
+en: Bruns is now working in Rostov, at the {Novorossiysk Cement Trust|«Новоросцемент» — трест цементных заводов Новороссийска}, so I have learnt.
 
 # говорит: Отец Федор
 ru: Денег у меня на дорогу в обрез.
-en: 
+en: I have barely enough money for the journey.
 
 # предмет для осмотра
 ru: Расписание
-en: 
+en: Timetable
 
 # выбор игрока
 ru: Ехать дальше, в Ростов
-en: 
+en: Travel on to Rostov
 
 # выбор игрока
 ru: Вернуться домой, к жене
-en: 
+en: Go back home to your wife
 
 # дописано для игры (не из романа)
 ru: Отец Федор подумал было о доме, о Катеньке, о горячих обедах… Но брильянты звали в Ростов.
-en: 
+en: Father Fyodor’s thoughts turned for a moment to home, to Katenka, to hot dinners… But the diamonds were calling him to Rostov.
 
 # говорит: Отец Федор
 ru: Выезжаю через час товаро-пассажирским.
-en: 
+en: I leave in an hour on the {goods-and-passenger|«товаро-пассажирский» — медленный поезд из товарных и пассажирских вагонов (goods — брит. «грузы»; goods train — товарный поезд)} train.
 
 # говорит: Отец Федор
 ru: А ты, моя добрая, зайди, пожалуйста, к зятю, возьми у него пятьдесят рублей (он мне должен и обещался отдать) и вышли в Ростов: главный почтамт, до востребования, Федору Иоанновичу Вострикову.
-en: 
+en: And you, my good soul, please call on our {brother-in-law|зять (муж сестры)}, get fifty roubles from him (he owes me and promised to pay it back) and send them to Rostov: General Post Office, {poste restante|до востребования (франц. «почта остаётся»)}, Fyodor Ioannovich Vostrikov.
 
 # говорит: Отец Федор
 ru: Перевод, в видах экономии, пошли почтой. Будет стоить тридцать копеек.
-en: 
+en: With a view to economy, send the money order by ordinary post. It will cost thirty kopecks.
 
 # заголовок записи в книжке
 ru: Матушка Катерина Александровна
@@ -402,1030 +402,1030 @@ en: Katerina Alexandrovna, the priest’s wife
 
 # говорит: Отец Федор
 ru: Что у нас слышно в городе? Что нового?
-en: 
+en: What news is there in our town? What’s new?
 
 # говорит: Отец Федор
 ru: Приходила ли к тебе Кондратьевна?
-en: 
+en: Has Kondratyevna been round to see you?
 
 # говорит: Отец Федор
 ru: Отцу Кириллу скажи, что скоро вернусь: мол, к умирающей тетке в Воронеж поехал.
-en: 
+en: Tell Father Kirill that I shall be back soon: say I’ve gone to Voronezh to see a dying aunt.
 
 # говорит: Отец Федор
 ru: Экономь средства.
-en: 
+en: Be thrifty with our means.
 
 # говорит: Отец Федор
 ru: Обедает ли еще Евстигнеев? Кланяйся ему от меня.
-en: 
+en: Is Yevstigneyev still coming to us for dinner? Give him my regards.
 
 # говорит: Отец Федор
 ru: Скажи, что к тетке уехал.
-en: 
+en: Tell him I’ve gone to my aunt’s.
 
 # говорит: Отец Федор
 ru: Как погода? Здесь, в Харькове, совсем лето.
-en: 
+en: How is the weather? Here in Kharkov it is full summer.
 
 # говорит: Отец Федор
 ru: Город шумный — центр Украинской республики.
-en: 
+en: A noisy town — the centre of the Ukrainian republic.
 
 # говорит: Отец Федор
 ru: После провинции кажется, будто за границу попал.
-en: 
+en: After the provinces you feel as if you had landed abroad.
 
 # говорит: Отец Федор
 ru: Сделай:
-en: 
+en: See to the following:
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Летняя ряса
-en: 
+en: The summer cassock
 
 # говорит: Отец Федор
 ru: 1) мою летнюю рясу в чистку отдай (лучше 3 р. за чистку отдать, чем на новую тратиться),
-en: 
+en: 1) take my summer cassock to be cleaned (better to pay 3 roubles for cleaning than to spend money on a new one),
 
 # говорит: Отец Федор
 ru: 2) здоровье береги,
-en: 
+en: 2) take care of your health,
 
 # говорит: Отец Федор
 ru: 3) когда Гуленьке будешь писать, упомяни невзначай, что я к тетке уехал в Воронеж.
-en: 
+en: 3) when you write to Gulenka, mention in passing that I have gone to my aunt’s in Voronezh.
 
 # говорит: Отец Федор
 ru: Кланяйся всем от меня. Скажи, что скоро приеду.
-en: 
+en: Give everyone my regards. Tell them I shall be home soon.
 
 # говорит: Отец Федор
 ru: Нежно целую, обнимаю и благословляю.
-en: 
+en: I kiss you tenderly, embrace you and give you my blessing.
 
 # говорит: Отец Федор
 ru: Твой муж Федя.
-en: 
+en: Your husband, Fedya.
 
 # выбор игрока
 ru: Приписать нотабене
-en: 
+en: Add a {nota bene|«нотабене» (лат. nota bene — «заметь хорошо»): приписка, примечание}
 
 # выбор игрока
 ru: Запечатать письмо как есть
-en: 
+en: Seal the letter as it is
 
 # дописано для игры (не из романа)
 ru: Отец Федор сложил было лист, но развернул его снова: еще одна мысль не давала ему покоя.
-en: 
+en: Father Fyodor had already folded the sheet, but he unfolded it again: one more thought would not let him rest.
 
 # крылатая фраза (кусок строки)
 ru: Нотабене: где-то теперь рыщет Воробьянинов?
-en: 
+en: {Nota bene|«нотабене» (лат. nota bene — «заметь хорошо»): приписка, примечание}: I wonder where Vorobyaninov is prowling now?
 
 # крылатая фраза (кусок строки)
 ru: Любовь сушит человека.
-en: 
+en: Love withers a man.
 
 ru: Бык мычит от страсти.
-en: 
+en: The bull bellows with passion.
 
 ru: Петух не находит себе места.
-en: 
+en: The cockerel can find no rest.
 
 # подпись места
 ru: Розовый домик
-en: 
+en: The little pink house
 
 # дата и время
 ru: Сивцев Вражек · вечер
-en: 
+en: Sivtsev Vrazhek · evening
 
 # подпись места
 ru: Сивцев Вражек
-en: 
+en: Sivtsev Vrazhek
 
 ru: Предводитель дворянства теряет аппетит.
-en: 
+en: The Marshal of the Nobility loses his appetite.
 
 # выбор игрока
 ru: Бросить компаньонов в трактире
-en: 
+en: Abandon your partners in the tavern
 
 # выбор игрока
 ru: Досидеть с Остапом в трактире
-en: 
+en: Stay on with Ostap in the tavern
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич досидел было с Остапом над пивом до второй бутылки, но свидание не шло у него из головы.
-en: 
+en: Ippolit Matveyevich did sit on with Ostap over the beer as far as the second bottle, but he could not get the rendezvous out of his head.
 
 # заголовок записи в книжке
 ru: Несгораемый шкаф
-en: 
+en: The fireproof safe
 
 ru: Бросив Остапа и студента Иванопуло в трактире, Ипполит Матвеевич пробрался в розовый домик и занял позицию у несгораемой кассы.
-en: 
+en: Leaving Ostap and the student Ivanopulo in the tavern, Ippolit Matveyevich stole into the little pink house and took up a position beside the fireproof safe.
 
 # выбор: мысль
 ru: «От Севильи до Гренады…»
-en: 
+en: ‘From Seville to Granada…’
 
 ru: Он слышал шум отходящих в Кастилию поездов и плеск отплывающих пароходов.
-en: 
+en: He could hear the noise of trains departing for Castile and the splash of steamers putting out to sea.
 
 # заголовок записи в книжке
 ru: Серенада «От Севильи до Гренады»
-en: 
+en: The serenade ‘From Seville to Granada’
 
 # стихи: строки через « / »
 ru: Гаснут дальней Альпухары / Золотистые края.
-en: 
+en: Distant Alpujarra’s golden / Edges slowly lose their light.
 
 ru: Сердце шаталось, как маятник.
-en: 
+en: His heart swung like a pendulum.
 
 ru: В ушах тикало.
-en: 
+en: There was a ticking in his ears.
 
 # стихи: строки через « / »
 ru: На призывный звон гитары / Выйди, милая моя.
-en: 
+en: To the guitar’s ringing summons / Come out, my love, my heart’s delight.
 
 ru: Тревога носилась по коридору.
-en: 
+en: Anxiety rushed up and down the corridor.
 
 # предмет для осмотра
 ru: Несгораемая касса
-en: 
+en: Fireproof safe
 
 ru: Ничто не могло растопить холод несгораемого шкафа.
-en: 
+en: Nothing could melt the cold of the fireproof safe.
 
 # стихи: строки через « / »
 ru: От Севильи до Гренады / В тихом сумраке ночей…
-en: 
+en: From Seville to Granada / In the quiet dusk of night…
 
 # заголовок записи в книжке
 ru: Совершенно темный коридор
-en: 
+en: The {pitch-dark|совершенно тёмный, «чёрный, как смола» (pitch — смола, вар)} corridor
 
 ru: В пеналах стонали граммофоны.
-en: 
+en: In the pencil cases gramophones were moaning.
 
 ru: Раздавался пчелиный гул примусов.
-en: 
+en: Primus stoves droned like bees.
 
 # стихи: строки через « / »
 ru: Раздаются серенады, / Раздается звон мечей…
-en: 
+en: Serenades are heard resounding, / Swords are ringing in the fight…
 
 ru: Словом, Ипполит Матвеевич был влюблен до крайности в Лизу Калачову.
-en: 
+en: In a word, Ippolit Matveyevich was {head over heels|по уши (букв. «вверх тормашками»)} in love with Liza Kalachova.
 
 ru: Многие люди проходили по коридору мимо Ипполита Матвеевича, но от них пахло табаком, или водкой, или аптекой, или суточными щами.
-en: 
+en: Many people passed Ippolit Matveyevich in the corridor, but they smelt of tobacco, or vodka, or the chemist’s, or {day-old cabbage soup|«суточные щи» — щи, простоявшие сутки (настоявшиеся щи считались вкуснее)}.
 
 ru: Во мраке коридора людей можно было различать только по запаху или тяжести шагов.
-en: 
+en: In the gloom of the corridor people could be told apart only by their smell or by the heaviness of their tread.
 
 # заголовок записи в книжке
 ru: Лиза Калачова
-en: 
+en: Liza Kalachova
 
 ru: Лиза не проходила.
-en: 
+en: Liza had not gone by.
 
 ru: В этом Ипполит Матвеевич был уверен.
-en: 
+en: Of this Ippolit Matveyevich was certain.
 
 ru: Она не курила, не пила водки и не носила сапог, подбитых железными дольками.
-en: 
+en: She did not smoke, did not drink vodka and did not wear boots shod with {iron crescents|«железные дольки» — полукруглые железные подковки на каблуках и носках}.
 
 ru: Йодом или головизной пахнуть от нее не могло.
-en: 
+en: She could not possibly smell of iodine or of {fish heads|«головизна» — головы крупной рыбы (осетра, белуги) для ухи и заливного}.
 
 # выбор: мысль
 ru: Рисовая кашица…
-en: 
+en: Rice gruel…
 
 ru: От нее мог произойти только нежнейший запах рисовой кашицы или вкусно изготовленного сена, которым госпожа Нордман-Северова так долго кормила знаменитого художника Илью Репина.
-en: 
+en: From her there could come only the most delicate smell of rice gruel or of {deliciously prepared hay|«вкусно изготовленное сено»: Н. Б. Нордман-Северова, спутница жизни Репина, проповедовала вегетарианство и потчевала мужа и гостей отварами и салатами из трав}, on which Madame Nordman-Severova had for so long fed the famous artist Ilya Repin.
 
 ru: Но вот послышались легкие, неуверенные шаги.
-en: 
+en: But now light, hesitant footsteps could be heard.
 
 # заголовок записи в книжке
 ru: Искатель Пфеферкорнов
-en: 
+en: The Pfeferkorn Seeker
 
 ru: Кто-то шел по коридору, натыкаясь на его эластичные стены и сладко бормоча.
-en: 
+en: Someone was coming along the corridor, bumping into its elastic walls and muttering sweetly.
 
 # выбор игрока
 ru: Окликнуть шаги
-en: 
+en: Call out to the footsteps
 
 # выбор игрока
 ru: Затаиться у кассы
-en: 
+en: Lie low by the safe
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич затаился было у кассы, но сердце не выдержало.
-en: 
+en: For a moment Ippolit Matveyevich lay low by the safe, but his heart could not bear it.
 
 # говорит: Ипполит Матвеевич
 ru: — Это вы, Елизавета Петровна? — спросил Ипполит Матвеевич зефирным голоском.
-en: 
+en: ‘Is that you, Yelizaveta Petrovna?’ asked Ippolit Matveyevich in a {zephyr-soft|«зефирный» — нежный, как зефир (тёплый лёгкий ветерок)} little voice.
 
 ru: В ответ пробасили:
-en: 
+en: A bass voice answered:
 
 # крылатая фраза (кусок строки)
 ru: Скажите, пожалуйста, где здесь живут Пфеферкорны?
-en: 
+en: Could you tell me, please, where the Pfeferkorns live round here?
 
 # говорит: Искатель Пфеферкорнов
 ru: — Скажите, пожалуйста, где здесь живут Пфеферкорны? Тут в темноте ни черта не разберешь.
-en: 
+en: ‘Could you tell me, please, where the Pfeferkorns live round here? You can’t make out a damned thing in this darkness.’
 
 ru: Ипполит Матвеевич испуганно замолчал.
-en: 
+en: Ippolit Matveyevich fell silent in alarm.
 
 ru: Искатель Пфеферкорнов недоуменно подождал ответа и, не дождавшись его, пополз дальше.
-en: 
+en: The Pfeferkorn seeker waited in bewilderment for an answer and, getting none, crawled on.
 
 ru: Только к девяти часам пришла Лиза.
-en: 
+en: It was not until nine o’clock that Liza came.
 
 # дата и время
 ru: Москва · десятый час вечера
-en: 
+en: Moscow · past nine in the evening
 
 ru: Они вышли на улицу, под карамельно-зеленое вечернее небо.
-en: 
+en: They went out into the street, beneath a caramel-green evening sky.
 
 # говорит: Лиза
 ru: — Где же мы будем гулять? — спросила Лиза.
-en: 
+en: ‘Where shall we go for our walk, then?’ asked Liza.
 
 ru: Ипполит Матвеевич поглядел на ее белое светящееся лицо и, вместо того чтобы прямо сказать: «Я здесь, Инезилья, стою под окном», —
-en: 
+en: Ippolit Matveyevich looked at her white, glowing face and, instead of saying straight out, ‘{I am here, Inesilla, I stand beneath your window|«Я здесь, Инезилья, стою под окном» — из серенады на стихи Пушкина (у Пушкина: «Я здесь, Инезилья, / Я здесь под окном»); романс Глинки}’ —
 
 # выбор игрока
 ru: Заговорить о Москве и Париже
-en: 
+en: Start talking about Moscow and Paris
 
 # выбор игрока
 ru: Сказать прямо, как в романсе
-en: 
+en: Say it straight out, as in the {romance|«романс» — лирическая песня (в музыке romance — тоже «романс»)}
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич набрал было воздуху, чтобы сказать прямо, но вместо этого откашлялся.
-en: 
+en: Ippolit Matveyevich drew a breath to say it straight out, but cleared his throat instead.
 
 ru: начал длинно и нудно говорить о том, что давно не был в Москве и что Париж не в пример лучше Белокаменной, которая, как ни крути, остается бессистемно распланированной большой деревней.
-en: 
+en: began to talk, at length and tediously, about how he had not been in Moscow for a long time and how Paris was incomparably better than {the White-Stone City|«Белокаменная» — старинное прозвище Москвы (по белокаменному Кремлю XIV века)}, which, whichever way you looked at it, remained a big village laid out {without rhyme or reason|бессистемно, как попало (букв. «без рифмы и смысла»)}.
 
 # говорит: Ипполит Матвеевич
 ru: — Помню я Москву, Елизавета Петровна, не такой. Сейчас во всем скаредность чувствуется.
-en: 
+en: ‘I remember a different Moscow, Yelizaveta Petrovna. Nowadays you can feel a stinginess in everything.
 
 # крылатая фраза (кусок строки)
 ru: В жизни живем мы только раз
-en: 
+en: In life we live but once
 
 # говорит: Ипполит Матвеевич
 ru: А мы в свое время денег не жалели. «В жизни живем мы только раз», — есть такая песенка.
-en: 
+en: ‘But in our day we never grudged money. “In life we live but once” — there’s a little song that goes like that.’
 
 # заголовок записи в книжке
 ru: Набережная у храма Христа-спасителя
-en: 
+en: The embankment by the Cathedral of Christ the Saviour
 
 ru: Прошли через весь Пречистенский бульвар и вышли на набережную, к храму Христа-спасителя.
-en: 
+en: They walked the whole length of {Prechistensky Boulevard|Пречистенский бульвар (с 1924 года — Гоголевский)} and came out onto the embankment by the Cathedral of Christ the Saviour.
 
 ru: За Москворецким мостом тянулись черно-бурые лисьи хвосты.
-en: 
+en: Beyond the Moskvoretsky Bridge stretched {silver-fox tails|«чёрно-бурые лисьи хвосты» — дым из труб, похожий на хвосты чернобурки (silver fox — чернобурая лиса)}.
 
 ru: Электрические станции Могэса дымили, как эскадра.
-en: 
+en: The power stations of {MOGES|«Могэс» — Московская государственная электростанция} were smoking like a naval squadron.
 
 ru: Трамваи перекатывались через мосты.
-en: 
+en: Trams rolled across the bridges.
 
 ru: По реке шли лодки.
-en: 
+en: Boats were moving along the river.
 
 ru: Грустно повествовала гармоника.
-en: 
+en: An accordion was sadly telling its tale.
 
 ru: Ухватившись за руку Ипполита Матвеевича, Лиза рассказала ему обо всех своих огорчениях.
-en: 
+en: Holding on to Ippolit Matveyevich’s arm, Liza told him about all her troubles.
 
 ru: Про ссору с мужем, про трудную жизнь среди подслушивающих соседей — бывших химиков — и об однообразии вегетарианского стола.
-en: 
+en: About the quarrel with her husband, about the hard life among eavesdropping neighbours — former chemists — and about the monotony of vegetarian fare.
 
 ru: Ипполит Матвеевич слушал и соображал.
-en: 
+en: Ippolit Matveyevich listened and pondered.
 
 # заголовок записи в книжке
 ru: Демоны
-en: 
+en: The demons
 
 ru: Демоны просыпались в нем.
-en: 
+en: Demons were waking within him.
 
 # выбор: мысль
 ru: Замечательный ужин…
-en: 
+en: A splendid supper…
 
 ru: Мнился ему замечательный ужин.
-en: 
+en: Visions of a splendid supper rose before him.
 
 ru: Он пришел к заключению, что такую девушку нужно чем-нибудь оглушить.
-en: 
+en: He came to the conclusion that a girl like this had to be stunned with something.
 
 # выбор игрока
 ru: Позвать в театр
-en: 
+en: Invite her to the theatre
 
 # выбор игрока
 ru: Гулять по набережной дальше
-en: 
+en: Walk on along the embankment
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич прикинул было, что прогулка по набережной ничего не стоит, но демоны требовали своего.
-en: 
+en: Ippolit Matveyevich did reckon that a stroll along the embankment cost nothing, but the demons demanded their due.
 
 # говорит: Ипполит Матвеевич
 ru: — Пойдемте в театр, — предложил Ипполит Матвеевич.
-en: 
+en: ‘Let us go to the theatre,’ suggested Ippolit Matveyevich.
 
 # крылатая фраза (кусок строки)
 ru: Лучше в кино, в кино дешевле
-en: 
+en: Better the cinema, the cinema is cheaper
 
 # говорит: Лиза
 ru: — Лучше в кино, — сказала Лиза, — в кино дешевле.
-en: 
+en: ‘Better the cinema,’ said Liza, ‘the cinema is cheaper.’
 
 # крылатая фраза (кусок строки)
 ru: При чем тут деньги! Такая ночь, и вдруг какие-то деньги.
-en: 
+en: What has money to do with it! A night like this, and suddenly — money, of all things.
 
 # говорит: Ипполит Матвеевич
 ru: — О! При чем тут деньги! Такая ночь, и вдруг какие-то деньги.
-en: 
+en: ‘Oh! What has money to do with it! A night like this, and suddenly — money, of all things.’
 
 # выбор игрока
 ru: Кликнуть извозчика, не торгуясь
-en: 
+en: Hail a cab without haggling
 
 # выбор игрока
 ru: Пойти в кино пешком
-en: 
+en: Walk to the cinema
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич шагнул было к бульвару пешком, но демоны уже махали извозчику.
-en: 
+en: Ippolit Matveyevich took a step towards the boulevard on foot, but the demons were already waving to a cabman.
 
 ru: Совершенно разошедшиеся демоны, не торгуясь, посадили парочку на извозчика
-en: 
+en: The demons, now {running riot|разошедшиеся, разбушевавшиеся (run riot — буйствовать)} completely, put the couple into a cab without haggling
 
 # подпись места · заголовок записи в книжке
 ru: Кино «Арс»
-en: 
+en: The ‘{Ars|«Арс» — кинотеатр на Арбате (лат. ars — «искусство»)}’ cinema
 
 ru: и повезли в кино «Арс».
-en: 
+en: and drove them to the ‘{Ars|«Арс» — кинотеатр на Арбате (лат. ars — «искусство»)}’ cinema.
 
 ru: Ипполит Матвеевич был великолепен.
-en: 
+en: Ippolit Matveyevich was magnificent.
 
 # выбор игрока
 ru: Взять самые дорогие билеты
-en: 
+en: Buy the most expensive tickets
 
 # выбор игрока
 ru: Взять подешевле, поближе к экрану
-en: 
+en: Buy cheaper ones, nearer the screen
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич заглянул было в цены дешевых мест, но разве так покоряют сердца?
-en: 
+en: Ippolit Matveyevich did glance at the prices of the cheap seats, but is that the way to conquer hearts?
 
 ru: Он взял самые дорогие билеты.
-en: 
+en: He bought the most expensive tickets.
 
 # предмет для осмотра
 ru: Билеты
-en: 
+en: Tickets
 
 ru: Впрочем, до конца сеанса не дотерпели.
-en: 
+en: They did not, however, last out to the end of the showing.
 
 ru: Лиза привыкла сидеть на дешевых местах, вблизи, и плохо видела из дорогого тридцать четвертого ряда.
-en: 
+en: Liza was used to sitting in the cheap seats, up close, and could not see well from the expensive thirty-fourth row.
 
 # заголовок записи в книжке
 ru: Половина концессионных денег
-en: 
+en: Half the concession’s money
 
 ru: В кармане Ипполита Матвеевича лежала половина суммы, полученной концессионерами от старгородских заговорщиков.
-en: 
+en: In Ippolit Matveyevich’s pocket lay half of the sum the concessionaires had received from the Stargorod conspirators.
 
 ru: Это были большие деньги для отвыкшего от роскоши Воробьянинова.
-en: 
+en: This was a great deal of money for Vorobyaninov, who had grown unused to luxury.
 
 ru: Теперь, взволнованный возможностью легкой любви, он собирался ослепить Лизу широтою размаха.
-en: 
+en: Now, excited by the prospect of an easy love affair, he meant to dazzle Liza with the grand sweep of his spending.
 
 ru: Для этого он считал себя великолепно подготовленным.
-en: 
+en: For this he considered himself splendidly equipped.
 
 # выбор: мысль
 ru: Елена Боур…
-en: 
+en: Yelena Bour…
 
 # заголовок записи в книжке
 ru: Елена Станиславовна Боур
 en: Yelena Stanislavovna Bour
 
 ru: Он с гордостью вспомнил, как легко покорил когда-то сердце прекрасной Елены Боур.
-en: 
+en: He recalled with pride how easily he had once conquered the heart of the beautiful Yelena Bour.
 
 ru: Привычка тратить деньги легко и помпезно была ему присуща.
-en: 
+en: The habit of spending money freely and with pomp was second nature to him.
 
 ru: Воспитанностью и умением вести разговор с любой дамой он славился в Старгороде.
-en: 
+en: In Stargorod he had been famed for his good breeding and his skill at keeping up a conversation with any lady.
 
 ru: Ему показалось смешным затратить весь свой старорежимный лоск на покорение маленькой советской девочки, которая ничего еще толком не видела и не знала.
-en: 
+en: It seemed absurd to him to expend all his {old-regime|старорежимный (дореволюционный)} polish on conquering a little Soviet girl who had not yet properly seen or known anything.
 
 # выбор игрока
 ru: Повезти Лизу в «Прагу»
-en: 
+en: Take Liza to the ‘Prague’
 
 # выбор игрока
 ru: Проводить Лизу домой
-en: 
+en: See Liza home
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич повернул было к Сивцеву Вражку, но вспомнил, что говорил ему Бендер про «Прагу».
-en: 
+en: Ippolit Matveyevich was about to turn towards Sivtsev Vrazhek, but remembered what Bender had told him about the ‘Prague’.
 
 ru: После недолгих уговоров Ипполит Матвеевич повез Лизу в «Прагу», образцовую столовую МСПО — «лучшее место в Москве», — как говорил ему Бендер.
-en: 
+en: After a little persuasion Ippolit Matveyevich took Liza to the ‘Prague’, the model canteen of the {MSPO|МСПО — Московский союз потребительских обществ (кооперативов)} — ‘the best place in Moscow’, as Bender had told him.
 
 # подпись места · заголовок записи в книжке
 ru: «Прага»
-en: 
+en: The ‘Prague’
 
 # дата и время
 ru: Арбатская площадь · ресторан «Прага»
-en: 
+en: Arbat Square · the ‘Prague’ restaurant
 
 ru: «Прага» поразила Лизу обилием зеркал, света и цветочных горшков.
-en: 
+en: The ‘Prague’ astonished Liza with its abundance of mirrors, lights and flowerpots.
 
 # предмет для осмотра
 ru: Зеркала
-en: 
+en: Mirrors
 
 ru: Лизе это было простительно: она никогда еще не посещала больших образцово-показательных ресторанов.
-en: 
+en: This was pardonable in Liza: she had never yet been to any big {model showpiece|«образцово-показательный» — образцовый, чтобы всем показывать (showpiece — образец для показа)} restaurants.
 
 ru: Но зеркальный зал совсем неожиданно поразил и Ипполита Матвеевича.
-en: 
+en: But the hall of mirrors quite unexpectedly astonished Ippolit Matveyevich as well.
 
 ru: Он отстал, забыл ресторанный уклад.
-en: 
+en: He had fallen behind the times and forgotten the ways of restaurants.
 
 # предмет для осмотра
 ru: Баронские сапоги
 en: Baronial boots
 
 ru: Теперь ему было положительно стыдно за свои баронские сапоги с квадратными носами, штучные довоенные брюки и лунный жилет, осыпанный серебряной звездой.
-en: 
+en: Now he was positively ashamed of his baronial boots with their square toes, his {pre-war|довоенные (сшитые ещё до войны 1914 года)} {striped trousers|«штучные брюки» — из отдельной ткани, не от костюма; обычно полосатые} and his lunar waistcoat sprinkled with silver stars.
 
 ru: Оба смутились и замерли на виду у всей довольно разношерстной публики.
-en: 
+en: Both of them grew flustered and stood frozen in full view of the whole rather motley crowd.
 
 # выбор игрока
 ru: Предложить угол
-en: 
+en: Suggest the corner
 
 # выбор игрока
 ru: Сесть у самой эстрады
-en: 
+en: Sit right by the stage
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич шагнул было к эстраде, но со всех сторон на него смотрели.
-en: 
+en: Ippolit Matveyevich took a step towards the stage, but people were looking at him from all sides.
 
 # говорит: Ипполит Матвеевич
 ru: — Пройдемте туда, в угол, — предложил Воробьянинов,
-en: 
+en: ‘Let us go over there, to the corner,’ suggested Vorobyaninov,
 
 ru: хотя у самой эстрады, где оркестр выпиливал дежурное попурри из «Баядерки», были свободные столики.
-en: 
+en: although right by the stage, where the orchestra was {sawing away at|«выпиливал» — пиликал, «пилил» (saw away — пилить, пиликать на скрипке)} the inevitable {pot-pourri|попурри (франц. pot-pourri — «гнилой горшок»: сперва так звали блюдо из всякой всячины)} from ‘{The Bayadere|«Баядерка» — оперетта Имре Кальмана «Баядера» (1921)}’, there were free tables.
 
 ru: Чувствуя, что на нее все смотрят, Лиза быстро согласилась.
-en: 
+en: Feeling that everyone was looking at her, Liza quickly agreed.
 
 ru: За нею смущенно последовал светский лев и покоритель женщин Воробьянинов.
-en: 
+en: After her, in embarrassment, followed that {society lion|«светский лев» — блестящий кавалер, любимец светского общества} and conqueror of women, Vorobyaninov.
 
 ru: Потертые брюки светского льва свисали с худого зада мешочком.
-en: 
+en: The society lion’s shabby trousers hung from his skinny behind like a little sack.
 
 ru: Покоритель женщин сгорбился и, чтобы преодолеть смущение, стал протирать пенсне.
-en: 
+en: The conqueror of women hunched his shoulders and, to get over his embarrassment, began polishing his {pince-nez|пенсне (франц. pince-nez — «щиплет нос»)}.
 
 ru: Никто не подошел к столу.
-en: 
+en: Nobody came to the table.
 
 ru: Этого Ипполит Матвеевич не ожидал.
-en: 
+en: This Ippolit Matveyevich had not expected.
 
 # предмет для осмотра
 ru: Пепельница
 en: Ashtray
 
 ru: И он, вместо того чтобы галантно беседовать со своей дамой, молчал, томился, несмело стучал пепельницей по столу и бесконечно откашливался.
-en: 
+en: And instead of conversing gallantly with his lady, he sat silent and languished, timidly tapped the ashtray on the table and endlessly cleared his throat.
 
 ru: Лиза с любопытством смотрела по сторонам, молчание становилось неестественным.
-en: 
+en: Liza looked about her with curiosity; the silence was becoming unnatural.
 
 ru: Но Ипполит Матвеевич не мог вымолвить ни слова.
-en: 
+en: But Ippolit Matveyevich could not utter a single word.
 
 ru: Он забыл, что именно он всегда говорил в таких случаях.
-en: 
+en: He had forgotten what exactly he always used to say on such occasions.
 
 # говорит: Ипполит Матвеевич
 ru: — Будьте добры! — взывал он к пролетавшим мимо работникам нарпита.
-en: 
+en: ‘Would you be so kind!’ he kept appealing to the {public catering|«нарпит» — «народное питание»: советская сеть столовых и ресторанов} workers who flew past.
 
 # говорит: Официанты
 ru: — Сию минуточку-с! — кричали официанты на ходу.
-en: 
+en: ‘This very minute, {sir|«-с» на конце («минуточку-с») — старинная частица вежливости (от «сударь»)}!’ the waiters cried as they went.
 
 # предмет для осмотра
 ru: Карточка
-en: 
+en: Menu
 
 ru: Наконец карточка была принесена.
-en: 
+en: At last the menu was brought.
 
 ru: Ипполит Матвеевич с чувством облегчения углубился в нее.
-en: 
+en: With a feeling of relief Ippolit Matveyevich buried himself in it.
 
 # заголовок записи в книжке
 ru: Карточка «Праги»
-en: 
+en: The ‘Prague’ menu
 
 # говорит: Ипполит Матвеевич
 ru: — Однако, — пробормотал он, — телячьи котлеты — два двадцать пять, филе — два двадцать пять, водка — пять рублей.
-en: 
+en: ‘{My word|«Однако!» — возглас удивления: «вот так так»}!’ he muttered. ‘Veal cutlets — two twenty-five, fillet — two twenty-five, vodka — five roubles.’
 
 # заголовок записи в книжке
 ru: Официант
-en: 
+en: Waiter
 
 # говорит: Официант
 ru: — За пять рублей большой графин-с, — сообщил официант, нетерпеливо оглядываясь.
-en: 
+en: ‘For five roubles it’s a large carafe, {sir|«-с» на конце («графин-с») — старинная частица вежливости (от «сударь»)},’ the waiter informed him, glancing round impatiently.
 
 # крылатая фраза (кусок строки)
 ru: Я становлюсь смешон
-en: 
+en: I am becoming ridiculous
 
 ru: «Что со мной? — ужасался Ипполит Матвеевич. — Я становлюсь смешон».
-en: 
+en: ‘What is the matter with me?’ Ippolit Matveyevich thought in horror. ‘I am becoming ridiculous.’
 
 # говорит: Ипполит Матвеевич
 ru: — Вот, пожалуйста, — сказал он Лизе с запоздалой вежливостью, — не угодно ли выбрать? Что будете есть?
-en: 
+en: ‘Here you are,’ he said to Liza with belated courtesy, ‘would you care to choose? What will you have?’
 
 ru: Лизе было совестно.
-en: 
+en: Liza felt ashamed.
 
 ru: Она видела, как гордо смотрел официант на ее спутника, и понимала, что он делает что-то не то.
-en: 
+en: She could see how haughtily the waiter looked at her companion, and she understood that he was doing something wrong.
 
 # говорит: Лиза
 ru: — Я совсем не хочу есть, — сказала она дрогнувшим голосом. — Или вот что… Скажите, товарищ, нет ли у вас чего-нибудь вегетарианского?
-en: 
+en: ‘I’m not at all hungry,’ she said in a faltering voice. ‘Or, I know what… Tell me, comrade, haven’t you anything vegetarian?’
 
 ru: Официант стал топтаться, как конь.
-en: 
+en: The waiter began stamping about like a horse.
 
 # крылатая фраза (кусок строки)
 ru: Вегетарианского не держим-с.
-en: 
+en: We don’t keep anything vegetarian, sir.
 
 # говорит: Официант
 ru: — Вегетарианского не держим-с. Разве омлет с ветчиной?
-en: 
+en: ‘We don’t keep anything vegetarian, sir. An omelette with ham, perhaps?’
 
 # выбор игрока
 ru: Заказать сосиски
-en: 
+en: Order sausages
 
 # выбор игрока
 ru: Заказать, как в свое время, — с размахом
-en: 
+en: Order as in the old days — on a grand scale
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич раскрыл было рот, чтобы заказать, как в свое время, с размахом, но вспомнил цены в карточке.
-en: 
+en: Ippolit Matveyevich opened his mouth to order on a grand scale, as in the old days, but remembered the prices on the menu.
 
 # говорит: Ипполит Матвеевич
 ru: — Тогда вот что, — сказал Ипполит Матвеевич, решившись, — дайте нам сосисок. Вы ведь будете есть сосиски, Елизавета Петровна?
-en: 
+en: ‘In that case, I tell you what,’ said Ippolit Matveyevich, making up his mind, ‘bring us some sausages. You will have sausages, won’t you, Yelizaveta Petrovna?’
 
 # говорит: Лиза
 ru: — Буду.
-en: 
+en: ‘Yes, I will.’
 
 # говорит: Ипполит Матвеевич
 ru: — Так вот. Сосиски. Вот эти, по рублю двадцать пять. И бутылку водки.
-en: 
+en: ‘Right, then. Sausages. These ones here, at a rouble twenty-five. And a bottle of vodka.’
 
 # говорит: Официант
 ru: — В графинчике будет.
-en: 
+en: ‘It comes in a little carafe.’
 
 # говорит: Ипполит Матвеевич
 ru: — Тогда — большой графин.
-en: 
+en: ‘Then — a large carafe.’
 
 ru: Работник нарпита посмотрел на беззащитную Лизу прозрачными глазами.
-en: 
+en: The {public catering|«нарпит» — «народное питание»: советская сеть столовых и ресторанов} worker looked at the defenceless Liza with transparent eyes.
 
 # говорит: Официант
 ru: — Водку чем будете закусывать? Икры свежей? Семги? Расстегайчиков?
-en: 
+en: ‘And what will you have with the vodka? Some fresh caviar? Salmon? A few little {rasstegai|«расстегаи» — русские пирожки с открытым верхом (обычно с рыбой)}?’
 
 ru: В Ипполите Матвеевиче продолжал бушевать делопроизводитель загса.
-en: 
+en: Within Ippolit Matveyevich the registry office clerk raged on.
 
 # говорит: Ипполит Матвеевич
 ru: — Не надо, — с неприятной грубостью сказал он. — Почем у вас огурцы соленые? Ну, хорошо, дайте два.
-en: 
+en: ‘No need,’ he said with unpleasant rudeness. ‘How much are your pickled cucumbers? Well, all right, give us two.’
 
 ru: Официант убежал, и за столиком снова водворилось молчание.
-en: 
+en: The waiter ran off, and silence settled over the table once more.
 
 ru: Первой заговорила Лиза:
-en: 
+en: Liza was the first to speak:
 
 # говорит: Лиза
 ru: — Я здесь никогда не была. Здесь очень мило.
-en: 
+en: ‘I’ve never been here before. It’s very nice here.’
 
 # говорит: Ипполит Матвеевич
 ru: — Да-а, — протянул Ипполит Матвеевич, высчитывая стоимость заказанного.
-en: 
+en: ‘{Ye-es|«Да-а» — протяжное «да»},’ drawled Ippolit Matveyevich, working out the cost of what had been ordered.
 
 ru: «Ничего, — думал он, — выпью водки — разойдусь. А то, в самом деле, неловко как-то».
-en: 
+en: ‘Never mind,’ he thought, ‘I’ll have some vodka and {loosen up|разойдусь (loosen up — расслабиться, раскрепоститься)}. As it is, it really is somehow awkward.’
 
 # выбор игрока
 ru: Выпить водки, чтобы разойтись
-en: 
+en: Drink some vodka to {loosen up|разойтись (loosen up — расслабиться, раскрепоститься)}
 
 # выбор игрока
 ru: Не пить: и так неловко
-en: 
+en: Don’t drink: it’s awkward enough as it is
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич отодвинул было графин, но неловкость не проходила.
-en: 
+en: Ippolit Matveyevich pushed the carafe away, but the awkwardness would not pass.
 
 ru: Но когда выпил водки и закусил огурцом, то не разошелся, а помрачнел еще больше.
-en: 
+en: But when he had drunk some vodka and taken a bite of cucumber after it, instead of {loosening up|разойтись (loosen up — расслабиться, раскрепоститься)} he grew gloomier still.
 
 ru: Лиза не пила. Натянутость не исчезла.
-en: 
+en: Liza was not drinking. The constraint did not go away.
 
 # заголовок записи в книжке
 ru: Усатый цветочник
-en: 
+en: The moustached {flower-seller|цветочник (продавец цветов)}
 
 ru: А тут еще к столику подошел человек и, ласкательно глядя на Лизу, предложил купить цветы.
-en: 
+en: And then, to crown it all, a man came up to the table and, looking caressingly at Liza, suggested they buy some flowers.
 
 # выбор игрока
 ru: Не замечать цветочника
-en: 
+en: Ignore the {flower-seller|цветочник (продавец цветов)}
 
 # выбор игрока
 ru: Купить Лизе цветы
-en: 
+en: Buy Liza some flowers
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич полез было в карман за деньгами, но вспомнил стоимость заказанного.
-en: 
+en: Ippolit Matveyevich reached into his pocket for money, but remembered the cost of what had been ordered.
 
 ru: Ипполит Матвеевич притворился, что не замечает усатого цветочника, но тот не уходил.
-en: 
+en: Ippolit Matveyevich pretended not to notice the moustached {flower-seller|цветочник (продавец цветов)}, but the man would not go away.
 
 ru: Говорить при нем любезности было совершенно невозможно.
-en: 
+en: It was quite impossible to pay compliments in front of him.
 
 ru: На время выручила концертная программа.
-en: 
+en: For a while the concert programme came to the rescue.
 
 # заголовок записи в книжке
 ru: Сдобный мужчина в визитке
-en: 
+en: A Plump Man in a Morning Coat
 
 ru: На эстраду вышел сдобный мужчина в визитке и лаковых туфлях.
-en: 
+en: Onto the stage came a {plump|«сдобный» — пышный, как сдобная булка} man in a morning coat and {patent-leather|лаковые (patent leather — лакированная кожа)} shoes.
 
 # говорит: Сдобный мужчина в визитке
 ru: — Ну, вот мы снова увиделись с вами, — развязно сказал он в публику. — Следующим номером нашей консертной пррогрраммы выступит мировая исполнительница русских народных песен, хорошо известная в Марьиной Роще, Варвара Ивановна Годлевская.
-en: 
+en: ‘Well, here we are, meeting again,’ he said breezily to the audience. ‘Appearing as the next number of our {consert prrogrramme|«консертной пррогрраммы» — конферансье коверкает слова: «концертной программы»} is the world-famous performer of Russian folk songs, well known in {Maryina Roshcha|Марьина Роща — тогда окраина Москвы с недоброй славой}, Varvara Ivanovna Godlevskaya.
 
 # говорит: Сдобный мужчина в визитке
 ru: Варвара Ивановна! Пожалуйте!
-en: 
+en: ‘Varvara Ivanovna! If you please!’
 
 ru: Ипполит Матвеевич пил водку и молчал.
-en: 
+en: Ippolit Matveyevich drank his vodka in silence.
 
 ru: Так как Лиза не пила и все время порывалась уйти домой, надо было спешить, чтобы выпить весь графин.
-en: 
+en: As Liza was not drinking and kept trying to leave for home, he had to hurry to drink the whole carafe.
 
 # заголовок записи в книжке
 ru: Куплеты «Ходите»
-en: 
+en: The comic song ‘Walk About’
 
 ru: Когда на сцену вышел куплетист в рубчатой бархатной толстовке, сменивший певицу, известную в Марьиной Роще, и запел:
-en: 
+en: When a comic singer in a corduroy {Tolstoy blouse|«толстовка» — длинная блуза с пояском, какую носил Лев Толстой}, who had taken over from the singer known in Maryina Roshcha, came out onto the stage and {struck up|запел (strike up — затянуть песню)}:
 
 # стихи: строки через « / »
 ru: Ходите, / Вы всюду бродите, / Как будто ваш аппендицит / От хождения будет сыт, / Ходите, / Та-ра-ра-ра, —
-en: 
+en: Walk about, / You wander all about, / As though your appendicitis / Will be sated walking out, / Walk about, / {Ta-ra-ra-ra|та-ра-ра-ра — напев без слов} —
 
 ru: Ипполит Матвеевич уже порядочно захмелел и, вместе со всеми посетителями образцовой столовой, которых он еще полчаса тому назад считал грубиянами и скаредными советскими бандитами, захлопал в такт ладошами и стал подпевать:
-en: 
+en: Ippolit Matveyevich was by now decidedly tipsy and, together with all the patrons of the model canteen, whom only half an hour before he had considered louts and stingy Soviet bandits, began clapping his hands in time and singing along:
 
 # стихи: строки через « / »
 ru: Ходите, / Та-ра-ра-ра…
-en: 
+en: Walk about, / {Ta-ra-ra-ra|та-ра-ра-ра — напев без слов}…
 
 ru: Он часто вскакивал и, не извинившись, уходил в уборную.
-en: 
+en: He kept jumping up and going off to the lavatory without excusing himself.
 
 ru: Соседние столики его уже называли дядей и приваживали к себе на бокал пива.
-en: 
+en: The neighbouring tables were already calling him ‘{Uncle|«дядя» — так запросто зовут незнакомого пожилого мужчину}’ and coaxing him over for a glass of beer.
 
 ru: Но он не шел.
-en: 
+en: But he would not go.
 
 ru: Он стал вдруг гордым и подозрительным.
-en: 
+en: He had suddenly become proud and suspicious.
 
 # предмет для осмотра
 ru: Счет
-en: 
+en: Bill
 
 ru: Лиза решительно встала из-за стола:
-en: 
+en: Liza rose resolutely from the table:
 
 # говорит: Лиза
 ru: — Я пойду. А вы оставайтесь. Я сама дойду.
-en: 
+en: ‘I’m going. You stay. I’ll get home by myself.’
 
 # выбор игрока
 ru: Не допустить, как дворянин
-en: 
+en: Refuse to allow it, as a nobleman
 
 # выбор игрока
 ru: Отпустить Лизу одну
-en: 
+en: Let Liza go alone
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич махнул было рукой — пусть идет, — но дворянин поднялся в нем вместе с ним самим.
-en: 
+en: Ippolit Matveyevich gave a dismissive wave of the hand — let her go — but the nobleman in him rose to his feet together with him.
 
 # крылатая фраза (кусок строки)
 ru: Как дворянин, не могу допустить!
-en: 
+en: As a nobleman, I cannot allow it!
 
 # говорит: Ипполит Матвеевич
 ru: — Нет, зачем же? Как дворянин, не могу допустить! Сеньор! Счет! Ха-мы!..
-en: 
+en: ‘No, why should you? As a nobleman, I cannot allow it! {Señor|«сеньор» (исп. señor) — сударь, господин}! The bill! {Boo-oors|«Ха-мы!» — «хамы» по слогам: грубияны, невежи (boor — хам)}!…’
 
 ru: На счет Ипполит Матвеевич смотрел долго, раскачиваясь на стуле.
-en: 
+en: Ippolit Matveyevich gazed at the bill for a long time, swaying on his chair.
 
 # крылатая фраза (кусок строки)
 ru: Может быть, вам еще дать ключ от квартиры, где деньги лежат?
-en: 
+en: Perhaps you’d also like the key to the flat where the money is kept?
 
 # говорит: Ипполит Матвеевич
 ru: — Девять рублей двадцать копеек? — бормотал он. — Может быть, вам еще дать ключ от квартиры, где деньги лежат?
-en: 
+en: ‘Nine roubles twenty kopecks?’ he mumbled. ‘Perhaps you’d also like the key to the flat where the money is kept?’
 
 ru: Кончилось тем, что Ипполита Матвеевича свели вниз, бережно держа под руки.
-en: 
+en: It ended with Ippolit Matveyevich being led downstairs, carefully held by both arms.
 
 # предмет для осмотра
 ru: Номерок
-en: 
+en: Cloakroom ticket
 
 # заголовок записи в книжке
 ru: Номерок от гардероба
-en: 
+en: The cloakroom ticket
 
 ru: Лиза не могла убежать, потому что номерок от гардероба был у великосветского льва.
-en: 
+en: Liza could not run away, because the lion of high society had the cloakroom ticket.
 
 # подпись места · заголовок записи в книжке
 ru: Серебряный переулок
-en: 
+en: Serebryany Lane
 
 # дата и время
 ru: Москва · ночь
-en: 
+en: Moscow · night
 
 ru: В первом же переулке Ипполит Матвеевич навалился на Лизу плечом и стал хватать ее руками.
-en: 
+en: In the very first lane Ippolit Matveyevich leant his shoulder heavily against Liza and began grabbing at her with his hands.
 
 ru: Лиза молча отдиралась.
-en: 
+en: Liza struggled to free herself in silence.
 
 # говорит: Лиза
 ru: — Слушайте! — говорила она. — Слушайте! Слушайте!
-en: 
+en: ‘{Look here|«Слушайте!» — возглас протеста: послушайте, перестаньте!}!’ she kept saying. ‘{Look here|«Слушайте!» — возглас протеста: послушайте, перестаньте!}! {Look here|«Слушайте!» — возглас протеста: послушайте, перестаньте!}!’
 
 # крылатая фраза (кусок строки)
 ru: Поедем в номера!
-en: 
+en: Let’s go and {take a room|«в номера» — в меблированные комнаты, в гостиницу (take a room — снять номер)}!
 
 # говорит: Ипполит Матвеевич
 ru: — Поедем в номера! — убеждал Воробьянинов.
-en: 
+en: ‘Let’s go and {take a room|«в номера» — в меблированные комнаты, в гостиницу (take a room — снять номер)}!’ Vorobyaninov urged.
 
 # выбор игрока
 ru: Ударить кулачком в нос
-en: 
+en: Punch him on the nose with your little fist
 
 # выбор игрока
 ru: Звать на помощь
-en: 
+en: Call for help
 
 # дописано для игры (не из романа)
 ru: Лиза оглянулась было — звать на помощь, — но переулок был пуст.
-en: 
+en: Liza looked round — to call for help — but the lane was empty.
 
 ru: Лиза с силой высвободилась и, не примериваясь, ударила покорителя женщин кулачком в нос.
-en: 
+en: Liza wrenched herself free and, without taking aim, punched the conqueror of women on the nose with her little fist.
 
 # заголовок записи в книжке
 ru: Пенсне с золотой дужкой
 en: {Pince-nez|пенсне (франц. pince-nez — «щиплет нос»)} with a gold bridge
 
 ru: Сейчас же свалилось пенсне с золотой дужкой и, попав под квадратный носок баронских сапог, с хрустом раскрошилось.
-en: 
+en: At once the {pince-nez|пенсне (франц. pince-nez — «щиплет нос»)} with the gold bridge fell off and, landing under the square toe of the baronial boots, crumbled with a crunch.
 
 # стихи: строки через « / »
 ru: Ночной зефир / Струит эфир…
-en: 
+en: The night zephyr / Stirs the ether…
 
 ru: Лиза, захлебываясь слезами, побежала по Серебряному переулку к себе домой.
-en: 
+en: Liza, choking with tears, ran off home along Serebryany Lane.
 
 # стихи: строки через « / »
 ru: Шумит, / Бежит / Гвадалквивир.
-en: 
+en: It roars, / It pours, / The Guadalquivir.
 
 # выбор игрока
 ru: Трусить прочь с криком
-en: 
+en: Trot off, shouting
 
 # выбор игрока
 ru: Бежать за Лизой, просить прощения
-en: 
+en: Run after Liza and beg her forgiveness
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич шагнул было вслед за Лизой, но без пенсне ничего не видел.
-en: 
+en: Ippolit Matveyevich took a step after Liza, but without his {pince-nez|пенсне (франц. pince-nez — «щиплет нос»)} he could see nothing.
 
 ru: Ослепленный Ипполит Матвеевич мелко затрусил в противоположную сторону, крича:
-en: 
+en: The blinded Ippolit Matveyevich set off at a mincing trot in the opposite direction, shouting:
 
 # крылатая фраза (кусок строки)
 ru: Держи вора!
-en: 
+en: Stop thief!
 
 # говорит: Ипполит Матвеевич
 ru: — Держи вора!
-en: 
+en: ‘Stop thief!’
 
 # заголовок записи в книжке
 ru: Смоленский рынок
-en: 
+en: The Smolensk Market
 
 ru: Потом он долго плакал и, еще плача, купил у старушки все ее баранки вместе с корзиной.
-en: 
+en: Then he wept for a long time and, still weeping, bought from an old woman all her {bread rings|«баранки» — кольца из заварного теста, вроде бубликов, только суше}, basket and all.
 
 # предмет для осмотра
 ru: Баранки
-en: 
+en: {Bread rings|«баранки» — кольца из заварного теста, вроде бубликов, только суше}
 
 ru: Он вышел на Смоленский рынок, пустой и темный, и долго расхаживал там взад и вперед, разбрасывая баранки, как сеятель бросает семена.
-en: 
+en: He came out onto the Smolensk Market, empty and dark, and for a long time walked up and down there, scattering the {bread rings|«баранки» — кольца из заварного теста, вроде бубликов, только суше} as a sower scatters seed.
 
 ru: При этом он немузыкально кричал:
-en: 
+en: And all the while he shouted unmusically:
 
 # стихи: строки через « / »
 ru: Ходите, / Вы всюду бродите, / Та-ра-ра-ра…
-en: 
+en: Walk about, / You wander all about, / {Ta-ra-ra-ra|та-ра-ра-ра — напев без слов}…
 
 # выбор игрока
 ru: Раскрыть душу лихачу
-en: 
+en: Pour out your soul to the dashing cabman
 
 # выбор игрока
 ru: Держать язык за зубами
-en: 
+en: {Hold your tongue|держи язык за зубами, молчи (hold — держать, tongue — язык)}
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было промолчать, но душа просила собеседника.
-en: 
+en: Ippolit Matveyevich meant to keep quiet, but his soul longed for someone to talk to.
 
 # заголовок записи в книжке
 ru: Лихач
-en: 
+en: Dashing Cabman
 
 ru: Затем Ипполит Матвеевич подружился с лихачом, раскрыл ему всю душу и сбивчиво рассказал про брильянты.
-en: 
+en: Then Ippolit Matveyevich made friends with a dashing cabman, poured out his whole soul to him and told him, in a muddled way, about the diamonds.
 
 # крылатая фраза (кусок строки)
 ru: Веселый барин!
-en: 
+en: A jolly {gentleman|«барин» — господин (так извозчики величали седоков)}!
 
 # говорит: Лихач
 ru: — Веселый барин! — воскликнул извозчик.
-en: 
+en: ‘A jolly {gentleman|«барин» — господин (так извозчики величали седоков)}!’ exclaimed the cabman.
 
 ru: Ипполит Матвеевич действительно развеселился.
-en: 
+en: Ippolit Matveyevich had indeed grown merry.
 
 ru: Как видно, его веселье носило несколько предосудительный характер,
-en: 
+en: Evidently his merriment was of a somewhat reprehensible character,
 
 # подпись места · заголовок записи в книжке
 ru: Отделение милиции
-en: 
+en: The militia station
 
 # дата и время
 ru: Утро · одиннадцатый час
-en: 
+en: Morning · past ten
 
 ru: потому что часам к одиннадцати утра он проснулся в отделении милиции.
-en: 
+en: for towards eleven in the morning he woke up at the militia station.
 
 # предмет для осмотра
 ru: Деньги
-en: 
+en: Money
 
 ru: Из двухсот рублей, которыми он так позорно начал ночь наслаждений и утех, при нем оставалось только двенадцать.
-en: 
+en: Of the two hundred roubles with which he had so shamefully begun his night of pleasures and delights, he had only twelve left on him.
 
 ru: Ему казалось, что он умирает.
-en: 
+en: He felt as though he were dying.
 
 ru: Болел позвоночник, ныла печень, а на голову, он чувствовал, ему надели свинцовый котелок.
-en: 
+en: His spine hurt, his liver ached, and on his head, so he felt, someone had put a bowler hat made of lead.
 
 ru: Но ужаснее всего было то, что он решительно не помнил, где и как он мог истратить такие большие деньги.
-en: 
+en: But the most dreadful thing of all was that he absolutely could not remember where or how he could have spent such a large sum of money.
 
 ru: По дороге домой пришлось зайти к оптику и вставить в оправу пенсне новые стекла.
-en: 
+en: On the way home he had to call in at the optician’s and have new lenses put into the frame of his {pince-nez|пенсне (франц. pince-nez — «щиплет нос»)}.
 
 # подпись места
 ru: Комната Иванопуло
-en: 
+en: Ivanopulo’s room
 
 # дата и время
 ru: Сивцев Вражек · день
-en: 
+en: Sivtsev Vrazhek · day
 
 ru: Остап долго, с удивлением, рассматривал измочаленную фигуру Ипполита Матвеевича, но ничего не сказал.
-en: 
+en: Ostap studied Ippolit Matveyevich’s bedraggled figure for a long time, in astonishment, but said nothing.
 
 ru: Он был холоден и готов к борьбе.
-en: 
+en: He was cold and ready for the fight.
