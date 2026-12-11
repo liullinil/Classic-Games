@@ -350,7 +350,7 @@ ru: Остап шагнул было навстречу, но вспомнил �
 en: Ostap took a step towards her, but remembered the chair, the bracelet and the tea strainer.
 
 ru: При виде вдовушки Бендер повернулся и, не оглядываясь, пошел вдоль стены назад.
-en: At the sight of the little widow Bender turned round and, without a backward glance, retreated along the wall.
+en: At the sight of the little widow, Bender turned round and, without a backward glance, retreated along the wall.
 
 # говорит: Вдова Грицацуева
 ru: — Товарищ Бендер, — закричала вдова в восторге, — куда же вы?
@@ -680,7 +680,7 @@ ru: Ими преграждается доступ к нужному сотру�
 en: They {bar access|преграждают доступ (bar — загораживать, преграждать)} to the employee you need.
 
 ru: Посетитель, как тигр, ходит вдоль барьера, стараясь знаками обратить на себя внимание.
-en: The visitor {paces up and down|ходит взад и вперёд (pace — шагать, расхаживать)} the barrier like a tiger, trying to attract attention by making signs.
+en: The visitor {paces up and down|ходит взад и вперёд (pace — шагать, расхаживать)} along the barrier like a tiger, trying to attract attention by making signs.
 
 ru: Это удается не всегда.
 en: {It does not always work|это удаётся не всегда (work — и «работать», и «получаться, срабатывать»)}.
@@ -791,10 +791,10 @@ en: Down with upturned benches! Put them back {where they belong|на место
 
 # крылатая фраза (кусок строки)
 ru: В сквере приятно сидеть именно ночью.
-en: It is at night, {above all|прежде всего; именно}, that {a square|сквер (square — и «площадь», и сквер — сад на площади)} is pleasant to sit in.
+en: It is precisely at night that {a square|сквер (square — и «площадь», и сквер — сад на площади)} is pleasant to sit in.
 
 ru: В сквере приятно сидеть именно ночью. Воздух чист, и в голову лезут умные мысли!
-en: It is at night, {above all|прежде всего; именно}, that {a square|сквер (square — и «площадь», и сквер — сад на площади)} is pleasant to sit in. The air is clean, and clever thoughts come crowding into your head!
+en: It is precisely at night that {a square|сквер (square — и «площадь», и сквер — сад на площади)} is pleasant to sit in. The air is clean, and clever thoughts come crowding into your head!
 
 # выбор игрока
 ru: Ждать утра
@@ -1058,7 +1058,7 @@ en: ‘You are {getting personal|переходите на личности (get
 
 # говорит: Вдова Грицацуева
 ru: — Украл, украл! — твердила вдова.
-en: ‘You stole, you stole!’ the widow kept repeating.
+en: ‘You stole it, you stole it!’ the widow kept repeating.
 
 # крылатая фраза (кусок строки)
 ru: Остап Бендер никогда ничего не крал
