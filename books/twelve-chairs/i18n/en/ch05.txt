@@ -3,920 +3,920 @@
 
 # подпись места · заголовок записи в книжке
 ru: Старгород
-en: 
+en: Stargorod
 
 # дата и время
 ru: Понедельник, 25 апреля 1927 года · половина двенадцатого
-en: 
+en: Monday, 25 April 1927 · half past eleven
 
 ru: В половине двенадцатого с северо-запада, со стороны деревни Чмаровки, в Старгород вошел молодой человек лет двадцати восьми.
-en: 
+en: At half past eleven, from the north-west, from the direction of the village of Chmarovka, there walked into Stargorod a young man of about twenty-eight.
 
 # заголовок записи в книжке
 ru: Беспризорный
-en: 
+en: Street Urchin
 
 ru: За ним бежал беспризорный.
-en: 
+en: Behind him ran a street urchin.
 
 # говорит: Беспризорный
 ru: — Дядя, — весело кричал он, — дай десять копеек!
-en: 
+en: ‘Mister,’ he was shouting merrily, ‘{give us|дай (просторечие: us — «нам» вместо me — «мне»)} ten kopecks!’
 
 # выбор игрока
 ru: Дать мальчишке яблоко
-en: 
+en: Give the lad an apple
 
 # выбор игрока
 ru: Дать гривенник
-en: 
+en: Give him a ten-kopeck piece
 
 # дописано для игры (не из романа)
 ru: Гривенника у молодого человека не нашлось.
-en: 
+en: The young man had no ten-kopeck piece on him.
 
 ru: Молодой человек вынул из кармана нагретое яблоко и подал его беспризорному, но тот не отставал.
-en: 
+en: The young man took a warm apple out of his pocket and handed it to the urchin, but the boy {would not drop behind|не отставал (drop behind — отстать)}.
 
 # выбор игрока
 ru: Остановиться
-en: 
+en: Stop
 
 # выбор игрока
 ru: Прибавить шагу
-en: 
+en: Walk faster
 
 # дописано для игры (не из романа)
 ru: Молодой человек прибавил было шагу, но беспризорный не отставал.
-en: 
+en: The young man quickened his pace, but the urchin {would not drop behind|не отставал (drop behind — отстать)}.
 
 ru: Тогда пешеход остановился, иронически посмотрел на мальчика и тихо сказал:
-en: 
+en: Then the pedestrian stopped, looked ironically at the boy and said quietly:
 
 # крылатая фраза (кусок строки)
 ru: Может быть, тебе дать еще ключ от квартиры, где деньги лежат?
-en: 
+en: Perhaps you’d also like the key to the flat where the money is kept?
 
 # говорит: Остап Бендер
 ru: — Может быть, тебе дать еще ключ от квартиры, где деньги лежат?
-en: 
+en: ‘Perhaps you’d also like the key to the flat where the money is kept?’
 
 ru: Зарвавшийся беспризорный понял всю беспочвенность своих претензий и отстал.
-en: 
+en: The overreaching urchin grasped the utter groundlessness of his claims and {dropped behind|отстал (drop behind — отстать)}.
 
 # заголовок записи в книжке
 ru: Остап Бендер
-en: 
+en: Ostap Bender
 
 ru: Молодой человек солгал: у него не было ни денег, ни квартиры, где они могли бы лежать, ни ключа, которым можно было бы квартиру отпереть.
-en: 
+en: The young man had lied: he had neither money, nor a flat where it might be kept, nor a key with which to unlock the flat.
 
 ru: У него не было даже пальто.
-en: 
+en: He did not even have an overcoat.
 
 ru: В город молодой человек вошел в зеленом в талию костюме.
-en: 
+en: The young man had entered the town in a green suit {nipped in at the waist|приталенный, «в талию» (nip in — ушить, сделать уже)}.
 
 # предмет для осмотра
 ru: Шарф
-en: 
+en: Scarf
 
 ru: Его могучая шея была несколько раз обернута старым шерстяным шарфом,
-en: 
+en: His mighty neck was wrapped several times round in an old woollen scarf,
 
 # предмет для осмотра
 ru: Штиблеты
-en: 
+en: Ankle Boots
 
 # заголовок записи в книжке
 ru: Лаковые штиблеты апельсинного цвета
-en: 
+en: Orange {Patent-Leather|лаковые (patent leather — лакированная кожа)} Ankle Boots
 
 ru: ноги были в лаковых штиблетах с замшевым верхом апельсинного цвета.
-en: 
+en: his feet were in {patent-leather|лаковых (patent leather — лакированная кожа)} ankle boots with suede uppers the colour of oranges.
 
 ru: Носков под штиблетами не было.
-en: 
+en: There were no socks under the ankle boots.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Астролябия
-en: 
+en: Astrolabe
 
 ru: В руке молодой человек держал астролябию.
-en: 
+en: In his hand the young man held an astrolabe.
 
 ru: «О баядерка, ти-ри-рим, ти-ри-ра!» — запел он, подходя к привозному рынку.
-en: 
+en: ‘{O Bayadere, ti-ri-rim, ti-ri-ra|«О баядерка, ти-ри-рим, ти-ри-ра!» — напев из оперетты Кальмана «Баядера» (1921); bayadere — индийская храмовая танцовщица}!’ he {struck up|запел (strike up — затянуть песню)} as he approached the produce market.
 
 # подпись места · заголовок записи в книжке
 ru: Привозной рынок
-en: 
+en: The Produce Market
 
 ru: Тут для него нашлось много дела.
-en: 
+en: Here he found plenty to do.
 
 # выбор игрока
 ru: Втиснуться в шеренгу продавцов
-en: 
+en: Squeeze into the row of sellers
 
 # выбор игрока
 ru: Потолкаться у мануфактурных палаток
-en: 
+en: Jostle among the cloth stalls
 
 # дописано для игры (не из романа)
 ru: У мануфактурных палаток было не протолкнуться.
-en: 
+en: The crowd at the cloth stalls was too thick to push through.
 
 ru: Он втиснулся в шеренгу продавцов, торговавших на развале, выставил вперед астролябию и серьезным голосом стал кричать:
-en: 
+en: He squeezed into the row of sellers who had their goods laid out on the ground, thrust the astrolabe forward and began to shout in a serious voice:
 
 # выбор игрока
 ru: Посулить скидку делегациям и женотделам
-en: 
+en: Promise a discount to delegations and {women’s departments|«женотделы» — женские отделы при комитетах партии}
 
 # выбор игрока
 ru: Просто расхваливать товар
-en: 
+en: Just praise the wares
 
 # дописано для игры (не из романа)
 ru: Подумав, молодой человек прибавил про скидку.
-en: 
+en: After a moment’s thought, the young man added a word about a discount.
 
 # говорит: Остап Бендер
 ru: — Кому астролябию? Дешево продается астролябия! Для делегаций и женотделов скидка.
-en: 
+en: ‘Who’ll buy an astrolabe? Astrolabe {going cheap|продаётся задёшево (go cheap — продаваться дёшево)}! Discount for delegations and {women’s departments|«женотделы» — женские отделы при комитетах партии}.’
 
 ru: Неожиданное предложение долгое время не рождало спроса.
-en: 
+en: For a long time the unexpected supply created no demand.
 
 ru: Делегации домашних хозяек больше интересовались дефицитными товарами и толпились у мануфактурных палаток.
-en: 
+en: Delegations of housewives were more interested in goods {in short supply|дефицитными (in short supply — в недостатке, дефицитный)} and crowded round the cloth stalls.
 
 # заголовок записи в книжке
 ru: Агент Старгуброзыска
-en: 
+en: Agent of the {Stargorod CID|«Старгуброзыск» — Старгородский губернский уголовный розыск; CID (Criminal Investigation Department) — уголовный розыск в Британии}
 
 ru: Мимо продавца астролябии уже два раза прошел агент Старгуброзыска.
-en: 
+en: An agent of the {Stargorod CID|«Старгуброзыск» — Старгородский губернский уголовный розыск; CID (Criminal Investigation Department) — уголовный розыск в Британии} had already walked past the astrolabe seller twice.
 
 # выбор игрока
 ru: Стоять как ни в чем не бывало
-en: 
+en: Stand there {as if nothing were amiss|как ни в чём не бывало}
 
 # выбор игрока
 ru: Свернуть торговлю
-en: 
+en: {Shut up shop|свернуть торговлю (букв. «закрыть лавку»)}
 
 # дописано для игры (не из романа)
 ru: Молодой человек хотел было свернуть торговлю, но раздумал: скрывать ему было нечего.
-en: 
+en: The young man was about to {shut up shop|свернуть торговлю (букв. «закрыть лавку»)}, but {thought better of it|раздумал, передумал}: he had nothing to hide.
 
 ru: Но так как астролябия ни в какой мере не походила на украденную вчера из канцелярии Маслоцентра пишущую машинку, агент перестал магнетизировать молодого человека глазами и ушел.
-en: 
+en: But since the astrolabe in no way resembled the typewriter stolen the day before from the office of the {Butter Centre|«Маслоцентр» — всероссийский центр молочной (маслодельной) кооперации}, the agent stopped mesmerising the young man with his eyes and went away.
 
 # дата и время
 ru: Понедельник, 25 апреля 1927 года · к обеду
-en: 
+en: Monday, 25 April 1927 · by lunchtime
 
 # выбор игрока
 ru: Уступить слесарю за три рубля
-en: 
+en: Sell it to the locksmith for three roubles
 
 # выбор игрока
 ru: Поторговаться
-en: 
+en: Haggle
 
 # дописано для игры (не из романа)
 ru: Слесарь торговаться не стал и повернулся было уходить. Пришлось уступить.
-en: 
+en: The locksmith would not haggle and {made as if to leave|повернулся было уходить (make as if to — сделать вид, что собираешься)}. {There was nothing for it but to|ничего не оставалось, как; пришлось} give way.
 
 ru: К обеду астролябия была продана слесарю за три рубля.
-en: 
+en: By lunchtime the astrolabe had been sold to a locksmith for three roubles.
 
 # крылатая фраза (кусок строки)
 ru: Сама меряет… было бы что мерять
-en: 
+en: It measures {all by itself|сама (by itself — сам по себе, без чужой помощи)}… {as long as|лишь бы; было бы (as long as — если только)} there’s something to measure
 
 # говорит: Остап Бендер
 ru: — Сама меряет, — сказал молодой человек, передавая астролябию покупателю, — было бы что мерять.
-en: 
+en: ‘It measures {all by itself|сама (by itself — сам по себе, без чужой помощи)},’ said the young man, handing the astrolabe to the buyer, ‘{as long as|лишь бы; было бы (as long as — если только)} there’s something to measure.’
 
 # подпись места · заголовок записи в книжке
 ru: Улицы Старгорода
-en: 
+en: The Streets of Stargorod
 
 # дата и время
 ru: Понедельник, 25 апреля 1927 года · после обеда
-en: 
+en: Monday, 25 April 1927 · after lunch
 
 # заголовок записи в книжке
 ru: Столовая «Уголок вкуса»
-en: 
+en: The ‘Corner of Taste’ Canteen
 
 ru: Освободившись от хитрого инструмента, веселый молодой человек пообедал в столовой «Уголок вкуса» и пошел осматривать город.
-en: 
+en: {Having rid himself of|освободившись от (rid oneself of — избавиться от)} the cunning instrument, the cheerful young man had lunch at the ‘Corner of Taste’ canteen and {set off|отправился (set off — пуститься в путь)} to {look round|осмотреть (look round — осматривать)} the town.
 
 # выбор игрока
 ru: Пойти по Советской
-en: 
+en: Walk along Soviet Street
 
 # выбор игрока
 ru: Свернуть в переулок
-en: 
+en: Turn into a lane
 
 # дописано для игры (не из романа)
 ru: Молодой человек свернул было в переулок, но тот снова вывел его на Советскую.
-en: 
+en: The young man turned into a lane, but it led him straight back to Soviet Street.
 
 ru: Он прошел Советскую улицу, вышел на Красноармейскую (бывшая Большая Пушкинская), пересек Кооперативную и снова очутился на Советской.
-en: 
+en: He walked the length of Soviet Street, came out onto Red Army Street (formerly Great Pushkin Street), crossed Cooperative Street and {found himself|очутился (find oneself — оказаться)} in Soviet Street once more.
 
 # предмет для осмотра
 ru: Табличка на углу
-en: 
+en: The Sign on the Corner
 
 ru: Но это была уже не та Советская, которую он прошел: в городе было две Советских улицы.
-en: 
+en: But this was not the same Soviet Street that he had walked along: there were two Soviet Streets in the town.
 
 ru: Немало подивившись этому обстоятельству, молодой человек очутился на улице Ленских событий (бывшей Денисовской).
-en: 
+en: Having marvelled {not a little|немало} at this circumstance, the young man {found himself|очутился (find oneself — оказаться)} in {Lena Events Street|улица Ленских событий — в память о Ленском расстреле 1912 года, когда на золотых приисках у реки Лены войска стреляли в бастующих рабочих} (formerly Denisov Street).
 
 # заголовок записи в книжке
 ru: Особняк № 28
-en: 
+en: Mansion {No.|№ (сокращение от лат. numero — «числом»)} 28
 
 # подпись места
 ru: Улица Ленских событий
-en: 
+en: {Lena Events Street|улица Ленских событий — в память о Ленском расстреле 1912 года, когда на золотых приисках у реки Лены войска стреляли в бастующих рабочих}
 
 ru: Подле красивого двухэтажного особняка № 28 с вывеской
-en: 
+en: Beside the handsome two-storey mansion {No.|№ (сокращение от лат. numero — «числом»)} 28, bearing the sign
 
 # вывеска/табличка: строки через « / »
 ru: СССР, / РСФСР / 2-й ДОМ СОЦИАЛЬНОГО ОБЕСПЕЧЕНИЯ / СТАРГУБСТРАХА
-en: 
+en: USSR, / RSFSR / SOCIAL SECURITY HOME {No.|№ (сокращение от лат. numero — «числом»)} 2 / {OF THE STARGOROD PROVINCIAL INSURANCE OFFICE|«Старгубстраха» — Старгородского губернского управления социального страхования}
 
 # выбор игрока
 ru: Прикурить у дворника
-en: 
+en: {Get a light|прикурить (попросить огонька)} from the caretaker
 
 # выбор игрока
 ru: Пройти мимо особняка
-en: 
+en: Walk past the mansion
 
 # дописано для игры (не из романа)
 ru: Молодой человек прошел было мимо, но вернулся: захотелось курить.
-en: 
+en: The young man started to walk past, but came back: he wanted a smoke.
 
 # заголовок записи в книжке
 ru: Дворник Тихон
-en: 
+en: Tikhon the Caretaker
 
 ru: молодой человек остановился, чтобы прикурить у дворника, который сидел на каменной скамеечке при воротах.
-en: 
+en: the young man stopped to {get a light|прикурить (попросить огонька)} from the caretaker, who was sitting on a little stone bench by the gates.
 
 # предмет для осмотра
 ru: Скамеечка
-en: 
+en: Little Bench
 
 # выбор игрока
 ru: Спросить про невест
-en: 
+en: Ask about brides
 
 # выбор игрока
 ru: Спросить про особняк
-en: 
+en: Ask about the mansion
 
 # дописано для игры (не из романа)
 ru: Про особняк молодой человек решил спросить потом.
-en: 
+en: The young man decided to ask about the mansion later.
 
 # говорит: Остап Бендер
 ru: — А что, отец, — спросил молодой человек, затянувшись, — невесты у вас в городе есть?
-en: 
+en: ‘Tell me, dad,’ asked the young man, {drawing on his cigarette|затянувшись (draw on a cigarette — затягиваться)}, ‘are there any brides in this town of yours?’
 
 ru: Старик дворник ничуть не удивился.
-en: 
+en: The old caretaker was {not in the least|ничуть не (not in the least — нисколько)} surprised.
 
 # крылатая фраза (кусок строки)
 ru: Кому и кобыла невеста
-en: 
+en: For some, even a mare {makes a bride|сгодится в невесты (make здесь — «быть, выйти в»: she’ll make a good wife — из неё выйдет хорошая жена)}
 
 # говорит: Дворник Тихон
 ru: — Кому и кобыла невеста, — ответил он, охотно ввязываясь в разговор.
-en: 
+en: ‘For some, even a mare {makes a bride|сгодится в невесты (make здесь — «быть, выйти в»: she’ll make a good wife — из неё выйдет хорошая жена)},’ he replied, readily entering into the conversation.
 
 # крылатая фраза (кусок строки)
 ru: Больше вопросов не имею
-en: 
+en: No further questions
 
 # говорит: Остап Бендер
 ru: — Больше вопросов не имею, — быстро проговорил молодой человек.
-en: 
+en: ‘No further questions,’ the young man said quickly.
 
 ru: И сейчас же задал новый вопрос:
-en: 
+en: And at once he asked another question:
 
 # говорит: Остап Бендер
 ru: — В таком доме да без невест?
-en: 
+en: ‘A house like this, and no brides?’
 
 # заголовок записи в книжке
 ru: Государственная богадельня
-en: 
+en: The State Almshouse
 
 # говорит: Дворник Тихон
 ru: — Наших невест, — возразил дворник, — давно на том свете с фонарями ищут. У нас тут государственная богадельня: старухи живут на полном пенсионе.
-en: 
+en: ‘Our brides,’ the caretaker objected, ‘have long been searched for with lanterns in {the next world|«тот свет» — загробный мир}. What we have here is a state almshouse: the old women live {on full board|«на полном пенсионе» — на всём готовом, с жильём и едой (full board — «полный пансион»)}.’
 
 # говорит: Остап Бендер
 ru: — Понимаю. Это которые еще до исторического материализма родились?
-en: 
+en: ‘I see. You mean the ones born before historical materialism?’
 
 # говорит: Дворник Тихон
 ru: — Уж это верно. Когда родились, тогда и родились.
-en: 
+en: ‘That’s true enough. They were born when they were born.’
 
 # говорит: Остап Бендер
 ru: — А в этом доме что было до исторического материализма?
-en: 
+en: ‘And what was in this house before historical materialism?’
 
 # говорит: Дворник Тихон
 ru: — Когда было?
-en: 
+en: ‘When was that?’
 
 # говорит: Остап Бендер
 ru: — Да тогда, при старом режиме.
-en: 
+en: ‘Why, back then — under the old regime.’
 
 # заголовок записи в книжке
 ru: Бывший владелец дома
-en: 
+en: The Former Owner of the House
 
 # говорит: Дворник Тихон
 ru: — А, при старом режиме барин мой жил.
-en: 
+en: ‘Ah, under the old regime my master lived here.’
 
 # говорит: Остап Бендер
 ru: — Буржуй?
-en: 
+en: ‘A bourgeois?’
 
 # крылатая фраза (кусок строки)
 ru: Сам ты буржуй!
-en: 
+en: You’re a bourgeois yourself!
 
 # говорит: Дворник Тихон
 ru: — Сам ты буржуй! Сказано тебе — предводитель дворянства.
-en: 
+en: ‘You’re a bourgeois yourself! I’ve told you — the Marshal of the Nobility.’
 
 # говорит: Остап Бендер
 ru: — Пролетарий, значит?
-en: 
+en: ‘A proletarian, then?’
 
 # говорит: Дворник Тихон
 ru: — Сам ты пролетарий! Сказано тебе — предводитель.
-en: 
+en: ‘You’re a proletarian yourself! I’ve told you — the Marshal.’
 
 ru: Разговор с умным дворником, слабо разбиравшимся в классовой структуре общества, продолжался бы еще бог знает сколько времени, если бы молодой человек не взялся за дело решительно.
-en: 
+en: The conversation with the clever caretaker, who had only a feeble grasp of the class structure of society, might have gone on for God knows how much longer had the young man not {taken matters firmly in hand|решительно взялся за дело (take matters in hand — взять дело в свои руки)}.
 
 # выбор игрока
 ru: Предложить выпить
-en: 
+en: Suggest a drink
 
 # выбор игрока
 ru: Расспрашивать дальше на трезвую голову
-en: 
+en: Keep questioning him without a drink
 
 # дописано для игры (не из романа)
 ru: Но на трезвую голову дворник твердил одно: предводитель — и всё.
-en: 
+en: But sober, the caretaker kept repeating the one thing: the Marshal — and {that was that|и всё (и точка)}.
 
 # говорит: Остап Бендер
 ru: — Вот что, дедушка, — молвил он, — неплохо бы вина выпить.
-en: 
+en: ‘{Look here|вот что; послушай}, grandad,’ said he, ‘a drop of wine {wouldn’t come amiss|не помешала бы (come amiss — оказаться некстати)}.’
 
 # говорит: Дворник Тихон
 ru: — Ну, угости.
-en: 
+en: ‘Well, treat me, then.’
 
 # дата и время
 ru: Понедельник, 25 апреля 1927 года · вечер
-en: 
+en: Monday, 25 April 1927 · evening
 
 ru: На час оба исчезли,
-en: 
+en: The two of them vanished for an hour,
 
 ru: а когда вернулись назад, дворник был уже вернейшим другом молодого человека.
-en: 
+en: and when they came back, the caretaker was already the young man’s most faithful friend.
 
 # говорит: Остап Бендер
 ru: — Так я у тебя переночую, — говорил новый друг.
-en: 
+en: ‘So I’ll stay the night at your place,’ the new friend was saying.
 
 # говорит: Дворник Тихон
 ru: — По мне хоть всю жизнь живи, раз хороший человек.
-en: 
+en: ‘You can live here all your life {as far as I’m concerned|по мне; что до меня}, {seeing as|раз; поскольку} you’re {a good sort|хороший человек (sort — сорт; разг.: a good sort — славный малый)}.’
 
 # подпись места · заголовок записи в книжке
 ru: Дворницкая
-en: 
+en: The Caretaker’s Lodge
 
 ru: Добившись так быстро своей цели, гость проворно спустился в дворницкую, снял апельсинные штиблеты и растянулся на скамейке, обдумывая план действий на завтра.
-en: 
+en: Having achieved his aim so quickly, the guest nimbly went down into the caretaker’s lodge, took off his orange ankle boots and {stretched out|растянулся} on the bench, {thinking over|обдумывая (think over — обдумать)} his plan of action for the next day.
 
 ru: Звали молодого человека Остап Бендер.
-en: 
+en: The young man’s name was Ostap Bender.
 
 # крылатая фраза (кусок строки)
 ru: Мой папа был турецко-подданный
-en: 
+en: My papa was a Turkish subject
 
 ru: Из своей биографии он обычно сообщал только одну подробность: «Мой папа, — говорил он, — был турецко-подданный».
-en: 
+en: Of his biography he usually revealed only one detail: ‘My papa,’ he would say, ‘was a Turkish subject.’
 
 ru: Сын турецко-подданного за свою жизнь переменил много занятий.
-en: 
+en: The son of a Turkish subject had changed his occupation many times in the course of his life.
 
 ru: Живость характера, мешавшая ему посвятить себя какому-нибудь делу, постоянно кидала его в разные концы страны и теперь привела в Старгород без носков, без ключа, без квартиры и без денег.
-en: 
+en: A liveliness of character that prevented him from devoting himself to any one pursuit kept flinging him from one end of the country to the other, and now it had brought him to Stargorod without socks, without a key, without a flat and without money.
 
 ru: Лежа в теплой до вонючести дворницкой, Остап Бендер отшлифовывал в мыслях два возможных варианта своей карьеры.
-en: 
+en: Lying in the caretaker’s lodge, warm to the point of smelliness, Ostap Bender was mentally polishing two possible variants of his career.
 
 # выбор: мысль
 ru: Многоженство…
-en: 
+en: Polygamy…
 
 # заголовок записи в книжке
 ru: Чемодан многоженца и серый в яблоках костюм
-en: 
+en: The Polygamist’s Suitcase and the {Dapple-Grey|«серый в яблоках» — так говорят о масти лошади} Suit
 
 ru: Можно было сделаться многоженцем и спокойно переезжать из города в город, таская за собой новый чемодан с захваченными у дежурной жены ценными вещами.
-en: 
+en: He could become a polygamist and move calmly from town to town, lugging along a new suitcase full of valuables {carried off|захваченными (carry off — унести, захватить)} from {the wife on duty|«дежурная жена» — та, у которой он живёт сейчас}.
 
 # выбор: мысль
 ru: Или картина…
-en: 
+en: Or a painting…
 
 # заголовок записи в книжке
 ru: Картина «Большевики пишут письмо Чемберлену»
-en: 
+en: The Painting ‘Bolsheviks Writing a Letter to Chamberlain’
 
 ru: А можно было завтра же пойти в Стардеткомиссию и предложить им взять на себя распространение еще не написанной, но гениально задуманной картины: «Большевики пишут письмо Чемберлену», по популярной картине художника Репина: «Запорожцы пишут письмо султану».
-en: 
+en: Or else he could go to the {Stargorod Children’s Commission|«Стардеткомиссия» — Старгородская комиссия по улучшению жизни детей (помогала беспризорным)} the very next day and suggest that they {take on|взяли на себя} the distribution of a painting not yet painted but brilliantly conceived: ‘Bolsheviks Writing a Letter to Chamberlain’, after the popular painting by the artist Repin, ‘Zaporozhian Cossacks Writing a Letter to the Sultan’.
 
 ru: В случае удачи этот вариант мог бы принести рублей четыреста.
-en: 
+en: If it succeeded, this variant might {bring in|принести (доход)} some four hundred roubles.
 
 ru: Оба варианта были задуманы Остапом во время его последнего пребывания в Москве.
-en: 
+en: Both variants had been conceived by Ostap during his last stay in Moscow.
 
 ru: Вариант с многоженством родился под влиянием вычитанного в вечерней газете судебного отчета, где ясно указывалось, что некий многоженец получил всего два года без строгой изоляции.
-en: 
+en: The polygamy variant had been born under the influence of a court report he had read in an evening paper, which stated clearly that a certain polygamist had got only two years, without strict isolation.
 
 ru: Вариант № 2 родился в голове Бендера, когда он по контрамарке обозревал выставку АХРР.
-en: 
+en: Variant {No.|№ (сокращение от лат. numero — «числом»)} 2 had been born in Bender’s head while he was surveying the exhibition of the {Artists of Revolutionary Russia|АХРР — Ассоциация художников революционной России} {on a complimentary ticket|«по контрамарке» — по бесплатному пропуску}.
 
 ru: Однако оба проекта имели свои недостатки.
-en: 
+en: Both projects, however, had their drawbacks.
 
 ru: Начать карьеру многоженца без дивного, серого в яблоках костюма было невозможно.
-en: 
+en: It was impossible to begin a polygamist’s career without a marvellous {dapple-grey|«серый в яблоках» — так говорят о масти лошади} suit.
 
 ru: К тому же нужно было иметь хотя бы десять рублей для представительства и обольщения.
-en: 
+en: Besides, he would need at least ten roubles for {entertainment expenses|«представительство» — расходы на приём гостей, чтобы пустить пыль в глаза} and seduction.
 
 # крылатая фраза (кусок строки)
 ru: Низкий сорт, нечистая работа
-en: 
+en: Low grade, sloppy work
 
 ru: Можно было, конечно, жениться и в походном зеленом костюме, потому что мужская сила и красота Бендера были совершенно неотразимы для провинциальных Маргарит на выданье, но это было бы, как говорил Остап: «Низкий сорт, нечистая работа».
-en: 
+en: He could, of course, get married in his green travelling suit too, for Bender’s manly strength and good looks were utterly irresistible to provincial {Marguerites|«Маргариты» — как Маргарита (Гретхен) из «Фауста», которую соблазнил герой} of marriageable age, but that would be, as Ostap used to say, ‘Low grade, sloppy work.’
 
 ru: С картиной тоже не все обстояло гладко: могли встретиться чисто технические затруднения.
-en: 
+en: Nor was everything {plain sailing|гладко (plain sailing — букв. «простое плавание»: дело идёт без помех)} with the painting: purely technical difficulties might {crop up|возникнуть (crop up — неожиданно появиться)}.
 
 ru: Удобно ли будет рисовать т. Калинина в папахе и белой бурке, а т. Чичерина — голым по пояс?
-en: 
+en: Would it be quite proper to paint Com. Kalinin in a {tall fur hat|«папаха» — высокая меховая шапка} and a {white felt cloak|«белая бурка» — кавказский войлочный плащ}, and Com. Chicherin stripped to the waist?
 
 ru: В случае чего можно, конечно, нарисовать всех персонажей в обычных костюмах, но это уже не то.
-en: 
+en: {If it came to that|«в случае чего» — если уж придётся}, all the characters could of course be painted in ordinary clothes, but it wouldn’t be the same.
 
 # выбор игрока
 ru: Отложить оба проекта
-en: 
+en: Shelve both projects
 
 # выбор игрока
 ru: Взяться за многоженство
-en: 
+en: {Take up|взяться за (take up — заняться чем-то)} polygamy
 
 # дописано для игры (не из романа)
 ru: Но серого в яблоках костюма у Остапа не было.
-en: 
+en: But Ostap had no {dapple-grey|«серый в яблоках» — так говорят о масти лошади} suit.
 
 # крылатая фраза (кусок строки)
 ru: Не будет того эффекта!
-en: 
+en: It won’t have the right effect!
 
 # говорит: Остап Бендер
 ru: — Не будет того эффекта! — произнес Остап вслух.
-en: 
+en: ‘It won’t have the right effect!’ Ostap said aloud.
 
 ru: Тут он заметил, что дворник уже давно о чем-то горячо говорит.
-en: 
+en: At this point he noticed that the caretaker had for some time been talking heatedly about something.
 
 ru: Оказывается, дворник предался воспоминаниям о бывшем владельце дома:
-en: 
+en: {It turned out|оказалось (turn out — оказаться)} that the caretaker had abandoned himself to reminiscences of the former owner of the house:
 
 # говорит: Дворник Тихон
 ru: — Полицмейстер ему честь отдавал… Приходишь к нему, положим, буду говорить, на Новый год с поздравлением — трешку дает… На пасху, положим, буду говорить, еще трешку.
-en: 
+en: ‘The police chief used to salute him… You go to him, let’s say, {so to speak|«буду говорить» — присловье Тихона, вроде «так сказать»}, at New Year with your good wishes — he gives you a {three-rouble note|«трёшка» — трёхрублёвая бумажка}… At Easter, let’s say, {so to speak|«буду говорить» — присловье Тихона, вроде «так сказать»}, another three-rouble note.
 
 # говорит: Дворник Тихон
 ru: Да, положим, в день ангела ихнего поздравляешь… Ну, вот одних поздравительных за год рублей пятнадцать и набежит…
-en: 
+en: ‘And then, let’s say, you wish him well on his {name day|«день ангела» — именины (день святого, чьё имя носишь)}… Well, {there you are|вот и выходит}: from the greetings alone it {mounts up|набегает (mount up — накапливаться)} to fifteen roubles or so a year…
 
 # заголовок записи в книжке
 ru: Медаль, обещанная Тихону
-en: 
+en: The Medal Promised to Tikhon
 
 # говорит: Дворник Тихон
 ru: Медаль даже обещался мне представить. «Я, говорит, хочу, чтобы дворник у меня с медалью был». Так и говорил: «Ты, Тихон, считай себя уже с медалью…»
-en: 
+en: ‘He even promised to {put me up for|представить к (награде)} a medal. “I,” he says, “want my caretaker to have a medal.” That’s just what he used to say: “You, Tikhon, can consider yourself {as good as decorated|уже с медалью (as good as — всё равно что)}…”’
 
 # говорит: Остап Бендер
 ru: — Ну и что, дали?
-en: 
+en: ‘Well? Did they give you one?’
 
 # говорит: Дворник Тихон
 ru: — Ты погоди… «Мне, говорит, дворника без медали не нужно». В Санкт-Петербург поехал за медалью.
-en: 
+en: ‘{Hold on|погоди}… “I,” he says, “don’t want a caretaker without a medal.” {Off he went|и поехал (off he went — и он отправился)} to St Petersburg for the medal.
 
 # говорит: Дворник Тихон
 ru: Ну, в первый раз, буду говорить, не вышло. Господа чиновники не захотели. «Царь, говорят, в заграницу уехал, сейчас невозможно». Приказал мне барин ждать. «Ты, говорит, Тихон, жди, без медали не будешь».
-en: 
+en: ‘Well, the first time, {so to speak|«буду говорить» — присловье Тихона, вроде «так сказать»}, it {didn’t come off|не вышло (come off — удаться)}. The gentlemen officials didn’t want to. “The Tsar,” they say, “has gone {to foreign parts|«в заграницу» — за границу (просторечие)}, it’s impossible just now.” So the master told me to wait. “You, Tikhon,” he says, “wait — you won’t be left without a medal.”’
 
 # говорит: Остап Бендер
 ru: — А твоего барина что, шлепнули? — неожиданно спросил Остап.
-en: 
+en: ‘And your master — what, did they {bump him off|«шлёпнули» — убили, расстреляли (жарг.)}?’ Ostap asked unexpectedly.
 
 # говорит: Дворник Тихон
 ru: — Никто не шлепал. Сам уехал. Что ему тут было с солдатней сидеть… А теперь медали за дворницкую службу дают?
-en: 
+en: ‘Nobody {bumped him off|«не шлёпал» — не убивал (жарг.)}. He left {of his own accord|сам, по своей воле}. Why should he sit here with the soldiery… And do they give medals for a caretaker’s service nowadays?’
 
 # выбор игрока
 ru: Пообещать медаль
-en: 
+en: Promise him a medal
 
 # выбор игрока
 ru: Сказать правду: не дают
-en: 
+en: Tell the truth: they don’t
 
 # дописано для игры (не из романа)
 ru: Остап хотел было сказать правду, но вовремя спохватился.
-en: 
+en: Ostap {was on the point of|хотел было; чуть не} telling the truth, but {checked himself|спохватился, удержался} in time.
 
 # говорит: Остап Бендер
 ru: — Дают. Могу тебе выхлопотать.
-en: 
+en: ‘They do. I can wangle you one.’
 
 ru: Дворник с уважением посмотрел на Бендера.
-en: 
+en: The caretaker looked at Bender with respect.
 
 # говорит: Дворник Тихон
 ru: — Мне без медали нельзя. У меня служба такая.
-en: 
+en: ‘I can’t {do without|обойтись без} a medal. That’s the kind of job I have.’
 
 # говорит: Остап Бендер
 ru: — Куда ж твой барин уехал?
-en: 
+en: ‘So where did your master go?’
 
 # говорит: Дворник Тихон
 ru: — А кто его знает! Люди говорили, в Париж уехал.
-en: 
+en: ‘Who knows! People said he’d gone to Paris.’
 
 # крылатая фраза (кусок строки)
 ru: Белой акации, цветы эмиграции…
-en: 
+en: {White acacia|«Белой акации…» — Остап переиначивает старинный романс «Белой акации гроздья душистые»}, flowers of emigration…
 
 # говорит: Остап Бендер
 ru: — А!.. Белой акации, цветы эмиграции… Он, значит, эмигрант?
-en: 
+en: ‘Ah!… {White acacia|«Белой акации…» — Остап переиначивает старинный романс «Белой акации гроздья душистые»}, flowers of emigration… So he’s an émigré, is he?’
 
 # говорит: Дворник Тихон
 ru: — Сам ты эмигрант… В Париж, люди говорят, уехал. А дом под старух забрали… Их хоть каждый день поздравляй — гривенника не получишь!.. Эх! Барин был!..
-en: 
+en: ‘You’re an émigré yourself… He went to Paris, people say. And they took the house for the old women… You could congratulate them every day and you wouldn’t get a ten-kopeck piece!… Ah! {There was a master for you|вот это был барин! (there’s … for you — вот это …!)}!…’
 
 # предмет для осмотра
 ru: Звонок
-en: 
+en: Bell
 
 # заголовок записи в книжке
 ru: Ржавый звонок
-en: 
+en: The Rusty Bell
 
 ru: В этот момент над дверью задергался ржавый звонок.
-en: 
+en: At that moment the rusty bell above the door began to jerk.
 
 ru: Дворник, кряхтя, поплелся к двери, открыл ее и в сильнейшем замешательстве отступил.
-en: 
+en: Grunting, the caretaker shuffled to the door, opened it and stepped back in the utmost confusion.
 
 # заголовок записи в книжке
 ru: Ипполит Матвеевич Воробьянинов
-en: 
+en: Ippolit Matveyevich Vorobyaninov
 
 ru: На верхней ступеньке стоял Ипполит Матвеевич Воробьянинов, черноусый и черноволосый.
-en: 
+en: On the top step stood Ippolit Matveyevich Vorobyaninov, black-moustached and black-haired.
 
 ru: Глаза его сияли под пенсне довоенным блеском.
-en: 
+en: His eyes shone beneath his {pince-nez|пенсне (фр. «щиплющий нос»)} with a {pre-war|довоенным} gleam.
 
 # говорит: Дворник Тихон
 ru: — Барин! — страстно замычал Тихон. — Из Парижа!
-en: 
+en: ‘The master!’ Tikhon mooed passionately. ‘From Paris!’
 
 ru: Ипполит Матвеевич, смущенный присутствием в дворницкой постороннего, голые фиолетовые ступни которого только сейчас увидел из-за края стола, смутился и хотел было бежать,
-en: 
+en: Ippolit Matveyevich, disconcerted by the presence in the caretaker’s lodge of a stranger whose bare purple feet he had only just seen past the edge of the table, grew embarrassed and was about to flee,
 
 # выбор игрока
 ru: Вскочить навстречу гостю
-en: 
+en: Jump up to greet the guest
 
 # выбор игрока
 ru: Не вставать со скамейки
-en: 
+en: Stay on the bench
 
 # дописано для игры (не из романа)
 ru: Но лежать было некогда: такой гость бывает раз в жизни.
-en: 
+en: But this was no time for lying down: a guest like this comes once in a lifetime.
 
 ru: но Остап Бендер живо вскочил и низко склонился перед Ипполитом Матвеевичем.
-en: 
+en: but Ostap Bender sprang up briskly and bowed low before Ippolit Matveyevich.
 
 # крылатая фраза (кусок строки)
 ru: У нас хотя и не Париж, но милости просим к нашему шалашу.
-en: 
+en: It may not be Paris here, but {welcome to our humble abode|«милости просим к нашему шалашу» — добро пожаловать в наш скромный уголок}.
 
 # говорит: Остап Бендер
 ru: — У нас хотя и не Париж, но милости просим к нашему шалашу.
-en: 
+en: ‘It may not be Paris here, but {welcome to our humble abode|«милости просим к нашему шалашу» — добро пожаловать в наш скромный уголок}.’
 
 # говорит: Ипполит Матвеевич
 ru: — Здравствуй, Тихон, — вынужден был сказать Ипполит Матвеевич, — я вовсе не из Парижа. Чего тебе это взбрело в голову?
-en: 
+en: ‘Good day, Tikhon,’ Ippolit Matveyevich was obliged to say, ‘I’m not from Paris at all. What put that into your head?’
 
 ru: Но Остап Бендер, длинный благородный нос которого явственно чуял запах жареного, не дал дворнику и пикнуть.
-en: 
+en: But Ostap Bender, whose long, noble nose could distinctly {smell something cooking|«чуять запах жареного» — почуять выгодное дело (something’s cooking — что-то затевается)}, did not let the caretaker {so much as squeak|и пикнуть (not so much as — даже не)}.
 
 # говорит: Остап Бендер
 ru: — Отлично, — сказал он, кося глазом, — вы не из Парижа. Конечно, вы приехали из Кологрива навестить свою покойную бабушку.
-en: 
+en: ‘Splendid,’ he said, with a sidelong glance, ‘you’re not from Paris. Of course, you’ve come from Kologriv to visit your late grandmother.’
 
 # выбор игрока
 ru: Выставить дворника за дверь
-en: 
+en: {Show the caretaker the door|выставить дворника за дверь (show someone the door — указать кому-то на дверь)}
 
 # выбор игрока
 ru: Оставить дворника в дворницкой
-en: 
+en: Leave the caretaker in the lodge
 
 # дописано для игры (не из романа)
 ru: Нет, свидетель тут был ни к чему.
-en: 
+en: No, there was no need for a witness here.
 
 ru: Говоря так, он нежно обнял очумевшего дворника и выставил его за дверь прежде, чем тот понял, что случилось,
-en: 
+en: {So saying|говоря так}, he tenderly embraced the befuddled caretaker and put him out of the door before the man understood what had happened,
 
 # заголовок записи в книжке
 ru: Бумажный рубль
-en: 
+en: The Paper Rouble
 
 ru: а когда опомнился, то мог сообразить лишь то, что из Парижа приехал барин, что его, Тихона, выставили из дворницкой и что в левой руке его зажат бумажный рубль.
-en: 
+en: and when he {came to his senses|опомнился (come to one’s senses — прийти в себя)}, all he could {make out|сообразить, разобрать (make out — понять)} was that the master had come from Paris, that he, Tikhon, had been put out of the caretaker’s lodge, and that a paper rouble was clutched in his left hand.
 
 ru: Тщательно заперев за дворником дверь, Бендер обернулся к все еще стоявшему среди комнаты Воробьянинову и сказал:
-en: 
+en: Having carefully locked the door behind the caretaker, Bender turned to Vorobyaninov, who was still standing in the middle of the room, and said:
 
 # крылатая фраза (кусок строки)
 ru: Моя фамилия Бендер! Может, слыхали?
-en: 
+en: The name’s Bender! Heard of me, perhaps?
 
 # говорит: Остап Бендер
 ru: — Спокойно, все в порядке. Моя фамилия Бендер! Может, слыхали?
-en: 
+en: ‘Keep calm, everything’s in order. The name’s Bender! Heard of me, perhaps?’
 
 # говорит: Ипполит Матвеевич
 ru: — Не слышал, — нервно ответил Ипполит Матвеевич.
-en: 
+en: ‘I haven’t,’ Ippolit Matveyevich replied nervously.
 
 # говорит: Остап Бендер
 ru: — Ну, да откуда же в Париже может быть известно имя Остапа Бендера? Тепло теперь в Париже? Хороший город. У меня там двоюродная сестра замужем. Недавно прислала мне шелковый платок в заказном письме…
-en: 
+en: ‘Well, of course — how could the name of Ostap Bender be known in Paris? Is it warm in Paris now? A fine city. I’ve got a cousin who’s married there. She recently sent me a silk handkerchief in a registered letter…’
 
 # говорит: Ипполит Матвеевич
 ru: — Что за чепуха! — воскликнул Ипполит Матвеевич. — Какие платки? Я приехал не из Парижа, а из…
-en: 
+en: ‘What nonsense!’ exclaimed Ippolit Matveyevich. ‘What handkerchiefs? I haven’t come from Paris, but from…’
 
 # говорит: Остап Бендер
 ru: — Чудно, чудно! Из Моршанска.
-en: 
+en: ‘Wonderful, wonderful! From Morshansk.’
 
 ru: Ипполит Матвеевич никогда еще не имел дела с таким темпераментным молодым человеком, как Бендер, и почувствовал себя плохо.
-en: 
+en: Ippolit Matveyevich had never before had dealings with so spirited a young man as Bender, and he felt quite unwell.
 
 # выбор игрока
 ru: Откланяться
-en: 
+en: {Take your leave|откланяться (вежливо попрощаться и уйти)}
 
 # выбор игрока
 ru: Промолчать
-en: 
+en: Say nothing
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было промолчать, но не выдержал.
-en: 
+en: Ippolit Matveyevich meant to say nothing, but {could not contain himself|не выдержал (contain oneself — сдержаться)}.
 
 # говорит: Ипполит Матвеевич
 ru: — Ну, знаете, я пойду, — сказал он.
-en: 
+en: ‘Well, really, I’ll be going,’ he said.
 
 # крылатая фраза (кусок строки)
 ru: ГПУ к вам само придет.
-en: 
+en: The GPU will come to you {all by itself|само (by itself — сам по себе, без чужой помощи)}.
 
 # говорит: Остап Бендер
 ru: — Куда же вы пойдете? Вам некуда торопиться. ГПУ к вам само придет.
-en: 
+en: ‘And where will you go? You’ve nowhere to hurry to. The GPU will come to you {all by itself|само (by itself — сам по себе, без чужой помощи)}.’
 
 # выбор игрока
 ru: Сесть на лавку
-en: 
+en: Sit down on the bench
 
 # выбор игрока
 ru: Уйти, хлопнув дверью
-en: 
+en: Leave, slamming the door
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич шагнул было к двери — и вспомнил про ГПУ.
-en: 
+en: Ippolit Matveyevich took a step towards the door — and remembered the GPU.
 
 ru: Ипполит Матвеевич не нашелся, что ответить, расстегнул пальто с осыпавшимся бархатным воротником и сел на лавку, недружелюбно глядя на Бендера.
-en: 
+en: Ippolit Matveyevich could find no reply; he unbuttoned his overcoat with its moulting velvet collar and sat down on the bench, eyeing Bender with no great friendliness.
 
 # говорит: Ипполит Матвеевич
 ru: — Я вас не понимаю, — сказал он упавшим голосом.
-en: 
+en: ‘I don’t understand you,’ he said in a crestfallen voice.
 
 # говорит: Остап Бендер
 ru: — Это не страшно. Сейчас поймете. Одну минуточку.
-en: 
+en: ‘That’s nothing to worry about. You’ll understand in a moment. Just one little minute.’
 
 ru: Остап надел на голые ноги апельсинные штиблеты,
-en: 
+en: Ostap slipped his bare feet into the orange ankle boots,
 
 ru: прошелся по комнате и начал:
-en: 
+en: {took a turn about the room|прошёлся по комнате (take a turn — пройтись)} and began:
 
 # говорит: Остап Бендер
 ru: — Вы через какую границу? Польскую? Финляндскую? Румынскую? Должно быть, дорогое удовольствие.
-en: 
+en: ‘Which border did you cross? The Polish? The Finnish? The Romanian? It must be an expensive pleasure.
 
 # заголовок записи в книжке
 ru: Знакомые Остапа Бендера
-en: 
+en: Ostap Bender’s Acquaintances
 
 # говорит: Остап Бендер
 ru: Один мой знакомый переходил недавно границу, он живет в Славуте, с нашей стороны, а родители его жены — с той стороны.
-en: 
+en: ‘An acquaintance of mine crossed the border not long ago; he lives in Slavuta, on our side, and his wife’s parents live on the other side.
 
 # говорит: Остап Бендер
 ru: По семейному делу поссорился он с женой, а она из обидчивой фамилии. Плюнула ему в рожу и удрала через границу к родителям.
-en: 
+en: ‘Over some family matter he quarrelled with his wife, and she comes from a touchy family. She spat in his mug and bolted across the border to her parents.
 
 # говорит: Остап Бендер
 ru: Этот знакомый посидел дня три один и видит — дело плохо: обеда нет, в комнате грязно, и решил помириться. Вышел ночью и пошел через границу к тестю.
-en: 
+en: ‘So this acquaintance sat on his own for three days or so and saw that things were bad: no dinner, the room filthy — and he decided to {make it up|помириться (make it up — помириться)}. He went out one night and {set off|отправился (set off — пуститься в путь)} across the border to his {father-in-law|тесть (отец жены)}.
 
 # говорит: Остап Бендер
 ru: Тут его пограничники и взяли, пришили дело, посадили на шесть месяцев, а потом исключили из профсоюза. Теперь, говорят, жена прибежала назад, дура, а муж в допре сидит. Она ему передачу носит…
-en: 
+en: ‘That’s where the border guards nabbed him, {pinned a charge on him|«пришили дело» — повесили на него обвинение}, {put him away|посадили (в тюрьму)} for six months and then expelled him from the trade union. Now, they say, his wife has come running back, the fool, while the husband sits in {the house of correction|«допр» — дом принудительных работ, тюрьма}. She brings him parcels…
 
 # говорит: Остап Бендер
 ru: А вы тоже через польскую границу переходили?
-en: 
+en: ‘And did you cross the Polish border too?’
 
 # выбор игрока
 ru: Поклясться, что он подданный РСФСР
-en: 
+en: Swear that he is a subject of the RSFSR
 
 # выбор игрока
 ru: Возмутиться
-en: 
+en: Be indignant
 
 # дописано для игры (не из романа)
 ru: — Да как вы смеете… — начал было Ипполит Матвеевич и осекся.
-en: 
+en: ‘How dare you…’ Ippolit Matveyevich began, and {stopped short|осёкся (stop short — резко остановиться)}.
 
 # говорит: Ипполит Матвеевич
 ru: — Честное слово, — вымолвил Ипполит Матвеевич, чувствуя неожиданную зависимость от разговорчивого молодого человека, ставшего на его дороге к брильянтам, — честное слово, я подданный РСФСР. В конце концов я могу показать паспорт…
-en: 
+en: ‘Word of honour,’ Ippolit Matveyevich {brought out|вымолвил}, feeling an unexpected dependence on the talkative young man who now stood in his path to the diamonds, ‘word of honour, I am a subject of the RSFSR. {After all|в конце концов}, I can show you my passport…’
 
 # говорит: Остап Бендер
 ru: — При современном развитии печатного дела на Западе напечатать советский паспорт — это такой пустяк, что об этом смешно говорить…
-en: 
+en: ‘With the printing trade as advanced as it is in the West nowadays, printing a Soviet passport is such a trifle that it’s laughable to talk about it…
 
 # говорит: Остап Бендер
 ru: Один мой знакомый доходил до того, что печатал даже доллары. А вы знаете, как трудно подделать американские доллары? Там бумага с такими, знаете, разноцветными волосками. Нужно большое знание техники.
-en: 
+en: ‘One acquaintance of mine even {went so far as to|дошёл до того, что} print dollars. And do you know how hard it is to forge American dollars? The paper has these, you know, little multicoloured hairs in it. It calls for great technical knowledge.
 
 # говорит: Остап Бендер
 ru: Он удачно сплавлял их на московской черной бирже; потом оказалось, что его дедушка, известный валютчик, покупал их в Киеве и совершенно разорился, потому что доллары были все-таки фальшивые.
-en: 
+en: ‘He {palmed them off|сплавлял, сбывал (palm off — подсунуть обманом)} successfully on the Moscow black market; then {it turned out|оказалось (turn out — оказаться)} that his grandfather, a well-known currency speculator, had been buying them in Kiev and was completely ruined, because the dollars were counterfeit {after all|всё-таки, всё же}.
 
 # говорит: Остап Бендер
 ru: Так что вы со своим паспортом тоже можете прогадать.
-en: 
+en: ‘So you could {come a cropper|прогадать, сесть в лужу (come a cropper — разг. «грохнуться»; сначала так говорили о падении с лошади на охоте)} with your passport too.’
 
 ru: Ипполит Матвеевич, рассерженный тем, что вместо энергичных поисков брильянтов он сидит в вонючей дворницкой и слушает трескотню молодого нахала о темных делах его знакомых, все же никак не решался уйти.
-en: 
+en: Ippolit Matveyevich, angry that instead of searching energetically for the diamonds he was sitting in a smelly caretaker’s lodge, listening to the prattle of an impudent young man about the shady dealings of his acquaintances, still {could not bring himself to|никак не решался (bring oneself to — заставить себя)} leave.
 
 ru: Он чувствовал сильную робость при мысли о том, что неизвестный молодой человек разболтает по всему городу, что приехал бывший предводитель.
-en: 
+en: He was seized with timidity at the thought that the unknown young man would blab all over town that the former Marshal had come.
 
 ru: Тогда — всему конец, а может быть, еще посадят.
-en: 
+en: Then it would be the end of everything, and they might even {lock him up|посадят (lock up — запереть; посадить в тюрьму)}.
 
 # выбор игрока
 ru: Попросить молчать
-en: 
+en: Ask him to {keep quiet|молчать (keep quiet — помалкивать)}
 
 # выбор игрока
 ru: Встать и уйти
-en: 
+en: Get up and leave
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич приподнялся было с лавки — и сел снова.
-en: 
+en: Ippolit Matveyevich half rose from the bench — and sat down again.
 
 # говорит: Ипполит Матвеевич
 ru: — Вы все-таки никому не говорите, что меня видели, — просительно сказал Ипполит Матвеевич, — могут и впрямь подумать, что я эмигрант.
-en: 
+en: ‘{All the same|всё-таки; всё же}, don’t tell anyone you’ve seen me,’ Ippolit Matveyevich said pleadingly, ‘people might really think I’m an émigré.’
 
 # крылатая фраза (кусок строки)
 ru: Вот! Вот! Это конгениально!
-en: 
+en: {That’s it! That’s it!|«Вот! Вот!» — вот именно!} That’s {congenial|«конгениально»: Остап хочет сказать «гениально»; congenial — «близкий по духу, приятный»}!
 
 # говорит: Остап Бендер
 ru: — Вот! Вот! Это конгениально! Прежде всего актив: имеется эмигрант, вернувшийся в родной город. Пассив: он боится, что его заберут в ГПУ.
-en: 
+en: ‘{That’s it! That’s it!|«Вот! Вот!» — вот именно!} That’s {congenial|«конгениально»: Остап хочет сказать «гениально»; congenial — «близкий по духу, приятный»}! First of all, the assets: we have an émigré who has returned to his home town. Liabilities: he is afraid of being {hauled off|забранным, утащенным (haul off — уволочь)} to the GPU.’
 
 # говорит: Ипполит Матвеевич
 ru: — Да ведь я же вам тысячу раз говорил, что я не эмигрант.
-en: 
+en: ‘But I’ve told you a thousand times that I’m not an émigré.’
 
 # говорит: Остап Бендер
 ru: — А кто вы такой? Зачем вы сюда приехали?
-en: 
+en: ‘Then who are you? Why have you come here?’
 
 # говорит: Ипполит Матвеевич
 ru: — Ну, приехал из города N по делу.
-en: 
+en: ‘Well, I’ve come from the town of N on business.’
 
 # говорит: Остап Бендер
 ru: — По какому делу?
-en: 
+en: ‘What business?’
 
 # говорит: Ипполит Матвеевич
 ru: — Ну, по личному делу.
-en: 
+en: ‘Well, personal business.’
 
 # говорит: Остап Бендер
 ru: — И после этого вы говорите, что вы не эмигрант?.. Один мой знакомый тоже приехал…
-en: 
+en: ‘And after that you say you’re not an émigré?… An acquaintance of mine came here too…’
 
 ru: Тут Ипполит Матвеевич, доведенный до отчаяния историями о знакомых Бендера и видя, что его не собьешь с позиции, покорился.
-en: 
+en: At this point Ippolit Matveyevich, driven to despair by the stories about Bender’s acquaintances and seeing that {there was no budging him|«его не собьёшь с позиции» (budge — сдвинуть с места)}, {gave in|покорился, сдался (give in — уступить)}.
 
 # выбор игрока
 ru: Всё объяснить
-en: 
+en: Explain everything
 
 # выбор игрока
 ru: Стоять на своем: по личному делу
-en: 
+en: {Stand your ground|стоять на своём}: personal business
 
 # дописано для игры (не из романа)
 ru: — По личному делу, — повторил было Ипполит Матвеевич и махнул рукой.
-en: 
+en: ‘Personal business,’ Ippolit Matveyevich started to repeat, then {gave it up with a wave of his hand|махнул рукой (сдался)}.
 
 # говорит: Ипполит Матвеевич
 ru: — Хорошо, — сказал он, — я вам все объясню.
-en: 
+en: ‘Very well,’ he said, ‘I’ll explain everything to you.’
 
 # выбор: мысль
 ru: Такой может быть полезен…
-en: 
+en: A man like that could be useful…
 
 ru: «В конце концов без помощника трудно, — подумал Ипполит Матвеевич, — а жулик он, кажется, большой. Такой может быть полезен».
-en: 
+en: ‘{After all|в конце концов}, it’s hard without an assistant,’ thought Ippolit Matveyevich, ‘and he seems to be a great swindler. A man like that could be useful.’
