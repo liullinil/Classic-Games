@@ -79,7 +79,7 @@ en: At this point, to the misfortune of the music workers, Viktor Mikhailovich s
 
 # говорит: Полесов
 ru: — Конечно же, вам сюда, в тупик надо сворачивать! Праздника даже не могут организовать! — надрывался Полесов. — Сюда! Сюда! Удивительное безобразие!
-en: ‘Of course you’ve got to turn off here, into the dead end! They can’t even organise a holiday!’ Polesov yelled himself hoarse. ‘This way! This way! An astonishing disgrace!’
+en: ‘Of course you’ve got to turn off here, into the dead end! They can’t even organise a holiday!’ Polesov was yelling himself hoarse. ‘This way! This way! An astonishing disgrace!’
 
 ru: Грузовики Старкомхоза и Мельстроя развозили детей.
 en: Lorries belonging to {Stargorod Municipal Services|«Старкомхоз» — Старгородское коммунальное хозяйство} and {Mill Construction|«Мельстрой» — сокращённое название: мельничное строительство} were driving children about.
@@ -184,16 +184,16 @@ en: Everything walked, drove and marched towards the new tram depot, from which,
 
 # дата и время
 ru: Двадцатый год · субботник
-en: The year 1920 · a {voluntary Saturday|«субботник» — добровольная бесплатная работа в выходной день}
+en: The year 1920 · {voluntary Saturday work|«субботник» — добровольная бесплатная работа в выходной день}
 
 ru: Никто в точности не знал, когда начали строить старгородский трамвай.
 en: Nobody knew exactly when they had begun building the Stargorod tramway.
 
 ru: Как-то, в двадцатом году, когда начались субботники, деповцы и канатчики пошли с музыкой на Гусище и весь день копали какие-то ямы.
-en: One day in 1920, when the {voluntary Saturdays|«субботники» — добровольная бесплатная работа в выходные дни} began, the depot workers and the rope-makers marched off to Gusishche with a band and spent the whole day digging some pits or other.
+en: One day in 1920, when {voluntary Saturday work|«субботники» — добровольная бесплатная работа в выходные дни} began, the depot workers and the rope-makers marched off to Gusishche with a band and spent the whole day digging some pits or other.
 
 ru: Нарыли очень много глубоких и больших ям.
-en: They dug a great many deep, big pits.
+en: They dug a great many big, deep pits.
 
 ru: Среди работающих бегал товарищ в инженерской фуражке.
 en: A comrade in an engineer’s cap ran about among the workers.
@@ -202,7 +202,7 @@ ru: За ним ходили с разноцветными шестами дес
 en: Foremen with multicoloured poles followed him around.
 
 ru: В следующий субботник работали в том же месте.
-en: On the next {voluntary Saturday|«субботник» — добровольная бесплатная работа в выходной день} they worked in the same place.
+en: On the next day of {voluntary Saturday work|«субботник» — добровольная бесплатная работа в выходной день} they worked in the same place.
 
 ru: Две ямы, вырытые не там, где надо, пришлось снова завалить.
 en: Two pits, dug in the wrong place, had to be filled in again.
@@ -583,7 +583,7 @@ ru: «Старгородская правда»
 en: ‘The Stargorod Truth’
 
 ru: Третья полоса газеты, изобиловавшая заметками под скептическими заголовками: «Мало пахнет клубом», «По слабым точкам», «Осмотры нужны, но при чем тут блеск и длинные хвосты», «Хорошо и… плохо», «Чему мы рады и чему нет», «Подкрутить вредителей просвещения» и «С бумажным морем пора покончить» —
-en: The third page of the newspaper, which abounded in items under sceptical headlines: ‘It Hardly Smells of a Club’, ‘Hitting the Weak Spots’, ‘Inspections Are Needed, but Polish and Long Queues Are {Beside the Point|«при чём тут» — не к делу, ни при чём}’, ‘Good and… Bad’, ‘What We Are Glad About and What We Are Not’, ‘{Tighten the Screws on|«подкрутить» — прижать, призвать к порядку (tighten the screws — закрутить гайки)} the Wreckers of Education’ and ‘Time to Put an End to the Sea of Paper’ —
+en: The third page of the newspaper, which abounded in items under sceptical headlines: ‘It Hardly Smells of a Club’, ‘Hitting the Weak Spots’, ‘Inspections Are Needed, but Glitter and Long Queues Are {Beside the Point|«при чём тут» — не к делу, ни при чём}’, ‘Good and… Bad’, ‘What We Are Glad About and What We Are Not’, ‘{Tighten the Screws on|«подкрутить» — прижать, призвать к порядку (tighten the screws — закрутить гайки)} the Wreckers of Education’ and ‘Time to Put an End to the Sea of Paper’ —
 
 ru: стала дарить читателей солнечными и бодрыми заголовками очерков Маховика: «Как строим, как живем», «Гигант скоро заработает», «Скромный строитель» и далее, в том же духе.
 en: began to treat its readers to the sunny, cheerful headlines of Flywheel’s sketches: ‘How We Build, How We Live’, ‘The Giant Will Soon Start Working’, ‘A Modest Builder’ and so on, {in the same vein|в том же духе}.
@@ -929,7 +929,7 @@ ru: Треухов хотел сказать многое.
 en: Treukhov wanted to say a great deal.
 
 ru: И про субботники, и про тяжелую работу, обо всем, что сделано и что можно еще сделать.
-en: About the {voluntary Saturdays|«субботники» — добровольная бесплатная работа в выходные дни}, and about the hard work, about everything that had been done and that could still be done.
+en: About {voluntary Saturday work|«субботники» — добровольная бесплатная работа в выходные дни}, and about the heavy labour, about everything that had been done and that could still be done.
 
 ru: А сделать можно много: можно освободить город от заразного привозного рынка, построить крытые стеклянные корпуса, можно построить постоянный мост вместо временного, ежегодно сносимого ледоходом, можно, наконец, осуществить проект постройки огромной мясохладобойни.
 en: And a great deal could be done: the town could be freed from the infectious produce market, covered glass halls could be built, a permanent bridge could be built instead of the temporary one that was swept away every year by the {ice drift|«ледоход» — весенний ход льда по реке}, and finally the project for building an enormous {refrigerated slaughterhouse|«мясохладобойня» — бойня с холодильником для мяса} could be carried out.
