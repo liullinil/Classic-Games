@@ -69,7 +69,7 @@ ru: двухцветные костистые сельскохозяйствен
 en: two-coloured bony agricultural machines, wooden pitchforks, little baskets of early cherries sewn up in sacking, and herring barrels.
 
 ru: «Скрябина» не было.
-en: The ‘Skryabin’ was nowhere to be seen.
+en: The ‘Scriabin’ was nowhere to be seen.
 
 ru: Это очень беспокоило Ипполита Матвеевича.
 en: This worried Ippolit Matveyevich a great deal.
@@ -84,11 +84,11 @@ en: Go to the pier booth for tickets
 
 # дописано для игры (не из романа)
 ru: Остап шагнул было к будке пристани — и раздумал: «Скрябин» был пароход особенный.
-en: Ostap made a move towards the pier booth — and {thought better of it|раздумал (think better of — передумать)}: the ‘Skryabin’ was no ordinary steamer.
+en: Ostap made a move towards the pier booth — and {thought better of it|раздумал (think better of — передумать)}: the ‘Scriabin’ was no ordinary steamer.
 
 # говорит: Остап Бендер
 ru: — Что вы переживаете? — спросил Остап. — Вообразите, что «Скрябин» здесь. Ну, как вы на него попадете?
-en: ‘What are you fretting about?’ asked Ostap. ‘Imagine that the “Skryabin” is here. Well, how are you going to get aboard?
+en: ‘What are you fretting about?’ asked Ostap. ‘Imagine that the “Scriabin” is here. Well, how are you going to get aboard?
 
 # говорит: Остап Бендер
 ru: Если бы у нас даже были деньги на покупку билета, то и тогда бы ничего не вышло. Пароход этот пассажиров не берет.
@@ -103,10 +103,10 @@ en: While still on the train Ostap had managed to have a talk with {the man in c
 
 # заголовок записи в книжке · подпись места
 ru: Пароход «Скрябин»
-en: The steamer ‘Skryabin’
+en: The steamer ‘Scriabin’
 
 ru: Пароход «Скрябин», заарендованный Наркомфином, должен был совершать рейс от Нижнего до Царицына, останавливаясь у каждой пристани и производя тираж выигрышного займа.
-en: The steamer ‘Skryabin’, chartered by the People’s Commissariat of Finance, was to make a voyage from Nizhny to Tsaritsyn, stopping at every pier and {holding|проводя (hold — и «держать», и «проводить»: hold a meeting — проводить собрание)} {the draw of a lottery loan|«тираж выигрышного займа» — розыгрыш выигрышей по облигациям государственного займа}.
+en: The steamer ‘Scriabin’, chartered by the People’s Commissariat of Finance, was to make a voyage from Nizhny to Tsaritsyn, stopping at every pier and {holding|проводя (hold — и «держать», и «проводить»: hold a meeting — проводить собрание)} {the draw of a lottery loan|«тираж выигрышного займа» — розыгрыш выигрышей по облигациям государственного займа}.
 
 ru: Для этого из Москвы выехало целое учреждение: тиражная комиссия, канцелярия, духовой оркестр, кинооператор, корреспонденты центральных газет и театр Колумба.
 en: For this purpose a whole institution had {set out|выехало (set out — отправиться в путь)} from Moscow: the {draw commission|тиражная комиссия — проводит розыгрыш займа}, office staff, a brass band, a cameraman, correspondents of the central newspapers and the Columbus Theatre.
@@ -118,7 +118,7 @@ ru: До Сталинграда театр поступал на полное д
 en: {As far as|до (as far as — вплоть до)} Stalingrad the theatre was to be {kept entirely at the expense of|«поступал на полное довольствие» — получал всё содержание (стол и плату) от} the {draw commission|тиражная комиссия}, and after that it intended, {at its own risk|«на свой страх и риск» — под свою ответственность}, to make a long tour of the Caucasus and the Crimea with ‘The Marriage’.
 
 ru: «Скрябин» опоздал.
-en: The ‘Skryabin’ was late.
+en: The ‘Scriabin’ was late.
 
 ru: Обещали, что он придет из затона, где делались последние приготовления, только к вечеру.
 en: They promised that it would not arrive from the {backwater|«затон» — речной залив, где зимуют и ремонтируются суда}, where the final preparations were being made, until evening.
@@ -176,7 +176,7 @@ ru: Представитель «Станка» Персицкий смотре�
 en: Persitsky, the representative of ‘The Lathe’, was surveying the grounds of the fair through Zeiss binoculars with eightfold magnification.
 
 ru: Разворачиваясь против течения, подходил пароход «Скрябин».
-en: Turning against the current, the steamer ‘Skryabin’ was coming in.
+en: Turning against the current, the steamer ‘Scriabin’ was coming in.
 
 # предмет для осмотра
 ru: Щиты
@@ -221,10 +221,10 @@ en: The dockers were already toiling over the fireproof strongbox.
 
 # заголовок записи в книжке
 ru: Жоржетта Тираспольских
-en: Zhorzhetta Tiraspolskikh
+en: Georgette Tiraspolskikh
 
 ru: Инструктор акробатики Жоржетта Тираспольских гимнастическим шагом взбежала по сходням.
-en: The acrobatics instructor Zhorzhetta Tiraspolskikh ran up the gangway with a gymnastic stride.
+en: The acrobatics instructor Georgette Tiraspolskikh ran up the gangway with a gymnastic stride.
 
 # заголовок записи в книжке
 ru: Симбиевич-Синдиевич
@@ -302,7 +302,7 @@ en: They looked with disgust at the saxophones, flexatones, beer bottles and Esm
 
 # заголовок записи в книжке · предмет для осмотра
 ru: Тиражные колеса
-en: The lottery wheels
+en: The {lottery wheels|тиражные колёса — вращающиеся барабаны с номерами для розыгрыша займа}
 
 ru: Тиражные колеса были привезены на фордовском фургончике.
 en: The lottery wheels had been brought in a little Ford van.
@@ -684,7 +684,7 @@ en: But Bender was deaf.
 
 # заголовок записи в книжке
 ru: Гидравлический пресс
-en: The hydraulic {press|пресс}
+en: {Hydraulic press|гидравлический пресс}
 
 ru: Повернувшись спиною к председателю концессии, он внимательно следил за процедурой опускания гидравлического пресса в трюм.
 en: With his back turned to the chairman of the concession, he was attentively watching the procedure of lowering the hydraulic {press|пресс} into the {hold|трюм}.
@@ -854,7 +854,7 @@ ru: Еще слышался ропот работающих ундервудов
 en: The grumble of the working Underwoods could still be heard, but nature and the Volga were {coming into their own|брали своё (come into one’s own — вступить в свои права)}.
 
 ru: Нега охватила всех плывущих на пароходе «Скрябин».
-en: A blissful languor {took hold of|охватила (take hold of — охватить, завладеть)} everyone sailing on the steamer ‘Skryabin’.
+en: A blissful languor {took hold of|охватила (take hold of — охватить, завладеть)} everyone sailing on the steamer ‘Scriabin’.
 
 ru: Члены тиражной комиссии томно прихлебывали чай.
 en: The members of the {draw commission|тиражная комиссия} languidly sipped their tea.
@@ -946,7 +946,7 @@ ru: Симбиевич-Синдиевич после зрелого размыш
 en: After mature reflection Simbievich-Sindievich came to the conclusion that the {design|оформление (спектакля)} of ‘The Marriage’ was not so bad {after all|в конце концов; всё же}.
 
 ru: Раздраженный голос из темноты звал Жоржетту Тираспольских на совещание к режиссеру.
-en: An irritated voice from the darkness was calling Zhorzhetta Tiraspolskikh to a conference with the director.
+en: An irritated voice from the darkness was calling Georgette Tiraspolskikh to a conference with the director.
 
 ru: В деревнях лаяли собаки.
 en: Dogs were barking in the villages.

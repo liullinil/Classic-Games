@@ -422,8 +422,9 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | пятёрка (деньги); грош | five-rouble note; farthing |
 | домкрат; мол; мещанин | jack; mole; philistine |
 | Брокгауз и Ефрон; бронеподростки; потельработники | Brockhaus and Efron; quota adolescents; post and telegraph workers |
+| Жоржетта Тираспольских; Платон Плащук | Georgette Tiraspolskikh (Жоржетта — русская форма французского Georgette); Platon Plashchuk |
 | Скрябин (и пароход «Скрябин»); Ёлкин | Scriabin (the ‘Scriabin’ — привычное английское написание композитора); Yolkin |
-| пароход: корма; нос; гудок | stern; bows; hooter (stern и bows — в общем словаре, разметка не нужна) |
+| пароход: корма; нос; гудок; трюм; борта; дебаркадер | stern; bows; hooter (свисток-гудок — whistle); hold; sides; landing stage (все — в общем словаре, разметка не нужна) |
 | мальчик (Киса у Остапа); режиссёр Сестрин; оператор Полкан | boy; director; Polkan the cameraman |
 | взаимные расчёты; меблированные комнаты «Стоимость» | mutual settlements; the ‘Value’ furnished rooms |
 | «Повелитель бурь»; «Красная Латвия» | ‘Lord of the Storms’; ‘Red Latvia’ |
@@ -435,6 +436,9 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | лейб-гробовщик; «Яичница» (жених Эллочки); Кисочка; Ипа; фортинбрасовцы | undertaker-in-ordinary; Omelette; Kisochka; Ipa; Fortinbrasites |
 | кобеляж, кобелировать; «самопадающая ручка» | tomcatting; self-falling pen |
 | сквер; пролётки | little public garden; droshkies |
+| тиражный; местком; гендоговор; звуковое оформление | lottery (lottery steamer); trade-union committee; general agreement; the sound effects |
+| толстенький; толстячок; толстунчик; толстяк; «Толстенький!» (обращение) | plump; little fat man; podgy little fellow; fat man; ‘Tubby!’ |
+| эспаньолка; дощечки; таблички; «она же» | goatee; plaques; signs; alias |
 | № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
 
 Новое сквозное слово, которого нет в таблице, — как решил, так и пиши одинаково по всей главе и упомяни в отчёте.

@@ -140,7 +140,7 @@ kinds = [сущ. мн. ч.] роды; виды; сорта; (come in two kinds �
 indirect = [прил.] косвенный; непрямой
 include = [гл., наст.; инф.] включают; включать; (the direct ones include — к прямым относятся)
 admittance = [сущ. неисч.] вход; доступ; (no admittance — вход воспрещён)
-unauthorised = [прил.] посторонний; не имеющий права; неразрешённый (брит.; амер. unauthorized); (unauthorised persons — посторонние)
+unauthorised = [прил.] посторонний; не имеющий права; неразрешённый (брит.; амер. unauthorized); (unauthorised persons — посторонние); неуполномоченный
 frequented = [гл., 3-я ф.; прил.] посещаемый; (heavily frequented — многолюдный, бойкий) | frequent = часто посещать; частый (прил.)
 pernicious = [прил.] пагубный; зловредный; вредоносный
 daredevil = [сущ. ед. ч.] смельчак; сорвиголова

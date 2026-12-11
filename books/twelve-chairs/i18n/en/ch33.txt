@@ -558,7 +558,7 @@ en: Walking backwards, Ostap and Vorobyaninov dragged the banner towards the cap
 
 # заголовок записи в книжке
 ru: Толстенький заведующий хозяйством
-en: The plump little supplies manager
+en: The plump supplies manager
 
 ru: Перед ними, воздев руки к звездам, бежал толстячок, заведующий хозяйством.
 en: {In front of|перед} them, his arms raised to the stars, ran the plump little supplies manager.

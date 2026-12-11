@@ -256,7 +256,7 @@ en: The concessionaires carried the finished and dried slogan below and fastened
 
 # заголовок записи в книжке
 ru: Толстенький заведующий хозяйством
-en: The plump little supplies manager
+en: The plump supplies manager
 
 ru: Толстячок, нанявший Остапа, сбежал на берег и оттуда смотрел работу нового художника.
 en: The plump little man who had hired Ostap ran down on to the shore and from there inspected the new artist’s work.
@@ -328,7 +328,7 @@ en: The {draw hall|тиражный зал — зал, где проводят �
 
 # заголовок записи в книжке · предмет для осмотра
 ru: Тиражные колеса
-en: The {draw wheels|тиражные колёса — вращающиеся барабаны с номерами для розыгрыша}
+en: The {lottery wheels|тиражные колёса — вращающиеся барабаны с номерами для розыгрыша займа}
 
 ru: Тиражный аппарат методически выбрасывал комбинации цифр.
 en: The {draw machine|тиражный аппарат — машина для розыгрыша займа} methodically {threw out|выбрасывал (throw out — выбрасывать)} combinations of figures.

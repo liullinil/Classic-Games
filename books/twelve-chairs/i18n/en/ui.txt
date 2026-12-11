@@ -207,7 +207,7 @@ en: Heat in the hostel, the great schemer’s bruises and the premiere of ‘The
 
 # описание главы XXXI в оглавлении
 ru: Нижний Новгород: Остап нанимается на тиражный пароход «Скрябин» художником, а Ипполит Матвеевич — «шустрым мальчиком» при нём.
-en: Nizhny Novgorod: Ostap takes a job as artist on the lottery steamer ‘Skryabin’, and Ippolit Matveyevich as his ‘nimble boy’.
+en: Nizhny Novgorod: Ostap takes a job as artist on the lottery steamer ‘Scriabin’, and Ippolit Matveyevich as his ‘nimble boy’.
 
 # описание главы XXXII в оглавлении
 ru: Остап режет из картона сеятеля, разбрасывающего облигации, а ночью концессионеры вскрывают стул на палубе.
