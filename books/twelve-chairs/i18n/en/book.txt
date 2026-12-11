@@ -706,7 +706,7 @@ en: Sightseers
 
 # имя говорящего
 ru: Сионские дети
-en: Children of Zion
+en: The Sioni Children
 
 # имя говорящего
 ru: Сторож клуба
