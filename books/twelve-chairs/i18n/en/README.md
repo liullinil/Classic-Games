@@ -422,6 +422,9 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | пятёрка (деньги); грош | five-rouble note; farthing |
 | домкрат; мол; мещанин | jack; mole; philistine |
 | Брокгауз и Ефрон; бронеподростки; потельработники | Brockhaus and Efron; quota adolescents; post and telegraph workers |
+| Скрябин; Ёлкин | Scriabin; Yolkin |
+| пароход: задира-кларнет; «самовары» (медные трубы); клистирный батальон | the belligerent clarinet; ‘samovars’; the enema battalion |
+| тиражная лоханка; деткомиссия; скрижаль; ответственные работники | the lottery tub; Children’s Commission; tablet; senior officials |
 | № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
 
 Новое сквозное слово, которого нет в таблице, — как решил, так и пиши одинаково по всей главе и упомяни в отчёте.
