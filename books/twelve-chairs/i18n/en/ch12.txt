@@ -49,7 +49,7 @@ ru: через который бежал коридорный Александр
 en: across which Alexander the corridor attendant was running with a little bundle of dirty linen.
 
 ru: В коридорах «Сорбонны» зашумели.
-en: Noise broke out in the corridors of the ‘Sorbonne’.
+en: The corridors of the ‘Sorbonne’ filled with noise.
 
 # заголовок записи в книжке
 ru: Делегаты из уездов
@@ -253,7 +253,7 @@ en: Ippolit Matveyevich pressed his lips together and walked past, but he was bu
 
 # говорит: Ипполит Матвеевич
 ru: — Здравствуйте, батюшка, — сказал он с невыразимой сладостью.
-en: ‘How do you do, Father,’ he said with inexpressible sweetness.
+en: ‘Good day to you, Father,’ he said with inexpressible sweetness.
 
 ru: Отец Федор собрал весь сарказм, положенный ему богом, и ответствовал:
 en: Father Fyodor mustered all the sarcasm allotted to him by God and {made reply|ответствовал (книжн., с оттенком старины)}:
@@ -274,7 +274,7 @@ en: ‘I didn’t bruise you, I hope, at our last encounter?’
 
 # говорит: Отец Федор
 ru: — Нет, отчего же, очень приятно было встретиться, — ответил ликующий отец Федор.
-en: ‘No, not at all — it was a great pleasure to meet,’ replied the jubilant Father Fyodor.
+en: ‘Not at all — it was a real pleasure to {run into you|run into — случайно встретить; и «налететь, столкнуться»},’ replied the jubilant Father Fyodor.
 
 ru: Их снова разнесло.
 en: Once more they were carried apart.
@@ -574,11 +574,11 @@ en: ‘But there’s a chair here too, isn’t there?’
 
 # крылатая фраза (кусок строки)
 ru: Один шанс против десяти. Чистая математика
-en: One chance against ten. Pure mathematics
+en: {Ten to one against|«один шанс против десяти»: десять к одному, что не повезёт}. Pure mathematics
 
 # говорит: Остап Бендер
 ru: — Один шанс против десяти. Чистая математика. Да и то если гражданин Грицацуев не растапливал им буржуйку.
-en: ‘One chance against ten. Pure mathematics. And that’s only if Citizen Gritsatsuyev hasn’t been using it to light his {stove|«буржуйка» — железная печка-времянка: в голодные годы её топили чем придётся, и мебелью тоже}.’
+en: ‘{Ten to one against|«один шанс против десяти»: десять к одному, что не повезёт}. Pure mathematics. And that’s only if Citizen Gritsatsuyev hasn’t been using it to light his {stove|«буржуйка» — железная печка-времянка: в голодные годы её топили чем придётся, и мебелью тоже}.’
 
 # говорит: Ипполит Матвеевич
 ru: — Не шутите так, не нужно.
@@ -898,7 +898,7 @@ ru: Очень часто на страницах иллюстрированны
 en: Very often the pages of the illustrated magazines carried a photographic portrait of the handsome hussar — a jacket embroidered with {brandenburgs|«бранденбуры» — нашитые поперёк груди шнуры с петлями: застёжка гусарской куртки} and trimmed with grainy astrakhan, high, slicked-down sideburns and a short, conquering nose.
 
 ru: За графом Булановым катилась слава участника многих тайных дуэлей, имевших роковой исход, явных романов с наикрасивейшими, неприступнейшими дамами света, сумасшедших выходок против уважаемых в обществе особ и прочувствованных кутежей, неизбежно кончавшихся избиением штафирок.
-en: Behind Count Bulanov rolled the fame of a participant in many secret duels with fatal outcomes, in open love affairs with the most beautiful and most unapproachable ladies of society, in mad escapades at the expense of persons respected in society and in heartfelt carousals that invariably ended in the beating up of {civvies|«штафирки» — презрительное военное прозвище штатских}.
+en: Behind Count Bulanov rolled the fame of a participant in many secret duels with fatal outcomes, in open love affairs with the most beautiful and most unapproachable ladies of fashion, in mad escapades at the expense of persons respected in society and in heartfelt carousals that invariably ended in the beating up of {civvies|«штафирки» — презрительное военное прозвище штатских}.
 
 ru: Граф был красив, молод, богат, счастлив в любви, счастлив в картах и в наследовании имущества.
 en: The count was handsome, young, rich, lucky in love, lucky at cards and lucky in inheriting property.
@@ -1039,7 +1039,7 @@ ru: Дубовый гроб
 en: The oak coffin
 
 ru: Подвиг схимника Евпла наполнил удивлением обитель. Он ел только сухари, запас которых ему возобновляли раз в три месяца.
-en: The {ascetic feat|«подвиг» — в церковном смысле: подвиг благочестия} of the ascetic monk Yevpl filled the monastery with amazement. He ate nothing but rusks, the supply of which was renewed for him once every three months.
+en: The {feat|«подвиг» — в церковном смысле: подвиг благочестия} of Yevpl the ascetic monk filled the monastery with amazement. He ate nothing but rusks, the supply of which was renewed for him once every three months.
 
 ru: Так прошло двадцать лет. Евпл считал свою жизнь мудрой, правильной и единственно верной. Жить ему стало необыкновенно легко, и мысли его были хрустальными. Он постиг жизнь и понял, что иначе жить нельзя.
 en: Twenty years passed in this way. Yevpl considered his life wise, proper and the only true one. Living had become extraordinarily easy for him, and his thoughts were crystalline. He had comprehended life and understood that it was impossible to live otherwise.
@@ -1086,7 +1086,7 @@ ru: В ночь, наступившую за тем днем, когда схи�
 en: On the night that followed the day on which the ascetic monk finally understood that everything in his comprehension was full of light, he unexpectedly woke up. This surprised him. He never woke up at night.
 
 ru: Размышляя о том, что его разбудило, он снова заснул и сейчас же опять проснулся, чувствуя сильное жжение в спине. Постигая причину этого жжения, он старался заснуть, но не мог. Что-то мешало ему. Он не спал до утра.
-en: Pondering what had woken him, he fell asleep again and at once woke up again, feeling a strong burning sensation in his back. Trying to fathom the cause of this burning, he did his best to fall asleep, but could not. Something was bothering him. He lay awake until morning.
+en: Pondering what had woken him, he fell asleep again and at once woke up again, feeling a strong burning sensation in his back. Trying to comprehend the cause of this burning, he did his best to fall asleep, but could not. Something was bothering him. He lay awake until morning.
 
 ru: В следующую ночь его снова кто-то разбудил. Он проворочался до утра, тихо стеная и незаметно для самого себя почесывая руки.
 en: The next night someone woke him again. He {tossed and turned|проворочался (toss and turn — ворочаться без сна)} until morning, quietly moaning and, without noticing it himself, scratching his arms.
@@ -1137,7 +1137,7 @@ ru: Клопы размножались необыкновенно быстро.
 en: The bedbugs multiplied with extraordinary speed. The ascetic monk’s mighty health, which twenty-five years of fasting had been unable to break, was noticeably declining.
 
 ru: Началась темная, отчаянная жизнь. Гроб стал казаться схимнику Евплу омерзительным и неудобным.
-en: A dark, desperate life began. The coffin began to seem loathsome and uncomfortable to Yevpl the ascetic monk.
+en: A dark, desperate life began. The coffin came to seem loathsome and uncomfortable to Yevpl the ascetic monk.
 
 # заголовок записи в книжке
 ru: Лучина
@@ -1147,10 +1147,10 @@ ru: Ночью, по совету крестьянина, он жег клопо
 en: At night, on the peasant’s advice, he burned the bedbugs with a {lighted splinter|«лучина» — тонкая щепка: её жгли вместо свечи}. The bedbugs died, but {did not surrender|ср. «Гвардия умирает, но не сдаётся» — слова, приписанные генералу Камброну при Ватерлоо}.
 
 ru: Было испробовано последнее средство: продукты бр. Глик — розовая жидкость с запахом отравленного персика под названием «Клопин». Но и это не помогло. Положение ухудшалось.
-en: The last remedy was tried: a product of the Glik {Bros.|«бр.» — братья (Bros. = Brothers)} — a pink liquid smelling of poisoned peach and going by the name of ‘{Klopin|«Клопин» — жидкость от клопов (от слова «клоп»)}’. But even this did not help. The situation was growing worse.
+en: The last remedy was tried: a product of Glik {Bros.|«бр.» — братья (Bros. = Brothers)} — a pink liquid smelling of poisoned peach and going by the name of ‘{Klopin|«Клопин» — жидкость от клопов (от слова «клоп»)}’. But even this did not help. The situation was growing worse.
 
 ru: Через два года от начала великой борьбы отшельник случайно заметил, что совершенно перестал думать о смысле жизни, потому что круглые сутки занимался травлей клопов.
-en: Two years after the start of the great struggle, the hermit happened to notice that he had completely stopped thinking about the meaning of life, because he spent {round the clock|круглые сутки} exterminating bedbugs.
+en: Two years after the start of the great struggle, the hermit happened to notice that he had completely stopped thinking about the meaning of life, because he was busy {round the clock|круглые сутки} exterminating bedbugs.
 
 ru: Тогда он понял, что ошибся. Жизнь так же, как и двадцать пять лет назад, была темна и загадочна. Уйти от мирской тревоги не удалось. Жить телом на земле, а душой на небесах оказалось невозможным.
 en: Then he understood that he had been mistaken. Life, just as twenty-five years before, was dark and mysterious. He had not managed to escape from worldly cares. To live with one’s body on earth and one’s soul in heaven had proved impossible.
@@ -1295,7 +1295,7 @@ en: The Widow Gritsatsuyeva
 
 # говорит: Остап Бендер
 ru: — Знойная женщина, — сказал Остап, — мечта поэта. Провинциальная непосредственность. В центре таких субтропиков давно уже нет, но на периферии, на местах — еще встречаются.
-en: ‘A sultry woman,’ said Ostap, ‘a poet’s dream. Provincial spontaneity. {At the centre|«в центре» — в столице, у центральной власти} such subtropics disappeared long ago, but on the periphery, {in the localities|«на местах» — советский канцелярский оборот: в провинции, на низовом уровне}, they can still be found.’
+en: ‘A sultry woman,’ said Ostap, ‘a poet’s dream. Provincial spontaneity. {In the centre|«в центре» — в столице, у центральной власти} such subtropics disappeared long ago, but on the periphery, {in the localities|«на местах» — советский канцелярский оборот: в провинции, на низовом уровне}, they can still be found.’
 
 # говорит: Ипполит Матвеевич
 ru: — Когда же свадьба?
