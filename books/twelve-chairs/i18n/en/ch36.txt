@@ -108,7 +108,7 @@ en: the travellers {made their way|проникли, пробрались (make 
 
 # подпись места · заголовок записи в книжке
 ru: «Цветник»
-en: The ‘Flower Garden’
+en: The ‘{Flower Garden|«Цветник» — парк в центре Пятигорска}’
 
 # выбор игрока
 ru: Заплатить за вход

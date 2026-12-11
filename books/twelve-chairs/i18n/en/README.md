@@ -459,6 +459,10 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | пароход «Карл Либкнехт» | the ‘Karl Liebknecht’ |
 | «Контора пишет»; «Ходу, Киса!»; «Берегите пенсне, Киса!»; «промедление смерти подобно» | ‘The office keeps scribbling’; ‘Get a move on, Kisa!’; ‘Mind your pince-nez, Kisa!’; delay is akin to death |
 | русское слово, на котором держится шутка (ферзь — королева) | транслитом в кавычках с подсказкой: ‘ferz’, ‘koroleva’ |
+| Кавказ: Столовая гора; Крестовый перевал; Боковой хребет; Дарьяльское ущелье; замок Тамары | Table Mountain; the Cross Pass; the Lateral Range; the Daryal Gorge; Tamara’s Castle |
+| Военно-Грузинская дорога; Кавказский хребет; станция Ларс; духан; «Цветник» | the Georgian Military Road; the Caucasus Range; Lars Station; dukhan; the ‘Flower Garden’ |
+| Закавтопромторг; «Трек»; железнодорожный заяц | Transcaucasian Motor Trade; the ‘Trek’; fare-dodger |
+| любительская колбаса; концессионная колбаса; клюка | amateur sausage; the concession sausage; stick |
 | № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
 
 Новое сквозное слово, которого нет в таблице, — как решил, так и пиши одинаково по всей главе и упомяни в отчёте.
