@@ -25,7 +25,7 @@ en: Ippolit Matveyevich, having come out of the caretaker’s lodge and feeling 
 
 # заголовок записи в книжке · подпись места
 ru: Улицы Старгорода
-en: The Streets of Stargorod
+en: The streets of Stargorod
 
 ru: По мостовой бежала светлая весенняя вода.
 en: The bright water of spring ran along the roadway.
@@ -41,18 +41,18 @@ en: The sun sat on every roof.
 
 # заголовок записи в книжке
 ru: Золотые битюги
-en: The Golden {Dray Horses|«битюги» — могучие ломовые лошади (по названию породы с реки Битюг)}
+en: The golden {dray horses|«битюги» — могучие ломовые лошади (по названию породы с реки Битюг)}
 
 ru: Золотые битюги нарочито громко гремели копытами по обнаженной мостовой и, склонив уши долу, с удовольствием прислушивались к собственному стуку.
 en: The golden {dray horses|«битюги» — могучие ломовые лошади} made a deliberately loud clatter with their hooves on the newly bared roadway and, inclining their ears earthward, listened with pleasure to their own hoofbeats.
 
 # предмет для осмотра
 ru: Объявления на столбе
-en: Notices on the Pole
+en: Notices on the pole
 
 # заголовок записи в книжке
 ru: Мокрые объявления
-en: Wet Notices
+en: Wet notices
 
 ru: На сырых телеграфных столбах ежились мокрые объявления с расплывшимися буквами: «Обучаю игре на гитаре по цифровой системе» и «Даю уроки обществоведения для готовящихся в народную консерваторию».
 en: On the damp telegraph poles wet notices huddled and shivered, their letters smudged and running: ‘I teach the guitar {by the numerical system|«по цифровой системе» — по цифрам вместо нот}’ and ‘I give lessons in social studies to those preparing for the {People’s Conservatoire|«народная консерватория» — общедоступная музыкальная школа для взрослых}’.
@@ -152,11 +152,11 @@ en: He crossed from pavement to pavement and turned into lanes,
 
 # подпись места
 ru: В переулках
-en: In the Lanes
+en: In the lanes
 
 # заголовок записи в книжке
 ru: Переулки Старгорода
-en: The Lanes of Stargorod
+en: The lanes of Stargorod
 
 ru: где распустившиеся битюги совсем уже нарочно стучали копытами.
 en: where the dray horses, {having quite let themselves go|«распустившиеся» — совсем разболтавшиеся (let oneself go — распуститься, дать себе волю)}, were now clattering their hooves entirely on purpose.
@@ -186,7 +186,7 @@ en: Rails
 
 # заголовок записи в книжке
 ru: Рельсы и трамвайные столбы
-en: Rails and Tram Poles
+en: Rails and tram poles
 
 ru: На Большой Пушкинской Ипполита Матвеевича удивили никогда не виданные им в Старгороде рельсы и трамвайные столбы с проводами.
 en: On Great Pushkin Street Ippolit Matveyevich was astonished by rails and tram poles with wires, such as he had never seen in Stargorod.
@@ -203,7 +203,7 @@ en: Marx and Engels Street
 
 # заголовок записи в книжке
 ru: Дом с длинным балконом
-en: The House with the Long Balcony
+en: The house with the long balcony
 
 ru: В таких мыслях он дошел до улицы Маркса и Энгельса.
 en: Thinking such thoughts, he reached Marx and Engels Street.
@@ -231,21 +231,21 @@ en: But no acquaintance came out.
 
 # заголовок записи в книжке
 ru: Стекольщик
-en: The Glazier
+en: The glazier
 
 ru: Сначала из-за угла показался стекольщик с ящиком бемского стекла и буханкой замазки медного цвета.
 en: First a glazier appeared from round the corner with a box of {Bohemian glass|«бемское стекло» — богемское, из Чехии (Богемии)} and a loaf of copper-coloured putty.
 
 # заголовок записи в книжке
 ru: Франт в замшевой кепке
-en: The Dandy in the Suede Cap
+en: The dandy in the suede cap
 
 ru: Выдвинулся из-за угла франт в замшевой кепке с кожаным желтым козырьком.
 en: From round the corner there advanced a dandy in a suede cap with a yellow leather peak.
 
 # заголовок записи в книжке
 ru: Школьники первой ступени
-en: {First-Stage|«первой ступени» — младшие: в 1920-е годы школа I ступени — первые четыре года учёбы} Schoolchildren
+en: {First-stage|«первой ступени» — младшие: в 1920-е годы школа I ступени — первые четыре года учёбы} schoolchildren
 
 ru: За ним выбежали дети, школьники первой ступени, с книжками в ремешках.
 en: After him ran out some children, {first-stage|«первой ступени» — младшие: в 1920-е годы школа I ступени — первые четыре года учёбы} schoolchildren, with their books in straps.
@@ -259,7 +259,7 @@ en: Suddenly Ippolit Matveyevich felt a burning in his palms and a chill in his 
 
 # заголовок записи в книжке
 ru: Незнакомец с добрым лицом
-en: The Stranger with a Kind Face
+en: The stranger with a kind face
 
 ru: Прямо на него шел незнакомый гражданин с добрым лицом, держа на весу, как виолончель, стул.
 en: Straight towards him came an unknown citizen with a kind face, holding a chair off the ground, like a cello.
@@ -269,7 +269,7 @@ en: Ippolit Matveyevich, who had suddenly been seized with hiccups, peered hard 
 
 # заголовок записи в книжке
 ru: Стул из богадельни
-en: The Chair from the Almshouse
+en: The chair from the almshouse
 
 ru: Да! Это был гамбсовский стул, обитый потемневшим в революционных бурях английским ситцем в цветочках, это был ореховый стул с гнутыми ножками.
 en: Yes! It was a Gambs chair, upholstered in flowered English chintz that had darkened in the storms of revolution; it was a walnut chair with curved legs.
@@ -316,7 +316,7 @@ en: Shaking the town, a {Mill Construction|«Мельстрой» — сокра
 
 # заголовок записи в книжке
 ru: Милиционер
-en: The Militiaman
+en: The militiaman
 
 ru: Засвистел милиционер.
 en: A militiaman blew his whistle.
@@ -410,7 +410,7 @@ en: What the stranger was thinking was impossible to tell, but his gait was most
 
 # подпись места · заголовок записи в книжке
 ru: Пустырь в глухом переулке
-en: Waste Ground in a Deserted Lane
+en: Waste ground in a deserted lane
 
 # выбор игрока
 ru: Свернуть на пустырь
@@ -459,11 +459,11 @@ en: And since both of them {had their hands full|«руки были занят�
 
 # предмет для осмотра
 ru: Сапоги незнакомца
-en: The Stranger’s Boots
+en: The stranger’s boots
 
 # заголовок записи в книжке
 ru: Сапоги с подковами
-en: Iron-Shod Boots
+en: Iron-shod boots
 
 ru: Сапоги незнакомца были с подковами, и Ипполиту Матвеевичу сначала пришлось довольно плохо.
 en: The stranger’s boots were shod with iron, and at first Ippolit Matveyevich {had rather a bad time of it|пришлось довольно плохо (have a bad time of it — туго приходиться)}.
@@ -603,7 +603,7 @@ en: Father Fyodor contrived to kick the Marshal viciously in the groin, so that 
 
 # заголовок записи в книжке
 ru: Национализированное имущество
-en: Nationalised Property
+en: Nationalised property
 
 # говорит: Отец Федор
 ru: — Это не ваше имущество.
@@ -766,7 +766,7 @@ en: The back flew off, flung aside by a mighty heave.
 
 # предмет для осмотра
 ru: Нутро стула
-en: The Chair’s Innards
+en: The chair’s innards
 
 ru: Кладоискатели рванули рогожу вместе с медными пуговичками и, ранясь о пружины, погрузили пальцы в шерстяную набивку.
 en: The treasure-hunters ripped off the bast matting together with its little copper buttons and, cutting themselves on the springs, plunged their fingers into the woollen stuffing.
@@ -835,7 +835,7 @@ en: ‘I haven’t stolen anything from you!’
 
 # заголовок записи в книжке
 ru: Тайна исповеди
-en: The Seal of Confession
+en: The seal of confession
 
 # крылатая фраза (кусок строки)
 ru: Использовали в своих интересах тайну исповеди? Очень хорошо! Очень красиво!
@@ -862,7 +862,7 @@ en: With an indignant ‘{pfui|«пфуй» — возглас отвращен�
 
 # заголовок записи в книжке
 ru: Чистильщик
-en: The Bootblack
+en: The bootblack
 
 # подпись места
 ru: Угол Ленских событий и Ерофеевского переулка
@@ -887,7 +887,7 @@ en: Boots
 
 # заголовок записи в книжке
 ru: Лаковые штиблеты апельсинного цвета
-en: Orange {Patent-Leather|лаковые (patent leather — лакированная кожа)} Ankle Boots
+en: Orange {patent-leather|лаковые (patent leather — лакированная кожа)} ankle boots
 
 ru: ему чистили замшевый верх ботинок канареечным кремом.
 en: the suede uppers of his boots being polished with canary-yellow cream.
@@ -963,7 +963,7 @@ en: Ostap was about to set off in search of the priest there and then, but chang
 
 # заголовок записи в книжке
 ru: Пещера Лейхтвейса
-en: {Leichtweiss’s Cave|«Пещера Лейхтвейса» — немецкий бульварный роман с продолжениями о разбойнике Лейхтвейсе, скрывавшемся в пещере}
+en: {Leichtweiss’s cave|«Пещера Лейхтвейса» — немецкий бульварный роман с продолжениями о разбойнике Лейхтвейсе, скрывавшемся в пещере}
 
 # крылатая фраза (кусок строки)
 ru: Кислое дело… пещера Лейхтвейса
@@ -1014,7 +1014,7 @@ en: On Great Pushkin Street the electric lamps came on,
 
 # заголовок записи в книжке
 ru: Отряд пионеров
-en: A Detachment of {Pioneers|«пионеры» — детская коммунистическая организация (с 1922 года), вроде скаутов}
+en: A detachment of {pioneers|«пионеры» — детская коммунистическая организация (с 1922 года), вроде скаутов}
 
 ru: и, возвращаясь домой с первой весенней прогулки, с барабанным топаньем прошел отряд пионеров.
 en: and, returning home from their first spring outing, a detachment of {Pioneers|«пионеры» — детская коммунистическая организация (с 1922 года), вроде скаутов} marched past with a drumming tramp of feet.
