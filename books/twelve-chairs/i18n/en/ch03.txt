@@ -577,7 +577,7 @@ en: Father Fyodor could not possibly travel in his cassock: the business called 
 
 # заголовок записи в книжке
 ru: Пальто с барашковым воротником и коричневый утиный картуз
-en: An overcoat with a lambskin collar and a brown {duck-billed cap|«утиный картуз» — картуз с козырьком «уточкой», похожим на утиный клюв}
+en: A coat with an astrakhan collar and a brown {duck-billed cap|«утиный картуз» — картуз с длинным козырьком, похожим на утиный клюв}
 
 ru: Отец Федор заявил, что этим же вечером должен выехать по делу, и потребовал, чтобы Катерина Александровна сбегала к брату-булочнику и взяла у него на неделю пальто с барашковым воротником и коричневый утиный картуз.
 en: Father Fyodor announced that he had to leave on business that very evening, and demanded that Katerina Alexandrovna run over to her brother the baker and borrow from him, for a week, his overcoat with the lambskin collar and his brown {duck-billed cap|«утиный картуз» — картуз с козырьком «уточкой», похожим на утиный клюв}.

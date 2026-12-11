@@ -15,7 +15,7 @@ en: Friday, 15 April 1927 · evening
 
 # заголовок записи в книжке
 ru: Пальто с барашковым воротником и коричневый утиный картуз
-en: A Coat with an Astrakhan Collar and a Brown {Duck-Billed Cap|«утиный картуз» — картуз с длинным козырьком, похожим на утиный клюв}
+en: A coat with an astrakhan collar and a brown {duck-billed cap|«утиный картуз» — картуз с длинным козырьком, похожим на утиный клюв}
 
 ru: За час до прихода вечернего почтового поезда отец Федор, в коротеньком, чуть ниже колен пальто и с плетеной корзинкой,
 en: An hour before the evening mail train was due, Father Fyodor, wearing a short little coat that reached just below his knees and carrying a wicker basket,
@@ -41,7 +41,7 @@ en: was standing in the queue at the booking office and {kept glancing|всё п
 
 # заголовок записи в книжке
 ru: Матушка Катерина Александровна
-en: Katerina Alexandrovna, the Priest’s Wife
+en: Katerina Alexandrovna, the priest’s wife
 
 ru: Он боялся, что матушка, противно его настоянию, прибежит на вокзал провожать,
 en: He was afraid that the priest’s wife, contrary to his express wishes, would come running to the station to {see him off|проводить его},
@@ -277,7 +277,7 @@ en: ‘And Jack licks his hand and answers, “It’s me.”’
 
 # предмет для осмотра
 ru: Окно
-en: The Window
+en: The window
 
 # заголовок записи в книжке
 ru: Семафоры в светящихся зеленых очках
@@ -356,7 +356,7 @@ en: {Off to work|На службу} in the morning
 
 # подпись места
 ru: Загс
-en: The Registry Office
+en: The {registry office|«загс» — отдел записи актов гражданского состояния}
 
 # дата и время
 ru: Второй день после похорон · утро
@@ -367,7 +367,7 @@ en: On the second day after the funeral,
 
 # заголовок записи в книжке
 ru: Гробовых дел мастер Безенчук
-en: Bezenchuk, Master {Coffin-Maker|«гробовых дел мастер» — гробовщик}
+en: Bezenchuk, master {coffin-maker|«гробовых дел мастер» — гробовщик}
 
 ru: управление которыми любезно взял на себя гробовой мастер Безенчук,
 en: the management of which Bezenchuk the {coffin-maker|гробовщик, «гробовой мастер»} had kindly {taken upon himself|взял на себя},

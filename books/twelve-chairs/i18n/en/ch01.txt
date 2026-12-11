@@ -257,7 +257,7 @@ en: Go to work
 
 # заголовок записи в книжке
 ru: Гробовых дел мастер Безенчук
-en: Bezenchuk, master coffin-maker
+en: Bezenchuk, master {coffin-maker|«гробовых дел мастер» — гробовщик}
 
 ru: У входа в свое потасканное заведение стоял, прислонясь к дверному косяку и скрестив руки, гробовых дел мастер Безенчук.
 en: At the entrance to his seedy establishment, leaning against the doorpost with his arms folded, stood the master coffin-maker Bezenchuk.
@@ -531,7 +531,7 @@ en: The working day began its quiet course. Nobody disturbed the deaths and marr
 
 # предмет для осмотра
 ru: Окно
-en: Window
+en: The window
 
 ru: В окно было видно, как граждане, поеживаясь от весеннего холодка, разбредались по своим домам.
 en: Through the window one could see citizens, shivering a little in the spring chill, dispersing to their homes.
