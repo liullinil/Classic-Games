@@ -3,790 +3,790 @@
 
 # подпись места
 ru: Комната тещи
-de: 
+de: Das Zimmer der Schwiegermutter
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · вечер
-de: 
+de: Freitag, 15. April 1927 · Abend
 
 # заголовок записи в книжке
 ru: Клавдия Ивановна Петухова
-de: 
+de: Klawdija Iwanowna Petuchowa
 
 ru: Клавдия Ивановна лежала на спине, подсунув одну руку под голову.
-de: 
+de: Klawdija Iwanowna lag auf dem Rücken, eine Hand unter den Kopf geschoben.
 
 # предмет для осмотра
 ru: Чепец
-de: 
+de: Die Haube
 
 # заголовок записи в книжке
 ru: Чепец абрикосового цвета
-de: 
+de: Eine aprikosenfarbene Haube
 
 ru: Голова ее была в чепце интенсивно абрикосового цвета, который был в какой-то моде в каком-то году, когда дамы носили «шантеклер» и только начинали танцевать аргентинский танец «танго».
-de: 
+de: Ihr Kopf steckte in einer Haube von intensiver Aprikosenfarbe, die in irgendeinem Jahr irgendwie in Mode gewesen war, als die Damen den „Chantecler“ trugen und eben erst den argentinischen Tanz „Tango“ zu tanzen begannen.
 
 # предмет для осмотра
 ru: Лицо
-de: 
+de: Das Gesicht
 
 ru: Лицо Клавдии Ивановны было торжественно, но ровно ничего не выражало. Глаза смотрели в потолок.
-de: 
+de: Das Gesicht der Klawdija Iwanowna war feierlich, sagte aber {rein gar nichts|ровно ничего (не выражало)}. Die Augen blickten zur Decke.
 
 # кнопка «дальше»
 ru: Позвать ее
-de: 
+de: Nach ihr rufen
 
 # выбор игрока
 ru: — Клавдия Ивановна!
-de: 
+de: „Klawdija Iwanowna!“
 
 # выбор игрока
 ru: — Маман!
-de: 
+de: „Maman!“
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — Маман… — начал было Ипполит Матвеевич. Но «маман» годилось для разговоров о калошах.
-de: 
+de: „Maman …“, {setzte|начал было — ansetzen} Ippolit Matwejewitsch {an|начал было — ansetzen}. Aber „Maman“ taugte für Gespräche über Galoschen.
 
 # говорит: Ипполит Матвеевич
 ru: — Клавдия Ивановна! — позвал Воробьянинов.
-de: 
+de: „Klawdija Iwanowna!“, rief Worobjaninow.
 
 ru: Теща быстро зашевелила губами, но, вместо привычных уху Ипполита Матвеевича трубных звуков, он услышал стон, тихий, тонкий и такой жалостный, что сердце его дрогнуло.
-de: 
+de: Die Schwiegermutter bewegte rasch die Lippen, doch statt der Trompetentöne, an die das Ohr des Ippolit Matwejewitsch gewöhnt war, hörte er ein Stöhnen, leise, dünn und so kläglich, dass ihm das Herz erbebte.
 
 ru: Блестящая слеза неожиданно быстро выкатилась из глаза и, словно ртуть, скользнула по лицу.
-de: 
+de: Eine glänzende Träne rollte unerwartet schnell aus dem Auge und glitt wie Quecksilber über das Gesicht.
 
 # говорит: Ипполит Матвеевич
 ru: — Клавдия Ивановна, — повторил Воробьянинов, — что с вами?
-de: 
+de: „Klawdija Iwanowna“, wiederholte Worobjaninow, „was ist mit Ihnen?“
 
 ru: Но он снова не получил ответа. Старуха закрыла глаза и слегка завалилась на бок.
-de: 
+de: Doch wieder bekam er keine Antwort. Die Alte schloss die Augen und sank ein wenig zur Seite.
 
 ru: В комнату тихо вошла агрономша и увела его за руку, как мальчика, которого ведут мыться.
-de: 
+de: Leise kam die Frau Agronom ins Zimmer und {führte ihn an der Hand hinaus|увела его за руку — hinausführen} wie einen kleinen Jungen, den man zum Waschen bringt.
 
 # говорит: Мадам Кузнецова
 ru: — Она заснула. Врач не велел ее беспокоить. Вы, голубчик, вот что — сходите в аптеку. Нате квитанцию и узнайте, почем пузыри для льда.
-de: 
+de: „Sie ist eingeschlafen. Der Arzt hat verboten, sie zu stören. Wissen Sie was, {mein Bester|«голубчик» — ласково-снисходительное обращение}, gehen Sie mal in die Apotheke. Hier, nehmen Sie die Quittung, und erkundigen Sie sich, was die Eisbeutel kosten.“
 
 # выбор игрока
 ru: Покориться.
-de: 
+de: Sich fügen.
 
 # выбор игрока
 ru: — Позвольте, почему же я?
-de: 
+de: „Erlauben Sie, wieso denn ich?“
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — Позвольте, почему же… — начал Ипполит Матвеевич. Мадам Кузнецова уже вкладывала ему в руку бумажку.
-de: 
+de: „Erlauben Sie, wieso denn …“, begann Ippolit Matwejewitsch. Madame Kusnezowa drückte ihm bereits einen Zettel in die Hand.
 
 ru: Ипполит Матвеевич во всем покорился мадам Кузнецовой, чувствуя ее неоспоримое превосходство в подобных делах.
-de: 
+de: Ippolit Matwejewitsch fügte sich Madame Kusnezowa in allem, im Gefühl ihrer unbestreitbaren Überlegenheit in derlei Dingen.
 
 ru: До аптеки бежать было далеко. По-гимназически, зажав в кулаке рецепт, Ипполит Матвеевич торопливо вышел на улицу.
-de: 
+de: Bis zur Apotheke hatte man weit zu laufen. Wie ein Gymnasiast, das Rezept in der geballten Faust, trat Ippolit Matwejewitsch eilig auf die Straße.
 
 # подпись места
 ru: Улица имени товарища Губернского
-de: 
+de: Die Genosse-Gubernski-Straße
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · сумерки
-de: 
+de: Freitag, 15. April 1927 · Dämmerung
 
 # заголовок записи в книжке
 ru: Гробовых дел мастер Безенчук
-de: 
+de: Sargmachermeister Besentschuk
 
 ru: Было уже почти темно. На фоне иссякающей зари виднелась тщедушная фигура гробовых дел мастера Безенчука, который, прислонясь к еловым воротам, закусывал хлебом и луком.
-de: 
+de: Es war schon fast dunkel. Vor dem verglimmenden Abendrot {zeichnete sich|виднелась — sich abzeichnen (вырисовываться)} die schmächtige Gestalt des Sargmachermeisters Besentschuk {ab|виднелась — sich abzeichnen}, der, an das Tor aus Fichtenholz gelehnt, Brot und Zwiebeln aß.
 
 # заголовок записи в книжке
 ru: Три «нимфа»
-de: 
+de: Drei „{Nymphen|«три нимфа» — нарочно в мужском роде: «нимфами» прозвали трёх владельцев похоронного бюро «Нимфа»}“
 
 ru: Тут же рядом сидели на корточках три «нимфа» и, облизывая ложки, ели из чугунного горшочка гречневую кашу.
-de: 
+de: Gleich daneben hockten die drei „Nymphen“ und aßen, die Löffel ableckend, Buchweizengrütze aus einem gusseisernen Töpfchen.
 
 ru: При виде Ипполита Матвеевича гробовщики вытянулись, как солдаты. Безенчук обидчиво пожал плечами и, протянув руку в направлении конкурентов, проворчал:
-de: 
+de: Beim Anblick des Ippolit Matwejewitsch {standen die Sargmacher stramm|вытянулись по стойке «смирно» — strammstehen} wie Soldaten. Besentschuk zuckte gekränkt mit den Schultern, deutete mit der Hand in Richtung der Konkurrenten und brummte:
 
 # крылатая фраза (кусок строки)
 ru: Путаются, туды их в качель, под ногами.
-de: 
+de: Die {laufen|путаются (под ногами) — herumlaufen} einem, {hol’s der Geier|«туды их в качель» — присказка-ругательство Безенчука: «чёрт бы их побрал»}, ständig {vor den Füßen herum|путаются под ногами — (jemandem) vor den Füßen herumlaufen}.
 
 # говорит: Безенчук
 ru: — Путаются, туды их в качель, под ногами.
-de: 
+de: „Die {laufen|путаются (под ногами) — herumlaufen} einem, {hol’s der Geier|«туды их в качель» — присказка-ругательство Безенчука: «чёрт бы их побрал»}, ständig {vor den Füßen herum|путаются под ногами — (jemandem) vor den Füßen herumlaufen}.“
 
 # кнопка «дальше»
 ru: В аптеку
-de: 
+de: Zur Apotheke
 
 # подпись места · заголовок записи в книжке
 ru: Старопанская площадь
-de: 
+de: Der Staropanskaja-Platz
 
 ru: Посреди Старопанской площади, у бюстика поэта Жуковского с высеченной на цоколе надписью: «Поэзия есть бог в святых мечтах земли», велись оживленные разговоры, вызванные известием о тяжелой болезни Клавдии Ивановны.
-de: 
+de: Mitten auf dem Staropanskaja-Platz, beim Büstchen des Dichters Schukowski mit der in den Sockel gemeißelten Inschrift „Die Poesie ist Gott in heiligen Träumen der Erde“, wurden lebhafte Gespräche geführt, ausgelöst durch die Nachricht von der schweren Krankheit der Klawdija Iwanowna.
 
 ru: Общее мнение собравшихся горожан сводилось к тому, что «все там будем» и что «бог дал, бог и взял».
-de: 
+de: Die allgemeine Meinung der versammelten Städter {lief|сводилось (к тому) — hinauslaufen auf} auf zweierlei {hinaus|сводилось (к тому) — hinauslaufen auf}: „{Da müssen wir alle einmal hin|«все там будем» — все когда-нибудь умрём}“ und „{Der Herr hat’s gegeben, der Herr hat’s genommen|«бог дал, бог и взял» (Книга Иова 1:21)}“.
 
 # предмет для осмотра
 ru: Парикмахер
-de: 
+de: Der Friseur
 
 # заголовок записи в книжке
 ru: «Пьер и Константин», он же Андрей Иванович
-de: 
+de: „Pierre und Konstantin“, alias Andrei Iwanowitsch
 
 ru: Парикмахер «Пьер и Константин», охотно отзывавшийся, впрочем, на имя «Андрей Иванович», и тут не упустил случая выказать свои познания в медицинской области, почерпнутые им из московского журнала «Огонек».
-de: 
+de: Der Friseur „Pierre und Konstantin“, der übrigens bereitwillig auch auf den Namen „Andrei Iwanowitsch“ hörte, {ließ sich|не упустил (случая) — sich etwas nicht entgehen lassen} selbst hier die Gelegenheit {nicht entgehen|не упустил (случая) — sich etwas nicht entgehen lassen}, seine Kenntnisse auf medizinischem Gebiet {zur Schau zu stellen|выказать — zur Schau stellen (выставлять напоказ)}, die er aus der Moskauer Zeitschrift „Ogonjok“ geschöpft hatte.
 
 # говорит: «Пьер и Константин»
 ru: — Современная наука, — говорил Андрей Иванович, — дошла до невозможного. Возьмите: скажем, у клиента прыщик на подбородке вскочил. Раньше до заражения крови доходило, а теперь в Москве, говорят, — не знаю, правда это или неправда, — на каждого клиента отдельная стерилизованная кисточка полагается.
-de: 
+de: „Die moderne Wissenschaft“, sagte Andrei Iwanowitsch, „ist bis ins Unmögliche fortgeschritten. Nehmen Sie nur: Sagen wir, ein Kunde kriegt ein Pickelchen am Kinn. Früher ging das bis zur Blutvergiftung, aber jetzt hat in Moskau, wie man sagt – ich weiß nicht, ob das wahr ist oder nicht –, jeder Kunde Anspruch auf einen eigenen sterilisierten Pinsel.“
 
 ru: Граждане протяжно вздохнули.
-de: 
+de: Die Bürger seufzten gedehnt.
 
 # выбор игрока
 ru: — Это ты, Андрей, малость перехватил…
-de: 
+de: „Da hast du, Andrei, ein bisschen {dick aufgetragen|перехватил — dick auftragen (преувеличивать; букв. «намазать толсто»)} …“
 
 # выбор игрока
 ru: — Где же это видано, чтоб на каждого человека отдельная кисточка?
-de: 
+de: „Wo hat man denn so was gesehen – ein eigener Pinsel für jeden Menschen?“
 
 # говорит: Горожане
 ru: — Где же это видано, чтоб на каждого человека отдельная кисточка? Выдумает же!
-de: 
+de: „Wo hat man denn so was gesehen – ein eigener Pinsel für jeden Menschen? {Was der sich alles ausdenkt|выдумает же! (букв. «чего он только не придумывает»)}!“
 
 # заголовок записи в книжке
 ru: Палаточник Прусис
-de: 
+de: Budenbesitzer Prussis
 
 ru: Бывший пролетарий умственного труда, а ныне палаточник Прусис даже разнервничался:
-de: 
+de: Der einstige {Proletarier der geistigen Arbeit|«пролетарий умственного труда» — так в 1920-е называли служащих и интеллигентов} und jetzige Budenbesitzer Prussis geriet sogar in Aufregung:
 
 # говорит: Палаточник Прусис
 ru: — Позвольте, Андрей Иванович, в Москве, по данным последней переписи, больше двух миллионов жителей? Так, значит, нужно больше двух миллионов кисточек? Довольно оригинально.
-de: 
+de: „Erlauben Sie, Andrei Iwanowitsch, Moskau hat doch nach den Angaben der letzten Volkszählung über zwei Millionen Einwohner? Dann braucht man also über zwei Millionen Pinsel? Reichlich originell.“
 
 ru: Разговор принимал горячие формы и черт знает до чего дошел бы, если б в конце Осыпной улицы не показался Ипполит Матвеевич.
-de: 
+de: Das Gespräch {nahm hitzige Formen an|принимал горячие формы — annehmen}, und {weiß der Teufel|чёрт знает}, wohin es noch geführt hätte, wäre nicht am Ende der Ossypnaja-Straße Ippolit Matwejewitsch aufgetaucht.
 
 # выбор игрока
 ru: — Опять в аптеку побежал.
-de: 
+de: „Er läuft schon wieder zur Apotheke.“
 
 # говорит: Горожане
 ru: — Опять в аптеку побежал. Плохи дела, значит.
-de: 
+de: „Er läuft schon wieder zur Apotheke. {Steht also schlecht um sie|плохи дела, значит — es steht schlecht um jemanden}.“
 
 # выбор игрока
 ru: — Помрет старуха.
-de: 
+de: „Die Alte {macht’s nicht mehr lange|помрёт (букв. «долго уже не протянет») — es nicht mehr lange machen}.“
 
 # говорит: Горожане
 ru: — Помрет старуха. Недаром Безенчук по городу сам не свой бегает.
-de: 
+de: „Die Alte {macht’s nicht mehr lange|помрёт (букв. «долго уже не протянет») — es nicht mehr lange machen}. Nicht umsonst rennt Besentschuk {ganz außer sich|сам не свой} durch die Stadt.“
 
 # говорит: Горожане
 ru: — А доктор что говорит?
-de: 
+de: „Und was sagt der Doktor?“
 
 # говорит: Горожане
 ru: — Что доктор! В страхкассе разве доктора? И здорового залечат!
-de: 
+de: „{Was heißt hier Doktor|«что доктор!» — какой там доктор!}! Sind das etwa Doktoren, {in der Krankenkasse|«в страхкассе» — в больничной кассе социального страхования}? Die {kurieren|залечат — zu Tode kurieren} sogar einen Gesunden {zu Tode|залечат (букв. «вылечат до смерти»)}!“
 
 ru: «Пьер и Константин», давно уже порывавшийся сделать сообщение на медицинскую тему, заговорил, опасливо оглянувшись:
-de: 
+de: „Pierre und Konstantin“, der schon lange {darauf brannte|порывался (букв. «горел желанием») — darauf brennen, etwas zu tun}, eine Mitteilung zu einem medizinischen Thema zu machen, {ergriff|заговорил — das Wort ergreifen} nach einem vorsichtigen Blick {in die Runde|вокруг (букв. «в круг»)} {das Wort|заговорил — das Wort ergreifen}:
 
 # крылатая фраза (кусок строки)
 ru: Теперь вся сила в гемоглобине.
-de: 
+de: Heute liegt die ganze Kraft im Hämoglobin.
 
 # говорит: «Пьер и Константин»
 ru: — Теперь вся сила в гемоглобине.
-de: 
+de: „Heute liegt die ganze Kraft im Hämoglobin.“
 
 ru: Сказав это, «Пьер и Константин» умолк.
-de: 
+de: Nachdem er das gesagt hatte, verstummte „Pierre und Konstantin“.
 
 ru: Замолчали и горожане, каждый по-своему размышляя о таинственных силах гемоглобина.
-de: 
+de: Auch die Städter schwiegen, ein jeder auf seine Weise über die geheimnisvollen Kräfte des Hämoglobins grübelnd.
 
 # заголовок записи в книжке
 ru: Бюстик поэта Жуковского
-de: 
+de: Das Büstchen des Dichters Schukowski
 
 ru: Когда поднялась луна и ее мятный свет озарил миниатюрный бюстик Жуковского, на медной его спине можно было ясно разобрать написанное мелом краткое ругательство.
-de: 
+de: Als der Mond aufging und sein minzfarbenes Licht das winzige Büstchen Schukowskis erhellte, konnte man auf dessen kupfernem Rücken deutlich ein kurzes, mit Kreide geschriebenes Schimpfwort entziffern.
 
 # предмет для осмотра
 ru: Спина бюстика
-de: 
+de: Der Rücken des Büstchens
 
 ru: Впервые подобная надпись появилась на бюстике 15 июня 1897 года в ночь, наступившую непосредственно после открытия памятника.
-de: 
+de: Zum ersten Mal war eine solche Inschrift auf dem Büstchen am 15. Juni 1897 erschienen, in der Nacht, die unmittelbar auf die Enthüllung des Denkmals folgte.
 
 ru: И как представители полиции, а впоследствии милиции ни старались, хулительная надпись аккуратно возобновлялась каждый день.
-de: 
+de: Und wie sehr sich die Vertreter der Polizei und später der Miliz auch bemühten, die lästerliche Inschrift wurde {mit schöner Regelmäßigkeit|аккуратно (букв. «с прекрасной регулярностью»)} jeden Tag erneuert.
 
 ru: В деревянных с наружными ставнями домиках уже пели самовары. Был час ужина. Граждане не стали понапрасну терять время и разошлись. Подул ветер.
-de: 
+de: In den hölzernen Häuschen mit den außen angebrachten Fensterläden sangen schon die Samoware. Es war die Stunde des Abendessens. Die Bürger verloren keine Zeit mehr unnütz und {gingen auseinander|разошлись — auseinandergehen}. Ein Wind {kam auf|подул — aufkommen}.
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · поздний вечер
-de: 
+de: Freitag, 15. April 1927 · später Abend
 
 ru: Между тем Клавдия Ивановна умирала.
-de: 
+de: Unterdessen {lag|умирала — im Sterben liegen} Klawdija Iwanowna {im Sterben|умирала — im Sterben liegen}.
 
 ru: Она то просила пить, то говорила, что ей нужно встать и сходить за отданными в починку парадными штиблетами Ипполита Матвеевича, то жаловалась на пыль, от которой, по ее словам, можно было задохнуться, то просила зажечь все лампы.
-de: 
+de: Bald verlangte sie zu trinken, bald sagte sie, sie müsse aufstehen und die zur Reparatur gegebenen {guten Stiefeletten|парадные штиблеты («выходные»)} des Ippolit Matwejewitsch abholen, bald klagte sie über den Staub, an dem man ihren Worten nach ersticken könne, bald bat sie, alle Lampen anzuzünden.
 
 # выбор игрока
 ru: Подать воды.
-de: 
+de: Wasser reichen.
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич подал воды. Клавдия Ивановна уже говорила о штиблетах.
-de: 
+de: Ippolit Matwejewitsch reichte ihr Wasser. Klawdija Iwanowna sprach schon von den Stiefeletten.
 
 # выбор игрока
 ru: Пообещать сходить за штиблетами.
-de: 
+de: Versprechen, die Stiefeletten abzuholen.
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич пообещал сходить за штиблетами. Клавдия Ивановна уже жаловалась на пыль.
-de: 
+de: Ippolit Matwejewitsch versprach, die Stiefeletten abzuholen. Klawdija Iwanowna klagte schon über den Staub.
 
 # кнопка «дальше»
 ru: Ходить по комнате
-de: 
+de: {Auf und ab gehen|ходить взад и вперёд}
 
 ru: Ипполит Матвеевич, который уже устал волноваться, ходил по комнате. В голову ему лезли неприятные хозяйственные мысли.
-de: 
+de: Ippolit Matwejewitsch, der es schon müde war, sich aufzuregen, ging im Zimmer {auf und ab|взад и вперёд}. Unangenehme hauswirtschaftliche Gedanken krochen ihm in den Kopf.
 
 ru: Он думал о том, как придется брать в кассе взаимопомощи аванс, бегать за попом и отвечать на соболезнующие письма родственников.
-de: 
+de: Er dachte daran, dass er nun bei der {Hilfskasse|«касса взаимопомощи» — касса на службе, дававшая сотрудникам ссуды} einen Vorschuss nehmen, zum Popen laufen und die Beileidsbriefe der Verwandten beantworten müsste.
 
 # кнопка «дальше»
 ru: Выйти на крыльцо
-de: 
+de: Auf die Vortreppe
 
 ru: Чтобы рассеяться немного, Ипполит Матвеевич вышел на крыльцо.
-de: 
+de: Um sich ein wenig zu zerstreuen, trat Ippolit Matwejewitsch auf die Vortreppe.
 
 # подпись места
 ru: Крыльцо
-de: 
+de: Die Vortreppe
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · ночь
-de: 
+de: Freitag, 15. April 1927 · Nacht
 
 ru: В зеленом свете луны стоял гробовых дел мастер Безенчук.
-de: 
+de: Im grünen Mondlicht stand der Sargmachermeister Besentschuk.
 
 # говорит: Безенчук
 ru: — Так как же прикажете, господин Воробьянинов? — спросил мастер, прижимая к груди картуз.
-de: 
+de: „Also, was befehlen Sie, Herr Worobjaninow?“, fragte der Meister, die Schirmmütze an die Brust gedrückt.
 
 # выбор игрока
 ru: — Что ж, пожалуй.
-de: 
+de: „Nun ja, meinetwegen.“
 
 # выбор игрока
 ru: — Она еще жива!
-de: 
+de: „Sie lebt doch noch!“
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — Она еще жива! — сказал было Ипполит Матвеевич. Безенчук глядел на него с тихой надеждой.
-de: 
+de: „Sie lebt doch noch!“, {wandte|возразил — einwenden} Ippolit Matwejewitsch {ein|возразил — einwenden}. Besentschuk {sah|глядел — ansehen} ihn mit stiller Hoffnung {an|глядел — ansehen}.
 
 # говорит: Ипполит Матвеевич
 ru: — Что ж, пожалуй, — угрюмо ответил Ипполит Матвеевич.
-de: 
+de: „Nun ja, meinetwegen“, antwortete Ippolit Matwejewitsch finster.
 
 # говорит: Безенчук
 ru: — А «Нимфа», туды ее в качель, разве товар дает! — заволновался Безенчук.
-de: 
+de: „Und die ‚Nymphe‘, {hol’s der Geier|«туды её в качель» — присказка-ругательство Безенчука: «чёрт бы её побрал»}, {was liefert die denn schon für Ware|разве (она) товар даёт! (букв. «что за товар она поставляет!»)}!“, ereiferte sich Besentschuk.
 
 # выбор игрока
 ru: — Да пошел ты к черту! Надоел!
-de: 
+de: „{Scher dich zum Teufel|да пошёл ты к чёрту! — sich scheren (убираться)}! {Ich hab dich satt|надоел! — jemanden satthaben (букв. «я тобой сыт»)}!“
 
 # выбор игрока
 ru: Промолчать.
-de: 
+de: Schweigen.
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич промолчал. Безенчука это только ободрило.
-de: 
+de: Ippolit Matwejewitsch schwieg. Das ermutigte Besentschuk nur.
 
 # говорит: Безенчук
 ru: — Я ничего. Я насчет кистей и глазета. Как сделать, туды ее в качель? Первый сорт, прима? Или как?
-de: 
+de: „{Ich meine ja nur|я ничего (я только так, к слову)}. {Es geht um|я насчёт… (букв. «речь идёт о»)} die Quasten und den Brokat. Wie machen wir das, {hol’s der Geier|«туды её в качель» — присказка-ругательство Безенчука}? Erste Sorte, prima? Oder wie?“
 
 # выбор игрока
 ru: — Простой деревянный гроб. Сосновый.
-de: 
+de: „Ein einfacher Holzsarg. Aus Kiefernholz.“
 
 # выбор игрока
 ru: — Первый сорт. Прима.
-de: 
+de: „Erste Sorte. Prima.“
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — Первый сорт… — начал было предводитель дворянства. Делопроизводитель загса вовремя вспомнил про аванс в кассе взаимопомощи.
-de: 
+de: „Erste Sorte …“, {setzte|начал было — ansetzen} der Adelsmarschall {an|начал было — ansetzen}. Der Kanzlist des Standesamts erinnerte sich rechtzeitig an den Vorschuss bei der Hilfskasse.
 
 # крылатая фраза (кусок строки)
 ru: Без всяких кистей и глазетов.
-de: 
+de: Ohne jegliche Quasten und Brokate.
 
 # говорит: Ипполит Матвеевич
 ru: — Без всяких кистей и глазетов. Простой деревянный гроб. Сосновый. Понял?
-de: 
+de: „Ohne jegliche Quasten und Brokate. Ein einfacher Holzsarg. Aus Kiefernholz. Verstanden?“
 
 ru: Безенчук приложил палец к губам, показывая этим, что он все понимает, повернулся и, балансируя картузом, но все же шатаясь, отправился восвояси. Тут только Ипполит Матвеевич заметил, что мастер смертельно пьян.
-de: 
+de: Besentschuk legte den Finger an die Lippen, {zum Zeichen|в знак (показывая этим)}, dass er alles verstand, {drehte sich um|повернулся — sich umdrehen} und zog, mit der Schirmmütze balancierend, aber dennoch schwankend, {von dannen|восвояси (старинное «прочь отсюда»)}. Erst jetzt bemerkte Ippolit Matwejewitsch, dass der Meister {sturzbetrunken|смертельно пьян} war.
 
 ru: На душе Ипполита Матвеевича снова стало необыкновенно гадостно. Он не представлял себе, как будет приходить в опустевшую, замусоренную квартиру.
-de: 
+de: Ippolit Matwejewitsch wurde wieder ungewöhnlich scheußlich {zumute|на душе (так ему стало)}. Er konnte sich nicht vorstellen, wie er künftig in die verwaiste, verdreckte Wohnung heimkommen sollte.
 
 ru: Ему казалось, что со смертью тещи исчезнут те маленькие удобства и привычки, которые он с усилиями создал себе после революции, похитившей у него большие удобства и широкие привычки.
-de: 
+de: Ihm schien, dass mit dem Tod der Schwiegermutter jene kleinen Bequemlichkeiten und Gewohnheiten verschwinden würden, die er sich nach der Revolution mühsam geschaffen hatte – nach der Revolution, die ihm die großen Bequemlichkeiten und die großzügigen Gewohnheiten geraubt hatte.
 
 # выбор: мысль
 ru: Жениться?
-de: 
+de: Heiraten?
 
 ru: «Жениться? — подумал Ипполит Матвеевич. — На ком? На племяннице начальника милиции, на Варваре Степановне, сестре Прусиса?
-de: 
+de: „Heiraten?“, dachte Ippolit Matwejewitsch. „Aber wen? Etwa die Nichte des Milizchefs, Warwara Stepanowna, Prussis’ Schwester?
 
 # выбор: мысль
 ru: Нанять домработницу?
-de: 
+de: Eine Hausgehilfin einstellen?
 
 ru: Или, может быть, нанять домработницу? Куда там! Затаскает по судам. Да и накладно».
-de: 
+de: „Oder vielleicht eine Hausgehilfin einstellen? {Ach wo|куда там!}! Die {schleppt einen durch alle Gerichte|затаскает по судам}. Und kostspielig ist es auch.“
 
 ru: Жизнь сразу почернела в глазах Ипполита Матвеевича. Полный негодования и отвращения ко всему на свете, он снова вернулся в дом.
-de: 
+de: In den Augen des Ippolit Matwejewitsch verfinsterte sich das Leben {mit einem Schlag|сразу (букв. «одним ударом»)}. Voller Empörung und Abscheu vor allem auf der Welt ging er wieder ins Haus.
 
 ru: Клавдия Ивановна уже не бредила. Высоко лежа на подушках, она посматривала на вошедшего Ипполита Матвеевича вполне осмысленно и, как ему показалось, даже строго.
-de: 
+de: Klawdija Iwanowna fantasierte nicht mehr. Hoch in den Kissen liegend, betrachtete sie den eintretenden Ippolit Matwejewitsch mit völlig klarem Blick und, wie ihm schien, sogar streng.
 
 # говорит: Клавдия Ивановна
 ru: — Ипполит, — прошептала она явственно, — сядьте около меня. Я должна рассказать вам…
-de: 
+de: „Ippolit“, flüsterte sie deutlich, „setzen Sie sich zu mir. Ich muss Ihnen etwas erzählen …“
 
 # выбор игрока
 ru: Сесть около нее.
-de: 
+de: Sich zu ihr setzen.
 
 # выбор игрока
 ru: Сказать что-нибудь ободряющее.
-de: 
+de: Etwas Aufmunterndes sagen.
 
 ru: Ипполит Матвеевич с неудовольствием сел, вглядываясь в похудевшее усатое лицо тещи. Он попытался улыбнуться и сказать что-нибудь ободряющее.
-de: 
+de: Ippolit Matwejewitsch setzte sich missmutig und spähte in das abgemagerte, schnurrbärtige Gesicht der Schwiegermutter. Er versuchte zu lächeln und etwas Aufmunterndes zu sagen.
 
 ru: Но улыбка получилась дикая, а ободряющих слов совсем не нашлось. Из горла Ипполита Матвеевича вырвалось лишь неловкое пиканье.
-de: 
+de: Doch das Lächeln geriet wild, und aufmunternde Worte fanden sich gar keine. Aus der Kehle des Ippolit Matwejewitsch drang nur ein unbeholfenes Piepsen.
 
 # говорит: Клавдия Ивановна
 ru: — Ипполит, — повторила теща, — помните вы наш гостиный гарнитур?
-de: 
+de: „Ippolit“, wiederholte die Schwiegermutter, „erinnern Sie sich an unsere Salongarnitur?“
 
 # говорит: Ипполит Матвеевич
 ru: — Какой? — спросил Ипполит Матвеевич с предупредительностью, возможной лишь к очень больным людям.
-de: 
+de: „Welche?“, fragte Ippolit Matwejewitsch mit einer Zuvorkommenheit, wie sie nur sehr kranken Menschen gegenüber möglich ist.
 
 # говорит: Клавдия Ивановна
 ru: — Тот… Обитый английским ситцем…
-de: 
+de: „Die … Mit englischem Chintz bezogen …“
 
 # говорит: Ипполит Матвеевич
 ru: — Ах, это в моем доме?
-de: 
+de: „Ach, die in meinem Haus?“
 
 # говорит: Клавдия Ивановна
 ru: — Да, в Старгороде…
-de: 
+de: „Ja, in Stargorod …“
 
 # выбор игрока
 ru: — Помню, отлично помню…
-de: 
+de: „{Ich weiß noch|помню (букв. «я ещё знаю»)}, {ich weiß noch sehr gut|отлично помню} …“
 
 # выбор игрока
 ru: — Не помню. Какое это имеет значение?
-de: 
+de: „{Ich weiß nicht mehr|не помню (букв. «я уже не знаю»)}. {Was spielt das für eine Rolle|какое это имеет значение? (букв. «какую роль это играет?»)}?“
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — Не помню… — начал Ипполит Матвеевич и осекся: гарнитур он помнил превосходно.
-de: 
+de: „{Ich weiß nicht mehr|не помню} …“, begann Ippolit Matwejewitsch und stockte: An die Garnitur erinnerte er sich ausgezeichnet.
 
 # крылатая фраза (кусок строки)
 ru: Мебель была превосходная, гамбсовская…
-de: 
+de: Die Möbel waren vorzüglich, von Gambs …
 
 # заголовок записи в книжке
 ru: Гостиный гарнитур мастера Гамбса
-de: 
+de: Die Salongarnitur des Meisters Gambs
 
 # говорит: Ипполит Матвеевич
 ru: — Помню, отлично помню… Диван, дюжина стульев и круглый столик о шести ножках. Мебель была превосходная, гамбсовская… А почему вы вспомнили?
-de: 
+de: „{Ich weiß noch|помню}, {ich weiß noch sehr gut|отлично помню} … Ein Diwan, ein Dutzend Stühle und ein rundes Tischchen auf sechs Beinen. Die Möbel waren vorzüglich, von Gambs … Aber {wie kommen Sie darauf|почему вы вспомнили? (букв. «как вы к этому пришли?»)}?“
 
 ru: Но Клавдия Ивановна не смогла ответить. Лицо ее медленно стало покрываться купоросным цветом. Захватило почему-то дух и у Ипполита Матвеевича.
-de: 
+de: Doch Klawdija Iwanowna konnte nicht antworten. Ihr Gesicht begann sich langsam vitriolblau zu färben. Auch Ippolit Matwejewitsch {stockte|захватило (дух) — jemandem stockt der Atem} aus irgendeinem Grund {der Atem|дух — jemandem stockt der Atem}.
 
 # подпись места
 ru: Старгород. Гостиная в особняке
-de: 
+de: Stargorod. Der Salon in der Villa
 
 ru: Он отчетливо вспомнил гостиную в своем особняке, симметрично расставленную ореховую мебель с гнутыми ножками, начищенный восковой пол, старинный коричневый рояль и овальные черные рамочки с дагерротипами сановных родственников на стенах.
-de: 
+de: Deutlich erinnerte er sich an den Salon in seiner Villa, an die symmetrisch aufgestellten Nussbaummöbel mit den geschwungenen Beinen, an den blank gewachsten Fußboden, an den alten braunen Flügel und an die ovalen schwarzen Rähmchen mit den Daguerreotypien hochgestellter Verwandter an den Wänden.
 
 ru: Тут Клавдия Ивановна деревянным, равнодушным голосом сказала:
-de: 
+de: Da sagte Klawdija Iwanowna mit hölzerner, gleichgültiger Stimme:
 
 # крылатая фраза (кусок строки)
 ru: В сиденье стула я зашила свои брильянты.
-de: 
+de: In den Sitz eines Stuhls habe ich meine Brillanten eingenäht.
 
 # говорит: Клавдия Ивановна
 ru: — В сиденье стула я зашила свои брильянты.
-de: 
+de: „In den Sitz eines Stuhls habe ich meine Brillanten eingenäht.“
 
 ru: Ипполит Матвеевич покосился на старуху.
-de: 
+de: Ippolit Matwejewitsch schielte nach der Alten.
 
 # выбор игрока
 ru: — Какие брильянты?
-de: 
+de: „Was für Brillanten?“
 
 # выбор игрока
 ru: — Вы бредите, маман.
-de: 
+de: „Sie fantasieren, Maman.“
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — Вы бредите, маман, — сказал Ипполит Матвеевич не слишком уверенно.
-de: 
+de: „Sie fantasieren, Maman“, sagte Ippolit Matwejewitsch nicht allzu überzeugt.
 
 # говорит: Ипполит Матвеевич
 ru: — Какие брильянты? — спросил он машинально, но тут же спохватился. — Разве их не отобрали тогда, во время обыска?
-de: 
+de: „Was für Brillanten?“, fragte er mechanisch, besann sich aber sofort. „Hat man sie Ihnen denn damals nicht abgenommen, bei der Haussuchung?“
 
 # говорит: Клавдия Ивановна
 ru: — Я спрятала брильянты в стул, — упрямо повторила старуха.
-de: 
+de: „Ich habe die Brillanten in einem Stuhl versteckt“, wiederholte die Alte hartnäckig.
 
 ru: Ипполит Матвеевич вскочил и, посмотрев на освещенное керосиновой лампой каменное лицо Клавдии Ивановны, понял, что она не бредит.
-de: 
+de: Ippolit Matwejewitsch {sprang auf|вскочил — aufspringen}, blickte in das von der Petroleumlampe beleuchtete steinerne Gesicht der Klawdija Iwanowna und begriff, dass sie nicht fantasierte.
 
 # выбор игрока
 ru: — Ваши брильянты! В стул! Почему вы не дали их мне?
-de: 
+de: „Ihre Brillanten! In einem Stuhl! Warum haben Sie sie nicht mir gegeben?“
 
 # выбор игрока
 ru: Взять себя в руки: она умирает.
-de: 
+de: {Sich in den Griff bekommen|взять себя в руки (der Griff — хватка)}: Sie {liegt im Sterben|умирает}.
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич попробовал взять себя в руки. Руки не слушались.
-de: 
+de: Ippolit Matwejewitsch versuchte, {sich in den Griff zu bekommen|взять себя в руки (der Griff — хватка)}. Die Hände gehorchten nicht.
 
 # говорит: Ипполит Матвеевич
 ru: — Ваши брильянты! — закричал он, пугаясь силы своего голоса. — В стул! Кто вас надоумил? Почему вы не дали их мне?
-de: 
+de: „Ihre Brillanten!“, schrie er und erschrak über die Kraft seiner eigenen Stimme. „In einem Stuhl! Wer hat Sie {auf diesen Gedanken gebracht|надоумил (букв. «навёл на эту мысль»)}? Warum haben Sie sie nicht mir gegeben?“
 
 # говорит: Клавдия Ивановна
 ru: — Как же было дать вам брильянты, когда вы пустили по ветру имение моей дочери? — спокойно и зло молвила старуха.
-de: 
+de: „Wie hätte ich Ihnen die Brillanten geben sollen, wo Sie doch das Gut meiner Tochter {verschleudert haben|пустили по ветру (растратили)}?“, sprach die Alte ruhig und boshaft.
 
 ru: Ипполит Матвеевич сел и сейчас же снова встал. Сердце его с шумом рассылало потоки крови по всему телу. В голове начало гудеть.
-de: 
+de: Ippolit Matwejewitsch setzte sich und {stand sofort wieder auf|сейчас же снова встал — aufstehen}. Sein Herz verschickte geräuschvoll Ströme von Blut in den ganzen Körper. In seinem Kopf begann es zu dröhnen.
 
 # говорит: Ипполит Матвеевич
 ru: — Но вы их вынули оттуда? Они здесь?
-de: 
+de: „Aber Sie haben sie doch von dort herausgeholt? Sind sie hier?“
 
 ru: Старуха отрицательно покачала головой.
-de: 
+de: Die Alte schüttelte verneinend den Kopf.
 
 # заголовок записи в книжке
 ru: Стул между терракотовой лампой и камином
-de: 
+de: Der Stuhl zwischen der Terrakottalampe und dem Kamin
 
 # говорит: Клавдия Ивановна
 ru: — Я не успела. Вы помните, как быстро и неожиданно нам пришлось бежать. Они остались в стуле, который стоял между терракотовой лампой и камином.
-de: 
+de: „{Ich bin nicht mehr dazu gekommen|я не успела (букв. «я уже не дошла до этого»)}. {Sie wissen doch noch|вы помните (букв. «вы ведь ещё знаете»)}, wie schnell und unerwartet wir fliehen mussten. In dem Stuhl sind sie geblieben, der zwischen der Terrakottalampe und dem Kamin stand.“
 
 # выбор игрока
 ru: — Но ведь это же безумие! Как вы похожи на свою дочь!
-de: 
+de: „Aber das ist doch Wahnsinn! Wie ähnlich Sie Ihrer Tochter sind!“
 
 # выбор игрока
 ru: Тихо спросить, в котором из двенадцати.
-de: 
+de: Leise fragen, in welchem der zwölf.
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — В котором же из двенадцати? — тихо спросил Ипполит Матвеевич. Тихо не получилось.
-de: 
+de: „In welchem der zwölf denn?“, fragte Ippolit Matwejewitsch leise. Leise wurde es nicht.
 
 # говорит: Ипполит Матвеевич
 ru: — Но ведь это же безумие! Как вы похожи на свою дочь! — закричал Ипполит Матвеевич полным голосом.
-de: 
+de: „Aber das ist doch Wahnsinn! Wie ähnlich Sie Ihrer Tochter sind!“, schrie Ippolit Matwejewitsch {aus vollem Hals|полным голосом (букв. «из полного горла»)}.
 
 ru: И, уже не стесняясь тем, что находится у постели умирающей, с грохотом отодвинул стул и засеменил по комнате. Старуха безучастно следила за действиями Ипполита Матвеевича.
-de: 
+de: Und ohne sich noch daran zu stören, dass er am Bett einer Sterbenden war, {schob er polternd den Stuhl zurück|с грохотом отодвинул стул — zurückschieben} und trippelte durchs Zimmer. Die Alte verfolgte teilnahmslos das Treiben des Ippolit Matwejewitsch.
 
 # говорит: Ипполит Матвеевич
 ru: — Но вы хотя бы представляете себе, куда эти стулья могли попасть? Или вы думаете, быть может, что они смирнехонько стоят в гостиной моего дома и ждут, покуда вы придете забрать ваши р-регалии?
-de: 
+de: „Aber haben Sie wenigstens eine Vorstellung, wohin diese Stühle geraten sein könnten? Oder glauben Sie vielleicht, dass sie {mucksmäuschenstill|смирнехонько (тише мыши)} im Salon meines Hauses stehen und warten, bis Sie kommen, um Ihre {K-Kleinodien|«р-регалии»: Ипполит Матвеевич от злости запинается; das Kleinod — драгоценность} abzuholen?“
 
 ru: Старуха ничего не ответила.
-de: 
+de: Die Alte antwortete nichts.
 
 ru: У делопроизводителя загса от злобы свалилось с носа пенсне и, мелькнув у колен золотой дужкой, грянулось об пол.
-de: 
+de: Dem Kanzlisten des Standesamts fiel vor Wut der Kneifer von der Nase, {blitzte|мелькнуло — aufblitzen} mit seinem goldenen Bügel an den Knien {auf|мелькнуло — aufblitzen} und krachte auf den Boden.
 
 # крылатая фраза (кусок строки)
 ru: В стул, на котором неизвестно кто сидит!
-de: 
+de: In einen Stuhl, auf dem {weiß Gott wer|неизвестно кто (букв. «Бог знает кто»)} sitzt!
 
 # говорит: Ипполит Матвеевич
 ru: — Как? Засадить в стул брильянтов на семьдесят тысяч! В стул, на котором неизвестно кто сидит!..
-de: 
+de: „Was? Brillanten für siebzigtausend in einen Stuhl stopfen! In einen Stuhl, auf dem {weiß Gott wer|неизвестно кто (букв. «Бог знает кто»)} sitzt! …“
 
 ru: Тут Клавдия Ивановна всхлипнула и подалась всем корпусом к краю кровати.
-de: 
+de: Da {schluchzte|всхлипнула — aufschluchzen} Klawdija Iwanowna {auf|всхлипнула — aufschluchzen} und neigte sich mit dem ganzen Oberkörper zur Bettkante.
 
 ru: Рука ее, описав полукруг, пыталась ухватить Ипполита Матвеевича, но тотчас же упала на стеганое фиолетовое одеяло.
-de: 
+de: Ihre Hand beschrieb einen Halbkreis und versuchte, Ippolit Matwejewitsch zu packen, fiel aber sogleich auf die gesteppte violette Bettdecke.
 
 # предмет для осмотра
 ru: Нашарить пенсне
-de: 
+de: Den Kneifer ertasten
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич нашарил на полу пенсне, надел его — и увидел.
-de: 
+de: Ippolit Matwejewitsch ertastete den Kneifer auf dem Boden, {setzte ihn auf|надел его — aufsetzen} – und sah.
 
 ru: Ипполит Матвеевич, повизгивая от страха, бросился к соседке.
-de: 
+de: Ippolit Matwejewitsch stürzte, vor Angst winselnd, zur Nachbarin.
 
 # говорит: Ипполит Матвеевич
 ru: — Умирает, кажется!
-de: 
+de: „Ich glaube, sie stirbt!“
 
 ru: Агрономша деловито перекрестилась и, не скрывая своего любопытства, вместе с мужем, бородатым агрономом, побежала в дом Ипполита Матвеевича. Сам Воробьянинов ошеломленно забрел в городской сад.
-de: 
+de: Die Frau Agronom bekreuzigte sich geschäftsmäßig und lief, ohne ihre Neugier zu verbergen, zusammen mit ihrem Mann, dem bärtigen Agronomen, ins Haus des Ippolit Matwejewitsch. Worobjaninow selbst geriet wie betäubt in den Stadtgarten.
 
 # подпись места · заголовок записи в книжке
 ru: Городской сад
-de: 
+de: Der Stadtgarten
 
 ru: Покуда чета агрономов со своей прислугой прибирала в комнате покойной, Ипполит Матвеевич бродил по саду, натыкаясь на скамьи и принимая окоченевшие от ранней весенней любви парочки за кусты.
-de: 
+de: Während das Agronomenpaar mit seinem Dienstmädchen im Zimmer der Verstorbenen aufräumte, irrte Ippolit Matwejewitsch durch den Garten, stieß gegen Bänke und hielt die vor früher Frühlingsliebe erstarrten Pärchen für Büsche.
 
 ru: В голове Ипполита Матвеевича творилось черт знает что.
-de: 
+de: Im Kopf des Ippolit Matwejewitsch {ging weiß der Teufel was vor|творилось чёрт знает что — vorgehen}.
 
 # предмет для осмотра
 ru: Цыганские хоры
-de: 
+de: Die Zigeunerchöre
 
 ru: Звучали цыганские хоры, грудастые дамские оркестры беспрерывно исполняли «танго-амапа»…
-de: 
+de: Zigeunerchöre erklangen, vollbusige Damenkapellen spielten unablässig den „Tango-Amapa“ …
 
 # предмет для осмотра
 ru: Черный рысак
-de: 
+de: Ein schwarzer Traber
 
 ru: …представлялись ему московская зима и черный длинный рысак, презрительно хрюкающий на пешеходов.
-de: 
+de: … er {sah|представлялись ему — vor sich sehen} den Moskauer Winter {vor sich|представлялись ему (букв. «видел перед собой»)} und einen langen schwarzen Traber, der die Fußgänger verächtlich angrunzte.
 
 # предмет для осмотра
 ru: Канны
-de: 
+de: Cannes
 
 ru: Многое представлялось Ипполиту Матвеевичу: и оранжевые упоительно дорогие кальсоны, и лакейская преданность, и возможная поездка в Канны.
-de: 
+de: Vieles {sah|представлялось — vor sich sehen} Ippolit Matwejewitsch {vor sich|представлялось (букв. «видел перед собой»)}: orangefarbene, berauschend teure Unterhosen und lakaienhafte Ergebenheit und eine mögliche Reise nach Cannes.
 
 ru: Ипполит Матвеевич зашагал медленнее и вдруг споткнулся о тело гробовых дел мастера Безенчука. Мастер спал, лежа в тулупе поперек садовой дорожки.
-de: 
+de: Ippolit Matwejewitsch ging langsamer und stolperte plötzlich über den Körper des Sargmachermeisters Besentschuk. Der Meister schlief, im Schafpelz quer über dem Gartenweg liegend.
 
 ru: От толчка он проснулся, чихнул и живо встал.
-de: 
+de: Von dem Stoß erwachte er, nieste und {kam flink auf die Beine|живо встал (букв. «встал на ноги») — auf die Beine kommen}.
 
 # крылатая фраза (кусок строки)
 ru: Гроб — он работу любит.
-de: 
+de: Der Sarg – der liebt die Arbeit.
 
 # говорит: Безенчук
 ru: — Не извольте беспокоиться, господин Воробьянинов, — сказал он горячо, как бы продолжая начатый давеча разговор. — Гроб — он работу любит.
-de: 
+de: „{Belieben Sie sich nicht zu beunruhigen|не извольте беспокоиться (belieben — старинно-угодливое «изволить»)}, Herr Worobjaninow“, sagte er eifrig, {gleichsam|как бы} in Fortsetzung eines vorhin begonnenen Gesprächs. „Der Sarg – der liebt die Arbeit.“
 
 # выбор игрока
 ru: — Умерла Клавдия Ивановна.
-de: 
+de: „Klawdija Iwanowna ist gestorben.“
 
 # выбор игрока
 ru: Молча пройти мимо.
-de: 
+de: Schweigend vorbeigehen.
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было пройти мимо. Но новость распирала его не меньше, чем мечты.
-de: 
+de: Ippolit Matwejewitsch wollte eigentlich vorbeigehen. Doch die Neuigkeit drohte ihn nicht weniger {zu sprengen|распирала (букв. «грозила разорвать»)} als die Träume.
 
 # говорит: Ипполит Матвеевич
 ru: — Умерла Клавдия Ивановна, — сообщил заказчик.
-de: 
+de: „Klawdija Iwanowna ist gestorben“, verkündete der Auftraggeber.
 
 # крылатая фраза (кусок строки)
 ru: Преставилась, значит, старушка…
-de: 
+de: {Entschlafen ist sie|преставилась — тихо скончалась (букв. «уснула»)} also, die alte Dame …
 
 # говорит: Безенчук
 ru: — Ну, царствие небесное, — согласился Безенчук. — Преставилась, значит, старушка… Старушки, они всегда преставляются… Или богу душу отдают, — это смотря какая старушка. Ваша, например, маленькая и в теле, — значит, преставилась. А например, которая покрупнее да похудее — та, считается, богу душу отдает…
-de: 
+de: „Na, {Gott hab sie selig|царствие небесное (букв. «да сделает её Бог блаженной»)}“, {stimmte Besentschuk zu|согласился Безенчук — zustimmen}. „{Entschlafen ist sie|преставилась — тихо скончалась (букв. «уснула»)} also, die alte Dame … Alte Damen, die {entschlafen|преставляются (букв. «засыпают»)} immer … Oder sie {geben dem Herrgott ihre Seele|«богу душу отдают» — умирают} – {je nachdem|смотря (по тому)}, was für eine alte Dame. Ihre zum Beispiel, klein und mollig – die ist also entschlafen. Aber zum Beispiel eine, die größer ist und magerer – die gibt, heißt es, dem Herrgott ihre Seele …“
 
 # выбор игрока
 ru: — То есть как это считается? У кого это считается?
-de: 
+de: „{Was heißt hier|то есть как это… (возмущённый переспрос: «что значит…»)} ‚heißt es‘? Bei wem heißt es das?“
 
 # выбор игрока
 ru: Не слушать: в голове играют дамские оркестры.
-de: 
+de: Nicht zuhören: Im Kopf spielen Damenkapellen.
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич попробовал не слушать. Но классификация была слишком стройна.
-de: 
+de: Ippolit Matwejewitsch versuchte, nicht zuzuhören. Doch die Klassifikation war zu wohlgeordnet.
 
 # крылатая фраза (кусок строки)
 ru: В ящик сыграли.
-de: 
+de: {In die Kiste gesprungen|«в ящик сыграли» — померли (разг.); букв. «прыгнули в ящик»}.
 
 # говорит: Безенчук
 ru: — У нас и считается. У мастеров. Вот вы, например, мужчина видный, возвышенного роста, хотя и худой. Вы, считается, ежели, не дай бог, помрете, что в ящик сыграли.
-de: 
+de: „Bei uns heißt es so. Bei den Meistern. Sie zum Beispiel sind ein stattlicher Mann, von {erhabenem Wuchs|«возвышенного роста» (Безенчук путает: надо «высокого»)}, wenn auch mager. Von Ihnen heißt es, wenn Sie, {Gott behüte|не дай бог}, einmal sterben, dass Sie {in die Kiste gesprungen|«в ящик сыграли» — померли (разг.); букв. «прыгнули в ящик»} sind.
 
 # крылатая фраза (кусок строки)
 ru: Приказал долго жить.
-de: 
+de: {Hat das Zeitliche gesegnet|«приказал долго жить» — скончался (торжественно); букв. «благословил временное»}.
 
 # говорит: Безенчук
 ru: А который человек торговый, бывшей купеческой гильдии, тот, значит, приказал долго жить.
-de: 
+de: „Und wer ein Handelsmann ist, aus der früheren Kaufmannsgilde, der hat also {das Zeitliche gesegnet|«приказал долго жить» — скончался (торжественно); букв. «благословил временное»}.
 
 # крылатая фраза (кусок строки)
 ru: Перекинулся или ноги протянул.
-de: 
+de: {Abgekratzt|«перекинулся» — помер (грубо-просторечное; букв. «соскрёбся»)} oder {alle viere von sich gestreckt|«ноги протянул» — помер (разг.); букв. «вытянул все четыре (лапы)»}.
 
 # говорит: Безенчук
 ru: А если кто чином поменьше, дворник, например, или кто из крестьян, про того говорят: перекинулся или ноги протянул.
-de: 
+de: „Und wenn einer von geringerem Rang ist, ein Hausmeister zum Beispiel oder einer von den Bauern, von dem sagt man: {abgekratzt|«перекинулся» — помер (грубо-просторечное; букв. «соскрёбся»)} oder {alle viere von sich gestreckt|«ноги протянул» — помер (разг.); букв. «вытянул все четыре (лапы)»}.
 
 # крылатая фраза (кусок строки)
 ru: А наш-то, слышали, дуба дал.
-de: 
+de: Und unserer, schon gehört, {hat ins Gras gebissen|«дуба дал» — помер (разг.); букв. «укусил траву»}.
 
 # говорит: Безенчук
 ru: Но самые могучие когда помирают, железнодорожные кондуктора или из начальства кто, то считается, что дуба дают. Так про них и говорят: «А наш-то, слышали, дуба дал».
-de: 
+de: „Aber wenn die Allermächtigsten sterben, Eisenbahnschaffner oder einer von der Obrigkeit, dann heißt es, dass sie {ins Gras beißen|«дуба дают» — помирают (разг.); букв. «кусают траву»}. So sagt man auch von ihnen: ‚Und unserer, schon gehört, {hat ins Gras gebissen|«дуба дал» — помер (разг.); букв. «укусил траву»}.‘“
 
 ru: Потрясенный этой странной классификацией человеческих смертей, Ипполит Матвеевич спросил:
-de: 
+de: Erschüttert von dieser seltsamen Klassifikation der menschlichen Todesarten, fragte Ippolit Matwejewitsch:
 
 # выбор игрока
 ru: — Ну, а когда ты помрешь, как про тебя мастера скажут?
-de: 
+de: „Na, und wenn du stirbst, was sagen dann die Meister von dir?“
 
 # выбор игрока
 ru: Снова потонуть в ослепительных мечтах.
-de: 
+de: Wieder in blendenden Träumen versinken.
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич потонул было в мечтах. Но один вопрос не давал покоя.
-de: 
+de: Ippolit Matwejewitsch {war schon im Begriff|уже было (собирался)}, in seinen Träumen zu versinken. Doch eine Frage {ließ ihm keine Ruhe|не давал покоя}.
 
 # крылатая фраза (кусок строки)
 ru: Гигнулся Безенчук.
-de: 
+de: Besentschuk ist {hopsgegangen|«гигнулся» — помер (просторечное; hops — «скок»)}.
 
 # говорит: Безенчук
 ru: — Я — человек маленький. Скажут: «гигнулся Безенчук». А больше ничего не скажут, — и строго добавил: — Мне дуба дать или сыграть в ящик — невозможно: у меня комплекция мелкая… А с гробом как, господин Воробьянинов? Неужто без кистей и глазету ставить будете?
-de: 
+de: „Ich bin ein kleiner Mann. Man wird sagen: ‚Besentschuk ist {hopsgegangen|«гигнулся» — помер (просторечное; hops — «скок»)}.‘ Und mehr wird man nicht sagen“, und er ergänzte streng: „{Ins Gras beißen|«дуба дать»} oder {in die Kiste springen|«сыграть в ящик»} – das geht bei mir nicht: Ich bin von {schmächtiger Statur|комплекция мелкая} … Und wie ist es mit dem Sarg, Herr Worobjaninow? Wollen Sie sie wirklich ohne Quasten und Brokat begraben?“
 
 ru: Но Ипполит Матвеевич, снова потонув в ослепительных мечтах, ничего не ответил и двинулся вперед. Безенчук последовал за ним, подсчитывая что-то на пальцах и, по обыкновению, бормоча.
-de: 
+de: Doch Ippolit Matwejewitsch, wieder in blendenden Träumen versunken, antwortete nichts und {setzte sich in Bewegung|двинулся (вперёд) — sich in Bewegung setzen}. Besentschuk folgte ihm, etwas an den Fingern abzählend und, wie gewöhnlich, {vor sich hin|себе под нос} murmelnd.
 
 # дата и время
 ru: Суббота, 16 апреля 1927 года · перед рассветом
-de: 
+de: Samstag, 16. April 1927 · vor Tagesanbruch
 
 ru: Луна давно сгинула. Было по-зимнему холодно. Лужи снова затянуло ломким вафельным льдом.
-de: 
+de: Der Mond war längst verschwunden. Es war winterlich kalt. Die Pfützen waren wieder von brüchigem, waffelartigem Eis überzogen.
 
 ru: На улице имени товарища Губернского, куда вышли спутники, ветер дрался с вывесками.
-de: 
+de: Auf der Genosse-Gubernski-Straße, auf die die Gefährten hinaustraten, raufte der Wind mit den Ladenschildern.
 
 ru: Со стороны Старопанской площади, со звуками опускаемой шторы, выехал пожарный обоз на тощих лошадях.
-de: 
+de: Vom Staropanskaja-Platz her kam mit dem Rasseln eines herabgelassenen Rollladens ein Feuerwehrzug auf mageren Pferden gefahren.
 
 # заголовок записи в книжке
 ru: Пожарные
-de: 
+de: Die Feuerwehrleute
 
 ru: Пожарные, свесив парусиновые ноги с площадки, мотали головами в касках и пели нарочито противными голосами:
-de: 
+de: Die Feuerwehrleute {ließen|свесив — baumeln lassen} ihre Segeltuchbeine von der Plattform {baumeln|свесив (букв. «дали болтаться»)}, schüttelten die behelmten Köpfe und sangen mit absichtlich widerlichen Stimmen:
 
 # стихи: строки через « / »
 ru: Нашему брандмейстеру слава, / Нашему дорогому товарищу Насосову сла-ава!..
-de: 
+de: Unserm Brandmeister Ruhm und Ehre, / Unserm lieben Genossen Nassossow {E-ehre|«сла-ава» — растянутое «слава»: die Ehre — честь}! …
 
 # говорит: Безенчук
 ru: — На свадьбе у Кольки, брандмейстерова сына, гуляли, — равнодушно сказал Безенчук и почесал под тулупом грудь. — Так неужто без глазету и без всего делать?
-de: 
+de: „Die haben auf der Hochzeit von Kolka gefeiert, dem Sohn vom Brandmeister“, sagte Besentschuk gleichgültig und kratzte sich unter dem Schafpelz die Brust. „Also wirklich ohne Brokat und ohne alles machen?“
 
 ru: Как раз к этому времени Ипполит Матвеевич уже решил все.
-de: 
+de: Gerade um diese Zeit hatte Ippolit Matwejewitsch bereits alles entschieden.
 
 # крылатая фраза (кусок строки)
 ru: Поеду, найду. А там посмотрим.
-de: 
+de: Ich {fahre hin|поеду — hinfahren}, ich finde sie. Und dann {sehen wir weiter|а там посмотрим (букв. «тогда посмотрим дальше»)}.
 
 ru: «Поеду, — решил он, — найду. А там посмотрим».
-de: 
+de: „Ich {fahre hin|поеду — hinfahren}“, beschloss er, „ich finde sie. Und dann {sehen wir weiter|а там посмотрим (букв. «тогда посмотрим дальше»)}.“
 
 ru: И в брильянтовых мечтах даже покойница теща показалась ему милее, чем была. Он повернулся к Безенчуку:
-de: 
+de: Und in seinen Brillantenträumen erschien ihm sogar die verstorbene Schwiegermutter liebenswerter, als sie gewesen war. Er wandte sich an Besentschuk:
 
 # выбор игрока
 ru: — Черт с тобой! Делай! Глазетовый! С кистями!
-de: 
+de: „{Von mir aus, zum Teufel|чёрт с тобой! (букв. «по мне — к чёрту»)}! Mach! Aus Brokat! Mit Quasten!“
 
 # крылатая фраза (кусок строки)
 ru: Глазетовый! С кистями!
-de: 
+de: Aus Brokat! Mit Quasten!
 
 # выбор игрока
 ru: — Сосновый. Как сказано.
-de: 
+de: „Aus Kiefernholz. Wie gesagt.“
 
 # говорит: Ипполит Матвеевич · дописано для игры (не из романа)
 ru: — Сосновый… — начал делопроизводитель загса. Но брильянтовый дым уже ел глаза.
-de: 
+de: „Aus Kiefernholz …“, begann der Kanzlist des Standesamts. Doch der Brillantenrauch {biss ihm schon in den Augen|уже ел глаза — in den Augen beißen (о дыме)}.
