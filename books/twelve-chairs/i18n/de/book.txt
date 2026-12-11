@@ -706,7 +706,7 @@ de: Ausflügler
 
 # имя говорящего
 ru: Сионские дети
-de: Die Kinder Zions
+de: Die Kinder aus Sioni
 
 # имя говорящего
 ru: Сторож клуба

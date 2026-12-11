@@ -256,7 +256,7 @@ Lisa, Kolja, Stjopa, Serjoscha, Pascha, Mussik, Ernestulja, Fedja (Федя).
 | Батум; Каланчёвская площадь | Batum; der Kalantschowskaja-Platz |
 | камердинер | der Kammerdiener |
 | пивная «Орел»; клуб железнодорожников | die Bierstube „Adler“; der Eisenbahnerklub |
-| Кура; Арагва; Сиони | die Kura; der Aragwi; Sioni |
+| Кура; Арагва; Сиони; «сионские дети» (мальчишки из грузинского селения Сиони на Военно-Грузинской дороге — не библейский Сион) | die Kura; der Aragwi; Sioni; die Kinder aus Sioni |
 | чурек | das Tschurek (Fladenbrot) |
 | гостиницы «Франция», «Ориант»; газета «Заря Востока» | das Hotel „France“; das „Orient“; „Die Morgenröte des Ostens“ |
 | верста | die Werst |
