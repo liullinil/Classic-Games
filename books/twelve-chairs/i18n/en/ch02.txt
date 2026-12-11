@@ -372,7 +372,7 @@ ru: Жениться?
 en: Marry?
 
 ru: «Жениться? — подумал Ипполит Матвеевич. — На ком? На племяннице начальника милиции, на Варваре Степановне, сестре Прусиса?
-en: ‘Marry?’ thought Ippolit Matveyevich. ‘But whom? The niece of the chief of the militia? Varvara Stepanovna, Prusis’s sister?
+en: ‘Marry?’ thought Ippolit Matveyevich. ‘But whom? The niece of the chief of the militia? Varvara Stepanovna, Prusis’s sister?’
 
 # выбор: мысль
 ru: Нанять домработницу?
