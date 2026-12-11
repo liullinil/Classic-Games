@@ -255,7 +255,7 @@ en: As she approached, Liza heard a resonant voice:
 
 # говорит: Остап Бендер
 ru: — Мебель в стиле шик-модерн. Но это, кажется, не то, что нам нужно.
-en: ‘Furniture in the {chic-modern|«шик-модерн» — так шутливо звали пышный стиль модерн (ар-нуво) начала XX века} style. But this, I think, is not what we need.’
+en: ‘Furniture in the {chic-moderne|«шик-модерн» — последний шик (франц. chic — шик, moderne — современный); здесь — пышный стиль модерн начала XX века} style. But this, I think, is not what we need.’
 
 # говорит: Ипполит Матвеевич
 ru: — Да, но здесь, очевидно, есть еще и другие залы. Нам необходимо систематически все осмотреть.
@@ -873,7 +873,7 @@ en: Ostap was very businesslike.
 
 # говорит: Остап Бендер
 ru: — Простите, мадемуазель, — сказал он быстро, — но мы с приятелем не сможем вас проводить. Открылось небольшое, но очень важное дельце. Нам надо срочно отправиться в одно место.
-en: ‘Forgive me, {mademoiselle|«мадемуазель» (франц.) — барышня},’ he said quickly, ‘but my friend and I shall not be able to {see you home|проводить вас (see somebody home — проводить до дома)}. A small but very important little matter {has come up|открылось, возникло (come up — возникнуть)}. We have to go somewhere urgently.’
+en: ‘Forgive me, {mademoiselle|«мадемуазель» (франц.) — барышня},’ he said quickly, ‘but my friend and I shall not be able to {see you home|проводить вас (see somebody home — проводить до дома)}. A small but very important matter {has come up|открылось, возникло (come up — возникнуть)}. We have to go somewhere urgently.’
 
 ru: У Ипполита Матвеевича захватило дыханье.
 en: Ippolit Matveyevich’s breath caught in his throat.
@@ -947,7 +947,7 @@ en: ‘“Tell me,” I asked him, “how do you explain the fact that the furni
 
 # говорит: Остап Бендер
 ru: Спросил я это, конечно, любезно, в товарищеском порядке.
-en: ‘I asked it, of course, politely, in a comradely manner.
+en: ‘I asked him politely, of course, in a comradely manner.
 
 # говорит: Остап Бендер
 ru: «Какая это мебель? — спрашивает он. — У меня в музее таких фактов не наблюдается».
