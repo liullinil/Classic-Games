@@ -3,11 +3,11 @@
 
 # подпись места
 ru: Садовая-Спасская
-en: {Sadovaya-Spasskaya Street|Садовая-Спасская — улица в Москве, часть Садового кольца}
+en: Sadovaya-Spasskaya Street
 
 # дата и время
 ru: Москва · Садовая-Спасская
-en: Moscow · {Sadovaya-Spasskaya Street|Садовая-Спасская — улица в Москве, часть Садового кольца}
+en: Moscow · Sadovaya-Spasskaya Street
 
 # заголовок записи в книжке
 ru: Авессалом Владимирович Изнуренков
@@ -26,7 +26,7 @@ ru: Он вел очень хлопотливую жизнь, всюду поя�
 en: He led a very bustling life, {turned up|появлялся (turn up — появляться, объявляться)} everywhere, was forever proposing something,
 
 ru: несясь по улице, как испуганная курица, быстро говорил вслух, словно высчитывал страховку каменного, крытого железом строения.
-en: and, tearing along the street like a frightened hen, talked rapidly {out loud|вслух}, as though he were calculating the insurance on {a stone building roofed with iron|«каменное, крытое железом строение» — словами страховых бумаг: самый надёжный от пожара разряд построек}.
+en: and, {tearing along|несясь (tear along — мчаться, нестись)} the street like a frightened hen, talked rapidly {out loud|вслух}, as though he were calculating the insurance on {a stone building roofed with iron|«каменное, крытое железом строение» — оборот из страховых бумаг}.
 
 ru: Сущность его жизни и деятельности заключалась в том, что он органически не мог заняться каким-нибудь делом, предметом или мыслью больше чем на минуту.
 en: The essence of his life and activity {lay in|заключалась в (lie in — заключаться в)} the fact that he was organically incapable of {applying himself to|заняться (apply oneself to — усердно взяться за что-либо)} any task, object or thought for more than a minute.
@@ -36,7 +36,7 @@ ru: Остроты Изнуренкова
 en: Iznurenkov’s witticisms
 
 ru: Если острота не нравилась и не вызывала мгновенного смеха, Изнуренков не убеждал редактора, как другие, что острота хороша и требует для полной оценки лишь небольшого размышления,
-en: If a witticism was not liked and did not raise an instant laugh, Iznurenkov did not try, as others did, to persuade the editor that the witticism was good and needed only a little reflection to be fully appreciated;
+en: If a witticism was not liked and did not {raise|вызывать (raise a laugh — вызвать смех)} an instant laugh, Iznurenkov did not try, as others did, to persuade the editor that the witticism was good and needed only a little reflection to be fully appreciated;
 
 ru: он сейчас же предлагал новую остроту.
 en: he at once offered a new witticism.
@@ -160,7 +160,7 @@ en: Seals on the furniture
 
 # заголовок записи в книжке
 ru: Малиновые сургучные печати
-en: Crimson {wax seals|сургучные печати: так опечатывают имущество, описанное за долги}
+en: Crimson sealing-wax seals
 
 # крылатая фраза (кусок строки)
 ru: Печати на мебели тряслись, как серьги у танцующей цыганки
@@ -171,10 +171,10 @@ en: Iznurenkov ran about the room, and the seals on the furniture shook like the
 
 # заголовок записи в книжке
 ru: Смешливая девушка из предместья
-en: A giggly girl from the outskirts
+en: A giggly girl from the suburbs
 
 ru: На стуле сидела смешливая девушка из предместья.
-en: On the chair sat a giggly girl from the outskirts.
+en: On the chair sat a giggly girl from the suburbs.
 
 # заголовок записи в книжке
 ru: «Царица голосом и взором…»
@@ -193,7 +193,7 @@ ru: Ах, ах! Высокий класс!.. Вы — королева Марг�
 en: ‘Ah, ah! {Top class|«Высокий класс!» — любимое словечко Изнуренкова: «высший сорт», «блеск»}!… You are {Queen Margot|королева Марго — Маргарита Валуа, героиня романа Дюма «Королева Марго»}.’
 
 ru: Ничего этого не понимавшая королева из предместья с уважением смеялась.
-en: The queen from the outskirts, who understood none of this, laughed respectfully.
+en: The queen from the suburbs, who understood none of this, laughed respectfully.
 
 # говорит: Изнуренков
 ru: — Ну, ешьте шоколад, ну, я вас прошу!.. Ах, ах!.. Очаровательно!
@@ -211,7 +211,7 @@ en: {went into raptures over|восторгался (go into raptures — при
 
 # заголовок записи в книжке
 ru: Котик
-en: Pussycat
+en: The pussycat
 
 ru: совал ей кота и заискивающе спрашивал:
 en: thrust the cat at her and asked ingratiatingly:
@@ -226,7 +226,7 @@ en: ‘He looks like a parrot, doesn’t he? A lion! A lion! A real lion!
 
 # говорит: Изнуренков
 ru: Скажите, он действительно пушист до чрезвычайности?.. А хвост! Хвост! Скажите, это действительно большой хвост? Ах!
-en: ‘Tell me, is he really fluffy to an extraordinary degree?… And the tail! The tail! Tell me, is it really a big tail? Ah!’
+en: ‘Tell me, is he really fluffy {in the extreme|до чрезвычайности}?… And the tail! The tail! Tell me, is it really a big tail? Ah!’
 
 ru: Потом кот полетел в угол,
 en: Then the cat went flying into a corner,
@@ -418,11 +418,11 @@ en: ‘No, you’re not {removing it|не вывозите (remove — убир�
 
 # крылатая фраза (кусок строки)
 ru: Как же не вывожу, когда именно вывожу.
-en: What do you mean, not removing it, when removing it is exactly what I’m doing.
+en: What do you mean, not {removing it|вывожу (remove — убирать; вывозить)}, when {removing it|вывожу (remove — убирать; вывозить)} is exactly what I’m doing.
 
 # говорит: Остап Бендер
 ru: — Как же не вывожу, — усмехнулся Остап, выходя со стулом в коридор, — когда именно вывожу.
-en: ‘What do you mean, not removing it,’ Ostap grinned, going out into the corridor with the chair, ‘when removing it is exactly what I’m doing.’
+en: ‘What do you mean, not {removing it|вывожу (remove — убирать; вывозить)},’ Ostap grinned, going out into the corridor with the chair, ‘when {removing it|вывожу (remove — убирать; вывозить)} is exactly what I’m doing.’
 
 # выбор игрока
 ru: Побежать за строгим судьей
@@ -441,7 +441,7 @@ en: Avessalom kissed the queen’s hand and, {head bowed|наклонив гол
 
 # заголовок записи в книжке
 ru: Бывшая гостиница на Садовой-Спасской
-en: The former hotel on {Sadovaya-Spasskaya Street|Садовая-Спасская — улица в Москве, часть Садового кольца}
+en: The former hotel on Sadovaya-Spasskaya Street
 
 ru: Тот уже спускался по лестнице.
 en: The judge was already going down the stairs.
@@ -510,7 +510,7 @@ ru: Увлеченный разработкой темы, Изнуренков �
 en: {Carried away by|увлечённый (be carried away — увлечься)} the development of the theme, Iznurenkov cheerfully turned back and, skipping along, ran home.
 
 ru: О стуле он вспомнил только дома, застав девушку из предместья стоящей посреди комнаты.
-en: He remembered the chair only at home, on finding the girl from the outskirts standing in the middle of the room.
+en: He remembered the chair only at home, on finding the girl from the suburbs standing in the middle of the room.
 
 # выбор игрока
 ru: Отвезти стул на извозчике
@@ -643,7 +643,7 @@ ru: Остап несколько успокоился, потому что бо
 en: Ostap calmed down somewhat, for the only items he feared were those in the exposé columns: ‘{Our Pinpricks|«Наши шпильки» (шпилька — и булавка, и колкость)}’ and ‘{Abusers of Office — to Court|«Злоупотребителей — под суд»: рубрика о казнокрадах и злоупотреблениях}’.
 
 ru: Действительно, в отделе «Что случилось за день» нонпарелью было напечатано:
-en: Indeed, in the {column|отдел, рубрика газеты} ‘{The Day’s Events|«Что случилось за день» — рубрика газетной хроники}’ there was printed in {nonpareil|нонпарель — самый мелкий газетный шрифт (6 пунктов)}:
+en: Indeed, in the {column|отдел, рубрика газеты} ‘{The Day’s Events|«Что случилось за день» — рубрика газетной хроники}’ there was printed in {nonpareil|нонпарель — мелкий газетный шрифт (6 пунктов)}:
 
 # заголовок записи в книжке
 ru: Заметка «Что случилось за день»
@@ -734,7 +734,7 @@ ru: Молодые автомобилисты
 en: Young motorists
 
 ru: Он влез в местком, где уже шло заседание молодых автомобилистов,
-en: He barged into the {trade-union committee|местком — местный комитет профсоюза} room, where a meeting of the young motorists was already in progress,
+en: He {barged into|влез в (barge into — вломиться, влезть)} the {trade-union committee|местком — местный комитет профсоюза} room, where a meeting of the young motorists was already {in progress|шло (be in progress — идти, происходить)},
 
 ru: и так как сразу увидел, что стула там нет, перекочевал в соседнее помещение.
 en: and since he saw at once that the chair was not there, he migrated to the next room.
@@ -751,7 +751,7 @@ ru: Отдел рабкоров
 en: The worker correspondents’ department
 
 ru: в отделе рабкоров узнавал, где здесь согласно объявлению продается макулатура;
-en: in the worker correspondents’ department he enquired where, according to the notice, waste paper was being sold;
+en: in the worker correspondents’ department he enquired where, according to the notice, {waste paper|макулатура} was being sold;
 
 ru: в секретариате выспрашивал условия подписки,
 en: in the secretariat he asked all about the terms of subscription,
@@ -783,7 +783,7 @@ en: The concession chair
 
 # заголовок записи в книжке
 ru: Воробьяниновский стул
-en: The Vorobyaninov chair
+en: Vorobyaninov’s chair
 
 ru: Остапу нужно было время, чтобы внимательно изучить местность.
 en: Ostap needed time to study the terrain carefully.
@@ -829,14 +829,14 @@ en: Ostap had been looking only at the chair, but the whole terrain had to be st
 
 # заголовок записи в книжке
 ru: Дверь с американским замком
-en: The door with the {Yale lock|«американский замок» — замок с защёлкой: захлопнул дверь — и она заперта; по-английски его зовут по фамилии изобретателя-американца Линуса Йейла}
+en: The door with the {Yale lock|«американский замок» — самозахлопывающийся замок (по имени американского изобретателя Лайнуса Йейла)}
 
 ru: Оглянувшись на дверь, он увидел на ней американский замок.
-en: Glancing round at the door, he saw that it had a {Yale lock|«американский замок» — замок с защёлкой: захлопнул дверь — и она заперта; по-английски его зовут по фамилии изобретателя-американца Линуса Йейла}.
+en: Glancing round at the door, he saw that it had a {Yale lock|«американский замок» — самозахлопывающийся замок (по имени американского изобретателя Лайнуса Йейла)}.
 
 # предмет для осмотра
 ru: Американский замок
-en: {Yale lock|«американский замок» — замок с защёлкой: захлопнул дверь — и она заперта; по-английски его зовут по фамилии изобретателя-американца Линуса Йейла}
+en: {Yale lock|«американский замок» — самозахлопывающийся замок (по имени американского изобретателя Лайнуса Йейла)}
 
 ru: Если вырезать кусочек стекла в двери, то легко можно было бы просунуть руку и открыть замок изнутри.
 en: If one were to cut out a small piece of the glass in the door, it would be easy to {slip a hand through|просунуть руку} and open the lock from the inside.
