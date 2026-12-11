@@ -7,1041 +7,1041 @@ en: {Lena Events Street|улица Ленских событий — в памя
 
 # дата и время
 ru: Вторник, 26 апреля 1927 года · день
-en: 
+en: Tuesday, 26 April 1927 · afternoon
 
 ru: В то время как Остап осматривал 2-й дом Старсобеса,
-en: 
+en: While Ostap was inspecting {Stargorod Social Security Home No. 2|«2-й дом Старсобеса» — второй дом старгородского собеса (отдела социального обеспечения): богадельня для старушек},
 
 # кнопка «дальше»
 ru: Выйти на улицы родного города
-en: 
+en: Go out into the streets of your native town
 
 # заголовок записи в книжке
 ru: Ипполит Матвеевич Воробьянинов
 en: Ippolit Matveyevich Vorobyaninov
 
 ru: Ипполит Матвеевич, выйдя из дворницкой и чувствуя холод в бритой голове, двинулся по улицам родного города.
-en: 
+en: Ippolit Matveyevich, having come out of the caretaker’s lodge and feeling the cold on his shaven head, set off through the streets of his native town.
 
 # заголовок записи в книжке · подпись места
 ru: Улицы Старгорода
-en: The streets of Stargorod
+en: The Streets of Stargorod
 
 ru: По мостовой бежала светлая весенняя вода.
-en: 
+en: The bright water of spring ran along the roadway.
 
 ru: Стоял непрерывный треск и цокот от падающих с крыш брильянтовых капель.
-en: 
+en: There was a ceaseless crackle and clatter of diamond drops falling from the roofs.
 
 ru: Воробьи охотились за навозом.
-en: 
+en: The sparrows were hunting for dung.
 
 ru: Солнце сидело на всех крышах.
-en: 
+en: The sun sat on every roof.
 
 # заголовок записи в книжке
 ru: Золотые битюги
-en: 
+en: The Golden {Dray Horses|«битюги» — могучие ломовые лошади (по названию породы с реки Битюг)}
 
 ru: Золотые битюги нарочито громко гремели копытами по обнаженной мостовой и, склонив уши долу, с удовольствием прислушивались к собственному стуку.
-en: 
+en: The golden {dray horses|«битюги» — могучие ломовые лошади} made a deliberately loud clatter with their hooves on the newly bared roadway and, inclining their ears earthward, listened with pleasure to their own hoofbeats.
 
 # предмет для осмотра
 ru: Объявления на столбе
-en: 
+en: Notices on the Pole
 
 # заголовок записи в книжке
 ru: Мокрые объявления
-en: 
+en: Wet Notices
 
 ru: На сырых телеграфных столбах ежились мокрые объявления с расплывшимися буквами: «Обучаю игре на гитаре по цифровой системе» и «Даю уроки обществоведения для готовящихся в народную консерваторию».
-en: 
+en: On the damp telegraph poles, wet notices whose letters had run huddled and shivered: ‘I teach the guitar {by the numerical system|«по цифровой системе» — по цифрам вместо нот}’ and ‘I give lessons in social studies to those preparing for the {People’s Conservatoire|«народная консерватория» — общедоступная музыкальная школа для взрослых}’.
 
 # заголовок записи в книжке
 ru: Взвод красноармейцев
-en: 
+en: A Platoon of Red Army Men
 
 ru: Взвод красноармейцев в зимних шлемах пересекал лужу, начинавшуюся у магазина Старгико и тянувшуюся вплоть до здания губплана,
-en: 
+en: A platoon of Red Army men in {winter helmets|«зимние шлемы» — суконные красноармейские шлемы, «будёновки»} was crossing a puddle that began at the Stargiko shop and stretched all the way to the {Provincial Planning Commission|«губплан» — губернская плановая комиссия} building,
 
 # предмет для осмотра · заголовок записи в книжке · подпись места
 ru: Губплан
-en: 
+en: The {Provincial Planning Commission|«Губплан» — губернская плановая комиссия}
 
 ru: фронтон которого был увенчан гипсовыми тиграми, победами и кобрами.
-en: 
+en: whose pediment was crowned with plaster tigers, {Victories|«победы» — статуи крылатой богини Победы (Ники)} and cobras.
 
 # выбор игрока
 ru: Посматривать на прохожих
-en: 
+en: Glance at the passers-by
 
 # выбор игрока
 ru: Идти, глядя под ноги
-en: 
+en: Walk on, looking at your feet
 
 # дописано для игры (не из романа)
 ru: Под ноги Ипполит Матвеевич глядел недолго: родной город сам тянул к себе взгляд.
-en: 
+en: Ippolit Matveyevich did not look at his feet for long: his native town drew his gaze of its own accord.
 
 ru: Ипполит Матвеевич шел, с интересом посматривая на встречных и поперечных прохожих.
-en: 
+en: Ippolit Matveyevich walked on, glancing with interest at {all and sundry|«встречные и поперечные» — все подряд (букв. «идущие навстречу и поперёк»)} among the passers-by.
 
 ru: Он, который прожил в России всю жизнь и революцию, видел, как ломался, перелицовывался и менялся быт.
-en: 
+en: He, who had lived in Russia all his life and through the revolution, had seen everyday life being broken, {turned inside out|«перелицовывался» — перешивался наизнанку, как старое пальто (turn inside out — вывернуть наизнанку)} and changed.
 
 ru: Он привык к этому, но оказалось, что привык он только в одной точке земного шара — в уездном городе N.
-en: 
+en: He had grown used to it, but it turned out that he had grown used to it at only one point on the globe — in the district town of N.
 
 ru: Приехав в родной город, он увидел, что ничего не понимает.
-en: 
+en: Having arrived in his native town, he saw that he understood nothing.
 
 ru: Ему было неловко и странно, как если бы он и впрямь был эмигрантом и сейчас только приехал из Парижа.
-en: 
+en: He felt awkward and strange, as though he really were an émigré who had only just arrived from Paris.
 
 # выбор: мысль
 ru: Знакомые…
-en: 
+en: Acquaintances…
 
 ru: В прежнее время, проезжая по городу в экипаже, он обязательно встречал знакомых или же известных ему с лица людей.
-en: 
+en: In former days, driving through the town in his carriage, he would invariably meet acquaintances, or else people he knew by sight.
 
 ru: Сейчас он прошел уже четыре квартала по улице Ленских событий, но знакомые не встречались.
-en: 
+en: Now he had already walked four blocks along Lena Events Street, but he had not met a single acquaintance.
 
 ru: Они исчезли, а может быть, постарели так, что их нельзя было узнать, а может быть, сделались неузнаваемыми, потому что носили другую одежду, другие шляпы.
-en: 
+en: They had vanished, or perhaps they had grown so old that they could not be recognised, or perhaps they had become unrecognisable because they wore different clothes and different hats.
 
 ru: Может быть, они переменили походку.
-en: 
+en: Perhaps they had changed the way they walked.
 
 ru: Во всяком случае, их не было.
-en: 
+en: At any rate, they were not there.
 
 ru: Ипполит Матвеевич шел бледный, холодный, потерянный.
-en: 
+en: Ippolit Matveyevich walked on, pale, cold and lost.
 
 # выбор игрока
 ru: Брести куда глаза глядят
-en: 
+en: Wander {wherever your feet take you|«куда глаза глядят» — без цели, куда придётся}
 
 # выбор игрока
 ru: Разыскивать жилотдел
-en: 
+en: Look for the housing department
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич вспомнил было о жилотделе, но улица тут же снова увела его в сторону.
-en: 
+en: For a moment Ippolit Matveyevich remembered the housing department, but the street at once drew him aside again.
 
 ru: Он совсем забыл, что ему нужно разыскивать жилотдел.
-en: 
+en: He had completely forgotten that he was supposed to be looking for the housing department.
 
 # выбор игрока
 ru: Свернуть в переулок
-en: 
+en: Turn into a lane
 
 # выбор игрока
 ru: Держаться главной улицы
-en: 
+en: Keep to the main street
 
 # дописано для игры (не из романа)
 ru: Главная улица шумела и толкалась; Ипполит Матвеевич перешел на другую сторону и свернул.
-en: 
+en: The main street was noisy and jostling; Ippolit Matveyevich crossed to the other side and turned off.
 
 ru: Он переходил с тротуара на тротуар и сворачивал в переулки,
-en: 
+en: He crossed from pavement to pavement and turned into lanes,
 
 # подпись места
 ru: В переулках
-en: 
+en: In the Lanes
 
 # заголовок записи в книжке
 ru: Переулки Старгорода
-en: 
+en: The Lanes of Stargorod
 
 ru: где распустившиеся битюги совсем уже нарочно стучали копытами.
-en: 
+en: where the dray horses, {having quite let themselves go|«распустившиеся» — совсем разболтавшиеся (let oneself go — распуститься, дать себе волю)}, were now clattering their hooves entirely on purpose.
 
 ru: В переулках было больше зимы и кое-где попадался загнивший лед.
-en: 
+en: In the lanes there was more winter, and here and there one came upon rotten ice.
 
 ru: Весь город был другого цвета.
-en: 
+en: The whole town was a different colour.
 
 ru: Синие дома стали зелеными, желтые — серыми,
-en: 
+en: The blue houses had turned green, the yellow ones grey,
 
 ru: с каланчи исчезли бомбы, по ней не ходил больше пожарный,
-en: 
+en: the {signal balls|«бомбы» — чёрные сигнальные шары на мачте пожарной каланчи: по ним узнавали, в какой части города пожар} had vanished from the {fire tower|«каланча» — высокая пожарная вышка с дозорным}, no fireman paced round it any more,
 
 ru: и на улицах было гораздо шумнее, чем это помнилось Ипполиту Матвеевичу.
-en: 
+en: and the streets were far noisier than Ippolit Matveyevich remembered.
 
 # подпись места
 ru: Большая Пушкинская
-en: 
+en: Great Pushkin Street
 
 # предмет для осмотра
 ru: Рельсы
-en: 
+en: Rails
 
 # заголовок записи в книжке
 ru: Рельсы и трамвайные столбы
-en: 
+en: Rails and Tram Poles
 
 ru: На Большой Пушкинской Ипполита Матвеевича удивили никогда не виданные им в Старгороде рельсы и трамвайные столбы с проводами.
-en: 
+en: On Great Pushkin Street Ippolit Matveyevich was astonished by rails and tram poles with wires, such as he had never seen in Stargorod.
 
 ru: Ипполит Матвеевич не читал газет и не знал, что к Первому мая в Старгороде собираются открыть две трамвайные линии: Вокзальную и Привозную.
-en: 
+en: Ippolit Matveyevich did not read the newspapers and did not know that two tram lines were to be opened in Stargorod by the First of May: the Station line and the {Market line|«Привозная» — линия к Привозному рынку}.
 
 ru: То Ипполиту Матвеевичу казалось, что он никогда не покидал Старгорода, то Старгород представлялся ему местом совершенно незнакомым.
-en: 
+en: At one moment it seemed to Ippolit Matveyevich that he had never left Stargorod; at the next, Stargorod struck him as an utterly unfamiliar place.
 
 # подпись места
 ru: Улица Маркса и Энгельса
-en: 
+en: Marx and Engels Street
 
 # заголовок записи в книжке
 ru: Дом с длинным балконом
-en: 
+en: The House with the Long Balcony
 
 ru: В таких мыслях он дошел до улицы Маркса и Энгельса.
-en: 
+en: Thinking such thoughts, he reached Marx and Engels Street.
 
 ru: В этом месте к нему вернулось детское ощущение, что вот сейчас из-за угла двухэтажного дома с длинным балконом обязательно должен выйти знакомый.
-en: 
+en: At this spot the childhood feeling came back to him that any moment now an acquaintance was bound to come out from round the corner of the two-storey house with the long balcony.
 
 # выбор игрока
 ru: Подождать знакомого
-en: 
+en: Wait for an acquaintance
 
 # выбор игрока
 ru: Пройти мимо
-en: 
+en: Walk past
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было пройти мимо, но детское ощущение было сильнее.
-en: 
+en: Ippolit Matveyevich was about to walk past, but the childhood feeling was stronger.
 
 ru: Ипполит Матвеевич даже приостановился в ожидании.
-en: 
+en: Ippolit Matveyevich even paused in expectation.
 
 ru: Но знакомый не вышел.
-en: 
+en: But no acquaintance came out.
 
 # заголовок записи в книжке
 ru: Стекольщик
-en: 
+en: The Glazier
 
 ru: Сначала из-за угла показался стекольщик с ящиком бемского стекла и буханкой замазки медного цвета.
-en: 
+en: First a glazier appeared from round the corner with a box of {Bohemian glass|«бемское стекло» — богемское, из Чехии (Богемии)} and a loaf of copper-coloured putty.
 
 # заголовок записи в книжке
 ru: Франт в замшевой кепке
-en: 
+en: The Dandy in the Suede Cap
 
 ru: Выдвинулся из-за угла франт в замшевой кепке с кожаным желтым козырьком.
-en: 
+en: From round the corner there advanced a dandy in a suede cap with a yellow leather peak.
 
 # заголовок записи в книжке
 ru: Школьники первой ступени
-en: 
+en: {First-Stage|«первой ступени» — младшие: в 1920-е годы школа I ступени — первые четыре года учёбы} Schoolchildren
 
 ru: За ним выбежали дети, школьники первой ступени, с книжками в ремешках.
-en: 
+en: After him ran out some children, {first-stage|«первой ступени» — младшие: в 1920-е годы школа I ступени — первые четыре года учёбы} schoolchildren, with their books in straps.
 
 # предмет для осмотра
 ru: Стул
-en: 
+en: Chair
 
 ru: Вдруг Ипполит Матвеевич почувствовал жар в ладонях и прохладу в животе.
-en: 
+en: Suddenly Ippolit Matveyevich felt a burning in his palms and a chill in his stomach.
 
 # заголовок записи в книжке
 ru: Незнакомец с добрым лицом
-en: 
+en: The Stranger with a Kind Face
 
 ru: Прямо на него шел незнакомый гражданин с добрым лицом, держа на весу, как виолончель, стул.
-en: 
+en: Straight towards him came an unknown citizen with a kind face, holding a chair off the ground in front of him like a cello.
 
 ru: Ипполит Матвеевич, которым неожиданно овладела икота, всмотрелся и сразу узнал свой стул.
-en: 
+en: Ippolit Matveyevich, who had suddenly been seized by hiccups, peered hard and at once recognised his own chair.
 
 # заголовок записи в книжке
 ru: Стул из богадельни
-en: 
+en: The Chair from the Almshouse
 
 ru: Да! Это был гамбсовский стул, обитый потемневшим в революционных бурях английским ситцем в цветочках, это был ореховый стул с гнутыми ножками.
-en: 
+en: Yes! It was a Gambs chair, upholstered in flowered English chintz that had darkened in the storms of revolution; it was a walnut chair with curved legs.
 
 ru: Ипполит Матвеевич почувствовал себя так, как будто бы ему выпалили в ухо.
-en: 
+en: Ippolit Matveyevich felt as though a gun had been fired into his ear.
 
 # заголовок записи в книжке
 ru: Точильщик
-en: 
+en: Knife-Grinder
 
 # говорит: Точильщик
 ru: — Точить ножи, ножницы, бритвы править! — закричал вблизи баритональный бас.
-en: 
+en: ‘Knives, scissors to grind, {razors to set|«бритвы править» — точить бритвы (set a razor — навести бритву)}!’ a baritone bass bawled close by.
 
 ru: И сейчас же донеслось тонкое эхо:
-en: 
+en: And at once a thin echo came floating back:
 
 # заголовок записи в книжке
 ru: Лудильщик
-en: 
+en: Tinker
 
 # говорит: Лудильщик
 ru: — Паять, пачинять!..
-en: 
+en: ‘{Solderin’, mendin’|«Паять, пачинять!» — «паять, починять»: лудильщик выкрикивает, как слышится (solder — паять, mend — чинить)}!…’
 
 # заголовок записи в книжке
 ru: Газетчик
-en: 
+en: Newspaper Seller
 
 # говорит: Газетчик
 ru: — Московская гайзета «Звестие», журнал «Смехач», «Красная нива»!..
-en: 
+en: ‘{Moscow pyper|«Московская гайзета» — газетчик коверкает слово «газета»: pyper вместо paper} “{Noos|«Звестие» — газета «Известия» (букв. «Новости»), проглоченная газетчиком: Noos вместо News}”, magazine “{Laugher|«Смехач» — сатирический журнал 1920-х годов (от «смех»)}”, “{Red Cornfield|«Красная нива» — иллюстрированный журнал 1920-х годов (нива — хлебное поле)}”!…’
 
 ru: Где-то наверху со звоном высадили стекло.
-en: 
+en: Somewhere overhead a pane of glass was knocked out with a ringing crash.
 
 # заголовок записи в книжке
 ru: Грузовик Мельстроя
-en: 
+en: The {Mill Construction|«Мельстрой» — сокращённое название: мельничное строительство} Lorry
 
 ru: Потрясая город, проехал грузовик Мельстроя.
-en: 
+en: Shaking the town, a {Mill Construction|«Мельстрой» — сокращённое название: мельничное строительство} lorry rumbled past.
 
 # заголовок записи в книжке
 ru: Милиционер
-en: 
+en: The Militiaman
 
 ru: Засвистел милиционер.
-en: 
+en: A militiaman blew his whistle.
 
 # крылатая фраза (кусок строки)
 ru: Жизнь кипела и переливалась через край.
-en: 
+en: Life was seething and brimming over.
 
 ru: Времени терять было нечего.
-en: 
+en: There was no time to lose.
 
 # крылатая фраза (кусок строки)
 ru: Грабят
-en: 
+en: I’m being robbed
 
 # выбор игрока
 ru: Дернуть стул к себе
-en: 
+en: Pull the chair towards you
 
 # выбор игрока
 ru: Проследить, куда несут стул
-en: 
+en: See where the chair is being taken
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич двинулся было следом за незнакомцем, но долго терпеть не смог.
-en: 
+en: Ippolit Matveyevich started to follow the stranger, but could not bear it for long.
 
 ru: Ипполит Матвеевич леопардовым скоком приблизился к возмутительному незнакомцу и молча дернул стул к себе.
-en: 
+en: With a leopard’s bound Ippolit Matveyevich closed in on the outrageous stranger and silently jerked the chair towards himself.
 
 ru: Незнакомец дернул стул обратно.
-en: 
+en: The stranger jerked the chair back.
 
 # выбор игрока
 ru: Отрывать пальцы незнакомца
-en: 
+en: Prise off the stranger’s fingers
 
 # выбор игрока
 ru: Позвать милиционера
-en: 
+en: Call the militiaman
 
 # дописано для игры (не из романа)
 ru: Звать милиционера бывшему предводителю было не с руки.
-en: 
+en: It was {hardly the thing|не с руки, не пристало (the thing — то, что принято)} for a former Marshal of the Nobility to call a militiaman.
 
 ru: Тогда Ипполит Матвеевич, держась левой рукой за ножку, стал с силой отрывать толстые пальцы незнакомца от стула.
-en: 
+en: Then Ippolit Matveyevich, holding on to a leg with his left hand, began forcibly prising the stranger’s thick fingers off the chair.
 
 # говорит: Незнакомец
 ru: — Грабят, — шепотом сказал незнакомец, еще крепче держась за стул.
-en: 
+en: ‘I’m being robbed,’ the stranger said in a whisper, gripping the chair even more tightly.
 
 # говорит: Ипполит Матвеевич
 ru: — Позвольте, позвольте, — лепетал Ипполит Матвеевич, продолжая отклеивать пальцы незнакомца.
-en: 
+en: ‘Excuse me, excuse me,’ babbled Ippolit Matveyevich, continuing to unstick the stranger’s fingers.
 
 # заголовок записи в книжке
 ru: Зеваки
-en: 
+en: Onlookers
 
 ru: Стала собираться толпа.
-en: 
+en: A crowd began to gather.
 
 ru: Человека три уже стояло поблизости, с живейшим интересом следя за развитием конфликта.
-en: 
+en: Some three people were already standing nearby, following the development of the conflict with the liveliest interest.
 
 # выбор игрока
 ru: Уйти, не выпуская стула
-en: 
+en: Walk away without letting go of the chair
 
 # выбор игрока
 ru: Отпустить стул при людях
-en: 
+en: Let go of the chair in public
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич разжал было пальцы — и тут же вцепился снова.
-en: 
+en: Ippolit Matveyevich began to unclench his fingers — and at once clutched at the chair again.
 
 ru: Тогда оба опасливо оглянулись и, не глядя друг на друга, но не выпуская стула из цепких рук, быстро пошли вперед, как будто бы ничего и не было.
-en: 
+en: Then both of them glanced round warily and, without looking at each other but without letting the chair out of their tenacious hands, walked quickly on as though nothing had happened.
 
 # выбор: мысль
 ru: Что же это такое?..
-en: 
+en: What on earth is going on?…
 
 ru: «Что же это такое?» — отчаянно думал Ипполит Матвеевич.
-en: 
+en: ‘What on earth is going on?’ Ippolit Matveyevich thought desperately.
 
 ru: Что думал незнакомец, нельзя было понять, но походка у него была самая решительная.
-en: 
+en: What the stranger was thinking was impossible to tell, but his gait was most resolute.
 
 # подпись места · заголовок записи в книжке
 ru: Пустырь в глухом переулке
-en: 
+en: Waste Ground in a Deserted Lane
 
 # выбор игрока
 ru: Свернуть на пустырь
-en: 
+en: Turn onto the waste ground
 
 # выбор игрока
 ru: Идти дальше по переулку
-en: 
+en: Go on down the lane
 
 # дописано для игры (не из романа)
 ru: Но переулок был глухой, и идти дальше было некуда.
-en: 
+en: But the lane was a dead end, and there was nowhere further to go.
 
 ru: Они шли все быстрее и, завидя в глухом переулке пустырь, засыпанный щебнем и строительными материалами, как по команде, повернули туда.
-en: 
+en: They walked faster and faster and, catching sight of a patch of waste ground in a deserted lane, strewn with rubble and building materials, turned into it as if at a word of command.
 
 ru: Здесь силы Ипполита Матвеевича учетверились.
-en: 
+en: Here Ippolit Matveyevich’s strength quadrupled.
 
 # выбор игрока
 ru: Закричать, не стесняясь
-en: 
+en: Shout without restraint
 
 # выбор игрока
 ru: Тянуть молча
-en: 
+en: Pull in silence
 
 # дописано для игры (не из романа)
 ru: Тянуть молча больше не было сил.
-en: 
+en: He no longer had the strength to pull in silence.
 
 # говорит: Ипполит Матвеевич
 ru: — Позвольте же! — закричал он, не стесняясь.
-en: 
+en: ‘Excuse me, I say!’ he shouted without restraint.
 
 # крылатая фраза (кусок строки)
 ru: Ка-ра-ул!
-en: 
+en: {He-e-elp|«Ка-ра-ул!» — старинный крик о помощи (караул — стража), растянутый по слогам}!
 
 # говорит: Незнакомец
 ru: — Ка-ра-ул! — еле слышно воскликнул незнакомец.
-en: 
+en: ‘{He-e-elp|«Ка-ра-ул!» — старинный крик о помощи (караул — стража), растянутый по слогам}!’ the stranger cried, barely audibly.
 
 ru: И так как руки у обоих были заняты стулом, они стали пинать друг друга ногами.
-en: 
+en: And since both of them had their hands taken up with the chair, they began kicking each other.
 
 # предмет для осмотра
 ru: Сапоги незнакомца
-en: 
+en: The Stranger’s Boots
 
 # заголовок записи в книжке
 ru: Сапоги с подковами
-en: 
+en: Iron-Shod Boots
 
 ru: Сапоги незнакомца были с подковами, и Ипполиту Матвеевичу сначала пришлось довольно плохо.
-en: 
+en: The stranger’s boots were shod with iron, and at first Ippolit Matveyevich {had rather a bad time of it|пришлось довольно плохо (have a bad time of it — туго приходиться)}.
 
 # выбор игрока
 ru: Прыгать то направо, то налево
-en: 
+en: Hop now to the right, now to the left
 
 # выбор игрока
 ru: Стоять насмерть
-en: 
+en: Stand your ground to the last
 
 # дописано для игры (не из романа)
 ru: Устоять под подковами было невозможно, и Ипполит Матвеевич запрыгал.
-en: 
+en: There was no standing firm against those iron-shod boots, and Ippolit Matveyevich began to hop.
 
 ru: Но он быстро приспособился и, прыгая то направо, то налево, как будто танцевал краковяк, увертывался от ударов противника и старался поразить врага в живот.
-en: 
+en: But he quickly adapted and, hopping now to the right, now to the left, as if dancing a {krakowiak|«краковяк» — быстрый польский танец (от города Кракова)}, dodged his opponent’s blows and tried to strike the enemy in the stomach.
 
 ru: В живот ему попасть не удалось, потому что мешал стул, но зато он угодил в коленную чашечку противника, после чего тот смог лягаться только левой ногой.
-en: 
+en: He did not manage to get him in the stomach, because the chair was in the way, but he did land a kick on his opponent’s kneecap, after which the latter could kick only with his left leg.
 
 # говорит: Незнакомец
 ru: — О господи! — зашептал незнакомец.
-en: 
+en: ‘Oh Lord!’ whispered the stranger.
 
 # выбор: мысль
 ru: Да ведь это…
-en: 
+en: Why, it’s…
 
 # заголовок записи в книжке
 ru: Отец Федор Востриков
 en: Father Fyodor Vostrikov
 
 ru: И тут Ипполит Матвеевич увидел, что незнакомец, возмутительнейшим образом похитивший его стул, не кто иной, как священник церкви Фрола и Лавра — отец Федор Востриков.
-en: 
+en: And then Ippolit Matveyevich saw that the stranger who had carried off his chair in the most outrageous fashion was none other than the priest of the Church of Florus and Laurus — Father Fyodor Vostrikov.
 
 ru: Ипполит Матвеевич опешил.
-en: 
+en: Ippolit Matveyevich was dumbfounded.
 
 # говорит: Ипполит Матвеевич
 ru: — Батюшка! — воскликнул он, в удивлении снимая руки со стула.
-en: 
+en: ‘Father!’ he exclaimed, taking his hands off the chair in astonishment.
 
 ru: Отец Востриков полиловел и разжал наконец пальцы.
-en: 
+en: Father Vostrikov went purple and at last unclenched his fingers.
 
 ru: Стул, никем не поддерживаемый, свалился на битый кирпич.
-en: 
+en: The chair, supported by no one, crashed down onto the broken bricks.
 
 # крылатая фраза (кусок строки)
 ru: Где же ваши усы, уважаемый Ипполит Матвеевич?
-en: 
+en: And where is your moustache, most esteemed Ippolit Matveyevich?
 
 # говорит: Отец Федор
 ru: — Где же ваши усы, уважаемый Ипполит Матвеевич? — с наивозможной язвительностью спросила духовная особа.
-en: 
+en: ‘And where is your moustache, most esteemed Ippolit Matveyevich?’ asked the {man of the cloth|«духовная особа» — священник (cloth — сукно; здесь — облачение духовенства)} with the utmost possible sarcasm.
 
 # выбор игрока
 ru: — А ваши локоны где?
-en: 
+en: ‘And where are your curls?’
 
 # выбор игрока
 ru: Промолчать с достоинством
-en: 
+en: Keep a dignified silence
 
 # дописано для игры (не из романа)
 ru: Промолчать Ипполит Матвеевич не смог.
-en: 
+en: Ippolit Matveyevich could not keep silent.
 
 # крылатая фраза (кусок строки)
 ru: А ваши локоны где? У вас ведь были локоны?
-en: 
+en: And where are your curls? You did have curls, didn’t you?
 
 # говорит: Ипполит Матвеевич
 ru: — А ваши локоны где? У вас ведь были локоны?
-en: 
+en: ‘And where are your curls? You did have curls, didn’t you?’
 
 ru: Невыносимое презрение слышалось в словах Ипполита Матвеевича.
-en: 
+en: Unbearable contempt could be heard in Ippolit Matveyevich’s words.
 
 # выбор игрока
 ru: Взять стул и уйти
-en: 
+en: Take the chair and leave
 
 # выбор игрока
 ru: Потребовать объяснений
-en: 
+en: Demand an explanation
 
 # дописано для игры (не из романа)
 ru: Объясняться с духовной особой Ипполит Матвеевич счел ниже своего достоинства.
-en: 
+en: Ippolit Matveyevich considered it beneath his dignity to {have it out|объясняться, выяснять отношения (have it out with — объясниться начистоту)} with a {man of the cloth|«духовная особа» — священник (cloth — сукно; здесь — облачение духовенства)}.
 
 ru: Он окатил отца Федора взглядом необыкновенного благородства и, взяв под мышку стул, повернулся, чтобы уйти.
-en: 
+en: He {drenched|«окатил» — облил (окатить взглядом — смерить взглядом)} Father Fyodor in a look of extraordinary nobility and, tucking the chair under his arm, turned to go.
 
 ru: Но отец Федор, уже оправившийся от смущения, не дал Воробьянинову такой легкой победы.
-en: 
+en: But Father Fyodor, who had already recovered from his confusion, would not allow Vorobyaninov so easy a victory.
 
 ru: С криком: «Нет, прошу вас», он снова ухватился за стул.
-en: 
+en: With a cry of ‘No, if you please’ he seized hold of the chair again.
 
 ru: Была восстановлена первая позиция.
-en: 
+en: The {first position|«первая позиция» — исходное положение (как в фехтовании или в балете)} was restored.
 
 ru: Противники стояли, вцепившись в ножки, как коты или боксеры, мерили друг друга взглядами, похаживая из стороны в сторону.
-en: 
+en: The adversaries stood gripping the legs, like cats or boxers, measuring each other with their eyes and stepping from side to side.
 
 ru: Хватающая за сердце пауза длилась целую минуту.
-en: 
+en: A pause that clutched at the heart lasted a whole minute.
 
 # крылатая фраза (кусок строки)
 ru: Так это вы, святой отец… охотитесь за моим имуществом?
-en: 
+en: So it’s you, holy father… hunting after my property?
 
 # говорит: Ипполит Матвеевич
 ru: — Так это вы, святой отец, — проскрежетал Ипполит Матвеевич, — охотитесь за моим имуществом?
-en: 
+en: ‘So it’s you, holy father,’ Ippolit Matveyevich {ground out|проскрежетал (grind out — процедить сквозь зубы)}, ‘hunting after my property?’
 
 # выбор игрока
 ru: Лягнуть святого отца
-en: 
+en: Kick the holy father
 
 # выбор игрока
 ru: Пристыдить словами
-en: 
+en: Shame him with words
 
 # дописано для игры (не из романа)
 ru: Стыдить батюшку словами было бесполезно.
-en: 
+en: It was useless to shame the priest with words.
 
 ru: С этими словами Ипполит Матвеевич лягнул святого отца ногой в бедро.
-en: 
+en: With these words Ippolit Matveyevich kicked the holy father in the thigh.
 
 ru: Отец Федор изловчился и злобно пнул предводителя в пах так, что тот согнулся.
-en: 
+en: Father Fyodor contrived to kick the Marshal viciously in the groin, so that he {doubled up|согнулся пополам (double up — согнуться вдвое)}.
 
 # заголовок записи в книжке
 ru: Национализированное имущество
-en: 
+en: Nationalised Property
 
 # говорит: Отец Федор
 ru: — Это не ваше имущество.
-en: 
+en: ‘It isn’t your property.’
 
 # говорит: Ипполит Матвеевич
 ru: — А чье же?
-en: 
+en: ‘Whose is it, then?’
 
 # говорит: Отец Федор
 ru: — Не ваше.
-en: 
+en: ‘Not yours.’
 
 # крылатая фраза (кусок строки)
 ru: Не ваше, не ваше.
-en: 
+en: Not yours, not yours.
 
 # говорит: Отец Федор
 ru: — Не ваше, не ваше.
-en: 
+en: ‘Not yours, not yours.’
 
 # говорит: Ипполит Матвеевич
 ru: — А чье же, чье?
-en: 
+en: ‘Whose is it, then, whose?’
 
 ru: Шипя так, они неистово лягались.
-en: 
+en: Hissing like this, they kicked each other frenziedly.
 
 # говорит: Ипполит Матвеевич
 ru: — А чье же это имущество? — возопил предводитель, погружая ногу в живот святого отца.
-en: 
+en: ‘Whose property is it, then?’ bellowed the Marshal, sinking his foot into the holy father’s stomach.
 
 ru: Преодолевая боль, святой отец твердо сказал:
-en: 
+en: Overcoming the pain, the holy father said firmly:
 
 # крылатая фраза (кусок строки)
 ru: Это национализированное имущество.
-en: 
+en: It is nationalised property.
 
 # говорит: Отец Федор
 ru: — Это национализированное имущество.
-en: 
+en: ‘It is nationalised property.’
 
 # говорит: Ипполит Матвеевич
 ru: — Национализированное?
-en: 
+en: ‘Nationalised?’
 
 # говорит: Отец Федор
 ru: — Да-с, да-с, национализированное.
-en: 
+en: ‘{Yes, sir, yes, sir|«Да-с, да-с» — «-с» на конце: старинная вежливая частица (от «сударь»)}, nationalised.’
 
 ru: Говорили они с такой необыкновенной быстротой, что слова сливались.
-en: 
+en: They were talking with such extraordinary rapidity that their words ran together.
 
 # говорит: Ипполит Матвеевич
 ru: — Кем национализировано?
-en: 
+en: ‘Nationalised by whom?’
 
 # говорит: Отец Федор
 ru: — Советской властью! Советской властью!
-en: 
+en: ‘By Soviet power! By Soviet power!’
 
 # говорит: Ипполит Матвеевич
 ru: — Какой властью?
-en: 
+en: ‘What power?’
 
 # говорит: Отец Федор
 ru: — Властью трудящихся.
-en: 
+en: ‘By the power of the working people.’
 
 # говорит: Ипполит Матвеевич
 ru: — А-а-а!.. — сказал Ипполит Матвеевич, леденея. — Властью рабочих и крестьян?
-en: 
+en: ‘{A-a-ah|протяжное «А-а-а!» — Ипполит Матвеевич начинает понимать}!…’ said Ippolit Matveyevich, turning to ice. ‘By the power of the workers and peasants?’
 
 # говорит: Отец Федор
 ru: — Да-а-а-с!
-en: 
+en: ‘{Ye-e-es, sir|«Да-а-а-с!» — протяжное «да» со старинной вежливой частицей «-с» (от «сударь»)}!’
 
 # крылатая фраза (кусок строки)
 ru: Так, может быть, вы, святой отец, партийный?
-en: 
+en: So maybe you, holy father, are a {Party member|«партийный» — член коммунистической партии}?
 
 # говорит: Ипполит Матвеевич
 ru: — М-м-м!.. Так, может быть, вы, святой отец, партийный?
-en: 
+en: ‘{M-m-m|«М-м-м!..» — мычание: Ипполит Матвеевич собирается с мыслями}!… So maybe you, holy father, are a {Party member|«партийный» — член коммунистической партии}?’
 
 # крылатая фраза (кусок строки)
 ru: М-может быть!
-en: 
+en: {M-maybe|«М-может быть!» — с запинкой}!
 
 # говорит: Отец Федор
 ru: — М-может быть!
-en: 
+en: ‘{M-maybe|«М-может быть!» — с запинкой}!’
 
 # выбор игрока
 ru: Плюнуть в доброе лицо
-en: 
+en: Spit in the kind face
 
 # выбор игрока
 ru: Сдержаться
-en: 
+en: Restrain yourself
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич сдержался было, но «м-может быть» батюшки его доконало.
-en: 
+en: Ippolit Matveyevich did restrain himself for a moment, but the priest’s ‘{m-maybe|«м-может быть» — с запинкой}’ finished him off.
 
 ru: Тут Ипполит Матвеевич не выдержал и с воплем «может быть?» смачно плюнул в доброе лицо отца Федора.
-en: 
+en: At this Ippolit Matveyevich could bear it no longer and, with a howl of ‘Maybe?’, spat juicily into Father Fyodor’s kind face.
 
 ru: Отец Федор немедленно плюнул в лицо Ипполита Матвеевича и тоже попал.
-en: 
+en: Father Fyodor immediately spat in Ippolit Matveyevich’s face and also hit the mark.
 
 ru: Стереть слюну было нечем: руки были заняты стулом.
-en: 
+en: There was nothing to wipe the spittle off with: their hands were taken up with the chair.
 
 # выбор игрока
 ru: Толкнуть врага стулом
-en: 
+en: Shove the enemy with the chair
 
 # выбор игрока
 ru: Вырвать стул
-en: 
+en: Wrench the chair away
 
 # дописано для игры (не из романа)
 ru: Вырвать стул не удалось: батюшка держал крепко.
-en: 
+en: There was no wrenching the chair away: the priest was holding on tight.
 
 ru: Ипполит Матвеевич издал звук открываемой двери и изо всей мочи толкнул врага стулом.
-en: 
+en: Ippolit Matveyevich made the sound of a door being opened and with all his might gave the enemy a shove with the chair.
 
 ru: Враг упал, увлекая за собой задыхающегося Воробьянинова.
-en: 
+en: The enemy fell, dragging the gasping Vorobyaninov down with him.
 
 ru: Борьба продолжалась в партере.
-en: 
+en: The struggle continued {par terre|«в партере» — борцовский термин: борьба лёжа, на ковре (франц. par terre — «по земле»); а партер — ещё и места в театре}.
 
 ru: Вдруг раздался треск, отломились сразу обе передние ножки.
-en: 
+en: Suddenly there was a crack, and both front legs broke off at once.
 
 # выбор игрока
 ru: Терзать сиденье
-en: 
+en: Tear at the seat
 
 # выбор игрока
 ru: Подобрать отломанные ножки
-en: 
+en: Pick up the broken-off legs
 
 # дописано для игры (не из романа)
 ru: Ножки подождут: брильянты зашиты в сиденье.
-en: 
+en: The legs could wait: the diamonds were sewn into the seat.
 
 ru: Забыв друг о друге, противники принялись терзать ореховое кладохранилище.
-en: 
+en: Forgetting each other, the adversaries set about tearing the walnut {treasury|«кладохранилище» — хранилище клада (шутливо о стуле)} to pieces.
 
 ru: С печальным криком чайки разодрался английский ситец в цветочках.
-en: 
+en: With the mournful cry of a seagull the flowered English chintz ripped apart.
 
 ru: Спинка отлетела, отброшенная могучим порывом.
-en: 
+en: The back flew off, flung aside by a mighty heave.
 
 # предмет для осмотра
 ru: Нутро стула
-en: 
+en: The Chair’s Innards
 
 ru: Кладоискатели рванули рогожу вместе с медными пуговичками и, ранясь о пружины, погрузили пальцы в шерстяную набивку.
-en: 
+en: The treasure-hunters ripped off the bast matting together with its little copper buttons and, cutting themselves on the springs, plunged their fingers into the woollen stuffing.
 
 ru: Потревоженные пружины пели.
-en: 
+en: The disturbed springs sang.
 
 ru: Через пять минут стул был обглодан.
-en: 
+en: In five minutes the chair had been gnawed to the bone.
 
 # крылатая фраза (кусок строки)
 ru: От него остались рожки да ножки.
-en: 
+en: Nothing was left of it but {horns and legs|«рожки да ножки» — из детской песенки про серенького козлика, которого съели волки; ножки — и у стула}.
 
 ru: Во все стороны катились пружины.
-en: 
+en: Springs were rolling in all directions.
 
 ru: Ветер носил гнилую шерсть по пустырю.
-en: 
+en: The wind was carrying the rotten wool about the waste ground.
 
 ru: Гнутые ножки лежали в яме.
-en: 
+en: The curved legs lay in a pit.
 
 # крылатая фраза (кусок строки)
 ru: Брильянтов не было.
-en: 
+en: There were no diamonds.
 
 # крылатая фраза (кусок строки)
 ru: Вы аферист!
-en: 
+en: You are a swindler!
 
 # говорит: Ипполит Матвеевич
 ru: — Ну что, нашли? — спросил Ипполит Матвеевич задыхаясь.
-en: 
+en: ‘Well, did you find them?’ asked Ippolit Matveyevich, gasping for breath.
 
 ru: Отец Федор, весь покрытый клочками шерсти, отдувался и молчал.
-en: 
+en: Father Fyodor, covered all over in tufts of wool, was puffing and saying nothing.
 
 # говорит: Ипполит Матвеевич
 ru: — Вы аферист! — крикнул Ипполит Матвеевич. — Я вам морду побью, отец Федор!
-en: 
+en: ‘You are a swindler!’ shouted Ippolit Matveyevich. ‘I’ll {smash your face in|«морду побью» — грубо: «изобью» (smash in — разбить, расквасить)}, Father Fyodor!’
 
 # крылатая фраза (кусок строки)
 ru: Руки коротки
-en: 
+en: {Your arms are too short|«Руки коротки» — «не дотянешься, не по силам тебе»}
 
 # говорит: Отец Федор
 ru: — Руки коротки, — ответил батюшка.
-en: 
+en: ‘{Your arms are too short|«Руки коротки» — «не дотянешься, не по силам тебе»},’ replied the priest.
 
 # говорит: Ипполит Матвеевич
 ru: — Куда же вы пойдете весь в пуху?
-en: 
+en: ‘And where will you go, all covered in fluff?’
 
 # говорит: Отец Федор
 ru: — А вам какое дело?
-en: 
+en: ‘What business is it of yours?’
 
 # говорит: Ипполит Матвеевич
 ru: — Стыдно, батюшка! Вы просто — вор!
-en: 
+en: ‘Shame on you, Father! You are simply — a thief!’
 
 # говорит: Отец Федор
 ru: — Я у вас ничего не украл!
-en: 
+en: ‘I haven’t stolen anything from you!’
 
 # заголовок записи в книжке
 ru: Тайна исповеди
-en: 
+en: The Seal of Confession
 
 # крылатая фраза (кусок строки)
 ru: Использовали в своих интересах тайну исповеди? Очень хорошо! Очень красиво!
-en: 
+en: Used the seal of confession for your own ends? Very nice! Very pretty!
 
 # говорит: Ипполит Матвеевич
 ru: — Как же вы узнали об этом? Использовали в своих интересах тайну исповеди? Очень хорошо! Очень красиво!
-en: 
+en: ‘And how did you find out about it? Used the seal of confession for your own ends? Very nice! Very pretty!’
 
 # выбор игрока
 ru: Покинуть пустырь
-en: 
+en: Leave the waste ground
 
 # выбор игрока
 ru: Побить морду
-en: 
+en: Smash his face in
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич занес было кулак, но вспомнил подковы.
-en: 
+en: Ippolit Matveyevich drew back his fist, but remembered the iron-shod boots.
 
 ru: Ипполит Матвеевич с негодующим «пфуй» покинул пустырь
-en: 
+en: With an indignant ‘{pfui|«пфуй» — возглас отвращения (нем. pfui — «тьфу»)}’ Ippolit Matveyevich left the waste ground
 
 # заголовок записи в книжке
 ru: Чистильщик
-en: 
+en: The Bootblack
 
 # подпись места
 ru: Угол Ленских событий и Ерофеевского переулка
-en: 
+en: The Corner of Lena Events Street and Yerofeyev Lane
 
 ru: и, чистя на ходу рукава пальто, направился домой.
-en: 
+en: and, brushing the sleeves of his coat as he went, made for home.
 
 # заголовок записи в книжке
 ru: Остап Бендер
 en: Ostap Bender
 
 ru: На углу улицы Ленских событий и Ерофеевского переулка Воробьянинов увидел своего компаньона.
-en: 
+en: On the corner of Lena Events Street and Yerofeyev Lane Vorobyaninov saw his partner.
 
 ru: Технический директор и главный руководитель концессии стоял вполоборота, приподняв левую ногу,
-en: 
+en: The technical director and chief manager of the concession was standing half-turned, his left foot raised,
 
 # предмет для осмотра
 ru: Ботинки
-en: 
+en: Boots
 
 # заголовок записи в книжке
 ru: Лаковые штиблеты апельсинного цвета
-en: Orange {patent-leather|лаковые (patent leather — лакированная кожа)} ankle boots
+en: Orange {Patent-Leather|лаковые (patent leather — лакированная кожа)} Ankle Boots
 
 ru: ему чистили замшевый верх ботинок канареечным кремом.
-en: 
+en: the suede uppers of his boots being polished with canary-yellow cream.
 
 ru: Ипполит Матвеевич подбежал к нему.
-en: 
+en: Ippolit Matveyevich ran up to him.
 
 # заголовок записи в книжке
 ru: «Шимми»
-en: 
+en: ‘Shimmy’
 
 ru: Директор беззаботно мурлыкал «Шимми»:
-en: 
+en: The director was blithely humming ‘{Shimmy|«Шимми» — модный танец 1920-х годов с подёргиванием плеч}’:
 
 # крылатая фраза (кусок строки)
 ru: Раньше это делали верблюды
-en: 
+en: Once it was the camels did this thing
 
 # стихи: строки через « / »
 ru: Раньше это делали верблюды, / Раньше так плясали ба-та-ку-ды, / А теперь уже танцует шимми целый мир…
-en: 
+en: Once it was the camels did this thing, / Once the {Bo-to-cu-dos|«ба-та-ку-ды» — ботокуды, индейский народ Бразилии; в песенке — по слогам} danced this fling, / Now the whole wide world is dancing shimmy…
 
 # говорит: Остап Бендер
 ru: — Ну, как жилотдел? — спросил он деловито и сейчас же добавил: — Подождите, не рассказывайте, вы слишком взволнованы, прохладитесь.
-en: 
+en: ‘Well, how about the housing department?’ he asked in a businesslike way, and immediately added: ‘Wait, don’t tell me, you’re too agitated — {cool off|«прохладитесь» — остыньте, успокойтесь (cool off — остыть)}.’
 
 # выбор игрока
 ru: Выдать чистильщику семь копеек
-en: 
+en: Hand the bootblack seven kopecks
 
 # выбор игрока
 ru: Дать гривенник
-en: 
+en: Give him a ten-kopeck piece
 
 # дописано для игры (не из романа)
 ru: Гривенник Остап подержал в руке и спрятал обратно: семь копеек — красная цена.
-en: 
+en: Ostap held the ten-kopeck piece in his hand for a moment and put it away again: seven kopecks was {top price|«красная цена» — самая высокая цена: больше это не стоит}.
 
 ru: Выдав чистильщику семь копеек,
-en: 
+en: Having handed the bootblack seven kopecks,
 
 ru: Остап взял Воробьянинова под руку и повлек его по улице.
-en: 
+en: Ostap took Vorobyaninov by the arm and drew him along the street.
 
 ru: Все, что рассказал взволнованный Ипполит Матвеевич, Остап выслушал с большим вниманием.
-en: 
+en: Ostap listened with great attention to everything the agitated Ippolit Matveyevich told him.
 
 # говорит: Остап Бендер
 ru: — Ага! Небольшая черная бородка? Правильно! Пальто с барашковым воротником? Понимаю. Это стул из богадельни. Куплен сегодня утром за три рубля.
-en: 
+en: ‘Aha! A small black beard? Right! A coat with an astrakhan collar? I see. That’s the chair from the almshouse. Bought this morning for three roubles.’
 
 # говорит: Ипполит Матвеевич
 ru: — Да вы погодите…
-en: 
+en: ‘But wait a moment…’
 
 ru: И Ипполит Матвеевич сообщил главному концессионеру обо всех подлостях отца Федора.
-en: 
+en: And Ippolit Matveyevich told the chief concessionaire about all Father Fyodor’s villainies.
 
 ru: Остап омрачился.
-en: 
+en: Ostap grew sombre.
 
 # выбор игрока
 ru: Опередить соперника
-en: 
+en: Get ahead of the rival
 
 # выбор игрока
 ru: Немедленно разыскать попа
-en: 
+en: Track down the priest at once
 
 # дописано для игры (не из романа)
 ru: Остап хотел было тут же пуститься на поиски попа, но передумал.
-en: 
+en: Ostap was about to set off in search of the priest there and then, but changed his mind.
 
 # заголовок записи в книжке
 ru: Пещера Лейхтвейса
-en: 
+en: {Leichtweiss’s Cave|«Пещера Лейхтвейса» — немецкий бульварный роман с продолжениями о разбойнике Лейхтвейсе, скрывавшемся в пещере}
 
 # крылатая фраза (кусок строки)
 ru: Кислое дело… пещера Лейхтвейса
-en: 
+en: A sour business… {Leichtweiss’s Cave|«Пещера Лейхтвейса» — немецкий бульварный роман с продолжениями о разбойнике, скрывавшемся в пещере; у Остапа — «сплошные тайны и приключения»}
 
 # говорит: Остап Бендер
 ru: — Кислое дело, — сказал он, — пещера Лейхтвейса. Таинственный соперник. Его нужно опередить, а морду ему мы всегда успеем пощупать.
-en: 
+en: ‘A sour business,’ he said. ‘{Leichtweiss’s Cave|«Пещера Лейхтвейса» — немецкий бульварный роман с продолжениями о разбойнике, скрывавшемся в пещере; у Остапа — «сплошные тайны и приключения»}. A mysterious rival. We must get ahead of him, and we can always find time to {rearrange his face|«морду пощупать» — шутливо: побить (rearrange someone’s face — «подправить физиономию»)} later.’
 
 # подпись места · заголовок записи в книжке
 ru: Пивная «Стенька Разин»
-en: 
+en: The ‘Stenka Razin’ Beer Hall
 
 # выбор игрока
 ru: Зайти в пивную закусить
-en: 
+en: Drop into the beer hall for a bite
 
 # выбор игрока
 ru: Сперва разузнать про жилотдел
-en: 
+en: Find out about the housing department first
 
 # дописано для игры (не из романа)
 ru: Разузнавать на пустой желудок Остап не любил.
-en: 
+en: Ostap did not like making enquiries on an empty stomach.
 
 ru: Пока друзья закусывали в пивной «Стенька Разин» и Остап разузнавал, в каком доме находился раньше жилотдел и какое учреждение находится в нем теперь, день кончился.
-en: 
+en: While the friends were having a bite in the ‘Stenka Razin’ beer hall and Ostap was finding out which building the housing department used to be in and what institution occupied it now, the day came to an end.
 
 # дата и время
 ru: Вторник, 26 апреля 1927 года · вечер
-en: 
+en: Tuesday, 26 April 1927 · evening
 
 ru: Золотые битюги снова стали коричневыми.
-en: 
+en: The golden dray horses turned brown again.
 
 ru: Брильянтовые капли холодели на лету и плюхались оземь.
-en: 
+en: The diamond drops grew cold in mid-air and plopped to the ground.
 
 # заголовок записи в книжке
 ru: Ресторан «Феникс»
-en: 
+en: The ‘Phoenix’ Restaurant
 
 ru: В пивных и ресторане «Феникс» пиво поднялось в цене: наступил вечер.
-en: 
+en: In the beer halls and the ‘Phoenix’ restaurant the price of beer went up: evening had come.
 
 ru: На Большой Пушкинской зажглись электрические лампы,
-en: 
+en: On Great Pushkin Street the electric lamps came on,
 
 # заголовок записи в книжке
 ru: Отряд пионеров
-en: 
+en: A Detachment of {Pioneers|«пионеры» — детская коммунистическая организация (с 1922 года), вроде скаутов}
 
 ru: и, возвращаясь домой с первой весенней прогулки, с барабанным топаньем прошел отряд пионеров.
-en: 
+en: and, returning home from their first spring outing, a detachment of {Pioneers|«пионеры» — детская коммунистическая организация (с 1922 года), вроде скаутов} marched past with a drumming tramp of feet.
 
 # дата и время
 ru: Вторник, 26 апреля 1927 года · ночь
-en: 
+en: Tuesday, 26 April 1927 · night
 
 ru: Тигры, победы и кобры губплана таинственно светились под входящей в город луной.
-en: 
+en: The tigers, Victories and cobras of the Provincial Planning Commission glowed mysteriously beneath the moon, which was making its way into the town.
 
 ru: Идя домой с замолчавшим вдруг Остапом, Ипполит Матвеевич посмотрел на губплановских тигров и кобр.
-en: 
+en: Walking home with Ostap, who had suddenly fallen silent, Ippolit Matveyevich looked at the Planning Commission’s tigers and cobras.
 
 ru: В его время здесь помещалась губернская земская управа, и граждане очень гордились кобрами, считая их старгородской достопримечательностью.
-en: 
+en: In his day the building had housed the {Provincial Zemstvo Board|«губернская земская управа» — до 1917 года орган местного самоуправления губернии}, and the citizens had been very proud of the cobras, regarding them as one of the sights of Stargorod.
 
 # выбор: мысль
 ru: Найду…
-en: 
+en: I’ll find them…
 
 # крылатая фраза (кусок строки)
 ru: Найду
-en: 
+en: I’ll find them
 
 ru: «Найду», — подумал Ипполит Матвеевич, вглядываясь в гипсовую победу.
-en: 
+en: ‘I’ll find them,’ thought Ippolit Matveyevich, gazing at the plaster Victory.
 
 ru: Тигры ласково размахивали хвостами, кобры радостно сокращались, и душа Ипполита Матвеевича наполнилась уверенностью.
-en: 
+en: The tigers swished their tails affectionately, the cobras contracted joyfully, and Ippolit Matveyevich’s soul was filled with confidence.
