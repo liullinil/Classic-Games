@@ -328,6 +328,17 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | пассаж на Петровке; аукцион в пассаже на Петровке | the arcade on Petrovka; the auction in the arcade on Petrovka |
 | шик-модерн | chic-moderne (через дефис — разметкой) |
 | гофмаршал | Marshal of the Court |
+| городской голова; губернатор; полицмейстер | mayor (обращение — Mr Mayor); governor; police chief |
+| попечитель учебного округа; попечительница | curator of the educational district; patroness |
+| председатель биржевого комитета; чиновники для особых поручений; пробирная палата | chairman of the Exchange Committee; officials for special assignments; Assay Office |
+| кадет / октябрист / левый | Kadet / Octobrist / leftist |
+| слесарь-аристократ | the aristocratic locksmith |
+| гимназия; букинист | Gymnasium (подсказка: ложный друг «спортзал»); second-hand bookseller |
+| мосье | Monsieur |
+| Вторая Советская | Second Soviet Street |
+| Владимир Красное Солнышко | Vladimir the Fair Sun |
+| «Капля молока»; «Белый цветок» | ‘A Drop of Milk’; ‘The White Flower’ |
+| тюремный замок; штатский генерал | prison castle; civilian general |
 | № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
 
 Новое сквозное слово, которого нет в таблице, — как решил, так и пиши одинаково по всей главе и упомяни в отчёте.
