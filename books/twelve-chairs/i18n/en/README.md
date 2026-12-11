@@ -79,7 +79,9 @@
 18. **Римские цифры у монархов не писать**: «I» проверка примет за местоимение «я» — Catherine the Second,
    Emperor Paul, the Alexander era; номер — в подсказке. Абзац многоабзацной реплики, который совпадает с
    крылатой фразой (одна строка на обе), — с открывающей ‘ и без закрывающей.
-19. **Нужного значения нет в общем словаре** (butt — «обух», dim — «несмышлёный», Pop — «папаша») — разметка
+19. **Письма и записки** — сами строки без кавычек, прямая речь внутри — в ‘…’. Искажённые слова героев
+   (consert prrogrramme) — разметкой, своих записей не нужно.
+20. **Нужного значения нет в общем словаре** (butt — «обух», dim — «несмышлёный», Pop — «папаша») — разметка
    в строке; общую запись не трогать (её расширит редактор, если значение частое). Если третья форма совпадает
    с инфинитивом (overcome, come), достаточно разбора `[гл., 3-я ф.; инф.]`.
 
@@ -134,7 +136,7 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | примус; керосинка | Primus stove; paraffin stove |
 | переулок | lane |
 | жилтоварищество | housing association |
-| барин | the master |
+| барин | the master (в возгласе извозчика — gentleman) |
 | батюшка (священник; обращение «Батюшка!») | the priest; ‘Father!’ |
 | сан; обновленцы | holy orders; the Renovationists |
 | военкомат; алименты | the military registration office; maintenance (alimony) |
@@ -347,6 +349,17 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | счастливцы; середняки | the lucky ones; middling folk |
 | экскурсия | guided tour; party of sightseers |
 | переход на «вы» / на «ты» | switch to the formal ‘you’ / to the familiar ‘you’ (подсказкой: по-английски различия нет) |
+| трактир; публичный дом | tavern; house of ill repute |
+| Попасная; Донецкие дороги; «Новоросцемент» | Popasnaya Station (надпись — Popasnaya station); the Donets Railways; the Novorossiysk Cement Trust |
+| голубушка | my dove |
+| живоцерковцы | Living Churchmen |
+| аки лев | like unto a lion |
+| до востребования | poste restante |
+| пальца в рот не клади | I’m nobody’s fool |
+| Белокаменная | the White-Stone City |
+| МСПО; Могэс; нарпит | MSPO; MOGES; public catering (с подсказками) |
+| кино «Арс»; баранки; номерок (в гардеробе) | the ‘Ars’ cinema; bread rings; cloakroom ticket |
+| частица «-с» (да-с, слушаю-с) | sir — с подсказкой («-с» — от «сударь») |
 | № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
 
 Новое сквозное слово, которого нет в таблице, — как решил, так и пиши одинаково по всей главе и упомяни в отчёте.
