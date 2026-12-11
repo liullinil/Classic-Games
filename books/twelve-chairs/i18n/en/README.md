@@ -439,6 +439,17 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | тиражный; местком; гендоговор; звуковое оформление | lottery (lottery steamer); trade-union committee; general agreement; the sound effects |
 | толстенький; толстячок; толстунчик; толстяк; «Толстенький!» (обращение) | plump; little fat man; podgy little fellow; fat man; ‘Tubby!’ |
 | эспаньолка; дощечки; таблички; «она же» | goatee; plaques; signs; alias |
+| линейка (экипаж) | wagonette (с подсказкой: «длинный открытый экипаж: седоки сидят боком на продольной скамье») |
+| Кавказ: «Кислые воды»; станица; курортная публика; туристы-середнячки; начальница станции | the Sour Waters; Cossack village; holidaymakers; middling tourists; stationmistress |
+| дуся (обращение); «Пан или пропал»; альфонс, альфонсизм | ‘ducky’; ‘Pan or perish’; Alphonse, Alphonsism |
+| «как одна копейка»; гимназический курс | not a kopeck less; {Gymnasium\|…} course |
+| «Согласие есть продукт при полном непротивлении сторон» | Agreement is a product of the complete non-resistance of the parties |
+| «Хорошо излагает, собака»; «Я человек, измученный нарзаном» | He puts it well, the dog; I am a man tormented by Narzan |
+| «Время, которое мы имеем, — это деньги, которых мы не имеем» | Time, which we have, is money, which we don’t have |
+| «Не корысти ради, а токмо волею пославшей мя жены (супруги)» | Not for the sake of lucre, but solely by the will of the wife (spouse) that sent me |
+| псих; матушка (обращение); голубушка; гусик | loony; Mother; my dove; goosey |
+| гарнитур генеральши Поповой; гостиная; шоссе | the suite of Madame Popova, the general’s widow (Madame Popova’s suite); drawing room; road |
+| Батум; Сухум; Трапезунд; Зелёный Мыс | Batum; Sukhum; Trebizond; Green Cape |
 | № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
 
 Новое сквозное слово, которого нет в таблице, — как решил, так и пиши одинаково по всей главе и упомяни в отчёте.

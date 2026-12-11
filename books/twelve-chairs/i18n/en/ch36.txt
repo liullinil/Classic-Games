@@ -739,7 +739,7 @@ ru: Шестой день · перед вечером
 en: The sixth day · towards evening
 
 ru: Перед вечером к Провалу подъехала на двух линейках экскурсия харьковских милиционеров.
-en: Towards evening {a party of sightseers|экскурсия (party — здесь «группа людей»)} from the Kharkov militia {drove up|подъехала (drive up — подъехать)} to the Chasm in two {charabancs|«линейки» — длинные открытые повозки со скамьями вдоль (charabanc — экскурсионный экипаж, позже — автобус)}.
+en: Towards evening {a party of sightseers|экскурсия (party — здесь «группа людей»)} from the Kharkov militia {drove up|подъехала (drive up — подъехать)} to the Chasm in two {wagonettes|«линейки» — длинные открытые экипажи: седоки сидят боком на продольных скамьях}.
 
 # выбор игрока
 ru: Стоять на своем
