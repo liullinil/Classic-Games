@@ -3,420 +3,420 @@
 
 # подпись места
 ru: Перелешинский переулок
-en: 
+en: Pereleshinsky Lane
 
 # дата и время
 ru: Старгород · апрель 1927 года
-en: 
+en: Stargorod · April 1927
 
 # заголовок записи в книжке
 ru: Дом № 7 по Перелешинскому переулку
-en: 
+en: {No.|№ — номер (сокр. от лат. numero)} 7 Pereleshinsky Lane
 
 ru: Дом № 7 по Перелешинскому переулку не принадлежал к лучшим зданиям Старгорода.
-en: 
+en: The house at {No.|№ — номер (сокр. от лат. numero)} 7 Pereleshinsky Lane was not among the finest buildings in Stargorod.
 
 ru: Два его этажа, построенные в стиле Второй империи, были украшены побитыми львиными мордами, необыкновенно похожими на лицо известного в свое время писателя Арцыбашева.
-en: 
+en: Its two storeys, built in the Second Empire style, were adorned with chipped {lion masks|львиные морды (mask — маска; в архитектуре — лепная голова-маска)} that bore an extraordinary resemblance to the face of Artsybashev, a writer well known {in his day|в своё время}.
 
 # предмет для осмотра
 ru: Львиные морды
-en: 
+en: {Lion masks|львиные морды (mask — маска; в архитектуре — лепная голова-маска)}
 
 # заголовок записи в книжке
 ru: Арцыбашевские лики
-en: 
+en: Artsybashev visages
 
 ru: Арцыбашевских ликов было ровно восемь, по числу окон, выходящих в переулок.
-en: 
+en: There were exactly eight Artsybashev visages, one for each of the windows looking out onto the lane.
 
 ru: Помещались эти львиные хари в оконных ключах.
-en: 
+en: These leonine mugs were set in the keystones of the windows.
 
 ru: Были на доме еще два украшения, но уже чисто коммерческого характера.
-en: 
+en: The house bore two more ornaments, but these were of a purely commercial character.
 
 # предмет для осмотра
 ru: Лазурная вывеска
-en: 
+en: Azure signboard
 
 # заголовок записи в книжке
 ru: Одесская бубличная артель
-en: 
+en: The Odessa Bagel Artel
 
 ru: С одной стороны висела лазурная вывеска:
-en: 
+en: On one side hung an azure signboard:
 
 # вывеска/табличка: строки через « / »
 ru: ОДЕССКАЯ / БУБЛИЧНАЯ АРТЕЛЬ / МОСКОВСКИЕ БАРАНКИ
-en: 
+en: ODESSA / BAGEL ARTEL / MOSCOW {BREAD RINGS|баранки — сухие хлебные кольца}
 
 ru: На вывеске был изображен молодой человек в галстуке и коротких французских брюках.
-en: 
+en: The signboard depicted a young man in a tie and short French trousers.
 
 ru: Он держал в одной вывернутой руке сказочный рог изобилия, из которого лавиной валили охряные московские баранки, выдававшиеся по нужде и за одесские бублики.
-en: 
+en: In one twisted hand he held a fabulous horn of plenty, out of which ochre Moscow {bread rings|баранки} came pouring in an avalanche, {to be passed off|выдаваться (pass off as — выдавать за)}, {at a pinch|по нужде, на худой конец}, as Odessa bagels too.
 
 ru: При этом молодой человек сладострастно улыбался.
-en: 
+en: And all the while the young man was smiling voluptuously.
 
 # предмет для осмотра
 ru: Черная вывеска
-en: 
+en: Black signboard
 
 # заголовок записи в книжке
 ru: Упаковочная контора «Быстроупак»
-en: 
+en: The ‘Quickpack’ packing office
 
 ru: С другой стороны упаковочная контора «Быстроупак» извещала о себе уважаемых граждан-заказчиков черной вывеской с круглыми золотыми буквами.
-en: 
+en: On the other side the ‘Quickpack’ packing office announced its presence to its esteemed {citizen-customers|граждане-заказчики} with a black signboard bearing round gold letters.
 
 ru: Несмотря на ощутительную разницу в вывесках и величине оборотного капитала, оба эти разнородные предприятия занимались одним и тем же делом: спекулировали мануфактурой всех видов — грубошерстной, тонкошерстной, хлопчатобумажной, а если попадался шелк хороших цветов и рисунков, то и шелком.
-en: 
+en: Despite the appreciable difference in their signboards and in the size of their working capital, both these dissimilar enterprises were engaged in one and the same business: speculating in textiles of every kind — coarse woollens, fine woollens and cottons, and, whenever silk of good colours and patterns came their way, in silk as well.
 
 # кнопка «дальше»
 ru: Пройти воротами во двор
-en: 
+en: Go through the gateway into the yard
 
 # заголовок записи в книжке
 ru: Двор с цементным колодцем
-en: 
+en: The yard with the cement well
 
 ru: Пройдя ворота, залитые туннельным мраком и водой, и свернув направо, во двор с цементным колодцем,
-en: 
+en: Having passed through the gateway, flooded with tunnel gloom and water, and turned right into the yard with the cement well,
 
 ru: можно было увидеть две двери без крылец, выходящие прямо на острые камни двора.
-en: 
+en: one could see two doors without porches, opening straight onto the sharp stones of the yard.
 
 # заголовок записи в книжке
 ru: Две двери без крылец
-en: 
+en: Two doors without porches
 
 ru: Дощечка тусклой меди с вырезанной на ней писанными буквами фамилией помещалась на правой двери:
-en: 
+en: A small plate of dull copper, with a surname engraved on it in cursive letters, was fixed to the door on the right:
 
 # вывеска/табличка: строки через « / »
 ru: В. М. ПОЛЕСОВ
-en: 
+en: {V. M.|В. М. — Виктор Михайлович (инициалы)} POLESOV
 
 ru: Левая была снабжена беленькой жестянкой:
-en: 
+en: The door on the left was furnished with a little white tin sign:
 
 # вывеска/табличка: строки через « / »
 ru: МОДЫ И ШЛЯПЫ
-en: 
+en: FASHIONS AND HATS
 
 ru: Это тоже была одна видимость.
-en: 
+en: This too was nothing but {a front|одна видимость, ширма (front — и «фасад», и «прикрытие»)}.
 
 # подпись места
 ru: Квартира за жестянкой «Моды и шляпы»
-en: 
+en: The flat behind the ‘Fashions and Hats’ sign
 
 # заголовок записи в книжке
 ru: Модная и шляпная мастерская
-en: 
+en: The fashion and hat workshop
 
 ru: Внутри модной и шляпной мастерской не было ни спартри, ни отделки, ни безголовых манекенов с офицерской выправкой, ни головатых болванок для изящных дамских шляп.
-en: 
+en: Inside the fashion and hat workshop there was no sparterie, no trimmings, no headless dummies {with the bearing of officers|с офицерской выправкой (bearing — осанка, выправка)}, no {big-headed|головатые — с большой головой} blockheads for elegant ladies’ hats.
 
 # заголовок записи в книжке
 ru: Непорочно белый попугай
-en: 
+en: An immaculately white parrot
 
 ru: Вместо всей этой мишуры в трехкомнатной квартире жил непорочно белый попугай в красных подштанниках.
-en: 
+en: Instead of all this tinsel, the {three-room|трёхкомнатная} flat was home to an immaculately white parrot in red drawers.
 
 ru: Попугая одолевали блохи, но пожаловаться он никому не мог, потому что не говорил человеческим голосом.
-en: 
+en: The parrot was plagued by fleas, but he could not complain to anyone, because he did not speak with a human voice.
 
 ru: По целым дням попугай грыз семечки и сплевывал шелуху на ковер сквозь прутья башенной клетки.
-en: 
+en: All day long the parrot cracked sunflower seeds and spat the husks onto the carpet through the bars of his tower cage.
 
 ru: Ему не хватало только гармоники и новых свистящих калош, чтобы походить на подгулявшего кустаря-одиночку.
-en: 
+en: All he lacked was an accordion and a pair of new squeaking galoshes to look like a {lone artisan|«кустарь-одиночка» — ремесленник, работающий в одиночку, без наёмных рабочих} {out on a spree|подгулявший, загулявший}.
 
 ru: На окнах колыхались темные коричневые занавеси с блямбами.
-en: 
+en: Dark brown curtains with blobs on them swayed at the windows.
 
 ru: В квартире преобладали темно-коричневые тона.
-en: 
+en: Dark brown tones predominated in the flat.
 
 # предмет для осмотра
 ru: «Остров мертвых»
-en: 
+en: ‘Isle of the Dead’
 
 # заголовок записи в книжке
 ru: «Остров мертвых» Беклина
-en: 
+en: Böcklin’s ‘Isle of the Dead’
 
 ru: Над пианино висела репродукция с картины Беклина «Остров мертвых» в раме фантази темно-зеленого полированного дуба, под стеклом.
-en: 
+en: Above the piano hung a reproduction of Böcklin’s painting ‘Isle of the Dead’ in a {fancy frame|рама «фантази» — затейливая, фигурная} of polished dark green oak, under glass.
 
 ru: Один угол стекла давно вылетел, и обнаженная часть картины была так отделана мухами, что совершенно сливалась с рамой.
-en: 
+en: One corner of the glass had long since fallen out, and the exposed part of the picture had been so thoroughly {worked over|«отделана»: и «украшена отделкой», и «избита» (work over — обработать; разг. отделать, избить)} by flies that it merged completely with the frame.
 
 # выбор: мысль
 ru: Что же там, в углу?..
-en: 
+en: So what is there, in the corner…?
 
 ru: Что творилось в этой части острова мертвых — узнать было уже невозможно.
-en: 
+en: What was going on in that part of the isle of the dead could no longer be {made out|разобрать, различить (make out — разглядеть)}.
 
 # заголовок записи в книжке
 ru: Елена Станиславовна Боур
-en: 
+en: Yelena Stanislavovna Bour
 
 ru: В спальне на кровати сидела сама хозяйка и, опираясь локтями на восьмиугольный столик, покрытый нечистой скатертью ришелье, раскладывала карты.
-en: 
+en: In the bedroom the lady of the house herself was sitting on the bed and, leaning her elbows on a little octagonal table covered with a grubby {Richelieu|ришелье — вышивка с узорными прорезями (по имени кардинала Ришелье)} tablecloth, was {laying out the cards|раскладывала карты (lay out — раскладывать)}.
 
 # заголовок записи в книжке
 ru: Вдова Грицацуева
-en: 
+en: The Widow Gritsatsuyeva
 
 ru: Перед нею сидела вдова Грицацуева в пушистой шали.
-en: 
+en: Facing her sat the widow Gritsatsuyeva in a fluffy shawl.
 
 # крылатая фраза (кусок строки)
 ru: Меньше пятидесяти копеек не беру
-en: 
+en: I don’t take less than fifty kopecks
 
 # говорит: Елена Станиславовна
 ru: — Должна вас предупредить, девушка, что я за сеанс меньше пятидесяти копеек не беру, — сказала хозяйка.
-en: 
+en: ‘I must warn you, {miss|«девушка» — обращение к женщине (miss — «мисс, барышня»)}, that I don’t take less than fifty kopecks a session,’ said the lady of the house.
 
 # выбор игрока
 ru: Согласиться на пятьдесят копеек
-en: 
+en: Agree to fifty kopecks
 
 # выбор игрока
 ru: Поторговаться
-en: 
+en: Haggle
 
 # дописано для игры (не из романа)
 ru: Вдова раскрыла было рот, чтобы поторговаться, но вспомнила, ради чего пришла.
-en: 
+en: The widow opened her mouth to haggle, but remembered what she had come for.
 
 ru: Вдова, не знавшая преград в стремлении отыскать нового мужа, согласилась платить установленную цену.
-en: 
+en: The widow, who knew no obstacles in her quest for a new husband, agreed to pay the set fee.
 
 # говорит: Вдова Грицацуева
 ru: — Только вы, пожалуйста, и будущее, — жалобно попросила она.
-en: 
+en: ‘Only please, tell the future as well,’ she asked plaintively.
 
 # говорит: Елена Станиславовна
 ru: — Вас надо гадать на даму треф.
-en: 
+en: ‘I’ll have to read you as the {queen of clubs|дама треф (clubs — трефы)}.’
 
 ru: Вдова возразила:
-en: 
+en: The widow objected:
 
 # выбор игрока
 ru: — Я всегда была червонная дама.
-en: 
+en: ‘I’ve always been the {queen of hearts|червонная дама (hearts — черви)}.’
 
 # крылатая фраза (кусок строки)
 ru: Я всегда была червонная дама
-en: 
+en: I’ve always been the {queen of hearts|червонная дама (hearts — черви)}
 
 # выбор игрока
 ru: Согласиться на даму треф
-en: 
+en: Agree to the {queen of clubs|дама треф (clubs — трефы)}
 
 # дописано для игры (не из романа)
 ru: Вдова хотела было согласиться, но тут же решила, что трефовой ей быть не к лицу.
-en: 
+en: The widow was about to agree, but at once decided that clubs {did not become her|ей не к лицу (become — и «становиться», и «быть к лицу»)}.
 
 ru: Хозяйка равнодушно согласилась и начала комбинировать карты.
-en: 
+en: The lady of the house agreed indifferently and began combining the cards.
 
 ru: Черновое определение вдовьей судьбы было дано уже через несколько минут.
-en: 
+en: {A rough draft|черновое определение, набросок (rough — черновой, приблизительный)} of the widow’s fate was ready within a few minutes.
 
 ru: Вдову ждали большие и мелкие неприятности, а на сердце у нее лежал трефовый король, с которым дружила бубновая дама.
-en: 
+en: Troubles great and small awaited the widow, and on her heart lay the {king of clubs|трефовый король}, with whom the {queen of diamonds|бубновая дама (diamonds — бубны)} was on friendly terms.
 
 # предмет для осмотра
 ru: Рука вдовы
-en: 
+en: The widow’s hand
 
 # заголовок записи в книжке
 ru: Линии руки вдовы Грицацуевой
-en: 
+en: The lines of the widow Gritsatsuyeva’s hand
 
 ru: Набело гадали по руке.
-en: 
+en: The {fair copy|чистовик: «набело»} was read from her palm.
 
 ru: Линии руки вдовы Грицацуевой были чисты, мощны и безукоризненны.
-en: 
+en: The lines of the widow Gritsatsuyeva’s hand were clear, powerful and flawless.
 
 ru: Линия жизни простиралась так далеко, что конец ее заехал в пульс, и если линия говорила правду, вдова должна была бы дожить до Страшного суда.
-en: 
+en: The line of life stretched so far that its end ran on into her pulse, and if the line was telling the truth, the widow ought to live to see the Last Judgement.
 
 ru: Линия ума и искусства давали право надеяться, что вдова бросит торговлю бакалеей и подарит человечеству непревзойденные шедевры в какой угодно области искусства, науки или обществоведения.
-en: 
+en: The lines of the head and of art gave grounds for hoping that the widow would abandon the grocery trade and present mankind with unsurpassed masterpieces in any field of art, science or social studies whatsoever.
 
 ru: Бугры Венеры у вдовы походили на маньчжурские сопки и обнаруживали чудесные запасы любви и нежности.
-en: 
+en: The widow’s {mounts of Venus|бугры Венеры (mount — холм, бугор; в хиромантии — возвышение на ладони)} resembled {the hills of Manchuria|«маньчжурские сопки» — ср. вальс «На сопках Маньчжурии» (1906) о Русско-японской войне} and revealed wondrous reserves of love and tenderness.
 
 ru: Все это гадалка объяснила вдове, употребляя слова и термины, принятые в среде графологов, хиромантов и лошадиных барышников.
-en: 
+en: All this the {fortune-teller|гадалка} explained to the widow, using the words and terms current among graphologists, chiromancers and horse dealers.
 
 # выбор игрока
 ru: Спросить про короля
-en: 
+en: Ask about the king
 
 # выбор игрока
 ru: Расспросить про бубновую даму
-en: 
+en: Ask more about the {queen of diamonds|бубновая дама (diamonds — бубны)}
 
 # дописано для игры (не из романа)
 ru: Про бубновую даму вдова и так знала все, что ей было нужно. Ее занимал король.
-en: 
+en: The widow already knew all she needed to know about the {queen of diamonds|бубновая дама (diamonds — бубны)}. It was the king that interested her.
 
 # говорит: Вдова Грицацуева
 ru: — Вот спасибо вам, мадамочка, — сказала вдова, — уж я теперь знаю, кто трефовый король. И бубновая дама мне тоже очень известна. А король-то марьяжный?
-en: 
+en: ‘Thank you ever so much, {madam dear|«мадамочка» — ласково-простонародное от «мадам»},’ said the widow. ‘Now I know who the {king of clubs|трефовый король} is, all right. And the {queen of diamonds|бубновая дама} is very well known to me too. But is the king {marriageable|«марьяжный» (от франц. mariage — брак): сулящий женитьбу}?’
 
 # крылатая фраза (кусок строки)
 ru: Марьяжный, девушка
-en: 
+en: {Marriageable|«марьяжный» (от франц. mariage — брак): сулящий женитьбу}, {miss|«девушка» — обращение к женщине (miss — «мисс, барышня»)}
 
 # говорит: Елена Станиславовна
 ru: — Марьяжный, девушка.
-en: 
+en: ‘{Marriageable|«марьяжный» (от франц. mariage — брак): сулящий женитьбу}, {miss|«девушка» — обращение к женщине (miss — «мисс, барышня»)}.’
 
 ru: Окрыленная вдова зашагала домой.
-en: 
+en: Winged with hope, the widow strode off home.
 
 # выбор игрока
 ru: Сбросить карты в ящик
-en: 
+en: Toss the cards into the drawer
 
 # выбор игрока
 ru: Разложить карты еще раз — на себя
-en: 
+en: Lay out the cards again — for yourself
 
 # дописано для игры (не из романа)
 ru: Гадать на себя Елена Станиславовна не стала: на кухне грелся обед.
-en: 
+en: Yelena Stanislavovna did not tell her own fortune after all: lunch was warming up in the kitchen.
 
 ru: А гадалка, сбросив карты в ящик, зевнула, показав пасть пятидесятилетней женщины, и пошла в кухню.
-en: 
+en: And the {fortune-teller|гадалка}, tossing the cards into the drawer, yawned, revealing the maw of a woman of fifty, and went into the kitchen.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Керосинка «Грец»
-en: 
+en: The ‘Graetz’ paraffin stove
 
 ru: Там она повозилась с обедом, гревшимся на керосинке «Грец»,
-en: 
+en: There she fussed over the lunch that was warming on the ‘Graetz’ paraffin stove,
 
 ru: по-кухарочьи вытерла руки о передник, взяла ведро с отколовшейся местами эмалью и вышла во двор за водой.
-en: 
+en: wiped her hands on her apron the way cooks do, took a bucket whose enamel had chipped off in places and went out into the yard for water.
 
 # подпись места
 ru: Двор дома № 7
-en: 
+en: The yard of {No.|№ — номер (сокр. от лат. numero)} 7
 
 ru: Она шла по двору, тяжело передвигаясь на плоских ступнях.
-en: 
+en: She walked across the yard, moving heavily on her flat feet.
 
 ru: Ее полуразвалившийся бюст вяло прыгал в перекрашенной кофточке.
-en: 
+en: Her dilapidated bust bounced limply in a {re-dyed|перекрашенная} blouse.
 
 ru: На голове рос веничек седеющих волос.
-en: 
+en: On her head grew a little whisk of greying hair.
 
 ru: Она была старухой, была грязновата, смотрела на всех подозрительно и любила сладкое.
-en: 
+en: She was an old woman, she was a little grubby, she looked at everyone suspiciously and she {had a sweet tooth|любила сладкое (sweet tooth — «сладкий зуб»: сладкоежка)}.
 
 # выбор: мысль
 ru: «К поцелуям зовущая…»
-en: 
+en: ‘To kisses inviting…’
 
 # дата и время
 ru: Девяносто девятый год
-en: 
+en: The year 1899
 
 # крылатая фраза (кусок строки)
 ru: К поцелуям зовущая, вся такая воздушная
-en: 
+en: To kisses inviting, so airy and light
 
 ru: Если бы Ипполит Матвеевич увидел ее сейчас, то никогда не узнал бы Елены Боур, старой своей возлюбленной, о которой секретарь суда когда-то сказал стихами, что она «к поцелуям зовущая, вся такая воздушная».
-en: 
+en: Had Ippolit Matveyevich seen her now, he would never have recognised Yelena Bour, his {old flame|старая возлюбленная (flame — пламя; разг. — предмет страсти)}, of whom the secretary of the court had once said in verse that she was ‘to kisses inviting, so airy and light’.
 
 # заголовок записи в книжке
 ru: Виктор Михайлович Полесов
-en: 
+en: Viktor Mikhailovich Polesov
 
 ru: У колодца мадам Боур была приветствована соседом Виктором Михайловичем Полесовым, слесарем-интеллигентом, который набирал воду в бидон из-под бензина.
-en: 
+en: At the well Madame Bour was greeted by her neighbour Viktor Mikhailovich Polesov, the intellectual locksmith, who was {drawing water|набирал воду (draw water — набирать, черпать воду)} into an old {petrol can|бидон из-под бензина}.
 
 ru: У Полесова было лицо оперного дьявола, которого тщательно мазали сажей, перед тем как выпустить на сцену.
-en: 
+en: Polesov had the face of an operatic devil, of the kind that is carefully smeared with soot before being let out on stage.
 
 ru: Обменявшись приветствиями, соседи заговорили о деле, занимавшем весь Старгород.
-en: 
+en: Having exchanged greetings, the neighbours began to talk about the matter that was occupying the whole of Stargorod.
 
 # выбор игрока
 ru: Пожаловаться на плашки
-en: 
+en: Complain about the {dies|плашки — инструмент для нарезки резьбы (die — и «плашка, штамп», и «умирать»)}
 
 # выбор игрока
 ru: Похвалить новый трамвай
-en: 
+en: Praise the new tram
 
 # дописано для игры (не из романа)
 ru: Похвалить трамвай у Виктора Михайловича не повернулся язык.
-en: 
+en: Viktor Mikhailovich {could not bring himself to|не повернулся язык (bring oneself to — заставить себя)} praise the tram.
 
 # крылатая фраза (кусок строки)
 ru: До чего дожились
-en: 
+en: What have we come to
 
 # говорит: Полесов
 ru: — До чего дожились, — иронически сказал Полесов, — вчера весь город обегал, плашек три восьмых дюйма достать не мог. Нету. Нет! А трамвай собираются пускать.
-en: 
+en: ‘What have we come to,’ said Polesov ironically. ‘Yesterday I ran all over town and couldn’t {get hold of|достать, раздобыть} {three-eighths-inch|в три восьмых дюйма} {dies|плашки — инструмент для нарезки резьбы}. None to be had. None! And they’re going to start running trams.’
 
 ru: Елена Станиславовна, имевшая о плашках в три восьмых дюйма такое же представление, какое имеет о сельском хозяйстве слушательница хореографических курсов имени Леонардо да Винчи, предполагающая, что творог добывается из вареников, все же посочувствовала:
-en: 
+en: Yelena Stanislavovna, whose idea of {three-eighths-inch|в три восьмых дюйма} {dies|плашки} was much the same as the idea of agriculture held by a student of the Leonardo da Vinci Choreography Courses who supposes that {curd cheese|творог} is extracted from {dumplings|вареники}, nevertheless sympathised:
 
 # говорит: Елена Станиславовна
 ru: — Какие теперь магазины! Теперь только очереди, а магазинов нет. И названия у этих магазинов самые ужасные. Старгико!..
-en: 
+en: ‘What sort of shops are there these days! These days there are only queues and no shops. And the names those shops have are simply dreadful. {Stargiko|«Старгико» — название магазина: советское сокращение}!…’
 
 # крылатая фраза (кусок строки)
 ru: Сплошной госпромцветмет
-en: 
+en: Nothing but {Gospromtsvetmet|«Госпромцветмет» — государственный трест цветных металлов; у Полесова — ругательство: сплошная халтура}
 
 # говорит: Полесов
 ru: — Нет, знаете, Елена Станиславовна, это еще что! У них четыре мотора «Всеобщей Электрической Компании» остались. Ну, эти кое-как пойдут, хотя кузова та-акой хлам!.. Стекла не на резинах. Я сам видел. Дребезжать все будет… Мрак! А остальные моторы — харьковская работа. Сплошной госпромцветмет. Версты не протянут. Я на них смотрел…
-en: 
+en: ‘No, you know, Yelena Stanislavovna, that’s nothing! They’ve got four motors left from the “{General Electric Company|«Всеобщая компания электричества» — немецкая фирма AEG}”. Well, those will run {after a fashion|кое-как}, though the bodies are {su-uch|та-акой (such — такой, протяжно)} junk!… The glass isn’t set in rubber. I saw it myself. The whole thing will rattle… {Gloom|«Мрак!» — беда, безнадёжно}! And the rest of the motors are Kharkov work. Nothing but {Gospromtsvetmet|«Госпромцветмет» — государственный трест цветных металлов; у Полесова — ругательство: сплошная халтура}. They won’t last a verst. I’ve had a look at them…’
 
 ru: Слесарь раздраженно замолк.
-en: 
+en: The locksmith fell silent in irritation.
 
 ru: Его черное лицо блестело на солнце.
-en: 
+en: His black face glistened in the sun.
 
 ru: Белки глаз были желтоваты.
-en: 
+en: The whites of his eyes were yellowish.
 
 ru: Среди кустарей с мотором, которыми изобиловал Старгород, Виктор Михайлович Полесов был самым непроворным и чаще других попадавшим впросак.
-en: 
+en: Among the {artisans with motors|«кустари с мотором» — мелкие ремесленники, обзаведшиеся мотором} in whom Stargorod abounded, Viktor Mikhailovich Polesov was the least nimble and the one who most often {came a cropper|попадал впросак (come a cropper — шлёпнуться; сесть в лужу)}.
 
 ru: Причиной этого служила его чрезмерно кипучая натура.
-en: 
+en: The cause of this was his excessively ebullient nature.
 
 # крылатая фраза (кусок строки)
 ru: Это был кипучий лентяй
-en: 
+en: He was an ebullient idler
 
 ru: Это был кипучий лентяй.
-en: 
+en: He was an ebullient idler.
 
 ru: Он постоянно пенился.
-en: 
+en: He was forever frothing.
 
 # дата и время
 ru: Прежде
@@ -424,681 +424,681 @@ en: In the past
 
 # заголовок записи в книжке
 ru: Мастерская Полесова
-en: 
+en: Polesov’s workshop
 
 ru: В собственной его мастерской, помещавшейся во втором дворе дома № 7 по Перелешинскому переулку, застать его было невозможно.
-en: 
+en: In his own workshop, housed in the second yard of {No.|№ — номер (сокр. от лат. numero)} 7 Pereleshinsky Lane, he was never to be found.
 
 ru: Потухший переносный горн сиротливо стоял посреди каменного сарая,
-en: 
+en: A portable forge that had gone out stood forlornly in the middle of the stone shed,
 
 ru: по углам которого были навалены проколотые камеры, рваные протекторы «Треугольник», рыжие замки — такие огромные, что ими можно было запирать города, —
-en: 
+en: in the corners of which lay heaps of punctured inner tubes, torn ‘{Triangle|«Треугольник» — петербургская резиновая фабрика}’ tyres, rusty padlocks — so enormous that whole cities could have been locked with them —
 
 ru: мягкие баки для горючего с надписями «Indian» и «Wanderer», детская рессорная колясочка, навеки заглохшая динамка,
-en: 
+en: soft fuel tanks lettered ‘Indian’ and ‘Wanderer’, a little {sprung|рессорная, на рессорах (spring — пружина, рессора)} pram, a dynamo that had gone dead {for good|навсегда, навеки},
 
 ru: гнилые сыромятные ремни, промасленная пакля, стертая наждачная бумага, австрийский штык и множество рваной, гнутой и давленой дряни.
-en: 
+en: rotten rawhide straps, oily tow, worn emery paper, an Austrian bayonet and a great quantity of torn, bent and crushed rubbish.
 
 ru: Заказчики не находили Виктора Михайловича.
-en: 
+en: Customers could never find Viktor Mikhailovich.
 
 ru: Виктор Михайлович уже где-то распоряжался.
-en: 
+en: Viktor Mikhailovich was already off somewhere, giving orders.
 
 ru: Ему было не до работы.
-en: 
+en: He had no time for work.
 
 ru: Он не мог спокойно видеть въезжающего в свой или чужой двор ломовика с кладью.
-en: 
+en: He could not calmly watch a drayman with a load driving into his own yard or anyone else’s.
 
 # выбор игрока
 ru: Выйти и понаблюдать
-en: 
+en: Go out and watch
 
 # выбор игрока
 ru: Остаться в мастерской
-en: 
+en: Stay in the workshop
 
 # дописано для игры (не из романа)
 ru: В мастерской Виктор Михайлович не усидел.
-en: 
+en: Viktor Mikhailovich could not sit still in the workshop.
 
 ru: Полесов сейчас же выходил во двор и, сложив руки за спиной, презрительно наблюдал за действиями возчика.
-en: 
+en: Polesov would immediately go out into the yard and, his hands clasped behind his back, watch the carter’s manoeuvres with contempt.
 
 ru: Наконец сердце его не выдерживало.
-en: 
+en: At last his heart could stand it no longer.
 
 # крылатая фраза (кусок строки)
 ru: Кто же так заезжает? Заворачивай!
-en: 
+en: Who drives in like that? Turn round!
 
 # говорит: Полесов
 ru: — Кто же так заезжает? — кричал он, ужасаясь. — Заворачивай!
-en: 
+en: ‘Who drives in like that?’ he would shout, aghast. ‘Turn round!’
 
 ru: Испуганный возчик заворачивал.
-en: 
+en: The frightened carter would turn round.
 
 # говорит: Полесов
 ru: — Куда же ты заворачиваешь, морда? — страдал Виктор Михайлович, налетая на лошадь. — Надавали бы тебе в старое время пощечин, тогда бы заворачивал.
-en: 
+en: ‘Where do you think you’re turning, you ugly mug?’ Viktor Mikhailovich would agonise, rushing at the horse. ‘In the old days they’d have given you a few slaps in the face — then you’d turn, all right.’
 
 ru: Покомандовавши так с полчаса, Полесов собирался было уже возвратиться в мастерскую, где ждал его непочиненный велосипедный насос, но тут спокойная жизнь города обычно вновь нарушалась каким-нибудь недоразумением.
-en: 
+en: After {ordering people about|покомандовав (order about — командовать, помыкать)} like this for half an hour or so, Polesov would be on the point of returning to the workshop, where an unmended bicycle pump awaited him, but just then the peaceful life of the town would usually be disrupted once more by some mishap or other.
 
 ru: То на улице сцеплялись осями телеги, и Виктор Михайлович указывал, как лучше всего и быстрее их расцепить,
-en: 
+en: Now two carts would lock axles in the street, and Viktor Mikhailovich would show how best and most quickly to disentangle them,
 
 ru: то меняли телеграфный столб, и Полесов проверял его перпендикулярность к земле собственным, специально вынесенным из мастерской отвесом;
-en: 
+en: now a telegraph pole was being replaced, and Polesov would check its perpendicularity to the ground with his own plumb line, specially brought out of the workshop for the purpose;
 
 # выбор игрока
 ru: Бежать за пожарным обозом
-en: 
+en: Run after the fire brigade
 
 # выбор игрока
 ru: Вернуться к насосу
-en: 
+en: Go back to the pump
 
 # дописано для игры (не из романа)
 ru: Виктор Михайлович повернул было к мастерской, но тут запела труба.
-en: 
+en: Viktor Mikhailovich had turned back towards the workshop, but just then the trumpet sang out.
 
 ru: то, наконец, проезжал пожарный обоз, и Полесов, взволнованный звуками трубы и испепеляемый огнем беспокойства, бежал за колесницами.
-en: 
+en: and now, at last, the fire brigade would come driving by, and Polesov, stirred by the sound of the trumpet and consumed by the fire of restlessness, would run after the chariots.
 
 ru: Однако временами Виктора Михайловича настигала стихия реального действия.
-en: 
+en: At times, however, Viktor Mikhailovich would be overtaken by the elemental force of real action.
 
 ru: На несколько дней он скрывался в мастерскую и молча работал.
-en: 
+en: For several days he would disappear into the workshop and work in silence.
 
 ru: Дети свободно бегали по двору и кричали что хотели, ломовики описывали во дворе какие угодно кривые,
-en: 
+en: Children ran about the yard freely and shouted whatever they liked, draymen described any curves they pleased in the yard,
 
 ru: телеги на улице вообще переставали сцепляться, и пожарные колесницы и катафалки в одиночестве катили на пожар —
-en: 
+en: carts in the street gave up locking axles altogether, and the fire chariots and hearses rolled off to fires on their own —
 
 ru: Виктор Михайлович работал.
-en: 
+en: Viktor Mikhailovich was working.
 
 # заголовок записи в книжке
 ru: Мотоцикл «Проба»
-en: 
+en: The ‘Trial’ motorcycle
 
 # предмет для осмотра
 ru: Мотоцикл
-en: 
+en: Motorcycle
 
 ru: Однажды, после одного такого запоя, он вывел во двор, как барана за рога, мотоцикл, составленный из кусочков автомобилей, огнетушителей, велосипедов и пишущих машинок.
-en: 
+en: Once, after one such binge, he led out into the yard, like a ram by the horns, a motorcycle assembled from bits of motor cars, fire extinguishers, bicycles and typewriters.
 
 ru: Мотор в полторы силы был вандереровский, колеса давидсоновские, а другие существенные части уже давно потеряли фирму.
-en: 
+en: The engine, of one and a half horsepower, was a Wanderer, the wheels came from a Davidson, and the other essential parts had long since lost all trace of {their make|марку, фирму (make — и «делать», и «марка»)}.
 
 ru: С седла свисал на шпагатике картонный плакат «Проба».
-en: 
+en: From the saddle a cardboard placard reading ‘Trial’ dangled on a bit of string.
 
 ru: Собралась толпа.
-en: 
+en: A crowd gathered.
 
 ru: Не глядя ни на кого, Виктор Михайлович закрутил рукой педаль.
-en: 
+en: Without looking at anyone, Viktor Mikhailovich began to turn the pedal by hand.
 
 ru: Искры не было минут десять.
-en: 
+en: For ten minutes or so there was no spark.
 
 ru: Затем раздалось железное чавканье, прибор задрожал и окутался грязным дымом.
-en: 
+en: Then came an iron champing, the apparatus began to shake and wrapped itself in dirty smoke.
 
 # выбор игрока
 ru: Кинуться в седло
-en: 
+en: Leap into the saddle
 
 # выбор игрока
 ru: Дать мотору прогреться
-en: 
+en: Let the engine warm up
 
 # дописано для игры (не из романа)
 ru: Ждать Виктор Михайлович не умел.
-en: 
+en: Viktor Mikhailovich had never known how to wait.
 
 ru: Виктор Михайлович кинулся в седло, и мотоцикл, забрав безумную скорость, вынес его через туннель на середину мостовой
-en: 
+en: Viktor Mikhailovich leapt into the saddle, and the motorcycle, gathering an insane speed, carried him through the tunnel into the middle of the roadway
 
 ru: и сразу остановился, словно срезанный пулей.
-en: 
+en: and at once {stopped dead|встал как вкопанный (dead — здесь «намертво»)}, as though cut down by a bullet.
 
 ru: Виктор Михайлович собрался было уже слезть и обревизовать свою загадочную машину, но она дала вдруг задний ход и, пронеся своего создателя через тот же туннель,
-en: 
+en: Viktor Mikhailovich was just about to climb off and {audit|«обревизовать» — проверить, как ревизор} his enigmatic machine, when it suddenly went into reverse and, carrying its creator back through the same tunnel,
 
 ru: остановилась на месте отправления — посреди двора, ворчливо ахнула и взорвалась.
-en: 
+en: came to a halt at its point of departure — in the middle of the yard — gave a grumbling gasp and blew up.
 
 ru: Виктор Михайлович уцелел чудом
-en: 
+en: Viktor Mikhailovich survived by a miracle
 
 ru: и из обломков мотоцикла в следующий запойный период устроил стационарный двигатель, который был очень похож на настоящий, но не работал.
-en: 
+en: and during his next binge he built from the wreckage of the motorcycle a stationary engine, which looked very much like a real one but did not work.
 
 # заголовок записи в книжке
 ru: Ворота дома № 5
-en: 
+en: The gates of {No.|№ — номер (сокр. от лат. numero)} 5
 
 ru: Венцом академической деятельности слесаря-интеллигента была эпопея с воротами соседнего дома № 5.
-en: 
+en: The crowning glory of the intellectual locksmith’s academic activities was the epic of the gates of the house next door, {No.|№ — номер (сокр. от лат. numero)} 5.
 
 ru: Жилтоварищество этого дома заключило с Виктором Михайловичем договор, по которому Полесов обязывался привести железные ворота дома в полный порядок и выкрасить их в какой-нибудь экономический цвет, по своему усмотрению.
-en: 
+en: The housing association of that house concluded a contract with Viktor Mikhailovich, under which Polesov undertook to put the iron gates of the house into perfect order and to paint them some economical colour of his own choosing.
 
 ru: С другой стороны, жилтоварищество обязывалось уплатить В. М. Полесову, по приеме работы специальной комиссией, двадцать один рубль семьдесят пять копеек.
-en: 
+en: For its part, the housing association undertook to pay {V. M.|В. М. — Виктор Михайлович (инициалы)} Polesov, upon acceptance of the work by a special commission, twenty-one roubles seventy-five kopecks.
 
 ru: Гербовые марки были отнесены за счет исполнителя работы.
-en: 
+en: The cost of the revenue stamps was to be borne by the contractor.
 
 # выбор игрока
 ru: Утащить ворота в мастерскую
-en: 
+en: Haul the gates off to the workshop
 
 # выбор игрока
 ru: Чинить ворота на месте
-en: 
+en: Mend the gates on the spot
 
 # дописано для игры (не из романа)
 ru: Чинить на месте Виктор Михайлович не любил: настоящая работа делается в мастерской.
-en: 
+en: Viktor Mikhailovich did not like mending things on the spot: real work is done in the workshop.
 
 ru: Виктор Михайлович утащил ворота, как Самсон.
-en: 
+en: Viktor Mikhailovich carried off the gates, like Samson.
 
 ru: В мастерской он с энтузиазмом взялся за работу.
-en: 
+en: In the workshop he {set to work|взялся за работу (set to — приняться)} with enthusiasm.
 
 ru: Два дня ушло на расклепку ворот.
-en: 
+en: Two days went on unriveting the gates.
 
 ru: Они были разобраны на составные части.
-en: 
+en: They were dismantled into their component parts.
 
 # предмет для осмотра
 ru: Колясочка
-en: 
+en: Little pram
 
 ru: Чугунные завитушки лежали в детской колясочке; железные штанги и копья были сложены под верстак.
-en: 
+en: The {cast-iron|чугунные (cast — литой, iron — железо)} curlicues lay in the little pram; the iron bars and spears were stacked under the workbench.
 
 ru: Еще несколько дней пошло на осмотр повреждений.
-en: 
+en: Several more days went on inspecting the damage.
 
 # выбор игрока
 ru: Бежать на Дровяную
-en: 
+en: Run to Drovyanaya Street
 
 # выбор игрока
 ru: Остаться при воротах
-en: 
+en: Stay with the gates
 
 # дописано для игры (не из романа)
 ru: Виктор Михайлович честно постоял над воротами, но тут ему сказали про Дровяную.
-en: 
+en: Viktor Mikhailovich dutifully stood over the gates for a while, but then someone told him about Drovyanaya Street.
 
 ru: А потом в городе произошла большая неприятность: на Дровяной лопнула магистральная водопроводная труба, и Виктор Михайлович остаток недели провел на месте аварии, иронически улыбаясь, крича на рабочих и поминутно заглядывая в провал.
-en: 
+en: And then a great misfortune befell the town: the water main burst in Drovyanaya Street, and Viktor Mikhailovich spent the rest of the week at the scene of the accident, smiling ironically, shouting at the workmen and peering into the pit every other minute.
 
 ru: Когда организаторский пыл Виктора Михайловича несколько утих, он снова подступил к воротам, но было поздно: дворовые дети уже играли чугунными завитушками и копьями ворот дома № 5.
-en: 
+en: When Viktor Mikhailovich’s organising zeal had somewhat abated, he returned to the gates, but it was too late: the children of the yard were already playing with the {cast-iron|чугунные (cast — литой, iron — железо)} curlicues and spears from the gates of {No.|№ — номер (сокр. от лат. numero)} 5.
 
 ru: Увидав разгневанного слесаря, дети в испуге побросали цацки и убежали.
-en: 
+en: On seeing the enraged locksmith, the children dropped their baubles in fright and ran away.
 
 ru: Половины завитушек не хватало, и найти их не удалось.
-en: 
+en: Half the curlicues were missing, and they could not be found.
 
 ru: После этого Виктор Михайлович совершенно охладел к воротам.
-en: 
+en: After that Viktor Mikhailovich cooled towards the gates entirely.
 
 # заголовок записи в книжке
 ru: Дом № 5, раскрытый настежь
-en: 
+en: {No.|№ — номер (сокр. от лат. numero)} 5, standing wide open
 
 ru: А в доме № 5, раскрытом настежь, происходили ужасные события.
-en: 
+en: And at {No.|№ — номер (сокр. от лат. numero)} 5, now standing wide open, terrible things were happening.
 
 ru: С чердаков крали мокрое белье и однажды вечером унесли даже закипающий во дворе самовар.
-en: 
+en: Wet washing was stolen from the attics, and one evening someone even carried off a samovar that was coming to the boil in the yard.
 
 # выбор игрока
 ru: Броситься в погоню
-en: 
+en: Give chase
 
 # выбор игрока
 ru: Кликнуть дворника
-en: 
+en: Call the caretaker
 
 # дописано для игры (не из романа)
 ru: Кликать дворника было некогда: самовар уже мелькал на тротуаре.
-en: 
+en: There was no time to call the caretaker: the samovar was already flashing away along the pavement.
 
 ru: Виктор Михайлович лично принимал участие в погоне за вором, но вор, хотя и нес в вытянутых вперед руках кипящий самовар, из жестяной трубы которого било пламя, бежал очень резво и, оборачиваясь назад, хулил держащегося впереди всех Виктора Михайловича нечистыми словами.
-en: 
+en: Viktor Mikhailovich personally took part in the pursuit of the thief, but the thief, although he was carrying a boiling samovar in his outstretched arms, with flames shooting from its tin chimney, ran very nimbly and, looking back over his shoulder, reviled Viktor Mikhailovich, who was out in front of everyone, in unclean words.
 
 # заголовок записи в книжке
 ru: Дворник дома № 5
-en: 
+en: The Caretaker of {No.|№ — номер (сокр. от лат. numero)} 5
 
 ru: Но больше всех пострадал дворник дома № 5.
-en: 
+en: But the one who suffered most was the caretaker of {No.|№ — номер (сокр. от лат. numero)} 5.
 
 ru: Он потерял еженощный заработок: ворот не было, нечего было открывать, и загулявшим жильцам не за что было отдавать свои гривенники.
-en: 
+en: He lost his nightly earnings: there were no gates, there was nothing to open, and the tenants who had been out on a spree had nothing to give their {ten-kopeck pieces|гривенники} for.
 
 ru: Сперва дворник приходил справляться, скоро ли будут собраны ворота, потом молил Христом богом, а под конец стал произносить неопределенные угрозы.
-en: 
+en: At first the caretaker would come to enquire whether the gates would soon be put back together; then he begged for Christ’s sake; and in the end he began to utter vague threats.
 
 ru: Жилтоварищество посылало Виктору Михайловичу письменные напоминания.
-en: 
+en: The housing association kept sending Viktor Mikhailovich written reminders.
 
 ru: Дело пахло судом.
-en: 
+en: The affair smelt of a lawsuit.
 
 ru: Положение напрягалось все больше и больше.
-en: 
+en: The situation grew more and more strained.
 
 # заголовок записи в книжке
 ru: Воробьянинов без усов
-en: 
+en: Vorobyaninov without his moustache
 
 ru: Стоя у колодца, гадалка и слесарь-энтузиаст продолжали беседу.
-en: 
+en: Standing by the well, the {fortune-teller|гадалка} and the enthusiastic locksmith continued their conversation.
 
 # крылатая фраза (кусок строки)
 ru: При наличии отсутствия пропитанных шпал
-en: 
+en: In the presence of an absence of creosoted sleepers
 
 # говорит: Полесов
 ru: — При наличии отсутствия пропитанных шпал, — кричал Виктор Михайлович на весь двор, — это будет не трамвай, а одно горе!
-en: 
+en: ‘In the presence of an absence of creosoted sleepers,’ Viktor Mikhailovich was shouting for the whole yard to hear, ‘it won’t be a tram, it’ll be nothing but grief!’
 
 # говорит: Елена Станиславовна
 ru: — Когда же все это кончится! — сказала Елена Станиславовна. — Живем как дикари.
-en: 
+en: ‘When will it all end!’ said Yelena Stanislavovna. ‘We live like savages.’
 
 # говорит: Полесов
 ru: — Конца этому нет… Да! Знаете, кого я сегодня видел? Воробьянинова.
-en: 
+en: ‘There’s no end to it… Oh, yes! Do you know who I saw today? Vorobyaninov.’
 
 ru: Елена Станиславовна прислонилась к колодцу, в изумлении продолжая держать на весу полное ведро с водой.
-en: 
+en: Yelena Stanislavovna leant against the well, in her astonishment still holding the full bucket of water up in the air.
 
 # говорит: Полесов
 ru: — Прихожу я в коммунхоз продлить договор на аренду мастерской, иду по коридору. Вдруг подходят ко мне двое. Я смотрю — что-то знакомое. Как будто воробьяниновское лицо.
-en: 
+en: ‘I go into the {municipal services office|«коммунхоз» — отдел коммунального хозяйства} to renew the lease on my workshop, and I’m walking along the corridor. Suddenly two men come up to me. I look — there’s something familiar. As if it were Vorobyaninov’s face.
 
 # говорит: Полесов
 ru: И спрашивают: «Скажите, что здесь за учреждение раньше было в этом здании?» Я говорю, что раньше была здесь женская гимназия, а потом жилотдел. «А вам зачем?» — спрашиваю. А они говорят «спасибо» и пошли дальше.
-en: 
+en: ‘And they ask: “Tell me, what sort of institution used to be in this building before?” I tell them there used to be a girls’ grammar school here, and then the housing department. “Why do you ask?” I say. And they say “thank you” and off they went.
 
 # говорит: Полесов
 ru: Тут я ясно увидел, что это сам Воробьянинов, только без усов. Откуда ему здесь взяться?
-en: 
+en: ‘Then I saw clearly that it was Vorobyaninov himself, only without his moustache. How on earth could he {turn up|появиться, взяться (turn up — объявиться)} here?
 
 # говорит: Полесов
 ru: И тот, другой, с ним был — красавец мужчина. Явно бывший офицер. И тут я подумал…
-en: 
+en: ‘And the other one with him — {a fine figure of a man|красавец мужчина}. Obviously a former officer. And then I thought…’
 
 ru: В эту минуту Виктор Михайлович заметил нечто неприятное.
-en: 
+en: At that moment Viktor Mikhailovich noticed something unpleasant.
 
 # выбор игрока
 ru: Спрятаться за мусорный ящик
-en: 
+en: Hide behind the dustbin
 
 # выбор игрока
 ru: Объясниться с дворником
-en: 
+en: Explain yourself to the caretaker
 
 # дописано для игры (не из романа)
 ru: Виктор Михайлович шагнул было навстречу, но вспомнил про двадцать один рубль семьдесят пять копеек.
-en: 
+en: Viktor Mikhailovich took a step forward to meet him, but remembered the twenty-one roubles seventy-five kopecks.
 
 ru: Прервав речь, он схватил свой бидон и быстро спрятался за мусорный ящик.
-en: 
+en: Breaking off his speech, he seized his can and quickly hid behind the dustbin.
 
 ru: Во двор медленно вошел дворник дома № 5, остановился подле колодца и стал озирать дворовые постройки.
-en: 
+en: The caretaker of {No.|№ — номер (сокр. от лат. numero)} 5 slowly entered the yard, stopped beside the well and began to survey the outbuildings.
 
 ru: Не заметив нигде Виктора Михайловича, он загрустил.
-en: 
+en: Not seeing Viktor Mikhailovich anywhere, he grew sad.
 
 # говорит: Дворник дома № 5
 ru: — Витьки-слесаря опять нету? — спросил он у Елены Станиславовны.
-en: 
+en: ‘Vitka the locksmith out again?’ he asked Yelena Stanislavovna.
 
 # выбор игрока
 ru: — Ах, ничего я не знаю…
-en: 
+en: ‘Oh, I know nothing…’
 
 # выбор игрока
 ru: Кивнуть на мусорный ящик
-en: 
+en: Nod towards the dustbin
 
 # дописано для игры (не из романа)
 ru: Елена Станиславовна покосилась было на мусорный ящик, но смолчала.
-en: 
+en: Yelena Stanislavovna cast a sidelong glance at the dustbin, but {held her tongue|смолчала (hold one’s tongue — держать язык за зубами)}.
 
 # говорит: Елена Станиславовна
 ru: — Ах, ничего я не знаю, — сказала гадалка, — ничего я не знаю.
-en: 
+en: ‘Oh, I know nothing,’ said the {fortune-teller|гадалка}, ‘I know nothing.’
 
 ru: И в необыкновенном волнении, выплескивая воду из ведра, торопливо ушла к себе.
-en: 
+en: And in extraordinary agitation, slopping water from the bucket, she hurried off indoors.
 
 ru: Дворник погладил цементный бок колодца и пошел к мастерской.
-en: 
+en: The caretaker stroked the cement side of the well and went over to the workshop.
 
 # крылатая фраза (кусок строки)
 ru: У, гангрена!
-en: 
+en: Ugh, you {gangrene|«гангрена» — здесь брань: зараза}!
 
 # предмет для осмотра
 ru: Вывеска
-en: 
+en: Signboard
 
 # заголовок записи в книжке
 ru: Вывеска «Слесарная мастерская и починка примусов»
-en: 
+en: The ‘Locksmith’s workshop and Primus stove repairs’ signboard
 
 ru: Через два шага после вывески:
-en: 
+en: Two paces beyond the sign:
 
 # вывеска/табличка: строки через « / »
 ru: Ход в слесарную мастерскую
-en: 
+en: Entrance to the locksmith’s workshop
 
 ru: красовалась вывеска:
-en: 
+en: there proudly hung a signboard:
 
 # вывеска/табличка: строки через « / »
 ru: Слесарная мастерская и / починка примусов
-en: 
+en: Locksmith’s workshop and / Primus stove repairs
 
 ru: под которой висел тяжелый замок. Дворник ударил ногой в замок и с ненавистью сказал:
-en: 
+en: beneath which dangled a heavy padlock. The caretaker kicked the padlock and said with hatred:
 
 # говорит: Дворник дома № 5
 ru: — У, гангрена!
-en: 
+en: ‘Ugh, you {gangrene|«гангрена» — здесь брань: зараза}!’
 
 ru: Дворник стоял у мастерской еще минуты три, наливаясь самыми ядовитыми чувствами,
-en: 
+en: The caretaker stood by the workshop for another three minutes or so, swelling with the most venomous feelings,
 
 ru: потом с грохотом отодрал вывеску, понес ее на середину двора, к колодцу, и, став на нее обеими ногами, начал скандалить.
-en: 
+en: then with a crash he tore down the signboard, carried it into the middle of the yard, to the well, and, planting both feet on it, began to {kick up a row|скандалить (kick up a row — поднять скандал; row [raʊ] — скандал)}.
 
 # крылатая фраза (кусок строки)
 ru: Гадюка семибатюшная! Среднее образование имеет!..
-en: 
+en: {Seven-fathered viper|«гадюка семибатюшная» — брань: «у которой семь отцов»}! Has a secondary education, he has!…
 
 # говорит: Дворник дома № 5
 ru: — Ворюги у вас в доме номер семь живут! — вопил дворник. — Сволота всякая! Гадюка семибатюшная! Среднее образование имеет!.. Я не посмотрю на среднее образование!.. Гангрена проклятая!..
-en: 
+en: ‘It’s thieves you’ve got living at number seven!’ yelled the caretaker. ‘Scum of every sort! {Seven-fathered viper|«гадюка семибатюшная» — брань: «у которой семь отцов»}! Has a secondary education, he has!… I don’t care if he’s got a secondary education!… Damned {gangrene|«гангрена» — здесь брань: зараза}!…’
 
 # предмет для осмотра
 ru: Мусорный ящик
-en: 
+en: Dustbin
 
 ru: В это время семибатюшная гадюка со средним образованием сидела за мусорным ящиком на бидоне и тосковала.
-en: 
+en: Meanwhile the {seven-fathered viper|«семибатюшная гадюка» — брань: «у которой семь отцов»} with a secondary education was sitting on his can behind the dustbin, moping.
 
 # выбор игрока
 ru: Сидеть и тосковать
-en: 
+en: Sit and mope
 
 # выбор игрока
 ru: Выйти и отстоять вывеску
-en: 
+en: Come out and defend the signboard
 
 # дописано для игры (не из романа)
 ru: Виктор Михайлович приподнялся было над ящиком, но дворник взревел, и слесарь снова опустился на бидон.
-en: 
+en: Viktor Mikhailovich half rose above the bin, but the caretaker gave a roar, and the locksmith sank back onto his can.
 
 # заголовок записи в книжке
 ru: Жильцы дома № 7
-en: 
+en: The tenants of {No.|№ — номер (сокр. от лат. numero)} 7
 
 ru: С треском распахивались рамы, и из окон выглядывали веселые жильцы.
-en: 
+en: Window frames flew open with a bang, and merry tenants looked out of the windows.
 
 ru: С улицы во двор не спеша входили любопытные.
-en: 
+en: Curious onlookers strolled unhurriedly into the yard from the street.
 
 ru: При виде аудитории дворник разжегся еще больше.
-en: 
+en: At the sight of an audience the caretaker flared up even more.
 
 # говорит: Дворник дома № 5
 ru: — Слесарь-механик! — вскрикивал дворник. — Аристократ собачий!
-en: 
+en: ‘{Locksmith-mechanic|«слесарь-механик» (здесь — с издёвкой)}!’ the caretaker kept shrieking. ‘You dog of an aristocrat!’
 
 ru: Парламентарные выражения дворник богато перемежал нецензурными словами, которым отдавал предпочтение.
-en: 
+en: The caretaker richly interspersed his parliamentary expressions with unprintable words, to which he gave preference.
 
 ru: Слабое женское сословие, густо облепившее подоконники, очень негодовало на дворника, но от окон не отходило.
-en: 
+en: The weaker sex, clustered thickly on the windowsills, was most indignant with the caretaker, but did not leave the windows.
 
 # говорит: Дворник дома № 5
 ru: — Харю разворочу! — неистовствовал дворник. — Образованный!
-en: 
+en: ‘I’ll smash his ugly mug in!’ raged the caretaker. ‘Educated, is he!’
 
 ru: Когда скандал был в зените, явился милиционер и молча стал тащить скандалиста в район.
-en: 
+en: When the row was at its zenith, a militiaman appeared and silently began dragging the brawler off {to the district station|«в район» — в районное отделение милиции}.
 
 ru: Милиционеру помогали молодцы из «Быстроупака».
-en: 
+en: The militiaman was helped by the strapping lads from ‘Quickpack’.
 
 ru: Дворник покорно обнял милиционера за шею и заплакал.
-en: 
+en: The caretaker meekly put his arms round the militiaman’s neck and burst into tears.
 
 ru: Опасность миновала.
-en: 
+en: The danger was over.
 
 # выбор игрока
 ru: Выскочить из-за ящика
-en: 
+en: Jump out from behind the bin
 
 # выбор игрока
 ru: Переждать еще немного
-en: 
+en: Wait a little longer
 
 # дописано для игры (не из романа)
 ru: Пережидать дальше Виктор Михайлович не мог: он истомился.
-en: 
+en: Viktor Mikhailovich could wait no longer: he was worn out with suspense.
 
 ru: Тогда из-за мусорного ящика выскочил истомившийся Виктор Михайлович.
-en: 
+en: Then, worn out with suspense, Viktor Mikhailovich leapt out from behind the dustbin.
 
 ru: Аудитория зашумела.
-en: 
+en: The audience broke into a hubbub.
 
 # крылатая фраза (кусок строки)
 ru: Хам!
-en: 
+en: Boor!
 
 # говорит: Полесов
 ru: — Хам! — закричал Виктор Михайлович вслед шествию. — Хам! Я тебе покажу! Мерзавец!
-en: 
+en: ‘Boor!’ Viktor Mikhailovich shouted after the procession. ‘Boor! I’ll show you! Scoundrel!’
 
 ru: Горько рыдавший дворник ничего этого не услышал.
-en: 
+en: The caretaker, sobbing bitterly, heard none of this.
 
 ru: Его несли на руках в отделение.
-en: 
+en: They were carrying him in their arms to the militia station.
 
 ru: Туда же, в качестве вещественного доказательства, потащили вывеску «Слесарная мастерская и починка примусов».
-en: 
+en: The ‘Locksmith’s workshop and Primus stove repairs’ signboard was dragged there too, as material evidence.
 
 ru: Виктор Михайлович еще долго хорохорился.
-en: 
+en: Viktor Mikhailovich went on blustering for a long time afterwards.
 
 # говорит: Полесов
 ru: — Сукины сыны, — говорил он, обращаясь к зрителям, — возомнили о себе! Хамы!
-en: 
+en: ‘Sons of bitches,’ he was saying, addressing the spectators, ‘they’ve got {too big for their boots|возомнили о себе (букв. «слишком велики для своих сапог»)}! Boors!’
 
 # выбор игрока
 ru: Позвать соседа к себе
-en: 
+en: Invite the neighbour in
 
 # выбор игрока
 ru: Захлопнуть окно
-en: 
+en: Slam the window shut
 
 # дописано для игры (не из романа)
 ru: Елена Станиславовна взялась было за раму, но не утерпела.
-en: 
+en: Yelena Stanislavovna took hold of the window frame, but could not restrain herself.
 
 # говорит: Елена Станиславовна
 ru: — Будет вам, Виктор Михайлович! — крикнула из окна Елена Станиславовна. — Зайдите ко мне на минуточку.
-en: 
+en: ‘That’ll do, Viktor Mikhailovich!’ Yelena Stanislavovna called from the window. ‘Do {pop in|загляните, зайдите (pop in — заскочить)} and see me for a minute.’
 
 # подпись места
 ru: У гадалки
-en: 
+en: At the {fortune-teller’s|у гадалки (fortune-teller — гадалка)}
 
 ru: Она поставила перед Виктором Михайловичем блюдечко компота и, расхаживая по комнате, принялась расспрашивать.
-en: 
+en: She set a saucer of compote before Viktor Mikhailovich and, pacing about the room, began to question him.
 
 # говорит: Полесов
 ru: — Да говорю же вам, что это он, без усов, но он, — по обыкновению, кричал Виктор Михайлович, — ну вот, знаю я его отлично! Воробьянинов, как вылитый!
-en: 
+en: ‘But I’m telling you it was him — without his moustache, but him,’ Viktor Mikhailovich was shouting as usual. ‘Why, I know him perfectly well! Vorobyaninov, {the spitting image|как вылитый}!’
 
 # говорит: Елена Станиславовна
 ru: — Тише вы, господи! Зачем он приехал, как вы думаете?
-en: 
+en: ‘Lord, not so loud! Why do you think he has come?’
 
 ru: На черном лице Виктора Михайловича определилась ироническая улыбка.
-en: 
+en: An ironic smile took shape on Viktor Mikhailovich’s black face.
 
 # говорит: Полесов
 ru: — Ну, а вы как думаете?
-en: 
+en: ‘Well, what do you think?’
 
 ru: Он усмехнулся с еще большей иронией.
-en: 
+en: He smirked with even greater irony.
 
 # говорит: Полесов
 ru: — Уж во всяком случае не договоры с большевиками подписывать.
-en: 
+en: ‘Not to sign treaties with the Bolsheviks, at any rate.’
 
 # говорит: Елена Станиславовна
 ru: — Вы думаете, что он подвергается опасности?
-en: 
+en: ‘You think he is in danger?’
 
 ru: Запасы иронии, накопленные Виктором Михайловичем за десять лет революции, были неистощимы.
-en: 
+en: The reserves of irony accumulated by Viktor Mikhailovich over ten years of revolution were inexhaustible.
 
 ru: На лице его заиграли серии улыбок различной силы и скепсиса.
-en: 
+en: Whole series of smiles of varying strength and scepticism began to play across his face.
 
 # крылатая фраза (кусок строки)
 ru: Усы, Елена Станиславовна, даром не сбривают
-en: 
+en: A moustache, Yelena Stanislavovna, is not shaved off for nothing
 
 # говорит: Полесов
 ru: — Кто в Советской России не подвергается опасности, тем более человек в таком положении, как Воробьянинов? Усы, Елена Станиславовна, даром не сбривают.
-en: 
+en: ‘Who in Soviet Russia is not in danger — especially a man in Vorobyaninov’s position? A moustache, Yelena Stanislavovna, is not shaved off for nothing.’
 
 # говорит: Елена Станиславовна
 ru: — Он послан из-за границы? — спросила Елена Станиславовна, чуть не задохнувшись.
-en: 
+en: ‘Has he been sent from abroad?’ asked Yelena Stanislavovna, almost choking.
 
 # выбор игрока
 ru: — Безусловно.
-en: 
+en: ‘Unquestionably.’
 
 # выбор игрока
 ru: Признаться, что не знает
-en: 
+en: Admit you don’t know
 
 # дописано для игры (не из романа)
 ru: Признаваться Виктор Михайлович не привык.
-en: 
+en: Viktor Mikhailovich was not in the habit of admitting things.
 
 # говорит: Полесов
 ru: — Безусловно, — ответил гениальный слесарь.
-en: 
+en: ‘Unquestionably,’ replied the locksmith of genius.
 
 # говорит: Елена Станиславовна
 ru: — С какой же целью он здесь?
-en: 
+en: ‘But for what purpose is he here?’
 
 # говорит: Полесов
 ru: — Не будьте ребенком.
-en: 
+en: ‘Don’t be a child.’
 
 # выбор игрока
 ru: — Все равно. Мне надо его видеть.
-en: 
+en: ‘It doesn’t matter. I must see him.’
 
 # выбор игрока
 ru: Испугаться и забыть о нем
-en: 
+en: Take fright and forget about him
 
 # дописано для игры (не из романа)
 ru: Елена Станиславовна испугалась было, но тут же махнула рукой.
-en: 
+en: Yelena Stanislavovna took fright for a moment, but at once dismissed it with a wave of her hand.
 
 # говорит: Полесов
 ru: — А вы знаете, чем рискуете?
-en: 
+en: ‘And do you know what you are risking?’
 
 # говорит: Елена Станиславовна
 ru: — Ах, все равно! После десяти лет разлуки я не могу не увидеться с Ипполитом Матвеевичем.
-en: 
+en: ‘Oh, it doesn’t matter! After ten years apart I simply must see Ippolit Matveyevich.’
 
 ru: Ей и на самом деле показалось, что судьба разлучила их в ту пору, когда они любили друг друга.
-en: 
+en: And it really did seem to her that fate had parted them at a time when they loved each other.
 
 # говорит: Елена Станиславовна
 ru: — Умоляю вас, найдите его! Узнайте, где он! Вы всюду бываете! Вам будет нетрудно! Передайте, что я хочу его видеть. Слышите?
-en: 
+en: ‘I implore you, find him! Find out where he is! You go everywhere! It won’t be difficult for you! Tell him that I want to see him. Do you hear?’
 
 ru: Попугай в красных подштанниках, дремавший на жердочке, испугался шумного разговора, перевернулся вниз головой и в таком виде замер.
-en: 
+en: The parrot in red drawers, who had been dozing on his perch, took fright at the noisy conversation, turned upside down and froze in that position.
 
 # выбор игрока
 ru: — Я найду его и свяжусь с ним.
-en: 
+en: ‘I shall find him and get in touch with him.’
 
 # выбор игрока
 ru: Отговориться: дело опасное
-en: 
+en: {Beg off|отговориться (beg off — отпроситься, уклониться)}: it’s a dangerous business
 
 # дописано для игры (не из романа)
 ru: Виктор Михайлович хотел было отговориться, но кипучая натура взяла свое.
-en: 
+en: Viktor Mikhailovich was about to {beg off|отговориться (beg off — отпроситься, уклониться)}, but his ebullient nature {got the better of him|взяла своё (get the better of — одолеть)}.
 
 # говорит: Полесов
 ru: — Елена Станиславовна, — сказал слесарь-механик, приподнимаясь и прижимая руки к груди, — я найду его и свяжусь с ним.
-en: 
+en: ‘Yelena Stanislavovna,’ said the {locksmith-mechanic|слесарь-механик}, half rising and pressing his hands to his chest, ‘I shall find him and get in touch with him.’
 
 # говорит: Елена Станиславовна
 ru: — Может быть, вы хотите еще компоту? — растрогалась гадалка.
-en: 
+en: ‘Perhaps you’d like some more compote?’ said the {fortune-teller|гадалка}, deeply touched.
 
 # выбор игрока
 ru: Прочесть лекцию о клетке
-en: 
+en: Give a lecture about the cage
 
 # выбор игрока
 ru: Промолчать о клетке
-en: 
+en: Say nothing about the cage
 
 # дописано для игры (не из романа)
 ru: Промолчать о клетке Виктор Михайлович не смог.
-en: 
+en: Viktor Mikhailovich could not keep quiet about the cage.
 
 ru: Виктор Михайлович съел компот, прочел злобную лекцию о неправильном устройстве попугайской клетки и попрощался с Еленой Станиславовной, порекомендовав ей держать все в строжайшем секрете.
-en: 
+en: Viktor Mikhailovich ate the compote, delivered a spiteful lecture on the faulty design of the parrot’s cage and took leave of Yelena Stanislavovna, recommending that she keep everything in the strictest secrecy.
