@@ -3,11 +3,11 @@
 
 # заголовок записи в книжке
 ru: Баллотировка по-европейски
-en: 
+en: A Ballot, European Style
 
 # подпись места · заголовок записи в книжке
 ru: Вторая Советская
-en: 
+en: Second Soviet Street
 
 # подпись места
 ru: Улица Плеханова, 15
@@ -15,21 +15,21 @@ en: 15 Plekhanov Street
 
 # заголовок записи в книжке
 ru: Улица Плеханова
-en: 
+en: Plekhanov Street
 
 # дата и время
 ru: Старгород · май 1927 года
-en: 
+en: Stargorod · May 1927
 
 ru: В то время как друзья вели культурно-просветительный образ жизни, посещали музеи и делали авансы девушкам,
-en: 
+en: While the friends were leading a cultural and educational way of life, visiting museums and {making advances|делали авансы (make advances — оказывать знаки внимания, заигрывать)} to girls,
 
 # заголовок записи в книжке
 ru: Вдова Грицацуева
 en: The Widow Gritsatsuyeva
 
 ru: в Старгороде, на улице Плеханова, двойная вдова Грицацуева, женщина толстая и слабая, совещалась и конспирировала со своими соседками.
-en: 
+en: in Stargorod, on Plekhanov Street, the {double widow|«двойная вдова» — вдова вдвойне: сначала умер первый муж, теперь пропал Остап} Gritsatsuyeva, a fat and feeble woman, was conferring and conspiring with her neighbours.
 
 # заголовок записи в книжке
 ru: Записка «Твой Суслик»
@@ -40,20 +40,20 @@ ru: Записка
 en: Note
 
 ru: Все скопом рассматривали оставленную Бендером записку и даже разглядывали ее на свет.
-en: 
+en: All together they studied the note Bender had left and even {held it up to the light|разглядывали на свет (hold up — поднимать)}.
 
 ru: Но водяных знаков на ней не было, а если бы они и были, то и тогда таинственные каракули великолепного Остапа не стали бы более ясными.
-en: 
+en: But there were no watermarks on it, and even if there had been, the mysterious scrawl of the magnificent Ostap would have become no clearer for that.
 
 # дата и время
 ru: Три дня спустя
-en: 
+en: Three days later
 
 ru: Прошло три дня.
-en: 
+en: Three days passed.
 
 ru: Горизонт оставался чистым.
-en: 
+en: The horizon remained clear.
 
 # предмет для осмотра
 ru: Где стоял стул
@@ -61,248 +61,248 @@ en: Where the chair stood
 
 # заголовок записи в книжке
 ru: Пропажа
-en: 
+en: What {went missing|пропало (go missing — пропасть)}
 
 ru: Ни Бендер, ни чайное ситечко, ни дутый браслетик, ни стул не возвращались.
-en: 
+en: Neither Bender, nor the tea strainer, nor the little hollow bracelet, nor the chair came back.
 
 ru: Все эти одушевленные и неодушевленные предметы пропали самым загадочным образом.
-en: 
+en: All these animate and inanimate objects had vanished in the most mysterious fashion.
 
 # выбор игрока
 ru: Принять радикальные меры
-en: 
+en: Take radical measures
 
 # выбор игрока
 ru: Ждать мужа дальше
-en: 
+en: Keep waiting for your husband
 
 # дописано для игры (не из романа)
 ru: Вдова прождала было еще день, но муж так и не возвратился.
-en: 
+en: The widow waited one more day, but her husband never came back.
 
 ru: Тогда вдова приняла радикальные меры.
-en: 
+en: Then the widow took radical measures.
 
 # подпись места · заголовок записи в книжке
 ru: Контора «Старгородской правды»
-en: 
+en: The office of ‘The Stargorod Truth’
 
 # предмет для осмотра
 ru: Вывеска
 en: Signboard
 
 ru: Она пошла в контору «Старгородской правды»,
-en: 
+en: She went to the office of ‘The Stargorod Truth’,
 
 ru: и там ей живо состряпали объявление:
-en: 
+en: and there they briskly {cooked up|состряпали (cook up — состряпать, сочинить на скорую руку)} an advertisement for her:
 
 # предмет для осмотра
 ru: Объявление
-en: 
+en: Advertisement
 
 # заголовок записи в книжке
 ru: Объявление в «Старгородской правде»
-en: 
+en: The advertisement in ‘The Stargorod Truth’
 
 # вывеска/табличка: строки через « / »
 ru: Умоляю / лиц, знающих местопребывание. / Ушел из дому т. Бендер, лет 25—30. Одет в зеленый костюм, желтые ботинки и голубой жилет. Брюнет. / Указавш. прошу сообщ. за приличн. вознагражд. Ул. Плеханова, 15, Грицацуевой.
-en: 
+en: I implore / persons knowing the whereabouts. / {Com.|т. — товарищ} Bender has left home, aged 25–30. Dressed in green suit, yellow boots and light-blue waistcoat. {Dark-haired|«брюнет» — темноволосый мужчина (brunette по-английски — обычно о женщине)}. / {Informant|«указавш.» — указавший, тот, кто сообщит} {pls.|«прошу» — please (сокращено, как в газетных объявлениях)} {commun.|«сообщ.» — communicate, сообщить (сокращено)} for {decent remun.|«приличн. вознагражд.» — приличное вознаграждение (remuneration, сокращено)} 15 {Plekhanov St.|ул. Плеханова (St. — Street, улица)}, Gritsatsuyeva.
 
 # крылатая фраза (кусок строки)
 ru: Это ваш сын?
-en: 
+en: Is he your son?
 
 # говорит: В конторе
 ru: — Это ваш сын? — участливо осведомились в конторе.
-en: 
+en: ‘Is he your son?’ they enquired sympathetically at the office.
 
 # выбор игрока
 ru: — Муж он мне!
-en: 
+en: ‘He’s my husband!’
 
 # крылатая фраза (кусок строки)
 ru: Муж он мне!
-en: 
+en: He’s my husband!
 
 # выбор игрока
 ru: Не признаваться
-en: 
+en: Don’t admit it
 
 # дописано для игры (не из романа)
 ru: Вдова хотела было промолчать, но сердце не стерпело.
-en: 
+en: The widow meant to say nothing, but her heart could not bear it.
 
 # говорит: Вдова Грицацуева
 ru: — Муж он мне! — ответила страдалица, закрывая лицо платком.
-en: 
+en: ‘He’s my husband!’ answered the sufferer, covering her face with a handkerchief.
 
 # говорит: В конторе
 ru: — Ах, муж!
-en: 
+en: ‘Oh, a husband!’
 
 # говорит: Вдова Грицацуева
 ru: — Законный. А что?
-en: 
+en: ‘Lawfully wedded. What of it?’
 
 # говорит: В конторе
 ru: — Да ничего. Вы бы в милицию все-таки обратились.
-en: 
+en: ‘Oh, nothing. Only you really ought to go to the militia {all the same|всё-таки}.’
 
 ru: Вдова испугалась.
-en: 
+en: The widow took fright.
 
 ru: Милиции она страшилась.
-en: 
+en: She dreaded the militia.
 
 # выбор игрока
 ru: Уйти от греха подальше
-en: 
+en: {Keep out of harm’s way|уйти от греха подальше}
 
 # выбор игрока
 ru: Спросить, где милиция
-en: 
+en: Ask where the militia is
 
 # дописано для игры (не из романа)
 ru: Вдова открыла было рот, чтобы спросить про милицию, но слова застряли у нее в горле.
-en: 
+en: The widow opened her mouth to ask about the militia, but the words stuck in her throat.
 
 ru: Провожаемая странными взглядами, вдова ушла.
-en: 
+en: Followed by strange looks, the widow left.
 
 # предмет для осмотра
 ru: Три номера газеты
-en: 
+en: Three issues of the newspaper
 
 ru: Троекратно прозвучал призыв со страниц «Старгородской правды».
-en: 
+en: Three times the appeal {rang out|прозвучал (ring out — раздаться, прозвучать)} from the pages of ‘The Stargorod Truth’.
 
 ru: Но молчала великая страна.
-en: 
+en: But the great country was silent.
 
 ru: Не нашлось лиц, знающих местопребывание брюнета в желтых ботинках.
-en: 
+en: No persons were found who knew the whereabouts of the {dark-haired|«брюнет» — темноволосый} man in yellow boots.
 
 ru: Никто не являлся за приличным вознаграждением.
-en: 
+en: Nobody {turned up|являлся (turn up — появиться, явиться)} for the decent reward.
 
 # заголовок записи в книжке
 ru: Соседки вдовы
-en: 
+en: The widow’s neighbours
 
 ru: Соседки судачили.
-en: 
+en: The neighbours gossiped.
 
 ru: Чело вдовы омрачалось с каждым днем все больше.
-en: 
+en: The widow’s brow grew darker with every passing day.
 
 ru: И странное дело: муж мелькнул, как ракета, утащив с собой в черное небо хороший стул и семейное ситечко,
-en: 
+en: And, strange to say, her husband had flashed past like a rocket, {carrying off|утащив (carry off — унести, утащить)} with him into the black sky a good chair and the family tea strainer,
 
 ru: а вдова все любила его.
-en: 
+en: and yet the widow still loved him.
 
 # крылатая фраза (кусок строки)
 ru: Кто может понять сердце женщины, особенно вдовой?
-en: 
+en: Who can understand a woman’s heart — especially a widow’s?
 
 # подпись места · заголовок записи в книжке
 ru: Старгородский трамвай
-en: 
+en: The Stargorod tram
 
 # дата и время
 ru: Старгород · утро
 en: Stargorod · morning
 
 ru: К трамваю в Старгороде уже привыкли и садились в него безбоязненно.
-en: 
+en: In Stargorod they had already {grown used to|привыкли к (grow used to — привыкнуть)} the tram and boarded it without fear.
 
 # крылатая фраза (кусок строки)
 ru: Местов нет
-en: 
+en: {Ain’t no seats|«местов нет» — неграмотно (надо «мест нет»); ain’t — просторечное «нет, не»; правильно: There are no seats}
 
 ru: Кондуктора кричали свежими голосами: «Местов нет»,
-en: 
+en: The conductors shouted in fresh voices: ‘{Ain’t no seats|«местов нет» — неграмотно (надо «мест нет»); ain’t — просторечное «нет, не»; правильно: There are no seats}’,
 
 ru: и все шло так, будто трамвай заведен в городе еще при Владимире Красное Солнышко.
-en: 
+en: and everything {went on|шло (go on — продолжаться, идти своим чередом)} as though the tram had been running in the town ever since the days of {Vladimir the Fair Sun|Владимир Красное Солнышко — киевский князь Владимир (X–XI вв.), как его зовут былины}.
 
 # выбор игрока
 ru: Сесть с передней площадки
-en: 
+en: {Board|сесть (board — садиться в трамвай, поезд)} by the front platform
 
 # выбор игрока
 ru: Сесть, как все, с задней
-en: 
+en: {Board|сесть (board — садиться в трамвай, поезд)} at the back, like everyone else
 
 # дописано для игры (не из романа)
 ru: Виктор Михайлович сунулся было к задней площадке, но оттуда закричали, что мест нет.
-en: 
+en: Viktor Mikhailovich tried the rear platform, but people there shouted that there were no seats.
 
 # заголовок записи в книжке
 ru: Виктор Михайлович Полесов
 en: Viktor Mikhailovich Polesov
 
 ru: Инвалиды всех групп, женщины с детьми и Виктор Михайлович Полесов садились в вагоны с передней площадки.
-en: 
+en: {Invalids of all groups|«инвалиды всех групп»: в СССР инвалидов делили на группы — первую, вторую, третью}, women with children and Viktor Mikhailovich Polesov boarded the tramcars by the front platform.
 
 ru: На крик: «Получите билеты!» —
-en: 
+en: To the cry of ‘{Fares, please|«Получите билеты!» — оклик кондуктора: платите за проезд (fare — плата за проезд)}!’ —
 
 # выбор игрока
 ru: — Годовой!
-en: 
+en: ‘{Annual|«годовой» — проездной билет на целый год}!’
 
 # крылатая фраза (кусок строки)
 ru: Годовой
-en: 
+en: {Annual|«годовой» — проездной билет на целый год}
 
 # выбор игрока
 ru: Купить билет
-en: 
+en: Buy a ticket
 
 # дописано для игры (не из романа)
 ru: Виктор Михайлович полез было в карман за медью, но вовремя вспомнил о своем достоинстве.
-en: 
+en: Viktor Mikhailovich reached into his pocket for coppers, but remembered his dignity just in time.
 
 ru: Полесов важно говорил: «Годовой» — и оставался рядом с вагоновожатым.
-en: 
+en: Polesov would say {with an air of importance|важно, с важным видом (air — тут: вид)}, ‘{Annual|«годовой» — проездной билет на целый год}’ — and stay beside the tram driver.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: «Годовой» билет
-en: 
+en: The ‘annual’ ticket
 
 ru: Годового билета у него не было и не могло быть.
-en: 
+en: He had no annual ticket, nor could he possibly have had one.
 
 ru: Пребывание Воробьянинова и великого комбинатора оставило в городе глубокий след.
-en: 
+en: The sojourn of Vorobyaninov and the great schemer had {left a deep mark on|оставило глубокий след в (mark — знак; след)} the town.
 
 # заголовок записи в книжке
 ru: «Союз меча и орала»
 en: ‘The Union of Sword and Plough’
 
 ru: Заговорщики тщательно хранили доверенную им тайну.
-en: 
+en: The conspirators carefully kept the secret entrusted to them.
 
 ru: Молчал даже Виктор Михайлович, которого так и подмывало выложить волнующие его секреты первому встречному.
-en: 
+en: Even Viktor Mikhailovich {held his tongue|молчал (hold one’s tongue — держать язык за зубами)}, though he was {itching|его так и подмывало (be itching to — сгорать от желания)} to {blurt out|выложить, выболтать (blurt out — сболтнуть)} the secrets that so excited him to {the first person he met|первому встречному}.
 
 # выбор игрока
 ru: Крепиться
-en: 
+en: Hold firm
 
 # выбор игрока
 ru: Выложить секреты вагоновожатому
-en: 
+en: {Blurt out|выложить, выболтать (blurt out — сболтнуть)} the secrets to the tram driver
 
 # дописано для игры (не из романа)
 ru: Виктор Михайлович уже наклонился было к уху вагоновожатого…
-en: 
+en: Viktor Mikhailovich had already leaned towards the tram driver’s ear…
 
 ru: Однако, вспоминая могучие плечи Остапа, Полесов крепился.
-en: 
+en: However, remembering Ostap’s mighty shoulders, Polesov held firm.
 
 # подпись места
 ru: Квартира гадалки
@@ -313,123 +313,123 @@ ru: Старгород · вечер
 en: Stargorod · evening
 
 ru: Душу он отводил только в разговорах с гадалкой.
-en: 
+en: He {relieved his feelings|отводил душу (relieve one’s feelings — отвести душу)} only in conversations with the {fortune-teller|гадалка}.
 
 # говорит: Полесов
 ru: — А как вы думаете, Елена Станиславовна, — говорил он, — чем объяснить отсутствие наших руководителей?
-en: 
+en: ‘And what do you think, Yelena Stanislavovna,’ he would say, ‘how are we to {account for|объяснить (account for — объяснять)} the absence of our leaders?’
 
 # заголовок записи в книжке
 ru: Елена Станиславовна Боур
 en: Yelena Stanislavovna Bour
 
 ru: Елену Станиславовну это тоже весьма интересовало, но она не имела никаких сведений.
-en: 
+en: Yelena Stanislavovna was also most interested in this, but she had no information whatsoever.
 
 # говорит: Полесов
 ru: — А не думаете ли вы, Елена Станиславовна, — продолжал неугомонный слесарь, — что они выполняют сейчас особое задание?
-en: 
+en: ‘And don’t you think, Yelena Stanislavovna,’ the irrepressible locksmith {went on|продолжал (go on — продолжать)}, ‘that they are {carrying out|выполняют (carry out — выполнять)} a special mission at this very moment?’
 
 ru: Гадалка была убеждена, что это именно так.
-en: 
+en: The {fortune-teller|гадалка} was convinced that this was precisely so.
 
 # предмет для осмотра
 ru: Попугай
-en: 
+en: Parrot
 
 # заголовок записи в книжке
 ru: Непорочно белый попугай
 en: An immaculately white parrot
 
 ru: Того же мнения придерживался, видно, и попугай в красных подштанниках.
-en: 
+en: The parrot in red drawers was evidently of the same opinion too.
 
 ru: Он смотрел на Полесова своим круглым разумным глазом, как бы говоря:
-en: 
+en: He looked at Polesov with his round, intelligent eye, as if to say:
 
 ru: «Дай семечек, и я тебе сейчас все расскажу. Виктор, ты будешь губернатором. Тебе будут подчинены все слесаря. А дворник дома № 5 так и останется дворником, возомнившим о себе хамом».
-en: 
+en: ‘Give me some sunflower seeds and I’ll tell you everything this minute. Viktor, you will be governor. All the locksmiths will be under you. And the caretaker of {No.|№ — номер} 5 will stay a caretaker — a boor who has got {too big for his boots|возомнивший о себе (too big for one’s boots — зазнавшийся)}.’
 
 # говорит: Полесов
 ru: — А не думаете ли вы, Елена Станиславовна, что нам нужно продолжать работу? Как-никак, нельзя сидеть сложа руки!
-en: 
+en: ‘And don’t you think, Yelena Stanislavovna, that we ought to {carry on|продолжать (carry on — продолжать)} the work? {After all|как-никак, в конце концов}, one can’t just {sit with folded hands|сидеть сложа руки (бездельничать)}!’
 
 ru: Гадалка согласилась и заметила:
-en: 
+en: The {fortune-teller|гадалка} agreed and remarked:
 
 # крылатая фраза (кусок строки)
 ru: А ведь Ипполит Матвеевич герой!
-en: 
+en: Why, Ippolit Matveyevich is a hero!
 
 # говорит: Елена Станиславовна
 ru: — А ведь Ипполит Матвеевич герой!
-en: 
+en: ‘Why, Ippolit Matveyevich is a hero!’
 
 # говорит: Полесов
 ru: — Герой, Елена Станиславовна! Ясно. А этот боевой офицер с ним? Деловой человек!
-en: 
+en: ‘A hero, Yelena Stanislavovna! Obviously. And that {fighting officer|боевой офицер} with him? A practical man!
 
 # говорит: Полесов
 ru: Как хотите, Елена Станиславовна, а дело так стоять не может. Решительно не может.
-en: 
+en: ‘Say what you like, Yelena Stanislavovna, but things cannot stand still like this. They decidedly cannot.’
 
 # выбор игрока
 ru: Начать действовать
-en: 
+en: Take action
 
 # выбор игрока
 ru: Сидеть сложа руки, как велел Остап
-en: 
+en: {Sit with folded hands|сидеть сложа руки (бездельничать)}, as Ostap told you
 
 # дописано для игры (не из романа)
 ru: Виктор Михайлович посидел было сложа руки, но хватило его ненадолго.
-en: 
+en: Viktor Mikhailovich {sat with folded hands|посидел сложа руки (бездельничал)} for a while, but not for long.
 
 # крылатая фраза (кусок строки)
 ru: И Полесов начал действовать.
-en: 
+en: And Polesov began to act.
 
 ru: Он делал регулярные визиты всем членам тайного общества «Меча и орала»,
-en: 
+en: He {paid regular visits|делал регулярные визиты (pay a visit — нанести визит)} to all the members of the secret society of the ‘Sword and Plough’,
 
 # заголовок записи в книжке
 ru: Кислярский
 en: Kislyarsky
 
 ru: особенно допекая осторожного владельца «Одесской бубличной артели — «Московские баранки», гражданина Кислярского.
-en: 
+en: especially pestering the cautious owner of the ‘Odessa Bagel Artel — “Moscow {Bread Rings|баранки — сухие хлебные кольца}”’, Citizen Kislyarsky.
 
 ru: При виде Полесова Кислярский чернел.
-en: 
+en: At the sight of Polesov, Kislyarsky would {turn black|чернел (лицом — от досады и страха)}.
 
 ru: А слова о необходимости действовать доводили боязливого бараночника до умоисступления.
-en: 
+en: And talk of the need to act {drove|доводили (drive — тут: доводить до какого-то состояния)} the timorous bagel merchant {to distraction|до умоисступления (drive to distraction — доводить до исступления)}.
 
 # дата и время
 ru: Старгород · конец недели · вечер
-en: 
+en: Stargorod · end of the week · evening
 
 ru: К концу недели все собрались у Елены Станиславовны в комнате с попугаем.
-en: 
+en: By the end of the week they had all gathered at Yelena Stanislavovna’s, in the room with the parrot.
 
 ru: Полесов кипел.
-en: 
+en: Polesov was seething.
 
 # крылатая фраза (кусок строки)
 ru: Ты, Виктор, не болбочи
-en: 
+en: Don’t you {jabber|«болбочи» (простонар.) — болтай, бормочи без толку}, Viktor
 
 # говорит: Дядьев
 ru: — Ты, Виктор, не болбочи, — говорил ему рассудительный Дядьев, — чего ты целыми днями по городу носишься?
-en: 
+en: ‘Don’t you {jabber|«болбочи» (простонар.) — болтай, бормочи без толку}, Viktor,’ the judicious Dyadyev was telling him. ‘What are you {dashing about|носишься (dash about — метаться, носиться)} the town all day long for?’
 
 # крылатая фраза (кусок строки)
 ru: Надо действовать!
-en: 
+en: We must act!
 
 # говорит: Полесов
 ru: — Надо действовать! — кричал Полесов.
-en: 
+en: ‘We must act!’ Polesov was shouting.
 
 # заголовок записи в книжке
 ru: Дядьев, владелец «Быстроупака»
@@ -437,778 +437,778 @@ en: Dyadyev, owner of ‘Quickpack’
 
 # говорит: Дядьев
 ru: — Действовать надо, а вот кричать совершенно не надо. Я, господа, вот как себе все это представляю. Раз Ипполит Матвеевич сказал — дело святое.
-en: 
+en: ‘Act we must, but there is absolutely no need to shout. This, gentlemen, is how I {picture|представляю (picture — картина; тут: представлять себе)} it all. Since Ippolit Matveyevich has said so, the cause is sacred.
 
 # говорит: Дядьев
 ru: И, надо полагать, ждать нам осталось недолго. Как все это будет происходить, нам и знать не надо: на то военные люди есть.
-en: 
+en: ‘And, one must suppose, we shall not have long to wait. How it will all {come about|произойдёт (come about — случиться, произойти)} we need not even know: that is what military men are for.
 
 # говорит: Дядьев
 ru: А мы часть гражданская — представители городской интеллигенции и купечества. Нам что важно? Быть готовыми.
-en: 
+en: ‘We, {on the other hand|а мы (on the other hand — с другой стороны)}, are the civilian section — representatives of the town’s intelligentsia and merchant class. What matters to us? Being ready.
 
 # говорит: Дядьев
 ru: Есть у нас что-нибудь? Центр у нас есть? Нету. Кто станет во главе города? Никого нет. А это, господа, самое главное.
-en: 
+en: ‘Have we got anything? Have we got a centre? No, we haven’t. Who will stand at the head of the town? Nobody. And that, gentlemen, is the most important thing of all.
 
 # говорит: Дядьев
 ru: Англичане, господа, с большевиками, кажется, больше церемониться не будут. Это нам первый признак. Все переменится, господа, и очень быстро. Уверяю вас.
-en: 
+en: ‘The English, gentlemen, will no longer {stand on ceremony|церемониться} with the Bolsheviks, it seems. That is the first sign for us. Everything will change, gentlemen, and very quickly. I assure you.’
 
 # говорит: Чарушников
 ru: — Ну, в этом мы и не сомневаемся, — сказал Чарушников, надуваясь.
-en: 
+en: ‘Well, of that we have no doubt,’ said Charushnikov, {puffing himself up|надуваясь (puff up — раздуваться; важничать)}.
 
 # говорит: Дядьев
 ru: — И прекрасно, что не сомневаетесь. Как ваше мнение, господин Кислярский? И ваше, молодые люди?
-en: 
+en: ‘And it is splendid that you have none. What is your opinion, Mr Kislyarsky? And yours, young men?’
 
 # заголовок записи в книжке
 ru: Никеша и Владя
 en: Nikesha and Vladya
 
 ru: Никеша и Владя всем своим видом выразили уверенность в быстрой перемене.
-en: 
+en: {With their whole air|всем своим видом (air — тут: вид)} Nikesha and Vladya expressed their confidence in a speedy change.
 
 ru: А Кислярский, понявший со слов главы торговой фирмы «Быстроупак», что ему не придется принимать непосредственного участия в вооруженных столкновениях, обрадованно поддакнул.
-en: 
+en: And Kislyarsky, who {had gathered|понял (gather — тут: заключить, понять)} from the words of the head of the trading firm ‘Quickpack’ that he would not have to take any direct part in armed clashes, {chimed in|поддакнул (chime in — подхватить, поддакнуть)} gladly.
 
 # говорит: Полесов
 ru: — Что же нам сейчас делать? — нетерпеливо спросил Виктор Михайлович.
-en: 
+en: ‘Then what are we to do now?’ Viktor Mikhailovich asked impatiently.
 
 # говорит: Дядьев
 ru: — Погодите, — сказал Дядьев, — берите пример со спутника господина Воробьянинова. Какая ловкость! Какая осторожность!
-en: 
+en: ‘Wait,’ said Dyadyev, ‘follow the example of Mr Vorobyaninov’s companion. What dexterity! What caution!
 
 # говорит: Дядьев
 ru: Вы заметили, как он быстро перевел дело на помощь беспризорным? Так нужно действовать и нам. Мы только помогаем детям.
-en: 
+en: ‘Did you notice how quickly he switched the whole business over to aid for street urchins? That is how we too must act. We are only helping the children.
 
 # крылатая фраза (кусок строки)
 ru: Итак, господа, наметим кандидатуры!
-en: 
+en: ‘And so, gentlemen, let us nominate our candidates!’
 
 # говорит: Никеша и Владя
 ru: — Ипполита Матвеевича Воробьянинова мы предлагаем в предводители дворянства! — воскликнули молодые люди Никеша и Владя.
-en: 
+en: ‘We propose Ippolit Matveyevich Vorobyaninov for Marshal of the Nobility!’ exclaimed the young men, Nikesha and Vladya.
 
 ru: Чарушников снисходительно закашлялся.
-en: 
+en: Charushnikov gave a condescending cough.
 
 # говорит: Чарушников
 ru: — Куда там! Он не меньше чем министром будет. А то и выше подымай — в диктаторы!
-en: 
+en: ‘{Marshal, indeed|«куда там!» — какой там предводитель! (indeed — тут с насмешкой: «как бы не так»)}! He will be nothing less than a minister. Or go higher still — make him dictator!’
 
 # говорит: Дядьев
 ru: — Да что вы, господа, — сказал Дядьев, — предводитель — дело десятое! О губернаторе нам надо думать, а не о предводителе. Давайте начнем с губернатора. Я думаю…
-en: 
+en: ‘{Come now|да что вы, полноте}, gentlemen,’ said Dyadyev, ‘the Marshal is {neither here nor there|дело десятое (ни то ни сё, неважно)}! It is the governor we must think about, not the Marshal. Let us begin with the governor. I think…’
 
 # говорит: Полесов
 ru: — Господина Дядьева! — восторженно закричал Полесов. — Кому же еще взять бразды над всей губернией?
-en: 
+en: ‘Mr Dyadyev!’ Polesov shouted rapturously. ‘Who else should {take the reins|взять бразды (правления)} of the whole province?’
 
 # говорит: Дядьев
 ru: — Я очень польщен доверием… — начал Дядьев.
-en: 
+en: ‘I am deeply flattered by your confidence…’ Dyadyev began.
 
 # заголовок записи в книжке
 ru: Максим Петрович Чарушников
 en: Maxim Petrovich Charushnikov
 
 ru: Но тут выступил внезапно покрасневший Чарушников.
-en: 
+en: But at this point Charushnikov, who had suddenly turned red, {spoke up|выступил (speak up — заговорить, высказаться)}.
 
 # выбор игрока
 ru: Провентилировать вопрос
-en: 
+en: {Ventilate|«провентилировать» — обсудить, «проветрить» вопрос (ventilate — и «проветривать», и «обсуждать»)} the question
 
 # выбор игрока
 ru: Уступить губернию Дядьеву
-en: 
+en: Yield the province to Dyadyev
 
 # дописано для игры (не из романа)
 ru: Чарушников хотел было уступить, но опыт бывшего гласного взял свое.
-en: 
+en: Charushnikov was about to yield, but his experience as a former {member of the town Duma|«гласный городской думы» — выборный член городского собрания до революции} prevailed.
 
 # крылатая фраза (кусок строки)
 ru: следовало бы провентилировать
-en: 
+en: ought to be {ventilated|«провентилировать» — обсудить, «проветрить» вопрос (ventilate — и «проветривать», и «обсуждать»)}
 
 # говорит: Чарушников
 ru: — Этот вопрос, господа, — сказал он с надсадой в голосе, — следовало бы провентилировать.
-en: 
+en: ‘This question, gentlemen,’ he said with a strain in his voice, ‘ought to be {ventilated|«провентилировать» — обсудить, «проветрить» вопрос (ventilate — и «проветривать», и «обсуждать»)}.’
 
 ru: На Дядьева он старался не смотреть.
-en: 
+en: He tried not to look at Dyadyev.
 
 # предмет для осмотра
 ru: Сапоги
-en: 
+en: Boots
 
 # заголовок записи в книжке
 ru: Сапоги в стружках
-en: 
+en: Boots covered in shavings
 
 ru: Владелец «Быстроупака» гордо рассматривал свои сапоги, на которые налипли деревянные стружки.
-en: 
+en: The owner of ‘Quickpack’ was proudly examining his boots, to which wood shavings had stuck.
 
 # говорит: Дядьев
 ru: — Я не возражаю, — вымолвил он, — давайте пробаллотируем. Закрытым голосованием или открытым?
-en: 
+en: ‘I have no objection,’ he uttered, ‘let us {put it to the ballot|пробаллотируем (put to the ballot — поставить на голосование)}. A secret vote or an open one?’
 
 # выбор игрока
 ru: По-европейски — закрыто
-en: 
+en: European style — in secret
 
 # выбор игрока
 ru: Открыто, по-советски
-en: 
+en: Openly, Soviet style
 
 # дописано для игры (не из романа)
 ru: Чарушников открыл было рот, чтобы сказать «открыто», но вовремя спохватился.
-en: 
+en: Charushnikov opened his mouth to say ‘openly’, but {caught himself|спохватился (catch oneself — спохватиться)} in time.
 
 # крылатая фраза (кусок строки)
 ru: давайте голосовать по-честному, по-европейски — закрыто
-en: 
+en: let us vote honestly, European style — in secret
 
 # говорит: Чарушников
 ru: — Нам по-советскому не надо, — обиженно сказал Чарушников, — давайте голосовать по-честному, по-европейски — закрыто.
-en: 
+en: ‘We don’t want it Soviet style,’ said Charushnikov in an offended tone, ‘let us vote honestly, European style — in secret.’
 
 ru: Голосовали бумажками.
-en: 
+en: They voted with slips of paper.
 
 # выбор игрока
 ru: Подать голос за себя самого
-en: 
+en: Vote for yourself
 
 # выбор игрока
 ru: Подать голос за Дядьева
-en: 
+en: Vote for Dyadyev
 
 # дописано для игры (не из романа)
 ru: Чарушников занес было карандаш над фамилией Дядьева, но рука не поднялась.
-en: 
+en: Charushnikov poised his pencil to write Dyadyev’s name, but his hand would not do it.
 
 # выбор игрока
 ru: Воздержаться
-en: 
+en: Abstain
 
 # дописано для игры (не из романа)
 ru: Кислярский вывел было фамилию Дядьева, но тут же ее зачеркнул: кто знает, кто будет губернатором?
-en: 
+en: Kislyarsky wrote out Dyadyev’s name, but immediately {crossed it out|зачеркнул (cross out — зачеркнуть)}: who knows who will be governor?
 
 ru: За Дядьева было подано четыре записки. За Чарушникова — две.
-en: 
+en: Four slips {were cast|были поданы (cast a vote — подать голос)} for Dyadyev. Two for Charushnikov.
 
 ru: Кто-то воздержался.
-en: 
+en: Someone abstained.
 
 ru: По лицу Кислярского было видно, что это он.
-en: 
+en: It was plain from Kislyarsky’s face that it was he.
 
 ru: Ему не хотелось портить отношений с будущим губернатором, кто бы он ни был.
-en: 
+en: He did not want to spoil relations with the future governor, whoever he might be.
 
 ru: Когда трепещущий Полесов огласил результаты честной европейской баллотировки, в комнате воцарилось тягостное молчание.
-en: 
+en: When the quivering Polesov announced the results of the honest European ballot, a painful silence {descended on|воцарилось в (descend — спускаться; опускаться)} the room.
 
 ru: На Чарушникова старались не смотреть.
-en: 
+en: They tried not to look at Charushnikov.
 
 ru: Неудачливый кандидат в губернаторы сидел как оплеванный.
-en: 
+en: The unsuccessful candidate for governor sat there as though he had been {spat upon|оплёван (spit upon — оплевать)}.
 
 ru: Елене Станиславовне было очень его жалко. Это она голосовала за него.
-en: 
+en: Yelena Stanislavovna {felt very sorry for|было очень жалко (feel sorry for — жалеть)} him. It was she who had voted for him.
 
 ru: Другой голос Чарушников, искушенный в избирательных делах, подал за себя сам.
-en: 
+en: Charushnikov, seasoned in electoral affairs, {had cast|подал (cast a vote — подать голос)} the other vote for himself.
 
 ru: Добрая Елена Станиславовна тут же сказала:
-en: 
+en: The kind Yelena Stanislavovna said at once:
 
 # выбор игрока
 ru: Предложить его в городские головы
-en: 
+en: Propose him for mayor
 
 # выбор игрока
 ru: Промолчать
-en: 
+en: Say nothing
 
 # дописано для игры (не из романа)
 ru: Елена Станиславовна хотела было промолчать, но доброе сердце не позволило.
-en: 
+en: Yelena Stanislavovna meant to say nothing, but her kind heart would not allow it.
 
 # говорит: Елена Станиславовна
 ru: — А городским головой я предлагаю выбрать все-таки мосье Чарушникова.
-en: 
+en: ‘And for mayor I propose that we elect, {all the same|всё-таки}, {Monsieur|«мосье» (франц. monsieur) — господин} Charushnikov.’
 
 # крылатая фраза (кусок строки)
 ru: Не все-таки, а именно его и никого другого.
-en: 
+en: Not ‘{all the same|всё-таки}’, but precisely him and nobody else.
 
 # говорит: Дядьев
 ru: — Почему же — все-таки? — проговорил великодушный губернатор. — Не все-таки, а именно его и никого другого. Общественная деятельность господина Чарушникова нам хорошо известна.
-en: 
+en: ‘Why “{all the same|всё-таки}”?’ said the magnanimous governor. ‘Not “{all the same|всё-таки}”, but precisely him and nobody else. Mr Charushnikov’s public activities are well known to us.’
 
 ru: — Просим, просим! — закричали все.
-en: 
+en: ‘{Hear, hear|«Просим, просим!» — возгласы одобрения (так одобряют речь и в британском парламенте)}!’ everyone shouted.
 
 # говорит: Дядьев
 ru: — Так считать избрание утвержденным?
-en: 
+en: ‘So shall we consider the election confirmed?’
 
 ru: Оплеванный Чарушников ожил и даже запротестовал:
-en: 
+en: Charushnikov, so lately {spat upon|оплёван (spit upon — оплевать)}, revived and even protested:
 
 # выбор игрока
 ru: Потребовать баллотировки
-en: 
+en: Demand a ballot
 
 # выбор игрока
 ru: Считать избрание утвержденным
-en: 
+en: Consider the election confirmed
 
 # дописано для игры (не из романа)
 ru: Чарушников кивнул было, но избирательный опыт заговорил в нем снова.
-en: 
+en: Charushnikov began to nod, but his electoral experience {spoke up|заговорил (speak up — заговорить, подать голос)} in him once more.
 
 # говорит: Чарушников
 ru: — Нет, нет, господа, я прошу пробаллотировать. Городского голову даже скорее нужно баллотировать, чем губернатора.
-en: 
+en: ‘No, no, gentlemen, I ask you to {put it to the ballot|пробаллотировать (put to the ballot — поставить на голосование)}. A mayor needs balloting even more than a governor does.
 
 # говорит: Чарушников
 ru: Если уж, господа, вы хотите оказать мне доверие, то, пожалуйста, очень прошу вас, пробаллотируйте!
-en: 
+en: ‘If you really wish to {place your trust in|оказать доверие} me, gentlemen, then please, I earnestly beg you, {put it to the ballot|пробаллотируйте (put to the ballot — поставить на голосование)}!’
 
 # предмет для осмотра
 ru: Сахарница
-en: 
+en: Sugar bowl
 
 # заголовок записи в книжке
 ru: Пустая сахарница
-en: 
+en: The empty sugar bowl
 
 # крылатая фраза (кусок строки)
 ru: В пустую сахарницу посыпались бумажки.
-en: 
+en: Slips of paper showered into the empty sugar bowl.
 
 # говорит: Полесов
 ru: — Шесть голосов — за, — сказал Полесов, — и один воздержался.
-en: 
+en: ‘Six votes in favour,’ said Polesov, ‘and one abstained.’
 
 # говорит: Кислярский
 ru: — Поздравляю вас, господин голова! — сказал Кислярский, по лицу которого было видно, что воздержался он и на этот раз. — Поздравляю вас!
-en: 
+en: ‘I congratulate you, Mr Mayor!’ said Kislyarsky, whose face made it plain that this time too he had abstained. ‘I congratulate you!’
 
 ru: Чарушников расцвел.
-en: 
+en: Charushnikov blossomed.
 
 # говорит: Чарушников
 ru: — Остается освежиться, ваше превосходительство, — сказал он Дядьеву. — Слетай-ка, Полесов, в «Октябрь». Деньги есть?
-en: 
+en: ‘All that remains is to refresh ourselves, Your Excellency,’ he said to Dyadyev. ‘{Nip over|слетай-ка (nip — сбегать, сгонять; разг.)} to the “{October|«Октябрь» — магазин, куда Полесова посылают за водкой}”, Polesov. Got any money?’
 
 # выбор игрока
 ru: Сделать таинственный жест
-en: 
+en: Make a mysterious gesture
 
 # выбор игрока
 ru: Признаться, что денег нет
-en: 
+en: Admit you have no money
 
 # дописано для игры (не из романа)
 ru: Виктор Михайлович хотел было признаться, но гордость слесаря-аристократа не позволила.
-en: 
+en: Viktor Mikhailovich was about to confess, but the pride of the aristocratic locksmith would not allow it.
 
 ru: Полесов сделал рукой таинственный жест
-en: 
+en: Polesov made a mysterious gesture with his hand
 
 ru: и убежал.
-en: 
+en: and {ran off|убежал (run off — убежать)}.
 
 ru: Выборы на время прервали и продолжали их уже за ужином.
-en: 
+en: The elections were {broken off|прерваны (break off — прервать)} for a while and continued {over supper|за ужином}.
 
 # заголовок записи в книжке
 ru: Распопов
-en: 
+en: Raspopov
 
 ru: Попечителем учебного округа наметили бывшего директора дворянской гимназии, ныне букиниста, Распопова. Его очень хвалили.
-en: 
+en: For {curator of the educational district|«попечитель учебного округа» — до революции начальник над гимназиями и училищами нескольких губерний} they {put forward|наметили, выдвинули (put forward — выдвинуть)} Raspopov, formerly headmaster of the {Gymnasium|гимназия (англ. gymnasium обычно — спортзал; британская «гимназия» — grammar school)} for the Nobility, now a {second-hand bookseller|букинист}. He was highly praised.
 
 ru: Только Владя, выпивший три рюмки водки, вдруг запротестовал:
-en: 
+en: Only Vladya, who had drunk three glasses of vodka, suddenly protested:
 
 # выбор игрока
 ru: Запротестовать
-en: 
+en: Protest
 
 # дописано для игры (не из романа)
 ru: Владя промолчал было, но третья рюмка развязала ему язык.
-en: 
+en: Vladya kept quiet at first, but the third glass {loosened his tongue|развязала ему язык}.
 
 # говорит: Владя
 ru: — Его нельзя выбирать. Он мне на выпускном экзамене двойку по логике поставил.
-en: 
+en: ‘He can’t be elected. He gave me a {two|«двойка» — плохая отметка (по пятибалльной системе)} in logic in my final examination.’
 
 ru: На Владю набросились.
-en: 
+en: They {fell upon|набросились на (fall upon — наброситься)} Vladya.
 
 # крылатая фраза (кусок строки)
 ru: нельзя помышлять о собственном благе! Подумайте об отечестве.
-en: 
+en: one must not think of one’s own good! Think of the fatherland.
 
 ru: — В такой решительный час, — закричали ему, — нельзя помышлять о собственном благе! Подумайте об отечестве.
-en: 
+en: ‘At such a decisive hour,’ they shouted at him, ‘one must not think of one’s own good! Think of the fatherland.’
 
 ru: Владю так быстро сагитировали, что даже он сам голосовал за своего мучителя.
-en: 
+en: Vladya was {talked round|сагитирован, уговорён (talk round — переубедить)} so quickly that he even voted for his tormentor himself.
 
 ru: Распопов был избран всеми голосами при одном воздержавшемся.
-en: 
+en: Raspopov was elected by all the votes, with one abstention.
 
 ru: Кислярскому предложили пост председателя биржевого комитета. Он против этого не возражал, но при голосовании на всякий случай воздержался.
-en: 
+en: Kislyarsky was offered the post of chairman of the {Exchange Committee|«биржевой комитет» — выборный совет купцов при товарной бирже}. He had no objection to this, but when it came to the vote he abstained, {just in case|на всякий случай}.
 
 # заголовок записи в книжке
 ru: Губерния по местам
-en: 
+en: The province, post by post
 
 ru: Перебирая знакомых и родственников, выбрали: полицмейстера, заведующего пробирной палатой, акцизного, податного и фабричного инспектора;
-en: 
+en: {Going through|перебирая (go through — перебирать, просматривать)} their acquaintances and relatives, they elected: a police chief, a head of the {Assay Office|«пробирная палата» — казённое учреждение, проверявшее и клеймившее золото и серебро}, and the excise, revenue and factory inspectors;
 
 ru: заполнили вакансии окружного прокурора, председателя, секретаря и членов суда;
-en: 
+en: filled the vacancies of district prosecutor and of president, secretary and members of the court;
 
 ru: наметили председателей земской и купеческой управы, попечительства о детях и, наконец, мещанской управы.
-en: 
+en: nominated chairmen of the {Zemstvo Board|«земская управа» — исполнительный орган земства, выборного местного самоуправления до революции} and the Merchants’ Board, of the Children’s Welfare Board and, finally, of the {Townspeople’s Board|«мещанская управа» — управа сословия мещан, мелких городских обывателей}.
 
 ru: Елену Станиславовну выбрали попечительницей обществ «Капля молока» и «Белый цветок».
-en: 
+en: Yelena Stanislavovna was elected patroness of the societies ‘{A Drop of Milk|«Капля молока» — общество, раздававшее молоко младенцам бедняков (по образцу французского Goutte de lait)}’ and ‘{The White Flower|«Белый цветок» — благотворительный сбор на борьбу с чахоткой: в этот день продавали белые ромашки}’.
 
 ru: Никешу и Владю назначили, за их молодостью, чиновниками для особых поручений при губернаторе.
-en: 
+en: Nikesha and Vladya, {on account of|по причине, ввиду (on account of — из-за)} their youth, were appointed {officials for special assignments|«чиновники для особых поручений» — чиновники, которым губернатор поручал отдельные важные дела} attached to the governor.
 
 # крылатая фраза (кусок строки)
 ru: Паз-звольте! — воскликнул вдруг Чарушников. — Губернатору целых два чиновника! А мне?
-en: 
+en: ‘{Ex-cuse me|«паз-звольте» — «позвольте!»: возмущённо, врастяжку}!’ Charushnikov suddenly exclaimed. ‘Two whole officials for the governor! And what about me?’
 
 # говорит: Чарушников
 ru: — Паз-звольте! — воскликнул вдруг Чарушников. — Губернатору целых два чиновника! А мне?
-en: 
+en: ‘{Ex-cuse me|«паз-звольте» — «позвольте!»: возмущённо, врастяжку}!’ Charushnikov suddenly exclaimed. ‘Two whole officials for the governor! And what about me?’
 
 # говорит: Дядьев
 ru: — Городскому голове, — мягко сказал губернатор, — чиновников для особых поручений не полагается по штату.
-en: 
+en: ‘A mayor,’ the governor said gently, ‘is not entitled to officials for special assignments under the staff regulations.’
 
 # говорит: Чарушников
 ru: — Ну, тогда секретаря.
-en: 
+en: ‘Well, a secretary, then.’
 
 ru: Дядьев согласился. Оживилась и Елена Станиславовна.
-en: 
+en: Dyadyev agreed. Yelena Stanislavovna {brightened up|оживилась (brighten up — оживиться, повеселеть)} too.
 
 # заголовок записи в книжке
 ru: Сын мадам Черкесовой
-en: 
+en: Madame Cherkesova’s son
 
 # говорит: Елена Станиславовна
 ru: — Нельзя ли, — сказала она, робея, — тут у меня есть один молодой человек, очень милый и воспитанный мальчик. Сын мадам Черкесовой…
-en: 
+en: ‘Would it be possible,’ she said timidly, ‘there is a young man I know, a very nice, {well-bred|воспитанный} boy. Madame Cherkesova’s son…
 
 # говорит: Елена Станиславовна
 ru: Очень, очень милый, очень способный… Он безработный сейчас. На бирже труда состоит. У него есть даже билет.
-en: 
+en: ‘Very, very nice, very capable… He is {out of work|без работы, безработный} at the moment. He is registered at the {labour exchange|биржа труда}. He even has a {card|«билет» — тут: учётная карточка с биржи труда}.
 
 # говорит: Елена Станиславовна
 ru: Его обещали на днях устроить в союз… Не сможете ли вы взять его к себе? Мать будет очень благодарна.
-en: 
+en: ‘They have promised to get him into the union {any day now|на днях, вот-вот}… Couldn’t you {take him on|взять его к себе (take on — брать на работу)}? His mother would be very grateful.’
 
 # говорит: Чарушников
 ru: — Пожалуй, можно будет, — милостиво сказал Чарушников, — как вы смотрите на это, господа? Ладно. В общем, я думаю, удастся.
-en: 
+en: ‘{I dare say|пожалуй (dare say — полагать, пожалуй)} it can be done,’ Charushnikov said graciously. ‘What do you say to that, gentlemen? Very well. {On the whole|в общем, в целом}, I think it can be managed.’
 
 # говорит: Дядьев
 ru: — Что ж, — заметил Дядьев, — кажется, в общих чертах… все? Все как будто?
-en: 
+en: ‘Well,’ remarked Dyadyev, ‘that seems to be, {in broad outline|в общих чертах}… everything? Everything, I think?’
 
 # крылатая фраза (кусок строки)
 ru: А я?
-en: 
+en: And what about me?
 
 # выбор игрока
 ru: Напомнить о себе
-en: 
+en: Remind them of yourself
 
 # выбор игрока
 ru: Уйти домой, не прощаясь
-en: 
+en: Go home without saying goodbye
 
 # дописано для игры (не из романа)
 ru: Виктор Михайлович взялся было за картуз, но обида пересилила.
-en: 
+en: Viktor Mikhailovich reached for his cap, but his sense of injury {got the upper hand|пересилила (get the upper hand — взять верх)}.
 
 # говорит: Полесов
 ru: — А я? — раздался вдруг тонкий, волнующийся голос.
-en: 
+en: ‘And what about me?’ a thin, agitated voice suddenly {rang out|раздался (ring out — раздаться, прозвучать)}.
 
 ru: Все обернулись.
-en: 
+en: Everyone turned round.
 
 ru: В углу, возле попугая, стоял вконец расстроенный Полесов. У Виктора Михайловича на черных веках закипали слезы.
-en: 
+en: In the corner, by the parrot, stood Polesov, utterly upset. Tears were {welling up|закипали (well up — навернуться, подступить)} on Viktor Mikhailovich’s black eyelids.
 
 ru: Всем стало очень совестно.
-en: 
+en: Everyone felt thoroughly ashamed.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Водка Полесова
-en: 
+en: Polesov’s vodka
 
 ru: Гости вспомнили вдруг, что пьют водку Полесова и что он вообще один из главных организаторов старгородского отделения «Меча и орала».
-en: 
+en: The guests suddenly remembered that they were drinking Polesov’s vodka and that he was, {after all|вообще-то, в конце концов}, one of the chief organisers of the Stargorod branch of the ‘Sword and Plough’.
 
 ru: Елена Станиславовна схватилась за виски и испуганно вскрикнула.
-en: 
+en: Yelena Stanislavovna clutched her temples and {cried out|вскрикнула (cry out — вскрикнуть)} in alarm.
 
 ru: — Виктор Михайлович! — застонали все. — Голубчик! Милый! Ну, как вам не стыдно? Ну, чего вы стали в углу? Идите сюда сейчас же!
-en: 
+en: ‘Viktor Mikhailovich!’ they all groaned. ‘My dear! Dear fellow! Really, aren’t you ashamed of yourself? Why are you standing in the corner? Come over here at once!’
 
 ru: Полесов приблизился. Он страдал. Он не ждал от товарищей по мечу и оралу такой черствости.
-en: 
+en: Polesov came closer. He was suffering. He had not expected such callousness from his comrades of the sword and plough.
 
 ru: Елена Станиславовна не вытерпела.
-en: 
+en: Yelena Stanislavovna could bear it no longer.
 
 # говорит: Елена Станиславовна
 ru: — Господа, — сказала она, — это ужасно! Как вы могли забыть дорогого всем нам Виктора Михайловича?
-en: 
+en: ‘Gentlemen,’ she said, ‘this is terrible! How could you forget Viktor Mikhailovich, who is so dear to us all?’
 
 ru: Она поднялась
-en: 
+en: She rose
 
 ru: и поцеловала слесаря-аристократа в закопченный лоб.
-en: 
+en: and kissed the aristocratic locksmith on his sooty forehead.
 
 # говорит: Елена Станиславовна
 ru: — Неужели же, господа, Виктор Михайлович не сможет быть достойным попечителем учебного округа или полицмейстером?
-en: 
+en: ‘Surely, gentlemen, Viktor Mikhailovich could be a worthy {curator of the educational district|попечитель учебного округа} or police chief?’
 
 # говорит: Дядьев
 ru: — А, Виктор Михайлович? — спросил губернатор. — Хотите быть попечителем?
-en: 
+en: ‘Well, Viktor Mikhailovich?’ asked the governor. ‘Would you like to be curator?’
 
 # говорит: Чарушников
 ru: — Ну, конечно же, он будет прекрасным, гуманным попечителем! — поддержал городской голова, глотая грибок и морщась.
-en: 
+en: ‘Why, of course he will be a splendid, humane curator!’ the mayor seconded, swallowing a little mushroom and wincing.
 
 # говорит: Полесов
 ru: — А Распо-опов? — обидчиво протянул Виктор Михайлович. — Вы же уже назначили Распопова?
-en: 
+en: ‘And {Raspo-opov|«Распо-опов» — Распопов, обиженно врастяжку}?’ Viktor Mikhailovich drawled in an injured tone. ‘You’ve already appointed Raspopov, haven’t you?’
 
 # говорит: Дядьев
 ru: — Да, в самом деле, куда девать Распопова?
-en: 
+en: ‘Yes, indeed, what are we to do with Raspopov?’
 
 # говорит: Чарушников
 ru: — В брандмейстеры, что ли?..
-en: 
+en: ‘Make him fire chief, perhaps?…’
 
 # говорит: Полесов
 ru: — В брандмейстеры? — заволновался вдруг Виктор Михайлович.
-en: 
+en: ‘Fire chief?’ Viktor Mikhailovich suddenly grew agitated.
 
 # заголовок записи в книжке
 ru: Пожар городского театра
-en: 
+en: The fire at the town theatre
 
 ru: Перед ним мгновенно возникли пожарные колесницы, блеск огней, звуки труб и барабанная дробь.
-en: 
+en: Before him there instantly arose fire chariots, the glare of fires, the sound of trumpets and the roll of drums.
 
 ru: Засверкали топоры, закачались факелы,
-en: 
+en: Axes flashed, torches swayed,
 
 ru: земля разверзлась,
-en: 
+en: the earth gaped open,
 
 ru: и вороные драконы понесли его на пожар городского театра.
-en: 
+en: and {raven-black|вороные (о масти коней: чёрные как ворон)} dragons bore him away to the fire at the town theatre.
 
 # выбор игрока
 ru: Брандмейстером!
-en: 
+en: Fire chief!
 
 # выбор игрока
 ru: Согласиться на попечителя
-en: 
+en: Agree to be curator
 
 # дописано для игры (не из романа)
 ru: Виктор Михайлович хотел было согласиться на попечителя, но вороные драконы несли его все дальше.
-en: 
+en: Viktor Mikhailovich was about to agree to be curator, but the {raven-black|вороные (о масти коней: чёрные как ворон)} dragons were carrying him further and further away.
 
 # крылатая фраза (кусок строки)
 ru: Я хочу быть брандмейстером!
-en: 
+en: I want to be fire chief!
 
 # говорит: Полесов
 ru: — Брандмейстером? Я хочу быть брандмейстером!
-en: 
+en: ‘Fire chief? I want to be fire chief!’
 
 # говорит: Дядьев
 ru: — Ну, вот и отлично! Поздравляю вас. Отныне вы брандмейстер.
-en: 
+en: ‘Well, that’s excellent! I congratulate you. From now on you are fire chief.’
 
 # крылатая фраза (кусок строки)
 ru: За процветание пожарной дружины!
-en: 
+en: To the prosperity of the fire brigade!
 
 # говорит: Кислярский
 ru: — За процветание пожарной дружины! — иронически сказал председатель биржевого комитета.
-en: 
+en: ‘To the prosperity of the fire brigade!’ said the chairman of the Exchange Committee ironically.
 
 ru: На Кислярского набросились все:
-en: 
+en: Everyone {fell upon|набросились на (fall upon — наброситься)} Kislyarsky:
 
 ru: — Вы всегда были левым! Знаем вас!
-en: 
+en: ‘You’ve always been a leftist! We know you!’
 
 # говорит: Кислярский
 ru: — Господа, какой же я левый?
-en: 
+en: ‘Gentlemen, what sort of leftist am I?’
 
 ru: — Знаем, знаем!..
-en: 
+en: ‘We know, we know!…’
 
 ru: — Левый!
-en: 
+en: ‘Leftist!’
 
 ru: — Все евреи левые.
-en: 
+en: ‘All Jews are leftists.’
 
 # говорит: Кислярский
 ru: — Но, ей-богу, господа, этих шуток я не понимаю.
-en: 
+en: ‘But {upon my word|ей-богу, честное слово}, gentlemen, I don’t understand these jokes.’
 
 ru: — Левый, левый, не скрывайте!
-en: 
+en: ‘Leftist, leftist, don’t try to hide it!’
 
 ru: — Ночью спит и видит во сне Милюкова!
-en: 
+en: ‘At night he sleeps and dreams of Milyukov!’
 
 ru: — Кадет! Кадет!
-en: 
+en: ‘Kadet! Kadet!’
 
 # говорит: Чарушников
 ru: — Кадеты Финляндию продали, — замычал вдруг Чарушников, — у японцев деньги брали! Армяшек разводили.
-en: 
+en: ‘The Kadets sold Finland,’ Charushnikov suddenly mooed, ‘they took money from the Japanese! They {bred Armenians|«армяшек разводили» — пренебрежительно: «армян расплодили»; Чарушников повторяет черносотенные попрёки кадетам}.’
 
 ru: Кислярский не вынес потока неосновательных обвинений.
-en: 
+en: Kislyarsky could not bear the torrent of groundless accusations.
 
 ru: Бледный, поблескивая глазками, председатель биржевого комитета ухватился за спинку стула и звенящим голосом сказал:
-en: 
+en: Pale, his little eyes glinting, the chairman of the Exchange Committee gripped the back of a chair and said in a ringing voice:
 
 # выбор игрока
 ru: — Я всегда был октябристом…
-en: 
+en: ‘I have always been an Octobrist…’
 
 # выбор игрока
 ru: Отшутиться
-en: 
+en: {Laugh it off|отшутиться (laugh off — отшутиться)}
 
 # дописано для игры (не из романа)
 ru: Кислярский попробовал было отшутиться, но шутки ему не давались.
-en: 
+en: Kislyarsky tried to {laugh it off|отшутиться (laugh off — отшутиться)}, but jokes did not come easily to him.
 
 # крылатая фраза (кусок строки)
 ru: Я всегда был октябристом и останусь им.
-en: 
+en: I have always been an Octobrist and I shall remain one.
 
 # говорит: Кислярский
 ru: — Я всегда был октябристом и останусь им.
-en: 
+en: ‘I have always been an Octobrist and I shall remain one.’
 
 # заголовок записи в книжке
 ru: Кто какой партии
-en: 
+en: Who belongs to which party
 
 ru: Стали разбираться в том, кто какой партии сочувствует.
-en: 
+en: They began to {sort out|разбираться (sort out — разобраться)} who sympathised with which party.
 
 # говорит: Чарушников
 ru: — Прежде всего, господа, демократия, — сказал Чарушников, — наше городское самоуправление должно быть демократичным. Но без кадетишек.
-en: 
+en: ‘Democracy {first and foremost|прежде всего}, gentlemen,’ said Charushnikov. ‘Our municipal {self-government|самоуправление} must be democratic. But none of your wretched Kadets.
 
 # говорит: Чарушников
 ru: Они нам довольно нагадили в семнадцатом году!
-en: 
+en: ‘They {did the dirty on us|нагадили нам (do the dirty on — подложить свинью; разг.)} quite enough in 1917!’
 
 # говорит: Дядьев
 ru: — Надеюсь, — ядовито заинтересовался губернатор, — среди нас нет так называемых социал-демократов?
-en: 
+en: ‘{I trust|надеюсь (trust — тут: надеяться, полагать)},’ the governor enquired with venomous interest, ‘there are no {so-called|так называемые} Social Democrats among us?’
 
 ru: Левее октябристов, которых на заседании представлял Кислярский, не было никого.
-en: 
+en: There was nobody further to the left than the Octobrists, whom Kislyarsky represented at the meeting.
 
 ru: Чарушников объявил себя «центром».
-en: 
+en: Charushnikov declared himself ‘the centre’.
 
 ru: На крайнем правом фланге стоял брандмейстер.
-en: 
+en: On the extreme right flank stood the fire chief.
 
 # крылатая фраза (кусок строки)
 ru: Он был настолько правым, что даже не знал, к какой партии принадлежит.
-en: 
+en: He was so far to the right that he did not even know which party he belonged to.
 
 # заголовок записи в книжке
 ru: Разговоры о войне
-en: 
+en: Talk of war
 
 ru: Заговорили о войне.
-en: 
+en: They began to talk of war.
 
 # говорит: Дядьев
 ru: — Не сегодня-завтра, — сказал Дядьев.
-en: 
+en: ‘{Any day now|не сегодня-завтра},’ said Dyadyev.
 
 # говорит: Чарушников
 ru: — Будет война, будет.
-en: 
+en: ‘There’ll be a war, there will.’
 
 # говорит: Дядьев
 ru: — Советую запастись кое-чем, пока не поздно.
-en: 
+en: ‘I advise you to {lay in|запастись (lay in — запасать впрок)} a few things before it’s too late.’
 
 # говорит: Кислярский
 ru: — Вы думаете? — встревожился Кислярский.
-en: 
+en: ‘Do you think so?’ said Kislyarsky in alarm.
 
 # говорит: Дядьев
 ru: — А вы как полагаете? Вы думаете, что во время войны можно будет что-нибудь достать? Сейчас же мука с рынка долой!
-en: 
+en: ‘And what do you suppose? Do you think it will be possible to {get hold of|достать (get hold of — раздобыть)} anything in wartime? Flour will be gone from the market at once!
 
 # говорит: Дядьев
 ru: Серебряные монетки — как сквозь землю, бумажечки пойдут всякие, почтовые марки, имеющие хождение наравне, и всякая такая штука.
-en: 
+en: ‘Silver coins will vanish {into thin air|как сквозь землю (провалились)}; all sorts of bits of paper will {go round|пойдут (в ходу)}, postage stamps {passing at par|«имеющие хождение наравне» — ходящие наравне с монетой: в Первую мировую в России выпускали марки-деньги}, and all that sort of thing.’
 
 # говорит: Чарушников
 ru: — Война — дело решенное.
-en: 
+en: ‘War is a {foregone conclusion|дело решённое (заранее известный исход)}.’
 
 # говорит: Дядьев
 ru: — Вы как знаете, — сказал Дядьев, — а я все свободные средства бросаю на закупку предметов первой необходимости.
-en: 
+en: ‘{Suit yourself|как знаете (поступайте как хотите)},’ said Dyadyev, ‘but I am putting all my spare funds into buying up {essentials|предметы первой необходимости}.’
 
 # говорит: Кислярский
 ru: — А ваши дела с мануфактурой?
-en: 
+en: ‘And your dealings in textiles?’
 
 # говорит: Дядьев
 ru: — Мануфактура сама собой, а мука и сахар своим порядком. Так что советую и вам. Советую настоятельно.
-en: 
+en: ‘Textiles are one thing, flour and sugar quite another. So I advise you to do the same. I strongly advise it.’
 
 ru: Полесов усмехнулся.
-en: 
+en: Polesov smirked.
 
 # говорит: Полесов
 ru: — Как же большевики будут воевать? Чем? Чем они будут воевать? Старыми винтовками? А воздушный флот?
-en: 
+en: ‘How are the Bolsheviks going to fight? With what? What will they fight with? Old rifles? And what about an air fleet?
 
 # говорит: Полесов
 ru: Мне один видный коммунист говорил, что у них — ну, как вы думаете, сколько аэропланов?
-en: 
+en: ‘A prominent Communist told me that they have — well, how many aeroplanes do you think?’
 
 # говорит: Никеша
 ru: — Штук двести!
-en: 
+en: ‘Two hundred or so!’
 
 # говорит: Полесов
 ru: — Двести? Не двести, а тридцать два! А у Франции восемьдесят тысяч боевых самолетов.
-en: 
+en: ‘Two hundred? Not two hundred, but thirty-two! Whereas France has eighty thousand military aeroplanes.’
 
 # крылатая фраза (кусок строки)
 ru: Довели большевики до ручки.
-en: 
+en: The Bolsheviks have {brought everything to rack and ruin|«довели до ручки» — довели до полного разорения}.
 
 # говорит: Чарушников
 ru: — Да-а… Довели большевики до ручки.
-en: 
+en: ‘{Ye-es|«да-а» — протяжное «да»}… The Bolsheviks have {brought everything to rack and ruin|«довели до ручки» — довели до полного разорения}.’
 
 # дата и время
 ru: Старгород · за полночь
-en: 
+en: Stargorod · after midnight
 
 ru: Разошлись за полночь.
-en: 
+en: They {broke up|разошлись (break up — расходиться, о собрании)} after midnight.
 
 ru: Губернатор пошел провожать городского голову. Оба шли преувеличенно ровно.
-en: 
+en: The governor went to {see the mayor home|проводить городского голову до дома (see home — проводить домой)}. Both walked with exaggerated steadiness.
 
 # заголовок записи в книжке
 ru: Губернатор и городской голова
-en: 
+en: The governor and the mayor
 
 # крылатая фраза (кусок строки)
 ru: Какой же ты губернатор, когда ты не генерал?
-en: 
+en: What sort of governor are you, when you’re not a general?
 
 # говорит: Чарушников
 ru: — Губернатор! — говорил Чарушников. — Какой же ты губернатор, когда ты не генерал?
-en: 
+en: ‘Governor!’ Charushnikov was saying. ‘What sort of governor are you, when you’re not a general?’
 
 # говорит: Дядьев
 ru: — Я штатским генералом буду, а тебе завидно? Когда захочу, посажу тебя в тюремный замок. Насидишься у меня.
-en: 
+en: ‘I shall be a {civilian general|«штатский генерал» — гражданский чиновник в генеральском чине (по Табели о рангах)}, and you’re jealous, eh? Whenever I like, I’ll {put you away|посажу (put away — упрятать, посадить в тюрьму)} in the {prison castle|«тюремный замок» — старинное название губернской тюрьмы}. You’ll sit there long enough, {I’ll see to that|уж я позабочусь (see to — позаботиться о)}.’
 
 # говорит: Чарушников
 ru: — Меня нельзя посадить. Я баллотированный, облеченный доверием.
-en: 
+en: ‘I can’t be put in prison. I’m balloted — invested with trust.’
 
 # крылатая фраза (кусок строки)
 ru: За баллотированного двух небаллотированных дают.
-en: 
+en: {One balloted man is worth two unballoted ones|переделка пословицы «За битого двух небитых дают» (битый, то есть опытный, ценится вдвое)}.
 
 # говорит: Дядьев
 ru: — За баллотированного двух небаллотированных дают.
-en: 
+en: ‘{One balloted man is worth two unballoted ones|переделка пословицы «За битого двух небитых дают» (битый, то есть опытный, ценится вдвое)}.’
 
 # выбор игрока
 ru: Закричать на всю улицу
-en: 
+en: Shout for the whole street to hear
 
 # выбор игрока
 ru: Стерпеть остроту
-en: 
+en: {Put up with|стерпеть (put up with — мириться, терпеть)} the witticism
 
 # дописано для игры (не из романа)
 ru: Городской голова стерпел было, но водка Полесова взяла свое.
-en: 
+en: The mayor {put up with|стерпел (put up with — мириться, терпеть)} it for a moment, but Polesov’s vodka {got the better of him|взяла своё (get the better of — одолеть)}.
 
 # крылатая фраза (кусок строки)
 ru: Па-апрашу со мной не острить!
-en: 
+en: {I’ll tha-ank you|«па-апрашу» — «попрошу!», врастяжку (I’ll thank you not to… — попрошу не…)} not to {crack jokes|острить (crack a joke — отпустить шутку)} at me!
 
 # говорит: Чарушников
 ru: — Па-апрашу со мной не острить! — закричал вдруг Чарушников на всю улицу.
-en: 
+en: ‘{I’ll tha-ank you|«па-апрашу» — «попрошу!», врастяжку (I’ll thank you not to… — попрошу не…)} not to {crack jokes|острить (crack a joke — отпустить шутку)} at me!’ Charushnikov suddenly shouted, for the whole street to hear.
 
 # говорит: Дядьев
 ru: — Что же ты, дурак, кричишь? — спросил губернатор. — Хочешь в милиции ночевать?
-en: 
+en: ‘What are you shouting for, you fool?’ asked the governor. ‘Do you want to spend the night at the militia station?’
 
 # крылатая фраза (кусок строки)
 ru: Мне нельзя в милиции ночевать
-en: 
+en: I mustn’t spend the night at the militia station
 
 # говорит: Чарушников
 ru: — Мне нельзя в милиции ночевать, — ответил городской голова, — я советский служащий…
-en: 
+en: ‘I mustn’t spend the night at the militia station,’ answered the mayor, ‘I’m a Soviet official…’
 
 ru: Сияла звезда. Ночь была волшебна.
-en: 
+en: A star was shining. The night was magical.
 
 ru: На Второй Советской продолжался спор губернатора с городским головой.
-en: 
+en: On Second Soviet Street the argument between the governor and the mayor {went on|продолжался (go on — продолжаться)}.
