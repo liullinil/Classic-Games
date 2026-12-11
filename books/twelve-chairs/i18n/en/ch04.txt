@@ -7,7 +7,7 @@ en: The Muse of Distant Wanderings
 
 # подпись места
 ru: Вокзал уездного города N
-en: The Railway Station in the District Town of N
+en: The railway station in the district town of N
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · вечер
@@ -59,7 +59,7 @@ en: {Turn away|Отвернуться} from the buffet
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Полосатые брюки
-en: Striped Trousers
+en: Striped trousers
 
 ru: Отец Федор с удивлением и стыдом посматривал на свои открытые взорам всех мирян полосатые брюки.
 en: Father Fyodor {kept looking|всё посматривал} with astonishment and shame at his striped trousers, now exposed to the gaze of every layman.
@@ -70,11 +70,11 @@ en: To the platform
 
 # подпись места
 ru: Перрон
-en: The Platform
+en: The platform
 
 # заголовок записи в книжке
 ru: Пассажир
-en: The Passenger
+en: The passenger
 
 ru: Посадка в бесплацкартный поезд носила обычный скандальный характер.
 en: Boarding the train without reserved seats was marked by the usual scandalous scenes.
@@ -147,7 +147,7 @@ en: The zone of alienation…
 
 # заголовок записи в книжке
 ru: Полоса отчуждения
-en: The Zone of Alienation
+en: The zone of alienation
 
 # крылатая фраза (кусок строки)
 ru: Интересная штука — полоса отчуждения.
@@ -177,7 +177,7 @@ en: These duties are complex, but pleasant.
 
 # подпись места
 ru: Бесплацкартный вагон
-en: A Carriage without Reserved Seats
+en: A carriage without reserved seats
 
 # дата и время
 ru: Ночь
@@ -191,7 +191,7 @@ en: Mere mortals do not eat at night, but the passenger eats at night too.
 
 # предмет для осмотра
 ru: Снедь на столике
-en: Victuals on the Little Table
+en: Victuals on the little table
 
 ru: Ест он жареного цыпленка, который для него дорог, крутые яйца, вредные для желудка, и маслины.
 en: He eats roast chicken, which is {dear to him|«для него дорог» — и «дорого ему стоит», и «дорог ему»: английское dear тоже значит и то и другое}, {hard-boiled|сваренные вкрутую} eggs, which are bad for the stomach, and olives.
@@ -202,7 +202,7 @@ en: Over the points
 
 # заголовок записи в книжке
 ru: Цыплята в газетных кульках
-en: Chickens in Newspaper Cones
+en: Chickens in newspaper cones
 
 ru: Когда поезд прорезает стрелку, на полках бряцают многочисленные чайники и подпрыгивают завернутые в газетные кульки цыплята, лишенные ножек, с корнем вырванных пассажирами.
 en: When the train {cuts across|прорезает} the points, numerous kettles clank on the berths and the chickens wrapped in newspaper cones {bounce up and down|подпрыгивают}, bereft of their legs, which the passengers have wrenched out {by the roots|с корнем}.
@@ -281,7 +281,7 @@ en: The window
 
 # заголовок записи в книжке
 ru: Семафоры в светящихся зеленых очках
-en: Semaphores in Glowing Green Spectacles
+en: Semaphores in glowing green spectacles
 
 ru: Пассажиры умирают от смеха, темная ночь закрывает поля, из паровозной трубы вылетают вертлявые искры, и тонкие семафоры в светящихся зеленых очках щепетильно проносятся мимо, глядя поверх поезда.
 en: The passengers are {dying of laughter|умирают от смеха}, the dark night covers the fields, twirling sparks fly out of the engine’s chimney, and slender semaphores in glowing green spectacles {sweep fastidiously past|щепетильно проносятся мимо}, gazing over the train.
@@ -300,11 +300,11 @@ en: Everywhere the green light is burning — the line is clear.
 
 # предмет для осмотра
 ru: Схема железных дорог
-en: The Railway Map
+en: The railway map
 
 # заголовок записи в книжке
 ru: Поезда дальнего следования
-en: Long-Distance Trains
+en: Long-distance trains
 
 ru: Полярный экспресс подымается к Мурманску.
 en: The Polar Express climbs up to Murmansk.
@@ -324,7 +324,7 @@ en: Already she has torn Father Fyodor from his quiet district abode and flung h
 
 # подпись места
 ru: Домик Ипполита Матвеевича
-en: Ippolit Matveyevich’s Little House
+en: Ippolit Matveyevich’s little house
 
 ru: Уже и бывший предводитель дворянства, а ныне делопроизводитель загса Ипполит Матвеевич Воробьянинов потревожен в самом нутре своем и задумал черт знает что такое.
 en: Already even the former Marshal of the Nobility, now a registry office clerk, Ippolit Matveyevich Vorobyaninov, has been {stirred to the very depths of his being|потревожен в самом нутре своём} and has {dreamed up|задумал} {the devil knows what|чёрт знает что такое}.
@@ -389,7 +389,7 @@ en: Ippolit Matveyevich was about to leave the entry to a colleague. But in the 
 
 # предмет для осмотра
 ru: Толстая книга
-en: The Thick Book
+en: The thick book
 
 # заголовок записи в книжке
 ru: Клавдия Ивановна Петухова
@@ -412,7 +412,7 @@ en: The former Marshal would have {thrown up his post|бросил службу}
 
 # заголовок записи в книжке
 ru: Сорок один рубль отпускных
-en: Forty-One Roubles of Holiday Pay
+en: Forty-one roubles of holiday pay
 
 ru: Затем Ипполит Матвеевич испросил себе узаконенный двухнедельный отпуск, получил сорок один рубль отпускных
 en: Then Ippolit Matveyevich {applied for|испросил себе} his statutory fortnight’s leave, received forty-one roubles of holiday pay
@@ -450,7 +450,7 @@ en: Ippolit Matveyevich {got as far as|дошёл до} the turning for home —
 
 # заголовок записи в книжке · подпись места
 ru: Аптека
-en: The Chemist’s
+en: The chemist’s
 
 ru: По дороге он завернул в аптеку.
 en: On the way he {dropped in at|завернул в} the chemist’s.
@@ -464,7 +464,7 @@ en: The pharmacist Leopold Grigoryevich, whom his household and friends called L
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Молочные банки с ядом
-en: {Milk-Glass|из молочного — белого непрозрачного — стекла} Jars of Poison
+en: {Milk-glass|из молочного — белого непрозрачного — стекла} jars of poison
 
 ru: стоял за красным лакированным прилавком, окруженный молочными банками с ядом,
 en: was standing behind a red lacquered counter, surrounded by {milk-glass|из молочного — белого непрозрачного — стекла} jars of poison,
@@ -478,7 +478,7 @@ en: and was nervously selling the fire chief’s {sister-in-law|своячени
 
 # заголовок записи в книжке
 ru: Свояченица брандмейстера
-en: The Fire Chief’s {Sister-in-Law|свояченица — сестра жены}
+en: The fire chief’s {sister-in-law|свояченица — сестра жены}
 
 ru: Свояченица брандмейстера, однако, требовала «пудру Рашель золотистого цвета, придает телу ровный, не достижимый в природе загар».
 en: The fire chief’s {sister-in-law|свояченица — сестра жены}, however, was demanding ‘Rachel powder, golden shade, imparts to the body an even tan unattainable in nature’.
@@ -492,7 +492,7 @@ en: But the chemist’s had only Ango cream against tan, and the struggle betwee
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Клоповар
-en: The {Bedbug-Boiler|«клоповар» — прибор, чтобы шпарить клопов (клоп + варить)}
+en: The {bedbug-boiler|«клоповар» — прибор, чтобы шпарить клопов (клоп + варить)}
 
 ru: Победил все-таки Липа, продавший свояченице брандмейстера губную помаду и клоповар — прибор, построенный по принципу самовара, но имеющий внешний вид лейки.
 en: It was Lipa who won {all the same|всё-таки}, selling the fire chief’s {sister-in-law|свояченица — сестра жены} a lipstick and a {bedbug-boiler|«клоповар» — прибор, чтобы шпарить клопов (клоп + варить)} — an apparatus built on the principle of the samovar, but having the outward appearance of a {watering can|лейка}.
@@ -567,7 +567,7 @@ en: ‘A bottle that lasts six months costs three roubles twelve kopecks. I reco
 
 # предмет для осмотра
 ru: Флакон «Титаника»
-en: A Bottle of ‘Titanic’
+en: A bottle of ‘Titanic’
 
 # выбор игрока
 ru: Повертеть флакон и заплатить
@@ -636,7 +636,7 @@ en: but there was {no time left|времени уже не оставалось}
 
 # предмет для осмотра
 ru: Тещина шкатулка
-en: The {Mother-in-Law’s|тёщина (тёщи — матери жены)} Jewel Box
+en: The {mother-in-law’s|тёщина (тёщи — матери жены)} jewel box
 
 # выбор игрока
 ru: Взять с собой список драгоценностей
@@ -652,7 +652,7 @@ en: Ippolit Matveyevich tried to list the jewels from memory — and {got muddle
 
 # заголовок записи в книжке
 ru: Список драгоценностей
-en: The List of Jewels
+en: The list of jewels
 
 ru: Ипполит Матвеевич вынул из тещиной шкатулки найденный им накануне список драгоценностей,
 en: Ippolit Matveyevich took out of his {mother-in-law’s|тёщиной (тёщи — матери жены)} jewel box the list of jewels he had found {the day before|накануне},

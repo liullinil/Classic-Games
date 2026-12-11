@@ -25,7 +25,7 @@ en:
 
 # заголовок записи в книжке · подпись места
 ru: Улицы Старгорода
-en: The Streets of Stargorod
+en: The streets of Stargorod
 
 ru: По мостовой бежала светлая весенняя вода.
 en: 
@@ -887,7 +887,7 @@ en:
 
 # заголовок записи в книжке
 ru: Лаковые штиблеты апельсинного цвета
-en: Orange {Patent-Leather|лаковые (patent leather — лакированная кожа)} Ankle Boots
+en: Orange {patent-leather|лаковые (patent leather — лакированная кожа)} ankle boots
 
 ru: ему чистили замшевый верх ботинок канареечным кремом.
 en: 

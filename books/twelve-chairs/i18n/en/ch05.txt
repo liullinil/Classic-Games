@@ -86,11 +86,11 @@ en: His mighty neck was wrapped several times round in an old woollen scarf,
 
 # предмет для осмотра
 ru: Штиблеты
-en: Ankle Boots
+en: Ankle boots
 
 # заголовок записи в книжке
 ru: Лаковые штиблеты апельсинного цвета
-en: Orange {Patent-Leather|лаковые (patent leather — лакированная кожа)} Ankle Boots
+en: Orange {patent-leather|лаковые (patent leather — лакированная кожа)} ankle boots
 
 ru: ноги были в лаковых штиблетах с замшевым верхом апельсинного цвета.
 en: his feet were in {patent-leather|лаковых (patent leather — лакированная кожа)} ankle boots with suede uppers the colour of oranges.
@@ -110,7 +110,7 @@ en: ‘{O Bayadere, ti-ri-rim, ti-ri-ra|«О баядерка, ти-ри-рим,
 
 # подпись места · заголовок записи в книжке
 ru: Привозной рынок
-en: The Produce Market
+en: The produce market
 
 ru: Тут для него нашлось много дела.
 en: Here he found plenty to do.
@@ -203,7 +203,7 @@ en: ‘It measures {all by itself|сама (by itself — сам по себе, 
 
 # подпись места · заголовок записи в книжке
 ru: Улицы Старгорода
-en: The Streets of Stargorod
+en: The streets of Stargorod
 
 # дата и время
 ru: Понедельник, 25 апреля 1927 года · после обеда
@@ -233,7 +233,7 @@ en: He walked the length of Soviet Street, came out onto Red Army Street (former
 
 # предмет для осмотра
 ru: Табличка на углу
-en: The Sign on the Corner
+en: The sign on the corner
 
 ru: Но это была уже не та Советская, которую он прошел: в городе было две Советских улицы.
 en: But this was not the same Soviet Street that he had walked along: there were two Soviet Streets in the town.
@@ -277,7 +277,7 @@ en: the young man stopped to {get a light|прикурить (попросить
 
 # предмет для осмотра
 ru: Скамеечка
-en: Little Bench
+en: Little bench
 
 # выбор игрока
 ru: Спросить про невест
@@ -323,7 +323,7 @@ en: ‘A house like this, and no brides?’
 
 # заголовок записи в книжке
 ru: Государственная богадельня
-en: The State Almshouse
+en: The state almshouse
 
 # говорит: Дворник Тихон
 ru: — Наших невест, — возразил дворник, — давно на том свете с фонарями ищут. У нас тут государственная богадельня: старухи живут на полном пенсионе.
@@ -351,7 +351,7 @@ en: ‘Why, back then — under the old regime.’
 
 # заголовок записи в книжке
 ru: Бывший владелец дома
-en: The Former Owner of the House
+en: The former owner of the house
 
 # говорит: Дворник Тихон
 ru: — А, при старом режиме барин мой жил.
@@ -420,7 +420,7 @@ en: ‘You can live here all your life {as far as I’m concerned|по мне; �
 
 # подпись места · заголовок записи в книжке
 ru: Дворницкая
-en: The Caretaker’s Lodge
+en: The caretaker’s lodge
 
 ru: Добившись так быстро своей цели, гость проворно спустился в дворницкую, снял апельсинные штиблеты и растянулся на скамейке, обдумывая план действий на завтра.
 en: Having achieved his aim so quickly, the guest nimbly went down into the caretaker’s lodge, took off his orange ankle boots and {stretched out|растянулся} on the bench, {thinking over|обдумывая (think over — обдумать)} his plan of action for the next day.
@@ -450,7 +450,7 @@ en: Polygamy…
 
 # заголовок записи в книжке
 ru: Чемодан многоженца и серый в яблоках костюм
-en: The Polygamist’s Suitcase and the {Dapple-Grey|«серый в яблоках» — так говорят о масти лошади} Suit
+en: The polygamist’s suitcase and the {dapple-grey|«серый в яблоках» — так говорят о масти лошади} suit
 
 ru: Можно было сделаться многоженцем и спокойно переезжать из города в город, таская за собой новый чемодан с захваченными у дежурной жены ценными вещами.
 en: He could become a polygamist and move calmly from town to town, lugging along a new suitcase full of valuables {carried off|захваченными (carry off — унести, захватить)} from {the wife on duty|«дежурная жена» — та, у которой он живёт сейчас}.
@@ -461,7 +461,7 @@ en: Or a painting…
 
 # заголовок записи в книжке
 ru: Картина «Большевики пишут письмо Чемберлену»
-en: The Painting ‘Bolsheviks Writing a Letter to Chamberlain’
+en: The painting ‘Bolsheviks Writing a Letter to Chamberlain’
 
 ru: А можно было завтра же пойти в Стардеткомиссию и предложить им взять на себя распространение еще не написанной, но гениально задуманной картины: «Большевики пишут письмо Чемберлену», по популярной картине художника Репина: «Запорожцы пишут письмо султану».
 en: Or else he could go to the {Stargorod Children’s Commission|«Стардеткомиссия» — Старгородская комиссия по улучшению жизни детей (помогала беспризорным)} the very next day and suggest that they {take on|взяли на себя} the distribution of a painting not yet painted but brilliantly conceived: ‘Bolsheviks Writing a Letter to Chamberlain’, after the popular painting by the artist Repin, ‘Zaporozhian Cossacks Writing a Letter to the Sultan’.
@@ -539,7 +539,7 @@ en: ‘And then, let’s say, you wish him well on his {name day|«день ан
 
 # заголовок записи в книжке
 ru: Медаль, обещанная Тихону
-en: The Medal Promised to Tikhon
+en: The medal promised to Tikhon
 
 # говорит: Дворник Тихон
 ru: Медаль даже обещался мне представить. «Я, говорит, хочу, чтобы дворник у меня с медалью был». Так и говорил: «Ты, Тихон, считай себя уже с медалью…»
@@ -614,7 +614,7 @@ en: Bell
 
 # заголовок записи в книжке
 ru: Ржавый звонок
-en: The Rusty Bell
+en: The rusty bell
 
 ru: В этот момент над дверью задергался ржавый звонок.
 en: At that moment the rusty bell above the door began to jerk.
@@ -690,7 +690,7 @@ en: {So saying|говоря так}, he tenderly embraced the befuddled caretake
 
 # заголовок записи в книжке
 ru: Бумажный рубль
-en: The Paper Rouble
+en: The paper rouble
 
 ru: а когда опомнился, то мог сообразить лишь то, что из Парижа приехал барин, что его, Тихона, выставили из дворницкой и что в левой руке его зажат бумажный рубль.
 en: and when he {came to his senses|опомнился (come to one’s senses — прийти в себя)}, all he could {make out|сообразить, разобрать (make out — понять)} was that the master had come from Paris, that he, Tikhon, had been put out of the caretaker’s lodge, and that a paper rouble was clutched in his left hand.
@@ -784,7 +784,7 @@ en: ‘Which border did you cross? The Polish? The Finnish? The Romanian? It mus
 
 # заголовок записи в книжке
 ru: Знакомые Остапа Бендера
-en: Ostap Bender’s Acquaintances
+en: Ostap Bender’s acquaintances
 
 # говорит: Остап Бендер
 ru: Один мой знакомый переходил недавно границу, он живет в Славуте, с нашей стороны, а родители его жены — с той стороны.

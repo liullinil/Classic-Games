@@ -750,7 +750,7 @@ en:
 
 # подпись места
 ru: Бесплацкартный вагон
-en: A Carriage without Reserved Seats
+en: A carriage without reserved seats
 
 # дата и время
 ru: В поезде на Тихорецкую

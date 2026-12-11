@@ -7,7 +7,7 @@ en: Diamond Smoke
 
 # подпись места
 ru: Дворницкая
-en: The Caretaker’s Lodge
+en: The caretaker’s lodge
 
 # дата и время
 ru: Понедельник, 25 апреля 1927 года · вечер
@@ -79,7 +79,7 @@ en: ‘{The ice is on the move|«Лёд тронулся»: дело пошло}
 
 # заголовок записи в книжке · предмет для осмотра
 ru: Список драгоценностей
-en: The List of Jewels
+en: The list of jewels
 
 # дата и время
 ru: Понедельник, 25 апреля 1927 года · вечер, через час

@@ -3,7 +3,7 @@
 
 # подпись места
 ru: Комната тещи
-en: The {Mother-in-Law’s|тёщина (mother-in-law — тёща; свекровь)} Room
+en: The {mother-in-law’s|тёщина (mother-in-law — тёща; свекровь)} room
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · вечер
@@ -22,7 +22,7 @@ en: Cap
 
 # заголовок записи в книжке
 ru: Чепец абрикосового цвета
-en: The Apricot-Coloured Cap
+en: The apricot-coloured cap
 
 ru: Голова ее была в чепце интенсивно абрикосового цвета, который был в какой-то моде в каком-то году, когда дамы носили «шантеклер» и только начинали танцевать аргентинский танец «танго».
 en: On her head was a cap of an intensely apricot colour, which had been in some sort of fashion in some year or other, when ladies wore the ‘{chantecler|«шантеклер» — дамская шляпа с петушиными перьями, модная около 1910 года (по пьесе Ростана «Шантеклер»; фр. «петух»)}’ and were only just beginning to dance the Argentine dance called the ‘tango’.
@@ -226,7 +226,7 @@ en: The townsfolk fell silent too, each pondering in his own way the mysterious 
 
 # заголовок записи в книжке
 ru: Бюстик поэта Жуковского
-en: The Little Bust of the Poet Zhukovsky
+en: The little bust of the poet Zhukovsky
 
 ru: Когда поднялась луна и ее мятный свет озарил миниатюрный бюстик Жуковского, на медной его спине можно было ясно разобрать написанное мелом краткое ругательство.
 en: When the moon rose and its minty light lit up the miniature bust of Zhukovsky, a short swear word written in chalk could clearly be read on its bronze back.
@@ -289,7 +289,7 @@ en: To distract himself a little, Ippolit Matveyevich went out onto the porch.
 
 # подпись места
 ru: Крыльцо
-en: The Porch
+en: The porch
 
 # дата и время
 ru: Пятница, 15 апреля 1927 года · ночь
@@ -443,7 +443,7 @@ en: The furniture was superb, by Gambs…
 
 # заголовок записи в книжке
 ru: Гостиный гарнитур мастера Гамбса
-en: Master Gambs’s {Drawing-Room|гостиный (drawing room — гостиная)} Suite
+en: Master Gambs’s {drawing-room|гостиный (drawing room — гостиная)} suite
 
 # говорит: Ипполит Матвеевич
 ru: — Помню, отлично помню… Диван, дюжина стульев и круглый столик о шести ножках. Мебель была превосходная, гамбсовская… А почему вы вспомнили?
@@ -454,7 +454,7 @@ en: But Klavdia Ivanovna could not answer. Her face slowly began to turn the col
 
 # подпись места
 ru: Старгород. Гостиная в особняке
-en: Stargorod. The {Drawing Room|гостиная} in the Mansion
+en: Stargorod. The {drawing room|гостиная} in the mansion
 
 ru: Он отчетливо вспомнил гостиную в своем особняке, симметрично расставленную ореховую мебель с гнутыми ножками, начищенный восковой пол, старинный коричневый рояль и овальные черные рамочки с дагерротипами сановных родственников на стенах.
 en: He distinctly recalled the {drawing room|гостиная} in his mansion, the symmetrically arranged walnut furniture with curved legs, the polished, waxed floor, the antique brown grand piano and the little oval black frames on the walls, with daguerreotypes of relatives in high office.
@@ -528,7 +528,7 @@ en: The old woman shook her head.
 
 # заголовок записи в книжке
 ru: Стул между терракотовой лампой и камином
-en: The Chair Between the Terracotta Lamp and the Fireplace
+en: The chair between the terracotta lamp and the fireplace
 
 # говорит: Клавдия Ивановна
 ru: — Я не успела. Вы помните, как быстро и неожиданно нам пришлось бежать. Они остались в стуле, который стоял между терракотовой лампой и камином.
@@ -597,7 +597,7 @@ en: The agronomist’s wife crossed herself in a businesslike manner and, making
 
 # подпись места · заголовок записи в книжке
 ru: Городской сад
-en: The Town Gardens
+en: The town gardens
 
 ru: Покуда чета агрономов со своей прислугой прибирала в комнате покойной, Ипполит Матвеевич бродил по саду, натыкаясь на скамьи и принимая окоченевшие от ранней весенней любви парочки за кусты.
 en: While the agronomist and his wife, with their maid, were tidying up the room of the deceased, Ippolit Matveyevich wandered about the gardens, bumping into benches and mistaking for bushes the courting couples frozen stiff with early spring love.
@@ -749,7 +749,7 @@ en: From the direction of Staropanskaya Square, with a rattle like a shop shutte
 
 # заголовок записи в книжке
 ru: Пожарные
-en: The Firemen
+en: The firemen
 
 ru: Пожарные, свесив парусиновые ноги с площадки, мотали головами в касках и пели нарочито противными голосами:
 en: The firemen, dangling their canvas legs from the platform, were swaying their helmeted heads and singing in deliberately horrible voices:

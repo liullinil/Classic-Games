@@ -11,7 +11,7 @@ en:
 
 # подпись места · заголовок записи в книжке
 ru: Дворницкая
-en: The Caretaker’s Lodge
+en: The caretaker’s lodge
 
 # дата и время
 ru: Старгород · утро

@@ -7,7 +7,7 @@ en: ‘{Gut Morgen|«гут морген» — «доброе утро» на л
 
 # подпись места
 ru: Дворницкая
-en: The Caretaker’s Lodge
+en: The caretaker’s lodge
 
 # дата и время
 ru: Вторник, 26 апреля 1927 года · половина восьмого
@@ -177,7 +177,7 @@ en: ‘Contraband? All the contraband is made in Odessa, in Malaya Arnautskaya S
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Флакон «Титаника»
-en: A Bottle of ‘Titanic’
+en: A bottle of ‘Titanic’
 
 # выбор игрока
 ru: Сказать, что читал
