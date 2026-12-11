@@ -3,65 +3,65 @@
 
 # подпись места
 ru: Минеральные Воды
-en: 
+en: Mineralnye Vody
 
 ru: и Бештау
-en: 
+en: and Beshtau
 
 # предмет для осмотра
 ru: Бештау
-en: 
+en: Beshtau
 
 # подпись места
 ru: На Волге
-en: 
+en: On the Volga
 
 # дата и время
 ru: Четверг, 23 июня 1927 года · рассвет
-en: 
+en: Thursday, 23 June 1927 · dawn
 
 # заголовок записи в книжке
 ru: Волга у Чебоксар
-en: 
+en: The Volga near Cheboksary
 
 ru: Утро застало концессионеров на виду Чебоксар.
-en: 
+en: Morning found the concessionaires {within sight of|на виду у (within sight of — в пределах видимости)} Cheboksary.
 
 # заголовок записи в книжке
 ru: Остап Бендер
 en: Ostap Bender
 
 ru: Остап дремал у руля.
-en: 
+en: Ostap was dozing at the rudder.
 
 # выбор игрока
 ru: Грести дальше, хоть и сонно
-en: 
+en: {Row on|греби дальше (row [rəʊ] — грести)}, however sleepily
 
 # выбор игрока
 ru: Бросить весла и задремать самому
-en: 
+en: Drop the oars and doze off too
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич опустил было весла, но от реки тянуло холодом, и он снова взялся за них.
-en: 
+en: Ippolit Matveyevich {rested on his oars|«опустил вёсла» — перестал грести (rest on one’s oars — сушить вёсла; переносно — почивать на лаврах)} for a moment, but a chill was coming off the river, and he took them up again.
 
 # заголовок записи в книжке
 ru: Ипполит Матвеевич Воробьянинов
 en: Ippolit Matveyevich Vorobyaninov
 
 ru: Ипполит Матвеевич сонно водил веслами по воде.
-en: 
+en: Ippolit Matveyevich was sleepily drawing the oars through the water.
 
 ru: От холодной ночи обоих подирала дрожь.
-en: 
+en: After the cold night both of them were shivering.
 
 # заголовок записи в книжке
 ru: Восход на Волге
-en: 
+en: Sunrise on the Volga
 
 ru: На востоке распускались розовые бутоны.
-en: 
+en: In the east pink buds {were opening|распускались (open — и «открывать», и «раскрываться»)}.
 
 # предмет для осмотра
 ru: Пенсне
@@ -72,681 +72,681 @@ ru: Пенсне с золотой дужкой
 en: {Pince-nez|пенсне (франц. pince-nez — «щиплет нос»)} with a gold bridge
 
 ru: Пенсне Ипполита Матвеевича все светлело.
-en: 
+en: Ippolit Matveyevich’s {pince-nez|пенсне (франц. pince-nez — «щиплет нос»)} grew brighter and brighter.
 
 ru: Овальные стекла его заиграли. В них попеременно отразились оба берега.
-en: 
+en: Its oval lenses began to sparkle. Both banks were reflected in them {by turns|попеременно (by turns — по очереди)}.
 
 # предмет для осмотра
 ru: Семафор
-en: 
+en: Semaphore
 
 # заголовок записи в книжке
 ru: Семафор с левого берега
-en: 
+en: The semaphore on the left bank
 
 ru: Семафор с левого берега изогнулся в двояковогнутом стекле.
-en: 
+en: The semaphore on the left bank {curved|изогнулся (curve — изгибаться)} in the biconcave lens.
 
 # предмет для осмотра
 ru: Синие купола
-en: 
+en: Blue domes
 
 # заголовок записи в книжке · подпись места
 ru: Чебоксары
-en: 
+en: Cheboksary
 
 ru: Синие купола Чебоксар плыли словно корабли.
-en: 
+en: The blue domes of Cheboksary sailed along like ships.
 
 ru: Сад на востоке разрастался.
-en: 
+en: The garden in the east was spreading.
 
 ru: Бутоны превратились в вулканы и принялись извергать лаву наилучших кондитерских красок.
-en: 
+en: The buds turned into volcanoes and began to spew out lava of the finest confectionery colours.
 
 # заголовок записи в книжке
 ru: Левый берег Волги
-en: 
+en: The left bank of the Volga
 
 ru: Птички на левом берегу учинили большой и громкий скандал.
-en: 
+en: The little birds on the left bank {kicked up|учинили (kick up a row — поднять скандал, шум)} a big, loud {row|скандал, шумная ссора: row [raʊ] (а row [rəʊ] — ряд; грести)}.
 
 ru: Золотая дужка пенсне вспыхнула и ослепила гроссмейстера.
-en: 
+en: The gold bridge of the {pince-nez|пенсне (франц. pince-nez — «щиплет нос»)} flashed and dazzled the grandmaster.
 
 ru: Взошло солнце.
-en: 
+en: The sun rose.
 
 # выбор игрока
 ru: Проснуться и потянуться
-en: 
+en: Wake up and stretch
 
 # выбор игрока
 ru: Подремать еще на солнышке
-en: 
+en: Doze a little longer in the sunshine
 
 # дописано для игры (не из романа)
 ru: Остап зажмурился было, подставив лицо солнцу, но лодку качнуло, и дрема прошла.
-en: 
+en: Ostap shut his eyes again, turning his face to the sun, but the boat rocked, and his drowsiness passed.
 
 ru: Остап раскрыл глаза и вытянулся, накреня лодку и треща костями.
-en: 
+en: Ostap opened his eyes and stretched himself out, tilting the boat and {cracking his joints|треща костями (crack one’s joints — хрустеть суставами)}.
 
 # крылатая фраза (кусок строки)
 ru: С добрым утром, Киса
-en: 
+en: Good morning, Kisa
 
 # говорит: Остап Бендер
 ru: — С добрым утром, Киса, — сказал он, давясь зевотой. — Я пришел к тебе с приветом, рассказать, что солнце встало, что оно горячим светом по чему-то там затрепетало…
-en: 
+en: ‘Good morning, Kisa,’ he said, choking on a yawn. ‘{I have come to you with greetings|«Я пришёл к тебе с приветом…» — начало стихотворения Афанасия Фета}, to tell you that the sun has risen, that with its hot light it has begun to quiver over {something or other|«по чему-то там»: Остап забыл строку — у Фета «по листам затрепетало»}…’
 
 # выбор игрока
 ru: Доложить о пристани
-en: 
+en: Report the pier
 
 # выбор игрока
 ru: Промолчать — пусть гроссмейстер сам увидит
-en: 
+en: Say nothing — let the grandmaster see for himself
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было промолчать, но пристань была уже близко.
-en: 
+en: Ippolit Matveyevich was going to keep quiet, but the pier was already close.
 
 # говорит: Ипполит Матвеевич
 ru: — Пристань, — доложил Ипполит Матвеевич.
-en: 
+en: ‘A pier,’ reported Ippolit Matveyevich.
 
 # предмет для осмотра
 ru: Путеводитель
-en: 
+en: Guidebook
 
 # выбор игрока
 ru: Справиться в путеводителе
-en: 
+en: Consult the guidebook
 
 # выбор игрока
 ru: Определить город на глаз
-en: 
+en: Identify the town at a glance
 
 # дописано для игры (не из романа)
 ru: На глаз все приволжские города похожи друг на друга. Остап полез за путеводителем.
-en: 
+en: To the eye, all the towns along the Volga look alike. Ostap reached for the guidebook.
 
 # заголовок записи в книжке
 ru: Путеводитель по Волге
-en: 
+en: A guidebook to the Volga
 
 ru: Остап вытащил путеводитель и справился.
-en: 
+en: Ostap pulled out the guidebook and consulted it.
 
 # говорит: Остап Бендер
 ru: — Судя по всему — Чебоксары. Так, так…
-en: 
+en: ‘{By the look of it|судя по всему (by the look of it — на вид, судя по всему)} — Cheboksary. Let’s see, let’s see…’
 
 ru: Обращаем внимание на очень красиво расположенный г. Чебоксары…
-en: 
+en: We {draw attention to|обращаем внимание на (draw attention — привлекать внимание)} the very beautifully situated town of Cheboksary…
 
 # крылатая фраза (кусок строки)
 ru: Киса, он в самом деле красиво расположен?
-en: 
+en: Kisa, is it really beautifully situated?
 
 # говорит: Остап Бендер
 ru: — Киса, он в самом деле красиво расположен?..
-en: 
+en: ‘Kisa, is it really beautifully situated…?’
 
 ru: В настоящее время в Чебоксарах 7702 жителя.
-en: 
+en: At the present time Cheboksary has 7,702 inhabitants.
 
 # крылатая фраза (кусок строки)
 ru: Давайте бросим погоню за брильянтами и увеличим население Чебоксар
-en: 
+en: Let’s {give up|бросим (give up — бросить, отказаться от)} the chase after the diamonds and increase the population of Cheboksary
 
 # говорит: Остап Бендер
 ru: — Киса! Давайте бросим погоню за брильянтами и увеличим население Чебоксар до семи тысяч семисот четырех человек. А? Это будет очень эффектно… Откроем «Пти-шво» и с этого «Пти-шво» будем иметь верный гран-кусок хлеба…
-en: 
+en: ‘Kisa! Let’s {give up|бросим (give up — бросить, отказаться от)} the chase after the diamonds and increase the population of Cheboksary to seven thousand seven hundred and four souls. Eh? That would be most impressive… We’ll open a “{Petits Chevaux|«пти-шво» (франц. petits chevaux — «лошадки»): игорный зал с механическими скачками, вроде рулетки}”, and from that “{Petits Chevaux|«пти-шво» — игорный зал с механическими лошадками}” we shall have a sure {grand-crust of bread|«гран-кусок хлеба»: Остап смешивает франц. grand «большой» и «кусок хлеба» — заработок (earn a crust — брит. «зарабатывать на хлеб»)}…’
 
 # выбор игрока
 ru: Читать дальше: погоня продолжается
-en: 
+en: Read on: the chase {goes on|продолжается (go on — продолжаться)}
 
 # выбор игрока
 ru: Всерьез осесть в Чебоксарах
-en: 
+en: Settle in Cheboksary in earnest
 
 # дописано для игры (не из романа)
 ru: Но брильянты мадам Петуховой стоили больше, чем гран-кусок хлеба. Остап перевернул страницу.
-en: 
+en: But Madame Petukhova’s diamonds were worth more than a {grand-crust of bread|«гран-кусок хлеба»: франц. grand «большой» + «кусок хлеба» — заработок}. Ostap turned the page.
 
 # говорит: Остап Бендер
 ru: Ну-с, дальше.
-en: 
+en: ‘{Well, sir|«ну-с»: частица «-с» — от «сударь»}, let’s read on.’
 
 ru: Основанный в 1555 году город сохранил несколько весьма интересных церквей.
-en: 
+en: Founded in 1555, the town has preserved several highly interesting churches.
 
 ru: Помимо административных учреждений Чувашской республики, здесь имеются: рабочий факультет, партийная школа, педагогический техникум, две школы второй ступени, музей, научное общество и библиотека.
-en: 
+en: {Apart from|помимо, кроме (apart from — кроме)} the administrative institutions of the Chuvash Republic, the following are to be found here: a {workers’ faculty|«рабочий факультет» (рабфак) — курсы, готовившие рабочих к поступлению в институт}, a Party school, a {teacher-training college|«педагогический техникум» — училище, готовившее учителей}, two {second-level schools|«школы второй ступени» — старшие классы тогдашней школы (с 5-го по 9-й год учения)}, a museum, a scientific society and a library.
 
 # заголовок записи в книжке · предмет для осмотра
 ru: Чуваши и черемисы
-en: 
+en: The Chuvash and the Cheremis
 
 ru: На чебоксарской пристани и на базаре можно видеть чувашей и черемис, выделяющихся своим внешним видом…
-en: 
+en: At the Cheboksary pier and in the market one may see the Chuvash and the Cheremis, distinguished by their outward appearance…
 
 ru: Но, еще прежде чем друзья приблизились к пристани, где можно было видеть чувашей и черемис, их внимание было привлечено предметом, плывшим по течению впереди лодки.
-en: 
+en: But even before the friends {drew near|приблизились к (draw near — приближаться)} the pier where one might see the Chuvash and the Cheremis, their attention was caught by an object drifting with the current ahead of the boat.
 
 # крылатая фраза (кусок строки)
 ru: Наш стул плывет.
-en: 
+en: Our chair is floating past.
 
 # говорит: Остап Бендер
 ru: — Стул! — закричал Остап. — Администратор! Наш стул плывет.
-en: 
+en: ‘A chair!’ shouted Ostap. ‘{Manager|«администратор» — так Остап зовёт Воробьянинова: в Васюках тот продавал билеты на шахматный сеанс}! Our chair is floating past.’
 
 # выбор игрока
 ru: Подплыть к стулу
-en: 
+en: {Row up to|подплыть на вёслах к (row [rəʊ] — грести)} the chair
 
 # выбор игрока
 ru: Проплыть мимо — пусть себе плывет
-en: 
+en: {Row past|проплыть мимо (row [rəʊ] — грести)} — let it float on its way
 
 # дописано для игры (не из романа)
 ru: Но стул был свой, гамбсовский, и Ипполит Матвеевич сам собой налег на весла.
-en: 
+en: But the chair was one of their own, a Gambs chair, and Ippolit Matveyevich {bent to the oars|налёг на вёсла (bend to the oars — грести изо всех сил)} of his own accord.
 
 # заголовок записи в книжке
 ru: Стул, вскрытый на «Скрябине»
-en: 
+en: The chair opened up on the ‘Scriabin’
 
 ru: Компаньоны подплыли к стулу.
-en: 
+en: The partners rowed up to the chair.
 
 ru: Он покачивался, вращался, погружался в воду, снова выплывал, удаляясь от лодки концессионеров.
-en: 
+en: It bobbed, turned round, sank into the water, came up again, drifting away from the concessionaires’ boat.
 
 # предмет для осмотра
 ru: Распоротое брюхо
-en: 
+en: The ripped belly
 
 ru: Вода свободно вливалась в его распоротое брюхо.
-en: 
+en: Water poured freely into its ripped belly.
 
 ru: Это был стул, вскрытый на «Скрябине» и теперь медленно направляющийся в Каспийское море.
-en: 
+en: It was the chair that had been opened up on the ‘Scriabin’ and was now slowly {making its way to|направлявшийся в (make one’s way — направляться)} the Caspian Sea.
 
 # выбор игрока
 ru: Окликнуть стул, как старого знакомого
-en: 
+en: Hail the chair like an old acquaintance
 
 # выбор игрока
 ru: Выловить стул — пригодится
-en: 
+en: {Fish the chair out|выловить стул (fish out — выудить, выловить)} — it’ll {come in handy|пригодится (come in handy — пригодиться)}
 
 # дописано для игры (не из романа)
 ru: Остап потянулся было к стулу, но вспомнил, что внутри у него пусто, как в кассе васюкинской шахсекции.
-en: 
+en: Ostap reached out for the chair, but remembered that it was as empty inside as the cash box of the Vasyuki chess section.
 
 # крылатая фраза (кусок строки)
 ru: Здорово, приятель! Давненько не виделись!
-en: 
+en: Hello there, old pal! Haven’t seen you for ages!
 
 # говорит: Остап Бендер
 ru: — Здорово, приятель! — крикнул Остап. — Давненько не виделись!
-en: 
+en: ‘Hello there, old pal!’ cried Ostap. ‘Haven’t seen you for ages!’
 
 # заголовок записи в книжке
 ru: Протокол осмотра трупов
-en: 
+en: The report on the examination of the corpses
 
 # крылатая фраза (кусок строки)
 ru: Этот стул напоминает мне нашу жизнь. Мы тоже плывем по течению.
-en: 
+en: This chair reminds me of our life. We too are drifting with the current.
 
 # говорит: Остап Бендер
 ru: Мы тоже плывем по течению.
-en: 
+en: ‘We too are drifting with the current.
 
 # говорит: Остап Бендер
 ru: Знаете, Воробьянинов, этот стул напоминает мне нашу жизнь.
-en: 
+en: ‘You know, Vorobyaninov, this chair reminds me of our life.
 
 # говорит: Остап Бендер
 ru: Нас топят, мы выплываем, хотя, кажется, никого этим не радуем.
-en: 
+en: ‘They try to drown us, we bob up again, though it seems we give nobody any joy by it.
 
 # крылатая фраза (кусок строки)
 ru: Нас никто не любит, если не считать Уголовного розыска
-en: 
+en: Nobody loves us, except the Criminal Investigation Department
 
 # говорит: Остап Бендер
 ru: Нас никто не любит, если не считать Уголовного розыска, который, впрочем, тоже нас не любит.
-en: 
+en: ‘Nobody loves us, except the Criminal Investigation Department, which, {as a matter of fact|впрочем, собственно говоря}, doesn’t love us either.
 
 # говорит: Остап Бендер
 ru: Никому до нас нет дела.
-en: 
+en: ‘Nobody {cares about|есть дело до (care about — интересоваться, заботиться о)} us.
 
 # говорит: Остап Бендер
 ru: Если бы вчера шахматным любителям удалось нас утопить, от нас остался бы только один протокол осмотра трупов:
-en: 
+en: ‘If the chess enthusiasts had managed to drown us yesterday, nothing would have been left of us but a report on the examination of the corpses:
 
 # говорит: Остап Бендер
 ru: «Оба тела лежат ногами к юго-востоку, а головами к северо-западу.
-en: 
+en: ‘“Both bodies are lying with their feet to the south-east and their heads to the north-west.
 
 # говорит: Остап Бендер
 ru: На теле рваные раны, нанесенные, по-видимому, каким-то тупым орудием».
-en: 
+en: ‘“On the body there are lacerated wounds, inflicted, apparently, by some blunt instrument.”
 
 # говорит: Остап Бендер
 ru: Любители били бы нас, очевидно, шахматными досками.
-en: 
+en: ‘The enthusiasts would evidently have beaten us with chessboards.
 
 # крылатая фраза (кусок строки)
 ru: Орудие, что и говорить, туповатое…
-en: 
+en: ‘The instrument, {needless to say|что и говорить, само собой разумеется}, is rather {dull|«туповатое»: dull — и «тупой, не острый» (о лезвии), и «туповатый, недалёкий» (о человеке)}…
 
 # заголовок записи в книжке
 ru: Конрад Карлович гр. Михельсон
-en: 
+en: Konrad Karlovich Cit. Mikhelson
 
 # говорит: Остап Бендер
 ru: «Труп первый принадлежит мужчине лет пятидесяти пяти, одет в рваный люстриновый пиджак, старые брюки и старые сапоги.
-en: 
+en: ‘“The first corpse belongs to a man of about fifty-five, dressed in a torn lustrine jacket, old trousers and old boots.
 
 # говорит: Остап Бендер
 ru: В кармане пиджака удостоверение на имя Конрада Карловича гр. Михельсона…»
-en: 
+en: ‘“In the jacket pocket there is a certificate in the name of Konrad Karlovich Cit. Mikhelson…”
 
 # говорит: Остап Бендер
 ru: Вот, Киса, что о вас написали бы.
-en: 
+en: ‘There, Kisa, that’s what they would write about you.’
 
 # выбор игрока
 ru: — А о вас бы что написали?
-en: 
+en: ‘And what would they write about you?’
 
 # выбор игрока
 ru: Обидеться и промолчать
-en: 
+en: {Take offence|обидеться (take offence — обижаться)} and say nothing
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич надулся было, но любопытство взяло верх.
-en: 
+en: Ippolit Matveyevich began to sulk, but curiosity {got the better of him|взяло верх (get the better of — одолеть)}.
 
 # говорит: Ипполит Матвеевич
 ru: — А о вас бы что написали? — сердито спросил Воробьянинов.
-en: 
+en: ‘And what would they write about you?’ Vorobyaninov asked angrily.
 
 # говорит: Остап Бендер
 ru: — О! Обо мне написали бы совсем другое.
-en: 
+en: ‘Oh! About me they would write something quite different.
 
 # заголовок записи в книжке
 ru: Труп второй
-en: 
+en: The second corpse
 
 # говорит: Остап Бендер
 ru: Обо мне написали бы так: «Труп второй принадлежит мужчине двадцати семи лет.
-en: 
+en: ‘About me they would write as follows: “The second corpse belongs to a man of twenty-seven.
 
 # крылатая фраза (кусок строки)
 ru: Он любил и страдал. Он любил деньги и страдал от их недостатка.
-en: 
+en: ‘“He loved and suffered. He loved money and suffered from the lack of it.
 
 # говорит: Остап Бендер
 ru: Голова его с высоким лбом, обрамленным иссиня-черными кудрями, обращена к солнцу.
-en: 
+en: ‘“His head, with its high forehead framed by blue-black curls, is turned towards the sun.
 
 # говорит: Остап Бендер
 ru: Его изящные ноги, сорок второй номер ботинок, направлены к северному сиянию.
-en: 
+en: ‘“His elegant feet, which take a {size forty-two|«сорок второй номер» — размер обуви по русской мерке} boot, point towards {the northern lights|северное сияние}.
 
 # говорит: Остап Бендер
 ru: Тело облачено в незапятнанные белые одежды, на груди золотая арфа с инкрустацией из перламутра и ноты романса: „Прощай ты, Новая деревня“.
-en: 
+en: ‘“The body is clad in spotless white raiment; on the breast lie a golden harp inlaid with {mother-of-pearl|перламутр} and the {sheet music|ноты (sheet — лист)} of the romance ‘{Farewell to You, New Village|«Прощай ты, Новая деревня» — романс; Новая Деревня — дачная окраина Петербурга}’.
 
 # заголовок записи в книжке
 ru: Удостоверение артели «Пегас и Парнас»
-en: 
+en: The certificate of the ‘Pegasus and Parnassus’ artel
 
 # говорит: Остап Бендер
 ru: Покойный юноша занимался выжиганием по дереву, что видно из обнаруженного в кармане фрака удостоверения, выданного 23/VIII-24 г. кустарной артелью „Пегас и Парнас“ за № 86/1562».
-en: 
+en: ‘“The deceased young man was engaged in {poker-work|выжигание по дереву (poker — кочерга: узор выжигают раскалённым стержнем)}, as is evident from the certificate found in the pocket of his tailcoat, issued on {23/VIII-24|23 августа 1924 года (месяц — римской цифрой: VIII — восьмой)} by the ‘Pegasus and Parnassus’ handicraft artel under {No.|№ — номер (сокр. от лат. numero)} 86/1562.”
 
 # заголовок записи в книжке
 ru: Памятник Остапу Бендеру
-en: 
+en: The monument to Ostap Bender
 
 # предмет для осмотра
 ru: Памятник
-en: 
+en: Monument
 
 # говорит: Остап Бендер
 ru: И меня похоронят, Киса, пышно, с оркестром, с речами, и на памятнике моем будет высечено:
-en: 
+en: ‘And they will bury me, Kisa, with great pomp, with a band, with speeches, and on my monument will be carved:’
 
 # крылатая фраза (кусок строки)
 ru: Остап-Сулейман-Берта-Мария Бендер-бей
-en: 
+en: {Ostap-Suleiman-Berta-Maria Bender-Bey|Остап-Сулейман-Берта-Мария Бендер-бей (бей — турецкий титул: «господин»)}
 
 # вывеска/табличка: строки через « / »
 ru: Здесь лежит известный теплотехник и истребитель Остап-Сулейман-Берта-Мария Бендер-бей, / отец которого был турецко-подданным и умер, / не оставив сыну своему Остапу-Сулейману ни малейшего наследства.
-en: 
+en: Here lies the famous heating engineer and {fighter|«истребитель» — и лётчик-истребитель, и просто «истребляющий»: грозное звание} {Ostap-Suleiman-Berta-Maria Bender-Bey|Остап-Сулейман-Берта-Мария Бендер-бей (бей — турецкий титул: «господин»)}, / whose father was a Turkish subject and died / without leaving his son {Ostap-Suleiman|Остап-Сулейман} the slightest inheritance.
 
 # крылатая фраза (кусок строки)
 ru: Мать покойного была графиней и жила нетрудовыми доходами.
-en: 
+en: The mother of the deceased was a countess and lived on {unearned income|«нетрудовые доходы» — доходы не от своего труда (рента, проценты с капитала)}.
 
 # вывеска/табличка: строки через « / »
 ru: Мать покойного была графиней и жила нетрудовыми доходами
-en: 
+en: The mother of the deceased was a countess and lived on {unearned income|«нетрудовые доходы» — доходы не от своего труда (рента, проценты с капитала)}
 
 # выбор игрока
 ru: Пристать к чебоксарскому берегу
-en: 
+en: {Land|пристать к берегу (land — и «приземлиться», и «высадиться на берег»)} on the Cheboksary bank
 
 # выбор игрока
 ru: Грести дальше, до самой Казани
-en: 
+en: {Row on|греби дальше (row [rəʊ] — грести)}, {all the way to|до самой (all the way — весь путь)} Kazan
 
 # дописано для игры (не из романа)
 ru: Остап поглядел на стертые ладони Ипполита Матвеевича и повернул руль к берегу.
-en: 
+en: Ostap glanced at Ippolit Matveyevich’s chafed palms and turned the rudder towards the bank.
 
 # дата и время
 ru: Четверг, 23 июня 1927 года · утро
-en: 
+en: Thursday, 23 June 1927 · morning
 
 ru: Разговаривая подобным образом, концессионеры приткнулись к чебоксарскому берегу.
-en: 
+en: Talking {in this vein|подобным образом, в таком духе (vein — жилка; тон, настроение)}, the concessionaires {nosed into|приткнулись к (nose into — уткнуться носом)} the Cheboksary bank.
 
 # кнопка «дальше»
 ru: Дальше
-en: 
+en: Next
 
 # выбор игрока
 ru: Продать васюкинскую лодку
-en: 
+en: Sell the Vasyuki boat
 
 # выбор игрока
 ru: Плыть на лодке до самого Сталинграда
-en: 
+en: {Row|плыть на вёслах (row [rəʊ] — грести)} {all the way to|до самого (all the way — весь путь)} Stalingrad
 
 # подпись места
 ru: Сталинград
-en: 
+en: Stalingrad
 
 # дописано для игры (не из романа)
 ru: До Сталинграда на веслах было не догрести и к осени. Лодку решено было продать.
-en: 
+en: Even by the autumn they would not have rowed {as far as|до (as far as — вплоть до)} Stalingrad. It was decided to sell the boat.
 
 # дата и время
 ru: Четверг, 23 июня 1927 года · вечер
-en: 
+en: Thursday, 23 June 1927 · evening
 
 # заголовок записи в книжке
 ru: Васюкинская лодка
-en: 
+en: The Vasyuki boat
 
 ru: Вечером, увеличив капитал на пять рублей продажей васюкинской лодки,
-en: 
+en: In the evening, having increased their capital by five roubles through the sale of the Vasyuki boat,
 
 # выбор игрока
 ru: Сесть на теплоход «Урицкий»
-en: 
+en: {Board|сесть на (board — садиться на судно, в поезд)} the motor ship ‘Uritsky’
 
 # выбор игрока
 ru: Дождаться «Скрябина» в Чебоксарах
-en: 
+en: Wait for the ‘Scriabin’ in Cheboksary
 
 # дописано для игры (не из романа)
 ru: Но «Скрябин» мог и не пристать в Чебоксарах. Надежнее было обогнать его.
-en: 
+en: But the ‘Scriabin’ might not even {put in|пристать (put in — зайти в порт, пристать к берегу)} at Cheboksary. It was safer to overtake it.
 
 # заголовок записи в книжке
 ru: Теплоход «Урицкий»
-en: 
+en: The motor ship ‘Uritsky’
 
 # предмет для осмотра
 ru: Теплоход
-en: 
+en: Motor ship
 
 ru: друзья погрузились на теплоход «Урицкий»
-en: 
+en: the friends boarded the motor ship ‘Uritsky’
 
 ru: и поплыли в Сталинград, рассчитывая обогнать по дороге медлительный тиражный пароход и встретиться с труппой колумбовцев в Сталинграде.
-en: 
+en: and sailed for Stalingrad, {counting on|рассчитывая (count on — рассчитывать на)} overtaking the sluggish lottery steamer on the way and meeting the Columbus troupe in Stalingrad.
 
 # дата и время
 ru: Сталинград · начало июля 1927 года
-en: 
+en: Stalingrad · early July 1927
 
 # заголовок записи в книжке
 ru: Пароход «Скрябин»
-en: 
+en: The steamer ‘Scriabin’
 
 ru: «Скрябин» пришел в Сталинград в начале июля.
-en: 
+en: The ‘Scriabin’ arrived in Stalingrad at the beginning of July.
 
 # выбор игрока
 ru: Спрятаться за ящиками
-en: 
+en: Hide behind the crates
 
 # выбор игрока
 ru: Встречать открыто, у сходней
-en: 
+en: Meet it openly, at the gangway
 
 # дописано для игры (не из романа)
 ru: Но на сходнях их сразу узнали бы колумбовцы. Остап увлек Ипполита Матвеевича за ящики.
-en: 
+en: But at the gangway the Columbus troupe would have recognised them {at once|сразу}. Ostap drew Ippolit Matveyevich away behind the crates.
 
 # заголовок записи в книжке
 ru: Сталинградская пристань
-en: 
+en: The Stalingrad pier
 
 ru: Друзья встретили его, прячась за ящиками на пристани.
-en: 
+en: The friends met it, hiding behind some crates on the pier.
 
 # заголовок записи в книжке
 ru: Тираж
-en: 
+en: The {draw|тираж — розыгрыш выигрышей по облигациям займа}
 
 ru: Перед разгрузкой на пароходе состоялся тираж.
-en: 
+en: Before the unloading, {a draw|тираж — розыгрыш выигрышей по облигациям займа} was held on board the steamer.
 
 # предмет для осмотра
 ru: Тиражные колеса
-en: The {lottery wheels|тиражные колёса — вращающиеся барабаны с номерами для розыгрыша займа}
+en: The lottery wheels
 
 ru: Разыграли крупные выигрыши.
-en: 
+en: The big prizes {were drawn|разыграли (draw — тянуть жребий; разыгрывать)}.
 
 # выбор игрока
 ru: Терпеливо ждать стульев
-en: 
+en: Wait patiently for the chairs
 
 # выбор игрока
 ru: Пробраться на пароход
-en: 
+en: Sneak aboard the steamer
 
 # дописано для игры (не из романа)
 ru: Остап примерился было к сходням, но у них стоял вахтенный. Пришлось ждать.
-en: 
+en: Ostap {sized up|примерился к (size up — прикинуть, оценить на глаз)} the gangway, but a sailor {on watch|на вахте (sailor on watch — вахтенный)} was standing by it. They had to wait.
 
 ru: Стульев пришлось ждать часа четыре.
-en: 
+en: They had to wait about four hours for the chairs.
 
 # заголовок записи в книжке
 ru: Колумбовцы
-en: 
+en: The Columbus troupe
 
 ru: Сначала с парохода повалили колумбовцы и тиражные служащие.
-en: 
+en: First the Columbus troupe and the lottery employees came pouring off the steamer.
 
 # заголовок записи в книжке
 ru: Репортер Персицкий
 en: Persitsky the reporter
 
 ru: Среди них выделялось сияющее лицо Персицкого.
-en: 
+en: Among them Persitsky’s beaming face {stood out|выделялось (stand out — выделяться)}.
 
 ru: Сидя в засаде, концессионеры слышали его крики:
-en: 
+en: {Lying in ambush|сидя в засаде (lie in ambush — сидеть в засаде)}, the concessionaires heard his shouts:
 
 # заголовок записи в книжке
 ru: Телеграмма «Ликую с вами»
-en: 
+en: The telegram ‘Rejoicing with you’
 
 # крылатая фраза (кусок строки)
 ru: «Ликую с вами». Пусть догадываются!
-en: 
+en: ‘Rejoicing with you’. Let them guess!
 
 # говорит: Персицкий
 ru: — Да! Моментально еду в Москву! Телеграмму уже послал! И знаете какую? «Ликую с вами». Пусть догадываются!
-en: 
+en: ‘Yes! {I’m off to|еду в (be off — уходить, уезжать)} Moscow this minute! I’ve already sent a telegram! And do you know what it says? “Rejoicing with you”. Let them guess!’
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Прокатный автомобиль
-en: 
+en: A hired car
 
 ru: Потом Персицкий сел в прокатный автомобиль, предварительно осмотрев его со всех сторон и пощупав радиатор,
-en: 
+en: Then Persitsky got into a hired car, having first examined it from all sides and {felt the radiator|пощупав радиатор (feel — и «чувствовать», и «щупать»)},
 
 ru: и уехал, провожаемый почему-то криками «ура!».
-en: 
+en: and drove off, {seen off|провожаемый (see off — провожать)}, for some reason, with shouts of ‘Hurrah!’
 
 # дата и время
 ru: Сталинград · вечер
-en: 
+en: Stalingrad · evening
 
 # заголовок записи в книжке
 ru: Гидравлический пресс
-en: 
+en: The hydraulic {press|пресс (машина; не путать с press — «пресса»)}
 
 ru: После того как с парохода был выгружен гидравлический пресс,
-en: 
+en: After a hydraulic {press|пресс (машина; не путать с press — «пресса»)} had been unloaded from the steamer,
 
 # предмет для осмотра
 ru: Пресс
-en: 
+en: The {press|пресс (машина; не путать с press — «пресса»)}
 
 ru: стали выносить колумбовское вещественное оформление.
-en: 
+en: they began carrying the Columbus Theatre’s {material design|«вещественное оформление» — декорации и реквизит спектакля} ashore.
 
 # дата и время
 ru: Сталинград · ночь
-en: 
+en: Stalingrad · night
 
 ru: Стулья вынесли, когда уже стемнело.
-en: 
+en: The chairs were carried ashore when it was already dark.
 
 # предмет для осмотра
 ru: Пароконные фургоны
-en: 
+en: {Two-horse|пароконные (запряжённые парой лошадей)} wagons
 
 # заголовок записи в книжке
 ru: Пять пароконных фургонов
-en: 
+en: Five {two-horse|пароконные (запряжённые парой лошадей)} wagons
 
 ru: Колумбовцы погрузились в пять пароконных фургонов и, весело крича, покатили прямо на вокзал.
-en: 
+en: The Columbus troupe {piled into|погрузились, набились в (pile into — ввалиться гурьбой)} five {two-horse|пароконные (запряжённые парой лошадей)} wagons and, shouting merrily, rolled off straight to the station.
 
 # говорит: Ипполит Матвеевич
 ru: — Кажется, в Сталинграде они играть не будут, — сказал Ипполит Матвеевич.
-en: 
+en: ‘It looks as though they won’t be performing in Stalingrad,’ said Ippolit Matveyevich.
 
 ru: Это озадачило Остапа.
-en: 
+en: This puzzled Ostap.
 
 # выбор игрока
 ru: Идти на вокзал
-en: 
+en: Go to the station
 
 # выбор игрока
 ru: Отбить стулья с фургона по дороге
-en: 
+en: Snatch the chairs from a wagon on the way
 
 # дописано для игры (не из романа)
 ru: Но фургоны уже катили по набережной, и за ними было не угнаться.
-en: 
+en: But the wagons were already rolling along the embankment, and {there was no catching up with them|за ними было не угнаться (catch up with — догнать)}.
 
 # говорит: Остап Бендер
 ru: — Придется ехать, — решил он, — а на какие деньги ехать? Впрочем, идем на вокзал, а там видно будет.
-en: 
+en: ‘We shall have to go,’ he decided, ‘but what are we going to use for money? Still, let’s go to the station, and then we’ll see.’
 
 # заголовок записи в книжке
 ru: Сталинградский вокзал
-en: 
+en: Stalingrad station
 
 ru: На вокзале выяснилось, что театр едет в Пятигорск через Тихорецкую — Минеральные Воды.
-en: 
+en: At the station {it turned out|выяснилось (turn out — оказаться)} that the theatre was going to Pyatigorsk via Tikhoretskaya and Mineralnye Vody.
 
 # предмет для осмотра
 ru: Доска поездов
-en: 
+en: The timetable board
 
 ru: Денег у концессионеров хватило только на один билет.
-en: 
+en: The concessionaires had only enough money for one ticket.
 
 # крылатая фраза (кусок строки)
 ru: Вы умеете ездить зайцем?
-en: 
+en: Do you know how to {travel without a ticket|«ездить зайцем» — ездить без билета}?
 
 # говорит: Остап Бендер
 ru: — Вы умеете ездить зайцем? — спросил Остап Воробьянинова.
-en: 
+en: ‘Do you know how to {travel without a ticket|«ездить зайцем» — ездить без билета}?’ Ostap asked Vorobyaninov.
 
 # выбор игрока
 ru: — Я попробую.
-en: 
+en: ‘I’ll try.’
 
 # выбор игрока
 ru: — Никогда в жизни!
-en: 
+en: ‘Never in my life!’
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было гордо отказаться, но билет был один.
-en: 
+en: Ippolit Matveyevich was about to refuse proudly, but there was only one ticket.
 
 # говорит: Ипполит Матвеевич
 ru: — Я попробую, — робко сказал Ипполит Матвеевич.
-en: 
+en: ‘I’ll try,’ said Ippolit Matveyevich timidly.
 
 # выбор игрока
 ru: Ехать зайцем самому
-en: 
+en: Travel without a ticket yourself
 
 # выбор игрока
 ru: Отправить зайцем Кису
-en: 
+en: Send Kisa without a ticket
 
 # дописано для игры (не из романа)
 ru: Остап посмотрел на Ипполита Матвеевича и понял, что тот попадется на первой же станции.
-en: 
+en: Ostap looked at Ippolit Matveyevich and realised that he would be caught at the very first station.
 
 # крылатая фраза (кусок строки)
 ru: Так и быть, зайцем поеду я.
-en: 
+en: {So be it|так и быть}, I’ll be the one to travel without a ticket.
 
 # говорит: Остап Бендер
 ru: — Черт с вами! Лучше уж не пробуйте! Прощаю вам еще раз. Так и быть, зайцем поеду я.
-en: 
+en: ‘Oh, {the devil take you|«чёрт с вами!»}! Better not try at all! I forgive you once again. {So be it|так и быть}, I’ll be the one to travel without a ticket.’
 
 # заголовок записи в книжке
 ru: Билет в бесплацкартном жестком вагоне
-en: 
+en: A ticket for a {hard-class carriage|жёсткий вагон — вагон с деревянными лавками и полками, без мягких диванов} without reserved seats
 
 # предмет для осмотра
 ru: Билет
 en: Ticket
 
 ru: Для Ипполита Матвеевича был куплен билет в бесплацкартном жестком вагоне,
-en: 
+en: For Ippolit Matveyevich they bought a ticket for a {hard-class carriage|жёсткий вагон — вагон с деревянными лавками и полками, без мягких диванов} without reserved seats,
 
 # подпись места
 ru: Бесплацкартный вагон
@@ -754,157 +754,157 @@ en: A carriage without reserved seats
 
 # дата и время
 ru: В поезде на Тихорецкую
-en: 
+en: On the train to Tikhoretskaya
 
 ru: в котором бывший предводитель и прибыл
-en: 
+en: in which the former Marshal duly arrived
 
 # дата и время
 ru: Минеральные Воды · июль 1927 года
-en: 
+en: Mineralnye Vody · July 1927
 
 # заголовок записи в книжке
 ru: Станция «Минеральные Воды»
-en: 
+en: Mineralnye Vody station
 
 ru: на уставленную олеандрами в зеленых кадках
-en: 
+en: at a station {lined with|уставленную (line — выстраивать(ся) вдоль, окаймлять)} oleanders in green tubs,
 
 # предмет для осмотра
 ru: Вывеска станции
-en: 
+en: The station sign
 
 ru: станцию «Минеральные Воды» Северо-Кавказских железных дорог
-en: 
+en: Mineralnye Vody Station of the North Caucasus Railways,
 
 # выбор игрока
 ru: Спрятаться за кадкой с олеандром
-en: 
+en: Hide behind an oleander tub
 
 # выбор игрока
 ru: Подойти к колумбовцам
-en: 
+en: Go up to the Columbus troupe
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич шагнул было к колумбовцам, но вспомнил «Скрябина» и попятился за кадку.
-en: 
+en: Ippolit Matveyevich took a step towards the Columbus troupe, but remembered the ‘Scriabin’ and backed away behind a tub.
 
 ru: и, стараясь не попадаться на глаза выгружавшимся из поезда колумбовцам, стал искать Остапа.
-en: 
+en: and, trying to {keep out of sight of|не попадаться на глаза (keep out of sight — не показываться)} the Columbus troupe, who were {piling out of|выгружались из (pile out — вывалиться гурьбой)} the train, began to look for Ostap.
 
 # выбор игрока
 ru: Ждать Остапа
-en: 
+en: Wait for Ostap
 
 # выбор игрока
 ru: Ехать за театром одному
-en: 
+en: Follow the theatre alone
 
 # дописано для игры (не из романа)
 ru: Но без Остапа ехать было некуда и не на что.
-en: 
+en: But without Ostap there was nowhere to go and nothing to pay the fare with.
 
 # заголовок записи в книжке
 ru: Новенькие дачные вагончики
-en: 
+en: {Brand-new|новенькие (brand-new — совсем новый, «с иголочки»)} little suburban carriages
 
 ru: Давно уже театр уехал в Пятигорск, разместясь в новеньких дачных вагончиках,
-en: 
+en: The theatre {had long since left|давно уже уехал (long since — давным-давно)} for Pyatigorsk, {settling into|разместившись в (settle into — устроиться в)} {brand-new|новенькие (brand-new — совсем новый, «с иголочки»)} little suburban carriages,
 
 # предмет для осмотра
 ru: Дачные вагончики
-en: 
+en: Little suburban carriages
 
 ru: а Остапа все не было.
-en: 
+en: and still {there was no sign of|не было и следа (no sign of — ни следа)} Ostap.
 
 # дата и время
 ru: Минеральные Воды · вечер
-en: 
+en: Mineralnye Vody · evening
 
 ru: Он приехал только вечером и нашел Воробьянинова в полном расстройстве.
-en: 
+en: He arrived only in the evening and found Vorobyaninov utterly distraught.
 
 # говорит: Ипполит Матвеевич
 ru: — Где вы были? — простонал предводитель. — Я так измучился!
-en: 
+en: ‘Where have you been?’ groaned the Marshal. ‘I’m so worn out!’
 
 # говорит: Остап Бендер
 ru: — Это вы-то измучились, разъезжая с билетом в кармане? А я, значит, не измучился?
-en: 
+en: ‘You’re worn out, are you, {riding about|разъезжая (ride about — разъезжать)} with a ticket in your pocket? And I, I suppose, am not worn out?
 
 # говорит: Остап Бендер
 ru: Это не меня, следовательно, согнали с буферов вашего поезда в Тихорецкой?
-en: 
+en: ‘So it wasn’t me, then, who was {chased off|согнан с (chase off — прогнать)} the buffers of your train at Tikhoretskaya?
 
 # заголовок записи в книжке
 ru: Товарный поезд с пустыми нарзанными бутылками
-en: 
+en: A {goods train|товарный поезд} with empty Narzan bottles
 
 # говорит: Остап Бендер
 ru: Это, значит, не я сидел там три часа, как дурак, ожидая товарного поезда с пустыми нарзанными бутылками?
-en: 
+en: ‘And it wasn’t me, I suppose, who sat there for three hours like a fool, waiting for a {goods train|товарный поезд} with empty Narzan bottles?
 
 # предмет для осмотра
 ru: Нарзанные бутылки
-en: 
+en: Narzan bottles
 
 # крылатая фраза (кусок строки)
 ru: Вы — свинья, гражданин предводитель!
-en: 
+en: You are a swine, Citizen Marshal!
 
 # говорит: Остап Бендер
 ru: Вы — свинья, гражданин предводитель! Где театр?
-en: 
+en: ‘You are a swine, Citizen Marshal! Where is the theatre?’
 
 # говорит: Ипполит Матвеевич
 ru: — В Пятигорске.
-en: 
+en: ‘In Pyatigorsk.’
 
 # выбор игрока
 ru: Ехать сейчас же
-en: 
+en: Go {at once|сейчас же, немедленно}
 
 # выбор игрока
 ru: Заночевать в Минеральных Водах
-en: 
+en: Spend the night in Mineralnye Vody
 
 # дописано для игры (не из романа)
 ru: Но ночевать на станции было негде, а театр был уже в Пятигорске.
-en: 
+en: But there was nowhere to spend the night at the station, and the theatre was already in Pyatigorsk.
 
 # говорит: Остап Бендер
 ru: — Едем! Я кое-что накропал по дороге. Чистый доход выражается в трех рублях. Это, конечно, немного, но на первое обзаведение нарзаном и железнодорожными билетами хватит.
-en: 
+en: ‘Let’s go! I {scraped together|накропал (scrape together — наскрести)} a little something on the way. The net income amounts to three roubles. That isn’t much, of course, but it will be enough {to set us up|«на первое обзаведение» — чтобы для начала обзавестись (set up — снабдить, обеспечить)} with Narzan and railway tickets for a start.’
 
 # подпись места · заголовок записи в книжке
 ru: Дачный поезд
-en: 
+en: The suburban train
 
 # дата и время
 ru: Дачный поезд · вечер
-en: 
+en: The suburban train · evening
 
 ru: Дачный поезд, бренча, как телега,
-en: 
+en: The suburban train, rattling like a cart,
 
 # предмет для осмотра
 ru: Колеса стучат
-en: 
+en: The wheels clatter
 
 ru: в пятьдесят минут дотащил путешественников до Пятигорска.
-en: 
+en: dragged the travellers to Pyatigorsk in fifty minutes.
 
 # выбор: мысль
 ru: Горы за открытым бортом…
-en: 
+en: Mountains beyond the open side of the carriage…
 
 # заголовок записи в книжке
 ru: Змейка, Бештау и Машук
-en: 
+en: Zmeyka, Beshtau and Mashuk
 
 ru: Мимо Змейки
-en: 
+en: Past Zmeyka
 
 ru: концессионеры прибыли к подножью Машука.
-en: 
+en: the concessionaires arrived {at the foot of|у подножия (foot — нога; подножие)} Mashuk.
