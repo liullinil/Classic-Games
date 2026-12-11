@@ -419,7 +419,7 @@ en: Go and fetch the caretaker
 
 # дописано для игры (не из романа)
 ru: Остап двинулся было вниз, к дворнику, но вспомнил, что американские замки он открывал и не такие.
-en: Ostap set off downstairs for the caretaker, but remembered that he had opened {American locks|«американский замок» — замок с защёлкой: запирается сам, стоит захлопнуть дверь} far trickier than this one.
+en: Ostap set off downstairs for the caretaker, but remembered that he had opened {Yale locks|«американские замки» — замки с защёлкой: запираются сами, стоит захлопнуть дверь (по имени изобретателя Лайнуса Йейла)} far trickier than this one.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Американский замок
@@ -429,7 +429,7 @@ ru: Стараясь не запачкаться о голого, Остап п�
 en: Taking care not to soil himself on the naked man, Ostap went up to the door,
 
 ru: сунул в щель американского замка длинный желтый ноготь большого пальца и осторожно стал поворачивать его справа налево и сверху вниз.
-en: thrust the long yellow nail of his thumb into the slot of the {American lock|«американский замок» — замок с защёлкой: запирается сам, стоит захлопнуть дверь} and carefully began turning it from right to left and from top to bottom.
+en: thrust the long yellow nail of his thumb into the slot of the {Yale lock|«американский замок» — замок с защёлкой: запирается сам, стоит захлопнуть дверь (по имени изобретателя Лайнуса Йейла)} and carefully began turning it from right to left and from top to bottom.
 
 ru: Дверь бесшумно отворилась, и голый с радостным воем вбежал в затопленную квартиру.
 en: The door swung open noiselessly, and with a joyful howl the naked man ran into the flooded flat.
