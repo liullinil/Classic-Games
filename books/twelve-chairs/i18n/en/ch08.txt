@@ -49,7 +49,7 @@ ru: Прежнего за грубое обращение с воспитанн�
 en: His predecessor had been removed from his post for rough treatment of the {pupils|«воспитанницы» — так, как в пансионе для девиц, названы старушки богадельни} and appointed conductor of a symphony orchestra.
 
 ru: Альхен ничем не напоминал своего невоспитанного начальника.
-en: Alkhen in no way resembled his {ill-bred|«невоспитанный» (игра слов: воспитанницы — невоспитанный начальник)} chief.
+en: Alkhen in no way resembled his {ill-bred|«невоспитанный» (игра слов: воспитанницы — невоспитанный начальник)} predecessor.
 
 ru: В порядке уплотненного рабочего дня он принял на себя управление домом и с пенсионерками обращался отменно вежливо,
 en: {In the interests of the compacted working day|«в порядке уплотнённого рабочего дня» — советский канцелярский оборот: совмещая несколько должностей}, he had taken over the management of the home and treated the pensioners with exquisite politeness,
@@ -1061,7 +1061,7 @@ en: Ostap Bender’s Acquaintances
 
 # говорит: Остап Бендер
 ru: — Один мой знакомый, — сказал Остап веско, — тоже продавал государственную мебель. Теперь он пошел в монахи — сидит в допре.
-en: ‘An acquaintance of mine,’ said Ostap weightily, ‘also used to sell state furniture. Now he’s become a monk — he’s sitting in {the house of correction|«допр» — дом принудительных работ, тюрьма}.’
+en: ‘An acquaintance of mine,’ said Ostap weightily, ‘also used to sell state furniture. Now he’s become a monk — he’s {shut away|заперт, сидит взаперти (shut away — запереть, упрятать; и о монахе в келье, и об арестанте)} in {the house of correction|«допр» — дом принудительных работ, тюрьма}.’
 
 # говорит: Паша Эмильевич
 ru: — Мне ваши беспочвенные обвинения странны, — заметил Паша Эмильевич, от которого шел сильный запах пенных струй.
