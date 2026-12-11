@@ -73,7 +73,10 @@
 16. **Заметки «как запомнить» общие на всю книгу**: заметку к лемме, у которой её ещё нет, пиши в свой
    `notes/chNN.txt`, даже если лемма впервые появилась в словаре другой главы. Повторять зацепку, уже
    использованную в другой заметке, не нужно.
-17. **Нужного значения нет в общем словаре** (butt — «обух», dim — «несмышлёный», Pop — «папаша») — разметка
+17. **Строка-цитата, совпадающая с заголовком из book.txt**, повторяет его регистр (каждое слово с прописной);
+   в реплике та же фраза — обычным регистром. Одиночная буква, которая совпадает со словом словаря (нота A и
+   артикль a), — только разметкой: {A|ля (нота)}.
+18. **Нужного значения нет в общем словаре** (butt — «обух», dim — «несмышлёный», Pop — «папаша») — разметка
    в строке; общую запись не трогать (её расширит редактор, если значение частое). Если третья форма совпадает
    с инфинитивом (overcome, come), достаточно разбора `[гл., 3-я ф.; инф.]`.
 
@@ -145,7 +148,7 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | Старкомхоз | Stargorod Municipal Services |
 | губисполком | the Provincial Executive Committee |
 | депо; трибуна; кинохроника | depot; stand; newsreel |
-| субботник; хозрасчёт | voluntary Saturday work; self-financing |
+| субботник; хозрасчёт | voluntary Saturday work (исчисляемо: a day of voluntary Saturday work); self-financing |
 | номера «Сорбонна» | the Sorbonne rooms |
 | 2-й дом Старсобеса; богадельня | Stargorod Social Security Home No. 2; almshouse |
 | штиблеты | ankle boots |
@@ -310,6 +313,14 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | сидеть между двух стульев | sitting between two chairs (подсказка: англ. fall between two stools) |
 | подушка-думка | little cushion |
 | нарзаны | Narzans |
+| трамвайная станция; трамвайный вагон; вагоностроительный завод | the tram station; tramcar (car); the tramcar works |
+| распорядитель; «слово предоставляется» | steward; … has the floor |
+| качать (подбрасывать на руках) | toss in the air |
+| Пищетрест; Маслоцентр; Госбанк; Комбанк | the Food Trust; the Butter Centre; the State Bank; the Municipal Bank |
+| ГубКК; городская управа; комхоз | the Provincial Control Commission; the town board; municipal services office |
+| нэп | NEP |
+| кинохроникёры | the newsreel men |
+| Принц Датский (о Маховике) | the Prince of Denmark |
 | № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
 
 Новое сквозное слово, которого нет в таблице, — как решил, так и пиши одинаково по всей главе и упомяни в отчёте.
