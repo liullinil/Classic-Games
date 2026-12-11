@@ -53,6 +53,19 @@
    переводить по смыслу.
 9. **Строки «дописано для игры»** (комментарий) — тоже переводить; выборы — коротко, как кнопка.
 10. **Даты и время** — по-британски: `Friday, 15 April 1927`, `half past seven`, `the 1st of May` / `1 May`.
+11. **Надписи** — заголовки записей в книжке, подписи мест, предметы для осмотра — как обычное предложение
+   (sentence case: `The caretaker’s lodge`, `A coat with an astrakhan collar`); в игре они показываются прописными.
+   Заголовки глав и частей (`book.txt`) — с заглавных слов (Title Case). Выборы, кнопки, часы — как предложение.
+   **Надпись, уже переведённая в другой главе, заранее вписана в твою** (строка `en:` не пустая) — оставь её как
+   есть: книжка общая на всю книгу. Если она явно неверна — исправь и напиши об этом в отчёте.
+12. **Слова через дефис** (mother-in-law, pince-nez, close-cropped, pre-war, dapple-grey) — **только разметкой**:
+   проверка делит слово по дефису, и «тёща» распалась бы на mother + in + law. Части, которые сами не слова
+   (pince, nez, pre, ti-ri-rim), в словарь не записывать. co-operative → `cooperative` (слитно — так тоже британское).
+13. **Сокращение «существительное + ’s» вместо is** (`the coffin’s ready`) не употреблять — форма с ’s в словаре одна
+   и занята притяжательной (Ostap’s); писать `is` полностью. С местоимениями (it’s, he’s, that’s) — можно.
+14. **Одиночные буквы и сокращения** — тоже слова: город N — `n = [имя]` (уже в словаре), «К», «№» — разметкой.
+15. **Реплика на несколько абзацев** — по-британски: в конце продолжающегося абзаца кавычка не закрывается,
+   новый абзац открывается ‘. Строка-кусок реплики (крылатая фраза) — тот же текст, без кавычек.
 
 ### Передача имён
 
@@ -201,6 +214,50 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | «Заседание продолжается» | ‘The meeting continues’ |
 | Великий комбинатор | the great schemer |
 | гражданин, граждане / товарищ | citizen, citizens / comrade |
+| господин Воробьянинов (обращение) | Mr Vorobyaninov |
+| гробовых дел мастер; мастер Безенчук; гробовщики | master coffin-maker; Master Bezenchuk; the undertakers |
+| «мастера» (Безенчук о себе и о коллегах) | the craftsmen |
+| похоронное бюро «Нимфа»; «нимфы» (три владельца) | the ‘Nymph’ funeral bureau; the ‘Nymphs’ (внутри реплики — “Nymph”) |
+| «туды его (её, их) в качель» (присказка Безенчука) | ‘swing it (her, ’em) to blazes’ — с подсказкой |
+| «Сделал свое дело — и уходи» | ‘Business done — now leave’ |
+| «Милости просим» | ‘Welcome’ |
+| «Почёт дорогому гостю» | ‘Honour to our dear guest’ |
+| уездный город N | the district town of N |
+| стол регистрации смертей и браков | the deaths and marriages registration desk |
+| уисполком; губисполком | District Executive Committee; Provincial Executive Committee |
+| улица имени товарища Губернского | Comrade Gubernsky Street |
+| Советская / Красноармейская / Кооперативная улица; улица Ленских событий | Soviet / Red Army / Cooperative Street; Lena Events Street |
+| церковь Фрола и Лавра | the Church of Florus and Laurus |
+| ряса; попадья | cassock; the priest’s wife |
+| стяжатель | money-grubber |
+| иллюзион (кинематограф) | picture palace |
+| «Плуг и молот» | the ‘Plough and Hammer’ cooperative |
+| утиный картуз; пальто с барашковым воротником | duck-billed cap; a coat with an astrakhan collar |
+| штучные брюки | striped trousers |
+| касса / кассир (на вокзале) | booking office / booking clerk |
+| аптека / провизор | the chemist’s / pharmacist |
+| брандмейстер | fire chief |
+| тёща; свояченица | mother-in-law; sister-in-law |
+| отпускные | holiday pay |
+| поезд ускоренный / курьерский / почтовый / дальнего следования | semi-fast / courier train / mail train / long-distance train |
+| стрелка (ж.-д.); полоса отчуждения | the points; the zone of alienation |
+| Ермаки Тимофеевичи (носильщики) | the Yermak Timofeyeviches |
+| флакон «Титаника» | a bottle of ‘Titanic’ |
+| беспартийный | non-Party |
+| обед (днём) | lunch |
+| Старгуброзыск; Старгубстрах | the Stargorod CID; the Stargorod Provincial Insurance Office |
+| допр | the house of correction |
+| привозной рынок | the produce market |
+| полицмейстер | police chief |
+| многоженец | polygamist |
+| серый в яблоках | dapple-grey |
+| присловья Тихона: «буду говорить», «положим» | ‘so to speak’, ‘let’s say’ |
+| «Сам ты …!» | ‘You’re a … yourself!’ |
+| «Огонёк» (журнал) | ‘The Little Flame’ |
+| страхкасса; касса взаимопомощи | health insurance office; mutual aid fund |
+| керосиновая лампа | paraffin lamp |
+| голубчик | my dear |
+| № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
 
 Новое сквозное слово, которого нет в таблице, — как решил, так и пиши одинаково по всей главе и упомяни в отчёте.
 
@@ -262,7 +319,7 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | формы to be | наст., 1 л. ед. ч. (am); наст., 3 л. ед. ч. (is); наст., мн. ч. и 2 л. (are); прош., ед. ч. (was); прош., мн. ч. и 2 л. (were) |
 | прилагательное, наречие | сравн. ст. (bigger, more slowly); превосх. ст. (biggest, most) |
 | местоимение | личн. (I, he); объектн. п. (me, him, them); притяж. (my, his; самостоятельные — mine, his); указ. (this, those); вопр.; относ. (who, which, that); возвр. (himself); неопр. (some, any, nobody) |
-| прочее | сокр. (don’t = do + not); фраз. гл. — в разметке строки (см. ниже); притяж. ф. имени (Ostap’s) |
+| прочее | сокр. (don’t = do + not); фраз. гл. — в разметке строки (см. ниже); притяж. ф. имени (Ostap’s); сущ. мн. ч., притяж. ф. (watchmen’s); мест., притяж. ф. (else’s); o’clock — нар. |
 
 Образцы:
 

@@ -109,7 +109,7 @@ en: It was already almost dark. Against the fading glow of sunset could be seen 
 
 # заголовок записи в книжке
 ru: Три «нимфа»
-en: Three ‘Nymphs’
+en: Three ‘{Nymphs|«три нимфа» — нарочно в мужском роде: «нимфами» прозвали трёх владельцев похоронного бюро «Нимфа»}’
 
 ru: Тут же рядом сидели на корточках три «нимфа» и, облизывая ложки, ели из чугунного горшочка гречневую кашу.
 en: Right beside him three ‘Nymphs’ were squatting on their heels, licking their spoons as they ate buckwheat porridge out of a little {cast-iron|чугунный} pot.
