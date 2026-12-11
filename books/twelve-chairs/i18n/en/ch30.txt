@@ -209,7 +209,7 @@ en: ‘You see, Kisa, how I suffer, what dangers I expose myself to {on account 
 
 # заголовок записи в книжке
 ru: Красная ручка с пером № 86
-en: Red pen with a {No.|№ — номер} 86 nib
+en: A red penholder with a {No.|№ — номер} 86 nib
 
 # говорит: Остап Бендер
 ru: Эти арифметические знаки нанесены мне большой самопадающей ручкой с пером номер восемьдесят шесть.

@@ -430,6 +430,11 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | песни: «Барыня»; «Яблочко»; «Сердце красавицы»; «Боже, царя храни!» | ‘Barynya’; ‘Little Apple’; ‘The Heart of a Beauty’; ‘God Save the Tsar’ |
 | пароход: задира-кларнет; «самовары» (медные трубы); клистирный батальон | the belligerent clarinet; ‘samovars’; the enema battalion |
 | тиражная лоханка; деткомиссия; скрижаль; ответственные работники | the lottery tub; Children’s Commission; tablet; senior officials |
+| театр: касса; окошечко кассы; партер; антракт; фойе; афиша | box office; box-office window; the stalls; interval; foyer; playbill |
+| Наркомпрос; Госмедторг; МКХ; соцстрах | the People’s Commissariat of Education; State Medical Trade store; Moscow Municipal Services; Social Insurance |
+| лейб-гробовщик; «Яичница» (жених Эллочки); Кисочка; Ипа; фортинбрасовцы | undertaker-in-ordinary; Omelette; Kisochka; Ipa; Fortinbrasites |
+| кобеляж, кобелировать; «самопадающая ручка» | tomcatting; self-falling pen |
+| сквер; пролётки | little public garden; droshkies |
 | № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
 
 Новое сквозное слово, которого нет в таблице, — как решил, так и пиши одинаково по всей главе и упомяни в отчёте.
