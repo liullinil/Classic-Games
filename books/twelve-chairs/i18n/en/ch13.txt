@@ -3,1456 +3,1456 @@
 
 # крылатая фраза (кусок строки)
 ru: Дышите глубже: вы взволнованы!
-en: 
+en: Breathe Deeply: You Are Agitated!
 
 # подпись места · заголовок записи в книжке
 ru: Гусище
-en: 
+en: Gusishche
 
 # заголовок записи в книжке
 ru: Гаврилин
-en: 
+en: Gavrilin
 
 # подпись места
 ru: Центр Старгорода
-en: 
+en: The centre of Stargorod
 
 # дата и время
 ru: Воскресенье, 1 мая 1927 года · утро
-en: 
+en: Sunday, 1 May 1927 · morning
 
 # заголовок записи в книжке
 ru: Виктор Михайлович Полесов
-en: 
+en: Viktor Mikhailovich Polesov
 
 ru: В утро Первого мая Виктор Михайлович Полесов, снедаемый обычной жаждой деятельности, выскочил на улицу и помчался к центру.
-en: 
+en: On the morning of the First of May, Viktor Mikhailovich Polesov, consumed by his usual thirst for activity, dashed out into the street and tore off towards the centre.
 
 ru: Сперва его разнообразные таланты не могли найти себе должного применения, потому что народу было еще мало и праздничные трибуны, оберегаемые конными милиционерами, были пусты.
-en: 
+en: At first his varied talents could find no proper application, because there were still few people about and the holiday stands, guarded by mounted militiamen, were empty.
 
 # предмет для осмотра
 ru: Трибуны
-en: 
+en: Stands
 
 ru: Но часам к девяти в разных концах города замурлыкали, засопели и засвистали оркестры.
-en: 
+en: But by about nine o’clock bands began to purr, wheeze and whistle in different parts of the town.
 
 ru: Из ворот выбегали домашние хозяйки.
-en: 
+en: Housewives came running out of the gateways.
 
 ru: Колонна музработников, в мягких отложных воротничках, каким-то образом втиснулась в середину шествия железнодорожников, путаясь под ногами и всем мешая.
-en: 
+en: A column of {music workers|«музработники» — музыкальные работники (советское сокращение)} in soft {turn-down collars|отложные воротнички (turn down — отгибать вниз)} had somehow squeezed itself into the middle of the railwaymen’s procession, {getting under everyone’s feet|путаясь под ногами} and in everyone’s way.
 
 # заголовок записи в книжке
 ru: Зеленый фанерный паровоз серии «Щ»
-en: 
+en: A green plywood locomotive of the ‘Shch’ class
 
 ru: Грузовик, на который был надет зеленый фанерный паровоз серии «Щ», все время наскакивал на музработников сзади.
-en: 
+en: A lorry wearing a green plywood locomotive of the ‘Shch’ class kept running into the music workers from behind.
 
 ru: При этом на тружеников гобоя и флейты из самого паровозного брюха неслись крики:
-en: 
+en: And all the while, from the very belly of the locomotive, shouts came flying at the toilers of the oboe and the flute:
 
 # говорит: Из паровозного брюха
 ru: — Где ваш распорядитель? Вам разве по Красноармейской?! Не видите, влезли и создали пробку!
-en: 
+en: ‘Where’s your steward? Are you even supposed to be on Red Army Street?! Can’t you see? You’ve barged in and caused a jam!’
 
 # предмет для осмотра
 ru: Паровоз
-en: 
+en: Locomotive
 
 # выбор игрока
 ru: Вмешаться в дело
-en: 
+en: Step in
 
 # выбор игрока
 ru: Посмотреть с тротуара
-en: 
+en: Watch from the pavement
 
 # дописано для игры (не из романа)
 ru: Смотреть со стороны Виктор Михайлович не умел.
-en: 
+en: Viktor Mikhailovich had never known how to watch {from the sidelines|со стороны (sidelines — боковые линии поля: «из-за бровки»)}.
 
 ru: Тут, на горе музработников, в дело вмешался Виктор Михайлович.
-en: 
+en: At this point, to the misfortune of the music workers, Viktor Mikhailovich stepped in.
 
 # говорит: Полесов
 ru: — Конечно же, вам сюда, в тупик надо сворачивать! Праздника даже не могут организовать! — надрывался Полесов. — Сюда! Сюда! Удивительное безобразие!
-en: 
+en: ‘Of course you’ve got to turn off here, into the dead end! They can’t even organise a holiday!’ Polesov yelled himself hoarse. ‘This way! This way! An astonishing disgrace!’
 
 ru: Грузовики Старкомхоза и Мельстроя развозили детей.
-en: 
+en: Lorries belonging to {Stargorod Municipal Services|«Старкомхоз» — Старгородское коммунальное хозяйство} and {Mill Construction|«Мельстрой» — сокращённое название: мельничное строительство} were driving children about.
 
 # подпись места
 ru: Старкомхоз
-en: 
+en: {Stargorod Municipal Services|«Старкомхоз» — Старгородское коммунальное хозяйство}
 
 ru: Самые маленькие стояли у бортов грузовика, а ростом побольше — в середине.
-en: 
+en: The very smallest stood along the sides of the lorry, and the bigger ones in the middle.
 
 ru: Несовершеннолетнее воинство потряхивало бумажными флажками и веселилось до упаду.
-en: 
+en: The under-age host shook its little paper flags and {made merry fit to drop|веселилось до упаду}.
 
 ru: Стучали пионерские барабаны.
-en: 
+en: {Pioneer|пионерский (пионеры — детская коммунистическая организация)} drums were beating.
 
 ru: Допризывники выгибали груди и старались идти в ногу.
-en: 
+en: {Pre-conscription|«допризывники» — юноши, проходящие военную подготовку до призыва в армию} youths puffed out their chests and tried to {keep in step|идти в ногу}.
 
 ru: Было тесно, шумно и жарко.
-en: 
+en: It was crowded, noisy and hot.
 
 ru: Ежеминутно образовывались заторы и ежеминутно же рассасывались.
-en: 
+en: Every minute jams would form, and every minute they would melt away again.
 
 ru: Чтобы скоротать время в заторе, качали старичков и активистов.
-en: 
+en: To {while away|скоротать (while away — коротать время)} the time in a jam, people {tossed|«качали» — подбрасывали на руках в воздух (в знак восторга, почёта)} old men and activists in the air.
 
 ru: Старички причитали бабьими голосами.
-en: 
+en: The old men wailed in womanish voices.
 
 ru: Активисты летали молча, с серьезными лицами.
-en: 
+en: The activists flew in silence, with serious faces.
 
 # выбор игрока
 ru: Продраться на другую сторону
-en: 
+en: Push through to the other side
 
 # выбор игрока
 ru: Обойти колонну стороной
-en: 
+en: Go round the column
 
 # дописано для игры (не из романа)
 ru: Обходить было далеко. Виктор Михайлович полез напрямик.
-en: 
+en: It was a long way round. Viktor Mikhailovich pushed straight through.
 
 ru: В одной веселой колонне приняли продиравшегося на другую сторону Виктора Михайловича за распорядителя и стали качать его.
-en: 
+en: In one merry column Viktor Mikhailovich, who was pushing his way through to the other side, was {mistaken for|принят за (mistake for — спутать с, принять за)} a steward, and they began tossing him in the air.
 
 ru: Полесов дергал ногами, как паяц.
-en: 
+en: Polesov jerked his legs like a clown.
 
 # заголовок записи в книжке
 ru: Чучело Чемберлена
-en: 
+en: The effigy of Chamberlain
 
 # предмет для осмотра
 ru: Чучело
-en: 
+en: Effigy
 
 ru: Понесли чучело английского министра Чемберлена, которого рабочий с анатомической мускулатурой бил картонным молотом по цилиндру.
-en: 
+en: They carried past an effigy of the English minister Chamberlain, whom a worker with anatomical musculature was hitting on the {top hat|цилиндр (шляпа)} with a cardboard hammer.
 
 ru: Проехали на автомобиле три комсомольца во фраках и белых перчатках.
-en: 
+en: Three {Komsomol members|комсомольцы (Komsomol — Коммунистический союз молодёжи)} in tailcoats and white gloves drove past in a motor car.
 
 ru: Они сконфуженно поглядывали на толпу.
-en: 
+en: They kept glancing at the crowd in embarrassment.
 
 # крылатая фраза (кусок строки)
 ru: Буржуй! Отдай подтяжки!
-en: 
+en: Bourgeois! Give back the braces!
 
 # говорит: С тротуара
 ru: — Васька! — кричали с тротуара. — Буржуй! Отдай подтяжки!
-en: 
+en: ‘Vaska!’ people shouted from the pavement. ‘Bourgeois! Give back the braces!’
 
 ru: Девушки пели.
-en: 
+en: Girls were singing.
 
 # заголовок записи в книжке
 ru: Альхен
-en: 
+en: Alkhen
 
 ru: В толпе служащих собеса шел Альхен с большим красным бантом на груди и задумчиво гнусил:
-en: 
+en: Among the crowd of {Social Security|«собес» — отдел социального обеспечения} employees walked Alkhen, with a big red bow on his chest, pensively droning through his nose:
 
 # стихи: строки через « / »
 ru: Но от тайги до британских морей / Красная Армия всех сильней!..
-en: 
+en: But from the taiga to the British sea / The Red Army is the strongest there can be!…
 
 # предмет для осмотра
 ru: Бант
-en: 
+en: Bow
 
 ru: Физкультурники по команде раздельно кричали нечто невнятное.
-en: 
+en: On command, the athletes chanted something unintelligible, syllable by syllable.
 
 ru: Все шло, ехало и маршировало к новому трамвайному депо, из которого ровно в час дня должен был выйти первый в Старгороде вагон электрического трамвая.
-en: 
+en: Everything walked, drove and marched towards the new tram depot, from which, at precisely one o’clock, the first electric tramcar in Stargorod was due to emerge.
 
 # дата и время
 ru: Двадцатый год · субботник
-en: 
+en: The year 1920 · a {voluntary Saturday|«субботник» — добровольная бесплатная работа в выходной день}
 
 ru: Никто в точности не знал, когда начали строить старгородский трамвай.
-en: 
+en: Nobody knew exactly when they had begun building the Stargorod tramway.
 
 ru: Как-то, в двадцатом году, когда начались субботники, деповцы и канатчики пошли с музыкой на Гусище и весь день копали какие-то ямы.
-en: 
+en: One day in 1920, when the {voluntary Saturdays|«субботники» — добровольная бесплатная работа в выходные дни} began, the depot workers and the rope-makers marched off to Gusishche with a band and spent the whole day digging some pits or other.
 
 ru: Нарыли очень много глубоких и больших ям.
-en: 
+en: They dug a great many deep, big pits.
 
 ru: Среди работающих бегал товарищ в инженерской фуражке.
-en: 
+en: A comrade in an engineer’s cap ran about among the workers.
 
 ru: За ним ходили с разноцветными шестами десятники.
-en: 
+en: Foremen with multicoloured poles followed him around.
 
 ru: В следующий субботник работали в том же месте.
-en: 
+en: On the next {voluntary Saturday|«субботник» — добровольная бесплатная работа в выходной день} they worked in the same place.
 
 ru: Две ямы, вырытые не там, где надо, пришлось снова завалить.
-en: 
+en: Two pits, dug in the wrong place, had to be filled in again.
 
 ru: Товарищ в инженерской фуражке налетал на десятников и требовал объяснений.
-en: 
+en: The comrade in the engineer’s cap flew at the foremen and demanded explanations.
 
 ru: Новые ямы рыли еще глубже и шире.
-en: 
+en: The new pits were dug even deeper and wider.
 
 ru: Потом привезли кирпич, и появились настоящие строительные рабочие.
-en: 
+en: Then bricks were brought, and real building workers appeared.
 
 ru: Они начали выкладывать фундамент.
-en: 
+en: They began to lay the foundations.
 
 # дата и время
 ru: Годы запустения · зима
-en: 
+en: The years of neglect · winter
 
 ru: Затем все стихло.
-en: 
+en: Then everything went quiet.
 
 ru: Товарищ в инженерской фуражке приходил еще иногда на опустевшую постройку и долго расхаживал в обложенной кирпичом яме, бормоча:
-en: 
+en: The comrade in the engineer’s cap still came now and then to the deserted building site and paced up and down for a long time in the brick-lined pit, muttering:
 
 # выбор: мысль
 ru: Хозрасчет…
-en: 
+en: {Self-financing|«хозрасчёт» — хозяйственный расчёт: предприятие должно само окупать свои расходы}…
 
 # крылатая фраза (кусок строки)
 ru: Хозрасчет.
-en: 
+en: {Self-financing|«хозрасчёт» — хозяйственный расчёт: предприятие должно само окупать свои расходы}.
 
 # говорит: Инженер Треухов
 ru: — Хозрасчет.
-en: 
+en: ‘{Self-financing|«хозрасчёт» — хозяйственный расчёт: предприятие должно само окупать свои расходы}.’
 
 ru: Он похлопывал по фундаменту палкой и бежал домой, в город, закрывая ладонями замерзшие уши.
-en: 
+en: He would tap the foundations with his stick and run home, into town, covering his frozen ears with his palms.
 
 # заголовок записи в книжке
 ru: Инженер Треухов
-en: 
+en: Engineer Treukhov
 
 ru: Фамилия инженера была Треухов.
-en: 
+en: The engineer’s name was Treukhov.
 
 ru: Трамвайная станция, постройка которой замерла на фундаменте, была задумана Треуховым уже давно, еще в 1912 году, но городская управа проект отвергла.
-en: 
+en: The tram station, whose construction had stalled at the foundations, had been conceived by Treukhov long ago, as far back as 1912, but the {town board|«городская управа» — исполнительный орган городского самоуправления до революции} had rejected the project.
 
 ru: Через два года Треухов возобновил штурм городской управы, но помешала война.
-en: 
+en: Two years later Treukhov renewed his assault on the town board, but the war {got in the way|помешала (get in the way — мешать, становиться помехой)}.
 
 ru: После войны помешала революция.
-en: 
+en: After the war, the revolution {got in the way|помешала (get in the way — мешать, становиться помехой)}.
 
 ru: Теперь помешали нэп, хозрасчет, самоокупаемость.
-en: 
+en: Now it was {NEP|нэп — новая экономическая политика (1921–1928): частная торговля и рынок}, {self-financing|«хозрасчёт»} and {self-sufficiency|«самоокупаемость»: дело должно само окупать свои расходы} that {got in the way|помешали (get in the way — мешать, становиться помехой)}.
 
 # дата и время
 ru: Годы запустения · лето
-en: 
+en: The years of neglect · summer
 
 ru: Фундамент на лето зарастал цветами,
-en: 
+en: Every summer the foundations became overgrown with flowers,
 
 ru: а зимой дети устраивали там ледяные горки.
-en: 
+en: and in winter children made ice slides there.
 
 # подпись места
 ru: Квартира инженера Треухова
-en: 
+en: Engineer Treukhov’s flat
 
 # дата и время
 ru: Прежде
 en: In the past
 
 ru: Треухов мечтал о большом деле.
-en: 
+en: Treukhov dreamt of a great undertaking.
 
 ru: Ему нудно было служить в отделе благоустройства Старкомхоза, чинить обочины тротуаров и составлять сметы на установку афишных тумб.
-en: 
+en: He found it tedious serving in the {public amenities department|«отдел благоустройства» — ведал улицами, тротуарами, освещением, озеленением} of {Stargorod Municipal Services|«Старкомхоз» — Старгородское коммунальное хозяйство}, repairing kerbs and drawing up estimates for the installation of {advertising pillars|«афишные тумбы» — круглые тумбы для афиш}.
 
 ru: Но большого дела не было.
-en: 
+en: But there was no great undertaking.
 
 ru: Проект трамвая, снова поданный на рассмотрение, барахтался в высших губернских инстанциях, одобрялся, не одобрялся, переходил на рассмотрение в центр, но независимо от одобрения или неодобрения покрывался пылью, потому что ни в том, ни в другом случае денег не давали.
-en: 
+en: The tramway project, submitted once again for consideration, floundered about in the higher provincial authorities, was approved, was not approved, was passed on to {the centre|«в центр» — в центральные власти, в Москву} for consideration, but, regardless of approval or disapproval, gathered dust, because in neither case was any money forthcoming.
 
 # выбор игрока
 ru: Кричать на жену про извозчиков
-en: 
+en: Shout at your wife about the cabmen
 
 # выбор игрока
 ru: Промолчать
-en: 
+en: Say nothing
 
 # дописано для игры (не из романа)
 ru: Молчать Треухов не мог: трамвай не давал ему покоя.
-en: 
+en: Treukhov could not keep silent: the tram gave him no peace.
 
 # говорит: Инженер Треухов
 ru: — Это варварство! — кричал Треухов на жену. — Денег нет? А переплачивать на извозопромышленников, на гужевую доставку на станцию товаров есть деньги? Старгородские извозчики дерут с живого и с мертвого! Конечно, монополия мародеров! Попробуй пешком с вещами за пять верст на вокзал пройтись!.. Трамвай окупится в шесть лет!
-en: 
+en: ‘It’s barbarism!’ Treukhov would shout at his wife. ‘No money? But there’s money for overpaying the {carting contractors|«извозопромышленники» — хозяева извоза: конных экипажей и подвод}, for {horse-drawn|«гужевой» — на лошадях (drawn — тянутый)} delivery of goods to the station? The Stargorod cabmen {fleece the living and the dead|«дерут с живого и с мёртвого» — обдирают всех подряд (fleece — остричь овцу; обобрать)}! Of course — a monopoly of marauders! Just try walking five versts to the station with your luggage!… The tram would {pay for itself|окупится (pay for itself — окупить себя)} in six years!’
 
 ru: Его блеклые усы гневно обвисали. Курносое лицо шевелилось.
-en: 
+en: His faded moustache drooped angrily. His {snub-nosed|курносое} face {worked|«шевелилось» — подёргивалось (work — о лице: подёргиваться от волнения)}.
 
 # заголовок записи в книжке
 ru: Чертежи на синей бумаге
-en: 
+en: Drawings on blue paper
 
 # предмет для осмотра
 ru: Чертежи
-en: 
+en: Drawings
 
 ru: Он вынимал из стола напечатанные светописью на синей бумаге чертежи и сердито показывал их жене в тысячный раз.
-en: 
+en: He would take out of his desk the drawings, {printed photographically|«напечатанные светописью» — светокопии, «синьки» (светопись — старое слово для «фотографии»; по-английски такой чертёж — blueprint)} on blue paper, and angrily show them to his wife for the thousandth time.
 
 ru: Тут были планы станции, депо и двенадцати трамвайных линий.
-en: 
+en: There were plans of the station, the depot and twelve tram lines.
 
 # говорит: Инженер Треухов
 ru: — Черт с ними, с двенадцатью. Потерпят. Но три, три линии! Без них Старгород задохнется.
-en: 
+en: ‘{The devil take|«чёрт с ними» (букв. «пусть чёрт возьмёт»)} the twelve. They can wait. But three — three lines! Without them Stargorod will suffocate.’
 
 ru: Треухов фыркал и шел в кухню пилить дрова.
-en: 
+en: Treukhov would snort and go into the kitchen to saw firewood.
 
 ru: Все хозяйственные работы по дому он выполнял сам.
-en: 
+en: He did all the household jobs himself.
 
 # предмет для осмотра
 ru: Люлька
-en: 
+en: Cradle
 
 # заголовок записи в книжке
 ru: Люлька и стиральная машина
-en: 
+en: The cradle and the washing machine
 
 ru: Он сконструировал и построил люльку для ребенка и стиральную машину.
-en: 
+en: He designed and built a cradle for the baby and a washing machine.
 
 ru: Первое время сам стирал белье, объясняя жене, как нужно обращаться с машиной.
-en: 
+en: At first he did the washing himself, explaining to his wife how the machine should be handled.
 
 # предмет для осмотра
 ru: Книги
 en: Books
 
 ru: По крайней мере пятая часть жалованья уходила у Треухова на выписку иностранной технической литературы.
-en: 
+en: At least a fifth of Treukhov’s salary {went on|уходила на (go on — тратиться на)} ordering foreign technical literature.
 
 ru: Чтобы сводить концы с концами, он бросил курить.
-en: 
+en: To {make ends meet|сводить концы с концами}, he {gave up|бросил (give up — бросить, отказаться)} smoking.
 
 # крылатая фраза (кусок строки)
 ru: Вот это есть Азия!
-en: 
+en: {That’s Asia for you|«Вот это есть Азия!» (that’s … for you — вот вам и…, вот оно, типичное)}!
 
 # выбор игрока
 ru: Потащить проект к Гаврилину
-en: 
+en: Drag the project to Gavrilin
 
 # выбор игрока
 ru: Подождать лучших времен
-en: 
+en: Wait for better times
 
 # дописано для игры (не из романа)
 ru: Ждать было нечего: проект и так пылился.
-en: 
+en: There was nothing to wait for: the project was gathering dust as it was.
 
 ru: Потащил он свой проект и к новому заведующему Старкомхозом Гаврилину, которого перевели в Старгород из Самарканда.
-en: 
+en: He dragged his project along to Gavrilin as well, the new head of {Stargorod Municipal Services|«Старкомхоз» — Старгородское коммунальное хозяйство}, who had been transferred to Stargorod from Samarkand.
 
 ru: Почерневший под туркестанским солнцем новый заведующий долго, но без особого внимания слушал Треухова, невнимательно пересмотрел все чертежи и под конец сказал:
-en: 
+en: The new head, burnt black by the Turkestan sun, listened to Treukhov for a long time but without any particular attention, looked inattentively through all the drawings and finally said:
 
 # говорит: Гаврилин
 ru: — А вот в Самарканде никакого трамвая не надо. Там все на ешаках ездят. Ешак три рубля стоит — дешевка. А подымает пудов десять!.. Маленький такой ешачок, даже удивительно!
-en: 
+en: ‘Now in Samarkand nobody needs a tram at all. Everybody rides about on eshaks there. An eshak costs three roubles — {dirt cheap|«дешёвка» — очень дёшево (dirt — грязь: «дёшево, как грязь»)}. And it can carry ten poods or so!… Such a tiny little eshak, too — quite amazing!’
 
 # говорит: Инженер Треухов
 ru: — Вот это есть Азия! — сердито сказал Треухов. — Ишак три рубля стоит, а скормить ему нужно тридцать рублей в год.
-en: 
+en: ‘{That’s Asia for you|«Вот это есть Азия!» (that’s … for you — вот вам и…, вот оно, типичное)}!’ said Treukhov angrily. ‘A {donkey|«ишак» — осёл (Треухов говорит правильно: не «ешак», а «ишак»)} costs three roubles, but you have to feed thirty roubles a year into it.’
 
 # говорит: Гаврилин
 ru: — А на трамвае вашем вы много на тридцать рублей наездите? Триста раз. Даже не каждый день в году.
-en: 
+en: ‘And how many rides will you get out of that tram of yours for thirty roubles? Three hundred. Not even every day of the year.’
 
 # выбор игрока
 ru: — Ну, и выписывайте себе ваших ишаков!
-en: 
+en: ‘Well, go and order those donkeys of yours, then!’
 
 # выбор игрока
 ru: Смолчать и собрать чертежи
-en: 
+en: Hold your tongue and gather up the drawings
 
 # дописано для игры (не из романа)
 ru: Треухов собрал было чертежи молча. Но не выдержал.
-en: 
+en: Treukhov began to gather up the drawings in silence. But he could not contain himself.
 
 # говорит: Инженер Треухов
 ru: — Ну, и выписывайте себе ваших ишаков! — закричал Треухов и выбежал из кабинета, ударив дверью.
-en: 
+en: ‘Well, go and order those donkeys of yours, then!’ shouted Treukhov, and he ran out of the office, slamming the door.
 
 ru: С тех пор у нового заведующего вошло в привычку при встрече с Треуховым задавать ему насмешливые вопросы:
-en: 
+en: From then on the new head {made a habit|взял привычку («вошло в привычку»; make a habit of — взять в привычку)}, whenever he met Treukhov, of asking him mocking questions:
 
 # говорит: Гаврилин
 ru: — Ну как, будем выписывать ешаков или трамвай построим?
-en: 
+en: ‘Well, how about it — are we going to order eshaks, or shall we build a tram?’
 
 ru: Лицо Гаврилина было похоже на гладко обструганную репу. Глаза хитрили.
-en: 
+en: Gavrilin’s face resembled a smoothly whittled turnip. His eyes were sly.
 
 ru: Месяца через два Гаврилин вызвал к себе инженера и серьезно сказал ему:
-en: 
+en: About two months later Gavrilin summoned the engineer and said to him seriously:
 
 # говорит: Гаврилин
 ru: — У меня тут планчик наметился. Мне одно ясно, что денег нет, а трамвай не ешак — его за трешку не купишь. Тут материальную базу подводить надо. Практическое разрешение какое? Акционерное общество! А еще какое? Заем! Под проценты. Трамвай через сколько лет должен окупиться?
-en: 
+en: ‘I’ve got a {little plan|«планчик» — уменьш. от «план»} shaping up here. One thing is clear to me: there’s no money, and a tram isn’t an eshak — you can’t buy it for a {three-rouble note|трёшка}. What we need here is to {lay a material base|«подводить материальную базу» — обеспечить деньгами и материалами} under it. What’s the practical solution? A {joint-stock company|акционерное общество (joint stock — общий капитал)}! And what else? A loan! At interest. How many years before the tram pays for itself?’
 
 # говорит: Инженер Треухов
 ru: — Со дня пуска в эксплуатацию трех линий первой очереди — через шесть лет.
-en: 
+en: ‘Six years from the day the three lines of the {first stage|«первая очередь» — первый этап строительства} are put into operation.’
 
 # говорит: Гаврилин
 ru: — Ну, будем считать через десять. Теперь — акционерное общество. Кто войдет? Пищетрест, Маслоцентр. Канатчикам трамвай нужен? Нужен! Мы до вокзала грузовые вагоны отправлять будем. Значит, канатчики!
-en: 
+en: ‘Well, let’s reckon on ten. Now — the {joint-stock company|акционерное общество}. Who’ll come in? The {Food Trust|«Пищетрест» — государственный трест пищевой промышленности}, the {Butter Centre|«Маслоцентр» — союз маслодельных кооперативов}. Do the rope-makers need a tram? They do! We’ll be sending goods wagons as far as the station. So — the rope-makers!
 
 # говорит: Гаврилин
 ru: НКПС, может быть, даст немного. Ну, губисполком даст. Это уж обязательно. А раз начнем — Госбанк и Комбанк дадут ссуду. Вот такой мой планчик. В пятницу на президиуме губисполкома разговор будет. Если решимся — за вами остановка.
-en: 
+en: ‘The {People’s Commissariat of Transport|«НКПС» — Народный комиссариат путей сообщения} may give a little. Well, the {Provincial Executive Committee|«губисполком» — губернский исполнительный комитет} will give. That’s a certainty. And once we start, the {State Bank|«Госбанк» — Государственный банк СССР} and the {Municipal Bank|«Комбанк» — коммунальный банк: давал ссуды городскому хозяйству} will give us a loan. That’s my little plan. On Friday there’ll be a discussion at the presidium of the Provincial Executive Committee. If we decide to go ahead — {it’s over to you|«за вами остановка» — дело за вами}.’
 
 # выбор игрока
 ru: Стирать белье до поздней ночи
-en: 
+en: Do the washing until late at night
 
 # выбор игрока
 ru: Лечь спать
-en: 
+en: Go to bed
 
 # дописано для игры (не из романа)
 ru: Заснуть Треухов все равно бы не смог.
-en: 
+en: Treukhov would not have been able to sleep anyway.
 
 ru: Треухов до поздней ночи взволнованно стирал белье и объяснял жене преимущества трамвайного транспорта перед гужевым.
-en: 
+en: Until late at night Treukhov excitedly did the washing and explained to his wife the advantages of tram transport over {horse-drawn|гужевой (на лошадях)} transport.
 
 ru: В пятницу вопрос решился благоприятно.
-en: 
+en: On Friday the question was settled favourably.
 
 ru: И начались муки.
-en: 
+en: And then the torments began.
 
 ru: Акционерное общество сколачивали с великой натугой.
-en: 
+en: The {joint-stock company|акционерное общество} was {knocked together|сколачивали (knock together — сколотить)} with enormous effort.
 
 ru: НКПС то вступал, то не вступал в число акционеров.
-en: 
+en: The People’s Commissariat of Transport now joined the ranks of the shareholders, now did not.
 
 ru: Пищетрест всячески старался вместо 15 % акций получить только десять.
-en: 
+en: The Food Trust did everything it could to get only ten per cent of the shares instead of 15.
 
 ru: Наконец, весь пакет акций был распределен, хотя и не обошлось без столкновений.
-en: 
+en: At last the whole block of shares was allocated, though not without clashes.
 
 ru: Гаврилина за нажим вызвали в ГубКК.
-en: 
+en: Gavrilin was summoned before the {Provincial Control Commission|«ГубКК» — губернская контрольная комиссия: партийный контроль} for applying pressure.
 
 ru: Впрочем, все обошлось благополучно.
-en: 
+en: However, everything {turned out all right|обошлось благополучно (turn out — оказаться, обернуться)}.
 
 ru: Оставалось начать.
-en: 
+en: It only remained to begin.
 
 # крылатая фраза (кусок строки)
 ru: Это тебе не ешака купить.
-en: 
+en: This isn’t like buying an eshak, you know.
 
 # говорит: Гаврилин
 ru: — Ну, товарищ Треухов, — сказал Гаврилин, — начинай. Чувствуешь, что можешь построить? То-то. Это тебе не ешака купить.
-en: 
+en: ‘Well, Comrade Treukhov,’ said Gavrilin, ‘get going. Do you feel you can build it? {That’s the spirit|«То-то» — вот то-то же, так-то лучше}. This isn’t like buying an eshak, you know.’
 
 # подпись места
 ru: Постройка на Гусище
-en: 
+en: The building site at Gusishche
 
 # дата и время
 ru: 1926 год
-en: 
+en: The year 1926
 
 ru: Треухов утонул в работе.
-en: 
+en: Treukhov was {swamped with|«утонул в» (swamp — болото; be swamped with — быть заваленным чем-то)} work.
 
 ru: Пришла пора великого дела, о котором он мечтал долгие годы.
-en: 
+en: The time had come for the great undertaking he had dreamt of for so many years.
 
 ru: Писались сметы, составлялся план постройки, делали заказы.
-en: 
+en: Estimates were written, a construction plan was drawn up, orders were placed.
 
 ru: Трудности возникали там, где их меньше всего ожидали.
-en: 
+en: Difficulties arose where they were least expected.
 
 ru: В городе не оказалось специалистов-бетонщиков, и их пришлось выписать из Ленинграда.
-en: 
+en: There turned out to be no specialist {concrete workers|«бетонщики» — рабочие по бетону} in the town, and they had to be sent for from Leningrad.
 
 ru: Гаврилин торопил, но заводы обещались дать машины только через полтора года.
-en: 
+en: Gavrilin pressed for speed, but the factories promised to supply the machines only in eighteen months’ time.
 
 ru: А нужны они были самое позднее через год.
-en: 
+en: And they were needed in a year at the latest.
 
 ru: Подействовала только угроза заказать машины за границей.
-en: 
+en: Only the threat of ordering the machines from abroad had any effect.
 
 ru: Потом пошли неприятности помельче.
-en: 
+en: Then came lesser troubles.
 
 ru: То нельзя было найти фасонного железа нужных размеров, то вместо пропитанных шпал предлагали непропитанные.
-en: 
+en: First no {sectional iron|«фасонное железо» — железный прокат особого профиля: уголки, швеллеры, балки} of the right sizes could be found, then untreated sleepers were offered instead of creosoted ones.
 
 # выбор игрока
 ru: Забраковать шпалы
-en: 
+en: Reject the sleepers
 
 # выбор игрока
 ru: Принять шпалы, какие дали
-en: 
+en: Accept whatever sleepers you’re given
 
 # дописано для игры (не из романа)
 ru: Принять сырые шпалы Треухов не мог.
-en: 
+en: Treukhov could not accept damp sleepers.
 
 ru: Наконец, дали то, что нужно, но Треухов, поехавший сам на шпалопропиточный завод, забраковал 60 % шпал.
-en: 
+en: At last they supplied what was needed, but Treukhov, who had gone to the {sleeper-creosoting works|шпалопропиточный завод (creosote — пропитывать креозотом)} himself, rejected 60 per cent of the sleepers.
 
 ru: В чугунных частях были раковины.
-en: 
+en: There were {blowholes|«раковины» — пустоты в литье} in the {cast-iron|чугунные (cast — литой, iron — железо)} parts.
 
 ru: Лес был сырой.
-en: 
+en: The timber was damp.
 
 ru: Рельсы были хороши, но они стали прибывать с опозданием на месяц.
-en: 
+en: The rails were good, but they began arriving a month late.
 
 # заголовок записи в книжке
 ru: Старый простуженный «фиат»
-en: 
+en: The old Fiat {with a cold|«простуженный» — шутл. о машине: чихает и кашляет}
 
 ru: Гаврилин часто приезжал в старом простуженном «фиате» на постройку станции.
-en: 
+en: Gavrilin often drove out to the station construction site in an old Fiat {with a cold|«простуженный» — шутл. о машине: чихает и кашляет}.
 
 # предмет для осмотра
 ru: «Фиат»
-en: 
+en: The Fiat
 
 ru: Здесь между ним и Треуховым вспыхивали перебранки.
-en: 
+en: Here squabbles would flare up between him and Treukhov.
 
 ru: Покуда строились и монтировались трамвайная станция и депо, старгородцы только отпускали шуточки.
-en: 
+en: While the tram station and the depot were being built and fitted out, the people of Stargorod merely {cracked jokes|отпускали шуточки (crack a joke — отпустить шутку)}.
 
 # заголовок записи в книжке
 ru: Принц Датский, он же «Маховик»
-en: 
+en: The Prince of Denmark, alias ‘Flywheel’
 
 ru: В «Старгородской правде» трамвайным вопросом занялся известный всему городу фельетонист Принц Датский, писавший теперь под псевдонимом «Маховик».
-en: 
+en: In ‘The Stargorod Truth’ the tram question was taken up by the satirist known to the whole town as the Prince of Denmark, who now wrote under the pseudonym ‘Flywheel’.
 
 ru: Не меньше трех раз в неделю Маховик разражался большим бытовым очерком о ходе постройки.
-en: 
+en: No fewer than three times a week Flywheel {burst forth|разражался (burst forth — разразиться)} with a long {slice-of-life|«бытовой» — о повседневной жизни (slice of life — «ломтик жизни»)} sketch on the progress of the construction.
 
 # заголовок записи в книжке
 ru: «Старгородская правда»
-en: 
+en: ‘The Stargorod Truth’
 
 ru: Третья полоса газеты, изобиловавшая заметками под скептическими заголовками: «Мало пахнет клубом», «По слабым точкам», «Осмотры нужны, но при чем тут блеск и длинные хвосты», «Хорошо и… плохо», «Чему мы рады и чему нет», «Подкрутить вредителей просвещения» и «С бумажным морем пора покончить» —
-en: 
+en: The third page of the newspaper, which abounded in items under sceptical headlines: ‘It Hardly Smells of a Club’, ‘Hitting the Weak Spots’, ‘Inspections Are Needed, but Polish and Long Queues Are {Beside the Point|«при чём тут» — не к делу, ни при чём}’, ‘Good and… Bad’, ‘What We Are Glad About and What We Are Not’, ‘{Tighten the Screws on|«подкрутить» — прижать, призвать к порядку (tighten the screws — закрутить гайки)} the Wreckers of Education’ and ‘Time to Put an End to the Sea of Paper’ —
 
 ru: стала дарить читателей солнечными и бодрыми заголовками очерков Маховика: «Как строим, как живем», «Гигант скоро заработает», «Скромный строитель» и далее, в том же духе.
-en: 
+en: began to treat its readers to the sunny, cheerful headlines of Flywheel’s sketches: ‘How We Build, How We Live’, ‘The Giant Will Soon Start Working’, ‘A Modest Builder’ and so on, {in the same vein|в том же духе}.
 
 # предмет для осмотра
 ru: Газета
-en: 
+en: Newspaper
 
 ru: Треухов с дрожью разворачивал газету и, чувствуя отвращение к братьям писателям, читал о своей особе бодрые строки:
-en: 
+en: Treukhov would unfold the newspaper with a shudder and, feeling revulsion for {the writing brethren|«братья писатели» — пишущая братия}, read cheerful lines about his own person:
 
 ru: «…Подымаюсь по стропилам. Ветер шумит в уши.
-en: 
+en: ‘…I climb up the rafters. The wind roars in my ears.
 
 ru: Наверху — он, этот невзрачный строитель нашей мощной трамвайной станции, этот худенький с виду, курносый человек, в затрапезной фуражке с молоточками.
-en: 
+en: ‘At the top — he, this unprepossessing builder of our mighty tram station, this slight-looking, {snub-nosed|курносый} man in a shabby cap with {little hammers|«молоточки» — эмблема инженера на фуражке: скрещённые молоточки}.
 
 ru: Вспоминаю: «На берегу пустынных волн стоял он, дум великих полн».
-en: 
+en: ‘I recall: “{On the shore of desolate waves he stood, full of great thoughts|Пушкин, «Медный всадник» (1833): «На берегу пустынных волн / Стоял он, дум великих полн»}.”
 
 ru: Подхожу. Ни единого ветерка. Стропила не шелохнутся.
-en: 
+en: ‘I come closer. Not a breath of wind. The rafters do not stir.
 
 ru: Спрашиваю:
-en: 
+en: ‘I ask:
 
 ru: — Как выполняются задания?
-en: 
+en: ‘“How are the assignments being carried out?”
 
 ru: Некрасивое лицо строителя, инженера Треухова оживляется…
-en: 
+en: ‘The plain face of the builder, Engineer Treukhov, lights up…
 
 ru: Он пожимает мне руку. Он говорит:
-en: 
+en: ‘He shakes my hand. He says:
 
 ru: — Семьдесят процентов задания уже выполнено…»
-en: 
+en: ‘“Seventy per cent of the assignment has already been carried out…”’
 
 ru: Статья кончалась так:
-en: 
+en: The article ended thus:
 
 ru: «Он жмет мне на прощанье руку… Позади меня гудят стропила.
-en: 
+en: ‘He presses my hand in parting… Behind me the rafters hum.
 
 ru: Рабочие снуют там и сям.
-en: 
+en: ‘Workers scurry hither and thither.
 
 ru: Кто может забыть этих кипений рабочей стройки, этой неказистой фигуры нашего строителя?
-en: 
+en: ‘Who can forget these seethings of the workers’ building site, this unimpressive figure of our builder?
 
 # вывеска/табличка: строки через « / »
 ru: МАХОВИК».
-en: 
+en: ‘FLYWHEEL’.
 
 ru: Спасало Треухова только то, что на чтение газеты времени не было и иногда удавалось пропустить сочинения т. Маховика.
-en: 
+en: The only thing that saved Treukhov was that he had no time to read the newspaper, and sometimes he managed to miss the compositions of Com. Flywheel.
 
 # выбор игрока
 ru: Написать опровержение
-en: 
+en: Write a rebuttal
 
 # выбор игрока
 ru: Стерпеть
-en: 
+en: {Put up with|стерпеть (put up with — мириться, терпеть)} it
 
 # дописано для игры (не из романа)
 ru: Стерпеть Треухов не смог.
-en: 
+en: Treukhov could not {put up with|стерпеть (put up with — мириться, терпеть)} it.
 
 ru: Один раз Треухов не выдержал и написал тщательно продуманное язвительное опровержение.
-en: 
+en: Once Treukhov could bear it no longer and wrote a carefully thought-out, venomous rebuttal.
 
 ru: «Конечно, — писал он, — болты можно называть трансмиссией, но делают это люди, ничего не смыслящие в строительном деле.
-en: 
+en: ‘Of course,’ he wrote, ‘bolts may be called a transmission, but those who do so are people with no understanding whatever of construction.
 
 # крылатая фраза (кусок строки)
 ru: Все равно, что утверждать, будто бы виолончель рожает детей
-en: 
+en: The same as claiming that a cello gives birth to children
 
 ru: И потом я хотел бы заметить т. Маховику, что стропила гудят только тогда, когда постройка собирается развалиться. Говорить так о стропилах — все равно, что утверждать, будто бы виолончель рожает детей. Примите и проч.»
-en: 
+en: ‘And furthermore, I should like to point out to Com. Flywheel that rafters hum only when a building is about to collapse. To speak of rafters like that is the same as claiming that a cello gives birth to children. {Yours, etc.|«Примите и проч.» — конец письма: «Примите уверения в совершенном почтении» и прочее}’
 
 ru: После этого неугомонный Принц на постройке перестал появляться, но бытовые очерки по-прежнему украшали третью полосу, резко выделяясь на фоне обыденных: «15 000 рублей ржавеют», «Жилищные комочки», «Материал плачет» и «Курьезы и слезы».
-en: 
+en: After this the irrepressible Prince stopped appearing at the building site, but the slice-of-life sketches still adorned the third page, standing out sharply against the background of the humdrum ones: ‘15,000 Roubles Are Rusting’, ‘Little Housing Lumps’, ‘The Material Is Weeping’ and ‘Curiosities and Tears’.
 
 ru: Строительство подходило к концу.
-en: 
+en: The construction was drawing to a close.
 
 ru: Термитным способом сваривались рельсы, и они тянулись без зазоров от самого вокзала до боен и от привозного рынка до кладбища.
-en: 
+en: The rails were being welded by the thermite process, and they stretched without gaps from the station itself to the slaughterhouses and from the produce market to the cemetery.
 
 ru: Сперва открытие трамвая хотели приурочить к девятой годовщине Октября, но вагоностроительный завод, ссылаясь на «арматуру», не сдал к сроку вагонов.
-en: 
+en: At first they had wanted to time the opening of the tramway for the ninth anniversary of {October|«Октябрь» — Октябрьская революция 1917 года}, but the tramcar works, pleading ‘fittings’, failed to deliver the cars on time.
 
 ru: Открытие пришлось отложить до Первого мая.
-en: 
+en: The opening had to be postponed until the First of May.
 
 ru: К этому дню решительно все было готово.
-en: 
+en: By that day absolutely everything was ready.
 
 # дата и время
 ru: Воскресенье, 1 мая 1927 года · день
-en: 
+en: Sunday, 1 May 1927 · day
 
 ru: Концессионеры гуляючи дошли вместе с демонстрациями до Гусища.
-en: 
+en: The concessionaires strolled along with the demonstrations all the way to Gusishche.
 
 ru: Там собрался весь Старгород.
-en: 
+en: The whole of Stargorod had gathered there.
 
 # заголовок записи в книжке
 ru: Новое трамвайное депо
-en: 
+en: The new tram depot
 
 ru: Новое здание депо обвивали хвойные дуги, хлопали флаги, ветер бегал по лозунгам.
-en: 
+en: Arches of fir branches twined about the new depot building, flags flapped, the wind ran over the slogans.
 
 ru: Конный милиционер галопировал за первым мороженщиком, бог весть как попавшим в пустой, оцепленный трамвайщиками круг.
-en: 
+en: A mounted militiaman was galloping after the first {ice-cream seller|мороженщик (ice cream — мороженое)}, who had got, heaven knows how, into the empty circle cordoned off by the tram workers.
 
 ru: Между двумя воротами депо высилась жидкая, пустая еще трибуна с микрофоном-усилителем.
-en: 
+en: Between the two gates of the depot towered a flimsy stand, still empty, with a {microphone-amplifier|«микрофон-усилитель» — микрофон с усилителем}.
 
 # предмет для осмотра
 ru: Микрофон
-en: 
+en: Microphone
 
 ru: К трибуне подходили делегаты.
-en: 
+en: Delegates were coming up to the stand.
 
 ru: Сводный оркестр коммунальников и канатчиков пробовал силу своих легких.
-en: 
+en: The combined band of the municipal workers and the rope-makers was testing the strength of its lungs.
 
 # предмет для осмотра
 ru: Барабан
-en: 
+en: Drum
 
 ru: Барабан лежал на земле.
-en: 
+en: The drum lay on the ground.
 
 # заголовок записи в книжке
 ru: Десять светло-зеленых вагонов
-en: 
+en: Ten light-green tramcars
 
 ru: По светлому залу депо, в котором стояли десять светло-зеленых вагонов, занумерованных от 701 до 710, шлялся московский корреспондент в волосатой кепке.
-en: 
+en: Through the bright hall of the depot, where ten light-green tramcars numbered from 701 to 710 were standing, a Moscow correspondent in a hairy cap was loafing about.
 
 # заголовок записи в книжке
 ru: Московский корреспондент
-en: 
+en: The Moscow correspondent
 
 ru: На груди у него висела зеркалка, в которую он часто и озабоченно заглядывал.
-en: 
+en: On his chest hung a {reflex camera|«зеркалка» — зеркальный фотоаппарат (reflex — отражение)}, into which he peered often and anxiously.
 
 ru: Корреспондент искал главного инженера, чтобы задать ему несколько вопросов на трамвайные темы.
-en: 
+en: The correspondent was looking for the chief engineer, in order to put a few questions to him on tramway topics.
 
 ru: Хотя в голове корреспондента очерк об открытии трамвая со включением конспекта еще не произнесенных речей был уже готов, корреспондент добросовестно продолжал изыскания, находя недостаток лишь в отсутствии буфета.
-en: 
+en: Although the correspondent’s sketch of the opening of the tramway, complete with a summary of the speeches not yet delivered, was already finished in his head, he conscientiously went on with his researches, finding fault only with the absence of a buffet.
 
 # предмет для осмотра
 ru: Вагоны
-en: 
+en: Tramcars
 
 ru: В толпе пели, кричали и грызли семечки, дожидаясь пуска трамвая.
-en: 
+en: In the crowd people sang, shouted and cracked sunflower seeds, waiting for the tram to be launched.
 
 ru: На трибуну поднялся президиум губисполкома.
-en: 
+en: The presidium of the {Provincial Executive Committee|«губисполком» — губернский исполнительный комитет} mounted the stand.
 
 ru: Принц Датский, заикаясь, обменивался фразами с собратом по перу.
-en: 
+en: The Prince of Denmark, stammering, was exchanging remarks with a {fellow scribe|«собрат по перу» — коллега-литератор}.
 
 ru: Ждали приезда московских кинохроникеров.
-en: 
+en: They were waiting for the Moscow newsreel men to arrive.
 
 # говорит: Гаврилин
 ru: — Товарищи! — сказал Гаврилин. — Торжественный митинг по случаю открытия старгородского трамвая позвольте считать открытым.
-en: 
+en: ‘Comrades!’ said Gavrilin. ‘Allow me to declare open the ceremonial meeting on the occasion of the opening of the Stargorod tramway.’
 
 ru: Медные трубы задвигались, вздохнули и три раза подряд сыграли «Интернационал».
-en: 
+en: The brass trumpets stirred, sighed and played ‘The Internationale’ three times in a row.
 
 # говорит: Гаврилин
 ru: — Слово для доклада предоставляется товарищу Гаврилину! — крикнул Гаврилин.
-en: 
+en: ‘Comrade Gavrilin {has the floor|«слово предоставляется» (floor — пол; на собрании — право выступить)} for the report!’ shouted Gavrilin.
 
 ru: Принц Датский — Маховик — и московский гость, не сговариваясь, записали в свои записные книжки:
-en: 
+en: The Prince of Denmark — Flywheel — and the Moscow guest, without conferring, wrote down in their notebooks:
 
 ru: «Торжественный митинг открылся докладом председателя Старкомхоза т. Гаврилина. Толпа обратилась в слух».
-en: 
+en: ‘The ceremonial meeting opened with a report by the chairman of {Stargorod Municipal Services|«Старкомхоз» — Старгородское коммунальное хозяйство}, Com. Gavrilin. The crowd {was all ears|«обратилась в слух» — вся превратилась в слух}.’
 
 ru: Оба корреспондента были людьми совершенно различными.
-en: 
+en: The two correspondents were completely different people.
 
 ru: Московский гость был холост и юн.
-en: 
+en: The Moscow guest was unmarried and young.
 
 ru: Принц-Маховик, обремененный большой семьей, давно перевалил за четвертый десяток.
-en: 
+en: Prince-Flywheel, burdened with a large family, had long since {turned forty|«перевалил за четвёртый десяток»: ему за сорок (turn forty — исполниться сорок)}.
 
 ru: Один всегда жил в Москве, другой никогда в Москве не был.
-en: 
+en: One had always lived in Moscow; the other had never been to Moscow.
 
 ru: Москвич любил пиво, Маховик-Датский, кроме водки, ничего в рот не брал.
-en: 
+en: The Muscovite liked beer; Flywheel of Denmark touched nothing but vodka.
 
 ru: Но, несмотря на эту разницу в характерах, возрасте, привычках и воспитании, впечатления у обоих журналистов отливались в одни и те же затертые, подержанные, вывалянные в пыли фразы.
-en: 
+en: But despite this difference in character, age, habits and upbringing, the impressions of both journalists were cast into the very same threadbare, second-hand phrases, rolled in the dust.
 
 ru: Карандаши их зачиркали, и в книжках появилась новая запись: «В день праздника улицы Старгорода стали как будто шире…»
-en: 
+en: Their pencils began to scratch, and a new entry appeared in their notebooks: ‘On this festive day the streets of Stargorod seemed to have grown wider…’
 
 ru: Гаврилин начал свою речь хорошо и просто:
-en: 
+en: Gavrilin began his speech well and simply:
 
 # крылатая фраза (кусок строки)
 ru: Трамвай построить — это не ешака купить
-en: 
+en: Building a tram is not like buying an eshak
 
 # говорит: Гаврилин
 ru: — Трамвай построить, — сказал он, — это не ешака купить.
-en: 
+en: ‘Building a tram,’ he said, ‘is not like buying an eshak.’
 
 # выбор игрока
 ru: Расхохотаться
-en: 
+en: Burst out laughing
 
 # выбор игрока
 ru: Сдержаться
-en: 
+en: {Keep a straight face|сдержаться, не рассмеяться (straight face — «прямое», серьёзное лицо)}
 
 # дописано для игры (не из романа)
 ru: Остап хотел было сдержаться. Но фраза была слишком хороша.
-en: 
+en: Ostap meant to {keep a straight face|сдержаться, не рассмеяться (straight face — «прямое», серьёзное лицо)}. But the phrase was too good.
 
 # заголовок записи в книжке
 ru: Остап Бендер
 en: Ostap Bender
 
 ru: В толпе внезапно послышался громкий смех Остапа Бендера.
-en: 
+en: Suddenly the loud laughter of Ostap Bender rang out in the crowd.
 
 ru: Он оценил эту фразу.
-en: 
+en: He had appreciated the phrase.
 
 ru: Ободренный приемом, Гаврилин, сам не понимая почему, вдруг заговорил о международном положении.
-en: 
+en: Encouraged by this reception, Gavrilin, without himself understanding why, suddenly began to talk about the international situation.
 
 ru: Он несколько раз пытался пустить свой доклад по трамвайным рельсам, но с ужасом замечал, что не может этого сделать.
-en: 
+en: Several times he tried to steer his report onto the tram rails, but noticed with horror that he could not do it.
 
 ru: Слова сами по себе, против воли оратора, получались какие-то международные.
-en: 
+en: Of their own accord, against the speaker’s will, the words kept coming out somehow international.
 
 ru: После Чемберлена, которому Гаврилин уделил полчаса, на международную арену вышел американский сенатор Бора.
-en: 
+en: After Chamberlain, to whom Gavrilin devoted half an hour, the American senator Borah stepped into the international arena.
 
 ru: Толпа обмякла.
-en: 
+en: The crowd went limp.
 
 ru: Корреспонденты враз записали: «В образных выражениях оратор обрисовал международное положение нашего Союза…»
-en: 
+en: The correspondents wrote down in unison: ‘In vivid imagery the speaker outlined the international situation of our Union…’
 
 ru: Распалившийся Гаврилин нехорошо отозвался о румынских боярах и перешел на Муссолини.
-en: 
+en: Thoroughly {worked up|распалившийся (work up — взвинтить, распалить)} by now, Gavrilin {spoke ill of|нехорошо отозвался о (speak ill of — дурно отзываться о)} the Romanian boyars and moved on to Mussolini.
 
 ru: И только к концу речи он поборол свою вторую международную натуру и заговорил хорошими деловыми словами:
-en: 
+en: And only towards the end of his speech did he overcome his second, international nature and begin to speak in good, businesslike words:
 
 # говорит: Гаврилин
 ru: — И я так думаю, товарищи, что этот трамвай, который сейчас выйдет из депа, благодаря кого он выпущен? Конечно, товарищи, благодаря вот вам, благодаря всех рабочих, которые действительно поработали не за страх, а, товарищи, за совесть. А еще, товарищи, благодаря честного советского специалиста, главного инженера Треухова. Ему тоже спасибо!..
-en: 
+en: ‘And this is what I think, comrades: this tram, which is just about to come out of the depot — {thanks to who|«благодаря кого» — Гаврилин путает падежи (надо «благодаря кому»); по-английски тоже ошибка: правильно thanks to whom} has it been launched? Of course, comrades, thanks to you here, thanks to {all them workers|«благодаря всех рабочих» — снова не тот падеж; по-английски тоже просторечие: правильно all those workers} who really did work {not out of fear|«не за страх, а за совесть» — на совесть, добросовестно} but, comrades, out of conscience. And also, comrades, thanks to the honest Soviet specialist, the chief engineer Treukhov. Thanks to him too!…’
 
 ru: Стали искать Треухова, но не нашли.
-en: 
+en: They began looking for Treukhov, but could not find him.
 
 ru: Представитель Маслоцентра, которого давно уже жгло, протиснулся к перилам трибуны, взмахнул рукой и громко заговорил о международном положении.
-en: 
+en: The representative of the {Butter Centre|«Маслоцентр» — союз маслодельных кооперативов}, who had long been {burning|«которого давно уже жгло» — которому давно не терпелось} to speak, squeezed through to the railing of the stand, waved his arm and loudly began to talk about the international situation.
 
 # крылатая фраза (кусок строки)
 ru: Шумные аплодисменты, переходящие в овацию…
-en: 
+en: Loud applause, turning into an ovation…
 
 ru: По окончании его речи оба корреспондента, прислушиваясь к жиденьким хлопкам, быстро записали: «Шумные аплодисменты, переходящие в овацию…»
-en: 
+en: When his speech was over, both correspondents, listening to the feeble clapping, quickly wrote down: ‘Loud applause, turning into an ovation…’
 
 ru: Потом подумали над тем, что «переходящие в овацию…» будет, пожалуй, слишком сильно.
-en: 
+en: Then they reflected that ‘turning into an ovation…’ would perhaps be too strong.
 
 ru: Москвич решился и овацию вычеркнул.
-en: 
+en: The Muscovite {made up his mind|решился (make up one’s mind — решиться)} and {crossed out|вычеркнул (cross out — вычеркнуть)} the ovation.
 
 ru: Маховик вздохнул и оставил.
-en: 
+en: Flywheel sighed and {left it in|оставил (leave in — оставить, не вычёркивать)}.
 
 # дата и время
 ru: Воскресенье, 1 мая 1927 года · вечер
-en: 
+en: Sunday, 1 May 1927 · evening
 
 ru: Солнце быстро катилось по наклонной плоскости.
-en: 
+en: The sun was rolling rapidly down an inclined plane.
 
 ru: С трибуны произносились приветствия.
-en: 
+en: Greetings were being delivered from the stand.
 
 ru: Оркестр поминутно играл туш.
-en: 
+en: Every minute or so the band played a fanfare.
 
 ru: Светло засинел вечер, а митинг все продолжался.
-en: 
+en: The evening turned a clear blue, and still the meeting went on.
 
 ru: И говорившие и слушавшие давно уже чувствовали, что произошло что-то неладное, что митинг затянулся, что нужно как можно скорее перейти к пуску трамвая.
-en: 
+en: Both those who spoke and those who listened had long felt that something had gone wrong, that the meeting had dragged on, that they ought to move on to launching the tram as soon as possible.
 
 ru: Но все так привыкли говорить, что не могли остановиться.
-en: 
+en: But everyone had grown so used to talking that they could not stop.
 
 ru: Наконец нашли Треухова.
-en: 
+en: At last Treukhov was found.
 
 # выбор игрока
 ru: Вымыть лицо и руки
-en: 
+en: Wash your face and hands
 
 # выбор игрока
 ru: Идти на трибуну как есть
-en: 
+en: Go up onto the stand as you are
 
 # дописано для игры (не из романа)
 ru: Идти на трибуну испачканным Треухов постеснялся.
-en: 
+en: Treukhov was too shy to go up onto the stand all grubby.
 
 ru: Он был испачкан и, прежде чем пойти на трибуну, долго мыл в конторе лицо и руки.
-en: 
+en: He was grimy, and before going up onto the stand he spent a long time washing his face and hands in the office.
 
 # говорит: Гаврилин
 ru: — Слово предоставляется главному инженеру, товарищу Треухову! — радостно возвестил Гаврилин. — Ну, говори, а то я совсем не то говорил, — добавил он шепотом.
-en: 
+en: ‘The chief engineer, Comrade Treukhov, {has the floor|«слово предоставляется» (floor — пол; на собрании — право выступить)}!’ Gavrilin announced joyfully. ‘Go on, speak — I was talking about the wrong thing altogether,’ he added in a whisper.
 
 ru: Треухов хотел сказать многое.
-en: 
+en: Treukhov wanted to say a great deal.
 
 ru: И про субботники, и про тяжелую работу, обо всем, что сделано и что можно еще сделать.
-en: 
+en: About the {voluntary Saturdays|«субботники» — добровольная бесплатная работа в выходные дни}, and about the hard work, about everything that had been done and that could still be done.
 
 ru: А сделать можно много: можно освободить город от заразного привозного рынка, построить крытые стеклянные корпуса, можно построить постоянный мост вместо временного, ежегодно сносимого ледоходом, можно, наконец, осуществить проект постройки огромной мясохладобойни.
-en: 
+en: And a great deal could be done: the town could be freed from the infectious produce market, covered glass halls could be built, a permanent bridge could be built instead of the temporary one that was swept away every year by the {ice drift|«ледоход» — весенний ход льда по реке}, and finally the project for building an enormous {refrigerated slaughterhouse|«мясохладобойня» — бойня с холодильником для мяса} could be carried out.
 
 # выбор игрока
 ru: — Товарищи! Международное положение…
-en: 
+en: ‘Comrades! The international situation…’
 
 # выбор игрока
 ru: Рассказать о трамвае
-en: 
+en: Talk about the tram
 
 # дописано для игры (не из романа)
 ru: Треухов хотел начать с трамвая, но язык сам повернул на международное положение.
-en: 
+en: Treukhov meant to begin with the tram, but his tongue turned of its own accord to the international situation.
 
 ru: Треухов открыл рот и, запинаясь, заговорил:
-en: 
+en: Treukhov opened his mouth and, stumbling over his words, began:
 
 # говорит: Инженер Треухов
 ru: — Товарищи! Международное положение нашего государства…
-en: 
+en: ‘Comrades! The international situation of our state…’
 
 ru: И дальше замямлил такие прописные истины, что толпа, слушавшая уже шестую международную речь, похолодела.
-en: 
+en: And then he mumbled such {copybook truths|«прописные истины» — избитые истины (как из прописей — тетрадей для чистописания)} that the crowd, which was by now listening to its sixth international speech, went cold.
 
 ru: Только окончив, Треухов понял, что и он ни слова не сказал о трамвае.
-en: 
+en: Only when he had finished did Treukhov realise that he too had not said a single word about the tram.
 
 # крылатая фраза (кусок строки)
 ru: Абсолютно мы не умеем говорить, абсолютно
-en: 
+en: We absolutely can’t make speeches, absolutely
 
 ru: «Вот обидно, — подумал он, — абсолютно мы не умеем говорить, абсолютно».
-en: 
+en: ‘How annoying,’ he thought, ‘we absolutely can’t make speeches, absolutely.’
 
 ru: И ему вспомнилась речь французского коммуниста, которую он слышал на собрании в Москве.
-en: 
+en: And he remembered a speech by a French communist which he had heard at a meeting in Moscow.
 
 ru: Француз говорил о буржуазной прессе.
-en: 
+en: The Frenchman had been speaking about the bourgeois press.
 
 ru: «Эти акробаты пера, — восклицал он, — эти виртуозы фарса, эти шакалы ротационных машин…»
-en: 
+en: ‘These acrobats of the pen,’ he had exclaimed, ‘these virtuosi of farce, these jackals of the rotary presses…’
 
 ru: Первую часть речи француз произносил в тоне ля, вторую часть — в тоне до и последнюю, патетическую, — в тоне ми.
-en: 
+en: The Frenchman had delivered the first part of his speech in the key of {A|ля (нота)}, the second part in the key of C, and the last, impassioned part in the key of E.
 
 ru: Жесты его были умеренны и красивы.
-en: 
+en: His gestures had been measured and graceful.
 
 ru: «А мы только муть разводим, — решил Треухов, — лучше б совсем не говорили».
-en: 
+en: ‘And all we do is {muddy the waters|«муть разводим» — мутим воду: говорим путано и пусто},’ Treukhov decided, ‘we’d be better off not speaking at all.’
 
 # дата и время
 ru: Воскресенье, 1 мая 1927 года · ночь
-en: 
+en: Sunday, 1 May 1927 · night
 
 # дата и время
 ru: 1 мая 1927 года · ночь
-en: 
+en: 1 May 1927 · night
 
 ru: Было уже совсем темно, когда председатель губисполкома разрезал ножницами красную ленточку, запиравшую выход из депо.
-en: 
+en: It was already quite dark when the chairman of the {Provincial Executive Committee|«губисполком» — губернский исполнительный комитет} took a pair of scissors and cut the red ribbon barring the way out of the depot.
 
 # предмет для осмотра
 ru: Ленточка
-en: 
+en: Ribbon
 
 ru: Рабочие и представители общественных организаций с гомоном стали рассаживаться по вагонам.
-en: 
+en: Amid a hubbub, workers and representatives of public organisations began taking their seats in the cars.
 
 # выбор игрока
 ru: Повести первый вагон самому
-en: 
+en: Drive the first car yourself
 
 # выбор игрока
 ru: Уступить вагоновожатому
-en: 
+en: Leave it to the tram driver
 
 # дописано для игры (не из романа)
 ru: Уступить первый вагон Треухов не смог.
-en: 
+en: Treukhov could not give up the first car.
 
 ru: Ударили тонкие звоночки, и первый вагон трамвая, которым управлял сам Треухов, выкатился из депо под оглушительные крики толпы и стоны оркестра.
-en: 
+en: Thin little bells rang out, and the first tramcar, driven by Treukhov himself, rolled out of the depot to the deafening cries of the crowd and the groans of the band.
 
 # подпись места
 ru: Трамвай идет по городу
-en: 
+en: The tram runs through the town
 
 ru: Освещенные вагоны казались еще ослепительнее, чем днем.
-en: 
+en: The illuminated cars seemed even more dazzling than by day.
 
 ru: Все они плыли цугом по Гусищу; пройдя под железнодорожным мостом, они легко поднялись в город и свернули на Большую Пушкинскую.
-en: 
+en: They all sailed {in single file|цугом, гуськом (file — колонна, шеренга)} along Gusishche; passing under the railway bridge, they climbed easily up into the town and turned into Great Pushkin Street.
 
 ru: Во втором вагоне ехал оркестр и, выставив трубы из окон, играл марш Буденного.
-en: 
+en: The band rode in the second car and, sticking its trumpets out of the windows, played the {Budyonny March|«Марш Будённого» — песня 1920 года о Первой Конной армии}.
 
 ru: Гаврилин, в кондукторской форменной тужурке, с сумкой через плечо, прыгая из вагона в вагон, нежно улыбался, давал некстати звонки и вручал пассажирам пригласительные билеты на
-en: 
+en: Gavrilin, in a conductor’s uniform jacket, with a bag over his shoulder, jumping from car to car, smiled tenderly, rang the bell at all the wrong moments and handed the passengers invitation tickets for
 
 # предмет для осмотра
 ru: Билет
-en: 
+en: Ticket
 
 # заголовок записи в книжке
 ru: Пригласительный билет
-en: 
+en: Invitation ticket
 
 # вывеска/табличка: строки через « / »
 ru: 1 мая / в 9 ч. / вечера
-en: 
+en: 1 May / at 9 o’clock / in the evening
 
 # вывеска/табличка: строки через « / »
 ru: ТОРЖЕСТВЕННЫЙ ВЕЧЕР, / имеющий быть / в клубе коммунальников / по следующей программе:
-en: 
+en: A GALA EVENING, / to be held / at the municipal workers’ club / according to the following programme:
 
 # вывеска/табличка: строки через « / »
 ru: 1. Доклад т. Мосина / 2. Вручение грамоты союзом коммунальников / 3. Неофициальная часть: / большой концерт и семейный / ужин с буфетом.
-en: 
+en: 1. Report by Com. Mosin / 2. Presentation of an honorary certificate by the municipal workers’ union / 3. Unofficial part: / grand concert and family / supper with buffet.
 
 ru: На площадке последнего вагона стоял неизвестно как попавший в число почетных гостей Виктор Михайлович.
-en: 
+en: On the platform of the last car stood Viktor Mikhailovich, who had got in among the guests of honour nobody knew how.
 
 ru: Он принюхивался к мотору.
-en: 
+en: He was sniffing at the motor.
 
 ru: К крайнему удивлению Полесова, мотор выглядел отлично и, как видно, работал исправно.
-en: 
+en: To Polesov’s extreme surprise, the motor looked excellent and was evidently in good working order.
 
 ru: Стекла не дребезжали.
-en: 
+en: The glass did not rattle.
 
 ru: Осмотрев их подробно, Виктор Михайлович убедился, что они все-таки на резине.
-en: 
+en: Having examined it closely, Viktor Mikhailovich satisfied himself that it was set in rubber after all.
 
 ru: Он уже сделал несколько замечаний вагоновожатому и считался среди публики знатоком трамвайного дела на Западе.
-en: 
+en: He had already made several remarks to the tram driver and was regarded by the public as an expert on tramways in the West.
 
 # выбор игрока
 ru: Сделать еще одно замечание
-en: 
+en: Make another remark
 
 # выбор игрока
 ru: Промолчать: мотор исправен
-en: 
+en: Keep quiet: the motor is in order
 
 # дописано для игры (не из романа)
 ru: Промолчать Виктор Михайлович не смог.
-en: 
+en: Viktor Mikhailovich could not keep quiet.
 
 # говорит: Полесов
 ru: — Воздушный тормоз работает неважно, — заявил Полесов, с торжеством поглядывая на пассажиров, — не всасывает.
-en: 
+en: ‘The air brake isn’t working too well,’ declared Polesov, glancing triumphantly at the passengers. ‘It isn’t {drawing|«не всасывает» — не втягивает воздух (draw — тянуть, втягивать)}.’
 
 # крылатая фраза (кусок строки)
 ru: Тебя не спросили, авось засосет
-en: 
+en: Nobody asked you, it’ll {draw|«засосёт» — втянет (draw — тянуть, втягивать)}, {with any luck|авось (букв. «при какой-нибудь удаче»)}
 
 # говорит: Вагоновожатый
 ru: — Тебя не спросили, — ответил вагоновожатый, — авось засосет.
-en: 
+en: ‘Nobody asked you,’ replied the tram driver. ‘It’ll {draw|«засосёт» — втянет (draw — тянуть, втягивать)}, {with any luck|авось (букв. «при какой-нибудь удаче»)}.’
 
 # подпись места
 ru: Депо
-en: 
+en: The depot
 
 ru: Проделав праздничный тур по городу, вагоны вернулись в депо, где их поджидала толпа.
-en: 
+en: Having made their festive tour of the town, the cars returned to the depot, where the crowd was waiting for them.
 
 ru: Треухова качали уже при полном блеске электрических ламп.
-en: 
+en: By the time they tossed Treukhov in the air, the electric lamps were already in full blaze.
 
 ru: Качнули и Гаврилина, но так как он весил пудов шесть и высоко не летал, его скоро отпустили.
-en: 
+en: They gave Gavrilin a toss too, but since he weighed some six poods and did not fly very high, they soon let him go.
 
 ru: Качали т. Мосина, техников и рабочих.
-en: 
+en: They tossed Com. Mosin, the technicians and the workers.
 
 ru: Второй раз в этот день качали Виктора Михайловича.
-en: 
+en: For the second time that day Viktor Mikhailovich was tossed in the air.
 
 ru: Теперь он уже не дергал ногами, а строго и серьезно глядя в звездное небо, взлетал и парил в ночной темноте.
-en: 
+en: This time he no longer jerked his legs but, gazing sternly and seriously at the starry sky, soared up and hovered in the darkness of the night.
 
 ru: Спланировав в последний раз, Полесов заметил, что его держит за ногу и смеется гадким смехом не кто иной, как бывший предводитель Ипполит Матвеевич Воробьянинов.
-en: 
+en: Gliding down for the last time, Polesov noticed that the person holding him by the leg and laughing a nasty laugh was none other than the former Marshal of the Nobility, Ippolit Matveyevich Vorobyaninov.
 
 ru: Полесов вежливо высвободился, отошел немного в сторону, но из виду предводителя уже не выпускал.
-en: 
+en: Polesov politely freed himself and moved a little way off, but from then on he did not let the Marshal out of his sight.
 
 # выбор игрока
 ru: Последовать за ними
-en: 
+en: Follow them
 
 # выбор игрока
 ru: Окликнуть предводителя при всех
-en: 
+en: Call out to the Marshal in front of everyone
 
 # дописано для игры (не из романа)
 ru: Окликать предводителя при всех Виктор Михайлович не решился.
-en: 
+en: Viktor Mikhailovich did not dare to call out to the Marshal in front of everyone.
 
 ru: Заметив, что Ипполит Матвеевич вместе с молодым незнакомцем, явно бывшим офицером, уходят, Виктор Михайлович осторожно последовал за ними.
-en: 
+en: Noticing that Ippolit Matveyevich was leaving together with a young stranger, obviously a former officer, Viktor Mikhailovich cautiously followed them.
 
 ru: Когда все уже кончилось и Гаврилин в своем лиловеньком «фиате» поджидал отдававшего последние распоряжения Треухова, чтобы ехать с ним в клуб, к воротам депо подкатил фордовский полугрузовичок с кинохроникерами.
-en: 
+en: When it was all over, and Gavrilin, in his little lilac Fiat, was waiting for Treukhov, who was giving his last instructions, so as to drive with him to the club, a small Ford lorry with the newsreel men rolled up to the depot gates.
 
 # заголовок записи в книжке
 ru: Режиссер кинохроники
-en: 
+en: Newsreel Director
 
 ru: Первым из машины ловко выпрыгнул мужчина в двенадцатиугольных роговых очках и элегантном кожаном армяке без рукавов.
-en: 
+en: The first to leap nimbly out of the vehicle was a man in twelve-sided {horn-rimmed|роговые (horn — рог, rim — оправа)} spectacles and an elegant sleeveless leather {jerkin|«армяк» — крестьянский кафтан; здесь — кожаная безрукавка (jerkin — безрукавка, куртка)}.
 
 ru: Острая длинная борода росла у мужчины прямо из адамова яблока.
-en: 
+en: A long pointed beard grew straight out of the man’s {Adam’s apple|адамово яблоко, кадык}.
 
 ru: Второй мужчина тащил киноаппарат, путаясь в длинном шарфе того стиля, который Остап Бендер обычно называл «шик-модерн».
-en: 
+en: The second man was lugging a film camera, getting tangled in a long scarf of the style that Ostap Bender usually called ‘{chic moderne|«шик-модерн» — шутл. «модный шик» (франц. chic — шик, moderne — современный)}’.
 
 ru: Затем из грузовичка поползли ассистенты, юпитера и девушки.
-en: 
+en: Then out of the little lorry crawled assistants, {arc lights|«юпитера» — мощные лампы для киносъёмки (по немецкой фирме Jupiter)} and girls.
 
 ru: Вся группа с криками ринулась в депо.
-en: 
+en: The whole group rushed shouting into the depot.
 
 # говорит: Режиссер кинохроники
 ru: — Внимание! — крикнул бородатый армяковладелец. — Коля! Ставь юпитера!
-en: 
+en: ‘Attention!’ shouted the bearded {jerkin-owner|«армяковладелец» — владелец армяка (шутл.)}. ‘Kolya! Set up the {arc lights|«юпитера» — мощные лампы для киносъёмки (по немецкой фирме Jupiter)}!’
 
 # предмет для осмотра
 ru: Юпитера
-en: 
+en: {Arc lights|«юпитера» — мощные лампы для киносъёмки (по немецкой фирме Jupiter)}
 
 ru: Треухов заалелся и двинулся к ночным посетителям.
-en: 
+en: Treukhov flushed scarlet and moved towards the night visitors.
 
 # говорит: Инженер Треухов
 ru: — Это вы кино? — спросил он. — Что ж вы днем не приехали?
-en: 
+en: ‘Are you the film people?’ he asked. ‘Why didn’t you come in the daytime?’
 
 # говорит: Режиссер кинохроники
 ru: — А когда назначено открытие трамвая?
-en: 
+en: ‘And when is the opening of the tramway scheduled for?’
 
 # говорит: Инженер Треухов
 ru: — Он уже открыт.
-en: 
+en: ‘It’s open already.’
 
 # говорит: Режиссер кинохроники
 ru: — Да, да, мы несколько задержались. Хорошая натура подвернулась. Масса работы. Закат солнца! Впрочем, мы и так справимся.
-en: 
+en: ‘Yes, yes, we were held up a little. Some good {scenery|«натура» — место для съёмки на природе, не в павильоне} came our way. Masses of work. A sunset! Still, we’ll manage as it is.
 
 # говорит: Режиссер кинохроники
 ru: Коля! Давай свет! Вертящееся колесо! Крупно! Двигающиеся ноги толпы — крупно.
-en: 
+en: ‘Kolya! Lights! A turning wheel! {Close-up|«крупно» — крупным планом}! The crowd’s moving feet — {close-up|крупным планом}.
 
 # говорит: Режиссер кинохроники
 ru: Люда! Милочка! Пройдитесь! Коля, начали! Начали. Пошли! Идите, идите, идите… Довольно. Спасибо.
-en: 
+en: ‘Lyuda! Dearie! Walk past! Kolya, {action|«начали!» — команда к началу съёмки (action — действие)}! {Action|«начали!»}. Go! Walk, walk, walk… That’ll do. Thank you.
 
 # говорит: Режиссер кинохроники
 ru: Теперь будем снимать строителя. Товарищ Треухов? Будьте добры, товарищ Треухов. Нет, не так. В три четверти… Вот так, пооригинальней, на фоне трамвая… Коля! Начали! Говорите что-нибудь!..
-en: 
+en: ‘Now we’ll shoot the builder. Comrade Treukhov? If you’d be so kind, Comrade Treukhov. No, not like that. {Three-quarter view|«в три четверти» — лицо повёрнуто к камере на три четверти}… That’s it, a bit more original, against the background of the tram… Kolya! {Action|«начали!» — команда к началу съёмки}! Say something!…’
 
 # говорит: Инженер Треухов
 ru: — Ну, мне, право, так неудобно!..
-en: 
+en: ‘Well, really, I feel so awkward!…’
 
 # говорит: Режиссер кинохроники
 ru: — Великолепно!.. Хорошо!.. Еще говорите!.. Теперь вы говорите с первой пассажиркой трамвая… Люда! Войдите в рамку. Так. Дышите глубже: вы взволнованы!.. Коля! Ноги крупно!.. Начали!.. Так, так… Большое спасибо… Стоп!..
-en: 
+en: ‘Magnificent!… Good!… Keep talking!… Now you’re talking to the tram’s first woman passenger… Lyuda! Step into the frame. That’s it. Breathe deeply: you are agitated!… Kolya! Feet in {close-up|крупным планом}!… {Action|«начали!»}!… That’s it, that’s it… Thank you very much… Stop!…’
 
 ru: С давно дрожавшего «фиата» тяжело слез Гаврилин и пришел звать отставшего друга.
-en: 
+en: Gavrilin climbed heavily down from the Fiat, which had been shaking for a long time, and came to fetch his lagging friend.
 
 ru: Режиссер с волосатым адамовым яблоком оживился.
-en: 
+en: The director with the hairy {Adam’s apple|адамово яблоко, кадык} livened up.
 
 # крылатая фраза (кусок строки)
 ru: Дышите глубже. Вы взволнованы.
-en: 
+en: Breathe deeply. You are agitated.
 
 # говорит: Режиссер кинохроники
 ru: — Коля! Сюда! Прекрасный типаж. Рабочий! Пассажир трамвая! Дышите глубже. Вы взволнованы. Вы никогда прежде не ездили в трамвае. Начали! Дышите!
-en: 
+en: ‘Kolya! Over here! A splendid {type|«типаж» — человек, подходящий для роли (в кино)}. A worker! A tram passenger! Breathe deeply. You are agitated. You have never ridden in a tram before. {Action|«начали!»}! Breathe!’
 
 ru: Гаврилин с ненавистью засопел.
-en: 
+en: Gavrilin began to breathe hard with hatred.
 
 # говорит: Режиссер кинохроники
 ru: — Прекрасно!.. Милочка! Иди сюда! Привет от комсомола!.. Дышите глубже. Вы взволнованы… Так… Прекрасно. Коля, кончили.
-en: 
+en: ‘Excellent!… Dearie! Come here! Greetings from the Komsomol!… Breathe deeply. You are agitated… That’s it… Excellent. Kolya, we’re done.’
 
 # выбор игрока
 ru: — А трамвай снимать не будете?
-en: 
+en: ‘And aren’t you going to film the tram?’
 
 # выбор игрока
 ru: Прогнать хроникеров
-en: 
+en: Chase the newsreel men away
 
 # дописано для игры (не из романа)
 ru: Прогнать гостей Треухов постеснялся.
-en: 
+en: Treukhov was too shy to chase the visitors away.
 
 # говорит: Инженер Треухов
 ru: — А трамвай снимать не будете? — спросил Треухов застенчиво.
-en: 
+en: ‘And aren’t you going to film the tram?’ asked Treukhov shyly.
 
 # крылатая фраза (кусок строки)
 ru: Придется доснять в Москве. Целую!
-en: 
+en: We’ll have to finish the filming in Moscow. Kisses!
 
 # говорит: Режиссер кинохроники
 ru: — Видите ли, — промычал кожаный режиссер, — условия освещения не позволяют. Придется доснять в Москве. Целую!
-en: 
+en: ‘You see,’ mumbled the leather director, ‘the lighting conditions won’t allow it. We’ll have to finish the filming in Moscow. Kisses!’
 
 ru: Кинохроника молниеносно исчезла.
-en: 
+en: The newsreel vanished with lightning speed.
 
 # говорит: Гаврилин
 ru: — Ну, поедем, дружок, отдыхать, — сказал Гаврилин. — Ты что, закурил?
-en: 
+en: ‘Well, let’s go and have a rest, old chap,’ said Gavrilin. ‘What, have you taken up smoking?’
 
 # говорит: Инженер Треухов
 ru: — Закурил, — сознался Треухов, — не выдержал.
-en: 
+en: ‘I have,’ confessed Treukhov. ‘I couldn’t hold out.’
 
 # подпись места · заголовок записи в книжке
 ru: Клуб коммунальников
-en: 
+en: The municipal workers’ club
 
 # выбор игрока
 ru: Выпить три рюмки
-en: 
+en: Drink three glasses
 
 # выбор игрока
 ru: Ограничиться одной рюмкой
-en: 
+en: Stop at one glass
 
 # дописано для игры (не из романа)
 ru: Одной рюмкой дело не обошлось.
-en: 
+en: It did not stop at one glass.
 
 ru: На семейном вечере голодный накурившийся Треухов выпил три рюмки водки и совершенно опьянел.
-en: 
+en: At the family evening Treukhov, hungry and having smoked his fill, drank three glasses of vodka and got completely drunk.
 
 ru: Он целовался со всеми, и все его целовали.
-en: 
+en: He kissed everyone, and everyone kissed him.
 
 ru: Он хотел сказать что-то доброе своей жене, но только рассмеялся.
-en: 
+en: He wanted to say something kind to his wife, but only burst out laughing.
 
 ru: Потом долго тряс руку Гаврилина и говорил:
-en: 
+en: Then he shook Gavrilin’s hand for a long time and kept saying:
 
 # говорит: Инженер Треухов
 ru: — Ты чудак! Тебе надо научиться проектировать железнодорожные мосты! Это замечательная наука. И главное — абсолютно простая. Мост через Гудзон…
-en: 
+en: ‘You funny fellow! You ought to learn to design railway bridges! It’s a marvellous science. And the main thing is, it’s absolutely simple. The bridge over the Hudson…’
 
 ru: Через полчаса его развезло окончательно, и он произнес филиппику, направленную против буржуазной прессы:
-en: 
+en: Half an hour later the drink {got the better of|одолел (get the better of — взять верх над)} him completely, and he delivered a philippic directed against the bourgeois press:
 
 # говорит: Инженер Треухов
 ru: — Эти акробаты фарса, эти гиены пера! Эти виртуозы ротационных машин! — кричал он.
-en: 
+en: ‘These acrobats of farce, these hyenas of the pen! These virtuosi of the rotary presses!’ he shouted.
 
 ru: Домой его отвезла жена на извозчике.
-en: 
+en: His wife took him home in a cab.
 
 # крылатая фраза (кусок строки)
 ru: Раз есть трамвай, значит, на нем нужно ехать!
-en: 
+en: Since there’s a tram, you’ve got to ride on it!
 
 # говорит: Инженер Треухов
 ru: — Хочу ехать на трамвае, — говорил он жене, — ну, как ты этого не понимаешь? Раз есть трамвай, значит, на нем нужно ехать!.. Почему? Во-первых, это выгодно…
-en: 
+en: ‘I want to ride on the tram,’ he kept telling his wife. ‘Why can’t you understand that? Since there’s a tram, you’ve got to ride on it!… Why? Firstly, it’s economical…’
 
 # подпись места
 ru: Ночная улица
-en: 
+en: A street at night
 
 # выбор игрока
 ru: Выждать, когда вокруг никого не будет
-en: 
+en: Wait until there’s nobody about
 
 # выбор игрока
 ru: Подойти сразу
-en: 
+en: Go up at once
 
 # дописано для игры (не из романа)
 ru: Подойти сразу Виктор Михайлович не решился: кругом были люди.
-en: 
+en: Viktor Mikhailovich did not dare to go up at once: there were people all around.
 
 ru: Полесов шел следом за концессионерами, долго крепился и, выждав, когда вокруг никого не было, подошел к Воробьянинову.
-en: 
+en: Polesov walked behind the concessionaires, held himself back for a long time and, having waited until there was no one about, went up to Vorobyaninov.
 
 # говорит: Полесов
 ru: — Добрый вечер, господин Ипполит Матвеевич! — сказал он почтительно.
-en: 
+en: ‘Good evening, Mr Ippolit Matveyevich!’ he said respectfully.
 
 ru: Воробьянинову сделалось не по себе.
-en: 
+en: Vorobyaninov felt {ill at ease|не по себе}.
 
 # выбор игрока
 ru: — Не имею чести
-en: 
+en: ‘{I have not the honour|«Не имею чести» (быть знакомым) — вежливое «я вас не знаю»}’
 
 # выбор игрока
 ru: Признаться: да, это он
-en: 
+en: Admit it: yes, it’s him
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич открыл было рот, но вспомнил, что в Старгороде он теперь инкогнито.
-en: 
+en: Ippolit Matveyevich opened his mouth, but remembered that he was now incognito in Stargorod.
 
 # говорит: Ипполит Матвеевич
 ru: — Не имею чести, — пробормотал он.
-en: 
+en: ‘{I have not the honour|«Не имею чести» (быть знакомым) — вежливое «я вас не знаю»},’ he muttered.
 
 ru: Остап выдвинул правое плечо и подошел к слесарю-интеллигенту.
-en: 
+en: Ostap thrust his right shoulder forward and went up to the intellectual locksmith.
 
 # говорит: Остап Бендер
 ru: — Ну-ну, — сказал он, — что вы хотите сказать моему другу?
-en: 
+en: ‘Now then,’ he said, ‘what is it you want to say to my friend?’
 
 # говорит: Полесов
 ru: — Вам не надо беспокоиться, — зашептал Полесов, оглядываясь по сторонам. — Я от Елены Станиславовны…
-en: 
+en: ‘You needn’t worry,’ whispered Polesov, glancing about him. ‘I’ve come from Yelena Stanislavovna…’
 
 # говорит: Ипполит Матвеевич
 ru: — Как? Она здесь?
-en: 
+en: ‘What? She’s here?’
 
 # говорит: Полесов
 ru: — Здесь. И очень хочет вас видеть.
-en: 
+en: ‘She is. And she very much wants to see you.’
 
 # говорит: Остап Бендер
 ru: — Зачем? — спросил Остап. — А вы кто такой?
-en: 
+en: ‘What for?’ asked Ostap. ‘And who might you be?’
 
 # говорит: Полесов
 ru: — Я… Вы, Ипполит Матвеевич, не думайте ничего такого. Вы меня не знаете, но я вас очень хорошо помню.
-en: 
+en: ‘I… Don’t you think anything of the sort, Ippolit Matveyevich. You don’t know me, but I remember you very well.’
 
 # выбор игрока
 ru: Зайти к Елене Станиславовне
-en: 
+en: Call on Yelena Stanislavovna
 
 # выбор игрока
 ru: Отговориться и уйти
-en: 
+en: Make your excuses and leave
 
 # дописано для игры (не из романа)
 ru: Уйти Ипполит Матвеевич не смог: Елена Станиславовна когда-то была к нему благосклонна.
-en: 
+en: Ippolit Matveyevich could not leave: Yelena Stanislavovna had once {looked kindly on|благоволила (look kindly on — относиться благосклонно)} him.
 
 # говорит: Ипполит Матвеевич
 ru: — Я бы хотел зайти к Елене Станиславовне, — нерешительно сказал Воробьянинов.
-en: 
+en: ‘I should like to call on Yelena Stanislavovna,’ said Vorobyaninov hesitantly.
 
 # говорит: Полесов
 ru: — Она чрезвычайно просила вас прийти.
-en: 
+en: ‘She most particularly asked you to come.’
 
 # говорит: Ипполит Матвеевич
 ru: — Да, но откуда она узнала?..
-en: 
+en: ‘Yes, but how did she find out?…’
 
 # говорит: Полесов
 ru: — Я вас встретил в коридоре комхоза и долго думал: знакомое лицо. Потом вспомнил. Вы, Ипполит Матвеевич, ни о чем не волнуйтесь! Все будет совершенно тайно.
-en: 
+en: ‘I met you in the corridor of the {municipal services office|«комхоз» — коммунхоз, отдел коммунального хозяйства} and thought for a long time: a familiar face. Then I remembered. Don’t you worry about anything, Ippolit Matveyevich! Everything will be absolutely secret.’
 
 # говорит: Остап Бендер
 ru: — Знакомая женщина? — спросил Остап деловито.
-en: 
+en: ‘A lady you know?’ asked Ostap in a businesslike way.
 
 # говорит: Ипполит Матвеевич
 ru: — М-да, старая знакомая…
-en: 
+en: ‘Hm, yes, an old acquaintance…’
 
 # выбор игрока
 ru: Поужинать у старой знакомой
-en: 
+en: Have supper at the old acquaintance’s
 
 # выбор игрока
 ru: Отложить визит до утра
-en: 
+en: Put off the visit until morning
 
 # дописано для игры (не из романа)
 ru: Откладывать Остап не любил, особенно ужин.
-en: 
+en: Ostap did not like putting things off, especially supper.
 
 # крылатая фраза (кусок строки)
 ru: Я, например, безумно хочу жрать, а все закрыто.
-en: 
+en: I, for one, am dying to {stuff my face|«жрать» — грубо: есть, набивать брюхо (stuff — набивать)}, and everything’s shut.
 
 # говорит: Остап Бендер
 ru: — Тогда, может быть, зайдем поужинаем у старой знакомой? Я, например, безумно хочу жрать, а все закрыто.
-en: 
+en: ‘Then perhaps we could {drop in|заглянуть, зайти (drop in — заскочить)} and have supper at your old acquaintance’s? I, for one, am dying to {stuff my face|«жрать» — грубо: есть, набивать брюхо (stuff — набивать)}, and everything’s shut.’
 
 # говорит: Ипполит Матвеевич
 ru: — Пожалуй.
-en: 
+en: ‘I suppose so.’
 
 # крылатая фраза (кусок строки)
 ru: Ведите нас, таинственный незнакомец.
-en: 
+en: {Lead on|ведите (lead on — вести дальше, вперёд)}, mysterious stranger.
 
 # говорит: Остап Бендер
 ru: — Тогда идем. Ведите нас, таинственный незнакомец.
-en: 
+en: ‘Then let’s go. {Lead on|ведите (lead on — вести дальше, вперёд)}, mysterious stranger.’
 
 # заголовок записи в книжке
 ru: Перелешинский переулок
-en: 
+en: Pereleshinsky Lane
 
 ru: И Виктор Михайлович проходными дворами, поминутно оглядываясь, повел компаньонов к дому гадалки, в Перелешинский переулок.
-en: 
+en: And Viktor Mikhailovich, glancing back every minute, led the partners through {connecting courtyards|«проходные дворы» — дворы со сквозным проходом на соседнюю улицу} to the fortune-teller’s house in Pereleshinsky Lane.
