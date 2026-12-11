@@ -115,6 +115,14 @@
     разметкой `{…|…}` на всё слово, а сами обрывки в словарь не записывать.
 20. **Одиночные буквы и сокращения** — тоже слова: город N — `n` (уже в `names.txt`); Nr., Gen., Bürg. —
     уже в `basic.txt`; прочие («К», z. B., d. h.) — разметкой.
+21. **Родительный падеж имени с отчеством** — артиклем: „des Ippolit Matwejewitsch“ (не „Matwejewitschs“);
+    одно имя или фамилия — на -s: Ostaps, Worobjaninows.
+22. **Реплика на несколько абзацев** — в конце продолжающегося абзаца кавычка не закрывается, новый абзац
+    открывается „. Перед выбором игрока или кнопкой-вставкой кавычку закрыть.
+23. **У слабых глаголов основные формы не нужны** (и у слабых отделяемых: aufmachen); у сильных и неправильных —
+    всегда. **Омоним, у которого в общем словаре одно значение** (das Gut / gut): нужное значение — разметкой в
+    строке. Субстантивированные прилагательные — разбор `[сущ. м. р., им. п., ед. ч.] … | der Verwandte = родственник`;
+    слова только во мн. ч. (die Neuvermählten) — `[сущ. мн. ч., им. п.]` без рода.
 
 ### Передача имён
 
@@ -327,7 +335,21 @@ Lisa, Kolja, Stjopa, Serjoscha, Pascha, Mussik, Ernestulja, Fedja (Федя).
 | ресторан «Прага» | das Restaurant „Prag“ |
 | гробовых дел мастер; похоронное бюро «Нимфа» | der Sargmachermeister; das Bestattungsinstitut „Nymphe“ (его люди — die „Nymphen“) |
 | пенсне | der Kneifer |
-| «туды его (ее) в качель» | „hol’s der Geier“ |
+| «туды его (ее) в качель» | „hol’s der Geier“ (формула не меняется и для «туды ее») |
+| церковь Флора и Лавра | die Florus-und-Laurus-Kirche |
+| уисполком; стол (отдел учреждения) | das Kreis-Exekutivkomitee; der Tisch (с подсказкой) |
+| ряса; картуз; тулуп | die Soutane; die Schirmmütze; der Schafpelz |
+| «Сделал свое дело — и уходи» | „Sache erledigt – und geh“ |
+| «Милости просим»; «Почет дорогому гостю» | „Herzlich willkommen“; „Ehre dem teuren Gast!“ |
+| агрономша; гробовых дел мастер; Мацист | „Frau Agronom“; der Sargmachermeister; Maciste |
+| крыльцо | die Vortreppe |
+| касса взаимопомощи; страхкасса | die Hilfskasse; die Krankenkasse |
+| поп | der Pope |
+| глазет; кисти; сосновый | der Brokat; die Quasten; aus Kiefernholz |
+| гробовщики; горожане | die Sargmacher; die Städter |
+| брандмейстер; рысак; дамские оркестры | der Brandmeister; der Traber; die Damenkapellen |
+| «считается» (у Безенчука) | „heißt es“ |
+| глаголы смерти у Безенчука | entschlafen / dem Herrgott die Seele geben / in die Kiste springen / das Zeitliche segnen / abkratzen / alle viere von sich strecken / ins Gras beißen / hopsgehen |
 | заголовки глав, которые звучат и в тексте: «Зерцало грешного»; муза дальних странствий; брильянтовый дым; голубой воришка; алфавит — зеркало жизни | „Des Sünders Spiegel“; die Muse der fernen Fahrten; der Brillantenrauch; der lammfromme Langfinger; das alphabetische Register, ein Spiegel des Lebens |
 | экзекуция; людоедка Эллочка; курочка и тихоокеанский петушок; нечистая пара; среди океана стульев | die Züchtigung; Ellotschka die Menschenfresserin; das Hühnchen und das Hähnchen vom Stillen Ozean; das unreine Paar; inmitten eines Ozeans von Stühlen |
 
