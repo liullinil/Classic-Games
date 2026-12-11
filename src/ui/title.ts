@@ -62,8 +62,8 @@ export class TitleScreen {
     menu.append(btn(t('Загрузить'), this.act.load))
     menu.append(btn(t('Выбрать главу'), this.act.chapters))
     if (info.hasSave) menu.append(btn(t('Начать заново'), this.act.newGame))
-    // язык текста (Ελληνικά — для изучения греческого) и размер — в настройках
-    menu.append(btn(t('Настройки'), this.act.settings, '', lingua.offered && !lingua.el ? 'Ελληνικά'.toLocaleUpperCase('el') : ''))
+    // язык текста (Ελληνικά, English… — для изучения языков) и размер — в настройках
+    menu.append(btn(t('Настройки'), this.act.settings, '', lingua.offered && !lingua.on ? lingua.offeredLangs.map((l) => l.short).join(' · ') : ''))
     menu.append(btn(t('Об игре'), this.act.about))
     this.body.innerHTML = ''
     this.body.append(

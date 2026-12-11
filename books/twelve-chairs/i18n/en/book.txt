@@ -1,0 +1,713 @@
+# Имена говорящих (на ярлыке над репликой), заголовки глав и частей. Правила — README.md.
+
+# заголовок главы
+ru: Безенчук и «нимфы»
+en: Bezenchuk and the ‘Nymphs’
+
+# заголовок главы
+ru: Кончина мадам Петуховой
+en: The Passing of Madame Petukhova
+
+# заголовок главы
+ru: «Зерцало грешного»
+en: ‘The Mirror of the Sinner’
+
+# заголовок главы
+ru: Муза дальних странствий
+en: The Muse of Distant Wanderings
+
+# заголовок главы
+ru: Великий комбинатор
+en: The Great Schemer
+
+# заголовок главы
+ru: Брильянтовый дым
+en: Diamond Smoke
+
+# заголовок главы
+ru: Следы «Титаника»
+en: Traces of ‘Titanic’
+
+# заголовок главы
+ru: Голубой воришка
+en: The Meek Little Thief
+
+# заголовок главы
+ru: Где ваши локоны?
+en: Where Are Your Curls?
+
+# заголовок главы
+ru: Слесарь, попугай и гадалка
+en: The Locksmith, the Parrot and the Fortune-Teller
+
+# заголовок главы
+ru: Алфавит «Зеркало жизни»
+en: The ‘Mirror of Life’ Register
+
+# заголовок главы
+ru: Знойная женщина — мечта поэта
+en: A Sultry Woman — a Poet’s Dream
+
+# заголовок главы
+ru: Дышите глубже: вы взволнованы!
+en: Breathe Deeply: You Are Agitated!
+
+# заголовок главы
+ru: «Союз меча и орала»
+en: ‘The Union of Sword and Plough’
+
+# заголовок главы
+ru: Среди океана стульев
+en: In an Ocean of Chairs
+
+# заголовок главы
+ru: Общежитие имени монаха Бертольда Шварца
+en: The Monk Berthold Schwarz Hostel
+
+# заголовок главы
+ru: Уважайте матрацы, граждане!
+en: Respect Mattresses, Citizens!
+
+# заголовок главы
+ru: Музей мебели
+en: The Furniture Museum
+
+# заголовок главы
+ru: Баллотировка по-европейски
+en: A Ballot, European Style
+
+# заголовок главы
+ru: От Севильи до Гренады
+en: From Seville to Granada
+
+# заголовок главы
+ru: Экзекуция
+en: The Punishment
+
+# заголовок главы
+ru: Людоедка Эллочка
+en: Ellochka the Cannibal
+
+# заголовок главы
+ru: Авессалом Владимирович Изнуренков
+en: Avessalom Vladimirovich Iznurenkov
+
+# заголовок главы
+ru: Клуб автомобилистов
+en: The Motorists’ Club
+
+# заголовок главы
+ru: Разговор с голым инженером
+en: A Conversation with a Naked Engineer
+
+# заголовок главы
+ru: Два визита
+en: Two Visits
+
+# заголовок главы
+ru: Замечательная допровская корзинка
+en: The Remarkable Prison Basket
+
+# заголовок главы
+ru: Курочка и тихоокеанский петушок
+en: The Little Hen and the Pacific Cockerel
+
+# заголовок главы
+ru: Автор «Гаврилиады»
+en: The Author of the ‘Gavriliad’
+
+# заголовок главы
+ru: В театре Колумба
+en: At the Columbus Theatre
+
+# заголовок главы
+ru: Волшебная ночь на Волге
+en: A Magical Night on the Volga
+
+# заголовок главы
+ru: Нечистая пара
+en: The Unclean Pair
+
+# заголовок главы
+ru: Изгнание из рая
+en: The Expulsion from Paradise
+
+# заголовок главы
+ru: Междупланетный шахматный конгресс
+en: The Interplanetary Chess Congress
+
+# заголовок главы
+ru: И др.
+en: And Others
+
+# заголовок главы
+ru: Вид на малахитовую лужу
+en: A View of the Malachite Puddle
+
+# заголовок главы
+ru: Зеленый Мыс
+en: Green Cape
+
+# заголовок главы
+ru: Под облаками
+en: Beneath the Clouds
+
+# заголовок главы
+ru: Землетрясение
+en: The Earthquake
+
+# заголовок главы
+ru: Сокровище
+en: The Treasure
+
+# часть романа
+ru: Часть первая · Старгородский лев
+en: Part One · The Lion of Stargorod
+
+# часть романа
+ru: Часть вторая · В Москве
+en: Part Two · In Moscow
+
+# часть романа
+ru: Часть третья · Сокровище мадам Петуховой
+en: Part Three · Madame Petukhova’s Treasure
+
+# имя говорящего
+ru: Ипполит Матвеевич
+en: Ippolit Matveyevich
+
+# имя говорящего
+ru: Клавдия Ивановна
+en: Klavdia Ivanovna
+
+# имя говорящего
+ru: Безенчук
+en: Bezenchuk
+
+# имя говорящего
+ru: Три «нимфа»
+en: Three ‘Nymphs’
+
+# имя говорящего
+ru: Мужчина в пиджаке
+en: Man in a Jacket
+
+# имя говорящего
+ru: Девица
+en: Girl
+
+# имя говорящего
+ru: Мадам Кузнецова
+en: Madame Kuznetsova
+
+# имя говорящего
+ru: «Пьер и Константин»
+en: ‘Pierre and Konstantin’
+
+# имя говорящего
+ru: Палаточник Прусис
+en: Prusis the Stallholder
+
+# имя говорящего
+ru: Горожане
+en: Townsfolk
+
+# имя говорящего
+ru: Отец Федор
+en: Father Fyodor
+
+# имя говорящего
+ru: Матушка
+en: The Priest’s Wife
+
+# имя говорящего
+ru: Бархатный голос
+en: A Velvet Voice
+
+# имя говорящего
+ru: Новый исполнитель
+en: The New Performer
+
+# имя говорящего
+ru: Провизор Липа
+en: Lipa the Pharmacist
+
+# имя говорящего
+ru: Остап Бендер
+en: Ostap Bender
+
+# имя говорящего
+ru: Дворник Тихон
+en: Tikhon the Caretaker
+
+# имя говорящего
+ru: Беспризорный
+en: Street Urchin
+
+# имя говорящего
+ru: Альхен
+en: Alkhen
+
+# имя говорящего
+ru: Паша Эмильевич
+en: Pasha Emilyevich
+
+# имя говорящего
+ru: Старушка
+en: Old Woman
+
+# имя говорящего
+ru: Другая старушка
+en: Another Old Woman
+
+# имя говорящего
+ru: Третья старушка
+en: A Third Old Woman
+
+# имя говорящего
+ru: Громкоговоритель
+en: Loudspeaker
+
+# имя говорящего
+ru: Незнакомец
+en: Stranger
+
+# имя говорящего
+ru: Точильщик
+en: Knife-Grinder
+
+# имя говорящего
+ru: Лудильщик
+en: Tinker
+
+# имя говорящего
+ru: Газетчик
+en: Newspaper Seller
+
+# имя говорящего
+ru: Елена Станиславовна
+en: Yelena Stanislavovna
+
+# имя говорящего
+ru: Полесов
+en: Polesov
+
+# имя говорящего
+ru: Вдова Грицацуева
+en: The Widow Gritsatsuyeva
+
+# имя говорящего
+ru: Дворник дома № 5
+en: The Caretaker of No. 5
+
+# имя говорящего
+ru: Варфоломей Коробейников
+en: Varfolomei Korobeinikov
+
+# имя говорящего
+ru: Коридорный
+en: Corridor Attendant
+
+# имя говорящего
+ru: Инженер Треухов
+en: Engineer Treukhov
+
+# имя говорящего
+ru: Гаврилин
+en: Gavrilin
+
+# имя говорящего
+ru: Режиссер кинохроники
+en: Newsreel Director
+
+# имя говорящего
+ru: Вагоновожатый
+en: Tram Driver
+
+# имя говорящего
+ru: Из паровозного брюха
+en: From the Engine’s Belly
+
+# имя говорящего
+ru: С тротуара
+en: From the Pavement
+
+# имя говорящего
+ru: Чарушников
+en: Charushnikov
+
+# имя говорящего
+ru: Кислярский
+en: Kislyarsky
+
+# имя говорящего
+ru: Извозчик
+en: Cabman
+
+# имя говорящего
+ru: Лиза
+en: Liza
+
+# имя говорящего
+ru: Коля
+en: Kolya
+
+# имя говорящего
+ru: Крайний пенал слева
+en: The Last Pencil Case on the Left
+
+# имя говорящего
+ru: Пенал № 2
+en: Pencil Case No. 2
+
+# имя говорящего
+ru: Третий пенал
+en: The Third Pencil Case
+
+# имя говорящего
+ru: Гражданин матрац
+en: Citizen Mattress
+
+# имя говорящего
+ru: Поэт
+en: Poet
+
+# имя говорящего
+ru: Особая категория людей
+en: A Special Category of People
+
+# имя говорящего
+ru: Человек в подержанной бороде
+en: The Man in the Second-Hand Beard
+
+# имя говорящего
+ru: Продавец
+en: Salesman
+
+# имя говорящего
+ru: В конторе
+en: In the Office
+
+# имя говорящего
+ru: Дядьев
+en: Dyadyev
+
+# имя говорящего
+ru: Никеша
+en: Nikesha
+
+# имя говорящего
+ru: Владя
+en: Vladya
+
+# имя говорящего
+ru: Никеша и Владя
+en: Nikesha and Vladya
+
+# имя говорящего
+ru: Искатель Пфеферкорнов
+en: The Pfeferkorn Seeker
+
+# имя говорящего
+ru: Официант
+en: Waiter
+
+# имя говорящего
+ru: Официанты
+en: Waiters
+
+# имя говорящего
+ru: Сдобный мужчина в визитке
+en: A Plump Man in a Morning Coat
+
+# имя говорящего
+ru: Лихач
+en: Dashing Cabman
+
+# имя говорящего
+ru: Аукционист
+en: Auctioneer
+
+# имя говорящего
+ru: Любитель «Правосудия»
+en: A Lover of ‘Justice’
+
+# имя говорящего
+ru: Дама
+en: Lady
+
+# имя говорящего
+ru: Барышня
+en: Young Lady
+
+# имя говорящего
+ru: Мальчишка
+en: Boy
+
+# имя говорящего
+ru: Последний гонец
+en: The Last Messenger
+
+# имя говорящего
+ru: Эллочка Щукина
+en: Ellochka Shchukina
+
+# имя говорящего
+ru: Эрнест Павлович Щукин
+en: Ernest Pavlovich Shchukin
+
+# имя говорящего
+ru: Фима Собак
+en: Fima Sobak
+
+# имя говорящего
+ru: Изнуренков
+en: Iznurenkov
+
+# имя говорящего
+ru: Женский голос снизу
+en: A Woman’s Voice from Below
+
+# имя говорящего
+ru: Старушечий голос
+en: An Old Woman’s Voice
+
+# имя говорящего
+ru: Секретарь редакции
+en: Editorial Secretary
+
+# имя говорящего
+ru: Маэстро Судейкин
+en: Maestro Sudeikin
+
+# имя говорящего
+ru: Персицкий
+en: Persitsky
+
+# имя говорящего
+ru: Сотрудник отдела объявлений
+en: Advertisements Clerk
+
+# имя говорящего
+ru: Художник
+en: Artist
+
+# имя говорящего
+ru: Переводчик
+en: Interpreter
+
+# имя говорящего
+ru: Иностранцы
+en: Foreigners
+
+# имя говорящего
+ru: «Суд и быт»
+en: ‘Courts and Daily Life’
+
+# имя говорящего
+ru: Машинистка
+en: Typist
+
+# имя говорящего
+ru: Редакционный поэт
+en: The Office Poet
+
+# имя говорящего
+ru: Авдотьев
+en: Avdotyev
+
+# имя говорящего
+ru: Завхоз
+en: Supplies Manager
+
+# имя говорящего
+ru: Старички
+en: Little Old Men
+
+# имя говорящего
+ru: Голубоглазый юноша
+en: A Blue-Eyed Youth
+
+# имя говорящего
+ru: Редактор «Станка»
+en: The Editor of ‘The Lathe’
+
+# имя говорящего
+ru: Граждане
+en: Citizens
+
+# имя говорящего
+ru: Генриетта Кислярская
+en: Henrietta Kislyarskaya
+
+# имя говорящего
+ru: Рубенс
+en: Rubens
+
+# имя говорящего
+ru: Губернский прокурор
+en: Provincial Prosecutor
+
+# имя говорящего
+ru: Попугай
+en: Parrot
+
+# имя говорящего
+ru: Степа из «Науки и жизни»
+en: Styopa from ‘Science and Life’
+
+# имя говорящего
+ru: Никифор Ляпис-Трубецкой
+en: Nikifor Lyapis-Trubetskoy
+
+# имя говорящего
+ru: Начальник литстранички
+en: Head of the Literary Page
+
+# имя говорящего
+ru: «Будни морзиста»
+en: ‘A Telegraphist’s Working Days’
+
+# имя говорящего
+ru: Наперников
+en: Napernikov
+
+# имя говорящего
+ru: Стихотворец из пригорода
+en: A Versifier from the Suburbs
+
+# имя говорящего
+ru: Присутствующие
+en: Those Present
+
+# имя говорящего
+ru: Яков Менелаевич
+en: Yakov Menelayevich
+
+# имя говорящего
+ru: Подколесин
+en: Podkolesin
+
+# имя говорящего
+ru: Степан
+en: Stepan
+
+# имя говорящего
+ru: Кочкарев
+en: Kochkaryov
+
+# имя говорящего
+ru: Агафья Тихоновна
+en: Agafya Tikhonovna
+
+# имя говорящего
+ru: Симбиевич-Синдиевич
+en: Simbievich-Sindievich
+
+# имя говорящего
+ru: Монтер Мечников
+en: Mechnikov the Electrician
+
+# имя говорящего
+ru: Звуковое оформление
+en: Sound Effects
+
+# имя говорящего
+ru: Галкин
+en: Galkin
+
+# имя говорящего
+ru: Палкин
+en: Palkin
+
+# имя говорящего
+ru: Залкинд
+en: Zalkind
+
+# имя говорящего
+ru: Ник. Сестрин
+en: Nik. Sestrin
+
+# имя говорящего
+ru: Сережа
+en: Seryozha
+
+# имя говорящего
+ru: Член комиссии
+en: Member of the Commission
+
+# имя говорящего
+ru: Часовой у сходней
+en: Sentry at the Gangway
+
+# имя говорящего
+ru: Виртуоз-балалаечник
+en: Balalaika Virtuoso
+
+# имя говорящего
+ru: Кларнет
+en: Clarinet
+
+# имя говорящего
+ru: Духовики
+en: The Brass
+
+# имя говорящего
+ru: Ответственный голос
+en: An Authoritative Voice
+
+# имя говорящего
+ru: Одноглазый
+en: The One-Eyed Man
+
+# имя говорящего
+ru: Васюкинские любители
+en: The Vasyuki Enthusiasts
+
+# имя говорящего
+ru: Брюнет
+en: Dark-Haired Man
+
+# имя говорящего
+ru: Хозе-Рауль Капабланка
+en: José Raúl Capablanca
+
+# имя говорящего
+ru: Невообразимая толпа
+en: An Unimaginable Crowd
+
+# имя говорящего
+ru: Румяный турист
+en: A Rosy-Cheeked Tourist
+
+# имя говорящего
+ru: Инженер Брунс
+en: Engineer Bruns
+
+# имя говорящего
+ru: Мусик
+en: Musik
+
+# имя говорящего
+ru: Ласковые люди
+en: Gentle People
+
+# имя говорящего
+ru: Царица Тамара
+en: Queen Tamara
+
+# имя говорящего
+ru: Опытные проводники
+en: Experienced Guides
+
+# имя говорящего
+ru: Экскурсанты
+en: Sightseers
+
+# имя говорящего
+ru: Сионские дети
+en: Children of Zion
+
+# имя говорящего
+ru: Сторож клуба
+en: Club Watchman

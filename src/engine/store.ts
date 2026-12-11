@@ -1,5 +1,6 @@
 // Хранение прогресса в браузере (localStorage) и настройки.
 
+import { isLang, type Lang } from '../i18n/langs'
 import type { SaveData, SaveStore } from './types'
 
 const key = (bookId: string) => `classics:${bookId}:save`
@@ -32,9 +33,9 @@ export const browserStore: SaveStore = {
 
 export interface Settings {
   textSize: 's' | 'm' | 'l'
-  /** Язык текста: русский подлинник или греческий перевод с подсказками (для изучения языка). */
-  lang: 'ru' | 'el'
-  /** В греческом режиме — русский подлинник под каждым абзацем. */
+  /** Язык текста: русский подлинник или перевод с подсказками (для изучения языка: el, en…). */
+  lang: Lang
+  /** На языке изучения — русский подлинник под каждым абзацем. */
   ruUnder: boolean
 }
 
@@ -42,7 +43,8 @@ const defaults: Settings = { textSize: 'm', lang: 'ru', ruUnder: false }
 
 export function loadSettings(): Settings {
   try {
-    return { ...defaults, ...(JSON.parse(localStorage.getItem(SETTINGS_KEY) ?? '{}') as Partial<Settings>) }
+    const s = { ...defaults, ...(JSON.parse(localStorage.getItem(SETTINGS_KEY) ?? '{}') as Partial<Settings>) }
+    return isLang(s.lang) ? s : { ...s, lang: 'ru' }
   } catch {
     return { ...defaults }
   }

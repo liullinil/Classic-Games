@@ -11,7 +11,7 @@ import type {
   UIChoice,
   ViewState,
 } from '../engine/types'
-import { elNodes, hideGloss, lingua, markPara, t } from '../i18n/lingua'
+import { hideGloss, lingua, markPara, t, trNodes } from '../i18n/lingua'
 import { h, typo } from './dom'
 import { Stage } from './stage'
 
@@ -62,7 +62,7 @@ export class PlayScreen implements GameListener {
     // Касание картинки: «дальше» (по-русски), а если ждать нечего — вернуть камеру к общему виду.
     // По-гречески касаются слов, чтобы узнать перевод: дальше — только кнопкой, промах мимо слова не листает.
     this.stage.onTap = () => {
-      if (this.waitingTap && !lingua.el) this.advance()
+      if (this.waitingTap && !lingua.on) this.advance()
       else this.stage.release()
     }
     this.stage.onHot = (index) => this.pick(index)
@@ -81,7 +81,7 @@ export class PlayScreen implements GameListener {
     this.logEl = h('div', { class: 'log', tabindex: '-1' }, this.linesEl, this.actsEl)
     // Касание текста — «дальше» только по-русски; по-гречески текст касаются, чтобы узнать перевод слова.
     this.logEl.addEventListener('click', (e) => {
-      if (lingua.el) return
+      if (lingua.on) return
       if ((e.target as Element).closest('button, a')) return
       if (window.getSelection()?.toString()) return
       this.advance()
@@ -352,7 +352,7 @@ export class PlayScreen implements GameListener {
   /** Подпись выбора: по-гречески (слова с подсказками) или по-русски. */
   private label(ru: string): Node[] {
     const t = lingua.tr(ru)
-    return t ? [h('span', { lang: 'el' }, elNodes(t))] : [document.createTextNode(typo(ru))]
+    return t ? [h('span', { lang: lingua.code }, trNodes(t))] : [document.createTextNode(typo(ru))]
   }
 
   /** Язык сменился или подгрузился перевод: перерисовать журнал, варианты и подписи на сцене. */
@@ -401,11 +401,11 @@ export class PlayScreen implements GameListener {
     const tr = lingua.nodes(e.t)
     switch (e.k) {
       case 'scene':
-        return markPara(h('div', { class: 'ln ln-scene' }, h('span', null, tr.nodes)), e.t, tr.el)
+        return markPara(h('div', { class: 'ln ln-scene' }, h('span', null, tr.nodes)), e.t, tr.tl)
       case 'look':
-        return markPara(h('div', { class: 'ln ln-look' }, tr.nodes), e.t, tr.el)
+        return markPara(h('div', { class: 'ln ln-look' }, tr.nodes), e.t, tr.tl)
       case 'pick': {
-        const el = h('div', { class: 'ln ln-pick' + (e.think ? ' think' : '') }, h('span', { class: 'pick-t', lang: tr.el ? 'el' : null }, tr.nodes))
+        const el = h('div', { class: 'ln ln-pick' + (e.think ? ' think' : '') }, h('span', { class: 'pick-t', lang: tr.tl ? lingua.code : null }, tr.nodes))
         if (e.canon !== undefined) {
           el.append(h('span', { class: 'stamp ' + (e.canon ? 'ok' : 'no') }, e.canon ? t('как в романе') : t('иначе, чем в романе')))
         }
@@ -413,24 +413,24 @@ export class PlayScreen implements GameListener {
       }
       case 'sign': {
         const el = lingua.tr(e.t)
-        const rows = el ? el.split(' / ').map((l) => h('div', null, elNodes(l))) : e.t.split(' / ').map((l) => h('div', null, l))
-        return markPara(h('div', { class: 'ln ln-sign' }, h('div', { class: 'sign-in' }, rows)), e.t, tr.el)
+        const rows = el ? el.split(' / ').map((l) => h('div', null, trNodes(l))) : e.t.split(' / ').map((l) => h('div', null, l))
+        return markPara(h('div', { class: 'ln ln-sign' }, h('div', { class: 'sign-in' }, rows)), e.t, tr.tl)
       }
       case 'verse': {
         const el = lingua.tr(e.t)
-        const rows = el ? el.split(' / ').map((l) => h('div', null, elNodes(l))) : e.t.split(' / ').map((l) => h('div', null, typo(l)))
-        return markPara(h('div', { class: 'ln ln-verse' }, rows), e.t, tr.el)
+        const rows = el ? el.split(' / ').map((l) => h('div', null, trNodes(l))) : e.t.split(' / ').map((l) => h('div', null, typo(l)))
+        return markPara(h('div', { class: 'ln ln-verse' }, rows), e.t, tr.tl)
       }
       case 's': {
         const name = (e.who && this.book.speakers[e.who]?.name) || ''
         return markPara(
           h('div', { class: 'ln ln-s' + g }, name ? h('span', { class: 'who' }, lingua.name(name)) : null, h('p', null, tr.nodes)),
           e.t,
-          tr.el,
+          tr.tl,
         )
       }
       default:
-        return markPara(h('p', { class: 'ln ln-n' + g }, tr.nodes), e.t, tr.el)
+        return markPara(h('p', { class: 'ln ln-n' + g }, tr.nodes), e.t, tr.tl)
     }
   }
 

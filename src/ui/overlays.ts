@@ -5,20 +5,21 @@ import { importSave, loadSettings, updateSettings, type Settings } from '../engi
 import { payloadFrom } from '../engine/transfer'
 import { qrSvg } from './qr'
 import type { BookDef, ChapterDef, ChapterSummary, NoteData } from '../engine/types'
-import { elNodes, lingua, markPara, t } from '../i18n/lingua'
+import { LANG_BY_ID, type Lang } from '../i18n/langs'
+import { lingua, markPara, t, trNodes } from '../i18n/lingua'
 import { h, portraitHtml, typo } from './dom'
 
-/** Строка по-гречески (слова с подсказками) с мелким русским подлинником под ней — или по-русски. */
+/** Строка на языке изучения (слова с подсказками) с мелким русским подлинником под ней — или по-русски. */
 function bi(ru: string, cls = 'bi-ru'): Node[] {
   const tr = lingua.tr(ru)
   if (!tr) return [document.createTextNode(typo(ru))]
-  const el = h('span', { lang: 'el' }, elNodes(tr))
-  // русский подлинник мелко — только если он включён в настройках; иначе всё по-гречески
+  const el = h('span', { lang: lingua.code }, trNodes(tr))
+  // русский подлинник мелко — только если он включён в настройках; иначе всё на языке изучения
   return lingua.ruUnder ? [el, h('span', { class: cls, lang: 'ru' }, typo(ru))] : [el]
 }
 
-/** Надпись книги (описание главы и т. п.): по-гречески — как есть, по-русски — с неразрывными пробелами. */
-const ui = (ru: string) => (lingua.el ? t(ru) : typo(ru))
+/** Надпись книги (описание главы и т. п.): на языке изучения — как есть, по-русски — с неразрывными пробелами. */
+const ui = (ru: string) => (lingua.on ? t(ru) : typo(ru))
 
 export class Overlays {
   readonly el = h('div', { class: 'overlays' })
@@ -82,15 +83,15 @@ export function chapterCard(ov: Overlays, ch: ChapterDef, onBegin: () => void): 
     'div',
     { class: 'card', onclick: go },
     h('div', { class: 'card-disc' }),
-    h('div', { class: 'card-band' }, h('span', { lang: lingua.tr(ch.part) ? 'el' : null }, lingua.text(ch.part))),
+    h('div', { class: 'card-band' }, h('span', { lang: lingua.tr(ch.part) ? lingua.code : null }, lingua.text(ch.part))),
     h('div', { class: 'card-num', 'aria-hidden': 'true' }, ch.num),
     h(
       'div',
       { class: 'card-text' },
       h('div', { class: 'card-kicker' }, t('Глава {n}', { n: ch.num })),
       h('h1', { class: 'card-title' }, bi(ch.title, 'card-ru')),
-      lingua.el && !lingua.hasChapter(ch.id)
-        ? h('p', { class: 'card-note' }, t('Эта глава ещё не переведена на греческий — текст будет по-русски.'))
+      lingua.on && !lingua.hasChapter(ch.id)
+        ? h('p', { class: 'card-note' }, t('Эта глава ещё не переведена — текст будет по-русски.'))
         : null,
       h('button', { class: 'btn btn-red', type: 'button', autofocus: true }, t('Читать')),
     ),
@@ -225,7 +226,7 @@ export function notebook(ov: Overlays, book: BookDef, game: Game): void {
       h('h3', null, bi(n.title)),
       n.text.map((line) => {
         const tr = lingua.nodes(line)
-        return markPara(h('p', null, tr.nodes), line, tr.el)
+        return markPara(h('p', null, tr.nodes), line, tr.tl)
       }),
       h('div', { class: 'note-src' }, chapterName(n.ch)),
     )
@@ -262,7 +263,7 @@ export function notebook(ov: Overlays, book: BookDef, game: Game): void {
     list.scrollTop = 0
   }
   draw()
-  // по-гречески: перевод записей из прошлых глав подгружается — перерисовать, когда придёт
+  // на языке изучения: перевод записей из прошлых глав подгружается — перерисовать, когда придёт
   const off = lingua.subscribe(draw)
   void lingua.want([...new Set(notes.map((n) => n.ch))])
 
@@ -318,7 +319,7 @@ export function chapters(
           h(
             'span',
             { class: 'toc-main' },
-            h('span', { class: 'toc-title', lang: lingua.tr(ch.title) ? 'el' : null }, lingua.tr(ch.title) ? lingua.text(ch.title) : typo(ch.title)),
+            h('span', { class: 'toc-title', lang: lingua.tr(ch.title) ? lingua.code : null }, lingua.tr(ch.title) ? lingua.text(ch.title) : typo(ch.title)),
             ch.desc ? h('span', { class: 'toc-desc' }, ui(ch.desc)) : null,
           ),
           h('span', { class: 'toc-state' }, done ? t('прочитана') : ch.id === info.current ? t('читается') : t('читать')),
@@ -362,27 +363,26 @@ export function applySettings(s: Settings): void {
   lingua.set(s.lang, s.ruUnder)
 }
 
-/** Переключатель «Русский / Ελληνικά» и «подлинник под абзацами» (для меню и заставки). */
+/** Язык текста (русский или язык для изучения) и «русский подлинник под абзацами» — для окна «Настройки». */
 export function langControls(onChange?: () => void): HTMLElement | null {
   if (!lingua.offered) return null
   const box = h('div', { class: 'lang-set' })
   const draw = () => {
     // всегда то, что записано сейчас: размер текста мог поменяться в том же окне
     const settings = loadSettings()
+    const cur: Lang = lingua.code ?? 'ru'
     box.innerHTML = ''
-    const seg = h('div', { class: 'seg', role: 'group', 'aria-label': t('Язык текста') })
-    for (const [id, label] of [
-      ['ru', 'Русский'],
-      ['el', 'Ελληνικά'],
-    ] as const) {
+    const seg = h('div', { class: 'seg seg-langs', role: 'group', 'aria-label': t('Язык текста') })
+    const opts: [Lang, string][] = [['ru', 'Русский'], ...lingua.offeredLangs.map((l): [Lang, string] => [l.id, l.native])]
+    for (const [id, label] of opts) {
       seg.append(
         h(
           'button',
           {
-            class: 'seg-b seg-w' + (settings.lang === id ? ' on' : ''),
+            class: 'seg-b seg-w' + (cur === id ? ' on' : ''),
             type: 'button',
             lang: id,
-            'aria-pressed': settings.lang === id ? 'true' : 'false',
+            'aria-pressed': cur === id ? 'true' : 'false',
             onclick: () => {
               applySettings(updateSettings({ lang: id }))
               draw()
@@ -393,11 +393,10 @@ export function langControls(onChange?: () => void): HTMLElement | null {
         ),
       )
     }
-    box.append(h('div', { class: 'set-row' }, h('span', null, t('Язык текста')), seg))
-    if (settings.lang === 'ru') {
-      box.append(h('p', { class: 'set-hint' }, 'Ελληνικά — текст романа на новогреческом с подсказками к каждому слову: для тех, кто учит греческий.'))
-    }
-    if (settings.lang === 'el') {
+    box.append(h('div', { class: 'set-row set-langs' }, h('span', null, t('Язык текста')), seg))
+    if (!lingua.on) {
+      box.append(h('p', { class: 'set-hint' }, 'Другие языки — для тех, кто их учит: текст романа на выбранном языке, у каждого слова — подсказка по-русски.'))
+    } else {
       const cb = h('input', { type: 'checkbox' }) as HTMLInputElement
       cb.checked = settings.ruUnder
       cb.addEventListener('change', () => applySettings(updateSettings({ ruUnder: cb.checked })))
@@ -407,8 +406,8 @@ export function langControls(onChange?: () => void): HTMLElement | null {
           'p',
           { class: 'set-hint' },
           t(
-            'Для изучения греческого: наведите мышь на слово — появится перевод; на телефоне коснитесь слова. ' +
-              'В подсказке — разбор формы, словарная форма, «как запомнить», «Абзац по-русски» и, если в системе есть греческий голос, «Произнести». ' +
+            'Для изучения языка: наведите мышь на слово — появится перевод; на телефоне коснитесь слова. ' +
+              'В подсказке — разбор формы, словарная форма, «как запомнить», «Абзац по-русски» и, если в системе есть голос для этого языка, «Произнести». ' +
               'Дальше — кнопкой под текстом: касания текста — только для перевода.',
           ),
         ),
@@ -437,7 +436,7 @@ export function menu(ov: Overlays, book: BookDef, act: MenuActions): void {
         item(t('Загрузить'), act.load),
         item(t('Выбрать главу'), act.chapters),
         item(t('Записная книжка'), act.notebook),
-        item(lingua.offered && !lingua.el ? 'Настройки · ' + 'Ελληνικά'.toLocaleUpperCase('el') : t('Настройки'), act.settings),
+        item(lingua.offered && !lingua.on ? 'Настройки · ' + lingua.offeredLangs.map((l) => l.short).join(' · ') : t('Настройки'), act.settings),
         item(t('Об игре'), act.about),
         item(t('На заставку'), act.toTitle),
       ),
@@ -471,7 +470,7 @@ export function settingsSheet(ov: Overlays): void {
               drawSizes()
             },
           },
-          lingua.el ? 'Α' : label,
+          lingua.def?.sample ?? label,
         ),
       )
     }
@@ -685,7 +684,10 @@ export function incomingDialog(
     onCancel()
   })
   const s = info.settings
-  const lang = s.lang === 'el' ? t('по-гречески (Ελληνικά)') + (s.ruUnder ? ' ' + t('с русским подлинником под абзацами') : '') : t('по-русски')
+  const lang =
+    s.lang !== 'ru' && LANG_BY_ID[s.lang]
+      ? t('на языке «{name}»', { name: LANG_BY_ID[s.lang].native }) + (s.ruUnder ? ' ' + t('с русским подлинником под абзацами') : '')
+      : t('по-русски')
   ov.show(
     sheet(
       'incoming',
@@ -737,13 +739,14 @@ export function about(ov: Overlays, book: BookDef): void {
           'Текст печатается по изданию: И. Ильф, Е. Петров. Собрание сочинений, т. 1. М.: ГИХЛ, 1961 (электронная публикация — Викитека). Роман находится в общественном достоянии. Каждая строка сценария автоматически сверяется с этим текстом при сборке игры.',
         ),
       ),
-      lingua.offered ? h('h3', null, t('Греческий язык')) : null,
+      lingua.offered ? h('h3', null, t('Другие языки')) : null,
       lingua.offered
         ? h(
             'p',
             null,
             t(
-              'В настройках («Меню» → «Настройки» или кнопка «Настройки» на заставке) текст можно переключить на новогреческий — для тех, кто учит язык. Тогда по-гречески и весь интерфейс. Наведите мышь на слово (на телефоне — коснитесь), и появится его перевод в этом месте, разбор формы (время, лицо, падеж, род, число), словарная форма (у глагола — 1-е лицо: инфинитива в греческом нет) и «как запомнить» — русские слова того же корня, этимология, Кипр. Щелчок закрепляет подсказку, в ней — подлинник абзаца по-русски и, если в системе есть греческий голос, произношение. Перевод на греческий сделан для этой игры — это не издательский перевод; дословно сверяется с романом только русский текст.',
+              'В настройках («Меню» → «Настройки» или кнопка «Настройки» на заставке) текст можно переключить на другой язык — для тех, кто его учит: {langs}. Тогда на этом языке и весь интерфейс. Наведите мышь на слово (на телефоне — коснитесь), и появится его перевод в этом месте, разбор формы (время, лицо, падеж, род, число), словарная форма и «как запомнить» — русские слова того же корня, этимология, интересные факты. Щелчок закрепляет подсказку, в ней — подлинник абзаца по-русски и, если в системе есть голос для этого языка, произношение. Переводы сделаны для этой игры — это не издательские переводы; дословно сверяется с романом только русский текст.',
+              { langs: lingua.offeredLangs.map((l) => l.native).join(', ') },
             ),
           )
         : null,
@@ -752,7 +755,7 @@ export function about(ov: Overlays, book: BookDef): void {
         'p',
         null,
         t(
-          'Кнопка «Дальше» под текстом, пробел или Enter — дальше; по-русски можно и коснуться текста, по-гречески касания — для перевода слов. Цифры — варианты ответа. N — записная книжка, S — перенос прогресса, Esc — меню. Картинку можно двигать.',
+          'Кнопка «Дальше» под текстом, пробел или Enter — дальше; по-русски можно и коснуться текста, на других языках касания — для перевода слов. Цифры — варианты ответа. N — записная книжка, S — перенос прогресса, Esc — меню. Картинку можно двигать.',
         ),
       ),
       h('h3', null, t('Сохранение')),
@@ -763,7 +766,7 @@ export function about(ov: Overlays, book: BookDef): void {
           'Игра сохраняется сама на каждом шаге — в этом браузере. Чтобы читать дальше на другом устройстве, откройте «Перенос прогресса» (на заставке или в меню) и наведите на QR-код камеру телефона — откроется игра с вашим прогрессом, записной книжкой и настройками. Там же ссылка, которую можно отправить себе. Любую вышедшую главу можно открыть через «Выбрать главу».',
         ),
       ),
-      h('p', { class: 'fine' }, t('Сделано на ink (inkle) и inkjs. Шрифты — Old Standard TT и Oswald (SIL Open Font License). Прогресс хранится в вашем браузере.')),
+      h('p', { class: 'fine' }, t('Сделано на ink (inkle) и inkjs. Шрифты — Old Standard TT, Oswald, Literata и Roboto Condensed (SIL Open Font License). Прогресс хранится в вашем браузере.')),
     ),
   )
 }

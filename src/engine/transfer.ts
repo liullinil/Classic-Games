@@ -11,6 +11,7 @@
 import { Game } from './game'
 import type { BookDef, DecisionRec, GameListener, PathEntry, SaveData, StoryData, UIChoice } from './types'
 import type { Settings } from './store'
+import { LANG_ORDER } from '../i18n/langs'
 
 export interface Transfer {
   book: string
@@ -101,7 +102,9 @@ export async function encodeTransfer(t: Transfer, book: BookDef): Promise<string
   const w = new Writer()
   w.byte(VERSION)
   w.str(t.book)
-  w.byte(Math.max(0, SIZES.indexOf(t.settings.textSize)) | (t.settings.lang === 'el' ? 4 : 0) | (t.settings.ruUnder ? 8 : 0))
+  // размер — биты 0–1; бит 2 — «греческий» (как в первых ссылках); биты 4–6 — номер языка в LANG_ORDER
+  const li = Math.max(0, LANG_ORDER.indexOf(t.settings.lang))
+  w.byte(Math.max(0, SIZES.indexOf(t.settings.textSize)) | (t.settings.lang === 'el' ? 4 : 0) | (t.settings.ruUnder ? 8 : 0) | (li << 4))
   w.uint(t.path.length)
   for (const e of t.path) {
     w.uint(Math.max(0, book.chapters.findIndex((c) => c.id === e.ch)))
@@ -134,7 +137,8 @@ export async function decodeTransfer(s: string, book: BookDef): Promise<Transfer
     const bookId = r.str()
     if (bookId !== book.id) return null
     const sb = r.byte()
-    const settings: Settings = { textSize: SIZES[sb & 3] ?? 'm', lang: sb & 4 ? 'el' : 'ru', ruUnder: !!(sb & 8) }
+    const li = (sb >> 4) & 7
+    const settings: Settings = { textSize: SIZES[sb & 3] ?? 'm', lang: li ? (LANG_ORDER[li] ?? 'ru') : sb & 4 ? 'el' : 'ru', ruUnder: !!(sb & 8) }
     const n = r.uint()
     if (n > 500) return null
     const path: Transfer['path'] = []

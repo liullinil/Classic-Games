@@ -560,7 +560,7 @@ export class Stage {
       'button',
       { class: 'hot', type: 'button', 'aria-label': `${t('Осмотреть')}: ${lingua.text(c.text)}`, onclick: () => this.onHot?.(c.index) },
       h('i'),
-      h('span', { class: 'lbl', lang: lingua.tr(c.text) ? 'el' : null }, lingua.text(c.text)),
+      h('span', { class: 'lbl', lang: lingua.tr(c.text) ? lingua.code : null }, lingua.text(c.text)),
     )
   }
 

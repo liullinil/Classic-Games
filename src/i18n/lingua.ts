@@ -1,18 +1,36 @@
-// Режим «Ελληνικά»: текст романа по-гречески — для изучения языка.
-// Каждое греческое слово — подсказка: на компьютере при наведении мыши, на телефоне — касанием.
-// В закреплённой подсказке — «Произнести» (если в системе есть греческий голос) и «Абзац по-русски» (подлинник).
+// Режимы для изучения языков (Ελληνικά, English… — список в langs.ts): текст романа на другом языке.
+// Каждое слово — подсказка по-русски: на компьютере при наведении мыши, на телефоне — касанием.
+// В закреплённой подсказке — «Произнести» (если в системе есть голос для языка) и «Абзац по-русски» (подлинник).
 //
-// Перевод — по ключу: русская строка, как её показывает игра (books/<книга>/i18n/el/*.txt, scripts/i18n.mjs).
+// Перевод — по ключу: русская строка, как её показывает игра (books/<книга>/i18n/<язык>/*.txt, scripts/i18n.mjs).
 // Чего в переводе нет — остаётся по-русски.
 
-import type { BookDef, ElPack } from '../engine/types'
+import type { BookDef, LangPack } from '../engine/types'
 import { clamp, h, typo } from '../ui/dom'
-import { deaccentIndex, isGreek, lexFind, noteKey, parseMarkup, plain, tokens, unpackLex, type LexEntry } from './eltext'
+import { LANG_BY_ID, LANGS, isLang, type Lang, type LangDef, type TargetLang } from './langs'
+import { deaccentIndex, isTarget, lexFind, noteKey, parseMarkup, plain, tokens, unpackLex, type LexEntry } from './ltext'
 import { UI_EL } from './ui-el'
+import { UI_EN } from './ui-en'
 
-export type Lang = 'ru' | 'el'
+export type { Lang, TargetLang } from './langs'
+
+/** Надписи приложения на языках изучения (русская надпись, как в коде, → перевод). */
+const UI: Partial<Record<TargetLang, Record<string, string>>> = { el: UI_EL, en: UI_EN }
 
 const norm = (s: string) => s.replace(/\s+/g, ' ').trim()
+
+/** Загруженный перевод одного языка. */
+interface LangData {
+  packs: Map<string, LangPack | null>
+  pending: Map<string, Promise<void>>
+  lines: Map<string, string>
+  lex: Record<string, string>
+  notes: Record<string, string>
+  uiMap: Record<string, string>
+  deacc: Map<string, string> | null
+}
+
+const emptyData = (): LangData => ({ packs: new Map(), pending: new Map(), lines: new Map(), lex: {}, notes: {}, uiMap: {}, deacc: null })
 
 export class Lingua {
   lang: Lang = 'ru'
@@ -20,13 +38,7 @@ export class Lingua {
   ruUnder = false
   private readonly subs = new Set<() => void>()
   private book: BookDef | null = null
-  private readonly packs = new Map<string, ElPack | null>()
-  private readonly pending = new Map<string, Promise<void>>()
-  private readonly lines = new Map<string, string>()
-  private lex: Record<string, string> = {}
-  private notes: Record<string, string> = {}
-  private uiMap: Record<string, string> = {}
-  private deacc: Map<string, string> | null = null
+  private readonly data = new Map<TargetLang, LangData>()
 
   setBook(book: BookDef): void {
     this.book = book
@@ -45,77 +57,103 @@ export class Lingua {
   /** Сменить язык текста (из настроек); экраны перерисуются. */
   set(lang: Lang, ruUnder: boolean): void {
     const was = `${this.lang}/${this.ruUnder}`
-    this.lang = lang
+    this.lang = isLang(lang) ? lang : 'ru'
     this.ruUnder = ruUnder
-    document.documentElement.dataset.lang = this.el ? 'el' : 'ru'
-    // язык страницы: греческие прописные без ударений, переносы, чтение с экрана
-    document.documentElement.lang = this.el ? 'el' : 'ru'
-    if (`${lang}/${ruUnder}` !== was) this.changed()
+    const code = this.code ?? 'ru'
+    document.documentElement.dataset.lang = code
+    // язык страницы: прописные без ударений (по-гречески), переносы, чтение с экрана, шрифт
+    document.documentElement.lang = code
+    if (`${this.lang}/${ruUnder}` !== was) this.changed()
     // надписи книги (заглавие, подзаголовок, оглавление) — в данных книги: подгрузить сразу
-    if (this.el) void this.want([])
+    if (this.code) void this.want([])
   }
 
-  /** Надпись книги по-гречески (заглавие, «три лица», описания глав…) или null. */
-  uiText(ru: string): string | null {
-    return this.uiMap[ru] ?? null
-  }
-
-  /** Книга предлагает греческий режим: переведена хотя бы одна глава. */
-  get offered(): boolean {
-    const src = this.book?.i18n?.el
+  /** Есть ли перевод книги на язык: переведена хотя бы одна глава. */
+  offers(id: TargetLang): boolean {
+    const src = this.book?.i18n?.[id]
     return !!src && !!this.book?.chapters.some((c) => src.has(c.id))
   }
 
-  get el(): boolean {
-    return this.lang === 'el' && this.offered
+  /** Языки, на которые книга переведена (для «Настроек»). */
+  get offeredLangs(): LangDef[] {
+    return LANGS.filter((l) => this.offers(l.id))
   }
 
-  /** У главы есть перевод. */
+  /** Книга предлагает хоть один язык для изучения. */
+  get offered(): boolean {
+    return LANGS.some((l) => this.offers(l.id))
+  }
+
+  /** Язык, на котором сейчас текст (null — по-русски). */
+  get code(): TargetLang | null {
+    return this.lang !== 'ru' && this.offers(this.lang) ? this.lang : null
+  }
+
+  /** Текст — на языке изучения (не по-русски). */
+  get on(): boolean {
+    return this.code !== null
+  }
+
+  /** Описание текущего языка изучения. */
+  get def(): LangDef | null {
+    const c = this.code
+    return c ? LANG_BY_ID[c] : null
+  }
+
+  private get d(): LangData | null {
+    const c = this.code
+    if (!c) return null
+    let d = this.data.get(c)
+    if (!d) this.data.set(c, (d = emptyData()))
+    return d
+  }
+
+  /** Надпись книги на языке изучения (заглавие, «три лица», описания глав…) или null. */
+  uiText(ru: string): string | null {
+    return this.d?.uiMap[ru] ?? null
+  }
+
+  /** У главы есть перевод на текущий язык. */
   hasChapter(id: string): boolean {
-    return !!this.book?.i18n?.el?.has(id)
+    const c = this.code
+    return !!c && !!this.book?.i18n?.[c]?.has(id)
   }
 
-  /** Подгрузить перевод глав (и имена с заголовками книги); по готовности — onLoad. */
+  /** Подгрузить перевод глав (и имена с заголовками книги); по готовности экраны перерисуются. */
   want(ids: (string | null | undefined)[]): Promise<void> {
-    const src = this.book?.i18n?.el
-    if (!this.el || !src) return Promise.resolve()
+    const code = this.code
+    const d = this.d
+    const src = code ? this.book?.i18n?.[code] : undefined
+    if (!code || !d || !src) return Promise.resolve()
     const jobs = ['book', ...ids]
-      .filter((id): id is string => !!id && src.has(id) && !this.packs.has(id))
+      .filter((id): id is string => !!id && src.has(id) && !d.packs.has(id))
       .map((id) => {
-        let p = this.pending.get(id)
+        let p = d.pending.get(id)
         if (!p) {
           p = src
             .load(id)
             .then((pack) => {
-              this.packs.set(id, pack)
-              if (pack) this.merge(pack)
+              d.packs.set(id, pack)
+              if (pack) merge(d, pack)
             })
             .catch((e) => {
-              console.warn('[el] перевод не загрузился', id, e)
-              this.packs.set(id, null)
+              console.warn(`[${code}] перевод не загрузился`, id, e)
+              d.packs.set(id, null)
             })
             .finally(() => {
-              this.pending.delete(id)
+              d.pending.delete(id)
               this.changed()
             })
-          this.pending.set(id, p)
+          d.pending.set(id, p)
         }
         return p
       })
     return Promise.all(jobs).then(() => undefined)
   }
 
-  private merge(pack: ElPack): void {
-    for (const [k, v] of Object.entries(pack.lines)) if (!this.lines.has(k)) this.lines.set(k, v)
-    for (const [k, v] of Object.entries(pack.lex)) if (!(k in this.lex)) this.lex[k] = v
-    for (const [k, v] of Object.entries(pack.notes ?? {})) if (!(k in this.notes)) this.notes[k] = v
-    for (const [k, v] of Object.entries(pack.ui ?? {})) if (!(norm(k) in this.uiMap)) this.uiMap[norm(k)] = v
-    this.deacc = deaccentIndex(this.lex)
-  }
-
   /** Перевод строки с разметкой подсказок (или null — показывать по-русски). */
   tr(ru: string): string | null {
-    return this.el ? (this.lines.get(norm(ru)) ?? null) : null
+    return this.d?.lines.get(norm(ru)) ?? null
   }
 
   /** Перевод без разметки — для подписей без подсказок (часы, ярлыки, уведомления); иначе русский. */
@@ -124,30 +162,41 @@ export class Lingua {
     return t ? plain(t) : ru
   }
 
-  /** Имя говорящего для ярлыка (прописными — по-гречески без ударений). */
+  /** Имя говорящего для ярлыка (прописными; по-гречески — без ударений). */
   name(ru: string): string {
     const t = this.tr(ru)
-    return t ? plain(t).toLocaleUpperCase('el') : ru
+    return t ? plain(t).toLocaleUpperCase(this.code ?? 'ru') : ru
   }
 
   /** Подсказка к слову: запись словаря и заметка «как запомнить» (к словарной форме). */
   lookup(word: string): (LexEntry & { note?: string }) | null {
-    const k = lexFind(this.lex, this.deacc, word)
+    const code = this.code
+    const d = this.d
+    if (!code || !d) return null
+    const k = lexFind(d.lex, d.deacc, word, code)
     if (!k) return null
-    const ent = unpackLex(this.lex[k])
-    const note = this.notes[noteKey(k, ent)]
+    const ent = unpackLex(d.lex[k])
+    const note = d.notes[noteKey(k, ent, code)]
     return note ? { ...ent, note } : ent
   }
 
   /**
-   * Содержимое строки: по-гречески — слова с подсказками, иначе — русский текст.
-   * Возвращает и признак перевода (чтобы пометить абзац языком и подлинником).
+   * Содержимое строки: на языке изучения — слова с подсказками, иначе — русский текст.
+   * Возвращает и текст перевода без разметки (чтобы пометить абзац языком и подлинником).
    */
-  nodes(ru: string): { nodes: Node[]; el: string | null } {
+  nodes(ru: string): { nodes: Node[]; tl: string | null } {
     const t = this.tr(ru)
-    if (!t) return { nodes: [document.createTextNode(typo(ru))], el: null }
-    return { nodes: elNodes(t), el: plain(t) }
+    if (!t) return { nodes: [document.createTextNode(typo(ru))], tl: null }
+    return { nodes: trNodes(t), tl: plain(t) }
   }
+}
+
+function merge(d: LangData, pack: LangPack): void {
+  for (const [k, v] of Object.entries(pack.lines)) if (!d.lines.has(k)) d.lines.set(k, v)
+  for (const [k, v] of Object.entries(pack.lex)) if (!(k in d.lex)) d.lex[k] = v
+  for (const [k, v] of Object.entries(pack.notes ?? {})) if (!(k in d.notes)) d.notes[k] = v
+  for (const [k, v] of Object.entries(pack.ui ?? {})) if (!(norm(k) in d.uiMap)) d.uiMap[norm(k)] = v
+  d.deacc = deaccentIndex(d.lex)
 }
 
 export const lingua = new Lingua()
@@ -155,24 +204,25 @@ export const lingua = new Lingua()
 const missing = new Set<string>()
 
 /**
- * Надпись интерфейса: в режиме «Ελληνικά» — по-гречески (словарь приложения ui-el.ts, затем надписи книги
+ * Надпись интерфейса: в режиме языка — на нём (словарь приложения ui-<язык>.ts, затем надписи книги
  * из её перевода), иначе как есть. `{имя}` в строке — подстановки: t('Глава {n}', { n: 'IV' }).
  */
 export function t(ru: string, vars?: Record<string, string | number>): string {
   let s = ru
-  if (lingua.el) {
-    const el = UI_EL[ru] ?? lingua.uiText(norm(ru))
-    if (el) s = el
-    else if (import.meta.env.DEV && !missing.has(ru)) {
-      missing.add(ru)
-      console.warn('[el] нет перевода надписи:', ru)
+  const code = lingua.code
+  if (code) {
+    const tr = UI[code]?.[ru] ?? lingua.uiText(norm(ru))
+    if (tr) s = tr
+    else if (import.meta.env.DEV && !missing.has(code + ru)) {
+      missing.add(code + ru)
+      console.warn(`[${code}] нет перевода надписи:`, ru)
     }
   }
   return vars ? s.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? '')) : s
 }
 
-/** Греческая строка с разметкой → узлы: слова — <span class="w">, обороты с подсказкой — <span class="ph">. */
-export function elNodes(markup: string): Node[] {
+/** Строка перевода с разметкой → узлы: слова — <span class="w">, обороты с подсказкой — <span class="ph">. */
+export function trNodes(markup: string): Node[] {
   const out: Node[] = []
   for (const seg of parseMarkup(markup)) {
     const kids = wordNodes(seg.t)
@@ -183,23 +233,24 @@ export function elNodes(markup: string): Node[] {
 }
 
 function wordNodes(s: string): Node[] {
-  const toks = tokens(s)
+  const code = lingua.code ?? 'el'
+  const toks = tokens(s, code)
   return toks.map((tk, i) => {
-    if (tk.word && isGreek(tk.t)) return h('span', { class: 'w' }, tk.t)
+    if (tk.word && isTarget(tk.t, code)) return h('span', { class: 'w' }, tk.t)
     let t = tk.t
     // короткое слово (артикль, частица) не отрывается от следующего; тире — от предыдущего
     const prev = toks[i - 1]
-    if (prev?.word && [...prev.t].length <= 2 && /^ +$/.test(t)) t = ' '
-    return document.createTextNode(t.replace(/ +—/g, ' —'))
+    if (prev?.word && [...prev.t].length <= 2 && /^ +$/.test(t)) t = ' '
+    return document.createTextNode(t.replace(/ +—/g, ' —'))
   })
 }
 
-/** Пометить абзац: язык, подлинник (для «Абзац по-русски») и греческий текст (для «Прочитать»). */
-export function markPara(el: HTMLElement, ru: string, elText: string | null): HTMLElement {
-  if (!elText) return el
-  el.lang = 'el'
+/** Пометить абзац: язык, подлинник (для «Абзац по-русски») и текст перевода (для «Произнести»). */
+export function markPara(el: HTMLElement, ru: string, tl: string | null): HTMLElement {
+  if (!tl) return el
+  el.lang = lingua.code ?? 'ru'
   el.dataset.ru = ru
-  el.dataset.el = elText
+  el.dataset.tl = tl
   if (lingua.ruUnder) el.append(ruUnder(ru))
   return el
 }
@@ -218,7 +269,6 @@ class Gloss {
   private readonly pop: HTMLElement
   private cur: HTMLElement | null = null
   private pinned = false
-  private voice: SpeechSynthesisVoice | null = null
 
   constructor() {
     this.pop = h('div', { class: 'gl-pop', role: 'tooltip', hidden: true })
@@ -264,13 +314,10 @@ class Gloss {
     window.addEventListener('resize', () => this.hide())
     document.addEventListener('scroll', () => this.hide(), true)
 
-    // греческий голос для «Произнести» (есть не во всякой системе)
+    // голоса для «Произнести» система отдаёт не сразу — попросить заранее
     if ('speechSynthesis' in window) {
-      const pick = () => {
-        this.voice = speechSynthesis.getVoices().find((v) => v.lang?.toLowerCase().replace('_', '-').startsWith('el')) ?? null
-      }
-      pick()
-      speechSynthesis.addEventListener?.('voiceschanged', pick)
+      speechSynthesis.getVoices()
+      speechSynthesis.addEventListener?.('voiceschanged', () => speechSynthesis.getVoices())
     }
   }
 
@@ -285,11 +332,22 @@ class Gloss {
     this.cur = null
   }
 
+  /** Голос для языка текста (есть не во всякой системе). */
+  private voice(): SpeechSynthesisVoice | null {
+    const def = lingua.def
+    if (!def || !('speechSynthesis' in window)) return null
+    const lc = (v: SpeechSynthesisVoice) => (v.lang ?? '').toLowerCase().replace('_', '-')
+    const voices = speechSynthesis.getVoices()
+    return voices.find((v) => lc(v) === def.speech.toLowerCase()) ?? voices.find((v) => lc(v).startsWith(def.id)) ?? null
+  }
+
   private say(text: string): void {
-    if (!('speechSynthesis' in window)) return
+    const def = lingua.def
+    if (!def || !('speechSynthesis' in window)) return
     const u = new SpeechSynthesisUtterance(text)
-    u.lang = 'el-GR'
-    if (this.voice) u.voice = this.voice
+    u.lang = def.speech
+    const v = this.voice()
+    if (v) u.voice = v
     u.rate = 0.85
     speechSynthesis.cancel()
     speechSynthesis.speak(u)
@@ -299,6 +357,7 @@ class Gloss {
     this.cur?.classList.remove('on')
     this.cur = w
     this.pinned = pin
+    const code = lingua.code ?? undefined
     const word = w.textContent ?? ''
     const ent = lingua.lookup(word)
     const ph = w.closest('.ph') as HTMLElement | null
@@ -306,27 +365,27 @@ class Gloss {
     this.pop.innerHTML = ''
     // слово как в тексте и его перевод → разбор формы → словарная форма → оборот → «как запомнить»
     const rows = [
-      h('div', { class: 'gl-head' }, h('b', { lang: 'el' }, word), ent ? h('span', { class: 'gl-t' }, ent.gloss) : null),
+      h('div', { class: 'gl-head' }, h('b', { lang: code }, word), ent ? h('span', { class: 'gl-t' }, ent.gloss) : null),
       ent?.gram ? h('div', { class: 'gl-gram' }, ent.gram) : null,
       ent?.lemma
         ? h(
             'div',
             { class: 'gl-lem' },
             h('span', { class: 'gl-k' }, t('словарная форма')),
-            h('span', { lang: 'el' }, ent.lemma),
+            h('span', { lang: code }, ent.lemma),
             ent.lemmaGloss ? ` — ${ent.lemmaGloss}` : '',
           )
         : null,
-      ph ? h('div', { class: 'gl-ph' }, h('span', { lang: 'el' }, `«${ph.textContent ?? ''}»`), ` — ${ph.dataset.g ?? ''}`) : null,
+      ph ? h('div', { class: 'gl-ph' }, h('span', { lang: code }, `«${ph.textContent ?? ''}»`), ` — ${ph.dataset.g ?? ''}`) : null,
       ent?.note ? h('div', { class: 'gl-note' }, h('span', { class: 'gl-k' }, t('как запомнить')), ent.note) : null,
       !ent && !ph ? h('div', { class: 'gl-lem' }, t('в словаре нет')) : null,
     ]
     for (const r of rows) if (r) this.pop.append(r)
     if (pin) {
       const acts = h('div', { class: 'gl-acts' })
-      if (this.voice) {
+      if (this.voice()) {
         acts.append(h('button', { class: 'gl-b', type: 'button', onclick: () => this.say(ph?.textContent || word) }, '▶ ' + t('Слово')))
-        if (para?.dataset.el) acts.append(h('button', { class: 'gl-b', type: 'button', onclick: () => this.say(para.dataset.el ?? '') }, '▶ ' + t('Абзац')))
+        if (para?.dataset.tl) acts.append(h('button', { class: 'gl-b', type: 'button', onclick: () => this.say(para.dataset.tl ?? '') }, '▶ ' + t('Абзац')))
       }
       if (para) {
         const shown = !!para.querySelector(':scope > .ru-under')

@@ -1,19 +1,23 @@
-// Перевод «живой книги» на новогреческий (режим «Ελληνικά»): строки сценария → перевод с подсказками к словам.
+// Переводы «живой книги» для изучения языков (Ελληνικά, English… — список в src/i18n/langs.ts):
+// строки сценария → перевод с подсказками к словам.
 //
-//   node scripts/i18n.mjs extract [ch1 ch2 …]  — создать/обновить заготовки i18n/el/chNN.txt (новые строки — с пустым «el:»)
-//   node scripts/i18n.mjs check [ch1 …]        — проверить переводы: строки переведены, разметка цела, у каждого слова есть подсказка
-//   node scripts/i18n.mjs missing chN           — слова главы без подсказки — заготовка для словаря lex/chNN.txt
-//   node scripts/i18n.mjs build [--dev]         — собрать данные для игры: books/<книга>/i18n/el.generated/*.json
-//                                                 (без --dev — только главы из i18n/el/ready.txt, и у них не должно быть дыр)
-//   node scripts/i18n.mjs lexstat               — по файлам словаря: сколько форм, сколько с разбором, сколько заметок
+//   node scripts/i18n.mjs extract [ch1 ch2 …] [--lang=xx] — создать/обновить заготовки i18n/<язык>/chNN.txt (новые строки — с пустым «xx:»)
+//   node scripts/i18n.mjs check [ch1 …] [--lang=xx]        — проверить переводы: строки переведены, разметка цела, у каждого слова есть подсказка
+//   node scripts/i18n.mjs missing chN --lang=xx             — слова главы без подсказки — заготовка для словаря lex/chNN.txt
+//   node scripts/i18n.mjs build [--dev] [--lang=xx]         — собрать данные для игры: books/<книга>/i18n/<язык>.generated/*.json
+//                                                             (без --dev — только главы из i18n/<язык>/ready.txt, и у них не должно быть дыр)
+//   node scripts/i18n.mjs lexstat [--lang=xx]               — по файлам словаря: сколько форм, сколько с разбором, сколько заметок
 //
-// Файлы перевода (books/<книга>/i18n/el/):
+// Без --lang — все языки, у которых у книги есть папка i18n/<язык>/ (новый язык: extract --lang=xx создаёт её).
+//
+// Файлы перевода (books/<книга>/i18n/<язык>/, «xx:» — код языка: el, en…):
 //   README.md   — правила перевода и формат (для переводчика)
-//   book.txt    — имена говорящих и заголовки глав (ru: / el:)
-//   chNN.txt    — строки главы: «ru:» — ключ, как в игре (не менять), «el:» — перевод; {слова|подсказка} — подсказка к месту
+//   book.txt    — имена говорящих и заголовки глав (ru: / xx:)
+//   chNN.txt    — строки главы: «ru:» — ключ, как в игре (не менять), «xx:» — перевод; {слова|подсказка} — подсказка к месту
+//   ui.txt      — надписи книги для интерфейса на языке (заглавие, «три лица», описания глав) — без подсказок
 //   lex/*.txt   — словарь форм: «форма = [разбор] перевод формы | лемма = перевод леммы»
 //                 (разбор — часть речи, время, лицо, падеж…; лемма — словарная форма, если форма от неё отличается)
-//   notes/*.txt — «как запомнить»: «лемма = заметка» (этимология, русские слова того же корня, Кипр)
+//   notes/*.txt — «как запомнить»: «лемма = заметка» (этимология, русские слова того же корня, интересное)
 //   ready.txt   — главы, перевод которых вышел (по одной на строке: ch1)
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, rmSync } from 'node:fs'
@@ -21,8 +25,16 @@ import { join } from 'node:path'
 import { createServer } from 'vite'
 import { ROOT, listBooks } from './ink-compile.mjs'
 
-const LANG = 'el'
-const [cmd = 'check', ...args] = process.argv.slice(2)
+const [cmd = 'check', ...rawArgs] = process.argv.slice(2)
+// --lang=xx или --lang xx
+const args = []
+let LANG_ARG = null
+for (let i = 0; i < rawArgs.length; i++) {
+  const a = rawArgs[i]
+  if (a.startsWith('--lang=')) LANG_ARG = a.slice(7)
+  else if (a === '--lang') LANG_ARG = rawArgs[++i] ?? null
+  else args.push(a)
+}
 const DEV = args.includes('--dev')
 const only = args.filter((a) => !a.startsWith('--'))
 
@@ -169,8 +181,9 @@ function chapterStrings(json, knot, book, inkSource) {
 
 const OBSOLETE = '# ── больше нет в игре (перевод можно взять отсюда) ──'
 
-/** ru → el из файла «ru: … / el: …»; после строки OBSOLETE — старое (в игру не идёт). */
-function readPairs(file) {
+/** ru → перевод из файла «ru: … / xx: …» (xx — код языка); после строки OBSOLETE — старое (в игру не идёт). */
+function readPairs(file, lang) {
+  const P = `${lang}:`
   const pairs = new Map()
   const old = new Map()
   if (!existsSync(file)) return { pairs, old, exists: false, errors: [] }
@@ -182,18 +195,18 @@ function readPairs(file) {
     .forEach((line, i) => {
       if (line.startsWith(OBSOLETE)) target = old
       if (line.startsWith('ru:')) {
-        if (ru !== null) errors.push(`${i + 1}: «ru:» без «el:»`)
+        if (ru !== null) errors.push(`${i + 1}: «ru:» без «${P}»`)
         ru = norm(line.slice(3))
-      } else if (line.startsWith('el:')) {
-        if (ru === null) errors.push(`${i + 1}: «el:» без «ru:»`)
+      } else if (line.startsWith(P)) {
+        if (ru === null) errors.push(`${i + 1}: «${P}» без «ru:»`)
         else {
           if (target.has(ru) && target === pairs) errors.push(`${i + 1}: строка повторяется: «${ru.slice(0, 60)}»`)
-          target.set(ru, line.slice(3).trim())
+          target.set(ru, line.slice(P.length).trim())
         }
         ru = null
-      } else if (line.trim() && !line.startsWith('#')) errors.push(`${i + 1}: строка не начинается с «ru:», «el:» или «#»`)
+      } else if (line.trim() && !line.startsWith('#')) errors.push(`${i + 1}: строка не начинается с «ru:», «${P}» или «#»`)
     })
-  if (ru !== null) errors.push('в конце файла «ru:» без «el:»')
+  if (ru !== null) errors.push(`в конце файла «ru:» без «${P}»`)
   return { pairs, old, exists: true, errors }
 }
 
@@ -210,10 +223,11 @@ const KIND_NOTE = {
   verse: 'стихи: строки через « / »',
 }
 
-function writeTemplate(file, title, entries, speakers, prev) {
+function writeTemplate(file, title, entries, speakers, prev, def) {
+  const P = `${def.id}:`
   const lines = [
-    `# ${title} — перевод на новогреческий для режима «Ελληνικά».`,
-    '# Правила — README.md рядом. «ru:» — строка, как в игре (не менять!), «el:» — перевод; {слова|подсказка} — подсказка к месту.',
+    `# ${title} — перевод на ${def.ru} для режима «${def.native}».`,
+    `# Правила — README.md рядом. «ru:» — строка, как в игре (не менять!), «${P}» — перевод; {слова|подсказка} — подсказка к месту.`,
     '',
   ]
   for (const e of entries) {
@@ -222,7 +236,7 @@ function writeTemplate(file, title, entries, speakers, prev) {
     for (const k of e.kinds) if (KIND_NOTE[k]) notes.push(KIND_NOTE[k])
     if (e.g) notes.push('дописано для игры (не из романа)')
     if (notes.length) lines.push(`# ${notes.join(' · ')}`)
-    lines.push(`ru: ${e.key}`, `el: ${prev.pairs.get(e.key) ?? prev.old.get(e.key) ?? ''}`, '')
+    lines.push(`ru: ${e.key}`, `${P} ${prev.pairs.get(e.key) ?? prev.old.get(e.key) ?? ''}`, '')
   }
   const keys = new Set(entries.map((e) => e.key))
   const gone = [...prev.pairs, ...prev.old].filter(([k, v]) => !keys.has(k) && v)
@@ -232,7 +246,7 @@ function writeTemplate(file, title, entries, speakers, prev) {
     for (const [k, v] of gone) {
       if (done.has(k)) continue
       done.add(k)
-      lines.push(`ru: ${k}`, `el: ${v}`, '')
+      lines.push(`ru: ${k}`, `${P} ${v}`, '')
     }
   }
   writeFileSync(file, lines.join('\n'), 'utf8')
@@ -333,7 +347,7 @@ function readNotes(dir, T) {
 // ───────────── проверка главы ─────────────
 
 function checkChapter(T, ch, entries, file, lexicon, deacc) {
-  const { pairs, exists, errors } = readPairs(file)
+  const { pairs, exists, errors } = readPairs(file, T.lang)
   const problems = [...errors.map((e) => `${file.split(/[\\/]/).pop()}:${e}`)]
   const missingLines = []
   const words = new Map() // форма без подсказки → пример
@@ -348,7 +362,9 @@ function checkChapter(T, ch, entries, file, lexicon, deacc) {
     done++
     for (const err of T.markupErrors(el)) problems.push(`«${e.key.slice(0, 50)}…»: ${err}`)
     const text = T.plain(el)
-    if (/[А-Яа-яЁё]/.test(text)) problems.push(`в переводе остались русские буквы: «${text.slice(0, 70)}»`)
+    if (T.script !== 'Cyrillic' && /[А-Яа-яЁё]/.test(text)) problems.push(`в переводе остались русские буквы: «${text.slice(0, 70)}»`)
+    // кириллица языка (татарский): перевод не должен быть копией русской строки
+    if (T.script === 'Cyrillic' && text === e.key && e.key.split(/\s+/).length >= 4) problems.push(`строка не переведена (как по-русски): «${text.slice(0, 70)}»`)
     if (e.kinds.includes('sign') || e.kinds.includes('verse')) {
       const a = e.key.split(' / ').length
       const b = text.split(' / ').length
@@ -357,7 +373,7 @@ function checkChapter(T, ch, entries, file, lexicon, deacc) {
     for (const seg of T.parseMarkup(el)) {
       if (seg.g) continue
       for (const tok of T.tokens(seg.t)) {
-        if (!tok.word || !T.isGreek(tok.t)) continue
+        if (!tok.word || !T.isTarget(tok.t)) continue
         if (T.lookup(lexicon, deacc, tok.t)) continue
         const k = T.lexKey(tok.t)
         if (!words.has(k)) words.set(k, text)
@@ -374,7 +390,7 @@ function packFor(T, plainTexts, lexicon, deacc, lines, notes) {
   const nts = {}
   for (const s of plainTexts) {
     for (const tok of T.tokens(s)) {
-      if (!tok.word || !T.isGreek(tok.t)) continue
+      if (!tok.word || !T.isTarget(tok.t)) continue
       const k = T.lexKey(tok.t)
       if (lex[k]) continue
       let v = lexicon[k]
@@ -399,12 +415,25 @@ function packFor(T, plainTexts, lexicon, deacc, lines, notes) {
 
 // ───────────── главное ─────────────
 
-async function run(vite, bookId) {
-  const T = await vite.ssrLoadModule('/src/i18n/eltext.ts')
+async function run(vite, bookId, def) {
+  const LANG = def.id
+  const X = await vite.ssrLoadModule('/src/i18n/ltext.ts')
+  // функции текста — для этого языка (деление на слова, ключи словаря)
+  const T = {
+    ...X,
+    lang: LANG,
+    script: def.script,
+    tokens: (s) => X.tokens(s, LANG),
+    isTarget: (w) => X.isTarget(w, LANG),
+    lexKey: (w) => X.lexKey(w, LANG),
+    isCaps: (w) => X.isCaps(w, LANG),
+    lookup: (lex, deacc, w) => X.lookup(lex, deacc, w, LANG),
+  }
   const { book } = await vite.ssrLoadModule(`/books/${bookId}/book.ts`)
   const json = JSON.parse(readFileSync(join(ROOT, 'books', bookId, 'story.generated.json'), 'utf8')).ink
   const dir = join(ROOT, 'books', bookId, 'i18n', LANG)
   const genDir = join(ROOT, 'books', bookId, 'i18n', `${LANG}.generated`)
+  console.log(`[${LANG}] ${def.native}`)
   const chapters = [...book.chapters, ...(book.drafts ?? [])].filter((c, i, a) => a.findIndex((x) => x.id === c.id) === i)
   const onlyCh = only.filter((id) => id !== 'book')
   const pick = onlyCh.length ? chapters.filter((c) => onlyCh.includes(c.id)) : only.length ? [] : chapters
@@ -434,7 +463,7 @@ async function run(vite, bookId) {
   }
 
   /**
-   * Надписи книги для греческого интерфейса (ui.txt): заглавие, подзаголовок, «три лица», разделы записной книжки,
+   * Надписи книги для интерфейса на языке (ui.txt): заглавие, подзаголовок, «три лица», разделы записной книжки,
    * описания глав в оглавлении. Показываются без подсказок к словам — это интерфейс, а не текст романа.
    */
   const uiEntries = () => {
@@ -457,18 +486,18 @@ async function run(vite, bookId) {
   }
   const uiFile = join(dir, 'ui.txt')
   const writeUiTemplate = () => {
-    const prev = readPairs(uiFile).pairs
-    const lines = ['# Надписи книги для греческого интерфейса: заглавие, «три лица», разделы книжки, описания глав.', '# Без подсказок к словам. Правила перевода — README.md.', '']
-    for (const [key, what] of uiEntries()) lines.push(`# ${what}`, `ru: ${key}`, `el: ${prev.get(key) ?? ''}`, '')
+    const prev = readPairs(uiFile, LANG).pairs
+    const lines = [`# Надписи книги для интерфейса «${def.native}»: заглавие, «три лица», разделы книжки, описания глав.`, '# Без подсказок к словам. Правила перевода — README.md.', '']
+    for (const [key, what] of uiEntries()) lines.push(`# ${what}`, `ru: ${key}`, `${LANG}: ${prev.get(key) ?? ''}`, '')
     writeFileSync(uiFile, lines.join('\n'), 'utf8')
     return uiEntries().length
   }
   /** Надписи книги: переведено, нет перевода, кириллица в переводе. */
   const uiCheck = () => {
-    const { pairs } = readPairs(uiFile)
+    const { pairs } = readPairs(uiFile, LANG)
     const ents = uiEntries()
     const missing = ents.filter(([k]) => !pairs.get(k)).map(([k]) => k)
-    const cyr = ents.filter(([k]) => /[А-Яа-яЁё]/.test(pairs.get(k) ?? '')).map(([k]) => k)
+    const cyr = def.script === 'Cyrillic' ? [] : ents.filter(([k]) => /[А-Яа-яЁё]/.test(pairs.get(k) ?? '')).map(([k]) => k)
     const map = {}
     for (const [k] of ents) if (pairs.get(k)) map[k] = pairs.get(k)
     return { total: ents.length, missing, cyr, map }
@@ -479,19 +508,19 @@ async function run(vite, bookId) {
     for (const ch of pick) {
       const file = chFile(ch)
       const entries = entriesOf(ch)
-      writeTemplate(file, `Глава ${ch.num}. ${ch.title}`, entries, book.speakers, readPairs(file))
-      const prev = readPairs(file)
+      writeTemplate(file, `Глава ${ch.num}. ${ch.title}`, entries, book.speakers, readPairs(file, LANG), def)
+      const prev = readPairs(file, LANG)
       const empty = entries.filter((e) => !prev.pairs.get(e.key)).length
       console.log(`  ${ch.id}: строк ${entries.length}, без перевода ${empty} → ${file.slice(ROOT.length + 1)}`)
     }
     if (withBook) {
       const file = join(dir, 'book.txt')
-      const prev = readPairs(file)
+      const prev = readPairs(file, LANG)
       const ents = bookEntries()
       const lines = ['# Имена говорящих (на ярлыке над репликой), заголовки глав и частей. Правила — README.md.', '']
       for (const e of ents) {
         lines.push(`# ${e.kinds[0] === 'name' ? 'имя говорящего' : e.kinds[0] === 'part' ? 'часть романа' : 'заголовок главы'}`)
-        lines.push(`ru: ${e.key}`, `el: ${prev.pairs.get(e.key) ?? ''}`, '')
+        lines.push(`ru: ${e.key}`, `${LANG}: ${prev.pairs.get(e.key) ?? ''}`, '')
       }
       writeFileSync(file, lines.join('\n'), 'utf8')
       console.log(`  книга: строк ${ents.length} → ${file.slice(ROOT.length + 1)}`)
@@ -548,14 +577,14 @@ async function run(vite, bookId) {
       mkdirSync(genDir, { recursive: true })
     }
     const shipped = []
-    const bookPairs = readPairs(bookFile).pairs
+    const bookPairs = readPairs(bookFile, LANG).pairs
     for (const ch of pick) {
       const r = checkChapter(T, ch, entriesOf(ch), chFile(ch), lexicon, deacc)
       if (!r.exists) continue
       // одна и та же строка в главе и в book.txt (имя говорящего, заголовок) — переведена одинаково
-      for (const [ru, el] of readPairs(chFile(ch)).pairs) {
+      for (const [ru, tl] of readPairs(chFile(ch), LANG).pairs) {
         const b = bookPairs.get(ru)
-        if (el && b && T.plain(el) !== T.plain(b)) r.problems.push(`«${ru}»: в главе «${T.plain(el)}», в book.txt «${T.plain(b)}» — нужно одинаково`)
+        if (tl && b && T.plain(tl) !== T.plain(b)) r.problems.push(`«${ru}»: в главе «${T.plain(tl)}», в book.txt «${T.plain(b)}» — нужно одинаково`)
       }
       const isReady = ready.includes(ch.id)
       const complete = !r.problems.length && !r.missingLines.length && !r.words.size
@@ -568,7 +597,7 @@ async function run(vite, bookId) {
       if (isReady && !complete) ok = false
       if (r.problems.length) ok = ok && !isReady
       if (cmd === 'build' && (isReady || DEV)) {
-        const { pairs } = readPairs(chFile(ch))
+        const { pairs } = readPairs(chFile(ch), LANG)
         const lines = {}
         for (const [k, v] of pairs) if (v) lines[k] = v
         const pack = packFor(T, Object.values(lines).map((v) => T.plain(v)), lexicon, deacc, lines, notes)
@@ -580,12 +609,12 @@ async function run(vite, bookId) {
     // книга: имена и заголовки
     const bfile = bookFile
     if (existsSync(bfile) && withBook) {
-      const { pairs, errors } = readPairs(bfile)
+      const { pairs, errors } = readPairs(bfile, LANG)
       for (const e of errors) console.log(`  ✗ book.txt:${e}`)
       const r = bookCheck()
       console.log(`  Книга (имена и заголовки): переведено ${r.done} из ${r.total} · слов без подсказки ${r.words.size} · замечаний ${r.problems.length}`)
       if (cmd === 'check') for (const p of r.problems.slice(0, 20)) console.log(`      ✗ ${p}`)
-      // надписи книги для греческого интерфейса (ui.txt)
+      // надписи книги для интерфейса на языке (ui.txt)
       const u = uiCheck()
       console.log(`  Надписи книги (интерфейс): переведено ${u.total - u.missing.length} из ${u.total}`)
       if (cmd === 'check') for (const k of u.missing.slice(0, 8)) console.log(`      нет перевода: «${k.slice(0, 70)}»`)
@@ -618,9 +647,19 @@ const vite = await createServer({
 })
 let ok = true
 try {
-  for (const bookId of listBooks()) {
-    if (!existsSync(join(ROOT, 'books', bookId, 'i18n', LANG)) && cmd !== 'extract') continue
-    ok = (await run(vite, bookId)) && ok
+  const { LANGS } = await vite.ssrLoadModule('/src/i18n/langs.ts')
+  if (LANG_ARG && !LANGS.some((l) => l.id === LANG_ARG)) {
+    console.error(`нет такого языка «${LANG_ARG}»: ${LANGS.map((l) => l.id).join(', ')} (список — src/i18n/langs.ts)`)
+    ok = false
+  } else {
+    for (const bookId of listBooks()) {
+      // без --lang — языки, у которых у книги уже есть папка перевода
+      const langs = LANGS.filter((l) => (LANG_ARG ? l.id === LANG_ARG : existsSync(join(ROOT, 'books', bookId, 'i18n', l.id))))
+      for (const def of langs) {
+        if (!existsSync(join(ROOT, 'books', bookId, 'i18n', def.id)) && cmd !== 'extract') continue
+        ok = (await run(vite, bookId, def)) && ok
+      }
+    }
   }
 } finally {
   await vite.close()

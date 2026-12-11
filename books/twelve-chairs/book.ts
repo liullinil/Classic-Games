@@ -1,6 +1,7 @@
 // «Двенадцать стульев» — определение книги для движка.
 
-import type { BookDef, ChapterDef, ElPack, Scenes3DSource, TranslationSource } from '../../src/engine/types'
+import type { BookDef, ChapterDef, LangPack, Scenes3DSource, TranslationSource } from '../../src/engine/types'
+import { LANGS } from '../../src/i18n/langs'
 import type { Scene3D } from '../../src/stage3d/diorama'
 import { cover } from './art/cover'
 import { speakers } from './art/portraits'
@@ -100,14 +101,15 @@ const scenes3d: Scenes3DSource = {
 }
 
 /**
- * Перевод на новогреческий для изучения языка (режим «Ελληνικά»): исходники — i18n/el/*.txt,
- * данные для игры собирает scripts/i18n.mjs build в i18n/el.generated/ (по файлу на главу, грузятся по одному).
+ * Переводы для изучения языков (Ελληνικά, English…): исходники — i18n/<язык>/*.txt, данные для игры собирает
+ * scripts/i18n.mjs build в i18n/<язык>.generated/ (по файлу на главу, грузятся по одному).
  */
-const elFiles = import.meta.glob<ElPack>('./i18n/el.generated/*.json', { import: 'default' })
-const el: TranslationSource = {
-  has: (id) => `./i18n/el.generated/${id}.json` in elFiles,
-  load: (id) => elFiles[`./i18n/el.generated/${id}.json`]?.() ?? Promise.resolve(null),
-}
+const langFiles = import.meta.glob<LangPack>('./i18n/*.generated/*.json', { import: 'default' })
+const translation = (lang: string): TranslationSource => ({
+  has: (id) => `./i18n/${lang}.generated/${id}.json` in langFiles,
+  load: (id) => langFiles[`./i18n/${lang}.generated/${id}.json`]?.() ?? Promise.resolve(null),
+})
+const i18n = Object.fromEntries(LANGS.map((l) => [l.id, translation(l.id)]))
 
 export const book: BookDef = {
   id: 'twelve-chairs',
@@ -163,5 +165,5 @@ export const book: BookDef = {
     { id: 'вещи', name: 'Вещи' },
     { id: 'фразы', name: 'Фразы' },
   ],
-  i18n: { el },
+  i18n,
 }

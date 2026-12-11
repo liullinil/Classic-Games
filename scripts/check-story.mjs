@@ -12,7 +12,7 @@
 //      даёт те же записи книжки, решения и журнал.
 //   4. ВСЯКАЯ строка без пометки #g дословно есть в тексте романа (books/<книга>/source).
 
-import { readFileSync, existsSync } from 'node:fs'
+import { readFileSync, existsSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { createServer } from 'vite'
 import { ROOT, listBooks } from './ink-compile.mjs'
@@ -88,7 +88,7 @@ async function checkBook(vite, bookId) {
     let notesMax = 0
     /** прохождение «по роману»: сколько знаков из книги и сколько дописано */
     const byBook = { book: 0, game: 0 }
-    /** всё, что игрок видит на экране (для сверки с файлом перевода i18n/el) */
+    /** всё, что игрок видит на экране (для сверки с файлами переводов i18n/<язык>) */
     const shown = new Set()
 
     for (let run = 0; run < RUNS; run++) {
@@ -224,16 +224,19 @@ async function checkBook(vite, bookId) {
       }
     }
 
-    // ── перевод (i18n/el): всё, что игрок видит, должно быть в файле перевода главы ──
-    const elFile = join(ROOT, 'books', bookId, 'i18n', 'el', `ch${String(chNum).padStart(2, '0')}.txt`)
-    if (existsSync(elFile)) {
+    // ── переводы (i18n/<язык>): всё, что игрок видит, должно быть в файле перевода главы ──
+    const i18nDir = join(ROOT, 'books', bookId, 'i18n')
+    const langDirs = existsSync(i18nDir) ? readdirSync(i18nDir).filter((d) => /^[a-z]{2}$/.test(d)) : []
+    for (const lang of langDirs) {
+      const trFile = join(i18nDir, lang, `ch${String(chNum).padStart(2, '0')}.txt`)
+      if (!existsSync(trFile)) continue
       const keys = new Set()
-      for (const l of readFileSync(elFile, 'utf8').split(/\r?\n/)) {
+      for (const l of readFileSync(trFile, 'utf8').split(/\r?\n/)) {
         if (l.startsWith('# ── больше нет в игре')) break
         if (l.startsWith('ru:')) keys.add(norm(l.slice(3)))
       }
       const lost = [...shown].filter((t) => !keys.has(norm(t)))
-      if (lost.length) fail(`глава ${ch.num}: в переводе (i18n/el) нет строк: ${lost.length}, напр. «${lost[0].slice(0, 60)}» — обновите: node scripts/i18n.mjs extract ${ch.id}`)
+      if (lost.length) fail(`глава ${ch.num}: в переводе (i18n/${lang}) нет строк: ${lost.length}, напр. «${lost[0].slice(0, 60)}» — обновите: node scripts/i18n.mjs extract ${ch.id} --lang=${lang}`)
     }
 
     // ── сверка с оригиналом ──

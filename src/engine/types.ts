@@ -1,5 +1,7 @@
 // Общие типы движка «живой книги».
 
+import type { TargetLang } from '../i18n/langs'
+
 /** Прямоугольник вида камеры в координатах сцены: x, y, ширина, высота. */
 export type Rect = [number, number, number, number]
 
@@ -78,25 +80,25 @@ export interface BookDef {
   speakers: Record<string, SpeakerDef>
   meters: MeterDef[]
   noteCategories: { id: string; name: string }[]
-  /** Переводы для изучения языка (режим «Ελληνικά»): по главам и для книги в целом (имена, заголовки). */
-  i18n?: { el?: TranslationSource }
+  /** Переводы для изучения языков (Ελληνικά, English…): по главам и для книги в целом (имена, заголовки). */
+  i18n?: Partial<Record<TargetLang, TranslationSource>>
 }
 
 /** Перевод главы: строки (русский текст как в игре → перевод с разметкой подсказок) и словарь форм. */
-export interface ElPack {
+export interface LangPack {
   lines: Record<string, string>
   /** Форма (строчными) → «перевод формы|лемма|перевод леммы|разбор формы». */
   lex: Record<string, string>
-  /** Словарная форма (или сама форма) → заметка «как запомнить»: этимология, русские слова того же корня, Кипр. */
+  /** Словарная форма (или сама форма) → заметка «как запомнить»: этимология, русские слова того же корня, интересное. */
   notes?: Record<string, string>
-  /** Надписи книги по-гречески (заглавие, подзаголовок, «три лица», разделы книжки, описания глав) — без подсказок к словам. */
+  /** Надписи книги на языке (заглавие, подзаголовок, «три лица», разделы книжки, описания глав) — без подсказок к словам. */
   ui?: Record<string, string>
 }
 
 export interface TranslationSource {
   /** Есть ли перевод (id главы или 'book' — имена и заголовки). */
   has(id: string): boolean
-  load(id: string): Promise<ElPack | null>
+  load(id: string): Promise<LangPack | null>
 }
 
 /** Скомпилированный сценарий (см. scripts/ink-compile.mjs). */
