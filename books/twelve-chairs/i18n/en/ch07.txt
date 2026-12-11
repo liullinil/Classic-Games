@@ -3,7 +3,7 @@
 
 # выбор игрока
 ru: «Гут морген»
-en: 
+en: ‘{Gut Morgen|«гут морген» — «доброе утро» на ломаном немецком (правильно: Guten Morgen)}’
 
 # подпись места
 ru: Дворницкая
@@ -11,87 +11,87 @@ en: The Caretaker’s Lodge
 
 # дата и время
 ru: Вторник, 26 апреля 1927 года · половина восьмого
-en: 
+en: Tuesday, 26 April 1927 · half past seven
 
 # заголовок записи в книжке
 ru: Ипполит Матвеевич Воробьянинов
 en: Ippolit Matveyevich Vorobyaninov
 
 ru: Ипполит Матвеевич проснулся по привычке в половине восьмого,
-en: 
+en: Ippolit Matveyevich {woke up|проснулся} out of habit at half past seven,
 
 # выбор игрока
 ru: «Бонжур!»
-en: 
+en: ‘{Bonjour|«бонжур» (франц.) — «добрый день»}!’
 
 # дописано для игры (не из романа)
 ru: — Бонжур! — хотел было пропеть Ипполит Матвеевич, но вспомнил, где он.
-en: 
+en: ‘{Bonjour|«бонжур» (франц.) — «добрый день»}!’ Ippolit Matveyevich was about to sing, but he remembered where he was.
 
 ru: пророкотал «гут морген» и направился к умывальнику.
-en: 
+en: rumbled ‘{Gut Morgen|«гут морген» — «доброе утро» на ломаном немецком (правильно: Guten Morgen)}’ and {made his way to|направился к} the washstand.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Умывальник
-en: 
+en: Washstand
 
 ru: Он умывался с наслаждением: отплевывался, причитал и тряс головой, чтобы избавиться от воды, набежавшей в уши.
-en: 
+en: He washed with relish: he spluttered, moaned and shook his head to get rid of the water that had trickled into his ears.
 
 ru: Вытираться было приятно,
-en: 
+en: Drying himself was pleasant,
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Полотенце
-en: 
+en: Towel
 
 ru: но, отняв от лица полотенце, Ипполит Матвеевич увидел, что оно испачкано тем радикальным черным цветом, которым с позавчерашнего дня были окрашены его горизонтальные усы.
-en: 
+en: but on taking the towel from his face, Ippolit Matveyevich saw that it was stained with that radical black colour in which his horizontal moustache had been dyed since {the day before yesterday|позавчера}.
 
 ru: Сердце Ипполита Матвеевича потухло.
-en: 
+en: Ippolit Matveyevich’s heart {sank|«потухло»: сердце упало (one’s heart sinks — сердце обрывается, падает)}.
 
 # выбор игрока
 ru: Броситься к зеркальцу
-en: 
+en: Rush to the little mirror
 
 # выбор игрока
 ru: Не смотреть
-en: 
+en: Don’t look
 
 # дописано для игры (не из романа)
 ru: Но не посмотреть было свыше сил.
-en: 
+en: But not to look was beyond his strength.
 
 # заголовок записи в книжке
 ru: Карманное зеркальце
-en: 
+en: Pocket mirror
 
 ru: Он бросился к своему карманному зеркальцу.
-en: 
+en: He rushed to his pocket mirror.
 
 # предмет для осмотра
 ru: Зеркальце
-en: 
+en: Little mirror
 
 # заголовок записи в книжке
 ru: Зеленые усы
-en: 
+en: Green moustache
 
 ru: В зеркальце отразились большой нос и зеленый, как молодая травка, левый ус.
-en: 
+en: Reflected in the little mirror were a large nose and the left half of a moustache, as green as young grass.
 
 ru: Ипполит Матвеевич поспешно передвинул зеркальце направо.
-en: 
+en: Ippolit Matveyevich hastily moved the mirror to the right.
 
 ru: Правый ус был того же омерзительного цвета.
-en: 
+en: The right half was the same loathsome colour.
 
 ru: Нагнув голову, словно желая забодать зеркальце, несчастный увидел, что радикальный черный цвет еще господствовал в центре каре, но по краям был обсажен тою же травянистой каймой.
-en: 
+en: Bending his head as if he meant to butt the mirror, the unhappy man saw that the radical black colour still reigned in the centre of the {square|«каре» — волосы, остриженные квадратом (каре — и стрижка, и военный строй квадратом)}, but round the edges it was {hemmed in|обсажен, окружён (hem in — окружить, обступить со всех сторон)} by the same grassy border.
 
 ru: Все существо Ипполита Матвеевича издало такой громкий стон, что Остап Бендер открыл глаза.
-en: 
+en: Ippolit Matveyevich’s whole being emitted so loud a groan that Ostap Bender opened his eyes.
 
 # заголовок записи в книжке
 ru: Остап Бендер
@@ -99,81 +99,81 @@ en: Ostap Bender
 
 # говорит: Остап Бендер
 ru: — Вы с ума сошли! — воскликнул Бендер и сейчас же сомкнул сонные вежды.
-en: 
+en: ‘{You’re out of your mind|вы с ума сошли (out of one’s mind — не в своём уме)}!’ exclaimed Bender, and at once closed his slumbrous {lids|«вежды» — веки (старинное, книжное слово)}.
 
 # говорит: Ипполит Матвеевич
 ru: — Товарищ Бендер, — умоляюще зашептала жертва «Титаника».
-en: 
+en: ‘Comrade Bender,’ the victim of ‘Titanic’ whispered imploringly.
 
 # выбор игрока
 ru: Будить Остапа
-en: 
+en: Wake Ostap
 
 # выбор игрока
 ru: Дать ему доспать
-en: 
+en: Let him sleep on
 
 # дописано для игры (не из романа)
 ru: Ждать Ипполит Матвеевич не мог.
-en: 
+en: Ippolit Matveyevich could not wait.
 
 ru: Остап проснулся после многих толчков и уговоров.
-en: 
+en: Ostap woke only after a great deal of nudging and coaxing.
 
 # выбор игрока
 ru: Рассмеяться
-en: 
+en: Laugh
 
 # выбор игрока
 ru: Посочувствовать компаньону
-en: 
+en: Sympathise with your partner
 
 # дописано для игры (не из романа)
 ru: Посочувствовать Остап не успел.
-en: 
+en: Ostap had no time to sympathise.
 
 ru: Он внимательно посмотрел на Ипполита Матвеевича и радостно засмеялся.
-en: 
+en: He looked closely at Ippolit Matveyevich and laughed joyfully.
 
 ru: Отвернувшись от директора-учредителя концессии, главный руководитель работ и технический директор содрогался, хватался за спинку кровати, кричал: «Не могу!» — и снова бушевал.
-en: 
+en: Turning away from the founding director of the concession, the chief manager of operations and technical director shook, clutched at the bedstead, cried ‘I can’t!’ — and {went off into fresh gales of laughter|снова бушевал (gales of laughter — взрывы хохота, букв. «бури смеха»)}.
 
 # говорит: Ипполит Матвеевич
 ru: — С вашей стороны это нехорошо, товарищ Бендер, — сказал Ипполит Матвеевич, с дрожью шевеля зелеными усами.
-en: 
+en: ‘This is not nice of you, Comrade Bender,’ said Ippolit Matveyevich, tremulously twitching his green moustache.
 
 ru: Это придало новые силы изнемогшему было Остапу.
-en: 
+en: This lent fresh strength to Ostap, who had been on the verge of exhaustion.
 
 ru: Чистосердечный его смех продолжался еще минут десять.
-en: 
+en: His heartfelt laughter continued for another ten minutes or so.
 
 ru: Отдышавшись, он сразу сделался очень серьезным.
-en: 
+en: When he had {got his breath back|отдышался (get one’s breath back — перевести дух)}, he at once became very serious.
 
 # крылатая фраза (кусок строки)
 ru: Как солдат на вошь
-en: 
+en: Like a soldier at a louse
 
 # говорит: Остап Бендер
 ru: — Что вы на меня смотрите такими злыми глазами, как солдат на вошь? Вы на себя посмотрите!
-en: 
+en: ‘Why are you looking at me with such angry eyes, like a soldier at a louse? Take a look at yourself!’
 
 # говорит: Ипполит Матвеевич
 ru: — Но ведь мне аптекарь говорил, что это будет радикально черный цвет. Не смывается ни холодной, ни горячей водой, ни мыльной пеной, ни керосином… Контрабандный товар!
-en: 
+en: ‘But the chemist told me it would be a radically black colour. Does not {wash out|смывается (wash out — смываться)} with cold water or hot, with soapsuds or with paraffin… Contraband goods!’
 
 # заголовок записи в книжке
 ru: Малая Арнаутская улица
-en: 
+en: Malaya Arnautskaya Street
 
 # крылатая фраза (кусок строки)
 ru: Всю контрабанду делают в Одессе, на Малой Арнаутской улице
-en: 
+en: All the contraband is made in Odessa, in Malaya Arnautskaya Street
 
 # говорит: Остап Бендер
 ru: — Контрабандный? Всю контрабанду делают в Одессе, на Малой Арнаутской улице. Покажите флакон… И потом посмотрите. Вы читали это?
-en: 
+en: ‘Contraband? All the contraband is made in Odessa, in Malaya Arnautskaya Street. Show me the bottle… And then — look here. Have you read this?’
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Флакон «Титаника»
@@ -181,442 +181,442 @@ en: A Bottle of ‘Titanic’
 
 # выбор игрока
 ru: Сказать, что читал
-en: 
+en: Say you have read it
 
 # выбор игрока
 ru: Признаться, что не читал
-en: 
+en: Admit you haven’t read it
 
 # дописано для игры (не из романа)
 ru: — Не читал, — хотел было признаться Ипполит Матвеевич, но сказал другое.
-en: 
+en: ‘I haven’t read it,’ Ippolit Matveyevich was about to admit, but he said something else.
 
 # говорит: Ипполит Матвеевич
 ru: — Читал.
-en: 
+en: ‘I have.’
 
 # крылатая фраза (кусок строки)
 ru: Куда вы теперь пойдете с этой зеленой «липой»?
-en: 
+en: Where are you going to go now with this green ‘{fake|«липа» — подделка (жарг.); кстати, провизора, продавшего «Титаник», звали Липа}’?
 
 # говорит: Остап Бендер
 ru: — А вот это — маленькими буквами? Тут ясно сказано, что после мытья горячей и холодной водой или мыльной пеной и керосином волосы надо отнюдь не вытирать, а сушить на солнце или у примуса… Почему вы не сушили? Куда вы теперь пойдете с этой зеленой «липой»?
-en: 
+en: ‘And what about this — {in small print|маленькими буквами (small print — мелкий шрифт)}? It says here quite clearly that after washing with hot and cold water or with soapsuds and paraffin the hair must {on no account|ни в коем случае; отнюдь не} be rubbed dry, but dried in the sun or by a Primus stove… Why didn’t you dry it? Where are you going to go now with this green “{fake|«липа» — подделка (жарг.); кстати, провизора, продавшего «Титаник», звали Липа}”?’
 
 ru: Ипполит Матвеевич был подавлен.
-en: 
+en: Ippolit Matveyevich was crushed.
 
 # заголовок записи в книжке
 ru: Дворник Тихон
 en: Tikhon the Caretaker
 
 ru: Вошел Тихон.
-en: 
+en: Tikhon came in.
 
 ru: Увидя барина в зеленых усах, он перекрестился и попросил опохмелиться.
-en: 
+en: Seeing the master with a green moustache, he crossed himself and asked for {a hair of the dog|«опохмелиться» — выпить наутро после попойки (a hair of the dog that bit you — «шерстинка той собаки, что тебя укусила»)}.
 
 # выбор игрока
 ru: Расспросить дворника о мебели
-en: 
+en: Question the caretaker about the furniture
 
 # выбор игрока
 ru: Отправить дворника восвояси
-en: 
+en: {Send the caretaker packing|отправить дворника восвояси (send packing — прогнать)}
 
 # дописано для игры (не из романа)
 ru: Остап хотел было отправить дворника восвояси, но передумал: свидетель был нужен.
-en: 
+en: Ostap was about to {send the caretaker packing|отправить восвояси (send packing — прогнать)}, but {thought better of it|передумал}: a witness was needed.
 
 # крылатая фраза (кусок строки)
 ru: Выдайте рубль герою труда
-en: 
+en: Issue a rouble to the {hero of labour|«герой труда» — советское почётное звание (здесь — в шутку)}
 
 # говорит: Остап Бендер
 ru: — Выдайте рубль герою труда, — предложил Остап, — и, пожалуйста, не записывайте на мой счет. Это ваше интимное дело с бывшим сослуживцем… Подожди, отец, не уходи, дельце есть.
-en: 
+en: ‘Issue a rouble to the {hero of labour|«герой труда» — советское почётное звание (здесь — в шутку)},’ Ostap suggested, ‘and please don’t {put it down to my account|записывать на мой счёт (put down to — записать на)}. This is an intimate matter between you and your former colleague… Hold on, dad, don’t go — there’s {a spot of business|дельце (a spot of — разг. брит. «немного, чуточку»)}.’
 
 ru: Остап завел с дворником беседу о мебели, и уже через пять минут концессионеры знали все.
-en: 
+en: Ostap {struck up|завёл (strike up — завязать: разговор, знакомство)} a conversation with the caretaker about the furniture, and within five minutes the concessionaires knew everything.
 
 # заголовок записи в книжке
 ru: Жилотдел
-en: 
+en: The housing department
 
 ru: Всю мебель в 1919 году увезли в жилотдел, за исключением одного гостиного стула, который сперва находился во владении Тихона, а потом был забран у него завхозом 2-го дома соцобеса.
-en: 
+en: In 1919 all the furniture had been taken away to the housing department, with the exception of one {drawing-room|гостиный (drawing room — гостиная)} chair, which had at first been in Tikhon’s possession and had later been taken from him by the supplies manager of Social Security Home {No.|№ — номер} 2.
 
 # говорит: Ипполит Матвеевич
 ru: — Так он что, здесь в доме?
-en: 
+en: ‘So it’s here, then, in the house?’
 
 # заголовок записи в книжке
 ru: Гостиный стул
-en: 
+en: {Drawing-room|гостиный (drawing room — гостиная)} chair
 
 # говорит: Дворник Тихон
 ru: — Здесь и стоит.
-en: 
+en: ‘Right here it stands.’
 
 # выбор игрока
 ru: Спросить, не чинил ли он стул
-en: 
+en: Ask whether he mended the chair
 
 # выбор игрока
 ru: Не спрашивать
-en: 
+en: Don’t ask
 
 # дописано для игры (не из романа)
 ru: Не спросить Ипполит Матвеевич не мог.
-en: 
+en: Ippolit Matveyevich could not help asking.
 
 # говорит: Ипполит Матвеевич
 ru: — А скажи, дружок, — замирая, спросил Воробьянинов, — когда стул был у тебя, ты его… не чинил?
-en: 
+en: ‘Tell me, my good fellow,’ Vorobyaninov asked {with bated breath|замирая, затаив дыхание (bated — «сдержанный»: от abate — ослаблять)}, ‘when you had the chair, you didn’t… mend it, did you?’
 
 # говорит: Дворник Тихон
 ru: — Чинить его невозможно. В старое время работа была хорошая. Еще тридцать лет такой стул может выстоять.
-en: 
+en: ‘It can’t be mended. In the old days the workmanship was good. A chair like that can stand another thirty years.’
 
 # выбор игрока
 ru: Дать еще рубль
-en: 
+en: Give him another rouble
 
 # выбор игрока
 ru: Отпустить так
-en: 
+en: Let him go just like that
 
 # дописано для игры (не из романа)
 ru: Но без рубля такого свидетеля отпускать не годилось.
-en: 
+en: But it would not do to let such a witness go without a rouble.
 
 # говорит: Ипполит Матвеевич
 ru: — Ну, иди, дружок, возьми еще рубль, да смотри не говори, что я приехал.
-en: 
+en: ‘Well, {off you go|ну, иди; ступай}, my good fellow, take another rouble, and mind you don’t tell anyone I’ve come.’
 
 # крылатая фраза (кусок строки)
 ru: Могила, гражданин Воробьянинов
-en: 
+en: {Silent as the grave|«Могила» — буду нем как могила}, Citizen Vorobyaninov
 
 # говорит: Дворник Тихон
 ru: — Могила, гражданин Воробьянинов.
-en: 
+en: ‘{Silent as the grave|«Могила» — буду нем как могила}, Citizen Vorobyaninov.’
 
 # заголовок записи в книжке
 ru: Граф Друцкий
-en: 
+en: Count Drutsky
 
 ru: Услав дворника и прокричав: «Лед тронулся», Остап Бендер снова обратился к усам Ипполита Матвеевича:
-en: 
+en: Having sent the caretaker away and shouted ‘{The ice is on the move|«Лёд тронулся»: дело пошло}’, Ostap Bender turned once more to Ippolit Matveyevich’s moustache:
 
 # говорит: Остап Бендер
 ru: — Придется красить снова. Давайте деньги — пойду в аптеку.
-en: 
+en: ‘We’ll have to dye it again. Give me the money — I’ll go to the chemist’s.
 
 # крылатая фраза (кусок строки)
 ru: Только собак красить
-en: 
+en: Only fit for dyeing dogs
 
 # говорит: Остап Бендер
 ru: Ваш «Титаник» ни к черту не годится, только собак красить…
-en: 
+en: ‘Your “Titanic” isn’t worth a damn — only fit for dyeing dogs…’
 
 # выбор игрока
 ru: Рассказать волнующую историю
-en: 
+en: Tell a thrilling story
 
 # выбор игрока
 ru: Сразу идти в аптеку
-en: 
+en: Go straight to the chemist’s
 
 # дописано для игры (не из романа)
 ru: Но промолчать о такой истории Остап не мог.
-en: 
+en: But Ostap could not keep such a story to himself.
 
 # говорит: Остап Бендер
 ru: Вот в старое время была красочка!.. Мне один беговой профессор рассказал волнующую историю.
-en: 
+en: ‘Now in the old days there was dye for you!… A certain professor of the trotting track told me a thrilling story.
 
 # говорит: Остап Бендер
 ru: Вы интересовались бегами? Нет? Жалко. Волнующая вещь.
-en: 
+en: ‘Have you ever followed the trotting races? No? Pity. Thrilling business.
 
 # крылатая фраза (кусок строки)
 ru: Король проигрыша!
-en: 
+en: The king of losing!
 
 # говорит: Остап Бендер
 ru: Так вот… Был такой знаменитый комбинатор, граф Друцкий. Он проиграл на бегах пятьсот тысяч. Король проигрыша!
-en: 
+en: ‘Well, then… There was this famous schemer, Count Drutsky. He lost five hundred thousand at the races. The king of losing!
 
 # говорит: Остап Бендер
 ru: И вот, когда у него уже, кроме долгов, ничего не было и граф подумывал о самоубийстве, один жучок дал ему за пятьдесят рублей замечательный совет.
-en: 
+en: ‘And so, when he had nothing left but debts and the count was contemplating suicide, a certain {tout|«жучок» — завсегдатай бегов, торгующий «верными» подсказками} gave him a remarkable piece of advice for fifty roubles.
 
 # заголовок записи в книжке
 ru: Орловец «Маклер»
-en: 
+en: The Orlov trotter ‘{Broker|«Маклер» — кличка рысака (маклер — посредник при сделках, от нем. Makler)}’
 
 # говорит: Остап Бендер
 ru: Граф уехал и через год вернулся с орловским рысаком-трехлеткой. После этого граф не только вернул свои деньги, но даже выиграл еще тысяч триста.
-en: 
+en: ‘The count went away and a year later came back with a {three-year-old|трёхлеток (рысак трёх лет)} Orlov trotter. After that the count not only recovered his money but even won another three hundred thousand or so.
 
 # говорит: Остап Бендер
 ru: Его орловец «Маклер» с отличным аттестатом всегда приходил первым. На дерби он на целый корпус обошел «Мак-Магона». Гром!..
-en: 
+en: ‘His Orlov, “{Broker|«Маклер» — кличка рысака}”, with an excellent {certificate|«аттестат» — здесь: документ о породе, родословная}, always came in first. At the Derby he beat “{MacMahon|«Мак-Магон» — кличка рысака (по имени французского маршала Мак-Магона)}” {by a whole length|на целый корпус (length — в скачках: длина корпуса лошади)}. {Thunder|«Гром!» — гром аплодисментов; сенсация}!…
 
 # заголовок записи в книжке
 ru: Курочкин
-en: 
+en: Kurochkin
 
 # говорит: Остап Бендер
 ru: Но тут Курочкин (слышали?) замечает, что все орловцы начинают менять масть — один только «Маклер», как дуся, не меняет цвета.
-en: 
+en: ‘But then Kurochkin (heard of him?) notices that all the Orlovs are beginning to change their coat colour — only “{Broker|«Маклер» — кличка рысака}”, {the little darling|«как дуся» — как миленький (дуся — ласк. «душенька»)}, doesn’t change colour.
 
 # говорит: Остап Бендер
 ru: Скандал был неслыханный! Графу дали три года.
-en: 
+en: ‘The scandal was unheard of! The count got three years.
 
 # говорит: Остап Бендер
 ru: Оказалось, что «Маклер» не орловец, а перекрашенный метис, а метисы гораздо резвее орловцев, и их к ним на версту не подпускают.
-en: 
+en: ‘It turned out that “{Broker|«Маклер» — кличка рысака}” wasn’t an Orlov at all but a dyed crossbreed, and crossbreeds are much faster than Orlovs, and they aren’t allowed within a verst of them.
 
 # говорит: Остап Бендер
 ru: Каково?.. Вот это красочка! Не то что ваши усы!..
-en: 
+en: ‘How do you like that?… Now that’s what I call dye! Not like your moustache!…’
 
 # говорит: Ипполит Матвеевич
 ru: — Но аттестат? У него ведь был отличный аттестат?
-en: 
+en: ‘But the certificate? He did have an excellent certificate, didn’t he?’
 
 # говорит: Остап Бендер
 ru: — Такой же, как этикетка на вашем «Титанике», фальшивый! Давайте деньги на краску.
-en: 
+en: ‘Just like the label on your “Titanic” — forged! Give me the money for the dye.’
 
 # выбор игрока
 ru: Дать денег на краску
-en: 
+en: Give him the money for the dye
 
 # выбор игрока
 ru: Пожалеть денег
-en: 
+en: {Begrudge the money|пожалеть денег (begrudge — жалеть, скупиться)}
 
 # дописано для игры (не из романа)
 ru: Пожалеть денег Ипполит Матвеевич не посмел: с зелеными усами из дворницкой не выйдешь.
-en: 
+en: Ippolit Matveyevich did not dare to {begrudge the money|пожалеть денег (begrudge — жалеть, скупиться)}: you can’t leave the caretaker’s lodge with a green moustache.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: «Наяда»
-en: 
+en: ‘Naiad’
 
 # дата и время
 ru: Вторник, 26 апреля 1927 года · утро
-en: 
+en: Tuesday, 26 April 1927 · morning
 
 ru: Остап вернулся с новой микстурой.
-en: 
+en: Ostap returned with a new mixture.
 
 # крылатая фраза (кусок строки)
 ru: Снимайте пиджак!
-en: 
+en: Take off your jacket!
 
 # говорит: Остап Бендер
 ru: — «Наяда». Возможно, что лучше вашего «Титаника». Снимайте пиджак!
-en: 
+en: ‘“Naiad”. Possibly better than your “Titanic”. Take off your jacket!’
 
 # выбор игрока
 ru: Снять пиджак
-en: 
+en: Take off the jacket
 
 # выбор игрока
 ru: Ждать, пока усы отрастут
-en: 
+en: Wait for the moustache to {grow back|отрасти (grow back — отрасти заново)}
 
 # дописано для игры (не из романа)
 ru: Ждать пришлось бы долго.
-en: 
+en: It would have been a long wait.
 
 ru: Начался обряд перекраски.
-en: 
+en: The rite of {re-dyeing|перекраска (re- — «снова» + dyeing — крашение)} began.
 
 ru: Но «изумительный каштановый цвет, придающий волосам нежность и пушистость», смешавшись с зеленью «Титаника»,
-en: 
+en: But ‘the marvellous chestnut colour, imparting softness and fluffiness to the hair’, on mixing with the green of ‘Titanic’,
 
 ru: неожиданно окрасил голову и усы Ипполита Матвеевича в краски солнечного спектра.
-en: 
+en: unexpectedly dyed Ippolit Matveyevich’s head and moustache all the colours of the solar spectrum.
 
 ru: Ничего еще не евший с утра Воробьянинов злобно ругал все парфюмерные заводы, как государственные, так и подпольные, находящиеся в Одессе, на Малой Арнаутской улице.
-en: 
+en: Vorobyaninov, who had eaten nothing since morning, was furiously cursing all the perfume factories, the state ones as well as the underground ones located in Odessa, in Malaya Arnautskaya Street.
 
 # заголовок записи в книжке
 ru: Аристид Бриан
-en: 
+en: Aristide Briand
 
 # крылатая фраза (кусок строки)
 ru: Таких усов, должно быть, нет даже у Аристида Бриана
-en: 
+en: Not even Aristide Briand, I dare say, has a moustache like that
 
 # говорит: Остап Бендер
 ru: — Таких усов, должно быть, нет даже у Аристида Бриана, — бодро заметил Остап, — но жить с такими ультрафиолетовыми волосами в Советской России не рекомендуется. Придется сбрить.
-en: 
+en: ‘Not even Aristide Briand, I dare say, has a moustache like that,’ Ostap remarked cheerfully, ‘but living in Soviet Russia with such ultraviolet hair is not recommended. It’ll have to be shaved off.’
 
 # говорит: Ипполит Матвеевич
 ru: — Я не могу, — скорбно ответил Ипполит Матвеевич, — это невозможно.
-en: 
+en: ‘I can’t,’ Ippolit Matveyevich answered mournfully, ‘it’s impossible.’
 
 # крылатая фраза (кусок строки)
 ru: Что, усы дороги вам как память?
-en: 
+en: What, has the moustache got {sentimental value|«дороги как память» — дороги не ценой, а воспоминаниями}?
 
 # говорит: Остап Бендер
 ru: — Что, усы дороги вам как память?
-en: 
+en: ‘What, has the moustache got {sentimental value|«дороги как память» — дороги не ценой, а воспоминаниями}?’
 
 # говорит: Ипполит Матвеевич
 ru: — Не могу, — повторил Воробьянинов, понуря голову.
-en: 
+en: ‘I can’t,’ Vorobyaninov repeated, hanging his head.
 
 # говорит: Остап Бендер
 ru: — Тогда вы всю жизнь сидите в дворницкой, а я пойду за стульями.
-en: 
+en: ‘Then you can sit in the caretaker’s lodge for the rest of your life, and I’ll go after the chairs.
 
 # говорит: Остап Бендер
 ru: Кстати, первый стул над нашей головой.
-en: 
+en: ‘By the way, the first chair is right above our heads.’
 
 # выбор игрока
 ru: «Брейте!»
-en: 
+en: ‘Shave it off!’
 
 # крылатая фраза (кусок строки)
 ru: Брейте!
-en: 
+en: Shave it off!
 
 # выбор игрока
 ru: «Не могу»
-en: 
+en: ‘I can’t’
 
 # дописано для игры (не из романа)
 ru: — Не могу… — начал было Ипполит Матвеевич и вспомнил про стулья.
-en: 
+en: ‘I can’t…’ Ippolit Matveyevich began — and remembered the chairs.
 
 # говорит: Ипполит Матвеевич
 ru: — Брейте!
-en: 
+en: ‘Shave it off!’
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Бритва «Жиллет»
-en: 
+en: Gillette razor
 
 ru: Разыскав ножницы, Бендер мигом отхватил усы,
-en: 
+en: Having found a pair of scissors, Bender {lopped off|отхватил (lop off — отрубить, отсечь)} the moustache {in a trice|мигом, в один миг},
 
 ru: они бесшумно свалились на пол.
-en: 
+en: and it dropped soundlessly to the floor.
 
 ru: Покончив со стрижкой, технический директор достал из кармана пожелтевшую бритву «Жиллет», а из бумажника — запасное лезвие и стал брить почти плачущего Ипполита Матвеевича.
-en: 
+en: Having finished the haircut, the technical director took from his pocket a yellowed Gillette razor and from his wallet a spare blade, and began to shave the almost weeping Ippolit Matveyevich.
 
 # крылатая фраза (кусок строки)
 ru: Последний ножик на вас трачу
-en: 
+en: I’m spending my last blade on you
 
 # говорит: Остап Бендер
 ru: — Последний ножик на вас трачу. Не забудьте записать на мой дебет два рубля за бритье и стрижку.
-en: 
+en: ‘I’m spending my last blade on you. Don’t forget to put down two roubles to my {debit|«дебет» — графа в счёте; у Остапа туда идёт всё, что ему должны} for the shave and the haircut.’
 
 # выбор игрока
 ru: Спросить, почему так дорого
-en: 
+en: Ask why it’s so expensive
 
 # выбор игрока
 ru: Промолчать
-en: 
+en: Say nothing
 
 # дописано для игры (не из романа)
 ru: Промолчать Ипполит Матвеевич не смог даже сейчас.
-en: 
+en: Even now Ippolit Matveyevich could not {hold his tongue|промолчать (hold one’s tongue — держать язык за зубами)}.
 
 ru: Содрогаясь от горя, Ипполит Матвеевич все-таки спросил:
-en: 
+en: Shuddering with grief, Ippolit Matveyevich asked {all the same|всё-таки}:
 
 # говорит: Ипполит Матвеевич
 ru: — Почему же так дорого? Везде стоит сорок копеек!
-en: 
+en: ‘But why so expensive? It costs forty kopecks everywhere!’
 
 # крылатая фраза (кусок строки)
 ru: За конспирацию, товарищ фельдмаршал
-en: 
+en: {For conspiracy|«за конспирацию» — за секретность, маскировку (по-русски конспирация — соблюдение тайны подпольщиками)}, Comrade {Field Marshal|«фельдмаршал» — так Остап шутливо величает Воробьянинова}
 
 # говорит: Остап Бендер
 ru: — За конспирацию, товарищ фельдмаршал, — быстро ответил Бендер.
-en: 
+en: ‘{For conspiracy|«за конспирацию» — за секретность, маскировку (по-русски конспирация — соблюдение тайны подпольщиками)}, Comrade {Field Marshal|«фельдмаршал» — так Остап шутливо величает Воробьянинова},’ Bender answered quickly.
 
 ru: Страдания человека, которому бреют голову безопасной бритвой, невероятны.
-en: 
+en: The sufferings of a man whose head is being shaved with a safety razor are incredible.
 
 ru: Это Ипполит Матвеевич понял с самого начала операции.
-en: 
+en: Ippolit Matveyevich realised this from the very beginning of the operation.
 
 ru: Но конец, который бывает всему, пришел.
-en: 
+en: But the end, which comes to everything, arrived.
 
 # заголовок записи в книжке
 ru: Боборыкин
-en: 
+en: Boborykin
 
 # крылатая фраза (кусок строки)
 ru: Нервных просят не смотреть!
-en: 
+en: Those of a nervous disposition are requested not to look!
 
 # говорит: Остап Бендер
 ru: — Готово. Заседание продолжается! Нервных просят не смотреть! Теперь вы похожи на Боборыкина, известного автора-куплетиста.
-en: 
+en: ‘Done. {The meeting continues|«Заседание продолжается»: дело идёт дальше}! Those of a nervous disposition are requested not to look! Now you look like Boborykin, the well-known {writer of comic songs|«автор-куплетист» — сочинитель и исполнитель куплетов, шуточных эстрадных песенок}.’
 
 ru: Ипполит Матвеевич отряхнул с себя мерзкие клочья, бывшие так недавно красивыми сединами,
-en: 
+en: Ippolit Matveyevich {shook off|отряхнул с себя (shake off — стряхнуть)} the vile tufts that so recently had been handsome grey locks,
 
 # предмет для осмотра
 ru: Зеркало
 en: Mirror
 
 ru: умылся и, ощущая на всей голове сильное жжение, в сотый раз сегодня уставился в зеркало.
-en: 
+en: washed, and, feeling a fierce burning all over his head, stared into the mirror for the hundredth time that day.
 
 ru: То, что он увидел, ему неожиданно понравилось.
-en: 
+en: What he saw unexpectedly pleased him.
 
 ru: На него смотрело искаженное страданиями, но довольно юное лицо актера без ангажемента.
-en: 
+en: Looking back at him was the face, contorted with suffering but fairly youthful, of an actor without an engagement.
 
 # крылатая фраза (кусок строки)
 ru: Ну, марш вперед, труба зовет!
-en: 
+en: Well, forward march — the trumpet calls!
 
 # говорит: Остап Бендер
 ru: — Ну, марш вперед, труба зовет! — закричал Остап. — Я — по следам в жилотдел, или, вернее, в тот дом, в котором когда-то был жилотдел, а вы — к старухам!
-en: 
+en: ‘Well, forward march — the trumpet calls!’ shouted Ostap. ‘I’ll follow the trail to the housing department — or rather, to the house where the housing department used to be — and you go to the old women!’
 
 # выбор игрока
 ru: Отказаться: «Тяжело войти в собственный дом»
-en: 
+en: Refuse: ‘It’s hard to go into my own house’
 
 # выбор игрока
 ru: Пойти к старухам
-en: 
+en: Go to the old women
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич шагнул было к двери — и остановился.
-en: 
+en: Ippolit Matveyevich took a step towards the door — and stopped.
 
 # говорит: Ипполит Матвеевич
 ru: — Я не могу, — сказал Ипполит Матвеевич, — мне очень тяжело будет войти в собственный дом.
-en: 
+en: ‘I can’t,’ said Ippolit Matveyevich, ‘it will be very hard for me to go into my own house.’
 
 # крылатая фраза (кусок строки)
 ru: Парад — алле!
-en: 
+en: {Parade — allez|«Парад-алле» — торжественный выход всех артистов цирка (франц. allez — «вперёд!»)}!
 
 # говорит: Остап Бендер
 ru: — Ах, да!.. Волнующая история! Барон-изгнанник! Ладно. Идите в жилотдел, а здесь поработаю я. Сборный пункт — в дворницкой. Парад — алле!
-en: 
+en: ‘Ah, yes!… A thrilling story! The exiled baron! All right. You go to the housing department, and I’ll work here. Assembly point — the caretaker’s lodge. {Parade — allez|«Парад-алле» — торжественный выход всех артистов цирка (франц. allez — «вперёд!»)}!’
