@@ -81,7 +81,7 @@ ru: Моссельпромщица
 en: {Mosselprom girl|«моссельпромщица» — уличная продавщица Моссельпрома (московского треста): папиросы и сласти с лотка}
 
 ru: Он ходил среди гостей, мило беседовал с ними и для каждого находил теплое словечко.
-en: He moved among the guests, chatted with them charmingly and found a warm little word for each.
+en: He moved among the guests, chatted with them charmingly and found a kind word for each of them.
 
 ru: Прием такого огромного количества посетителей несколько утомил великого комбинатора.
 en: Receiving such an enormous number of visitors somewhat tired the great schemer.
@@ -106,7 +106,7 @@ ru: Остап постоял было у тумбы, но дело есть д�
 en: Ostap lingered by an advertising pillar for a while, but business is business: the chair was waiting.
 
 ru: Но судьба судила так, что, прежде чем свидеться с Эрнестом Павловичем, Остапу пришлось задержаться часа на два для подписания небольшого протокола.
-en: But fate decreed that, before he could meet Ernest Pavlovich, Ostap had to be detained for a couple of hours or so to sign a short {police report|«протокол» — официальная запись о происшествии, её составляет милиционер}.
+en: But fate decreed that, before he met Ernest Pavlovich, Ostap was to be {held up|задержан (hold up — задерживать)} for two hours or so, signing a short {police report|«протокол» — официальная запись о происшествии, её составляет милиционер}.
 
 # подпись места · заголовок записи в книжке
 ru: Театральная площадь
@@ -155,7 +155,7 @@ en: {Dust yourself down|отряхнуться (dust down — смахнуть �
 
 # дописано для игры (не из романа)
 ru: Остап отряхнул было брюки, чтобы идти дальше, но такой случай упускать было нельзя.
-en: Ostap had begun {dusting down|отряхивать (dust down — смахнуть пыль)} his trousers to walk on, but a chance like this was not to be missed.
+en: Ostap began {dusting down|отряхивать (dust down — смахнуть пыль)} his trousers so as to walk on, but a chance like this was not to be missed.
 
 # крылатая фраза (кусок строки)
 ru: Тем больше было причин и возможностей для скандала.
@@ -206,7 +206,7 @@ en: Let the old man go in peace
 
 # дописано для игры (не из романа)
 ru: Остап махнул было рукой, но милиционер уже доставал из сумки бумагу.
-en: Ostap was about to {wave the whole thing away|махнуть рукой (на что-то) — отказаться, не стать связываться}, but the militiaman was already taking paper out of his satchel.
+en: Ostap was about to {wave the whole thing away|махнуть рукой — бросить, не связываться}, but the militiaman was already getting a sheet of paper out of his satchel.
 
 # крылатая фраза (кусок строки)
 ru: Требую протокола!
@@ -257,7 +257,7 @@ ru: и дал небольшое интервью набежавшему Пер�
 en: and gave a short interview to Persitsky, who had come running up.
 
 ru: Персицкий не брезговал черной работой.
-en: Persitsky was not above the {donkey work|«чёрная работа» — тяжёлая и скучная работа (букв. «ослиная работа»)}.
+en: Persitsky was not above {donkey work|«чёрная работа» — тяжёлая и скучная работа (букв. «ослиная работа»)}.
 
 # предмет для осмотра
 ru: Блокнот Персицкого
@@ -285,14 +285,14 @@ ru: Москва · вечер
 en: Moscow · evening
 
 ru: Все еще переживая нападение белой лошади и чувствуя запоздалое сожаление, что не успел дать извозчику и по шее,
-en: Still {living through|переживая (live through — пережить)} the white horse’s attack and feeling a belated regret that he had not managed to give the cabman a {cuff|«дать по шее» — ударить, стукнуть (cuff — затрещина, тумак)} on the neck as well,
+en: Still {smarting from|переживая (smart — саднить; smarting from — всё ещё болезненно переживая)} the white horse’s attack and feeling a belated regret that he had not managed to give the cabman a {cuff|«дать по шее» — ударить, стукнуть (cuff — затрещина, тумак)} on the neck as well,
 
 # заголовок записи в книжке
 ru: Лестница девятиэтажного дома
 en: The staircase of the nine-storey building
 
 ru: Остап, шагая через две ступеньки, поднялся до седьмого этажа щукинского дома.
-en: Ostap, taking the stairs two at a time, climbed to the {sixth floor|«седьмой этаж»: у англичан первый этаж — ground floor, и счёт этажей начинается со второго} of Shchukin’s building.
+en: Ostap, taking the stairs two at a time, climbed to the {sixth floor|«седьмой этаж»: у англичан нижний этаж — ground floor, а first floor — наш второй} of Shchukin’s building.
 
 ru: Здесь на голову ему упала тяжелая капля.
 en: Here a heavy drop fell on his head.
@@ -336,7 +336,7 @@ ru: Он сидел прямо на кафельных плитках, держ�
 en: He was sitting right on the tiles, clutching his head and rocking to and fro.
 
 ru: Вокруг голого была вода, вылившаяся в щель квартирной двери.
-en: Around the naked man was water that had poured out through the crack in the door of the flat.
+en: All round the naked man was water that had poured out through a chink in the front door.
 
 # говорит: Эрнест Павлович Щукин
 ru: — О-о-о, — стонал голый, — о-о-о…
@@ -344,7 +344,7 @@ en: ‘{O-o-oh|«О-о-о» — стон},’ groaned the naked man, ‘{o-o-oh|
 
 # говорит: Остап Бендер
 ru: — Скажите, это вы здесь льете воду? — спросил Остап раздраженно.
-en: ‘Tell me, is it you pouring water about here?’ Ostap asked irritably.
+en: ‘Tell me, is it you who’s been pouring water about here?’ Ostap asked irritably.
 
 # говорит: Остап Бендер
 ru: — Что это за место для купанья? Вы с ума сошли!
@@ -419,7 +419,7 @@ en: Go and fetch the caretaker
 
 # дописано для игры (не из романа)
 ru: Остап двинулся было вниз, к дворнику, но вспомнил, что американские замки он открывал и не такие.
-en: Ostap started downstairs to the caretaker, but remembered that he had opened {American locks|«американский замок» — замок с защёлкой: запирается сам, стоит захлопнуть дверь} far trickier than this one.
+en: Ostap set off downstairs for the caretaker, but remembered that he had opened {American locks|«американский замок» — замок с защёлкой: запирается сам, стоит захлопнуть дверь} far trickier than this one.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Американский замок
@@ -449,7 +449,7 @@ ru: Ночные туфли
 en: Bedroom slippers
 
 ru: В спальне она стояла спокойным прудом, по которому тихо, лебединым ходом, плыли ночные туфли.
-en: In the bedroom it lay in a calm pond, over which the bedroom slippers were sailing quietly, swanlike.
+en: In the bedroom it lay like a calm pond, on which the bedroom slippers were sailing quietly, swanlike.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Окурки
@@ -491,7 +491,7 @@ ru: Остап сел на него и поджал ноги.
 en: Ostap sat on it and {tucked his legs up|поджал ноги (tuck up — подобрать, подвернуть)}.
 
 ru: Пришедший в себя Эрнест Павлович, с криками «пардон! пардон!», закрыл краны, умылся
-en: Ernest Pavlovich, {coming to his senses|придя в себя}, turned off the taps with cries of ‘{Pardon! Pardon!|«пардон! пардон!» (франц. pardon) — «простите! простите!»}’, washed
+en: Ernest Pavlovich, {having recovered himself|придя в себя}, turned off the taps with cries of ‘{Pardon! Pardon!|«пардон! пардон!» (франц. pardon) — «простите! простите!»}’, washed
 
 ru: и предстал перед Бендером голый до пояса и в закатанных до колен мокрых брюках.
 en: and presented himself before Bender naked to the waist and in wet trousers {rolled up|закатанные (roll up — закатать, свернуть)} to the knees.
@@ -502,7 +502,7 @@ en: ‘You’ve simply saved me!’ he cried excitedly.
 
 # говорит: Эрнест Павлович Щукин
 ru: — Извините, не могу подать вам руки, я весь мокрый. Вы знаете, я чуть с ума не сошел.
-en: ‘Forgive me, I can’t {shake hands|подать руки, пожать руку} — I’m {wet through|весь мокрый, промок насквозь}. Do you know, I very nearly {went out of my mind|сошёл с ума}.’
+en: ‘Forgive me, I can’t {shake hands|подать руку (shake hands — пожать руки)} — I’m {wet through|весь мокрый, промок насквозь}. Do you know, I very nearly {went out of my mind|сошёл с ума}.’
 
 # говорит: Остап Бендер
 ru: — К тому, видно, и шло.
@@ -544,7 +544,7 @@ ru: Ведро
 en: Bucket
 
 ru: Инженера настолько сейчас интересовало все, что касалось подобных историй, что он даже бросил ведро, которым собирал воду, и стал напряженно слушать.
-en: The engineer was now so interested in anything to do with stories of this kind that he even dropped the bucket he had been collecting the water with and began to listen intently.
+en: The engineer was now so interested in anything to do with stories of this kind that he even dropped the bucket he had been using to collect the water and began to listen intently.
 
 # подпись места
 ru: Миргород, девятнадцатый год
@@ -572,7 +572,7 @@ en: ‘I should mention that, as regards sewerage and other {conveniences|«уд
 
 # говорит: Остап Бендер
 ru: Ну, и выскочил я однажды ночью в одном белье прямо на снег: простуды я не боялся — дело минутное.
-en: ‘Well, one night out I jumped in nothing but my underclothes, straight into the snow: I wasn’t afraid of catching cold — it was a minute’s business.
+en: ‘Well, one night out I jumped in nothing but my underclothes, straight into the snow: I wasn’t afraid of catching cold — it was only a minute’s job.
 
 # говорит: Остап Бендер
 ru: Выскочил и машинально захлопнул за собой дверь.
@@ -651,11 +651,11 @@ en: {Entre nous|«антр-ну» (франц. entre nous) — «между на
 
 # говорит: Остап Бендер
 ru: — О, пожалуйста! Антр-ну, тет-а-тет. В четыре глаза, как говорят французы.
-en: ‘Oh, by all means! {Entre nous|«антр-ну» (франц. entre nous) — «между нами»}, {tête-à-tête|«тет-а-тет» (франц.) — с глазу на глаз, наедине; букв. «голова к голове»}. {Between four eyes|«в четыре глаза» — с глазу на глаз (франц. entre quatre yeux)}, as the French say.
+en: ‘Oh, of course! {Entre nous|«антр-ну» (франц. entre nous) — «между нами»}, {tête-à-tête|«тет-а-тет» (франц.) — с глазу на глаз, наедине; букв. «голова к голове»}. {Between four eyes|«в четыре глаза» — с глазу на глаз (франц. entre quatre yeux)}, as the French say.
 
 # говорит: Остап Бендер
 ru: А я к вам по делу, товарищ Щукин.
-en: ‘And I’ve come to you on business, Comrade Shchukin.’
+en: ‘And I’ve come to see you on business, Comrade Shchukin.’
 
 # говорит: Эрнест Павлович Щукин
 ru: — Чрезвычайно буду рад вам служить.
@@ -711,7 +711,7 @@ en: Ostap very nearly agreed, but the engineer might well have carried the chair
 
 # говорит: Остап Бендер
 ru: — Нет, зачем же! Для меня это — сущие пустяки. Живу я недалеко, для меня это нетрудно.
-en: ‘No, why should you! For me it’s the merest trifle. I live not far away; it’s no trouble for me.’
+en: ‘No, why should you! For me it’s the merest trifle. I live close by; it’s no trouble for me.’
 
 ru: Инженер засуетился и проводил великого комбинатора до самой двери, переступить которую он страшился,
 en: The engineer bustled about and saw the great schemer to the very door, which he himself was afraid to step across,
@@ -834,7 +834,7 @@ en: Say that somebody has already bought the chair
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич начал было про какого-то покупателя, но под взглядом Остапа сбился и рассказал всё.
-en: Ippolit Matveyevich began something about a buyer, but under Ostap’s gaze he {lost the thread|сбился (букв. «потерял нить»)} and told everything.
+en: Ippolit Matveyevich started to say something about a buyer, but under Ostap’s gaze he {lost the thread|сбился (букв. «потерял нить»)} and told him everything.
 
 # заголовок записи в книжке
 ru: Ипполит Матвеевич Воробьянинов
@@ -872,7 +872,7 @@ en: ‘For a giant of thought and the father of Russian democracy, the scale wou
 
 # говорит: Остап Бендер
 ru: Стул, который был у вас в руках, выскользнул. Мало того, вы испортили легкое место! Попробуйте нанести туда второй визит. Вам этот Авессалом голову оторвет.
-en: ‘The chair that was in your hands has slipped away. What is more, you have spoilt an {easy spot|«лёгкое место» — место, где легко поживиться}! Just try paying a second visit there. That Avessalom will tear your head off.
+en: ‘The chair that was in your hands has slipped away. What’s more, you’ve spoilt an {easy spot|«лёгкое место» — место, где легко поживиться}! Just try paying a second visit there. That Avessalom will tear your head off.
 
 # говорит: Остап Бендер
 ru: Счастье ваше, что вам помог идиотский случай, не то сидели бы вы за решеткой и напрасно ждали бы от меня передачи.
@@ -1007,7 +1007,7 @@ ru: Разлившаяся река
 en: The river in flood
 
 ru: Лед, который тронулся еще в дворницкой, лед, гремевший, трескавшийся и ударявшийся о гранит набережной, давно уже измельчал и стаял.
-en: The ice that had got {on the move|тронулся (on the move — в движении; ср. «Лёд тронулся» — The ice is on the move)} back in the caretaker’s lodge, the ice that had thundered, cracked and crashed against the granite of the embankment, had long since broken up small and melted away.
+en: The ice that had already been {on the move|тронулся (on the move — в движении; ср. «Лёд тронулся» — The ice is on the move)} in the caretaker’s lodge, the ice that had thundered, cracked and crashed against the granite of the embankment, had long since broken up small and melted away.
 
 ru: Льда уже не было.
 en: There was no ice any more.
