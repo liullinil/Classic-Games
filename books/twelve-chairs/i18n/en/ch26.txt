@@ -741,7 +741,7 @@ en: and since he saw at once that the chair was not there, he migrated to the ne
 
 # заголовок записи в книжке
 ru: Экспедиция и контора
-en: The dispatch department and the office
+en: The dispatch department and the business office
 
 ru: В конторе он делал вид, что ожидает резолюции;
 en: In the office he pretended to be awaiting a {resolution|«резолюция» — надпись начальника на заявлении: решение по делу};

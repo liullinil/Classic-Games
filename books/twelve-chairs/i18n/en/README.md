@@ -69,7 +69,8 @@
 15. **Реплика на несколько абзацев** — по-британски: в конце продолжающегося абзаца кавычка не закрывается,
    новый абзац открывается ‘. Если такую реплику прерывает выбор игрока или кнопка-вставка — перед ней кавычку
    закрыть, а следующий абзац той же речи открыть заново. Строка-кусок реплики (крылатая фраза) — тот же текст,
-   без кавычек; но если крылатая фраза совпадает с репликой целиком (одна строка на обе) — с кавычками.
+   без кавычек; но если крылатая фраза совпадает с репликой целиком (одна строка на обе) или в неё вставлены слова
+   автора (‘You,’ said Avdotyev, ‘are an old man!’) — с кавычками.
 16. **Заметки «как запомнить» общие на всю книгу**: заметку к лемме, у которой её ещё нет, пиши в свой
    `notes/chNN.txt`, даже если лемма впервые появилась в словаре другой главы. Повторять зацепку, уже
    использованную в другой заметке, не нужно.
@@ -124,7 +125,6 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | студент; общежитие; мезонин | student; hostel; attic room |
 | общежитие имени Семашко | the Semashko Hostel |
 | Изнуренков: «Высокий класс!»; «душечка»; острить, острота | ‘Top class!’; ‘darling’; to crack jokes, a witticism |
-| этажи: по-британски первый этаж — ground floor | второй этаж → first floor (с подсказкой) |
 | лестничная площадка; полтинник | landing; fifty-kopeck piece |
 | матрацевладелец (шутл.) | mattress-owner |
 | финагент | tax inspector |
@@ -360,7 +360,8 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | Белокаменная | the White-Stone City |
 | МСПО; Могэс; нарпит | MSPO; MOGES; public catering (с подсказками) |
 | кино «Арс»; баранки; номерок (в гардеробе) | the ‘Ars’ cinema; bread rings; cloakroom ticket |
-| частица «-с» (да-с, слушаю-с) | sir — с подсказкой («-с» — от «сударь») |
+| частица «-с» (да-с, слушаю-с) | sir — с подсказкой («-с» — от «сударь»); к женщине — ma’am («-с» — от «сударыня») |
+| «старик» (обращение) | old man |
 | дачник; перепалка | summer resident; slanging match |
 | стрелочник; стрелка (ж.-д.) | pointsman; the points |
 | говорить «ты» | use the familiar ‘you’ (разметкой с подсказкой) |
@@ -393,6 +394,23 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | Малый театр; товарный двор | the Maly Theatre; the goods yard |
 | моссельпромщица; керенки | Mosselprom girl; Kerensky notes |
 | репортёр Персицкий | Persitsky the reporter |
+| опровержение (в газете); клевета; фельетонисты; казённый курьер | retraction (ответная статья Треухова в главе XIV — rebuttal); libel; satirists; official courier |
+| рубрики «Станка»: «Происшествия»; «Наши шпильки»; «Злоупотребителей — под суд»; «Крупинки» | ‘The Day’s Events’; ‘Our Pinpricks’; ‘Abusers of Office — to Court’; ‘Grains’ |
+| газета: загон; подвал; хроника; подпередовая; макет полос; гранка; «читчики» | overmatter; basement; news in brief; second leader; the page layout; galley proof; ‘readers’ |
+| машинное бюро; экспедиция и контора; ночная редакция; редакция (помещение) | the typing room; the dispatch department and the business office; the night office; the editorial office |
+| нонпарель; Дом народов; «Стальной шлем» | nonpareil; the House of the Peoples; the Steel Helmet |
+| секаровская жидкость; «Друг детей»; городошники | the Séquard fluid; ‘Friend of Children’; skittles players (с подсказкой про городки) |
+| «Много вы будете иметь»; «тихой сапой»; «останется на бобах» | A fat lot you’ll make; quiet sapping; left without a bean |
+| предместье | suburbs |
+| «пушист до чрезвычайности» (Изнуренков) | fluffy {in the extreme\|…} |
+| заметка «Попал под лошадь»: «Пострадавший отделался лёгким испугом» | “Knocked down by a horse”; “The victim escaped with a slight fright” |
+| допровская корзинка; губпрокуратура; губернский прокурор | the prison basket; the provincial prosecutor’s office; Provincial Prosecutor |
+| гадание: казённый дом; пиковый король; недоброжелатель | government house; the king of spades; ill-wisher |
+| попугай: «Попка дурак!»; «Дожились!»; «Кр-р-рах»; «Мать моя!» | Polly is a fool!; Lived to see the day; Cr-r-r-r-rash; Mercy me! |
+| «Дожили!» (Полесов) | We’ve lived to see the day |
+| письмо отца Фёдора: водогрейня; личный стол; английский кепи; картузик; «Твой вечно муж» | hot-water shop; personnel desk; English cap; little peaked cap; Your ever husband |
+| «Хлебопродукт»; лабаз; мануфактура; ССПО; Азнефть | ‘Grain Products’; store; textiles; SSPO; Azneft |
+| рабочий связи; дачный пояс; «с лёгким паром» | linesman; dacha belt; I wish you a pleasant steam |
 | № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
 
 Новое сквозное слово, которого нет в таблице, — как решил, так и пиши одинаково по всей главе и упомяни в отчёте.

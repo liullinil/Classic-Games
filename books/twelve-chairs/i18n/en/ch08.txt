@@ -586,11 +586,11 @@ en: Don’t leave until you know everything
 
 # выбор игрока
 ru: Уйти ни с чем
-en: Leave empty-handed
+en: {Leave empty-handed|уйти ни с чем (empty-handed — «с пустыми руками»)}
 
 # дописано для игры (не из романа)
 ru: Уйти ни с чем? Нет, это было не в правилах великого комбинатора.
-en: Leave empty-handed? No, that was against the great schemer’s rules.
+en: {Leave empty-handed|уйти ни с чем (empty-handed — «с пустыми руками»)}? No, that was against the great schemer’s rules.
 
 ru: И он решил не покидать туальденорового чертога до тех пор, пока не узнает все.
 en: And he resolved not to leave the toile du Nord palace until he had found out everything.

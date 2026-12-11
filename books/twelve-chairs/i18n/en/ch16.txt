@@ -537,7 +537,7 @@ ru: А между тем он был и в нем жили люди.
 en: And yet it did exist, and people lived in it.
 
 ru: Концессионеры поднялись по лестнице на второй этаж и свернули в совершенно темный коридор.
-en: The concessionaires climbed the stairs to the {first floor|второй этаж (у британцев этажи считают от ground floor — первого этажа, так что второй — first floor)} and turned into a {pitch-dark|совершенно тёмный (pitch — смола, вар: «чёрный как смола»)} corridor.
+en: The concessionaires climbed the stairs to the {first floor|по-британски этажи считают от ground floor — первого; второй этаж — first floor} and turned into a {pitch-dark|совершенно тёмный (pitch — смола, вар: «чёрный как смола»)} corridor.
 
 # заголовок записи в книжке
 ru: Совершенно темный коридор

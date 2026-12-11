@@ -300,7 +300,7 @@ en: {learnt by heart|затвердил наизусть (learn by heart — в�
 
 # выбор игрока
 ru: Подняться на второй этаж
-en: Go up to the {first floor|«второй этаж»: в Британии нижний этаж — ground floor, а first floor — уже второй}
+en: Go up to the {first floor|по-британски этажи считают от ground floor — первого; второй этаж — first floor}
 
 # выбор игрока
 ru: Уйти, ничего не надумав
@@ -311,7 +311,7 @@ ru: Ипполит Матвеевич повернул было к трамва�
 en: Ippolit Matveyevich turned towards the tram stop, but he had been told not to come back without the chair.
 
 ru: и, ничего не надумав, поднялся на второй этаж.
-en: and, without having thought of anything, went up to the {first floor|«второй этаж»: в Британии нижний этаж — ground floor, а first floor — уже второй}.
+en: and, without having thought of anything, went up to the {first floor|по-британски этажи считают от ground floor — первого; второй этаж — first floor}.
 
 ru: В коридор выходили отдельные комнаты.
 en: Separate rooms opened onto the corridor.
