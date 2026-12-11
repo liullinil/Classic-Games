@@ -42,7 +42,7 @@ en: Azure signboard
 
 # заголовок записи в книжке
 ru: Одесская бубличная артель
-en: The Odessa Bagel Artel
+en: The Odessa bagel artel
 
 ru: С одной стороны висела лазурная вывеска:
 en: On one side hung an azure signboard:
@@ -592,7 +592,7 @@ ru: Венцом академической деятельности слеса�
 en: The crowning glory of the intellectual locksmith’s academic activities was the epic of the gates of the house next door, {No.|№ — номер (сокр. от лат. numero)} 5.
 
 ru: Жилтоварищество этого дома заключило с Виктором Михайловичем договор, по которому Полесов обязывался привести железные ворота дома в полный порядок и выкрасить их в какой-нибудь экономический цвет, по своему усмотрению.
-en: The housing association of that house concluded a contract with Viktor Mikhailovich, under which Polesov undertook to put the iron gates of the house into perfect order and to paint them some economical colour of his own choosing.
+en: The housing association of that house concluded a contract with Viktor Mikhailovich, under which Polesov undertook to put the iron gates of the house into perfect order and to paint them some {economic colour|«экономический цвет» (economic — «экономический»; «экономный» было бы economical)} of his own choosing.
 
 ru: С другой стороны, жилтоварищество обязывалось уплатить В. М. Полесову, по приеме работы специальной комиссией, двадцать один рубль семьдесят пять копеек.
 en: For its part, the housing association undertook to pay {V. M.|В. М. — Виктор Михайлович (инициалы)} Polesov, upon acceptance of the work by a special commission, twenty-one roubles seventy-five kopecks.
@@ -681,7 +681,7 @@ en: Call the caretaker
 
 # дописано для игры (не из романа)
 ru: Кликать дворника было некогда: самовар уже мелькал на тротуаре.
-en: There was no time to call the caretaker: the samovar was already flashing away along the pavement.
+en: There was no time to call the caretaker: the samovar was already {flashing away|мелькал, уносился (flash — мелькнуть, промчаться)} along the pavement.
 
 ru: Виктор Михайлович лично принимал участие в погоне за вором, но вор, хотя и нес в вытянутых вперед руках кипящий самовар, из жестяной трубы которого било пламя, бежал очень резво и, оборачиваясь назад, хулил держащегося впереди всех Виктора Михайловича нечистыми словами.
 en: Viktor Mikhailovich personally took part in the pursuit of the thief, but the thief, although he was carrying a boiling samovar in his outstretched arms, with flames shooting from its tin chimney, ran very nimbly and, looking back over his shoulder, reviled Viktor Mikhailovich, who was out in front of everyone, in unclean words.
@@ -817,7 +817,7 @@ en: Two paces beyond the sign:
 
 # вывеска/табличка: строки через « / »
 ru: Ход в слесарную мастерскую
-en: Entrance to the locksmith’s workshop
+en: {Way in|вход (брит. надписи: way in — «вход», way out — «выход»)} to the locksmith’s workshop
 
 ru: красовалась вывеска:
 en: there proudly hung a signboard:
