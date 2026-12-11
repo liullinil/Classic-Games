@@ -351,8 +351,9 @@ function checkChapter(T, ch, entries, file, lexicon, deacc) {
   const problems = [...errors.map((e) => `${file.split(/[\\/]/).pop()}:${e}`)]
   const missingLines = []
   const words = new Map() // форма без подсказки → пример
+  const inPhrase = new Map() // слово внутри оборота {…|…} без своей записи в словаре (подсказка есть — у оборота) → пример
   let done = 0
-  if (!exists) return { exists, done, total: entries.length, problems, missingLines, words }
+  if (!exists) return { exists, done, total: entries.length, problems, missingLines, words, inPhrase }
   for (const e of entries) {
     const el = pairs.get(e.key)
     if (!el) {
@@ -371,16 +372,17 @@ function checkChapter(T, ch, entries, file, lexicon, deacc) {
       if (a !== b) problems.push(`вывеска/стихи: в оригинале ${a} строк через « / », в переводе ${b}: «${e.key.slice(0, 40)}»`)
     }
     for (const seg of T.parseMarkup(el)) {
-      if (seg.g) continue
       for (const tok of T.tokens(seg.t)) {
         if (!tok.word || !T.isTarget(tok.t)) continue
         if (T.lookup(lexicon, deacc, tok.t)) continue
         const k = T.lexKey(tok.t)
-        if (!words.has(k)) words.set(k, text)
+        const into = seg.g ? inPhrase : words
+        if (!into.has(k)) into.set(k, text)
       }
     }
   }
-  return { exists, done, total: entries.length, problems, missingLines, words }
+  for (const k of words.keys()) inPhrase.delete(k)
+  return { exists, done, total: entries.length, problems, missingLines, words, inPhrase }
 }
 
 // ───────────── сборка данных для игры ─────────────
@@ -564,6 +566,10 @@ async function run(vite, bookId, def) {
     const show = (title, r) => {
       console.log(`# ${title}: слов без подсказки ${r.words.size}. Формат: «форма = [разбор] перевод формы | лемма = перевод леммы» (лемма — если форма другая)`)
       for (const [w, ex] of r.words) console.log(`${w} =                # ${ex.length > 90 ? ex.slice(0, 90) + '…' : ex}`)
+      if (r.inPhrase.size) {
+        console.log(`# Слова внутри оборотов {…|…} без своей записи (подсказка у оборота есть; запись нужна для разбора формы): ${r.inPhrase.size}`)
+        for (const [w, ex] of r.inPhrase) console.log(`${w} =                # (в обороте) ${ex.length > 80 ? ex.slice(0, 80) + '…' : ex}`)
+      }
       if (r.missingLines.length) console.log(`# без перевода строк: ${r.missingLines.length}`)
     }
     for (const ch of pick) show(`Глава ${ch.num}`, checkChapter(T, ch, entriesOf(ch), chFile(ch), lexicon, deacc))
@@ -589,7 +595,7 @@ async function run(vite, bookId, def) {
       const isReady = ready.includes(ch.id)
       const complete = !r.problems.length && !r.missingLines.length && !r.words.size
       const state = complete ? 'готова' : isReady ? 'ВЫШЛА, НО С ДЫРАМИ' : 'в работе'
-      console.log(`  Глава ${ch.num}: переведено строк ${r.done} из ${r.total} · слов без подсказки ${r.words.size} · замечаний ${r.problems.length} — ${state}`)
+      console.log(`  Глава ${ch.num}: переведено строк ${r.done} из ${r.total} · слов без подсказки ${r.words.size} · замечаний ${r.problems.length} — ${state}` + (r.inPhrase.size ? ` (в оборотах без своей записи: ${r.inPhrase.size})` : ''))
       for (const p of r.problems.slice(0, 30)) console.log(`      ✗ ${p}`)
       if (r.problems.length > 30) console.log(`      … и ещё ${r.problems.length - 30}`)
       if (r.missingLines.length && (isReady || cmd === 'check')) for (const m of r.missingLines.slice(0, 8)) console.log(`      нет перевода: «${m.slice(0, 80)}»`)
