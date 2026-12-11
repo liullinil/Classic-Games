@@ -598,7 +598,7 @@ ru: Балалайка пришла в движение.
 en: The balalaika was set in motion.
 
 ru: Она перелетала за спину артиста, и из-за спины слышалось: «Если барин при цепочке, значит — барин без часов!»
-en: It flew round behind the performer’s back, and from behind his back came the words: ‘If the gentleman sports a chain, that means the gentleman has no watch!’
+en: It flew round behind the performer’s back, and from behind his back came the words: ‘If the gentleman {sports|«при цепочке» — носит напоказ, щеголяет (sport — щеголять чем-то)} a chain, that means the gentleman has no watch!’
 
 ru: Она взлетала на воздух и за короткий свой полет выпускала немало труднейших вариаций.
 en: It soared into the air and in the course of its brief flight {let fly|выпускала (let fly — выпустить, запустить)} a good many of the most difficult variations.
