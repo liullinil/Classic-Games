@@ -3,969 +3,969 @@
 
 # подпись места
 ru: Колькина щель
-en: 
+en: Kolka’s crevice
 
 # дата и время
 ru: Воскресенье · обеденный час
-en: 
+en: Sunday · lunchtime
 
 # выбор игрока
 ru: Позвать жену обедать
-en: 
+en: Call your wife to lunch
 
 # выбор игрока
 ru: Пойти обедать одному
-en: 
+en: Go to lunch alone
 
 # дописано для игры (не из романа)
 ru: Коля шагнул было к двери, но обедать в одиночку было скучно.
-en: 
+en: Kolya took a step towards the door, but it was dull to {have lunch|обедать} {on his own|один, в одиночку}.
 
 # говорит: Коля
 ru: — Лиза, пойдем обедать!
-en: 
+en: ‘Liza, let’s go to lunch!’
 
 # говорит: Лиза
 ru: — Мне не хочется. Я вчера уже обедала.
-en: 
+en: ‘{I don’t feel like it|мне не хочется (feel like — хотеться)}. I already {had lunch|обедала} yesterday.’
 
 # говорит: Коля
 ru: — Я тебя не понимаю.
-en: 
+en: ‘I don’t understand you.’
 
 # выбор игрока
 ru: Не идти есть фальшивого зайца
-en: 
+en: Refuse to go and eat {mock hare|«фальшивый заяц» — мясной рулет «под зайца» (нем. falscher Hase); в вегетарианской столовой — без мяса}
 
 # выбор игрока
 ru: Покорно пойти в вегетарианку
-en: 
+en: Go meekly to {the vegetarian place|«вегетарианка» — разг.: вегетарианская столовая}
 
 # дописано для игры (не из романа)
 ru: Лиза хотела было подняться с матраца, но вспомнила фальшивого зайца.
-en: 
+en: Liza was about to {get up|подняться} from the mattress, but remembered the {mock hare|«фальшивый заяц» — мясной рулет «под зайца»; здесь — вегетарианский, без мяса}.
 
 # крылатая фраза (кусок строки)
 ru: Не пойду я есть фальшивого зайца.
-en: 
+en: I won’t go and eat {mock hare|«фальшивый заяц» — мясной рулет «под зайца»; здесь — вегетарианский, без мяса}.
 
 # говорит: Лиза
 ru: — Не пойду я есть фальшивого зайца.
-en: 
+en: ‘I won’t go and eat {mock hare|«фальшивый заяц» — мясной рулет «под зайца»; здесь — вегетарианский, без мяса}.’
 
 # говорит: Коля
 ru: — Ну, и глупо!
-en: 
+en: ‘Well, that’s just stupid!’
 
 # говорит: Лиза
 ru: — Я не могу питаться вегетарианскими сосисками.
-en: 
+en: ‘I can’t {live on|питаться (чем-то)} vegetarian sausages.’
 
 # говорит: Коля
 ru: — Сегодня будешь есть шарлотку.
-en: 
+en: ‘Today you’ll {have|будешь есть (have — и «иметь», и «есть, пить»: have lunch — обедать)} {charlotte|«шарлотка» — яблочный пирог; у англичан apple charlotte — яблоки, запечённые в хлебе}.’
 
 # говорит: Лиза
 ru: — Мне что-то не хочется.
-en: 
+en: ‘Somehow I don’t {feel like it|хочется (feel like — хотеться)}.’
 
 # выбор игрока
 ru: Попросить говорить тише
-en: 
+en: Ask her to {keep her voice down|говорить тише}
 
 # выбор игрока
 ru: Спорить в полный голос
-en: 
+en: Argue {at the top of your voice|во весь голос}
 
 # дописано для игры (не из романа)
 ru: Коля набрал было воздуху, но вспомнил, что за фанерой не спят.
-en: 
+en: Kolya {drew breath|набрал воздуху}, but remembered that behind the plywood nobody was asleep.
 
 # говорит: Коля
 ru: — Говори тише. Все слышно.
-en: 
+en: ‘{Keep your voice down|говори тише}. They can hear everything.’
 
 ru: И молодые супруги перешли на драматический шепот.
-en: 
+en: And the young couple {switched to|перешли на} a dramatic whisper.
 
 ru: Через две минуты Коля понял в первый раз за три месяца супружеской жизни, что любимая женщина любит морковные, картофельные и гороховые сосиски гораздо меньше, чем он.
-en: 
+en: Two minutes later Kolya realised, for the first time in three months of married life, that the woman he loved loved carrot, potato and pea sausages far less than he did.
 
 # выбор игрока
 ru: Упрекнуть жену
-en: 
+en: Reproach your wife
 
 # выбор игрока
 ru: Смолчать
-en: 
+en: {Hold your tongue|смолчать (букв. «держи язык»)}
 
 # дописано для игры (не из романа)
 ru: Коля хотел было смолчать, но горячность взяла свое.
-en: 
+en: Kolya meant to {hold his tongue|смолчать}, but his hot temper {got the better of him|взяла своё (get the better of — одолеть)}.
 
 # крылатая фраза (кусок строки)
 ru: Значит, ты предпочитаешь собачину диетическому питанию?
-en: 
+en: So you prefer dog meat to dietetic nourishment?
 
 # говорит: Коля
 ru: — Значит, ты предпочитаешь собачину диетическому питанию? — закричал Коля, в горячности не учтя подслушивающих соседей.
-en: 
+en: ‘So you prefer dog meat to dietetic nourishment?’ shouted Kolya, {in the heat of the moment|в горячности} {failing to allow for|не учтя (allow for — учитывать, принимать в расчёт)} the eavesdropping neighbours.
 
 # выбор игрока
 ru: Признаться: «Я люблю мясо!»
-en: 
+en: Confess: ‘I love meat!’
 
 # выбор игрока
 ru: Промолчать, как молчала три месяца
-en: 
+en: Say nothing, as you have for three months
 
 # дописано для игры (не из романа)
 ru: Лиза хотела было промолчать, как молчала все три месяца, но не выдержала.
-en: 
+en: Liza meant to {keep quiet|промолчать}, as she had kept quiet for all three months, but she {couldn’t hold out|не выдержала (hold out — продержаться)}.
 
 # говорит: Лиза
 ru: — Да говори тише! — громко закричала Лиза. — И потом ты ко мне плохо относишься.
-en: 
+en: ‘Do {keep your voice down|говори тише}!’ shouted Liza loudly. ‘And besides, you treat me badly.
 
 # говорит: Лиза
 ru: Да! Я люблю мясо! Иногда. Что же тут дурного?
-en: 
+en: ‘Yes! I love meat! Sometimes. What’s wrong with that?’
 
 # заголовок записи в книжке
 ru: Коля Калачов
-en: 
+en: Kolya Kalachov
 
 ru: Коля изумленно замолчал.
-en: 
+en: Kolya {fell silent|замолчал} in astonishment.
 
 ru: Этот поворот был для него неожиданным.
-en: 
+en: This {turn of events|поворот (событий)} came as a surprise to him.
 
 ru: Мясо пробило бы в Колином бюджете огромную, незаполнимую брешь.
-en: 
+en: Meat would have blown a huge, unfillable breach in Kolya’s budget.
 
 ru: Прогуливаясь вдоль матраца, на котором, свернувшись в узелок, сидела раскрасневшаяся Лиза, молодой супруг производил отчаянные вычисления.
-en: 
+en: Strolling {up and down|взад и вперёд} alongside the mattress, on which a flushed Liza sat {curled up|свернувшись (curl up — свернуться клубком)} into a little bundle, the young husband was making desperate calculations.
 
 # выбор: мысль
 ru: «Куда идут деньги?..»
-en: 
+en: ‘Where does the money go?…’
 
 # заголовок записи в книжке
 ru: Чертежное бюро «Техносила»
-en: 
+en: The ‘Technopower’ drawing office
 
 ru: Копирование на кальку в чертежном бюро «Техносила» давало Коле Калачову даже в самые удачные месяцы никак не больше сорока рублей.
-en: 
+en: Copying onto {tracing paper|калька (trace — переводить рисунок на прозрачную бумагу)} at the ‘Technopower’ drawing office brought Kolya Kalachov, even in the luckiest months, no more than forty roubles {at the very most|самое большее}.
 
 # предмет для осмотра
 ru: Колины вычисления
-en: 
+en: Kolya’s calculations
 
 ru: За квартиру Коля не платил.
-en: 
+en: Kolya paid no rent.
 
 ru: В диком поселке не было управдома, и квартирная плата была там понятием абстрактным.
-en: 
+en: There was no house manager in the {wild settlement|«дикий посёлок»: дом считался «диким» — его вычеркнули из всех планов жилищного управления}, and rent was an abstract concept there.
 
 ru: Десять рублей уходило на обучение Лизы кройке и шитью на курсах с правами строительного техникума.
-en: 
+en: Ten roubles went on Liza’s lessons in {cutting and sewing|«кройка и шитьё» — шитьё одежды} at courses {with the rights of|«с правами» — с тем же официальным статусом, что у} a building technical college.
 
 # предмет для осмотра
 ru: Меню
-en: 
+en: Menu
 
 # заголовок записи в книжке
 ru: Вегетарианская столовая «Не укради»
-en: 
+en: The ‘{Thou Shalt Not Steal|«Не укради» — восьмая заповедь (thou shalt — старинное «ты будешь, ты должен»)}’ vegetarian canteen
 
 ru: Обед на двоих (одно первое — борщ монастырский и одно второе — фальшивый заяц или настоящая лапша), съедаемый честно пополам в вегетарианской столовой «Не укради», вырывал из бюджета супругов тринадцать рублей в месяц.
-en: 
+en: Lunch for two (one first course — {monastery borscht|«борщ монастырский» — постный, без мяса, как у монахов} — and one second course — {mock hare|«фальшивый заяц» — мясной рулет «под зайца»; здесь — вегетарианский, без мяса} or genuine noodles), eaten honestly {half and half|пополам} at the ‘{Thou Shalt Not Steal|«Не укради» — восьмая заповедь (thou shalt — старинное «ты будешь, ты должен»)}’ vegetarian canteen, tore thirteen roubles a month out of the couple’s budget.
 
 ru: Остальные деньги расплывались неизвестно куда.
-en: 
+en: The rest of the money {melted away|расплывались (melt away — таять, исчезать)} nobody knew where.
 
 ru: Это больше всего смущало Колю.
-en: 
+en: This troubled Kolya most of all.
 
 ru: «Куда идут деньги?» — задумывался он, вытягивая рейсфедером на небесного цвета кальке длинную и тонкую линию.
-en: 
+en: ‘Where does the money go?’ he would ponder, drawing a long, thin line with a {ruling pen|рейсфедер — чертёжное перо для проведения линий тушью} on {tracing paper|калька} the colour of the sky.
 
 ru: При таких условиях перейти на мясоедение значило гибель.
-en: 
+en: Under such conditions, {switching to|перейти на} {meat-eating|мясоедение} meant ruin.
 
 # выбор игрока
 ru: Стоять за вегетарианство
-en: 
+en: {Stand up for|стоять за, отстаивать} vegetarianism
 
 # выбор игрока
 ru: Уступить: покупать мясо хоть по воскресеньям
-en: 
+en: {Give in|уступить}: buy meat on Sundays at least
 
 # дописано для игры (не из романа)
 ru: Коля открыл было рот, чтобы уступить, но вспомнил про сорок рублей.
-en: 
+en: Kolya opened his mouth to {give in|уступить}, but remembered the forty roubles.
 
 ru: Поэтому Коля пылко заговорил:
-en: 
+en: And so Kolya began to speak ardently:
 
 # заголовок записи в книжке
 ru: Поэт
-en: 
+en: Poet
 
 # говорит: Коля
 ru: — Подумай только, пожирать трупы убитых животных!
-en: 
+en: ‘Just think — devouring the corpses of slaughtered animals!
 
 # крылатая фраза (кусок строки)
 ru: Людоедство под маской культуры!
-en: 
+en: ‘Cannibalism behind a mask of culture!’
 
 # говорит: Коля
 ru: Все болезни происходят от мяса.
-en: 
+en: ‘All diseases come from meat.’
 
 # выбор игрока
 ru: Съязвить
-en: 
+en: Make a barbed remark
 
 # выбор игрока
 ru: Не спорить
-en: 
+en: Don’t argue
 
 # дописано для игры (не из романа)
 ru: Лиза хотела было не спорить, но не удержалась.
-en: 
+en: Liza meant not to argue, but couldn’t {help herself|удержаться (can’t help oneself — не удержаться)}.
 
 # крылатая фраза (кусок строки)
 ru: например, ангина
-en: 
+en: tonsillitis, for instance
 
 # говорит: Лиза
 ru: — Конечно, — с застенчивой иронией сказала Лиза, — например, ангина.
-en: 
+en: ‘Of course,’ said Liza with shy irony, ‘tonsillitis, for instance.’
 
 # говорит: Коля
 ru: — Да, да, и ангина! А что ты думаешь?
-en: 
+en: ‘Yes, yes, tonsillitis too! Well, what did you think?
 
 # говорит: Коля
 ru: Организм, ослабленный вечным потреблением мяса, не в силах сопротивляться инфекции.
-en: 
+en: ‘An organism weakened by the perpetual consumption of meat is powerless to resist infection.’
 
 # говорит: Лиза
 ru: — Как это глупо!
-en: 
+en: ‘How stupid that is!’
 
 # говорит: Коля
 ru: — Не это глупо. Глуп тот, кто стремится набить свой желудок, не заботясь о количестве витаминов.
-en: 
+en: ‘That isn’t what’s stupid. Stupid is the man who strives to stuff his stomach without bothering about the quantity of vitamins.’
 
 ru: Коля вдруг замолчал.
-en: 
+en: Kolya suddenly {fell silent|замолчал}.
 
 # выбор: мысль
 ru: Котлета…
-en: 
+en: A cutlet…
 
 # заголовок записи в книжке
 ru: Обширная свиная котлета
-en: 
+en: A vast pork cutlet
 
 ru: Все больше и больше заслоняя фон из пресных и вялых лапшевников, каши и картофельной чепухи, перед Колиным внутренним оком предстала обширная свиная котлета.
-en: 
+en: {Blotting out|заслоняя (blot out — заслонить, стереть)} more and more of a background of bland, limp {noodle puddings|«лапшевники» — запеканки из лапши}, porridge and potato nonsense, a vast pork cutlet presented itself to Kolya’s inner eye.
 
 ru: Она, как видно, только что соскочила со сковороды.
-en: 
+en: It had evidently only just leapt off the {frying pan|сковорода}.
 
 ru: Она еще шипела, булькала и выпускала пряный дым.
-en: 
+en: It was still sizzling, bubbling and {giving off|выпускала (give off — испускать)} a spicy smoke.
 
 # крылатая фраза (кусок строки)
 ru: Кость из котлеты торчала, как дуэльный пистолет.
-en: 
+en: A bone {stuck out|торчала (stick out — торчать)} of the cutlet like a duelling pistol.
 
 # выбор игрока
 ru: Прогнать видение
-en: 
+en: Banish the vision
 
 # выбор игрока
 ru: Сознаться, что и сам бы съел котлету
-en: 
+en: Admit you’d eat the cutlet yourself
 
 # дописано для игры (не из романа)
 ru: Коля сглотнул было слюну, но прогнал котлету: принципы дороже.
-en: 
+en: Kolya gulped, but banished the cutlet: {principles are dearer|«принципы дороже»: dear — и «милый, дорогой», и «дорогой по цене»}.
 
 # говорит: Коля
 ru: — Ведь ты пойми, — закричал Коля, — какая-нибудь свиная котлета отнимает у человека неделю жизни!
-en: 
+en: ‘But do understand,’ shouted Kolya, ‘some pork cutlet or other {takes a week off|отнимает неделю (take off — отнимать, вычитать)} a man’s life!’
 
 # крылатая фраза (кусок строки)
 ru: Фальшивый заяц отнимает полгода.
-en: 
+en: {Mock hare|«фальшивый заяц» — мясной рулет «под зайца»; здесь — вегетарианский, без мяса} {takes six months off|отнимает полгода (take off — отнимать, вычитать)}.
 
 # говорит: Лиза
 ru: — Пусть отнимает! — сказала Лиза. — Фальшивый заяц отнимает полгода.
-en: 
+en: ‘Let it!’ said Liza. ‘{Mock hare|«фальшивый заяц» — мясной рулет «под зайца»; здесь — вегетарианский, без мяса} {takes six months off|отнимает полгода (take off — отнимать, вычитать)}.
 
 # говорит: Лиза
 ru: Вчера, когда мы съели морковное жаркое, я почувствовала, что умираю.
-en: 
+en: ‘Yesterday, when we ate the carrot roast, I felt that I was dying.
 
 # говорит: Лиза
 ru: Только я не хотела тебе говорить.
-en: 
+en: ‘Only I didn’t want to tell you.’
 
 # говорит: Коля
 ru: — Почему же ты не хотела говорить?
-en: 
+en: ‘But why didn’t you want to tell me?’
 
 # говорит: Лиза
 ru: — У меня не было сил. Я боялась заплакать.
-en: 
+en: ‘I hadn’t the strength. I was afraid I’d {burst into tears|расплачусь (burst into tears — разрыдаться)}.’
 
 # говорит: Коля
 ru: — А теперь ты не боишься?
-en: 
+en: ‘And now you’re not afraid?’
 
 # говорит: Лиза
 ru: — Теперь мне уже все равно.
-en: 
+en: ‘Now {it’s all the same to me|мне всё равно}.’
 
 ru: Лиза всплакнула.
-en: 
+en: Liza {shed a few tears|всплакнула (shed tears — проливать слёзы)}.
 
 # заголовок записи в книжке
 ru: Граф Толстой
-en: 
+en: Count Tolstoy
 
 # выбор игрока
 ru: Сослаться на Льва Толстого
-en: 
+en: Cite Leo Tolstoy
 
 # выбор игрока
 ru: Утешить жену
-en: 
+en: Comfort your wife
 
 # дописано для игры (не из романа)
 ru: Коля потянулся было утешить жену, но вместо этого заговорил о высоком.
-en: 
+en: Kolya {reached out|потянулся} to comfort his wife, but instead began to talk of higher things.
 
 # говорит: Коля
 ru: — Лев Толстой, — сказал Коля дрожащим голосом, — тоже не ел мяса.
-en: 
+en: ‘Leo Tolstoy,’ said Kolya in a trembling voice, ‘didn’t eat meat either.’
 
 # крылатая фраза (кусок строки)
 ru: граф ел спаржу
-en: 
+en: the Count ate asparagus
 
 # говорит: Лиза
 ru: — Да-а, — ответила Лиза, икая от слез, — граф ел спаржу.
-en: 
+en: ‘{Ye-es|«да-а» — протяжное «да»},’ replied Liza, hiccuping through her tears, ‘the Count ate asparagus.’
 
 # говорит: Коля
 ru: — Спаржа не мясо.
-en: 
+en: ‘Asparagus isn’t meat.’
 
 # выбор игрока
 ru: «Ел, ел, ел!»
-en: 
+en: ‘He ate it, ate it, ate it!’
 
 # выбор игрока
 ru: Согласиться: спаржа не мясо
-en: 
+en: Agree: asparagus isn’t meat
 
 # дописано для игры (не из романа)
 ru: Лиза хотела было согласиться, но слезы придали ей храбрости.
-en: 
+en: Liza was about to agree, but her tears gave her courage.
 
 # говорит: Лиза
 ru: — А когда он писал «Войну и мир», он ел мясо! Ел, ел, ел! И когда «Анну Каренину» писал — лопал, лопал, лопал!
-en: 
+en: ‘But when he was writing “War and Peace” he ate meat! He ate it, ate it, ate it! And when he was writing “Anna Karenina” he {gobbled it|лопал (gobble — жадно глотать, уплетать)}, gobbled it, gobbled it!’
 
 # говорит: Коля
 ru: — Да замолчи!
-en: 
+en: ‘Oh, do {shut up|замолчи}!’
 
 # говорит: Лиза
 ru: — Лопал! Лопал! Лопал!
-en: 
+en: ‘He {gobbled it|лопал (gobble — жадно глотать, уплетать)}! Gobbled it! Gobbled it!’
 
 # выбор игрока
 ru: Ядовито спросить про «Крейцерову сонату»
-en: 
+en: Ask venomously about ‘The Kreutzer Sonata’
 
 # выбор игрока
 ru: Махнуть рукой
-en: 
+en: {Wave it all away|махнуть рукой — отступиться, бросить (wave away — отмахнуться)}
 
 # дописано для игры (не из романа)
 ru: Коля махнул было рукой, но не стерпел.
-en: 
+en: Kolya was about to {wave it all away|махнуть рукой (wave away — отмахнуться)}, but couldn’t {contain himself|сдержаться}.
 
 # говорит: Коля
 ru: — А когда «Крейцерову сонату» писал, тогда тоже лопал? — ядовито спросил Коля.
-en: 
+en: ‘And when he was writing “The Kreutzer Sonata”, was he gobbling it then too?’ Kolya asked venomously.
 
 # крылатая фраза (кусок строки)
 ru: Попробовал бы он написать «Войну и мир», сидя на вегетарианских сосисках!
-en: 
+en: I’d like to see him write ‘War and Peace’ on a diet of vegetarian sausages!
 
 # говорит: Лиза
 ru: — «Крейцерова соната» маленькая. Попробовал бы он написать «Войну и мир», сидя на вегетарианских сосисках!
-en: 
+en: ‘“The Kreutzer Sonata” is just a little one. I’d like to see him write “War and Peace” on a diet of vegetarian sausages!’
 
 # говорит: Коля
 ru: — Что ты наконец прицепилась ко мне со своим Толстым?
-en: 
+en: ‘{Why on earth|ну что ты, в самом деле (why on earth — с какой стати)} have you {latched on to|прицепилась к (latch on to — прицепиться, ухватиться)} me with your Tolstoy?’
 
 # выбор игрока
 ru: Перейти на «вы»
-en: 
+en: {Switch to the formal ‘you’|перейти на «вы» — заговорить холодно и официально}
 
 # выбор игрока
 ru: Замолчать
-en: 
+en: {Fall silent|замолчать}
 
 # дописано для игры (не из романа)
 ru: Лиза хотела было замолчать, но обида взяла свое.
-en: 
+en: Liza was about to {fall silent|замолчать}, but resentment {got the better of her|взяла своё (get the better of — одолеть)}.
 
 # говорит: Лиза
 ru: — Я к тебе прицепилась с Толстым? Я? Я к вам прицепилась с Толстым?
-en: 
+en: ‘I’ve {latched on to|прицепилась к (latch on to — прицепиться, ухватиться)} you with Tolstoy? Me? I’ve {latched on to|прицепилась к} {you|«к вам» — Лиза переходит на холодное «вы»; по-английски you — и «ты», и «вы»} with Tolstoy?’
 
 ru: Коля тоже перешел на «вы».
-en: 
+en: Kolya too {switched to the formal ‘you’|перешёл на «вы» — заговорил холодно и официально}.
 
 # заголовок записи в книжке
 ru: Соседи по пеналам
-en: 
+en: Neighbours in the pencil cases
 
 ru: В пеналах громко ликовали.
-en: 
+en: There was loud rejoicing in the pencil cases.
 
 # предмет для осмотра
 ru: Голубая шапочка
-en: 
+en: Blue cap
 
 # заголовок записи в книжке
 ru: Голубая вязаная шапочка
-en: 
+en: A blue knitted cap
 
 ru: Лиза поспешно с затылка на лоб натягивала голубую вязаную шапочку.
-en: 
+en: Liza was hastily pulling a blue knitted cap down from the back of her head over her forehead.
 
 # говорит: Коля
 ru: — Куда ты идешь?
-en: 
+en: ‘Where are you going?’
 
 # выбор игрока
 ru: Уйти из дома
-en: 
+en: Leave the house
 
 # выбор игрока
 ru: Остаться: может быть, все-таки шарлотка?
-en: 
+en: Stay: perhaps the charlotte {after all|всё-таки}?
 
 # дописано для игры (не из романа)
 ru: Лиза помедлила: может быть, все-таки шарлотка? Нет!
-en: 
+en: Liza hesitated: perhaps the charlotte {after all|всё-таки}? No!
 
 # говорит: Лиза
 ru: — Оставь меня в покое. Иду по делу.
-en: 
+en: ‘{Leave me alone|оставь меня в покое}. I’m going {on business|по делу}.’
 
 ru: И Лиза убежала.
-en: 
+en: And Liza {ran off|убежала}.
 
 # выбор игрока
 ru: Прислушаться
-en: 
+en: {Prick up your ears|прислушаться (букв. «навострить уши»)}
 
 # выбор игрока
 ru: Броситься следом
-en: 
+en: Rush after her
 
 # дописано для игры (не из романа)
 ru: Коля шагнул было к двери, но остановился.
-en: 
+en: Kolya took a step towards the door, but stopped.
 
 ru: «Куда она могла пойти?» — подумал Коля.
-en: 
+en: ‘Where could she have gone?’ thought Kolya.
 
 ru: Он прислушался.
-en: 
+en: He {pricked up his ears|прислушался (букв. «навострил уши»)}.
 
 # крылатая фраза (кусок строки)
 ru: Много воли дано вашей сестре при советской власти
-en: 
+en: {Your sort|«ваша сестра» — вы, женщины} have been given a great deal of freedom {under Soviet power|при советской власти}
 
 # говорит: Крайний пенал слева
 ru: — Много воли дано вашей сестре при советской власти, — сказали в крайнем слева пенале.
-en: 
+en: ‘{Your sort|«ваша сестра» — вы, женщины} have been given a great deal of freedom {under Soviet power|при советской власти},’ they said in the last pencil case on the left.
 
 # говорит: Третий пенал
 ru: — Утопится! — решили в третьем пенале.
-en: 
+en: ‘She’ll drown herself!’ they decided in the third pencil case.
 
 # предмет для осмотра
 ru: Пятый пенал
-en: 
+en: The fifth pencil case
 
 ru: Пятый пенал развел примус и занялся обыденными поцелуями.
-en: 
+en: The fifth pencil case lit its Primus stove and {got down to|занялся (get down to — приняться за)} its humdrum kissing.
 
 ru: Лиза взволнованно бежала по улицам.
-en: 
+en: Liza ran through the streets in agitation.
 
 # подпись места
 ru: Арбат
-en: 
+en: The Arbat
 
 # дата и время
 ru: Воскресенье · день
-en: 
+en: Sunday · day
 
 # заголовок записи в книжке
 ru: Счастливцы
-en: 
+en: The lucky ones
 
 ru: Был тот час воскресного дня, когда счастливцы везут по Арбату с рынка матрацы.
-en: 
+en: It was that hour of a Sunday afternoon when the lucky ones cart mattresses from the market along the Arbat.
 
 ru: Молодожены и советские середняки — главные покупатели пружинных матрацев.
-en: 
+en: {Newly-weds|молодожёны} and {Soviet middling folk|«советские середняки»: середняк — крестьянин среднего достатка; здесь — горожане средней руки} are the chief buyers of spring mattresses.
 
 ru: Они везут их стоймя и обнимают обеими руками.
-en: 
+en: They carry them upright and embrace them with both arms.
 
 # предмет для осмотра
 ru: Матрац в голубых цветочках
-en: 
+en: Mattress with little blue flowers
 
 # заголовок записи в книжке
 ru: Пружинный матрац в голубых цветочках
-en: 
+en: A spring mattress with little blue flowers
 
 ru: Да как им не обнимать голубую, в лоснящихся цветочках, основу своего счастья!
-en: 
+en: And how could they not embrace the blue foundation of their happiness, covered in glossy little flowers!
 
 # крылатая фраза (кусок строки)
 ru: Граждане! Уважайте пружинный матрац в голубых цветочках!
-en: 
+en: Citizens! Respect the spring mattress with little blue flowers!
 
 ru: Это — семейный очаг, альфа и омега меблировки, общее и целое домашнего уюта, любовная база, отец примуса!
-en: 
+en: It is the family hearth, the alpha and omega of furnishing, {the general and the whole|«общее и целое» — пародия на философские термины} of domestic cosiness, the base of love, the father of the Primus stove!
 
 ru: Как сладко спать под демократический звон его пружин!
-en: 
+en: How sweet it is to sleep to the democratic ringing of its springs!
 
 ru: Какие чудесные сны видит человек, засыпающий на его голубой дерюге!
-en: 
+en: What wonderful dreams a man has as he falls asleep on its blue sacking!
 
 ru: Каким уважением пользуется каждый матрацевладелец!
-en: 
+en: What respect every {mattress-owner|матрацевладелец} enjoys!
 
 # заголовок записи в книжке
 ru: Человек, лишенный матраца
-en: 
+en: A man deprived of a mattress
 
 # крылатая фраза (кусок строки)
 ru: Человек, лишенный матраца, жалок.
-en: 
+en: A man deprived of a mattress is pitiful.
 
 ru: Он не существует.
-en: 
+en: He does not exist.
 
 ru: Он не платит налогов, не имеет жены, знакомые не дают ему взаймы денег «до среды», шоферы такси посылают ему вдогонку оскорбительные слова, девушки смеются над ним: они не любят идеалистов.
-en: 
+en: He pays no taxes, he has no wife, his acquaintances won’t lend him money ‘till Wednesday’, taxi drivers fling insulting words after him, girls laugh at him: they don’t like idealists.
 
 ru: Человек, лишенный матраца, большей частью пишет стихи:
-en: 
+en: A man deprived of a mattress {for the most part|большей частью} writes poetry:
 
 # стихи: строки через « / »
 ru: Под мягкий звон часов Буре приятно отдыхать в качалке. / Снежинки вьются на дворе, и, как мечты, летают галки.
-en: 
+en: To the soft chime of a Buhre clock it’s sweet to rest in a {rocking chair|кресло-качалка}. / The snowflakes swirl outside, and, like daydreams, jackdaws fly through the air.
 
 ru: Творит он за высокой конторкой телеграфа, задерживая деловых матрацевладельцев, пришедших отправлять телеграммы.
-en: 
+en: He does his creating at the {high desk|«конторка» — высокий стол, за которым пишут стоя} of the telegraph office, {holding up|задерживая (hold up — задерживать)} businesslike {mattress-owners|матрацевладельцы} who have come to send telegrams.
 
 # крылатая фраза (кусок строки)
 ru: Матрац ломает жизнь человеческую.
-en: 
+en: The mattress breaks the life of man.
 
 ru: В его обивке и пружинах таится некая сила, притягательная и до сих пор не исследованная.
-en: 
+en: In its upholstery and springs there lurks a certain force, magnetic and as yet unexplored.
 
 ru: На призывный звон его пружин стекаются люди и вещи.
-en: 
+en: People and things {come flocking|стекаются (flock — собираться толпой, стаей)} at the beckoning ring of its springs.
 
 # заголовок записи в книжке
 ru: Финагент
-en: 
+en: The tax inspector
 
 ru: Приходит финагент и девушки.
-en: 
+en: {In come|приходят} the tax inspector and the girls.
 
 ru: Они хотят дружить с матрацевладельцами.
-en: 
+en: They want to be friends with {mattress-owners|матрацевладельцы}.
 
 ru: Финагент делает это в целях фискальных, преследующих государственную пользу, а девушки — бескорыстно, повинуясь законам природы.
-en: 
+en: The tax inspector does this for fiscal purposes, pursuing the good of the state, and the girls — disinterestedly, obeying the laws of nature.
 
 ru: Начинается цветение молодости.
-en: 
+en: The blossoming of youth begins.
 
 ru: Финагент, собравши налог, как пчела собирает весеннюю взятку, с радостным гулом улетает в свой участковый улей.
-en: 
+en: The tax inspector, having gathered the tax as a bee gathers its spring {haul|«весенняя взятка»: у пчеловодов «взяток» — сбор нектара, а «взятка» — ещё и подкуп; игра слов}, {flies off|улетает} with a joyful hum to his district hive.
 
 # предмет для осмотра
 ru: Примус
-en: 
+en: Primus stove
 
 # заголовок записи в книжке
 ru: Примус «Ювель № 1»
-en: 
+en: The ‘Juwel {No.|№ — номер} 1’ Primus stove
 
 ru: А отхлынувших девушек заменяет жена и примус «Ювель № 1».
-en: 
+en: And the girls, who have {ebbed away|отхлынули (ebb — отлив)}, are replaced by a wife and a ‘Juwel {No.|№ — номер} 1’ Primus stove.
 
 ru: Матрац ненасытен.
-en: 
+en: The mattress is insatiable.
 
 ru: Он требует жертвоприношений.
-en: 
+en: It demands sacrifices.
 
 ru: По ночам он издает звон падающего мяча.
-en: 
+en: At night it emits the ring of a falling ball.
 
 # предмет для осмотра
 ru: Этажерка и стол
-en: 
+en: A whatnot and a table
 
 ru: Ему нужна этажерка.
-en: 
+en: It needs a whatnot.
 
 ru: Ему нужен стол на глупых тумбах.
-en: 
+en: It needs a table on silly pedestals.
 
 ru: Лязгая пружинами, он требует занавесей, портьер и кухонной посуды.
-en: 
+en: Clanking its springs, it demands curtains, {portières|портьеры — тяжёлые занавеси на дверях (франц. portière, от porte — «дверь»)} and kitchenware.
 
 ru: Он толкает человека и говорит ему:
-en: 
+en: It prods the man and says to him:
 
 # говорит: Гражданин матрац
 ru: — Пойди! Купи рубель и скалку!
-en: 
+en: ‘Go! Buy a {mangle board|«рубель» — ребристая доска: ею раскатывали бельё, намотанное на скалку} and a {rolling pin|скалка}!’
 
 # говорит: Гражданин матрац
 ru: — Мне стыдно за тебя, человек, у тебя до сих пор нет ковра!
-en: 
+en: ‘I’m ashamed of you, man: you still haven’t got a carpet!’
 
 # говорит: Гражданин матрац
 ru: — Работай! Я скоро принесу тебе детей! Тебе нужны деньги на пеленки и колясочку.
-en: 
+en: ‘Work! Soon I shall bring you children! You need money for nappies and a {little pram|колясочка}.’
 
 ru: Матрац все помнит и все делает по-своему.
-en: 
+en: The mattress remembers everything and does everything its own way.
 
 ru: Даже поэт не может избежать общей участи.
-en: 
+en: Even the poet cannot escape {the common lot|общая участь}.
 
 ru: Вот он везет с рынка матрац, с ужасом прижимаясь к его мягкому брюху.
-en: 
+en: There he is, carting a mattress from the market, clinging in horror to its soft belly.
 
 # говорит: Гражданин матрац
 ru: — Я сломлю твое упорство, поэт! — говорит матрац.
-en: 
+en: ‘I shall break your stubbornness, poet!’ says the mattress.
 
 # говорит: Гражданин матрац
 ru: — Тебе уже не надо будет бегать на телеграф писать стихи.
-en: 
+en: ‘You won’t need to run to the telegraph office to write poems any more.
 
 # говорит: Гражданин матрац
 ru: Да и вообще стоит ли их писать? Служи! И сальдо будет всегда в твою пользу.
-en: 
+en: ‘And anyway, is it worth writing them at all? {Get a job|«Служи!» — поступай на службу, становись служащим}! And {the balance|«сальдо» — остаток по счёту (итал. saldo)} will always be in your favour.
 
 # говорит: Гражданин матрац
 ru: Подумай о жене и детях.
-en: 
+en: ‘Think of your wife and children.’
 
 # выбор игрока
 ru: Отшатнуться от пружинного учителя
-en: 
+en: Recoil from the sprung teacher
 
 # выбор игрока
 ru: Покориться матрацу
-en: 
+en: Submit to the mattress
 
 # дописано для игры (не из романа)
 ru: Поэт хотел было покориться, но вспомнил о стихах.
-en: 
+en: The poet was about to submit, but remembered his poems.
 
 # говорит: Поэт
 ru: — У меня нет жены! — кричит поэт, отшатываясь от пружинного учителя.
-en: 
+en: ‘I haven’t got a wife!’ cries the poet, recoiling from the sprung teacher.
 
 # говорит: Гражданин матрац
 ru: — Она будет. И я не поручусь, что это будет самая красивая девушка на земле.
-en: 
+en: ‘You will have one. And I won’t vouch that she’ll be the most beautiful girl on earth.
 
 # говорит: Гражданин матрац
 ru: Я не знаю даже, будет ли она добра. Приготовься ко всему. У тебя родятся дети.
-en: 
+en: ‘I don’t even know whether she’ll be kind. Be prepared for anything. Children will be born to you.’
 
 # говорит: Поэт
 ru: — Я не люблю детей!
-en: 
+en: ‘I don’t like children!’
 
 # говорит: Гражданин матрац
 ru: — Ты полюбишь их!
-en: 
+en: ‘You’ll {grow to love|полюбишь (grow to — постепенно начать)} them!’
 
 # крылатая фраза (кусок строки)
 ru: Вы пугаете меня, гражданин матрац!
-en: 
+en: You frighten me, Citizen Mattress!
 
 # говорит: Поэт
 ru: — Вы пугаете меня, гражданин матрац!
-en: 
+en: ‘You frighten me, Citizen Mattress!’
 
 # говорит: Гражданин матрац
 ru: — Молчи, дурак! Ты не знаешь всего! Ты еще возьмешь в Мосдреве кредит на мебель.
-en: 
+en: ‘Be quiet, you fool! {You don’t know the half of it|ты не знаешь всего (букв. «ты не знаешь и половины»)}! You’ll be taking out a furniture loan from {the Moscow Woodworking Trust|«Мосдрев» — московский трест деревообработки, торговавший мебелью} yet.’
 
 # выбор игрока
 ru: Пригрозить матрацу
-en: 
+en: Threaten the mattress
 
 # выбор игрока
 ru: Смириться и с кредитом
-en: 
+en: {Resign yourself to|смириться с} the loan as well
 
 # дописано для игры (не из романа)
 ru: Поэт смирился было и с кредитом, но гордость взяла верх.
-en: 
+en: The poet had almost {resigned himself to|смирился с} the loan as well, but pride {got the upper hand|взяла верх}.
 
 # говорит: Поэт
 ru: — Я убью тебя, матрац!
-en: 
+en: ‘I’ll kill you, mattress!’
 
 # говорит: Гражданин матрац
 ru: — Щенок! Если ты осмелишься это сделать, соседи донесут на тебя в домоуправление.
-en: 
+en: ‘You puppy! If you dare to do it, the neighbours will report you to the house management office.’
 
 ru: Так каждое воскресенье, под радостный звон матрацев, циркулируют по Москве счастливцы.
-en: 
+en: Thus every Sunday, to the joyful ringing of mattresses, the lucky ones circulate around Moscow.
 
 # крылатая фраза (кусок строки)
 ru: Эх! Люди жили!
-en: 
+en: Ah! People knew how to live!
 
 # заголовок записи в книжке
 ru: Музеи в прекрасных зданиях
-en: 
+en: Museums in beautiful buildings
 
 ru: Но не этим одним, конечно, замечательно московское воскресенье.
-en: 
+en: But it is not for this alone, of course, that the Moscow Sunday is remarkable.
 
 # крылатая фраза (кусок строки)
 ru: Воскресенье — музейный день.
-en: 
+en: Sunday is museum day.
 
 # заголовок записи в книжке
 ru: Особая категория людей
-en: 
+en: A Special Category of People
 
 ru: Есть в Москве особая категория людей.
-en: 
+en: There is in Moscow a special category of people.
 
 ru: Она ничего не понимает в живописи, не интересуется архитектурой и не любит памятников старины.
-en: 
+en: It understands nothing about painting, takes no interest in architecture and does not care for historic monuments.
 
 ru: Эта категория посещает музеи исключительно потому, что они расположены в прекрасных зданиях.
-en: 
+en: This category visits museums solely because they are housed in beautiful buildings.
 
 # предмет для осмотра
 ru: Расписной потолок
-en: 
+en: Painted ceiling
 
 ru: Эти люди бродят по ослепительным залам, завистливо рассматривают расписные потолки,
-en: 
+en: These people wander through dazzling halls, enviously examine the painted ceilings,
 
 ru: трогают руками то, что трогать воспрещено, и беспрерывно бормочут:
-en: 
+en: touch with their hands what it is forbidden to touch, and mutter incessantly:
 
 # говорит: Особая категория людей
 ru: — Эх! Люди жили!
-en: 
+en: ‘Ah! People knew how to live!’
 
 # предмет для осмотра
 ru: Стена, расписанная Пюви де Шаванном
-en: 
+en: A wall painted by Puvis de Chavannes
 
 ru: Им не важно, что стены расписаны французом Пюви де Шаванном.
-en: 
+en: It does not matter to them that the walls were painted by the Frenchman Puvis de Chavannes.
 
 ru: Им важно узнать, сколько это стоило бывшему владельцу особняка.
-en: 
+en: What matters to them is to find out how much it cost the former owner of the mansion.
 
 ru: Они поднимаются по лестнице с мраморными изваяниями на площадках и представляют себе, сколько лакеев стояло здесь, сколько жалованья и чаевых получал каждый лакей.
-en: 
+en: They climb the staircase with marble statues on the landings and imagine how many footmen stood here, how much in wages and tips each footman received.
 
 # предмет для осмотра
 ru: Камин
-en: 
+en: Fireplace
 
 ru: На камине стоит фарфор, но они, не обращая на него внимания, решают, что камин — штука невыгодная: слишком много уходит дров.
-en: 
+en: There is porcelain on the mantelpiece, but they, paying it no attention, decide that a fireplace is an uneconomical thing: too much firewood goes into it.
 
 ru: В столовой, обшитой дубовой панелью, они не смотрят на замечательную резьбу.
-en: 
+en: In the dining room, panelled in oak, they do not look at the remarkable carving.
 
 ru: Их мучит одна мысль: что ел здесь бывший хозяин-купец и сколько бы это стоило при теперешней дороговизне?
-en: 
+en: They are tormented by a single thought: what did the former owner, a merchant, eat here, and how much would it cost at today’s high prices?
 
 ru: В любом музее можно найти таких людей.
-en: 
+en: Such people can be found in any museum.
 
 ru: В то время как экскурсии бодро маршируют от одного шедевра к другому, такой человек стоит посреди зала и, не глядя ни на что, мычит тоскуя:
-en: 
+en: While guided tours march briskly from one masterpiece to the next, such a person stands in the middle of the hall and, looking at nothing, {lows|мычит (low — мычать, как корова)} wistfully:
 
 # подпись места
 ru: Пречистенский бульвар
-en: 
+en: Prechistensky Boulevard
 
 # заголовок записи в книжке
 ru: Лиза Калачова
-en: 
+en: Liza Kalachova
 
 ru: Лиза бежала по улице, проглатывая слезы.
-en: 
+en: Liza ran along the street, swallowing her tears.
 
 ru: Мысли подгоняли ее.
-en: 
+en: Her thoughts {urged her on|подгоняли (urge on — подгонять)}.
 
 ru: Она думала о своей счастливой и бедной жизни.
-en: 
+en: She was thinking about her life, happy and poor.
 
 # выбор: мысль
 ru: «Стол и два стула…»
-en: 
+en: ‘A table and two chairs…’
 
 ru: «Вот, если бы был еще стол и два стула, было бы совсем хорошо. И примус в конце концов нужно завести. Нужно как-то устроиться».
-en: 
+en: ‘Now, if only we had a table and two chairs as well, it would be really nice. And we must get a Primus stove {in the end|в конце концов}. We must {get settled|устроиться} somehow.’
 
 ru: Она пошла медленнее, потому что внезапно вспомнила о ссоре с Колей.
-en: 
+en: She walked more slowly, because she had suddenly remembered the quarrel with Kolya.
 
 ru: Кроме того, ей очень хотелось есть.
-en: 
+en: Besides, she was very hungry.
 
 ru: Ненависть к мужу разгорелась в ней внезапно.
-en: 
+en: Hatred for her husband suddenly {flared up|разгорелась (flare up — вспыхнуть)} in her.
 
 # выбор игрока
 ru: Возмутиться вслух
-en: 
+en: Voice your indignation
 
 # выбор игрока
 ru: Вернуться домой мириться
-en: 
+en: Go back home and {make it up|помириться}
 
 # дописано для игры (не из романа)
 ru: Лиза повернула было назад, к Сивцеву Вражку, но ненависть к мужу не отпускала.
-en: 
+en: Liza {started back|повернула было назад} towards {Sivtsev Vrazhek|Сивцев Вражек — переулок между Арбатом и Пречистенкой, где стоит общежитие}, but her hatred for her husband would not {let go|отпускала}.
 
 # говорит: Лиза
 ru: — Это просто безобразие! — сказала она вслух.
-en: 
+en: ‘This is simply outrageous!’ she said aloud.
 
 ru: Есть захотелось еще сильней.
-en: 
+en: She felt even hungrier.
 
 # выбор игрока
 ru: Решиться
-en: 
+en: {Make up your mind|решиться}
 
 # выбор игрока
 ru: Пойти в вегетарианскую столовую одной
-en: 
+en: Go to the vegetarian canteen alone
 
 # дописано для игры (не из романа)
 ru: Лиза подумала было о столовой «Не укради», но вспомнила фальшивого зайца.
-en: 
+en: Liza thought for a moment of the ‘{Thou Shalt Not Steal|«Не укради» — восьмая заповедь (thou shalt — старинное «ты будешь, ты должен»)}’ canteen, but remembered the {mock hare|«фальшивый заяц» — мясной рулет «под зайца»; здесь — вегетарианский, без мяса}.
 
 # говорит: Лиза
 ru: — Хорошо же, хорошо. Я сама знаю, что мне делать.
-en: 
+en: ‘Very well, then, very well. I can decide for myself what to do.’
 
 # предмет для осмотра
 ru: Бутерброд
-en: 
+en: Sandwich
 
 # заголовок записи в книжке
 ru: Бутерброд с вареной колбасой
-en: 
+en: A sandwich with boiled sausage
 
 ru: И Лиза, краснея, купила у торговки бутерброд с вареной колбасой.
-en: 
+en: And Liza, blushing, bought a sandwich with boiled sausage from a woman hawker.
 
 # выбор игрока
 ru: Поискать укромное место
-en: 
+en: Look for a secluded spot
 
 # выбор игрока
 ru: Съесть бутерброд тут же, на улице
-en: 
+en: Eat the sandwich right here, in the street
 
 # дописано для игры (не из романа)
 ru: Лиза поднесла было бутерброд ко рту, но оглянулась на прохожих.
-en: 
+en: Liza raised the sandwich to her mouth, but glanced round at the {passers-by|прохожие}.
 
 ru: Как она ни была голодна, есть на улице показалось неудобным.
-en: 
+en: Hungry as she was, eating in the street seemed {not quite the thing|неудобно, неприлично}.
 
 ru: Как-никак, а она все-таки была матрацевладелицей и тонко разбиралась в жизни.
-en: 
+en: {When all was said and done|как-никак}, she was a {mattress-owner|матрацевладелица} after all, and had a subtle understanding of life.
 
 ru: Она оглянулась и вошла в подъезд двухэтажного особняка.
-en: 
+en: She looked round and went into the entrance of a two-storey mansion.
 
 # подпись места · заголовок записи в книжке
 ru: Подъезд двухэтажного особняка
-en: 
+en: The entrance of a two-storey mansion
 
 ru: Там, испытывая большое наслаждение, она принялась за бутерброд.
-en: 
+en: There, with great relish, she {set about|принялась за} the sandwich.
 
 ru: Колбаса была обольстительна.
-en: 
+en: The sausage was seductive.
 
 ru: Большая экскурсия вошла в подъезд.
-en: 
+en: A large {party of sightseers|экскурсия, группа экскурсантов (party — и «вечеринка», и «группа людей»)} came into the entrance.
 
 ru: Проходя мимо стоявшей у стены Лизы, экскурсанты посматривали на нее.
-en: 
+en: As they passed Liza, who was standing by the wall, the sightseers kept glancing at her.
 
 # выбор игрока
 ru: Не прятаться
-en: 
+en: Don’t hide
 
 # выбор игрока
 ru: Спрятать бутерброд и убежать на бульвар
-en: 
+en: Hide the sandwich and run off to the boulevard
 
 # дописано для игры (не из романа)
 ru: Лиза хотела было спрятать бутерброд и убежать, но озлобилась.
-en: 
+en: Liza was about to hide the sandwich and run away, but she grew angry.
 
 # крылатая фраза (кусок строки)
 ru: Пусть видят!
-en: 
+en: Let them look!
 
 ru: «Пусть видят!» — решила озлобленная Лиза.
-en: 
+en: ‘Let them look!’ decided the embittered Liza.
