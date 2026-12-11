@@ -11,10 +11,10 @@ en: June 1927
 
 # крылатая фраза (кусок строки)
 ru: одни герои романа были убеждены в том, что время терпит, а другие полагали, что время не ждет
-en: some of the heroes of the novel were convinced that {time could wait|«время терпит» — время есть, можно не спешить}, and others held that {time waits for no man|«время не ждёт» (англ. пословица: Time and tide wait for no man — «время и прилив никого не ждут»)}
+en: some of the heroes of the novel were convinced that {time could wait|«время терпит» — время есть, можно не спешить}, and others {held|полагали (hold — здесь: считать, держаться мнения)} that {time waits for no man|«время не ждёт» (англ. пословица: Time and tide wait for no man — «время и прилив никого не ждут»)}
 
 ru: Между тем как одни герои романа были убеждены в том, что время терпит, а другие полагали, что время не ждет, время шло обычным своим порядком.
-en: While some of the heroes of the novel were convinced that {time could wait|«время терпит» — время есть, можно не спешить}, and others held that {time waits for no man|«время не ждёт» (англ. пословица: Time and tide wait for no man — «время и прилив никого не ждут»)}, time {took its usual course|шло обычным своим порядком (take its course — идти своим чередом)}.
+en: While some of the heroes of the novel were convinced that {time could wait|«время терпит» — время есть, можно не спешить}, and others {held|полагали (hold — здесь: считать, держаться мнения)} that {time waits for no man|«время не ждёт» (англ. пословица: Time and tide wait for no man — «время и прилив никого не ждут»)}, time {took its usual course|шло обычным своим порядком (take its course — идти своим чередом)}.
 
 ru: За пыльным московским маем пришел пыльный июнь.
 en: After the dusty Moscow May came a dusty June.
@@ -82,7 +82,7 @@ en: The ‘Scriabin’ · {past midnight|«первый час ночи» — в
 
 # говорит: Остап Бендер
 ru: — Есть! — повторил Остап сорвавшимся голосом. — Держите!
-en: ‘Got it!’ Ostap repeated in a voice that cracked. ‘Here, take it!’
+en: ‘Got it!’ Ostap repeated {in a voice that cracked|сорвавшимся голосом}. ‘Here, take it!’
 
 # заголовок записи в книжке
 ru: Плоский деревянный ящичек
@@ -106,7 +106,7 @@ ru: Блеснул береговой маячок.
 en: A little beacon flashed on the shore.
 
 ru: На воду лег золотой столбик и поплыл за пароходом.
-en: A little golden pillar of light lay on the water and floated along after the steamer.
+en: A small golden pillar of light lay on the water and floated along after the steamer.
 
 # говорит: Остап Бендер
 ru: — Что за черт! — сказал Остап. — Больше ничего нет!
@@ -122,7 +122,7 @@ en: ‘Well, you have a look too!’
 
 # выбор игрока
 ru: Пасть на колени и проверить самому
-en: Drop to your knees and check for yourself
+en: {Drop to your knees|пасть на колени} and check for yourself
 
 # выбор игрока
 ru: Поверить Остапу на слово
@@ -198,11 +198,11 @@ en: Open the box
 
 # выбор игрока
 ru: Сперва потрясти ящичек над ухом
-en: First shake the box by your ear
+en: First shake the box {next to|рядом с, возле} your ear
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич потряс ящичек над ухом. Внутри не гремело и не пересыпалось.
-en: Ippolit Matveyevich shook the box by his ear. Nothing rattled or trickled inside.
+en: Ippolit Matveyevich shook the box {next to|рядом с, возле} his ear. Nothing rattled or shifted inside.
 
 ru: Ящичек открыли.
 en: The box was opened.
@@ -213,10 +213,10 @@ en: Plaque
 
 # заголовок записи в книжке
 ru: Медная позеленевшая пластинка
-en: Copper plaque green with age
+en: Copper plaque {green with age|позеленевшая от времени}
 
 ru: На дне лежала медная позеленевшая пластинка с надписью:
-en: At the bottom lay a copper plaque, green with age, bearing an inscription:
+en: At the bottom lay a copper plaque, {green with age|позеленевшая от времени}, bearing an inscription:
 
 # вывеска/табличка: строки через « / »
 ru: Этимъ полукресломъ / мастеръ Гамбсъ / начинаетъ новую партію мебели. / 1865 г. Санктъ-Петербургъ.
@@ -287,7 +287,7 @@ en: {Hush, sorrow, hush|«Молчи, грусть, молчи» — слова 
 
 # говорит: Остап Бендер
 ru: — Молчи, грусть, молчи, Киса! Когда-нибудь мы посмеемся над дурацким восьмым стулом, в котором нашлась глупая дощечка.
-en: ‘{Hush, sorrow, hush|«Молчи, грусть, молчи» — слова старинного романса; так назывался и немой фильм 1918 года с Верой Холодной}, Kisa! One day we shall laugh at that idiotic eighth chair in which a silly little plaque turned up.
+en: ‘{Hush, sorrow, hush|«Молчи, грусть, молчи» — слова старинного романса; так назывался и немой фильм 1918 года с Верой Холодной}, Kisa! {One day|когда-нибудь} we shall laugh at that idiotic eighth chair in which a silly little plaque turned up.
 
 # крылатая фраза (кусок строки)
 ru: Тут есть еще три стула — девяносто девять шансов из ста!
@@ -469,7 +469,7 @@ en: {Keep quiet|промолчать}: one doesn’t argue with louts
 
 # дописано для игры (не из романа)
 ru: Смолчать перед «самоварами» Залкинд не мог: обида требовала слова.
-en: Zalkind could not {keep quiet|промолчать} in front of the ‘samovars’: the insult demanded a retort.
+en: Zalkind could not {keep quiet|промолчать} {in front of|перед} the ‘samovars’: the insult demanded a retort.
 
 # крылатая фраза (кусок строки)
 ru: вы — консерваторы от музыки!
@@ -525,7 +525,7 @@ ru: Духовики исполняли марш Кексгольмского л
 en: The brass were performing the march of the {Kexholm Life Guards Regiment|«Кексгольмский лейб-гвардии полк» — гвардейский полк царской армии; Кексгольм — ныне Приозерск},
 
 ru: а звуковое оформление — негрскую пляску: «Антилопа у истоков Замбези».
-en: and the sound effects an {African dance|«негрская пляска» — так в 1920-е называли «экзотические» джазовые номера}: ‘The Antelope at the Sources of the Zambezi’.
+en: and the sound effects an {African dance|«негрская пляска» — так в книге названа «экзотическая» эстрадная пьеса; слово устарело и сегодня звучит грубо}: ‘The Antelope at the Sources of the Zambezi’.
 
 # заголовок записи в книжке
 ru: Председатель тиражной комиссии
@@ -561,7 +561,7 @@ ru: Толстенький заведующий хозяйством
 en: The plump little supplies manager
 
 ru: Перед ними, воздев руки к звездам, бежал толстячок, заведующий хозяйством.
-en: In front of them, his arms raised to the stars, ran the plump little supplies manager.
+en: {In front of|перед} them, his arms raised to the stars, ran the plump little supplies manager.
 
 ru: Общими усилиями транспарант был привязан к поручням.
 en: By their combined efforts the banner was tied to the rail.
@@ -574,7 +574,7 @@ ru: Электротехник
 en: The electrical engineer
 
 ru: В полчаса электротехник подвел к спине транспаранта провода и приладил внутри его три лампочки.
-en: Within half an hour the electrical engineer {had run wires|провёл провода (run — здесь: протянуть)} to the back of the banner and fitted three light bulbs inside it.
+en: Within half an hour the electrical engineer {had run wires|провёл провода (run — здесь: протянуть)} to the back of the banner and {fitted|приладил, установил} three light bulbs inside it.
 
 # предмет для осмотра
 ru: Выключатель
@@ -657,7 +657,7 @@ en: ‘Look,’ said the voice, ‘just admire your handiwork!’
 
 # крылатая фраза (кусок строки)
 ru: — Сейчас вытурят! — шепнул Остап Ипполиту Матвеевичу.
-en: ‘They’ll {chuck us out|вытурят (chuck out — вышвырнуть, выставить вон; разг.)} any minute!’ Ostap whispered to Ippolit Matveyevich.
+en: ‘They’ll {chuck us out|вытурят (chuck out — вышвырнуть, выставить вон; разг.)} {any minute|вот-вот, с минуты на минуту}!’ Ostap whispered to Ippolit Matveyevich.
 
 ru: И точно, на верхнюю палубу, как ястреб, вылетел толстячок.
 en: {And sure enough|и в самом деле}, the plump little man came flying up onto the upper deck like a hawk.
@@ -744,7 +744,7 @@ en: {Dirty dog|«сучья лапа» — грубое ругательство
 
 # говорит: Симбиевич-Синдиевич
 ru: — Сучья лапа, — сказал Симбиевич-Синдиевич, когда компаньоны сходили на пристань. — Поручили бы оформление транспаранта мне.
-en: ‘{Dirty dog|«сучья лапа» — грубое ругательство (букв. «лапа суки»)},’ said Simbievich-Sindievich as the partners were going ashore. ‘They should have entrusted the design of the banner to me.
+en: ‘{Dirty dog|«сучья лапа» — грубое ругательство (букв. «лапа суки»)},’ said Simbievich-Sindievich as the partners were going ashore. ‘They should have entrusted the {design|оформление} of the banner to me.
 
 # крылатая фраза (кусок строки)
 ru: никакой Мейерхольд за мной бы не угнался
