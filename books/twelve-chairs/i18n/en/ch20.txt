@@ -569,7 +569,7 @@ en: From Seville to Granada / In the quiet dusk of night…
 
 # заголовок записи в книжке
 ru: Совершенно темный коридор
-en: The {pitch-dark|совершенно тёмный, «чёрный, как смола» (pitch — смола, вар)} corridor
+en: The {pitch-dark|совершенно тёмный (pitch — смола, вар: «чёрный как смола»)} corridor
 
 ru: В пеналах стонали граммофоны.
 en: In the pencil cases gramophones were moaning.

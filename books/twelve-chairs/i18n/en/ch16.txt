@@ -648,7 +648,7 @@ en: Kolya
 
 # заголовок записи в книжке
 ru: Соседи по пеналам
-en: The neighbours in the pencil cases
+en: Neighbours in the {pencil cases|«пеналы» — так зовут узкие фанерные комнатки общежития}
 
 ru: В ответ на это во всех пяти пеналах завозились и загалдели.
 en: In response, all five pencil cases began to {stir|завозились (stir — шевелиться, ворочаться)} and clamour.
