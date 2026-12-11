@@ -3,709 +3,709 @@
 
 # заголовок записи в книжке
 ru: Общежитие имени монаха Бертольда Шварца
-en: 
+en: The Monk Berthold Schwarz Hostel
 
 # подпись места
 ru: Жёсткий вагон
-en: 
+en: A {hard-class carriage|жёсткий вагон — вагон с деревянными лавками и полками, без мягких диванов}
 
 # дата и время
 ru: Последний час перед Москвой
-en: 
+en: The last hour before Moscow
 
 # выбор игрока
 ru: Стоять у открытого окна
-en: 
+en: Stand at the open window
 
 # выбор игрока
 ru: Прилечь на лавку до самой Москвы
-en: 
+en: Lie down on the bench {all the way|до самой (all the way — всю дорогу, до самого конца)} to Moscow
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич прилег было на лавку, но Остап потянул его к окну: подъезжали к Москве.
-en: 
+en: Ippolit Matveyevich had just {stretched out|прилёг, растянулся (stretch out — вытянуться во весь рост)} on the bench when Ostap pulled him over to the window: they were nearing Moscow.
 
 ru: Ипполит Матвеевич и Остап, напирая друг на друга, стояли у открытого окна жесткого вагона
-en: 
+en: Ippolit Matveyevich and Ostap, jostling each other, were standing at the open window of the {hard-class carriage|жёсткий вагон — вагон с деревянными лавками и полками, без мягких диванов}
 
 ru: и внимательно смотрели на коров, медленно сходивших с насыпи, на хвою, на дощатые дачные платформы.
-en: 
+en: and looking attentively at the cows slowly {making their way down|сходивших (make one’s way — пробираться, направляться)} the embankment, at the conifers, at the plank platforms of the dacha halts.
 
 ru: Все дорожные анекдоты были уже рассказаны.
-en: 
+en: All the jokes one tells on a journey had already been told.
 
 # предмет для осмотра
 ru: Газета на столике
-en: 
+en: The newspaper on the little table
 
 # заголовок записи в книжке
 ru: «Старгородская правда» от вторника
-en: 
+en: Tuesday’s ‘Stargorod Truth’
 
 ru: «Старгородская правда» от вторника прочитана до объявлений и покрыта масляными пятнами.
-en: 
+en: Tuesday’s ‘Stargorod Truth’ had been read right down to the advertisements and was covered in grease spots.
 
 ru: Все цыплята, яйца и маслины съедены.
-en: 
+en: All the chickens, eggs and olives had been eaten.
 
 ru: Оставался самый томительный участок пути — последний час перед Москвой.
-en: 
+en: There remained the most wearisome stretch of the journey — the last hour before Moscow.
 
 # заголовок записи в книжке
 ru: Веселенькие дачки
-en: 
+en: Cheerful little dachas
 
 ru: Из реденьких лесочков и рощ подскакивали к насыпи веселенькие дачки.
-en: 
+en: Out of sparse little woods and copses, cheerful little dachas came skipping up to the embankment.
 
 ru: Были среди них деревянные дворцы, блещущие стеклом веранд и свежевыкрашенными железными крышами.
-en: 
+en: Among them were wooden palaces, gleaming with the glass of their verandas and their freshly painted iron roofs.
 
 ru: Были и простые деревянные срубы с крохотными квадратными оконцами, настоящие капканы для дачников.
-en: 
+en: There were also plain log cabins with tiny square windows — veritable traps for {summer residents|дачники}.
 
 ru: В то время как пассажиры с видом знатоков рассматривали горизонт и, перевирая сохранившиеся в памяти воспоминания о битве при Калке, рассказывали друг другу прошлое и настоящее Москвы,
-en: 
+en: While the passengers, {with the air of connoisseurs|с видом знатоков (air — и «воздух», и «вид, манера»)}, surveyed the horizon and, garbling such memories as they retained of the Battle of the Kalka, told one another about the past and present of Moscow,
 
 ru: Ипполит Матвеевич упорно старался представить себе музей мебели.
-en: 
+en: Ippolit Matveyevich was doggedly trying to {picture|представить себе (picture — и «картина», и гл. «представлять себе»)} the furniture museum.
 
 # выбор: мысль
 ru: Музей мебели…
-en: 
+en: The furniture museum…
 
 # заголовок записи в книжке
 ru: Многоверстный коридор
-en: 
+en: A corridor many versts long
 
 ru: Музей представлялся ему в виде многоверстного коридора, по стенам которого шпалерами стояли стулья.
-en: 
+en: The museum appeared to him as a corridor many versts long, along whose walls chairs stood in {serried ranks|«шпалерами» — сомкнутыми рядами, как войска вдоль улицы на параде (serried — сомкнутый)}.
 
 ru: Воробьянинов видел себя быстро идущим между ними.
-en: 
+en: Vorobyaninov saw himself walking quickly between them.
 
 # выбор игрока
 ru: Тревожиться вслух
-en: 
+en: Worry aloud
 
 # выбор игрока
 ru: Промолчать
-en: 
+en: Say nothing
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было промолчать, но музей не шел у него из головы.
-en: 
+en: Ippolit Matveyevich meant to say nothing, but he could not get the museum out of his head.
 
 # говорит: Ипполит Матвеевич
 ru: — Как еще будет с музеем мебели, неизвестно. Обойдется? — встревоженно говорил он.
-en: 
+en: ‘{There’s no knowing|неизвестно (there’s no knowing — нельзя знать)} how things will go with the furniture museum. Will it be all right?’ he was saying anxiously.
 
 # выбор игрока
 ru: Оборвать предводителя
-en: 
+en: {Cut the Marshal short|оборвать предводителя (cut short — оборвать, прервать)}
 
 # выбор игрока
 ru: Утешить компаньона
-en: 
+en: Comfort your partner
 
 # дописано для игры (не из романа)
 ru: Остап хотел было утешить компаньона, но передумал.
-en: 
+en: Ostap was about to comfort his partner, but changed his mind.
 
 # крылатая фраза (кусок строки)
 ru: Вам, предводитель, пора уже лечиться электричеством.
-en: 
+en: Marshal, it’s {high time|давно пора} you had {electrical treatment|«лечиться электричеством»: в те годы электричеством лечили расстроенные нервы}.
 
 # говорит: Остап Бендер
 ru: — Вам, предводитель, пора уже лечиться электричеством.
-en: 
+en: ‘Marshal, it’s {high time|давно пора} you had {electrical treatment|«лечиться электричеством»: в те годы электричеством лечили расстроенные нервы}.
 
 # говорит: Остап Бендер
 ru: Не устраивайте преждевременной истерики.
-en: 
+en: ‘Don’t {go into|впадать в (go into hysterics — впасть в истерику)} premature hysterics.
 
 # крылатая фраза (кусок строки)
 ru: Если вы уже не можете не переживать, то переживайте молча.
-en: 
+en: ‘If you really {can’t help fretting|не можете не переживать (can’t help doing — не может не делать)}, then fret in silence.’
 
 # заголовок записи в книжке
 ru: Московский железнодорожный узел
-en: 
+en: The Moscow railway junction
 
 ru: Поезд прыгал на стрелках.
-en: 
+en: The train was bouncing over the points.
 
 ru: Глядя на него, семафоры разевали рты.
-en: 
+en: The semaphores gaped at it {open-mouthed|разинув рты (open-mouthed — с открытым ртом)}.
 
 ru: Пути учащались.
-en: 
+en: The tracks multiplied.
 
 ru: Чувствовалось приближение огромного железнодорожного узла.
-en: 
+en: One could sense the approach of an enormous railway junction.
 
 ru: Трава исчезла, ее заменил шлак.
-en: 
+en: The grass disappeared; cinders took its place.
 
 ru: Свистали маневровые паровозы.
-en: 
+en: Shunting engines whistled.
 
 ru: Стрелочники трубили.
-en: 
+en: Pointsmen blew their horns.
 
 ru: Внезапно грохот усилился.
-en: 
+en: Suddenly the din grew louder.
 
 ru: Поезд вкатился в коридор между порожними составами и, щелкая, как турникет, стал пересчитывать вагоны.
-en: 
+en: The train rolled into a corridor between empty trains and, clicking like a turnstile, began {counting off|пересчитывать (count off — пересчитывать по одному)} the {wagons|вагоны (wagon — и «повозка», и товарный вагон, брит.)}.
 
 ru: Пути вздваивались.
-en: 
+en: The tracks {doubled their ranks|«вздваивались» — как ряды в строю по команде «Вздвой ряды!»}.
 
 ru: Поезд выскочил из коридора.
-en: 
+en: The train {shot out of|выскочил из (shoot out — вылететь, выскочить)} the corridor.
 
 ru: Ударило солнце.
-en: 
+en: Sunlight struck.
 
 ru: Низко, по самой земле, разбегались стрелочные фонари, похожие на топорики.
-en: 
+en: Low down, right at ground level, points lamps shaped like little hatchets scattered in all directions.
 
 ru: Валил дым.
-en: 
+en: Smoke billowed.
 
 ru: Паровоз, отдуваясь, выпустил белоснежные бакенбарды.
-en: 
+en: The engine, {puffing and blowing|отдуваясь (puff and blow — пыхтеть и отдуваться)}, released a pair of {snow-white|белоснежные} {side-whiskers|бакенбарды}.
 
 ru: На поворотном кругу стоял крик.
-en: 
+en: The turntable {rang with shouting|«стоял крик» (ring with — оглашаться чем-то)}.
 
 ru: Деповцы загоняли паровоз в стойло.
-en: 
+en: Depot men were {driving|загоняли (drive — гнать, загонять)} an engine into its stall.
 
 ru: От резкого торможения хрустнули поездные суставы.
-en: 
+en: The sharp braking made the train’s joints crunch.
 
 ru: Все завизжало, и Ипполиту Матвеевичу показалось, что он попал в царство зубной боли.
-en: 
+en: Everything squealed, and it seemed to Ippolit Matveyevich that he had landed in the kingdom of toothache.
 
 ru: Поезд причалил к асфальтовому перрону.
-en: 
+en: The train moored alongside the asphalt platform.
 
 # подпись места · заголовок записи в книжке
 ru: Рязанский вокзал
-en: 
+en: Ryazan Station
 
 # кнопка «дальше»
 ru: Рязанский
-en: 
+en: Ryazan Station
 
 # дата и время
 ru: Москва · около десяти утра
-en: 
+en: Moscow · about ten in the morning
 
 # подпись места
 ru: Москва
-en: 
+en: Moscow
 
 ru: Это была Москва.
-en: 
+en: This was Moscow.
 
 ru: Это был Рязанский — самый свежий и новый из всех московских вокзалов.
-en: 
+en: This was Ryazan Station — the freshest and newest of all the Moscow stations.
 
 ru: Ни на одном из восьми остальных вокзалов Москвы нет таких обширных и высоких помещений, как на Рязанском.
-en: 
+en: Not one of the other eight Moscow stations has such vast and lofty halls as Ryazan Station.
 
 ru: Весь Ярославский вокзал, с его псевдорусскими гребешками и геральдическими курочками, легко может поместиться в большом буфете-ресторане Рязанского вокзала.
-en: 
+en: The whole of Yaroslavl Station, with its {pseudo-Russian|псевдорусский — «под старину», в духе древнерусских теремов} cockscombs and heraldic hens, could easily fit inside the big buffet restaurant of Ryazan Station.
 
 # предмет для осмотра
 ru: Ярославский
-en: 
+en: Yaroslavl Station
 
 # заголовок записи в книжке
 ru: Московские вокзалы
-en: 
+en: The Moscow stations
 
 ru: Московские вокзалы — ворота города.
-en: 
+en: The Moscow stations are the gates of the city.
 
 ru: Ежедневно они впускают и выпускают тридцать тысяч пассажиров.
-en: 
+en: Every day they let thirty thousand passengers in and out.
 
 # предмет для осмотра
 ru: Александровский
-en: 
+en: Alexander Station
 
 # заголовок записи в книжке
 ru: Пассажиры московских вокзалов
-en: 
+en: Passengers of the Moscow stations
 
 ru: Через Александровский вокзал входит в Москву иностранец на каучуковых подошвах, в костюме для гольфа (шаровары и толстые шерстяные чулки наружу).
-en: 
+en: Through Alexander Station the foreigner enters Moscow on rubber soles, in a golfing suit ({plus fours|«шаровары» для гольфа: широкие брюки, застёгнутые под коленом, — на четыре дюйма длиннее обычных бриджей} and thick woollen stockings {on show|напоказ, наружу (on show — выставленный напоказ)}).
 
 # предмет для осмотра
 ru: Курский
-en: 
+en: Kursk Station
 
 ru: С Курского — попадает в Москву кавказец в коричневой бараньей шапке с вентиляционными дырочками и рослый волгарь в пеньковой бороде.
-en: 
+en: From Kursk Station into Moscow come the man from the Caucasus in a brown sheepskin hat with little ventilation holes and the strapping {Volga man|волгарь — житель Поволжья} in a beard of hemp.
 
 # предмет для осмотра
 ru: Октябрьский
-en: 
+en: October Station
 
 ru: С Октябрьского — выскакивает полуответственный работник с портфелем из дивной свиной кожи.
-en: 
+en: Out of October Station pops the {semi-responsible official|«полуответственный работник»: «ответственными работниками» звали советских начальников, а этот — «полу»} with a briefcase of wondrous pigskin.
 
 ru: Он приехал из Ленинграда по делам увязки, согласования и конкретного охвата.
-en: 
+en: He has come from Leningrad on matters of liaison, coordination and {concrete coverage|«конкретный охват» — канцелярское словечко тех лет: «охватить» работу, массы}.
 
 # предмет для осмотра
 ru: Брянский
-en: 
+en: Bryansk Station
 
 ru: Представители Киева и Одессы проникают в столицу через Брянский вокзал.
-en: 
+en: The representatives of Kiev and Odessa penetrate the capital through Bryansk Station.
 
 ru: Уже на станции Тихонова пустынь киевляне начинают презрительно улыбаться.
-en: 
+en: {As early as|уже (as early as — уже, ещё в…)} Tikhonova Pustyn station the Kievans begin to smile contemptuously.
 
 ru: Им великолепно известно, что Крещатик — наилучшая улица на земле.
-en: 
+en: They are splendidly aware that the Kreshchatik is the finest street on earth.
 
 ru: Одесситы тащат с собой корзины и плоские коробки с копченой скумбрией.
-en: 
+en: The Odessans {lug along|тащат с собой (lug — тащить, волочить)} baskets and flat boxes of {smoked mackerel|копчёной скумбрией (smoked — копчёный)}.
 
 ru: Им тоже известна лучшая улица на земле.
-en: 
+en: They, too, know the best street on earth.
 
 ru: Но это, конечно, не Крещатик, это улица Лассаля, бывшая Дерибасовская.
-en: 
+en: But it is not, of course, the Kreshchatik — it is Lassalle Street, formerly Deribasovskaya.
 
 # предмет для осмотра
 ru: Павелецкий
-en: 
+en: Pavelets Station
 
 ru: Из Саратова, Аткарска, Тамбова, Ртищева и Козлова в Москву приезжают с Павелецкого вокзала.
-en: 
+en: People from Saratov, Atkarsk, Tambov, Rtishchevo and Kozlov arrive in Moscow at Pavelets Station.
 
 # предмет для осмотра
 ru: Савеловский
-en: 
+en: Savyolovo Station
 
 ru: Самое незначительное число людей прибывает в Москву через Савеловский.
-en: 
+en: The most insignificant number of people arrives in Moscow through Savyolovo Station.
 
 ru: Это — башмачники из Талдома, жители города Дмитрова, рабочие Яхромской мануфактуры или унылый дачник, живущий зимой и летом на станции Хлебниково.
-en: 
+en: These are shoemakers from Taldom, inhabitants of the town of Dmitrov, workers from the Yakhroma textile mill, or some doleful {summer resident|дачник} who lives at Khlebnikovo station winter and summer alike.
 
 ru: Ехать здесь в Москву недолго.
-en: 
+en: The journey to Moscow {from these parts|отсюда, из этих мест (parts — края, места)} is not long.
 
 ru: Самое большое расстояние по этой линии — сто тридцать верст.
-en: 
+en: The longest distance on this line is a hundred and thirty versts.
 
 ru: С Ярославского вокзала попадают в столицу люди, приехавшие из Владивостока, Хабаровска, Читы, из городов дальних и больших.
-en: 
+en: Through Yaroslavl Station come into the capital people who have travelled from Vladivostok, Khabarovsk and Chita — from cities distant and great.
 
 ru: Самые диковинные пассажиры, однако, на Рязанском вокзале.
-en: 
+en: The most outlandish passengers, however, are at Ryazan Station.
 
 ru: Это узбеки в белых кисейных чалмах и цветочных халатах, краснобородые таджики, туркмены, хивинцы и бухарцы, над республиками которых сияет вечное солнце.
-en: 
+en: These are Uzbeks in white muslin turbans and flowered robes, red-bearded Tajiks, Turkmens, Khivans and Bukharans, over whose republics an eternal sun shines.
 
 # выбор игрока
 ru: Пробиваться к выходу
-en: 
+en: {Push your way|пробиваться (push one’s way — проталкиваться)} to the exit
 
 # выбор игрока
 ru: Переждать толпу на лавке
-en: 
+en: Sit on a bench until the crowd thins
 
 # дописано для игры (не из романа)
 ru: Концессионеры присели было на лавку, но толпа все прибывала.
-en: 
+en: The concessionaires sat down on a bench for a moment, but the crowd kept on growing.
 
 ru: Концессионеры с трудом пробились к выходу
-en: 
+en: The concessionaires barely managed to push their way through to the exit
 
 # заголовок записи в книжке
 ru: Каланчевская площадь
-en: 
+en: Kalanchevskaya Square
 
 ru: и очутились на Каланчевской площади.
-en: 
+en: and {found themselves|очутились (find oneself — оказаться)} in Kalanchevskaya Square.
 
 ru: Справа от них высились геральдические курочки Ярославского вокзала.
-en: 
+en: To their right towered the heraldic hens of Yaroslavl Station.
 
 ru: Прямо против них тускло поблескивал Октябрьский вокзал, выкрашенный масляной краской в два цвета.
-en: 
+en: Directly opposite them October Station glimmered dully, painted in two colours of oil paint.
 
 # заголовок записи в книжке
 ru: Часы трех вокзалов
-en: 
+en: The clocks of the three stations
 
 ru: Часы на нем показывали пять минут одиннадцатого.
-en: 
+en: Its clock showed five past ten.
 
 ru: На часах Ярославского вокзала было ровно десять.
-en: 
+en: By the clock of Yaroslavl Station it was exactly ten.
 
 # предмет для осмотра
 ru: Темно-синий циферблат
-en: 
+en: The dark-blue dial
 
 ru: А посмотрев на темно-синий, украшенный знаками Зодиака циферблат Рязанского вокзала, путешественники заметили, что часы показывали без пяти десять.
-en: 
+en: And on looking at the dark-blue dial of Ryazan Station, adorned with the signs of the Zodiac, the travellers noticed that its clock {said|показывали (о часах: the clock says — часы показывают)} five to ten.
 
 # крылатая фраза (кусок строки)
 ru: Очень удобно для свиданий! Всегда есть десять минут форы.
-en: 
+en: Very convenient for {rendezvous|свиданий (во мн. ч. rendezvous пишется так же, а читается [ˈrɒndɪvuːz])}! There’s always ten minutes’ {grace|«фора» (grace — отсрочка; ten minutes’ grace — десять минут в запасе)}.
 
 # говорит: Остап Бендер
 ru: — Очень удобно для свиданий! — сказал Остап. — Всегда есть десять минут форы.
-en: 
+en: ‘Very convenient for {rendezvous|свиданий (во мн. ч. rendezvous пишется так же, а читается [ˈrɒndɪvuːz])}!’ said Ostap. ‘There’s always ten minutes’ {grace|«фора» (grace — отсрочка; ten minutes’ grace — десять минут в запасе)}.’
 
 # выбор игрока
 ru: Взять извозчика
-en: 
+en: Take a cab
 
 # выбор игрока
 ru: Дождаться трамвая
-en: 
+en: Wait for a tram
 
 # дописано для игры (не из романа)
 ru: Остап поглядел на трамвай, облепленный пассажирами, и махнул извозчику.
-en: 
+en: Ostap took one look at a tram plastered with passengers and waved to a cabman.
 
 ru: Извозчик издал губами поцелуйный звук.
-en: 
+en: The cabman made a kissing sound with his lips.
 
 ru: Проехали под мостом,
-en: 
+en: They drove under a bridge,
 
 ru: и перед путниками развернулась величественная панорама столичного города.
-en: 
+en: and the majestic panorama of the capital city unfolded before the travellers.
 
 # выбор игрока
 ru: — Куда мы, однако, едем?
-en: 
+en: ‘Where are we going, though?’
 
 # выбор игрока
 ru: Ехать молча, куда везут
-en: 
+en: Ride on in silence wherever you are taken
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич помолчал немного, но не утерпел.
-en: 
+en: Ippolit Matveyevich {kept quiet|помолчал (keep quiet — молчать)} for a little while, but could not {hold out|утерпеть (hold out — выдержать, продержаться)}.
 
 # говорит: Ипполит Матвеевич
 ru: — Куда мы, однако, едем? — спросил Ипполит Матвеевич.
-en: 
+en: ‘Where are we going, though?’ asked Ippolit Matveyevich.
 
 # выбор игрока
 ru: — К хорошим людям…
-en: 
+en: ‘To good people…’
 
 # выбор игрока
 ru: В гостиницу
-en: 
+en: To a hotel
 
 # дописано для игры (не из романа)
 ru: Остап прикинул, во что обойдется гостиница, и передумал.
-en: 
+en: Ostap {reckoned up|прикинул (reckon up — подсчитать)} what a hotel would cost and changed his mind.
 
 # говорит: Остап Бендер
 ru: — К хорошим людям, — ответил Остап, — в Москве их масса. И все мои знакомые.
-en: 
+en: ‘To good people,’ answered Ostap, ‘there are masses of them in Moscow. And all of them acquaintances of mine.’
 
 # говорит: Ипполит Матвеевич
 ru: — И мы у них остановимся?
-en: 
+en: ‘And we’ll be staying with them?’
 
 # говорит: Остап Бендер
 ru: — Это общежитие. Если не у одного, то у другого место всегда найдется.
-en: 
+en: ‘It’s a hostel. If there isn’t room with one, there’ll always be room with another.’
 
 # заголовок записи в книжке
 ru: Охотный ряд
-en: 
+en: Okhotny Ryad
 
 ru: В Охотном ряду было смятение.
-en: 
+en: There was commotion in Okhotny Ryad.
 
 ru: Врассыпную, с лотками на головах, как гуси, бежали беспатентные лоточники.
-en: 
+en: Unlicensed hawkers, trays on their heads, were running off in all directions like geese.
 
 ru: За ними лениво трусил милиционер.
-en: 
+en: A militiaman was jogging lazily after them.
 
 # предмет для осмотра
 ru: Асфальтовый чан
-en: 
+en: The asphalt cauldron
 
 # заголовок записи в книжке
 ru: Беспризорные у асфальтового чана
-en: 
+en: Street urchins by the asphalt cauldron
 
 ru: Беспризорные сидели возле асфальтового чана и с наслаждением вдыхали запах кипящей смолы.
-en: 
+en: Street urchins were sitting by the asphalt cauldron, inhaling with relish the smell of boiling tar.
 
 ru: Выехали на Арбатскую площадь,
-en: 
+en: They came out onto Arbat Square,
 
 ru: проехали по Пречистенскому бульвару
-en: 
+en: drove along Prechistensky Boulevard
 
 # подпись места
 ru: Сивцев Вражек
-en: 
+en: Sivtsev Vrazhek
 
 # дата и время
 ru: Сивцев Вражек · утро
-en: 
+en: Sivtsev Vrazhek · morning
 
 ru: и, свернув направо, остановились на Сивцевом Вражке.
-en: 
+en: and, turning right, {pulled up|остановились (pull up — остановиться, о лошади, экипаже)} in Sivtsev Vrazhek.
 
 # говорит: Ипполит Матвеевич
 ru: — Что это за дом? — спросил Ипполит Матвеевич.
-en: 
+en: ‘What house is this?’ asked Ippolit Matveyevich.
 
 ru: Остап посмотрел на розовый домик с мезонином и ответил:
-en: 
+en: Ostap looked at the little pink house with its attic room and replied:
 
 # выбор игрока
 ru: Пошутить
-en: 
+en: Make a joke
 
 # выбор игрока
 ru: Ответить попросту
-en: 
+en: Answer plainly
 
 # дописано для игры (не из романа)
 ru: Остап хотел было ответить попросту, но не удержался.
-en: 
+en: Ostap meant to answer plainly, but could not resist.
 
 # говорит: Остап Бендер
 ru: — Общежитие студентов-химиков имени монаха Бертольда Шварца.
-en: 
+en: ‘The Monk Berthold Schwarz Hostel for Chemistry Students.’
 
 # говорит: Ипполит Матвеевич
 ru: — Неужели монаха?
-en: 
+en: ‘A monk? Really?’
 
 # крылатая фраза (кусок строки)
 ru: Ну, пошутил, пошутил. Имени Семашко.
-en: 
+en: All right, all right, I was joking. The Semashko Hostel.
 
 # говорит: Остап Бендер
 ru: — Ну, пошутил, пошутил. Имени Семашко.
-en: 
+en: ‘All right, all right, I was joking. The Semashko Hostel.’
 
 ru: Как и полагается рядовому студенческому общежитию в Москве, дом студентов-химиков давно уже был заселен людьми, имеющими к химии довольно отдаленное отношение.
-en: 
+en: As befits an ordinary student hostel in Moscow, the chemistry students’ house had long since been {taken over|занят, захвачен (take over — завладеть, занять)} by people whose connection with chemistry was rather remote.
 
 ru: Студенты расползлись.
-en: 
+en: The students had crawled away in all directions.
 
 ru: Часть из них окончила курс и разъехалась по назначениям, часть была исключена за академическую неуспешность.
-en: 
+en: Some of them had finished the course and gone off to their appointed posts; others had been expelled for unsatisfactory academic progress.
 
 ru: Именно эта часть, год от году возрастая, образовала в розовом домике нечто среднее между жилтовариществом и феодальным поселком.
-en: 
+en: It was this latter group, growing year by year, that had formed in the little pink house something {midway between|нечто среднее между} a housing association and a feudal settlement.
 
 ru: Тщетно пытались ряды новых студентов ворваться в общежитие.
-en: 
+en: In vain did the ranks of new students try to {break into|ворваться в (break into — вломиться, вторгнуться)} the hostel.
 
 ru: Экс-химики были необыкновенно изобретательны и отражали все атаки.
-en: 
+en: The {ex-chemists|экс-химики, бывшие студенты-химики} were extraordinarily inventive and {beat off|отражали (beat off — отбить, отразить)} every attack.
 
 ru: На домик махнули рукой.
-en: 
+en: The little house was {given up as a bad job|«на домик махнули рукой» (give up as a bad job — отступиться как от безнадёжного дела)}.
 
 ru: Он стал считаться диким и исчез со всех планов МУНИ.
-en: 
+en: It {came to be regarded|стал считаться (come to be — стать со временем)} as wild and vanished from all the plans of MUNI.
 
 ru: Его как будто бы и не было.
-en: 
+en: It was as though it did not exist.
 
 ru: А между тем он был и в нем жили люди.
-en: 
+en: And yet it did exist, and people lived in it.
 
 ru: Концессионеры поднялись по лестнице на второй этаж и свернули в совершенно темный коридор.
-en: 
+en: The concessionaires climbed the stairs to the {first floor|второй этаж (у британцев этажи считают от ground floor — первого этажа, так что второй — first floor)} and turned into a {pitch-dark|совершенно тёмный (pitch — смола, вар: «чёрный как смола»)} corridor.
 
 # заголовок записи в книжке
 ru: Совершенно темный коридор
-en: 
+en: The {pitch-dark|совершенно тёмный (pitch — смола, вар: «чёрный как смола»)} corridor
 
 # крылатая фраза (кусок строки)
 ru: Свет и воздух
-en: 
+en: Light and air
 
 # говорит: Остап Бендер
 ru: — Свет и воздух, — сказал Остап.
-en: 
+en: ‘Light and air,’ said Ostap.
 
 ru: Внезапно в темноте, у самого локтя Ипполита Матвеевича, кто-то засопел.
-en: 
+en: Suddenly, in the darkness, right at Ippolit Matveyevich’s elbow, someone began to snuffle.
 
 # говорит: Остап Бендер
 ru: — Не пугайтесь, — заметил Остап, — это не в коридоре. Это за стеной.
-en: 
+en: ‘Don’t be alarmed,’ remarked Ostap, ‘it isn’t in the corridor. It’s behind the wall.
 
 # крылатая фраза (кусок строки)
 ru: Фанера, как известно из физики, — лучший проводник звука.
-en: 
+en: ‘Plywood, as is well known from physics, is the best conductor of sound.’
 
 # говорит: Остап Бендер
 ru: Осторожнее! Держитесь за меня! Тут где-то должен быть несгораемый шкаф.
-en: 
+en: ‘Careful! {Hold on to|держитесь за (hold on to — держаться за)} me! There ought to be a fireproof safe somewhere here.’
 
 # выбор игрока
 ru: Шагнуть вперед, в темноту
-en: 
+en: Step forward into the darkness
 
 # выбор игрока
 ru: Ухватиться за Остапа и ждать
-en: 
+en: {Grab hold of|ухватиться за (grab hold of — схватиться за)} Ostap and wait
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич протянул было руку к Остапу, но схватил пустоту и шагнул вперед.
-en: 
+en: Ippolit Matveyevich {reached out|протянул руку (reach out — протянуть руку)} for Ostap, but clutched at empty air and stepped forward.
 
 # заголовок записи в книжке
 ru: Несгораемый шкаф
-en: 
+en: The fireproof safe
 
 ru: Крик, который сейчас же издал Воробьянинов, ударившись грудью об острый железный угол, показал, что шкаф действительно где-то тут.
-en: 
+en: The yell which Vorobyaninov {let out|издал (let out — выпустить; издать: о крике)} at once, as he struck his chest against a sharp iron corner, showed that the safe really was somewhere close by.
 
 # говорит: Остап Бендер
 ru: — Что, больно? — осведомился Остап. — Это еще ничего.
-en: 
+en: ‘What, does it hurt?’ inquired Ostap. ‘That’s nothing yet.
 
 # говорит: Остап Бендер
 ru: Это — физические мучения. Зато сколько здесь было моральных мучений — жутко вспомнить.
-en: 
+en: ‘These are physical torments. But the moral torments there have been here — it’s dreadful to remember.
 
 # заголовок записи в книжке
 ru: Скелет студента Иванопуло
-en: 
+en: The student Ivanopulo’s skeleton
 
 # говорит: Остап Бендер
 ru: Тут вот рядом стоял скелет, собственность студента Иванопуло.
-en: 
+en: ‘Right here, next to it, there used to stand a skeleton, the property of the student Ivanopulo.
 
 # говорит: Остап Бендер
 ru: Он купил его на Сухаревке, а держать в комнате боялся.
-en: 
+en: ‘He bought it at the Sukharevka, but was afraid to keep it in his room.
 
 # говорит: Остап Бендер
 ru: Так что посетители сперва ударялись о кассу, а потом на них падал скелет.
-en: 
+en: ‘So visitors would first bump into the safe, and then the skeleton would fall on them.
 
 # говорит: Остап Бендер
 ru: Беременные женщины были очень недовольны.
-en: 
+en: ‘Pregnant women were very displeased.’
 
 # заголовок записи в книжке
 ru: Пеналы
-en: 
+en: Pencil cases
 
 ru: По лестнице, шедшей винтом, компаньоны поднялись в мезонин.
-en: 
+en: By a spiral staircase the partners climbed up to the attic room.
 
 ru: Большая комната мезонина была разрезана фанерными перегородками на длинные ломти, в два аршина ширины каждый.
-en: 
+en: The big attic room had been {cut up|разрезана (cut up — разрезать на куски)} by plywood partitions into long slices, each two arshins wide.
 
 ru: Комнаты были похожи на пеналы, с тем только отличием, что, кроме карандашей и ручек, здесь были люди и примусы.
-en: 
+en: The rooms looked like pencil cases, with the sole difference that, besides pencils and pens, they contained people and Primus stoves.
 
 # выбор игрока
 ru: Спросить тихо
-en: 
+en: Ask quietly
 
 # выбор игрока
 ru: Постучать погромче
-en: 
+en: Knock louder
 
 # дописано для игры (не из романа)
 ru: Остап занес было кулак, чтобы постучать, но вспомнил о соседях.
-en: 
+en: Ostap raised his fist to knock, but remembered the neighbours.
 
 # говорит: Остап Бендер
 ru: — Ты дома, Коля? — тихо спросил Остап, остановившись у центральной двери.
-en: 
+en: ‘{Are you in|ты дома? (be in — быть дома)}, Kolya?’ Ostap asked quietly, stopping at the central door.
 
 # заголовок записи в книжке
 ru: Коля
-en: 
+en: Kolya
 
 # заголовок записи в книжке
 ru: Соседи по пеналам
-en: 
+en: The neighbours in the pencil cases
 
 ru: В ответ на это во всех пяти пеналах завозились и загалдели.
-en: 
+en: In response, all five pencil cases began to {stir|завозились (stir — шевелиться, ворочаться)} and clamour.
 
 # говорит: Коля
 ru: — Дома, — ответили за дверью.
-en: 
+en: ‘{I’m in|дома (be in — быть дома)},’ came the answer from behind the door.
 
 # говорит: Крайний пенал слева
 ru: — Опять к этому дураку гости спозаранку пришли! — зашептал женский голос из крайнего пенала слева.
-en: 
+en: ‘Visitors for that fool again, {at the crack of dawn|спозаранку (crack of dawn — самый рассвет)}!’ whispered a woman’s voice from the last pencil case on the left.
 
 # говорит: Пенал № 2
 ru: — Да дайте же человеку поспать! — буркнул пенал № 2.
-en: 
+en: ‘Oh, {do let|да дайте же (do перед повелительным наклонением — для усиления)} a man get some sleep!’ grumbled Pencil Case {No.|№ — номер} 2.
 
 ru: В третьем пенале радостно зашипели:
-en: 
+en: In the third pencil case there was a gleeful hissing:
 
 # говорит: Третий пенал
 ru: — К Кольке из милиции пришли. За вчерашнее стекло.
-en: 
+en: ‘The militia have come for Kolka. About yesterday’s window pane.’
 
 ru: В пятом пенале молчали.
-en: 
+en: In the fifth pencil case there was silence.
 
 # предмет для осмотра
 ru: Пятый пенал
-en: 
+en: The fifth pencil case
 
 # заголовок записи в книжке
 ru: Примус Зверевых
-en: 
+en: The Zverevs’ Primus
 
 ru: Там ржал примус и целовались.
-en: 
+en: In there a Primus was neighing and someone was kissing.
 
 # выбор игрока
 ru: Толкнуть дверь ногою
-en: 
+en: Push the door open with your foot
 
 # выбор игрока
 ru: Подождать, пока откроют
-en: 
+en: Wait for someone to open it
 
 # дописано для игры (не из романа)
 ru: Остап подождал. Дверь не открывалась.
-en: 
+en: Ostap waited. The door did not open.
 
 ru: Остап толкнул ногою дверь.
-en: 
+en: Ostap pushed the door open with his foot.
 
 ru: Все фанерное сооружение затряслось, и концессионеры проникли в Колькину щель.
-en: 
+en: The whole plywood structure shook, and the concessionaires penetrated into Kolka’s crevice.
 
 ru: Картина, представившаяся взору Остапа, при внешней своей невинности, была ужасна.
-en: 
+en: The scene that met Ostap’s eyes, {for all|при всей (for all — несмотря на)} its outward innocence, was terrible.
 
 # предмет для осмотра
 ru: Матрац
@@ -713,357 +713,357 @@ en: Mattress
 
 # заголовок записи в книжке
 ru: Матрац в красную полоску
-en: 
+en: The red-striped mattress
 
 ru: В комнате из мебели был только матрац в красную полоску, лежавший на четырех кирпичах.
-en: 
+en: The only furniture in the room was a red-striped mattress resting on four bricks.
 
 ru: Но не это обеспокоило Остапа.
-en: 
+en: But it was not this that troubled Ostap.
 
 ru: Колькина мебель была ему известна давно.
-en: 
+en: Kolka’s furniture had long been familiar to him.
 
 ru: Не удивил его и сам Колька, сидящий на матраце с ногами.
-en: 
+en: Nor was he surprised by Kolka himself, sitting on the mattress with his legs {tucked up|поджав ноги (tuck up — подобрать, подвернуть)}.
 
 # заголовок записи в книжке
 ru: Лиза Калачова
-en: 
+en: Liza Kalachova
 
 ru: Но рядом сидело такое небесное создание, что Остап сразу омрачился.
-en: 
+en: But beside him sat such a heavenly creature that Ostap at once {clouded over|омрачился (cloud over — затянуться тучами; помрачнеть)}.
 
 ru: Такие девушки никогда не бывают деловыми знакомыми — для этого у них слишком голубые глаза и чистая шея.
-en: 
+en: Girls like that are never business acquaintances — their eyes are too blue and their necks too clean for that.
 
 ru: Это любовницы или, еще хуже, это жены — и жены любимые.
-en: 
+en: They are mistresses or, worse still, wives — and beloved wives {at that|к тому же, вдобавок}.
 
 ru: И действительно, Коля называл создание Лизой, говорил ей «ты» и показывал ей рожки.
-en: 
+en: And {sure enough|и действительно; так и есть}, Kolya called the creature Liza, addressed her as {‘ty’|«ты» — в английском нет разницы между «ты» и «вы»: всем говорят you} and {made little horns at her|«показывал рожки» — шутливо выставлял два пальца рожками, как в детской игре «идёт коза рогатая»}.
 
 # выбор игрока
 ru: Снять касторовую шляпу
-en: 
+en: Take off your {beaver hat|«касторовая шляпа» — из тонкого фетра (лат. castor — «бобр»)}
 
 # выбор игрока
 ru: Остаться в шляпе
-en: 
+en: {Keep your hat on|остаться в шляпе (keep on — не снимать)}
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич подумал было, что в пенале можно и в шляпе. Но воспитание взяло свое.
-en: 
+en: Ippolit Matveyevich thought for a moment that in a pencil case one might {keep one’s hat on|остаться в шляпе (keep on — не снимать)}. But his upbringing {got the better of him|взяло своё (get the better of — одолеть, взять верх)}.
 
 ru: Ипполит Матвеевич снял свою касторовую шляпу.
-en: 
+en: Ippolit Matveyevich took off his {beaver hat|«касторовая шляпа» — из тонкого фетра (лат. castor — «бобр»)}.
 
 ru: Остап вызвал Колю в коридор.
-en: 
+en: Ostap called Kolya out into the corridor.
 
 ru: Там они долго шептались.
-en: 
+en: There they whispered together for a long time.
 
 # выбор игрока
 ru: — Прекрасное утро, сударыня
-en: 
+en: ‘A beautiful morning, madam’
 
 # выбор игрока
 ru: Молча поклониться
-en: 
+en: Bow in silence
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было ограничиться поклоном, но сударыня смотрела так приветливо.
-en: 
+en: Ippolit Matveyevich meant to confine himself to a bow, but the lady was looking at him so kindly.
 
 # говорит: Ипполит Матвеевич
 ru: — Прекрасное утро, сударыня, — сказал Ипполит Матвеевич.
-en: 
+en: ‘A beautiful morning, madam,’ said Ippolit Matveyevich.
 
 ru: Голубоглазая сударыня засмеялась и без всякой видимой связи с замечанием Ипполита Матвеевича заговорила о том, какие дураки живут в соседнем пенале.
-en: 
+en: The blue-eyed lady laughed and, without any visible connection with Ippolit Matveyevich’s remark, began to talk about what fools lived in the next pencil case.
 
 # говорит: Лиза
 ru: — Они нарочно заводят примус, чтобы не было слышно, как они целуются.
-en: 
+en: ‘They light their Primus on purpose, so that nobody can hear them kissing.
 
 # говорит: Лиза
 ru: Но вы поймите, это же глупо. Мы все слышим.
-en: 
+en: ‘But you must see how silly it is. We hear everything.
 
 # говорит: Лиза
 ru: Вот они действительно ничего уже не слышат из-за своего примуса.
-en: 
+en: ‘It’s they who really can’t hear a thing any more, because of their Primus.
 
 # говорит: Лиза
 ru: Хотите, я вам сейчас покажу? Слушайте!
-en: 
+en: ‘Would you like me to show you right now? Listen!’
 
 ru: И Колина жена, постигшая все тайны примуса, громко сказала:
-en: 
+en: And Kolya’s wife, who had fathomed all the secrets of the Primus, said loudly:
 
 # крылатая фраза (кусок строки)
 ru: Зверевы дураки!
-en: 
+en: The Zverevs are fools!
 
 # говорит: Лиза
 ru: — Зверевы дураки!
-en: 
+en: ‘The Zverevs are fools!’
 
 ru: За стеной слышалось адское пение примуса и звуки поцелуев.
-en: 
+en: From behind the wall came the infernal singing of the Primus and the sound of kisses.
 
 # говорит: Лиза
 ru: — Видите? Они ничего не слышат. Зверевы дураки, болваны и психопаты. Видите!..
-en: 
+en: ‘You see? They can’t hear a thing. The Zverevs are fools, blockheads and psychopaths. You see!…’
 
 # выбор игрока
 ru: Поддакнуть
-en: 
+en: Agree
 
 # выбор игрока
 ru: Вступиться за соседей
-en: 
+en: {Stand up for|вступиться за (stand up for — заступиться за)} the neighbours
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было вступиться за соседей, но только кивнул.
-en: 
+en: Ippolit Matveyevich meant to {stand up for|вступиться за (stand up for — заступиться за)} the neighbours, but only nodded.
 
 # говорит: Ипполит Матвеевич
 ru: — Да, — сказал Ипполит Матвеевич.
-en: 
+en: ‘Yes,’ said Ippolit Matveyevich.
 
 # заголовок записи в книжке
 ru: Вегетарианская столовая
-en: 
+en: The vegetarian canteen
 
 # говорит: Лиза
 ru: — А мы примуса не держим. Зачем? Мы ходим обедать в вегетарианскую столовую, хотя я против вегетарианской столовой.
-en: 
+en: ‘We don’t keep a Primus. What for? We go to the vegetarian canteen for lunch, although I’m against the vegetarian canteen.
 
 # говорит: Лиза
 ru: Но когда мы с Колей поженились, он мечтал о том, как мы вместе будем ходить в вегетарианку. Ну вот мы и ходим.
-en: 
+en: ‘But when Kolya and I got married, he dreamed of how we would go to {the vegetarian|«вегетарианка» — разговорное: вегетарианская столовая} together. So now we go.
 
 # крылатая фраза (кусок строки)
 ru: А там котлеты из лапши.
-en: 
+en: And there they give you noodle cutlets.
 
 # говорит: Лиза
 ru: Я очень люблю мясо. А там котлеты из лапши.
-en: 
+en: ‘I’m very fond of meat. And there they give you noodle cutlets.
 
 # говорит: Лиза
 ru: Только вы, пожалуйста, ничего не говорите Коле…
-en: 
+en: ‘Only please don’t say anything to Kolya…’
 
 ru: В это время вернулся Коля с Остапом.
-en: 
+en: At that moment Kolya came back with Ostap.
 
 # выбор игрока
 ru: Не настаивать: идти к Пантелею
-en: 
+en: Don’t insist: go to Pantelei’s
 
 # выбор игрока
 ru: Упросить Колю пустить хоть на пол
-en: 
+en: Beg Kolya to let you sleep at least on the floor
 
 # дописано для игры (не из романа)
 ru: Остап покосился на голубоглазую сударыню и настаивать не стал.
-en: 
+en: Ostap glanced sideways at the blue-eyed lady and did not insist.
 
 # говорит: Остап Бендер
 ru: — Ну что ж, раз у тебя решительно нельзя остановиться, мы пойдем к Пантелею.
-en: 
+en: ‘Well then, since it’s absolutely impossible to stay at your place, we’ll go to Pantelei’s.’
 
 # говорит: Коля
 ru: — Верно, ребята! — закричал Коля. — Идите к Иванопуло. Это свой парень.
-en: 
+en: ‘{Right you are|верно, правильно (разг.)}, lads!’ shouted Kolya. ‘Go to Ivanopulo’s. He’s {one of us|свой парень}.’
 
 # говорит: Лиза
 ru: — Приходите к нам в гости, — сказала Колина жена, — мы с мужем будем очень рады.
-en: 
+en: ‘Do come and visit us,’ said Kolya’s wife, ‘my husband and I will be very glad.’
 
 # говорит: Крайний пенал слева
 ru: — Опять в гости зовут! — возмутились в крайнем пенале слева. — Мало им гостей!
-en: 
+en: ‘Inviting visitors again!’ someone in the last pencil case on the left said indignantly. ‘As if they hadn’t got enough visitors!’
 
 # говорит: Лиза
 ru: — А вы — дураки, болваны и психопаты, не ваше дело! — сказала Колина жена, не повышая голоса.
-en: 
+en: ‘And you are fools, blockheads and psychopaths — it’s {none of your business|не ваше дело}!’ said Kolya’s wife, without raising her voice.
 
 # говорит: Крайний пенал слева
 ru: — Ты слышишь, Иван Андреевич, — заволновались в крайнем пенале, — твою жену оскорбляют, а ты молчишь.
-en: 
+en: ‘Do you hear, Ivan Andreyevich,’ someone fretted in the last pencil case, ‘your wife is being insulted, and you say nothing.’
 
 ru: Подали свой голос невидимые комментаторы и из других пеналов.
-en: 
+en: Invisible commentators in the other pencil cases {chimed in|подали голос (chime in — вступить в разговор)} too.
 
 ru: Словесная перепалка разрасталась.
-en: 
+en: The {slanging match|словесная перепалка, перебранка (to slang — брит. разг. «ругать, поносить»)} was spreading.
 
 # выбор игрока
 ru: Уйти вниз, к Иванопуло
-en: 
+en: Go downstairs to Ivanopulo’s
 
 # выбор игрока
 ru: Послушать перепалку
-en: 
+en: Listen to the {slanging match|словесная перепалка, перебранка (to slang — брит. разг. «ругать, поносить»)}
 
 # дописано для игры (не из романа)
 ru: Компаньоны послушали перепалку еще с минуту.
-en: 
+en: The partners listened to the {slanging match|словесная перепалка, перебранка (to slang — брит. разг. «ругать, поносить»)} for another minute or so.
 
 ru: Компаньоны ушли вниз, к Иванопуло.
-en: 
+en: The partners went downstairs to Ivanopulo’s.
 
 # заголовок записи в книжке
 ru: Комната студента Иванопуло
-en: 
+en: The student Ivanopulo’s room
 
 ru: Студента не было дома.
-en: 
+en: The student was not at home.
 
 # выбор игрока
 ru: Зажечь спичку
-en: 
+en: {Strike a match|зажечь спичку (strike a match — чиркнуть спичкой)}
 
 # выбор игрока
 ru: Шарить по двери в темноте
-en: 
+en: Fumble over the door in the dark
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич пошарил было по двери в темноте, но ничего не нащупал.
-en: 
+en: Ippolit Matveyevich fumbled over the door in the dark, but could feel nothing.
 
 ru: Ипполит Матвеевич зажег спичку.
-en: 
+en: Ippolit Matveyevich {struck a match|зажёг спичку (strike a match — чиркнуть спичкой)}.
 
 # предмет для осмотра
 ru: Записка на двери
-en: 
+en: The note on the door
 
 ru: На дверях висела записка: «Буду не раньше 9 ч. Пантелей».
-en: 
+en: On the door hung a note: ‘Back not before 9 o’clock. Pantelei.’
 
 # говорит: Остап Бендер
 ru: — Не беда, — сказал Остап, — я знаю, где ключ.
-en: 
+en: ‘{No matter|не беда; неважно},’ said Ostap, ‘I know where the key is.’
 
 # выбор игрока
 ru: Достать ключ из-под кассы
-en: 
+en: Get the key from under the safe
 
 # выбор игрока
 ru: Ждать Пантелея до девяти
-en: 
+en: Wait for Pantelei till nine
 
 # дописано для игры (не из романа)
 ru: Ждать до девяти Остап не собирался.
-en: 
+en: Ostap had no intention of waiting till nine.
 
 ru: Он пошарил под несгораемой кассой, достал ключ и открыл дверь.
-en: 
+en: He {felt about|пошарил (feel about — шарить, нащупывать)} under the fireproof safe, took out the key and opened the door.
 
 ru: Комната студента Иванопуло была точно такого же размера, как и Колина, но зато угловая.
-en: 
+en: The student Ivanopulo’s room was exactly the same size as Kolya’s, but it had the advantage of being a corner room.
 
 # предмет для осмотра
 ru: Каменная стена
-en: 
+en: The stone wall
 
 ru: Одна стена ее была каменная, чем студент очень гордился.
-en: 
+en: One of its walls was made of stone, a thing the student was very proud of.
 
 ru: Ипполит Матвеевич с огорчением заметил, что у студента не было даже матраца.
-en: 
+en: Ippolit Matveyevich noted with dismay that the student did not even have a mattress.
 
 # выбор игрока
 ru: — Отлично устроимся
-en: 
+en: ‘We’ll {settle in|устроимся (settle in — обжиться, устроиться на новом месте)} splendidly’
 
 # выбор игрока
 ru: Не мешкая — в музей
-en: 
+en: Off to the museum {without delay|не мешкая}
 
 # дописано для игры (не из романа)
 ru: Остап поглядел на измученного предводителя: музей подождет.
-en: 
+en: Ostap looked at the exhausted Marshal: the museum could wait.
 
 # крылатая фраза (кусок строки)
 ru: Отлично устроимся, приличная кубатура для Москвы.
-en: 
+en: We’ll {settle in|устроимся (settle in — обжиться, устроиться на новом месте)} splendidly — a decent {cubic capacity|«кубатура» — объём жилья в кубических метрах} for Moscow.
 
 # говорит: Остап Бендер
 ru: — Отлично устроимся, — сказал Остап, — приличная кубатура для Москвы.
-en: 
+en: ‘We’ll {settle in|устроимся (settle in — обжиться, устроиться на новом месте)} splendidly,’ said Ostap, ‘a decent {cubic capacity|«кубатура» — объём жилья в кубических метрах} for Moscow.
 
 # говорит: Остап Бендер
 ru: Если мы уляжемся все втроем на полу, то даже останется немного места.
-en: 
+en: ‘If all three of us lie down on the floor, there will even be a little {room to spare|лишнее место (room — и «комната», и «место»; to spare — в запасе)}.
 
 # говорит: Остап Бендер
 ru: А Пантелей — сукин сын! Куда он девал матрац, интересно знать?
-en: 
+en: ‘But Pantelei is a {swine|«сукин сын» (swine — свинья; бран. «свинья, негодяй»)}! Where has he put the mattress, I’d like to know?’
 
 # предмет для осмотра
 ru: Окно в переулок
-en: 
+en: The window onto the lane
 
 # заголовок записи в книжке
 ru: Посольство крохотной державы
-en: 
+en: The embassy of a {tiny power|крохотная держава (power — и «сила», и «держава»)}
 
 ru: Окно выходило в переулок.
-en: 
+en: The window looked out onto the lane.
 
 ru: Там ходил милиционер.
-en: 
+en: A militiaman was walking up and down there.
 
 ru: Напротив, в домике, построенном на манер готической башни, помещалось посольство крохотной державы.
-en: 
+en: Opposite, in a little house built in the manner of a Gothic tower, was housed the embassy of a {tiny power|крохотной державы (power — и «сила», и «держава»)}.
 
 ru: За железной решеткой играли в теннис.
-en: 
+en: Behind iron railings people were playing tennis.
 
 ru: Летал белый мячик.
-en: 
+en: A little white ball flew {to and fro|туда-сюда (to and fro — взад и вперёд)}.
 
 ru: Слышались короткие возгласы.
-en: 
+en: Short cries could be heard.
 
 # крылатая фраза (кусок строки)
 ru: Аут, класс игры невысокий.
-en: 
+en: {Out|«аут»: мяч за линией (в теннисе)} — not a very high {standard of play|класс игры (play — и гл. «играть», и сущ. «игра»)}.
 
 # говорит: Остап Бендер
 ru: — Аут, — сказал Остап, — класс игры невысокий. Однако давайте отдыхать.
-en: 
+en: ‘{Out|«аут»: мяч за линией (в теннисе)},’ said Ostap, ‘not a very high {standard of play|класс игры (play — и гл. «играть», и сущ. «игра»)}. However, let’s get some rest.’
 
 # выбор игрока
 ru: Разостлать газеты
-en: 
+en: {Spread out|разостлать (spread out — расстилать)} the newspapers
 
 # выбор игрока
 ru: Поискать матрац по пеналам
-en: 
+en: Look for a mattress in the pencil cases
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич заикнулся было о матраце, но Остап уже стелил газеты.
-en: 
+en: Ippolit Matveyevich {ventured a word|заикнулся (venture — осмелиться, рискнуть)} about a mattress, but Ostap was already spreading out the newspapers.
 
 ru: Концессионеры разостлали на полу газеты.
-en: 
+en: The concessionaires {spread|разостлали (spread — и «распространять», и «расстилать»)} newspapers on the floor.
 
 # предмет для осмотра · заголовок записи в книжке
 ru: Подушка-думка
 en: {Little cushion|«подушка-думка» — маленькая подушечка, которую кладут под щёку}
 
 ru: Ипполит Матвеевич вынул подушку-думку, которую возил с собой.
-en: 
+en: Ippolit Matveyevich took out the {little cushion|«подушка-думка» — маленькая подушечка, которую кладут под щёку} that he carried about with him.
 
 ru: Остап повалился на телеграммы и заснул.
-en: 
+en: Ostap {flopped down|повалился (flop down — плюхнуться)} on the telegrams and fell asleep.
 
 ru: Ипполит Матвеевич спал уже давно.
-en: 
+en: Ippolit Matveyevich had long been asleep.
