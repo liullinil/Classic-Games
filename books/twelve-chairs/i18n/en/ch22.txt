@@ -1008,7 +1008,7 @@ ru: Остап хотел было спросить напрямик, но с д
 en: Ostap was about to ask straight out, but with little ladies straight out {never works|не выходит, не срабатывает (work — работать; срабатывать)}.
 
 ru: Перемежая свои расспросы цветистой восточной лестью, Остап узнал о событиях, происшедших вчера в Эллочкиной жизни.
-en: Interspersing his questions with flowery oriental flattery, Ostap learned of the events that {had taken place|произошли (take place — происходить)} in Ellochka’s life the day before.
+en: Interspersing his questions with flowery oriental flattery, Ostap learnt of the events that {had taken place|произошли (take place — происходить)} in Ellochka’s life the day before.
 
 # выбор: мысль
 ru: «Новое дело…»
