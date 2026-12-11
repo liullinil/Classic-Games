@@ -194,7 +194,7 @@ ru: Звуковое оформление
 en: Sound Effects
 
 ru: За кулисами ночевали Галкин, Палкин, Малкин, Чалкин и Залкинд, марочная диета которых не позволяла им жить в гостинице.
-en: Behind the scenes slept Galkin, Palkin, Malkin, Chalkin and Zalkind, whose {vintage diet|«марочная диета» — стол из «марочных», то есть выдержанных и дорогих, вин} did not allow them to live in a hotel.
+en: Behind the scenes slept Galkin, Palkin, Malkin, Chalkin and Zalkind, whose {vintage diet|«марочная диета» — стол из «марочных», то есть выдержанных и дорогих, вин} did not allow them to stay at a hotel.
 
 # заголовок записи в книжке
 ru: Место дуэли Лермонтова
