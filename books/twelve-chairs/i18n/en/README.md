@@ -86,6 +86,9 @@
 20. **Нужного значения нет в общем словаре** (butt — «обух», dim — «несмышлёный», Pop — «папаша») — разметка
    в строке; общую запись не трогать (её расширит редактор, если значение частое). Если третья форма совпадает
    с инфинитивом (overcome, come), достаточно разбора `[гл., 3-я ф.; инф.]`.
+21. **Просторечие** (сторож в главе XL: «ходют тут», «нету», «эти коробочки») — неправильной английской
+   грамматикой: They comes round here, ain’t, them little boxes; в подсказке сказано, что это просторечие
+   и как было бы правильно. Детский выговор — так же («Давай денги!» → Gimme monee!).
 
 ### Передача имён
 
@@ -463,6 +466,15 @@ the Volga, the Caucasus, the Crimea, Sevastopol, Yalta, Nizhny Novgorod, Staling
 | Военно-Грузинская дорога; Кавказский хребет; станция Ларс; духан; «Цветник» | the Georgian Military Road; the Caucasus Range; Lars Station; dukhan; the ‘Flower Garden’ |
 | Закавтопромторг; «Трек»; железнодорожный заяц | Transcaucasian Motor Trade; the ‘Trek’; fare-dodger |
 | любительская колбаса; концессионная колбаса; клюка | amateur sausage; the concession sausage; stick |
+| Кайшаурская долина; Пасанаур; Мцхет; гора Давида; проспект Шота Руставели | the Kaishaur Valley; Passanaur; Mtskhet; Mount David; Rustaveli Avenue |
+| сакля; аул; арба; наурская лезгинка; чурек | saklya; aul; arba; the Naur lezginka; churek |
+| ЗАГЭС; Тифлисский кооператив; «Крымкурсо» | ZAGES; the Tiflis Cooperative; ‘Krymkurso’ |
+| старшой; «шляпа» (о растяпе); бутафорская; полукресла | gaffer; duffer; props room; half-armchairs |
+| удар в девять баллов; пятаки; «яблоки» (пятна масти) | nine-point shock; five-kopeck pieces; dapples (dapple-grey) |
+| «вскрытие» стула; «Здравствуйте!» (возглас досады) | post-mortem; ‘Well, how do you do!’ |
+| Авдотьев (гл. XXIV) / Авдотьин (гл. XXXIX — так у авторов) | Avdotyev / Avdotyin — как в подлиннике |
+| Кисуля; солдатик, старичок (обращения) | Kisulya; soldier boy, old fellow |
+| «…и ноль ноль копеек» | and nought nought kopecks |
 | № (номер) | всегда разметкой: `{No.|№ — номер}` (иначе no получит подсказку «нет») |
 
 Новое сквозное слово, которого нет в таблице, — как решил, так и пиши одинаково по всей главе и упомяни в отчёте.
