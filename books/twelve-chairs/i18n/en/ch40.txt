@@ -21,7 +21,7 @@ ru: Лунный жилет
 en: Lunar waistcoat
 
 ru: Ипполит Матвеевич без пиджака, в лунном жилете, осыпанном мелкой серебряной звездой, хлопотал в комнате Иванопуло.
-en: Ippolit Matveyevich, without his jacket, in his lunar waistcoat sprinkled with small silver stars, was {bustling about|хлопотал (bustle about — суетиться, хлопотать)} in Ivanopulo’s room.
+en: Ippolit Matveyevich, without his jacket, in his lunar waistcoat strewn with small silver stars, was {bustling about|хлопотал (bustle about — суетиться, хлопотать)} in Ivanopulo’s room.
 
 # заголовок записи в книжке
 ru: Комната Иванопуло
@@ -38,7 +38,7 @@ ru: Великий комбинатор получил большой заказ
 en: The great schemer had {landed|получил, заполучил (land — здесь: добыть, «вытащить на берег», как рыбу)} a large order {in the artistic line|«по художественной части» — по части художественных работ (line — здесь: род занятий)}: the manufacture of address plates for housing associations.
 
 ru: Исполнение табличек по трафарету Остап возложил на Воробьянинова,
-en: The stencilling of the plates Ostap had {entrusted to|возложил на (entrust to — поручить, доверить кому-то)} Vorobyaninov,
+en: Ostap had {entrusted|возложил (entrust to — поручить, доверить кому-то)} the stencilling of the plates to Vorobyaninov,
 
 # заголовок записи в книжке
 ru: Последний стул
@@ -198,7 +198,7 @@ en: Wait in silence for what he has to say
 
 # дописано для игры (не из романа)
 ru: Ипполит Матвеевич хотел было дождаться, пока Остап скажет сам, но не утерпел.
-en: Ippolit Matveyevich meant to wait until Ostap told him himself, but he could not {contain himself|не утерпел (contain oneself — сдержаться)}.
+en: Ippolit Matveyevich meant to wait until Ostap said it himself, but he could not {contain himself|не утерпел (contain oneself — сдержаться)}.
 
 # крылатая фраза (кусок строки)
 ru: — Есть? — выдохнул он.
@@ -350,11 +350,11 @@ en: Ostap {went up to|подошёл к (go up to — подойти)} a window 
 
 # крылатая фраза (кусок строки)
 ru: Мы легко и нежно попадем в клуб в любой час сегодняшней ночи.
-en: We shall get into the club easily and gently at any hour of the night.
+en: We shall get into the club easily and gently at any hour tonight.
 
 # говорит: Остап Бендер
 ru: — Через это окошечко, — сказал он, — мы легко и нежно попадем в клуб в любой час сегодняшней ночи.
-en: ‘Through this little window,’ he said, ‘we shall get into the club easily and gently at any hour of the night.
+en: ‘Through this little window,’ he said, ‘we shall get into the club easily and gently at any hour tonight.
 
 # говорит: Остап Бендер
 ru: Запомните, Киса, — третье окно от парадного подъезда.
@@ -682,7 +682,7 @@ ru: и очутился в коридоре.
 en: and {found himself|очутился (find oneself — оказаться, очутиться)} in the corridor.
 
 ru: Здесь было тихо и сонно.
-en: Here it was quiet and drowsy.
+en: It was quiet and drowsy here.
 
 ru: Как видно, все уже улеглись.
 en: Evidently everyone had already gone to bed.
@@ -907,10 +907,10 @@ en: Nobody was chasing him.
 
 # крылатая фраза (кусок строки)
 ru: Гроссмейстер О. Бендер спал вечным сном
-en: Grandmaster {O.|О. — инициал: Остап} Bender was sleeping the sleep of eternity
+en: Grandmaster {O.|О. — инициал: Остап} Bender was sleeping the eternal sleep
 
 ru: Гроссмейстер О. Бендер спал вечным сном в розовом особняке на Сивцевом Вражке.
-en: Grandmaster {O.|О. — инициал: Остап} Bender was sleeping the sleep of eternity in the pink mansion in Sivtsev Vrazhek.
+en: Grandmaster {O.|О. — инициал: Остап} Bender was sleeping the eternal sleep in the pink mansion in Sivtsev Vrazhek.
 
 ru: Ипполит Матвеевич сел на пол, обхватил стул своими жилистыми ногами
 en: Ippolit Matveyevich sat down on the floor, clasped the chair between his sinewy legs
@@ -959,7 +959,7 @@ ru: Ипполит Матвеевич зажмурился было, оттяг�
 en: Ippolit Matveyevich {screwed up his eyes|зажмурился (screw up one’s eyes — зажмуриться, сощуриться)}, {putting off|оттягивая (put off — откладывать, оттягивать)} the happy moment, but his hands were already reaching for the upholstery {of their own accord|сами собой, по своей воле}.
 
 ru: И, желая поскорее увидеть, что будет «там», Ипполит Матвеевич сдернул со стула ситец и рогожку.
-en: And, eager to see as soon as possible what there would be ‘there’, Ippolit Matveyevich ripped the chintz and the sacking off the chair.
+en: And, eager to see as soon as possible what awaited him ‘there’, Ippolit Matveyevich ripped the chintz and the sacking off the chair.
 
 # предмет для осмотра
 ru: Что в стуле
@@ -976,7 +976,7 @@ ru: Но больше ничего в стуле не содержалось.
 en: But the chair contained nothing else.
 
 ru: Ипполит Матвеевич машинально разворошил обивку и целых полчаса просидел, не выпуская стула из цепких ног и тупо повторяя:
-en: Ippolit Matveyevich mechanically {raked through|разворошил (rake through — переворошить, перерыть)} the upholstery and sat for a whole half an hour, not letting the chair out of his clinging legs and dully repeating:
+en: Ippolit Matveyevich mechanically {raked through|разворошил (rake through — переворошить, перерыть)} the upholstery and sat there for a whole half hour, not releasing the chair from the grip of his clinging legs and dully repeating:
 
 # крылатая фраза (кусок строки)
 ru: Этого не может быть!
@@ -1108,7 +1108,7 @@ en: The club of the {First Traction Section|«первый участок слу
 
 # говорит: Сторож клуба
 ru: Ну, и вот, был здесь постоянно клуб, известно какой, первого участка службы тяги.
-en: ‘Well, it’s like this: there {used to be|раньше был (used to + инф. — «бывало, раньше»)} a club here — you know the sort — the club of the {First Traction Section|«первый участок службы тяги» — подразделение железной дороги, ведавшее паровозами (traction — тяга)}.
+en: ‘Well, it’s like this: there was always a club here — you know the sort — the club of the {First Traction Section|«первый участок службы тяги» — подразделение железной дороги, ведавшее паровозами (traction — тяга)}.
 
 # говорит: Сторож клуба
 ru: Я его и сторожил. Негодящий был клуб…
@@ -1136,7 +1136,7 @@ en: ‘For five years they asked for credit for a new club, but I don’t know {
 
 # говорит: Сторож клуба
 ru: Только весною товарищ Красильников стул для сцены купил, стул хороший, мягкий…
-en: ‘Only, in the spring Comrade Krasilnikov bought a chair for the stage, a good chair, a soft one…’
+en: ‘Only this spring Comrade Krasilnikov bought a chair for the stage, a good chair, a soft one…’
 
 ru: Ипполит Матвеевич, налегая всем корпусом на сторожа, слушал.
 en: Ippolit Matveyevich listened, leaning his whole weight on the watchman.
@@ -1255,10 +1255,10 @@ en: Here it was! All of it, here!
 
 # крылатая фраза (кусок строки)
 ru: Все сто пятьдесят тысяч рублей ноль ноль копеек
-en: All one hundred and fifty thousand roubles, nought nought kopecks
+en: All one hundred and fifty thousand roubles and nought nought kopecks
 
 ru: Все сто пятьдесят тысяч рублей ноль ноль копеек, как любил говорить Остап-Сулейман-Берта-Мария Бендер.
-en: All one hundred and fifty thousand roubles, nought nought kopecks, as Ostap-Suleiman-Berta-Maria Bender had been fond of saying.
+en: All one hundred and fifty thousand roubles and nought nought kopecks, as Ostap-Suleiman-Berta-Maria Bender had been fond of saying.
 
 ru: Брильянты превратились в сплошные фасадные стекла и железобетонные перекрытия,
 en: The diamonds {had turned into|превратились в (turn into — превращаться в)} unbroken sheets of facade glass and {reinforced concrete floors|железобетонные перекрытия (floor — и пол, и перекрытие между этажами)},
