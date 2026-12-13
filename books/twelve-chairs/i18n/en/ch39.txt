@@ -48,7 +48,7 @@ ru: — Давай денги! Денги давай!
 en: ‘{Gimme monee|«давай денги» — дети говорят с акцентом: «денги» вместо «деньги» (gimme — разг. give me)}! {Monee gimme|«денги давай!»}!’
 
 ru: Пассажиры швыряли пятаки и возносились к Крестовому перевалу.
-en: The passengers flung five-kopeck pieces and soared up towards the Cross Pass.
+en: The passengers flung {five-kopeck pieces|пятаки — монеты по пять копеек} and soared up towards the {Cross Pass|Крестовый перевал — высшая точка Военно-Грузинской дороги}.
 
 # выбор игрока
 ru: Заняться альпийским нищенством
@@ -173,10 +173,10 @@ ru: Четвертый день пути
 en: The fourth day of the journey
 
 ru: На четвертый день они спустились по зигзагам шоссе в Кайшаурскую долину.
-en: On the fourth day they descended the zigzags of the highway into the Kaishaur Valley.
+en: On the fourth day they descended the zigzags of the road into the Kaishaur Valley.
 
 ru: Тут было жаркое солнце, и кости компаньонов, порядком промерзшие на Крестовом перевале, быстро отогрелись.
-en: Here the sun was hot, and the partners’ bones, {chilled to the marrow|«порядком промёрзшие» (to the marrow — до мозга костей)} on the Cross Pass, quickly {thawed out|отогрелись (thaw out — оттаять)}.
+en: Here the sun was hot, and the partners’ bones, {chilled to the marrow|«порядком промёрзшие» (to the marrow — до мозга костей)} on the {Cross Pass|Крестовый перевал — высшая точка Военно-Грузинской дороги}, quickly {thawed out|отогрелись (thaw out — оттаять)}.
 
 ru: Дарьяльские скалы, мрак и холод перевала сменились зеленью и домовитостью глубочайшей долины.
 en: The Daryal crags and the gloom and cold of the pass {gave way to|сменились (give way to — уступить место)} the greenery and homeliness of the deepest of valleys.
@@ -239,7 +239,7 @@ ru: Три автомобиля
 en: Three motor cars
 
 ru: Впрочем, скоро отдых был нарушен визгом автомобильных сирен, шорохом новых покрышек по кремневому шоссе и радостными возгласами.
-en: {Before long|вскоре}, however, their rest was disturbed by the squeal of motor hooters, the swish of new tyres on the flinty highway and joyful exclamations.
+en: {Before long|вскоре}, however, their rest was disturbed by the squeal of motor hooters, the swish of new tyres on the flinty road and joyful exclamations.
 
 ru: Друзья выглянули.
 en: The friends peeped out.
@@ -358,7 +358,7 @@ en: Soft springs. Europe!
 
 # говорит: Персицкий
 ru: Машинки, как видите, свои, подчеркиваю — свои, коллективные. Прямое сообщение Москва — Тифлис. Бензину уходит на грош. Удобство и быстрота передвижения. Мягкие рессоры. Европа!
-en: ‘The little cars, as you see, are our own — I stress, our own, collectively owned. A direct service, Moscow — Tiflis. Petrol costs us a farthing. Comfort and speed of travel. Soft springs. Europe!’
+en: ‘The little cars, as you see, are our own — {I stress|подчёркиваю}, our own, {collectively owned|«коллективные» — в общей собственности}. A direct service, Moscow — Tiflis. Petrol costs us a farthing. Comfort and speed of travel. Soft springs. Europe!’
 
 # говорит: Остап Бендер
 ru: — Откуда у вас все это? — завистливо спросил Остап. — Сто тысяч выиграли?
@@ -478,7 +478,7 @@ en: ‘Did you see all that glitter?’ Ostap asked Ippolit Matveyevich.
 
 # говорит: Ипполит Матвеевич
 ru: — Закавтопромторг или частное общество «Мотор»? — деловито осведомился Воробьянинов, который за несколько дней пути отлично познакомился со всеми видами автотранспорта на дороге. — Я хотел было подойти к ним потанцевать.
-en: ‘{Transcaucasian Motor Trade|«Закавтопромторг» — сокращённое название закавказской государственной конторы, торговавшей автомобилями} or the private “Motor” company?’ Vorobyaninov enquired in a businesslike way; in the few days of the journey he had become thoroughly acquainted with every kind of motor transport on the road. ‘I was going to go up and dance for them.’
+en: ‘{Transcaucasian Motor Trade|«Закавтопромторг» — советское сокращение: закавказская автомобильная промышленность и торговля} or the private “Motor” company?’ Vorobyaninov enquired in a businesslike way; in the few days of the journey he had become thoroughly acquainted with every kind of motor transport on the road. ‘I was going to go up and dance for them.’
 
 # говорит: Остап Бендер
 ru: — Вы скоро совсем отупеете, мой бедный друг. Какой же это Закавтопромторг? Эти люди, слышите, Киса, вы-и-гра-ли пятьдесят тысяч рублей!
@@ -688,7 +688,7 @@ ru: Вино, зелень и сыр
 en: Wine, herbs and cheese
 
 ru: По приказу опытного Кислярского были поданы вино, зелень и соленый грузинский сыр.
-en: At the order of the experienced Kislyarsky, wine, herbs and salty Georgian cheese were served.
+en: On the orders of the experienced Kislyarsky, wine, herbs and salty Georgian cheese were served.
 
 # говорит: Остап Бендер
 ru: — И поесть чего-нибудь, — сказал Остап. — Если бы вы знали, дорогой господин Кислярский, что нам пришлось перенести сегодня с Ипполитом Матвеевичем, вы бы подивились нашему мужеству.
@@ -1042,7 +1042,7 @@ ru: Свинья
 en: The pig
 
 ru: Большой подъемный кран опустил к его ногам свинью в черных яблочках.
-en: A big crane lowered at his feet a pig with little black {dapples|«яблочки» — круглые пятнышки, как у коня серого в яблоках}.
+en: A big crane lowered a pig with little black {dapples|«яблочки» — круглые пятнышки, как у коня серого в яблоках} at his feet.
 
 # заголовок записи в книжке
 ru: Дворник Тихон
@@ -1186,7 +1186,7 @@ ru: От жары не было спасенья.
 en: There was no escape from the heat.
 
 ru: Казалось, что Ялта сейчас вот растает и стечет в море.
-en: It seemed that Yalta was about to melt any minute and trickle away into the sea.
+en: It seemed that Yalta would melt any minute now and trickle away into the sea.
 
 # подпись места
 ru: Летний театр
@@ -1467,7 +1467,7 @@ en: ‘What’s all this? Mutiny on board? {Hand over|отдайте (hand over 
 
 # говорит: Ипполит Матвеевич
 ru: — Это мой стул! — заклекотал Воробьянинов, перекрывая стон, плач и треск, несшиеся отовсюду.
-en: ‘It’s my chair!’ screeched Vorobyaninov, {drowning out|перекрывая (drown out — заглушить)} the groans, the weeping and the crashing that came from all sides.
+en: ‘It’s my chair!’ screeched Vorobyaninov, {drowning out|перекрывая (drown out — заглушить)} the groans, the weeping and the {crashing|треск, грохот} that came from all sides.
 
 # крылатая фраза (кусок строки)
 ru: В таком случае получайте гонорар, старая калоша!
