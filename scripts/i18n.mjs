@@ -4,6 +4,9 @@
 //   node scripts/i18n.mjs extract [ch1 ch2 …] [--lang=xx] — создать/обновить заготовки i18n/<язык>/chNN.txt (новые строки — с пустым «xx:»)
 //   node scripts/i18n.mjs check [ch1 …] [--lang=xx]        — проверить переводы: строки переведены, разметка цела, у каждого слова есть подсказка
 //   node scripts/i18n.mjs missing chN --lang=xx             — слова главы без подсказки — заготовка для словаря lex/chNN.txt
+//   node scripts/i18n.mjs hints chN --lang=xx [--all]       — слова главы вне оборотов {…|…}, подсказку к которым даёт чужой файл словаря
+//                                                             (общий или более ранней главы): видно, где омоним даёт не то значение;
+//                                                             --all — и слова из словаря самой главы
 //   node scripts/i18n.mjs build [--dev] [--lang=xx]         — собрать данные для игры: books/<книга>/i18n/<язык>.generated/*.json
 //                                                             (без --dev — только главы из i18n/<язык>/ready.txt, и у них не должно быть дыр)
 //   node scripts/i18n.mjs lexstat [--lang=xx]               — по файлам словаря: сколько форм, сколько с разбором, сколько заметок
@@ -531,7 +534,7 @@ async function run(vite, bookId, def) {
     return true
   }
 
-  const { lex: lexicon, errors: lexErrors, stats: lexStats } = readLexicon(dir, T)
+  const { lex: lexicon, where: lexWhere, errors: lexErrors, stats: lexStats } = readLexicon(dir, T)
   const { notes, errors: noteErrors, stats: noteStats } = readNotes(dir, T)
   const deacc = T.deaccentIndex(lexicon)
   let ok = true
@@ -561,6 +564,50 @@ async function run(vite, bookId, def) {
 
   const bookFile = join(dir, 'book.txt')
   const bookCheck = () => checkChapter(T, { num: 'книга' }, bookEntries(), bookFile, lexicon, deacc)
+
+  if (cmd === 'hints') {
+    // какую подсказку получит каждое слово главы (вне оборотов {…|…}) и из какого файла словаря она берётся
+    const all = process.argv.includes('--all')
+    for (const ch of pick) {
+      const own = `ch${nn(ch.id)}.txt`
+      const { pairs } = readPairs(chFile(ch), LANG)
+      const seen = new Map() // ключ словаря → { src, v, ex }
+      for (const e of entriesOf(ch)) {
+        const el = pairs.get(e.key)
+        if (!el) continue
+        const text = T.plain(el)
+        for (const seg of T.parseMarkup(el)) {
+          if (seg.g) continue
+          for (const tok of T.tokens(seg.t)) {
+            if (!tok.word || !T.isTarget(tok.t)) continue
+            const k = T.lexFind(lexicon, deacc, tok.t, LANG)
+            if (!k || seen.has(k)) continue
+            const src = lexWhere[k]
+            if (src === own && !all) continue
+            const at = Math.max(0, text.indexOf(tok.t))
+            const ex = (at > 35 ? '…' : '') + text.slice(Math.max(0, at - 35), at + tok.t.length + 35) + (at + tok.t.length + 35 < text.length ? '…' : '')
+            seen.set(k, { src, v: lexicon[k], ex })
+          }
+        }
+      }
+      const bySrc = new Map()
+      for (const [k, x] of seen) {
+        if (!bySrc.has(x.src)) bySrc.set(x.src, [])
+        bySrc.get(x.src).push([k, x])
+      }
+      console.log(`# Глава ${ch.num}: слов с подсказкой из ${all ? 'словаря' : 'чужих файлов словаря'} — ${seen.size}. Сверь значение с местом в тексте;`)
+      console.log('# не то значение (омоним) — поставь в строке {форма|значение} и допиши второе значение в найденную запись.')
+      for (const src of [...bySrc.keys()].sort(lexOrder)) {
+        console.log(`## lex/${src}`)
+        for (const [k, x] of bySrc.get(src).sort((a, b) => a[0].localeCompare(b[0]))) {
+          const e = T.unpackLex(x.v)
+          const hint = `${e.gram ? `[${e.gram}] ` : ''}${e.gloss}${e.lemma ? ` | ${e.lemma} = ${e.lemmaGloss ?? ''}` : ''}`
+          console.log(`${k} = ${hint.length > 150 ? hint.slice(0, 150) + '…' : hint}    # ${x.ex}`)
+        }
+      }
+    }
+    return true
+  }
 
   if (cmd === 'missing') {
     const show = (title, r) => {
@@ -640,7 +687,7 @@ async function run(vite, bookId, def) {
     return ok
   }
 
-  console.error(`неизвестная команда «${cmd}»: extract | check | missing | build | lexstat`)
+  console.error(`неизвестная команда «${cmd}»: extract | check | missing | hints | build | lexstat`)
   return false
 }
 
