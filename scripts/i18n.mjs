@@ -596,7 +596,7 @@ async function run(vite, bookId, def) {
         bySrc.get(x.src).push([k, x])
       }
       console.log(`# Глава ${ch.num}: слов с подсказкой из ${all ? 'словаря' : 'чужих файлов словаря'} — ${seen.size}. Сверь значение с местом в тексте;`)
-      console.log('# не то значение (омоним) — поставь в строке {форма|значение} и допиши второе значение в найденную запись.')
+      console.log('# не то значение (омоним) — поставь в строке {форма|значение}; нужное значение общей записи назови в отчёте (её расширит редактор).')
       for (const src of [...bySrc.keys()].sort(lexOrder)) {
         console.log(`## lex/${src}`)
         for (const [k, x] of bySrc.get(src).sort((a, b) => a[0].localeCompare(b[0]))) {
